@@ -238,3 +238,42 @@ test('admin can stop and restart channel-free campaign without losing attributio
  await internals.wizardCallback(env,'1','aw:stopconfirm:mc');assert.equal(sql.prepare("SELECT active FROM campaigns WHERE id='mc'").get().active,0);
  await internals.wizardCallback(env,'1','aw:restart:mc');assert.equal(sql.prepare("SELECT active FROM campaigns WHERE id='mc'").get().active,1);
 });
+
+
+test('admin analytics distinguish distinct contacts, credits, access and purchases by period',async t=>{
+ const {sql,env}=setup();const at=n();
+ sql.prepare("UPDATE users SET created_at=? WHERE id='2'").run(at);
+ sql.exec("INSERT INTO users VALUES ('3',0); INSERT INTO campaigns VALUES ('other','fondamentaux','','',5,0,1)");
+ sql.prepare("INSERT INTO discovery_visits VALUES ('masterclass','2','mc','1',?)").run(at);
+ sql.prepare("INSERT INTO discovery_visits VALUES ('fondamentaux','2','other','1',?)").run(at);
+ sql.prepare("INSERT INTO entitlements VALUES ('2','masterclass','referral',?)").run(at);
+ sql.prepare("INSERT INTO entitlements VALUES ('3','fondamentaux','purchase',?)").run(at);
+ let last;withTelegram(t,(_m,b)=>{last=b;return {};});
+ await internals.adminOverview(env,'1','today');
+ assert.ok(last.text.includes('Nouveaux comptes : 1 / 3'));
+ assert.ok(last.text.includes('Contacts distincts : 1 · 2 crédits'));
+ assert.ok(last.text.includes('Achats validés : 1'));
+ assert.ok(last.text.includes('Accès accordés : 2'));
+ await internals.adminTrend(env,'1');assert.equal(last.text.split('\n').length,9);
+ await internals.adminRank(env,'1','today',0,true);assert.ok(last.text.includes('1 contacts distincts · 2 crédits'));
+ await internals.adminRank(env,'1','today');assert.ok(last.text.includes('1 crédits individuels'));
+ await internals.adminUser(env,'1','2');assert.ok(last.text.includes('Accès : 1'));
+ await internals.adminUsers(env,'1');assert.ok(last.reply_markup.inline_keyboard.flat().some(b=>b.callback_data==='aw:user:2'));
+ await internals.adminCampaignDirectory(env,'1');assert.ok(last.text.includes('Sans canal'));
+ await internals.adminPacks(env,'1');assert.ok(last.text.includes('Aucun pack'));
+ await internals.adminAudit(env,'1');assert.ok(last.text.includes('Aucune action'));
+});
+test('new admin statistics callbacks and direct user lookup reject ordinary users',async t=>{
+ const {env}=setup();let last;withTelegram(t,(_m,b)=>{last=b;return {};});
+ for(const data of ['aw:overview:7','aw:rank:7:0','aw:leaders:all:0','aw:users:0','aw:user:1','aw:packs:0','aw:campaignlist:0','aw:audit:0','aw:trend']){
+  await internals.dispatch(env,{callback_query:{id:'q',from:{id:2},message:{chat:{id:2,type:'private'}},data}});
+  assert.ok(last.text.includes('réservé'),data);
+ }
+ await internals.dispatch(env,{message:{chat:{id:2,type:'private'},from:{id:2},text:'/user 1'}});
+ assert.ok(last.text.includes('réservé'));
+});
+test('period boundaries are deterministic in UTC',()=>{
+ assert.equal(internals.statSince('today',86400*5+3600),86400*5);
+ assert.equal(internals.statSince('7',86400*10),86400*3);
+ assert.equal(internals.statSince('all',86400*10),0);
+});
