@@ -1,5 +1,105 @@
 [
   {
+    "slug": "08ad4a6b108927e3",
+    "title": "Ligue 1 : Angers SCO - RC Lens : les compos officielles",
+    "summary": "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre.",
+    "summary_short": "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre.",
+    "content": "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre.",
+    "paragraphs": [
+      "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre."
+    ],
+    "telegram_summary": "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-angers-sco-rc-lens-les-compos-officielles-547339.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-angers-sco-rc-lens-les-compos-officielles-547339.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08ad4a6b108927e3",
+    "published": "2026-11-28T15:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260320231850-8896.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260320231850-8896.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a08e361e5db7c3a5",
+    "title": "« Une tragédie humaine » : le Bayern Munich est dépassé par les proportions de l’affaire Musiala",
+    "summary": "De nouveau blessé après avoir effectué son retour il y a seulement quelques jours, Jamal Musiala se retrouve malgré lui au cœur d’une polémique en Allemagne. Ses dirigeants ont appelé au calme cet (…)",
+    "summary_short": "De nouveau blessé après avoir effectué son retour il y a seulement quelques jours, Jamal Musiala se retrouve malgré lui au cœur d’une polémique en Allemagne. Ses dirigeants ont appelé au calme cet (…)",
+    "content": "De nouveau blessé après avoir effectué son retour il y a seulement quelques jours, Jamal Musiala se retrouve malgré lui au cœur d’une polémique en Allemagne. Ses dirigeants ont appelé au calme cet (…)",
+    "paragraphs": [
+      "De nouveau blessé après avoir effectué son retour il y a seulement quelques jours, Jamal Musiala se retrouve malgré lui au cœur d’une polémique en Allemagne. Ses dirigeants ont appelé au calme cet (…)"
+    ],
+    "key_points": [
+      "De nouveau blessé après avoir effectué son retour il y a seulement quelques jours, Jamal Musiala se retrouve malgré lui au cœur d’une polémique en Allemagne.",
+      "Ses dirigeants ont appelé au calme cet (…)"
+    ],
+    "telegram_summary": "De nouveau blessé après avoir effectué son retour il y a seulement quelques jours, Jamal Musiala se retrouve malgré lui au cœur d’une polémique en Allemagne. Ses dirigeants ont appelé au calme cet (…)",
+    "link": "https://www.footmercato.net/a2664985194240963223-une-tragedie-humaine-le-bayern-munich-est-sous-le-choc-des-proportions-prises-par-le-cas-musiala",
+    "source_url": "https://www.footmercato.net/a2664985194240963223-une-tragedie-humaine-le-bayern-munich-est-sous-le-choc-des-proportions-prises-par-le-cas-musiala",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a08e361e5db7c3a5",
+    "published": "2026-11-28T15:16:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-3-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-3-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50602935",
+      "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich",
+      "published": "2026-11-26T16:21:13Z",
+      "score": 0.214,
+      "matched_terms": [
+        "bayern",
+        "munich",
+        "musiala"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Germany"
+      ],
+      "athletes": [
+        "Jamal Musiala",
+        "Joshua Kimmich"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-28T15:40:06.510036+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "a2dfcdfa17e36167",
     "title": "Stade Rennais : Avant l'arrivée d'un nouvel entraîneur, Sébastien Tambouret envoie un message fort aux joueurs",
     "summary": "Nommé sur le banc du Stade Rennais après la mise à pied de Franck Haise et pour assurer le déplacement à Toulouse, ce dimanche 29 novembre (17h15), Sébastien Tambouret a expliqué ce qu'il comptait…",
@@ -186,7 +286,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T15:09:57.706680+00:00"
+      "checked_at": "2026-11-28T15:40:06.510036+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -363,76 +463,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Convocations",
     "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "90e6951c92d3a735",
-    "title": "Bayern : deux bonnes nouvelles pour Kompany après la défaite contre Lille",
-    "summary": "Après le naufrage en Ligue des Champions face au LOSC (2-1), le Bayern Munich entrevoit enfin une éclaircie au cœur d’une infirmerie saturée. Selon les informations de Sky Sport, Serge Gnabry et (…)",
-    "summary_short": "Après le naufrage en Ligue des Champions face au LOSC (2-1), le Bayern Munich entrevoit enfin une éclaircie au cœur d’une infirmerie saturée. Selon les informations de Sky Sport, Serge Gnabry et (…)",
-    "content": "Après le naufrage en Ligue des Champions face au LOSC (2-1), le Bayern Munich entrevoit enfin une éclaircie au cœur d’une infirmerie saturée. Selon les informations de Sky Sport, Serge Gnabry et (…)",
-    "paragraphs": [
-      "Après le naufrage en Ligue des Champions face au LOSC (2-1), le Bayern Munich entrevoit enfin une éclaircie au cœur d’une infirmerie saturée. Selon les informations de Sky Sport, Serge Gnabry et (…)"
-    ],
-    "key_points": [
-      "Après le naufrage en Ligue des Champions face au LOSC (2-1), le Bayern Munich entrevoit enfin une éclaircie au cœur d’une infirmerie saturée.",
-      "Selon les informations de Sky Sport, Serge Gnabry et (…)"
-    ],
-    "telegram_summary": "Après le naufrage en Ligue des Champions face au LOSC (2-1), le Bayern Munich entrevoit enfin une éclaircie au cœur d’une infirmerie saturée. Selon les informations de Sky Sport, Serge Gnabry et (…)",
-    "link": "https://www.footmercato.net/a7200152872127208268-bayern-deux-bonnes-nouvelles-pour-kompany-apres-la-defaite-contre-lille",
-    "source_url": "https://www.footmercato.net/a7200152872127208268-bayern-deux-bonnes-nouvelles-pour-kompany-apres-la-defaite-contre-lille",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90e6951c92d3a735",
-    "published": "2026-11-28T11:26:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vincent-kompany-zeigt-sich-nachdenklich-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vincent-kompany-zeigt-sich-nachdenklich-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4f0fa2c184343e17",
-    "title": "Bayer Leverkusen : Ibrahim Maza tout proche de prolonger",
-    "summary": "Le Bayer Leverkusen s’apprête à frapper un grand coup en sécurisant l’avenir d’Ibrahim Maza. Selon les informations de The Athletic, l’international algérien de 21 ans, auteur de quatre buts et quatre (…)",
-    "summary_short": "Le Bayer Leverkusen s’apprête à frapper un grand coup en sécurisant l’avenir d’Ibrahim Maza. Selon les informations de The Athletic, l’international algérien de 21 ans, auteur de quatre buts et quatre (…)",
-    "content": "Le Bayer Leverkusen s’apprête à frapper un grand coup en sécurisant l’avenir d’Ibrahim Maza. Selon les informations de The Athletic, l’international algérien de 21 ans, auteur de quatre buts et quatre (…)",
-    "paragraphs": [
-      "Le Bayer Leverkusen s’apprête à frapper un grand coup en sécurisant l’avenir d’Ibrahim Maza. Selon les informations de The Athletic, l’international algérien de 21 ans, auteur de quatre buts et quatre (…)"
-    ],
-    "key_points": [
-      "Le Bayer Leverkusen s’apprête à frapper un grand coup en sécurisant l’avenir d’Ibrahim Maza.",
-      "Selon les informations de The Athletic, l’international algérien de 21 ans, auteur de quatre buts et quatre (…)"
-    ],
-    "telegram_summary": "Le Bayer Leverkusen s’apprête à frapper un grand coup en sécurisant l’avenir d’Ibrahim Maza. Selon les informations de The Athletic, l’international algérien de 21 ans, auteur de quatre buts et quatre (…)",
-    "link": "https://www.footmercato.net/a6301986868320600177-bayer-leverkusen-ibrahim-maza-tout-proche-de-prolonger",
-    "source_url": "https://www.footmercato.net/a6301986868320600177-bayer-leverkusen-ibrahim-maza-tout-proche-de-prolonger",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4f0fa2c184343e17",
-    "published": "2026-11-28T11:01:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibrahim-maza-2627-6b0411d39f2c0.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibrahim-maza-2627-6b0411d39f2c0.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -1224,75 +1254,211 @@
     "quality_score": 83
   },
   {
-    "slug": "84c32f001af008f6",
-    "title": "CAN 2025 : le Tribunal arbitral du sport a-t-il déjà été déjugé ?",
-    "summary": "Le Sénégal ⁠a été rétabli mardi ​comme vainqueur de l'édition 2025 de la Coupe d'Afrique des nations (CAN) par le Tribunal arbitral du sport (TAS). Toutes ​les décisions rendues par le TAS peuvent cependant faire l'objet d'un recours devant le Tribunal fédéral suisse, la plus haute instance judiciaire de la Confédération helvétique.",
-    "summary_short": "Le Sénégal ⁠a été rétabli mardi ​comme vainqueur de l'édition 2025 de la Coupe d'Afrique des nations (CAN) par le Tribunal arbitral du sport (TAS). Toutes ​les décisions rendues par le TAS peuvent cependant faire l'objet d'un recours devant le Tribunal fédéral suisse, la plus haute instance judiciaire de la Confédération helvétique.",
-    "content": "Le Sénégal ⁠a été rétabli mardi ​comme vainqueur de l'édition 2025 de la Coupe d'Afrique des nations (CAN) par le Tribunal arbitral du sport (TAS). Toutes ​les décisions rendues par le TAS peuvent cependant faire l'objet d'un recours devant le Tribunal fédéral suisse, la plus haute instance judiciaire de la Confédération helvétique. Tour d'horizon de précédentes affaires.",
+    "slug": "c238f25416a6b42f",
+    "title": "CAF : Eto'o recadre sèchement Dugarry",
+    "summary": "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC. Le président de la FECAFOOT a vivement reca...",
+    "summary_short": "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC. Le président de la FECAFOOT a vivement reca...",
+    "content": "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC. Le président de la FECAFOOT a vivement reca...",
     "paragraphs": [
-      "Le Sénégal ⁠a été rétabli mardi ​comme vainqueur de l'édition 2025 de la Coupe d'Afrique des nations (CAN) par le Tribunal arbitral du sport (TAS). Toutes ​les décisions rendues par le TAS peuvent cependant faire l'objet d'un recours devant le Tribunal fédéral suisse, la plus haute instance judiciaire de la Confédération helvétique. Tour d'horizon de précédentes affaires."
+      "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC. Le président de la FECAFOOT a vivement reca..."
     ],
     "key_points": [
-      "Le Sénégal ⁠a été rétabli mardi ​comme vainqueur de l'édition 2025 de la Coupe d'Afrique des nations (CAN) par le Tribunal arbitral du sport (TAS).",
-      "Toutes ​les décisions rendues par le TAS peuvent cependant faire l'objet d'un recours devant le Tribunal fédéral suisse, la plus haute instance judiciaire de la Confédération helvétique.",
-      "Tour d'horizon de précédentes affaires."
+      "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC.",
+      "Le président de la FECAFOOT a vivement reca..."
     ],
-    "telegram_summary": "Le Sénégal ⁠a été rétabli mardi ​comme vainqueur de l'édition 2025 de la Coupe d'Afrique des nations (CAN) par le Tribunal arbitral du sport (TAS).",
-    "link": "https://www.france24.com/fr/sports/20261125-can-2025-tribunal-arbitral-sport-d%C3%A9j%C3%A0-%C3%A9t%C3%A9-d%C3%A9jug%C3%A9",
-    "source_url": "https://www.france24.com/fr/sports/20261125-can-2025-tribunal-arbitral-sport-d%C3%A9j%C3%A0-%C3%A9t%C3%A9-d%C3%A9jug%C3%A9",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84c32f001af008f6",
-    "published": "2026-11-25T15:34:18+00:00",
-    "image": "https://s.france24.com/media/display/d552ca28-e8b8-11f1-b058-c131ae9bfe9c/w:1024/p:16x9/000-D8F47KE.jpg",
-    "source_image": "https://s.france24.com/media/display/d552ca28-e8b8-11f1-b058-c131ae9bfe9c/w:1024/p:16x9/000-D8F47KE.jpg",
+    "telegram_summary": "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC. Le président de la FECAFOOT a vivement reca...",
+    "link": "https://m.maxifoot.fr/football/article-66704.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66704.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c238f25416a6b42f",
+    "published": "2026-11-28T15:34:12+00:00",
+    "image": "https://photo.maxifoot.fr/cameroun-eto-o-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/cameroun-eto-o-1.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
+    "source": "Maxifoot",
+    "source_priority": 78,
     "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "France 24"
+      "Maxifoot"
     ],
-    "quality_score": 83
+    "quality_score": 78
   },
   {
-    "slug": "4320e41cb40c5895",
-    "title": "CAN 2025: le président de la Fédération sénégalaise dément une nouvelle fois tout contact avec un juge du TAS",
-    "summary": "Le président de la Fédération sénégalaise de football (FSF) Abdoulaye Fall a démenti mercredi 25 novembre à la télévision sénégalaise les allégations marocaines évoquant « un contact » qu'il aurait eu avec un arbitre du Tribunal arbitral du sport (TAS) ayant rendu au Sénégal le titre acquis sur le terrain lors de la CAN 2025.",
-    "summary_short": "Le président de la Fédération sénégalaise de football (FSF) Abdoulaye Fall a démenti mercredi 25 novembre à la télévision sénégalaise les allégations marocaines évoquant « un contact » qu'il aurait eu avec un arbitre du Tribunal arbitral du sport (TAS) ayant rendu au Sénégal le titre acquis sur le terrain lors de la CAN 2025.",
-    "content": "Le président de la Fédération sénégalaise de football (FSF) Abdoulaye Fall a démenti mercredi 25 novembre à la télévision sénégalaise les allégations marocaines évoquant « un contact » qu'il aurait eu avec un arbitre du Tribunal arbitral du sport (TAS) ayant rendu au Sénégal le titre acquis sur le terrain lors de la CAN 2025. La veille, il avait affirmé la même chose sur les ondes de RFI.",
+    "slug": "f5a47a1d16253b5b",
+    "title": "Coupe de France : Sans forcer, le Stade de Reims et le Red Star FC 93 rejoignent les 32èmes de finale",
+    "summary": "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France.",
+    "summary_short": "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France.",
+    "content": "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France.",
     "paragraphs": [
-      "Le président de la Fédération sénégalaise de football (FSF) Abdoulaye Fall a démenti mercredi 25 novembre à la télévision sénégalaise les allégations marocaines évoquant « un contact » qu'il aurait eu avec un arbitre du Tribunal arbitral du sport (TAS) ayant rendu au Sénégal le titre acquis sur le terrain lors de la CAN 2025. La veille, il avait affirmé la même chose sur les ondes de RFI."
+      "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France."
     ],
     "key_points": [
-      "Le président de la Fédération sénégalaise de football (FSF) Abdoulaye Fall a démenti mercredi 25 novembre à la télévision sénégalaise les allégations marocaines évoquant « un contact » qu'il aurait eu avec un arbitre du Tribunal arbitral du sport (TAS) ayant r",
-      "La veille, il avait affirmé la même chose sur les ondes de RFI."
+      "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France."
     ],
-    "telegram_summary": "Le président de la Fédération sénégalaise de football (FSF) Abdoulaye Fall a démenti mercredi 25 novembre à la télévision sénégalaise les allégations marocaines évoquant « un contact » qu'il aurait eu avec un arbitre du Tribunal arbitral du sport (TAS) ayant rendu au Sénégal le titre acquis sur le terrain lors de la CAN 2025.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261125-can-2025-le-pr%C3%A9sident-de-la-f%C3%A9d%C3%A9ration-s%C3%A9n%C3%A9galaise-d%C3%A9ment-une-nouvelle-fois-tout-contact-avec-un-juge-du-tas",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261125-can-2025-le-pr%C3%A9sident-de-la-f%C3%A9d%C3%A9ration-s%C3%A9n%C3%A9galaise-d%C3%A9ment-une-nouvelle-fois-tout-contact-avec-un-juge-du-tas",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4320e41cb40c5895",
-    "published": "2026-11-25T15:17:34+00:00",
-    "image": "https://s.rfi.fr/media/display/14fe2d66-7f19-11f1-b9b2-005056a90284/w:1024/p:16x9/AFP-TV-20260713-SPO-SEN-Wc2026-C23X6KE-fr.jpg",
-    "source_image": "https://s.rfi.fr/media/display/14fe2d66-7f19-11f1-b9b2-005056a90284/w:1024/p:16x9/AFP-TV-20260713-SPO-SEN-Wc2026-C23X6KE-fr.jpg",
+    "telegram_summary": "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-sans-forcer-le-stade-de-reims-et-le-red-star-fc-93-rejoignent-les-32emes-de-finale-547340.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-sans-forcer-le-stade-de-reims-et-le-red-star-fc-93-rejoignent-les-32emes-de-finale-547340.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5a47a1d16253b5b",
+    "published": "2026-11-28T15:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "MadeInFoot"
     ],
-    "quality_score": 90
+    "quality_score": 88
+  },
+  {
+    "slug": "20017e5af717875b",
+    "title": "Angers-Lens : les compos officielles !",
+    "summary": "Découvrez les compositions officielles du choc de l'après-midi en Ligue 1 entre l'Angers SCO et le RC Lens !",
+    "summary_short": "Découvrez les compositions officielles du choc de l'après-midi en Ligue 1 entre l'Angers SCO et le RC Lens !",
+    "content": "Découvrez les compositions officielles du choc de l'après-midi en Ligue 1 entre l'Angers SCO et le RC Lens !",
+    "paragraphs": [
+      "Découvrez les compositions officielles du choc de l'après-midi en Ligue 1 entre l'Angers SCO et le RC Lens !"
+    ],
+    "key_points": [
+      "Découvrez les compositions officielles du choc de l'après-midi en Ligue 1 entre l'Angers SCO et le RC Lens !"
+    ],
+    "telegram_summary": "Découvrez les compositions officielles du choc de l'après-midi en Ligue 1 entre l'Angers SCO et le RC Lens !",
+    "link": "https://www.onzemondial.com/ligue-1/angers-lens-les-compos-officielles-1011924",
+    "source_url": "https://www.onzemondial.com/ligue-1/angers-lens-les-compos-officielles-1011924",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=20017e5af717875b",
+    "published": "2026-11-28T15:15:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011924/411768/1200-L-angers-lens-les-compos-officielles.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011924/411768/1200-L-angers-lens-les-compos-officielles.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "faad37fc508029a7",
+    "title": "Monaco : Filipe Luis s’inquiète pour Paris Brunner",
+    "summary": "Si Monaco est moins bien depuis quelques semaines, c’est aussi parce que Paris Brunner ne connaît pas la même réussite qu’en début de saison. Après avoir marqué à quatre reprises lors des cinq (…)",
+    "summary_short": "Si Monaco est moins bien depuis quelques semaines, c’est aussi parce que Paris Brunner ne connaît pas la même réussite qu’en début de saison. Après avoir marqué à quatre reprises lors des cinq (…)",
+    "content": "Si Monaco est moins bien depuis quelques semaines, c’est aussi parce que Paris Brunner ne connaît pas la même réussite qu’en début de saison. Après avoir marqué à quatre reprises lors des cinq (…)",
+    "paragraphs": [
+      "Si Monaco est moins bien depuis quelques semaines, c’est aussi parce que Paris Brunner ne connaît pas la même réussite qu’en début de saison. Après avoir marqué à quatre reprises lors des cinq (…)"
+    ],
+    "key_points": [
+      "Si Monaco est moins bien depuis quelques semaines, c’est aussi parce que Paris Brunner ne connaît pas la même réussite qu’en début de saison.",
+      "Après avoir marqué à quatre reprises lors des cinq (…)"
+    ],
+    "telegram_summary": "Si Monaco est moins bien depuis quelques semaines, c’est aussi parce que Paris Brunner ne connaît pas la même réussite qu’en début de saison. Après avoir marqué à quatre reprises lors des cinq (…)",
+    "link": "https://www.footmercato.net/a1219113002216137687-monaco-filipe-luis-sinquiete-pour-paris-brunner",
+    "source_url": "https://www.footmercato.net/a1219113002216137687-monaco-filipe-luis-sinquiete-pour-paris-brunner",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=faad37fc508029a7",
+    "published": "2026-11-28T15:13:50+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paris-brunner-2627-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paris-brunner-2627-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "9ab23b892db4a5c4",
+    "title": "Coupe de France : Tous les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2",
+    "summary": "Découvrez les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2.",
+    "summary_short": "Découvrez les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2.",
+    "content": "Découvrez les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2.",
+    "paragraphs": [
+      "Découvrez les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2."
+    ],
+    "key_points": [
+      "Découvrez les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2."
+    ],
+    "telegram_summary": "Découvrez les résultats du 8ème tour de la Coupe de France pour les clubs de Ligue 2.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-du-8eme-tour-de-la-coupe-de-france-pour-les-clubs-de-ligue-2-547312.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-du-8eme-tour-de-la-coupe-de-france-pour-les-clubs-de-ligue-2-547312.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ab23b892db4a5c4",
+    "published": "2026-11-28T15:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142019-4037.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142019-4037.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "522c36696c17240f",
+    "title": "Foot amateur : le club d’Osny dans le Val d’Oise ferme son compte TikTok après des messages d’insultes envers de jeunes enfants",
+    "summary": "On s’enfonce toujours plus dans le grand marécage des réseaux sociaux. Ce samedi, Le Parisien rapporte que le club amateur…",
+    "summary_short": "On s’enfonce toujours plus dans le grand marécage des réseaux sociaux. Ce samedi, Le Parisien rapporte que le club amateur…",
+    "content": "On s’enfonce toujours plus dans le grand marécage des réseaux sociaux. Ce samedi, Le Parisien rapporte que le club amateur…",
+    "paragraphs": [
+      "On s’enfonce toujours plus dans le grand marécage des réseaux sociaux. Ce samedi, Le Parisien rapporte que le club amateur…"
+    ],
+    "key_points": [
+      "On s’enfonce toujours plus dans le grand marécage des réseaux sociaux.",
+      "Ce samedi, Le Parisien rapporte que le club amateur…"
+    ],
+    "telegram_summary": "On s’enfonce toujours plus dans le grand marécage des réseaux sociaux. Ce samedi, Le Parisien rapporte que le club amateur…",
+    "link": "https://www.sofoot.com/breves/foot-amateur-le-club-dosny-dans-le-val-doise-ferme-son-compte-tiktok-apres-des-messages-dinsultes-envers-de-jeunes-enfants",
+    "source_url": "https://www.sofoot.com/breves/foot-amateur-le-club-dosny-dans-le-val-doise-ferme-son-compte-tiktok-apres-des-messages-dinsultes-envers-de-jeunes-enfants",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=522c36696c17240f",
+    "published": "2026-11-28T15:05:48+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28161843/9641658.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28161843/9641658.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "909943d1f1e27595",
@@ -1639,17 +1805,17 @@
   {
     "slug": "5e27ee0c8f224644",
     "title": "PSG : quand Lucas Hernandez joue les détectives pour démasquer le vrai joueur pro !",
-    "summary": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
-    "summary_short": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
-    "content": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
+    "summary": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
+    "summary_short": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
+    "content": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
     "paragraphs": [
-      "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)"
+      "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)"
     ],
     "key_points": [
-      "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ?",
+      "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ?",
       "Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)"
     ],
-    "telegram_summary": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
+    "telegram_summary": "Lucas Hernandez a-t-il l’œil aussi affûté en dehors des terrains que sur le rectangle vert ? Pour le lancement du tout nouveau concept sur la chaîne YouTube de FOOT.FR, le défenseur du Paris (…)",
     "link": "https://www.footmercato.net/a5717678185839331509-psg-quand-lucas-hernandez-joue-les-detectives-pour-demasquer-le-vrai-joueur-pro",
     "source_url": "https://www.footmercato.net/a5717678185839331509-psg-quand-lucas-hernandez-joue-les-detectives-pour-demasquer-le-vrai-joueur-pro",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e27ee0c8f224644",
@@ -1829,7 +1995,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T15:09:57.706680+00:00"
+      "checked_at": "2026-11-28T15:40:06.510036+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2006,142 +2172,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "856b4b394d321e4d",
-    "title": "Monza : Gustavo Varela, le joyau portugais qui écrase la Serie A et fait rêver le FC Barcelone",
-    "summary": "Meilleur buteur de Serie A avec 11 réalisations en 11 rencontres, Gustavo Varela est la sensation de ce début de saison en Italie. À seulement 21 ans, l’attaquant portugais de Monza affole déjà les (…)",
-    "summary_short": "Meilleur buteur de Serie A avec 11 réalisations en 11 rencontres, Gustavo Varela est la sensation de ce début de saison en Italie. À seulement 21 ans, l’attaquant portugais de Monza affole déjà les (…)",
-    "content": "Meilleur buteur de Serie A avec 11 réalisations en 11 rencontres, Gustavo Varela est la sensation de ce début de saison en Italie. À seulement 21 ans, l’attaquant portugais de Monza affole déjà les (…)",
-    "paragraphs": [
-      "Meilleur buteur de Serie A avec 11 réalisations en 11 rencontres, Gustavo Varela est la sensation de ce début de saison en Italie. À seulement 21 ans, l’attaquant portugais de Monza affole déjà les (…)"
-    ],
-    "key_points": [
-      "Meilleur buteur de Serie A avec 11 réalisations en 11 rencontres, Gustavo Varela est la sensation de ce début de saison en Italie.",
-      "À seulement 21 ans, l’attaquant portugais de Monza affole déjà les (…)"
-    ],
-    "telegram_summary": "Meilleur buteur de Serie A avec 11 réalisations en 11 rencontres, Gustavo Varela est la sensation de ce début de saison en Italie. À seulement 21 ans, l’attaquant portugais de Monza affole déjà les (…)",
-    "link": "https://www.footmercato.net/a1408168013247236316-monza-gustavo-varela-le-joyau-portugais-qui-ecrase-la-serie-a-et-fait-rever-le-fc-barcelone",
-    "source_url": "https://www.footmercato.net/a1408168013247236316-monza-gustavo-varela-le-joyau-portugais-qui-ecrase-la-serie-a-et-fait-rever-le-fc-barcelone",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=856b4b394d321e4d",
-    "published": "2026-11-28T13:15:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gustavo-varela-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gustavo-varela-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c6e163056dc9935f",
-    "title": "OM : Bruno Genesio réagit à l'éviction de Franck Haise et livre un constat sans détour sur le métier d'entraîneur",
-    "summary": "Bruno Genesio s'est exprimé sur le licenciement de Franck Haise en conférence de presse.",
-    "summary_short": "Bruno Genesio s'est exprimé sur le licenciement de Franck Haise en conférence de presse.",
-    "content": "Bruno Genesio s'est exprimé sur le licenciement de Franck Haise en conférence de presse.",
-    "paragraphs": [
-      "Bruno Genesio s'est exprimé sur le licenciement de Franck Haise en conférence de presse."
-    ],
-    "key_points": [
-      "Bruno Genesio s'est exprimé sur le licenciement de Franck Haise en conférence de presse."
-    ],
-    "telegram_summary": "Bruno Genesio s'est exprimé sur le licenciement de Franck Haise en conférence de presse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-reagit-a-l-eviction-de-franck-haise-et-livre-un-constat-sans-detour-sur-le-metier-d-entraineur-547324.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-reagit-a-l-eviction-de-franck-haise-et-livre-un-constat-sans-detour-sur-le-metier-d-entraineur-547324.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6e163056dc9935f",
-    "published": "2026-11-28T13:04:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919230706-3750.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919230706-3750.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "0c99cd1f4ed59eed",
-    "title": "« Je ne reviendrai pas » : Pep Guardiola brise le rêve des supporters du Barça",
-    "summary": "Alors que les supporters du Barça rêvent toujours de le revoir un jour sur le banc du Camp Nou, Pep Guardiola a une nouvelle fois douché leurs espoirs de manière catégorique. Interrogé par le magazine (…)",
-    "summary_short": "Alors que les supporters du Barça rêvent toujours de le revoir un jour sur le banc du Camp Nou, Pep Guardiola a une nouvelle fois douché leurs espoirs de manière catégorique. Interrogé par le magazine (…)",
-    "content": "Alors que les supporters du Barça rêvent toujours de le revoir un jour sur le banc du Camp Nou, Pep Guardiola a une nouvelle fois douché leurs espoirs de manière catégorique. Interrogé par le magazine (…)",
-    "paragraphs": [
-      "Alors que les supporters du Barça rêvent toujours de le revoir un jour sur le banc du Camp Nou, Pep Guardiola a une nouvelle fois douché leurs espoirs de manière catégorique. Interrogé par le magazine (…)"
-    ],
-    "key_points": [
-      "Alors que les supporters du Barça rêvent toujours de le revoir un jour sur le banc du Camp Nou, Pep Guardiola a une nouvelle fois douché leurs espoirs de manière catégorique."
-    ],
-    "telegram_summary": "Alors que les supporters du Barça rêvent toujours de le revoir un jour sur le banc du Camp Nou, Pep Guardiola a une nouvelle fois douché leurs espoirs de manière catégorique. Interrogé par le magazine (…)",
-    "link": "https://www.footmercato.net/a2253649710939392172-je-ne-reviendrai-pas-au-barca-pep-guardiola-brise-le-reve-des-supporters-du-barca",
-    "source_url": "https://www.footmercato.net/a2253649710939392172-je-ne-reviendrai-pas-au-barca-pep-guardiola-brise-le-reve-des-supporters-du-barca",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c99cd1f4ed59eed",
-    "published": "2026-11-28T13:01:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pep-guardiola-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pep-guardiola-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b1038eebc473b504",
-    "title": "PSG-Lorient : intérim réussi en l'absence de Marquinhos, le casse-tête de Luis Enrique",
-    "summary": "Le capitaine historique du club de la capitale est de retour de blessure et devrait être aligné dès le coup d'envoi face à Lorient (17h15).",
-    "summary_short": "Le capitaine historique du club de la capitale est de retour de blessure et devrait être aligné dès le coup d'envoi face à Lorient (17h15).",
-    "content": "Le capitaine historique du club de la capitale est de retour de blessure et devrait être aligné dès le coup d'envoi face à Lorient (17h15).",
-    "paragraphs": [
-      "Le capitaine historique du club de la capitale est de retour de blessure et devrait être aligné dès le coup d'envoi face à Lorient (17h15)."
-    ],
-    "key_points": [
-      "Le capitaine historique du club de la capitale est de retour de blessure et devrait être aligné dès le coup d'envoi face à Lorient (17h15)."
-    ],
-    "telegram_summary": "Le capitaine historique du club de la capitale est de retour de blessure et devrait être aligné dès le coup d'envoi face à Lorient (17h15).",
-    "link": "https://www.onzemondial.com/ligue-1/psg-lorient-interim-reussi-en-labsence-de-marquinhos-le-casse-tete-de-luis-enrique-1011898",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-lorient-interim-reussi-en-labsence-de-marquinhos-le-casse-tete-de-luis-enrique-1011898",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b1038eebc473b504",
-    "published": "2026-11-28T12:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011898/411762/1200-L-psg-lorient-intrim-russi-en-l-absence-de-marquinhos-le-casse-tte-de-luis-enrique.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011898/411762/1200-L-psg-lorient-intrim-russi-en-l-absence-de-marquinhos-le-casse-tte-de-luis-enrique.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
