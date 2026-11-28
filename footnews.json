@@ -186,7 +186,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T14:40:12.211377+00:00"
+      "checked_at": "2026-11-28T15:09:57.706680+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -433,41 +433,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d08cf0cf8bc8b8ef",
-    "title": "PSG - Lorient : les compositions probables",
-    "summary": "Au Parc des Princes, le PSG accueille le FC Lorient ce samedi soir dans le cadre de la 12e journée de Ligue 1. Voici ce que devraient nous réserver Luis Enrique et Alexandre Dujeux.Trois jours après (…)",
-    "summary_short": "Au Parc des Princes, le PSG accueille le FC Lorient ce samedi soir dans le cadre de la 12e journée de Ligue 1. Voici ce que devraient nous réserver Luis Enrique et Alexandre Dujeux.Trois jours après (…)",
-    "content": "Au Parc des Princes, le PSG accueille le FC Lorient ce samedi soir dans le cadre de la 12e journée de Ligue 1. Voici ce que devraient nous réserver Luis Enrique et Alexandre Dujeux.Trois jours après (…)",
-    "paragraphs": [
-      "Au Parc des Princes, le PSG accueille le FC Lorient ce samedi soir dans le cadre de la 12e journée de Ligue 1. Voici ce que devraient nous réserver Luis Enrique et Alexandre Dujeux.Trois jours après (…)"
-    ],
-    "key_points": [
-      "Au Parc des Princes, le PSG accueille le FC Lorient ce samedi soir dans le cadre de la 12e journée de Ligue 1.",
-      "Voici ce que devraient nous réserver Luis Enrique et Alexandre Dujeux.Trois jours après (…)"
-    ],
-    "telegram_summary": "Au Parc des Princes, le PSG accueille le FC Lorient ce samedi soir dans le cadre de la 12e journée de Ligue 1. Voici ce que devraient nous réserver Luis Enrique et Alexandre Dujeux.Trois jours après (…)",
-    "link": "https://www.footmercato.net/a7941585850790692907-psg-lorient-les-compositions-probables",
-    "source_url": "https://www.footmercato.net/a7941585850790692907-psg-lorient-les-compositions-probables",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d08cf0cf8bc8b8ef",
-    "published": "2026-11-28T10:59:58+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-lorient-6b0a9246d94f1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-lorient-6b0a9246d94f1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -1330,6 +1295,142 @@
     "quality_score": 90
   },
   {
+    "slug": "909943d1f1e27595",
+    "title": "\"Au Barça, on ne me parlait presque pas\", un ancien grand espoir du club vide son sac",
+    "summary": "Un ancien grand espoir du Barça s'est livré sur son passage raté au club dans les colonnes d'un média espagnol.",
+    "summary_short": "Un ancien grand espoir du Barça s'est livré sur son passage raté au club dans les colonnes d'un média espagnol.",
+    "content": "Un ancien grand espoir du Barça s'est livré sur son passage raté au club dans les colonnes d'un média espagnol.",
+    "paragraphs": [
+      "Un ancien grand espoir du Barça s'est livré sur son passage raté au club dans les colonnes d'un média espagnol."
+    ],
+    "key_points": [
+      "Un ancien grand espoir du Barça s'est livré sur son passage raté au club dans les colonnes d'un média espagnol."
+    ],
+    "telegram_summary": "Un ancien grand espoir du Barça s'est livré sur son passage raté au club dans les colonnes d'un média espagnol.",
+    "link": "https://www.onzemondial.com/liga/au-barca-on-ne-me-parlait-presque-pas-un-ancien-grand-espoir-du-club-vide-son-sac-1011887",
+    "source_url": "https://www.onzemondial.com/liga/au-barca-on-ne-me-parlait-presque-pas-un-ancien-grand-espoir-du-club-vide-son-sac-1011887",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=909943d1f1e27595",
+    "published": "2026-11-28T15:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011887/411759/1200-L-au-bara-on-ne-me-parlait-presque-pas-un-ancien-grand-espoir-du-club-vide-son-sac.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011887/411759/1200-L-au-bara-on-ne-me-parlait-presque-pas-un-ancien-grand-espoir-du-club-vide-son-sac.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3b18962257cd09b1",
+    "title": "OL : Khalis Merah a conquis Carlos Vicens à un troisième poste",
+    "summary": "Déjà titularisé en sentinelle face au Lillestrøm SK jeudi soir, Khalis Merah, qui évoluait un cran plus bas par rapport à Corentin Tolisso et Noah Nartey, a convaincu son entraîneur, Carlos Vicens.",
+    "summary_short": "Déjà titularisé en sentinelle face au Lillestrøm SK jeudi soir, Khalis Merah, qui évoluait un cran plus bas par rapport à Corentin Tolisso et Noah Nartey, a convaincu son entraîneur, Carlos Vicens.",
+    "content": "Déjà titularisé en sentinelle face au Lillestrøm SK jeudi soir, Khalis Merah, qui évoluait un cran plus bas par rapport à Corentin Tolisso et Noah Nartey, a convaincu son entraîneur, Carlos Vicens.",
+    "paragraphs": [
+      "Déjà titularisé en sentinelle face au Lillestrøm SK jeudi soir, Khalis Merah, qui évoluait un cran plus bas par rapport à Corentin Tolisso et Noah Nartey, a convaincu son entraîneur, Carlos Vicens."
+    ],
+    "key_points": [
+      "Déjà titularisé en sentinelle face au Lillestrøm SK jeudi soir, Khalis Merah, qui évoluait un cran plus bas par rapport à Corentin Tolisso et Noah Nartey, a convaincu son entraîneur, Carlos Vicens."
+    ],
+    "telegram_summary": "Déjà titularisé en sentinelle face au Lillestrøm SK jeudi soir, Khalis Merah, qui évoluait un cran plus bas par rapport à Corentin Tolisso et Noah Nartey, a convaincu son entraîneur, Carlos Vicens.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-khalis-merah-a-conquis-carlos-vicens-a-un-troisieme-poste-547338.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-khalis-merah-a-conquis-carlos-vicens-a-un-troisieme-poste-547338.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b18962257cd09b1",
+    "published": "2026-11-28T14:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261126214638-5870.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261126214638-5870.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2ee19a9e042dc037",
+    "title": "OM : La colère gronde en Bulgarie, les appels à l'exclusion de Marseille des compétitions européennes se multiplient",
+    "summary": "Les violents débordements qui se sont déroulés au Vélodrome avant la rencontre en Ligue Europa face au Levski Sofia ont déclenché une véritable tempête en Bulgarie.",
+    "summary_short": "Les violents débordements qui se sont déroulés au Vélodrome avant la rencontre en Ligue Europa face au Levski Sofia ont déclenché une véritable tempête en Bulgarie.",
+    "content": "Les violents débordements qui se sont déroulés au Vélodrome avant la rencontre en Ligue Europa face au Levski Sofia ont déclenché une véritable tempête en Bulgarie.",
+    "paragraphs": [
+      "Les violents débordements qui se sont déroulés au Vélodrome avant la rencontre en Ligue Europa face au Levski Sofia ont déclenché une véritable tempête en Bulgarie."
+    ],
+    "key_points": [
+      "Les violents débordements qui se sont déroulés au Vélodrome avant la rencontre en Ligue Europa face au Levski Sofia ont déclenché une véritable tempête en Bulgarie."
+    ],
+    "telegram_summary": "Les violents débordements qui se sont déroulés au Vélodrome avant la rencontre en Ligue Europa face au Levski Sofia ont déclenché une véritable tempête en Bulgarie.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-la-colere-gronde-en-bulgarie-les-appels-a-l-exclusion-de-marseille-des-competitions-europeennes-se-multiplient-547337.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-la-colere-gronde-en-bulgarie-les-appels-a-l-exclusion-de-marseille-des-competitions-europeennes-se-multiplient-547337.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ee19a9e042dc037",
+    "published": "2026-11-28T14:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3ff63439389fb2f1",
+    "title": "Barça : trois retours et deux absents contre La Corogne",
+    "summary": "De retour d’Azerbaïdjan jeudi matin après son déplacement européen face à Sabah (1-4), le FC Barcelone a repris le chemin de l’entraînement ce vendredi sous les ordres d’Hansi Flick avec une (…)",
+    "summary_short": "De retour d’Azerbaïdjan jeudi matin après son déplacement européen face à Sabah (1-4), le FC Barcelone a repris le chemin de l’entraînement ce vendredi sous les ordres d’Hansi Flick avec une (…)",
+    "content": "De retour d’Azerbaïdjan jeudi matin après son déplacement européen face à Sabah (1-4), le FC Barcelone a repris le chemin de l’entraînement ce vendredi sous les ordres d’Hansi Flick avec une (…)",
+    "paragraphs": [
+      "De retour d’Azerbaïdjan jeudi matin après son déplacement européen face à Sabah (1-4), le FC Barcelone a repris le chemin de l’entraînement ce vendredi sous les ordres d’Hansi Flick avec une (…)"
+    ],
+    "key_points": [
+      "De retour d’Azerbaïdjan jeudi matin après son déplacement européen face à Sabah (1-4), le FC Barcelone a repris le chemin de l’entraînement ce vendredi sous les ordres d’Hansi Flick avec une (…)"
+    ],
+    "telegram_summary": "De retour d’Azerbaïdjan jeudi matin après son déplacement européen face à Sabah (1-4), le FC Barcelone a repris le chemin de l’entraînement ce vendredi sous les ordres d’Hansi Flick avec une (…)",
+    "link": "https://www.footmercato.net/a4266121917435577509-barca-trois-retours-et-deux-absents-contre-la-corogne",
+    "source_url": "https://www.footmercato.net/a4266121917435577509-barca-trois-retours-et-deux-absents-contre-la-corogne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ff63439389fb2f1",
+    "published": "2026-11-28T14:44:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodri-6a9916bb4d0bb.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodri-6a9916bb4d0bb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "883db5c75327a610",
     "title": "Sébastien Tambouret et les dernières 24 heures un peu folles du Stade Rennais",
     "summary": "Au lendemain de l’éviction de Franck Haise, Sébastien Tambouret sera sur le banc du Stade Rennais à Toulouse ce dimanche. L’intérimaire est revenu sur ces 24 dernières heures plutôt agitées.Comme un (…)",
@@ -1363,6 +1464,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "02303bbde443ead6",
+    "title": "Ligue 1 : la plateforme Disney+ serait intéressée par diffusée le championnat de France à la place de Ligue1+ lors du prochain appel d’offres",
+    "summary": "Un petit Mulan en lever de rideau de Lorient-Toulouse ? Le 4 décembre prochain, on connaîtra le prochain diffuseur de…",
+    "summary_short": "Un petit Mulan en lever de rideau de Lorient-Toulouse ? Le 4 décembre prochain, on connaîtra le prochain diffuseur de…",
+    "content": "Un petit Mulan en lever de rideau de Lorient-Toulouse ? Le 4 décembre prochain, on connaîtra le prochain diffuseur de…",
+    "paragraphs": [
+      "Un petit Mulan en lever de rideau de Lorient-Toulouse ? Le 4 décembre prochain, on connaîtra le prochain diffuseur de…"
+    ],
+    "key_points": [
+      "Un petit Mulan en lever de rideau de Lorient-Toulouse ?",
+      "Le 4 décembre prochain, on connaîtra le prochain diffuseur de…"
+    ],
+    "telegram_summary": "Un petit Mulan en lever de rideau de Lorient-Toulouse ? Le 4 décembre prochain, on connaîtra le prochain diffuseur de…",
+    "link": "https://www.sofoot.com/breves/ligue-1-la-plateforme-disney-serait-interessee-par-diffusee-le-championnat-de-france-a-la-place-de-ligue1-lors-du-prochain-appel-doffres",
+    "source_url": "https://www.sofoot.com/breves/ligue-1-la-plateforme-disney-serait-interessee-par-diffusee-le-championnat-de-france-a-la-place-de-ligue1-lors-du-prochain-appel-doffres",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02303bbde443ead6",
+    "published": "2026-11-28T14:28:26+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28152409/11643329.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28152409/11643329.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "1cf2da5b06aea4ce",
@@ -1693,7 +1829,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T14:40:12.211377+00:00"
+      "checked_at": "2026-11-28T15:09:57.706680+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2007,166 +2143,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "93841d9575379cf5",
-    "title": "Mercato OL : La déclaration forte de Carlos Vicens sur son avenir à Lyon !",
-    "summary": "Carlos Vicens en a dit plus sur son avenir à l'OL ce samedi 28 novembre en conférence de presse.",
-    "summary_short": "Carlos Vicens en a dit plus sur son avenir à l'OL ce samedi 28 novembre en conférence de presse.",
-    "content": "Carlos Vicens en a dit plus sur son avenir à l'OL ce samedi 28 novembre en conférence de presse.",
-    "paragraphs": [
-      "Carlos Vicens en a dit plus sur son avenir à l'OL ce samedi 28 novembre en conférence de presse."
-    ],
-    "key_points": [
-      "Carlos Vicens en a dit plus sur son avenir à l'OL ce samedi 28 novembre en conférence de presse."
-    ],
-    "telegram_summary": "Carlos Vicens en a dit plus sur son avenir à l'OL ce samedi 28 novembre en conférence de presse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-la-declaration-forte-de-carlos-vicens-sur-son-avenir-a-lyon-547321.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-la-declaration-forte-de-carlos-vicens-sur-son-avenir-a-lyon-547321.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=93841d9575379cf5",
-    "published": "2026-11-28T12:46:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "afac0fb30998c6f0",
-    "title": "Coupe intercontinentale : le match du Paris Saint-Germain contre le vainqueur de la Copa Libertadores sera diffusé en clair sur M6",
-    "summary": "Allez, prenez ça, les détracteurs du football ultra-capitaliste ! Le 16 décembre prochain, le Paris Saint-Germain défendra son titre lors…",
-    "summary_short": "Allez, prenez ça, les détracteurs du football ultra-capitaliste ! Le 16 décembre prochain, le Paris Saint-Germain défendra son titre lors…",
-    "content": "Allez, prenez ça, les détracteurs du football ultra-capitaliste ! Le 16 décembre prochain, le Paris Saint-Germain défendra son titre lors…",
-    "paragraphs": [
-      "Allez, prenez ça, les détracteurs du football ultra-capitaliste ! Le 16 décembre prochain, le Paris Saint-Germain défendra son titre lors…"
-    ],
-    "key_points": [
-      "Allez, prenez ça, les détracteurs du football ultra-capitaliste !",
-      "Le 16 décembre prochain, le Paris Saint-Germain défendra son titre lors…"
-    ],
-    "telegram_summary": "Allez, prenez ça, les détracteurs du football ultra-capitaliste ! Le 16 décembre prochain, le Paris Saint-Germain défendra son titre lors…",
-    "link": "https://www.sofoot.com/breves/coupe-intercontinentale-le-match-du-paris-saint-germain-contre-le-vainqueur-de-la-copa-libertadores-sera-diffuse-en-clair-sur-m6",
-    "source_url": "https://www.sofoot.com/breves/coupe-intercontinentale-le-match-du-paris-saint-germain-contre-le-vainqueur-de-la-copa-libertadores-sera-diffuse-en-clair-sur-m6",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afac0fb30998c6f0",
-    "published": "2026-11-28T12:41:06+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28134606/11868006.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28134606/11868006.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "c974271e572b559e",
-    "title": "Work in progress but Liverpool find belief again with Iraola",
-    "summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-    "summary_short": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-    "content": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-    "paragraphs": [
-      "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day."
-    ],
-    "key_points": [
-      "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again."
-    ],
-    "telegram_summary": "With the attack finally firing and Liverpool looking more solid at the back, Andoni Iraola has got the fans believing again. Just in time for derby day.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c974271e572b559e",
-    "published": "2026-11-28T12:36:26+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "0cd5b024816e4234",
-    "title": "Real Madrid : la méthode secrète de Mourinho pour enfin vider l'infirmerie merengue",
-    "summary": "Le Real Madrid voit son infirmerie se vider grâce à un nouveau protocole mis en place cet été et qui porte ses fruits.",
-    "summary_short": "Le Real Madrid voit son infirmerie se vider grâce à un nouveau protocole mis en place cet été et qui porte ses fruits.",
-    "content": "Le Real Madrid voit son infirmerie se vider grâce à un nouveau protocole mis en place cet été et qui porte ses fruits.",
-    "paragraphs": [
-      "Le Real Madrid voit son infirmerie se vider grâce à un nouveau protocole mis en place cet été et qui porte ses fruits."
-    ],
-    "key_points": [
-      "Le Real Madrid voit son infirmerie se vider grâce à un nouveau protocole mis en place cet été et qui porte ses fruits."
-    ],
-    "telegram_summary": "Le Real Madrid voit son infirmerie se vider grâce à un nouveau protocole mis en place cet été et qui porte ses fruits.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-la-methode-secrete-de-mourinho-pour-enfin-vider-linfirmerie-merengue-1011872",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-la-methode-secrete-de-mourinho-pour-enfin-vider-linfirmerie-merengue-1011872",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0cd5b024816e4234",
-    "published": "2026-11-28T12:36:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011872/411756/1200-L-real-madrid-la-mthode-secrte-de-mourinho-pour-enfin-vider-l-infirmerie-merengue.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011872/411756/1200-L-real-madrid-la-mthode-secrte-de-mourinho-pour-enfin-vider-l-infirmerie-merengue.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50611810",
-      "url": "https://www.espn.com/video/clip/_/id/50611810/mourinho-embarrasses-cousin-real-madrid-press-conference",
-      "published": "2026-11-27T14:58:51Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-28T14:40:12.211377+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
