@@ -1,5 +1,74 @@
 [
   {
+    "slug": "704b7ee57a714703",
+    "title": "Stade Rennais : Forfait face au TFC, Brice Samba pourrait être bientôt opéré !",
+    "summary": "Victime de douleurs récurrentes à la hanche, Brice Samba, le gardien du Stade Rennais, sera forfait pour le déplacement à Toulouse, ce dimanche 29 novembre (17h15, J12 Ligue 1).",
+    "summary_short": "Victime de douleurs récurrentes à la hanche, Brice Samba, le gardien du Stade Rennais, sera forfait pour le déplacement à Toulouse, ce dimanche 29 novembre (17h15, J12 Ligue 1).",
+    "content": "Victime de douleurs récurrentes à la hanche, Brice Samba, le gardien du Stade Rennais, sera forfait pour le déplacement à Toulouse, ce dimanche 29 novembre (17h15, J12 Ligue 1).",
+    "paragraphs": [
+      "Victime de douleurs récurrentes à la hanche, Brice Samba, le gardien du Stade Rennais, sera forfait pour le déplacement à Toulouse, ce dimanche 29 novembre (17h15, J12 Ligue 1)."
+    ],
+    "key_points": [
+      "Victime de douleurs récurrentes à la hanche, Brice Samba, le gardien du Stade Rennais, sera forfait pour le déplacement à Toulouse, ce dimanche 29 novembre (17h15, J12 Ligue 1)."
+    ],
+    "telegram_summary": "Victime de douleurs récurrentes à la hanche, Brice Samba, le gardien du Stade Rennais, sera forfait pour le déplacement à Toulouse, ce dimanche 29 novembre (17h15, J12 Ligue 1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-forfait-face-au-tfc-brice-samba-pourrait-etre-bientot-opere-547342.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-forfait-face-au-tfc-brice-samba-pourrait-etre-bientot-opere-547342.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=704b7ee57a714703",
+    "published": "2026-11-28T15:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250315213709-1681.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250315213709-1681.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "dceaf950eeb6a43d",
+    "title": "Bayern : Kimmich pète un plomb et voit rouge contre Hambourg",
+    "summary": "Les affaires ne s’arrangent pas pour le Bayern Munich. En déplacement à Hambourg dans cette 11e journée de Bundesliga, le champion d’Allemagne va disputer toute la seconde période en infériorité (…)",
+    "summary_short": "Les affaires ne s’arrangent pas pour le Bayern Munich. En déplacement à Hambourg dans cette 11e journée de Bundesliga, le champion d’Allemagne va disputer toute la seconde période en infériorité (…)",
+    "content": "Les affaires ne s’arrangent pas pour le Bayern Munich. En déplacement à Hambourg dans cette 11e journée de Bundesliga, le champion d’Allemagne va disputer toute la seconde période en infériorité (…)",
+    "paragraphs": [
+      "Les affaires ne s’arrangent pas pour le Bayern Munich. En déplacement à Hambourg dans cette 11e journée de Bundesliga, le champion d’Allemagne va disputer toute la seconde période en infériorité (…)"
+    ],
+    "key_points": [
+      "Les affaires ne s’arrangent pas pour le Bayern Munich.",
+      "En déplacement à Hambourg dans cette 11e journée de Bundesliga, le champion d’Allemagne va disputer toute la seconde période en infériorité (…)"
+    ],
+    "telegram_summary": "Les affaires ne s’arrangent pas pour le Bayern Munich. En déplacement à Hambourg dans cette 11e journée de Bundesliga, le champion d’Allemagne va disputer toute la seconde période en infériorité (…)",
+    "link": "https://www.footmercato.net/a2749449968504394282-bayern-kimmich-pete-un-plomb-et-voit-rouge-contre-hambourg",
+    "source_url": "https://www.footmercato.net/a2749449968504394282-bayern-kimmich-pete-un-plomb-et-voit-rouge-contre-hambourg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dceaf950eeb6a43d",
+    "published": "2026-11-28T15:44:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-2627-1-4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-2627-1-4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "08ad4a6b108927e3",
     "title": "Ligue 1 : Angers SCO - RC Lens : les compos officielles",
     "summary": "Découvrez les compositions officielles du match entre Angers SCO et le RC Lens (J12 Ligue 1), prévu ce samedi 28 novembre.",
@@ -91,7 +160,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T15:40:06.510036+00:00"
+      "checked_at": "2026-11-28T16:10:13.917007+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -238,17 +307,17 @@
   {
     "slug": "ca0ea52dd09eff36",
     "title": "Real Madrid : la blague de Mourinho sur les élections législatives en Espagne",
-    "summary": "En conférence de presse, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à l’occasion des élections législatives (…)",
-    "summary_short": "En conférence de presse, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à l’occasion des élections législatives (…)",
-    "content": "En conférence de presse, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à l’occasion des élections législatives (…)",
+    "summary": "En conférence de presse vendredi avant la réception d’Alavés, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à (…)",
+    "summary_short": "En conférence de presse vendredi avant la réception d’Alavés, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à (…)",
+    "content": "En conférence de presse vendredi avant la réception d’Alavés, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à (…)",
     "paragraphs": [
-      "En conférence de presse, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à l’occasion des élections législatives (…)"
+      "En conférence de presse vendredi avant la réception d’Alavés, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à (…)"
     ],
     "key_points": [
-      "En conférence de presse, José Mourinho a encore fait parler son sens de la formule.",
-      "Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à l’occasion des élections législatives (…)"
+      "En conférence de presse vendredi avant la réception d’Alavés, José Mourinho a encore fait parler son sens de la formule.",
+      "Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à (…)"
     ],
-    "telegram_summary": "En conférence de presse, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à l’occasion des élections législatives (…)",
+    "telegram_summary": "En conférence de presse vendredi avant la réception d’Alavés, José Mourinho a encore fait parler son sens de la formule. Interrogé sur une éventuelle adaptation des entraînements du Real Madrid à (…)",
     "link": "https://www.footmercato.net/a6077203442202766094-real-madrid-la-blague-de-mourinho-sur-les-elections-legislatives-en-espagne",
     "source_url": "https://www.footmercato.net/a6077203442202766094-real-madrid-la-blague-de-mourinho-sur-les-elections-legislatives-en-espagne",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca0ea52dd09eff36",
@@ -286,7 +355,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T15:40:06.510036+00:00"
+      "checked_at": "2026-11-28T16:10:13.917007+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -437,40 +506,6 @@
     "quality_score": 86
   },
   {
-    "slug": "acb712d989723d69",
-    "title": "PSG : le groupe convoqué pour la réception de Lorient sans Nuno Mendes",
-    "summary": "Le Paris Saint-Germain a dévoilé le groupe retenu par Luis Enrique pour la réception de Lorient ce samedi soir (20h45), au Parc des Princes, dans le cadre de la 12e journée de Ligue 1.",
-    "summary_short": "Le Paris Saint-Germain a dévoilé le groupe retenu par Luis Enrique pour la réception de Lorient ce samedi soir (20h45), au Parc des Princes, dans le cadre de la 12e journée de Ligue 1.",
-    "content": "Le Paris Saint-Germain a dévoilé le groupe retenu par Luis Enrique pour la réception de Lorient ce samedi soir (20h45), au Parc des Princes, dans le cadre de la 12e journée de Ligue 1. Le technicien (…)",
-    "paragraphs": [
-      "Le Paris Saint-Germain a dévoilé le groupe retenu par Luis Enrique pour la réception de Lorient ce samedi soir (20h45), au Parc des Princes, dans le cadre de la 12e journée de Ligue 1. Le technicien (…)"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain a dévoilé le groupe retenu par Luis Enrique pour la réception de Lorient ce samedi soir (20h45), au Parc des Princes, dans le cadre de la 12e journée de Ligue 1."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain a dévoilé le groupe retenu par Luis Enrique pour la réception de Lorient ce samedi soir (20h45), au Parc des Princes, dans le cadre de la 12e journée de Ligue 1.",
-    "link": "https://www.footmercato.net/a2743467077444889641-psg-le-groupe-convoque-pour-la-reception-de-lorient",
-    "source_url": "https://www.footmercato.net/a2743467077444889641-psg-le-groupe-convoque-pour-la-reception-de-lorient",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=acb712d989723d69",
-    "published": "2026-11-28T11:36:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo223688.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo223688.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "abb3b0a2c238365d",
     "title": "Coupe du monde féminine : les États-Unis, tenants du titre, qualifiés après sa victoire contre le Salvador",
     "summary": "Dix sur dix. À l’occasion du championnat féminin de la CONCACAF, la sélection féminine états-unienne a validé d’entrée de jeu…",
@@ -503,78 +538,6 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "f6f8a414299d6279",
-    "title": "Une grosse surprise de Zidane prêt à chambouler le mercato de Chelsea ?",
-    "summary": "Zinedine Zidane a tenté plusieurs coups lors de ses premiers rassemblements, de quoi donner des idées aux recruteurs pour cet hiver.",
-    "summary_short": "Zinedine Zidane a tenté plusieurs coups lors de ses premiers rassemblements, de quoi donner des idées aux recruteurs pour cet hiver.",
-    "content": "Zinedine Zidane a tenté plusieurs coups lors de ses premiers rassemblements, de quoi donner des idées aux recruteurs pour cet hiver.",
-    "paragraphs": [
-      "Zinedine Zidane a tenté plusieurs coups lors de ses premiers rassemblements, de quoi donner des idées aux recruteurs pour cet hiver."
-    ],
-    "key_points": [
-      "Zinedine Zidane a tenté plusieurs coups lors de ses premiers rassemblements, de quoi donner des idées aux recruteurs pour cet hiver."
-    ],
-    "telegram_summary": "Zinedine Zidane a tenté plusieurs coups lors de ses premiers rassemblements, de quoi donner des idées aux recruteurs pour cet hiver.",
-    "link": "https://www.onzemondial.com/transferts/une-grosse-surprise-de-zidane-pret-a-chambouler-le-mercato-de-chelsea-1011831",
-    "source_url": "https://www.onzemondial.com/transferts/une-grosse-surprise-de-zidane-pret-a-chambouler-le-mercato-de-chelsea-1011831",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f6f8a414299d6279",
-    "published": "2026-11-28T08:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011831/411747/1200-L-une-grosse-surprise-de-zidane-prt-chambouler-le-mercato-de-chelsea.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011831/411747/1200-L-une-grosse-surprise-de-zidane-prt-chambouler-le-mercato-de-chelsea.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e333390d91a84c35",
-    "title": "Real Madrid-Alavés : les compositions probables de cette rencontre de la 14ème journée de Liga",
-    "summary": "Ce samedi soir, la 14ème journée de Liga propose une affiche entre le Real Madrid et le Deportivo Alavés. Les deux formations se font face à 21h00, au stade Santiago-Bernabéu, pour une rencontre de nouveau capitale dans la course au titre.",
-    "summary_short": "Ce samedi soir, la 14ème journée de Liga propose une affiche entre le Real Madrid et le Deportivo Alavés. Les deux formations se font face à 21h00, au stade Santiago-Bernabéu, pour une rencontre de nouveau capitale dans la course au titre.",
-    "content": "Ce samedi soir, la 14ème journée de Liga propose une affiche entre le Real Madrid et le Deportivo Alavés. Les deux formations se font face à 21h00, au stade Santiago-Bernabéu, pour une rencontre de nouveau capitale dans la course au titre. Deuxièmes du championnat, les hommes de José Mourinho n'ont que trois longueurs de retard sur le FC Barcelone et tenteront de surfer sur leur excellente dynamique. En face, Alavés occupe la 9ème place et tentera de réaliser une performance majeure au coeur de la capitale espagnole. Un point sur les compositions probables.",
-    "paragraphs": [
-      "Ce samedi soir, la 14ème journée de Liga propose une affiche entre le Real Madrid et le Deportivo Alavés. Les deux formations se font face à 21h00, au stade Santiago-Bernabéu, pour une rencontre de nouveau capitale dans la course au titre. Deuxièmes du championnat, les hommes de José Mourinho n'ont que trois longueurs de retard sur le FC Barcelone et tenteront de surfer sur leur excellente dynamique.",
-      "En face, Alavés occupe la 9ème place et tentera de réaliser une performance majeure au coeur de la capitale espagnole. Un point sur les compositions probables."
-    ],
-    "key_points": [
-      "Ce samedi soir, la 14ème journée de Liga propose une affiche entre le Real Madrid et le Deportivo Alavés.",
-      "Les deux formations se font face à 21h00, au stade Santiago-Bernabéu, pour une rencontre de nouveau capitale dans la course au titre.",
-      "Deuxièmes du championnat, les hommes de José Mourinho n'ont que trois longueurs de retard sur le FC Barcelone et tenteront de surfer sur leur excellente dynamique.",
-      "En face, Alavés occupe la 9ème place et tentera de réaliser une performance majeure au coeur de la capitale espagnole."
-    ],
-    "telegram_summary": "Ce samedi soir, la 14ème journée de Liga propose une affiche entre le Real Madrid et le Deportivo Alavés. Les deux formations se font face à 21h00, au stade Santiago-Bernabéu, pour une rencontre de nouveau capitale dans la course au titre.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-alaves-les-compositions-probables-de-cette-rencontre-de-la-14eme-journee-de-liga-1011652",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-alaves-les-compositions-probables-de-cette-rencontre-de-la-14eme-journee-de-liga-1011652",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e333390d91a84c35",
-    "published": "2026-11-28T08:45:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011652/411703/1200-L-real-madrid-alavs-les-compositions-probables-de-cette-rencontre-de-la-14me-journe-de-liga.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011652/411703/1200-L-real-madrid-alavs-les-compositions-probables-de-cette-rencontre-de-la-14me-journe-de-liga.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "b2f36015fa525946",
@@ -1254,6 +1217,143 @@
     "quality_score": 83
   },
   {
+    "slug": "63b8da28606a9e78",
+    "title": "Arsenal prêt à casser sa tirelire pour un ancien titi du PSG",
+    "summary": "Après avoir attiré Ezri Konsa pour 60 millions d’euros cet été, Arsenal ciblerait un nouveau renfort de poids à ce poste : l’ancien titi parisien Joane Gadou.À l’été 2016, le Borussia Dortmund avait (…)",
+    "summary_short": "Après avoir attiré Ezri Konsa pour 60 millions d’euros cet été, Arsenal ciblerait un nouveau renfort de poids à ce poste : l’ancien titi parisien Joane Gadou.À l’été 2016, le Borussia Dortmund avait (…)",
+    "content": "Après avoir attiré Ezri Konsa pour 60 millions d’euros cet été, Arsenal ciblerait un nouveau renfort de poids à ce poste : l’ancien titi parisien Joane Gadou.À l’été 2016, le Borussia Dortmund avait (…)",
+    "paragraphs": [
+      "Après avoir attiré Ezri Konsa pour 60 millions d’euros cet été, Arsenal ciblerait un nouveau renfort de poids à ce poste : l’ancien titi parisien Joane Gadou.À l’été 2016, le Borussia Dortmund avait (…)"
+    ],
+    "key_points": [
+      "Après avoir attiré Ezri Konsa pour 60 millions d’euros cet été, Arsenal ciblerait un nouveau renfort de poids à ce poste : l’ancien titi parisien Joane Gadou.À l’été 2016, le Borussia Dortmund avait (…)"
+    ],
+    "telegram_summary": "Après avoir attiré Ezri Konsa pour 60 millions d’euros cet été, Arsenal ciblerait un nouveau renfort de poids à ce poste : l’ancien titi parisien Joane Gadou.À l’été 2016, le Borussia Dortmund avait (…)",
+    "link": "https://www.footmercato.net/a9114250388432291827-arsenal-pret-a-casser-sa-tirelire-pour-un-ancien-titi-du-psg",
+    "source_url": "https://www.footmercato.net/a9114250388432291827-arsenal-pret-a-casser-sa-tirelire-pour-un-ancien-titi-du-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63b8da28606a9e78",
+    "published": "2026-11-28T16:03:10+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten188083-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten188083-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "0006ccf751dd06dc",
+    "title": "PSG : le prochain sacre de Luis Enrique diffusé en clair",
+    "summary": "Le PSG ne connaît pas encore son adversaire en finale de la Coupe Intercontinentale mais a d'ores et déjà trouvé un diffuseur.",
+    "summary_short": "Le PSG ne connaît pas encore son adversaire en finale de la Coupe Intercontinentale mais a d'ores et déjà trouvé un diffuseur.",
+    "content": "Le PSG ne connaît pas encore son adversaire en finale de la Coupe Intercontinentale mais a d'ores et déjà trouvé un diffuseur.",
+    "paragraphs": [
+      "Le PSG ne connaît pas encore son adversaire en finale de la Coupe Intercontinentale mais a d'ores et déjà trouvé un diffuseur."
+    ],
+    "key_points": [
+      "Le PSG ne connaît pas encore son adversaire en finale de la Coupe Intercontinentale mais a d'ores et déjà trouvé un diffuseur."
+    ],
+    "telegram_summary": "Le PSG ne connaît pas encore son adversaire en finale de la Coupe Intercontinentale mais a d'ores et déjà trouvé un diffuseur.",
+    "link": "https://www.onzemondial.com/coupe-du-monde-des-clubs/psg-le-prochain-sacre-de-luis-enrique-diffuse-en-clair-1011877",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde-des-clubs/psg-le-prochain-sacre-de-luis-enrique-diffuse-en-clair-1011877",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0006ccf751dd06dc",
+    "published": "2026-11-28T15:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011877/411757/1200-L-psg-le-prochain-sacre-de-luis-enrique-diffus-en-clair.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011877/411757/1200-L-psg-le-prochain-sacre-de-luis-enrique-diffus-en-clair.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "8648ab32bab924b8",
+    "title": "Ligue Conférence : L’attaquant égyptien de Trabzonspor Mohamed Salah se trompe de bus et monte dans celui du CSKA Sofia",
+    "summary": "Un incident avec un club sofiote, mais sans gravité, ça change. Mohamed Salah a passé une bonne soirée ce jeudi.…",
+    "summary_short": "Un incident avec un club sofiote, mais sans gravité, ça change. Mohamed Salah a passé une bonne soirée ce jeudi.…",
+    "content": "Un incident avec un club sofiote, mais sans gravité, ça change. Mohamed Salah a passé une bonne soirée ce jeudi.…",
+    "paragraphs": [
+      "Un incident avec un club sofiote, mais sans gravité, ça change. Mohamed Salah a passé une bonne soirée ce jeudi.…"
+    ],
+    "key_points": [
+      "Un incident avec un club sofiote, mais sans gravité, ça change.",
+      "Mohamed Salah a passé une bonne soirée ce jeudi.…"
+    ],
+    "telegram_summary": "Un incident avec un club sofiote, mais sans gravité, ça change. Mohamed Salah a passé une bonne soirée ce jeudi.…",
+    "link": "https://www.sofoot.com/breves/ligue-conference-lattaquant-egyptien-de-trabzonspor-mohamed-salah-se-trompe-de-bus-et-monte-dans-celui-du-cska-sofia",
+    "source_url": "https://www.sofoot.com/breves/ligue-conference-lattaquant-egyptien-de-trabzonspor-mohamed-salah-se-trompe-de-bus-et-monte-dans-celui-du-cska-sofia",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8648ab32bab924b8",
+    "published": "2026-11-28T15:55:56+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28164948/15418565.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28164948/15418565.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "eecabc12320f453a",
+    "title": "Deux buts en trente minutes : le calvaire de Manchester United continue",
+    "summary": "Manchester United est mené à la mi-temps sur sa pelouse par Brentford (0-2).",
+    "summary_short": "Manchester United est mené à la mi-temps sur sa pelouse par Brentford (0-2).",
+    "content": "Manchester United est mené à la mi-temps sur sa pelouse par Brentford (0-2).",
+    "paragraphs": [
+      "Manchester United est mené à la mi-temps sur sa pelouse par Brentford (0-2)."
+    ],
+    "key_points": [
+      "Manchester United est mené à la mi-temps sur sa pelouse par Brentford (0-2)."
+    ],
+    "telegram_summary": "Manchester United est mené à la mi-temps sur sa pelouse par Brentford (0-2).",
+    "link": "https://www.onzemondial.com/premier-league/deux-buts-en-trente-minutes-le-calvaire-de-manchester-united-continue-1011953",
+    "source_url": "https://www.onzemondial.com/premier-league/deux-buts-en-trente-minutes-le-calvaire-de-manchester-united-continue-1011953",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eecabc12320f453a",
+    "published": "2026-11-28T15:44:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011953/411775/1200-L-deux-buts-en-trente-minutes-le-calvaire-de-manchester-united-continue.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011953/411775/1200-L-deux-buts-en-trente-minutes-le-calvaire-de-manchester-united-continue.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "c238f25416a6b42f",
     "title": "CAF : Eto'o recadre sèchement Dugarry",
     "summary": "Après Daniel Riolo, Samuel Eto'o s'en est pris à un autre chroniqueur de RMC. Le président de la FECAFOOT a vivement reca...",
@@ -1289,6 +1389,40 @@
     "quality_score": 78
   },
   {
+    "slug": "4d5b5c04dd6673ca",
+    "title": "OL-Monaco : Vicens devra faire sans deux joueurs majeurs",
+    "summary": "L'Olympique Lyonnais recevra l'AS Monaco en clôture de la 12ème journée de Ligue 1.",
+    "summary_short": "L'Olympique Lyonnais recevra l'AS Monaco en clôture de la 12ème journée de Ligue 1.",
+    "content": "L'Olympique Lyonnais recevra l'AS Monaco en clôture de la 12ème journée de Ligue 1.",
+    "paragraphs": [
+      "L'Olympique Lyonnais recevra l'AS Monaco en clôture de la 12ème journée de Ligue 1."
+    ],
+    "key_points": [
+      "L'Olympique Lyonnais recevra l'AS Monaco en clôture de la 12ème journée de Ligue 1."
+    ],
+    "telegram_summary": "L'Olympique Lyonnais recevra l'AS Monaco en clôture de la 12ème journée de Ligue 1.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs-1011894",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs-1011894",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d5b5c04dd6673ca",
+    "published": "2026-11-28T15:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011894/411761/1200-L-ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011894/411761/1200-L-ol-monaco-vicens-devra-faire-sans-deux-joueurs-majeurs.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "f5a47a1d16253b5b",
     "title": "Coupe de France : Sans forcer, le Stade de Reims et le Red Star FC 93 rejoignent les 32èmes de finale",
     "summary": "Les résumés des matches Olympique Charleville-Mézières Prix-lès-Mézières (N2) - Stade de Reims (L2) et Tremblay FC (R2) - Red Star FC 93 (L2), comptant pour le 8ème tour de la Coupe de France.",
@@ -1321,6 +1455,40 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "1b94652a109c98f8",
+    "title": "Biélorussie : Le BATE Borisov relégué en deuxième division après 15 titres de champion du Bélarus et plusieurs campagnes de Ligue des champions",
+    "summary": "Enorme séisme. Ce samedi après-midi, le BATE Borisov a été relégué en D2 biélorusse pour la première fois de son…",
+    "summary_short": "Enorme séisme. Ce samedi après-midi, le BATE Borisov a été relégué en D2 biélorusse pour la première fois de son…",
+    "content": "Enorme séisme. Ce samedi après-midi, le BATE Borisov a été relégué en D2 biélorusse pour la première fois de son…",
+    "paragraphs": [
+      "Enorme séisme. Ce samedi après-midi, le BATE Borisov a été relégué en D2 biélorusse pour la première fois de son…"
+    ],
+    "key_points": [
+      "Ce samedi après-midi, le BATE Borisov a été relégué en D2 biélorusse pour la première fois de son…"
+    ],
+    "telegram_summary": "Enorme séisme. Ce samedi après-midi, le BATE Borisov a été relégué en D2 biélorusse pour la première fois de son…",
+    "link": "https://www.sofoot.com/breves/bielorussie-le-bate-borisov-relegue-en-deuxieme-division-apres-15-titres-de-champion-du-belarus-et-plusieurs-campagnes-de-ligue-des-champions",
+    "source_url": "https://www.sofoot.com/breves/bielorussie-le-bate-borisov-relegue-en-deuxieme-division-apres-15-titres-de-champion-du-belarus-et-plusieurs-campagnes-de-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b94652a109c98f8",
+    "published": "2026-11-28T15:27:43+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28162504/2927149.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/28162504/2927149.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "20017e5af717875b",
@@ -1995,182 +2163,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-28T15:40:06.510036+00:00"
+      "checked_at": "2026-11-28T16:10:13.917007+00:00"
     },
     "quality_sources": [
       "So Foot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "a4c194b3e5471c89",
-    "title": "OM : Genesio prend la parole sur les incidents",
-    "summary": "Jeudi, le match de Ligue Europa entre l'Olympique de Marseille et le Levski Sofia (1-0) a été marqué par des affrontements da...",
-    "summary_short": "Jeudi, le match de Ligue Europa entre l'Olympique de Marseille et le Levski Sofia (1-0) a été marqué par des affrontements da...",
-    "content": "Jeudi, le match de Ligue Europa entre l'Olympique de Marseille et le Levski Sofia (1-0) a été marqué par des affrontements da...",
-    "paragraphs": [
-      "Jeudi, le match de Ligue Europa entre l'Olympique de Marseille et le Levski Sofia (1-0) a été marqué par des affrontements da..."
-    ],
-    "key_points": [
-      "Jeudi, le match de Ligue Europa entre l'Olympique de Marseille et le Levski Sofia (1-0) a été marqué par des affrontements da..."
-    ],
-    "telegram_summary": "Jeudi, le match de Ligue Europa entre l'Olympique de Marseille et le Levski Sofia (1-0) a été marqué par des affrontements da...",
-    "link": "https://m.maxifoot.fr/football/article-66703.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66703.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a4c194b3e5471c89",
-    "published": "2026-11-28T13:45:16+00:00",
-    "image": "https://photo.maxifoot.fr/marseille-genesio-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/marseille-genesio-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "8829df8a039c463d",
-    "title": "England call up Wubben-Moy for World Cup play-off",
-    "summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-    "summary_short": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-    "content": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-    "paragraphs": [
-      "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing."
-    ],
-    "key_points": [
-      "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing."
-    ],
-    "telegram_summary": "Arsenal defender Lotte Wubben-Moy is called up to the England squad for next month's Women's World Cup play-off ties against Ukraine, with Lauren Hemp and Jess Carter withdrawing.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwe9krv444mjo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8829df8a039c463d",
-    "published": "2026-11-28T13:41:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3acf/live/179ec7d0-eb32-11f1-90ed-eddb35ebb81a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "898ebbec1fc26427",
-    "title": "Pologne : un homme envahit le terrain en trottinette électrique",
-    "summary": "Scène complètement surréaliste ce vendredi soir en troisième division polonaise lors de la rencontre opposant le Stal Stalowa Wola à l’équipe réserve du Legia Varsovie. Alors que les visiteurs (…)",
-    "summary_short": "Scène complètement surréaliste ce vendredi soir en troisième division polonaise lors de la rencontre opposant le Stal Stalowa Wola à l’équipe réserve du Legia Varsovie. Alors que les visiteurs (…)",
-    "content": "Scène complètement surréaliste ce vendredi soir en troisième division polonaise lors de la rencontre opposant le Stal Stalowa Wola à l’équipe réserve du Legia Varsovie. Alors que les visiteurs (…)",
-    "paragraphs": [
-      "Scène complètement surréaliste ce vendredi soir en troisième division polonaise lors de la rencontre opposant le Stal Stalowa Wola à l’équipe réserve du Legia Varsovie. Alors que les visiteurs (…)"
-    ],
-    "key_points": [
-      "Scène complètement surréaliste ce vendredi soir en troisième division polonaise lors de la rencontre opposant le Stal Stalowa Wola à l’équipe réserve du Legia Varsovie."
-    ],
-    "telegram_summary": "Scène complètement surréaliste ce vendredi soir en troisième division polonaise lors de la rencontre opposant le Stal Stalowa Wola à l’équipe réserve du Legia Varsovie. Alors que les visiteurs (…)",
-    "link": "https://www.footmercato.net/a5621436099472553843-pologne-un-homme-envahit-le-terrain-en-trottinette-electrique",
-    "source_url": "https://www.footmercato.net/a5621436099472553843-pologne-un-homme-envahit-le-terrain-en-trottinette-electrique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=898ebbec1fc26427",
-    "published": "2026-11-28T13:30:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f6c56bd72e0ce0c8",
-    "title": "RC Lens : Gradit sacrifié, Todibo propulsé… le gros coup de poker de Didier Digard",
-    "summary": "Fraîchement arrivé sur le banc du RC Lens, Didier Digard compte bien s'appuyer sur Jean-Clair Todibo pour retrouver une assise défensive.",
-    "summary_short": "Fraîchement arrivé sur le banc du RC Lens, Didier Digard compte bien s'appuyer sur Jean-Clair Todibo pour retrouver une assise défensive.",
-    "content": "Fraîchement arrivé sur le banc du RC Lens, Didier Digard compte bien s'appuyer sur Jean-Clair Todibo pour retrouver une assise défensive.",
-    "paragraphs": [
-      "Fraîchement arrivé sur le banc du RC Lens, Didier Digard compte bien s'appuyer sur Jean-Clair Todibo pour retrouver une assise défensive."
-    ],
-    "key_points": [
-      "Fraîchement arrivé sur le banc du RC Lens, Didier Digard compte bien s'appuyer sur Jean-Clair Todibo pour retrouver une assise défensive."
-    ],
-    "telegram_summary": "Fraîchement arrivé sur le banc du RC Lens, Didier Digard compte bien s'appuyer sur Jean-Clair Todibo pour retrouver une assise défensive.",
-    "link": "https://www.onzemondial.com/ligue-1/rc-lens-gradit-sacrifie-todibo-propulse-le-gros-coup-de-poker-de-didier-digard-1011882",
-    "source_url": "https://www.onzemondial.com/ligue-1/rc-lens-gradit-sacrifie-todibo-propulse-le-gros-coup-de-poker-de-didier-digard-1011882",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f6c56bd72e0ce0c8",
-    "published": "2026-11-28T13:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011882/411758/1200-L-rc-lens-gradit-sacrifi-todibo-propuls-le-gros-coup-de-poker-de-didier-digard.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011882/411758/1200-L-rc-lens-gradit-sacrifi-todibo-propuls-le-gros-coup-de-poker-de-didier-digard.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "72cd00a1ef1ce243",
-    "title": "AS Monaco : Six absences pour le choc face à l'OL, Filipe Luis confirme le forfait de Paris Brunner",
-    "summary": "Paris Brunner sera forfait pour le déplacement à Lyon ce dimanche 29 novembre.",
-    "summary_short": "Paris Brunner sera forfait pour le déplacement à Lyon ce dimanche 29 novembre.",
-    "content": "Paris Brunner sera forfait pour le déplacement à Lyon ce dimanche 29 novembre.",
-    "paragraphs": [
-      "Paris Brunner sera forfait pour le déplacement à Lyon ce dimanche 29 novembre."
-    ],
-    "key_points": [
-      "Paris Brunner sera forfait pour le déplacement à Lyon ce dimanche 29 novembre."
-    ],
-    "telegram_summary": "Paris Brunner sera forfait pour le déplacement à Lyon ce dimanche 29 novembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-six-absences-pour-le-choc-face-a-l-ol-filipe-luis-confirme-le-forfait-de-paris-brunner-547325.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-six-absences-pour-le-choc-face-a-l-ol-filipe-luis-confirme-le-forfait-de-paris-brunner-547325.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=72cd00a1ef1ce243",
-    "published": "2026-11-28T13:22:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025161258-1601.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025161258-1601.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
