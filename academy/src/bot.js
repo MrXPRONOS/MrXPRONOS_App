@@ -431,13 +431,99 @@ async function packAction(e,u,action){
  if(a==='copy'){const items=await packItems(e,v);if(!packReady(items))return send(e,u,'Pack indisponible.',[home]);const selected=[];for(const x of items)if(!await entitlement(e,u,x.product_id))selected.push(x.campaign_id);await saveSelection(e,u,selected);return packOptions(e,u);}
  return personalDashboard(e,u);
 }
+// Admin reporting: UTC periods, distinct accounts and access records, not raw clicks or revenue.
+const statPeriods={today:'Aujourd’hui (UTC)',7:'7 jours',30:'30 jours',all:'Depuis le début'};
+function statSince(period,t=now()){return period==='today'?Math.floor(t/86400)*86400:period==='7'?t-7*86400:period==='30'?t-30*86400:0;}
+const num=n=>Number(n||0).toLocaleString('fr-FR');
+const fmtDate=t=>new Date(Number(t)*1000).toISOString().slice(0,10);
+const adminBack=[cb('⬅ Administration','aw:menu')];
+const statBack=[cb('⬅ Statistiques','aw:stats')];
+const statNav=p=>[cb('Aujourd’hui','aw:overview:today'),cb('7 j','aw:overview:7'),cb('30 j','aw:overview:30'),cb('Total','aw:overview:all')];
+async function adminOverview(e,u,period='all'){
+ if(!admins(e).has(u))return send(e,u,'🔒 Accès réservé à l’administration.');
+ if(!Object.hasOwn(statPeriods,period))period='all';
+ const since=statSince(period);
+ const s=await row(e.DB,`WITH credited AS (SELECT visitor_id,owner_id,created_at FROM discovery_visits WHERE owner_id IS NOT NULL UNION ALL SELECT v.visitor_id,b.owner_id,v.created_at FROM referral_pack_visits v JOIN referral_packs b ON b.id=v.pack_id)
+ SELECT (SELECT COUNT(*) FROM users WHERE created_at>=?1) new_users,(SELECT COUNT(*) FROM users) total_users,
+ (SELECT COUNT(*) FROM credited WHERE created_at>=?1) credits,(SELECT COUNT(DISTINCT visitor_id) FROM credited WHERE created_at>=?1) contacts,
+ (SELECT COUNT(DISTINCT owner_id) FROM credited WHERE created_at>=?1) promoters,
+ (SELECT COUNT(*) FROM discovery_links WHERE created_at>=?1) links,(SELECT COUNT(*) FROM referral_packs WHERE created_at>=?1) packs,
+ (SELECT COUNT(*) FROM entitlements WHERE source='referral' AND created_at>=?1) rewards,
+ (SELECT COUNT(*) FROM entitlements WHERE source='purchase' AND created_at>=?1) purchases,
+ (SELECT COUNT(*) FROM entitlements WHERE created_at>=?1) acquired,
+ (SELECT COUNT(*) FROM deliveries WHERE delivered_at>=?1) deliveries`,since);
+ return send(e,u,'📊 Pilotage · '+statPeriods[period]+'\n\n👥 Nouveaux comptes : '+num(s.new_users)+' / '+num(s.total_users)+' au total\n🎯 Contacts distincts : '+num(s.contacts)+' · '+num(s.credits)+' crédits\n📣 Promoteurs crédités : '+num(s.promoters)+' · '+num(s.links)+' liens créés\n📦 Packs créés : '+num(s.packs)+'\n🎁 Accès par recommandation : '+num(s.rewards)+'\n💳 Achats validés : '+num(s.purchases)+'\n📚 Accès accordés : '+num(s.acquired)+' · Livraisons uniques : '+num(s.deliveries),[statNav(period),[cb('📈 Activité sur 7 jours','aw:trend')],[cb('🏆 Formations','aw:rank:'+period+':0'),cb('📣 Promoteurs','aw:leaders:'+period+':0')],[cb('📦 Packs','aw:packs:0'),cb('📢 Canaux','st:channels:0')],[cb('📚 Détail par formation','st:products:0')],adminBack]);
+}
+async function adminTrend(e,u){
+ const start=statSince('today')-6*86400;
+ const a=await all(e.DB,`WITH RECURSIVE days(d) AS (SELECT ?1 UNION ALL SELECT d+86400 FROM days WHERE d<?1+6*86400), credits AS (SELECT visitor_id,created_at FROM discovery_visits WHERE owner_id IS NOT NULL UNION ALL SELECT visitor_id,created_at FROM referral_pack_visits)
+ SELECT d,(SELECT COUNT(*) FROM users WHERE created_at>=d AND created_at<d+86400) users,(SELECT COUNT(DISTINCT visitor_id) FROM credits WHERE created_at>=d AND created_at<d+86400) contacts,(SELECT COUNT(*) FROM entitlements WHERE created_at>=d AND created_at<d+86400) acquired FROM days ORDER BY d`,start);
+ return send(e,u,'📈 Activité · 7 derniers jours (UTC)\nDate · Nouveaux / Contacts / Accès\n'+a.map(x=>fmtDate(x.d).slice(5).replace('-','/')+' · '+num(x.users)+' / '+num(x.contacts)+' / '+num(x.acquired)).join('\n'),[statBack,adminBack]);
+}
+async function adminRank(e,u,period,page=0,leaders=false){
+ if(!Object.hasOwn(statPeriods,period))period='all';const since=statSince(period);
+ const q=leaders?`WITH credits AS (SELECT owner_id,visitor_id,created_at FROM discovery_visits WHERE owner_id IS NOT NULL UNION ALL SELECT b.owner_id,v.visitor_id,v.created_at FROM referral_pack_visits v JOIN referral_packs b ON b.id=v.pack_id)
+ SELECT owner_id id,COUNT(*) credits,COUNT(DISTINCT visitor_id) contacts FROM credits WHERE created_at>=?1 GROUP BY owner_id ORDER BY contacts DESC,credits DESC,id LIMIT 5 OFFSET ?2`:`SELECT p.id,p.title,p.active,(SELECT COUNT(*) FROM discovery_visits d WHERE d.product_id=p.id AND d.owner_id IS NOT NULL AND d.created_at>=?1) individual,(SELECT COUNT(*) FROM referral_pack_visits v JOIN referral_pack_items i ON i.pack_id=v.pack_id WHERE i.product_id=p.id AND v.created_at>=?1) bundled,(SELECT COUNT(*) FROM entitlements t WHERE t.product_id=p.id AND t.created_at>=?1) acquired FROM products p WHERE p.active=1 OR EXISTS(SELECT 1 FROM entitlements t WHERE t.product_id=p.id AND t.created_at>=?1) ORDER BY (individual+bundled) DESC,acquired DESC,p.id LIMIT 5 OFFSET ?2`;
+ const a=await all(e.DB,q,since,page*4),b=[],nav=[],prefix='aw:'+(leaders?'leaders':'rank')+':'+period+':';
+ if(page>0)nav.push(cb('◀',prefix+(page-1)));if(a.length>4)nav.push(cb('▶',prefix+(page+1)));
+ for(const x of a.slice(0,4))b.push([cb(leaders?'👤 Compte '+x.id:x.title.slice(0,50),leaders?'aw:user:'+x.id:'aw:product:'+x.id)]);
+ if(nav.length)b.push(nav);b.push(statBack,adminBack);
+ return send(e,u,(leaders?'🏆 Promoteurs':'🏆 Formations')+' · '+statPeriods[period]+'\n'+(a.length?a.slice(0,4).map((x,i)=>(page*4+i+1)+'. '+(leaders?'Compte '+x.id:x.title.slice(0,65))+'\n'+(leaders?num(x.contacts)+' contacts distincts · '+num(x.credits)+' crédits':num(x.individual)+' crédits individuels · '+num(x.bundled)+' via packs · '+num(x.acquired)+' accès')).join('\n'):'Aucune donnée sur cette période.'),b);
+}
+async function adminUsers(e,u,page=0){
+ const a=await all(e.DB,"SELECT u.id,u.created_at,(SELECT COUNT(*) FROM entitlements t WHERE t.user_id=u.id) acquired FROM users u ORDER BY u.created_at DESC,u.id LIMIT 9 OFFSET ?",page*8);
+ const b=a.slice(0,8).map(x=>[cb('👤 '+x.id+' · '+x.acquired+' accès','aw:user:'+x.id)]),nav=[];
+ if(page>0)nav.push(cb('◀','aw:users:'+(page-1)));if(a.length>8)nav.push(cb('▶','aw:users:'+(page+1)));if(nav.length)b.push(nav);b.push(adminBack);
+ return send(e,u,'👥 Utilisateurs · les plus récents\n'+(a.length?'Sélectionnez un compte pour voir ses accès.':'Aucun utilisateur enregistré.')+'\nRecherche directe : /user ID',b);
+}
+async function adminUser(e,u,who,page=0){
+ if(!telegramId(who))return send(e,u,'Identifiant invalide.',[adminBack]);
+ const s=await row(e.DB,`SELECT u.id,u.created_at,(SELECT COUNT(*) FROM discovery_links WHERE owner_id=u.id) links,(SELECT COUNT(*) FROM referral_packs WHERE owner_id=u.id) packs,(SELECT COUNT(*) FROM discovery_visits WHERE owner_id=u.id) credits,(SELECT COUNT(*) FROM referral_pack_visits v JOIN referral_packs b ON b.id=v.pack_id WHERE b.owner_id=u.id) pack_credits,(SELECT COUNT(*) FROM entitlements WHERE user_id=u.id) acquired,(SELECT COUNT(*) FROM deliveries WHERE user_id=u.id) deliveries FROM users u WHERE u.id=?`,who);
+ if(!s)return send(e,u,'⚠️ Compte introuvable.',[[cb('👥 Utilisateurs','aw:users:0')],adminBack]);
+ const a=await all(e.DB,"SELECT p.id,p.title,t.source FROM entitlements t JOIN products p ON p.id=t.product_id WHERE t.user_id=? ORDER BY t.created_at DESC,p.id LIMIT 5 OFFSET ?",who,page*4);
+ const b=a.slice(0,4).map(x=>[cb(x.title.slice(0,42)+' · '+({referral:'Recommandation',purchase:'Achat',free:'Historique',admin:'Admin'}[x.source]||x.source),'aw:product:'+x.id)]),nav=[];
+ if(page>0)nav.push(cb('◀','aw:user:'+who+':'+(page-1)));if(a.length>4)nav.push(cb('▶','aw:user:'+who+':'+(page+1)));if(nav.length)b.push(nav);
+ b.push([cb('👥 Utilisateurs','aw:users:0')],adminBack);
+ return send(e,u,'👤 Compte '+who+'\nInscription : '+fmtDate(s.created_at)+'\n📣 Liens : '+num(s.links)+' · Packs : '+num(s.packs)+'\n🎯 Crédits individuels : '+num(s.credits)+' · Packs : '+num(s.pack_credits)+'\n📚 Accès : '+num(s.acquired)+' · Livraisons : '+num(s.deliveries)+'\n\nAccès acquis ci-dessous.',b);
+}
+async function adminPacks(e,u,page=0){
+ const a=await all(e.DB,`SELECT b.id,b.owner_id,b.target,b.original_target,(SELECT COUNT(*) FROM referral_pack_visits WHERE pack_id=b.id) credits,(SELECT COUNT(*) FROM referral_pack_items WHERE pack_id=b.id) size,NOT EXISTS(SELECT 1 FROM referral_pack_items i WHERE i.pack_id=b.id AND NOT EXISTS(SELECT 1 FROM entitlements t WHERE t.user_id=b.owner_id AND t.product_id=i.product_id)) acquired,EXISTS(SELECT 1 FROM referral_pack_items i JOIN products p ON p.id=i.product_id JOIN campaigns c ON c.id=i.campaign_id WHERE i.pack_id=b.id AND (p.active=0 OR c.active=0)) suspended FROM referral_packs b ORDER BY b.created_at DESC,b.id LIMIT 5 OFFSET ?`,page*4);
+ const b=a.slice(0,4).map(x=>[cb('👤 '+x.owner_id+' · '+x.credits+'/'+x.target,'aw:user:'+x.owner_id)]),nav=[];
+ if(page>0)nav.push(cb('◀','aw:packs:'+(page-1)));if(a.length>4)nav.push(cb('▶','aw:packs:'+(page+1)));if(nav.length)b.push(nav);b.push(statBack,adminBack);
+ return send(e,u,'📦 Packs · tous les états\n'+(a.length?a.slice(0,4).map(x=>(x.acquired?'✅':x.suspended?'⚪':x.credits>=x.target?'🎁':'⏳')+' '+x.size+' formations · '+x.credits+'/'+x.target+' contacts\nCompte '+x.owner_id+' · Économie '+(x.original_target-x.target)).join('\n'):'Aucun pack créé.'),b);
+}
+async function adminCampaignDirectory(e,u,page=0){
+ const a=await all(e.DB,`SELECT c.id,c.target,c.active,c.channel_id,c.channel_url,p.title,p.active product_active,(SELECT COUNT(*) FROM discovery_links l WHERE l.campaign_id=c.id) links,(SELECT COUNT(*) FROM discovery_visits d WHERE d.campaign_id=c.id AND d.owner_id IS NOT NULL) credits FROM campaigns c JOIN products p ON p.id=c.product_id ORDER BY c.active DESC,p.title,c.id LIMIT 5 OFFSET ?`,page*4);
+ const b=a.slice(0,4).map(x=>[cb(x.title.slice(0,40)+' · '+x.target,'aw:camp:'+x.id)]),nav=[];
+ if(page>0)nav.push(cb('◀','aw:campaignlist:'+(page-1)));if(a.length>4)nav.push(cb('▶','aw:campaignlist:'+(page+1)));if(nav.length)b.push(nav);b.push(adminBack);
+ return send(e,u,'🎁 Toutes les campagnes\n'+(a.length?a.slice(0,4).map(x=>(x.active&&x.product_active?'🟢':'⚪')+' '+x.title.slice(0,65)+' · '+x.target+' contacts\n'+(noChannel(x)?'Sans canal':'Avec canal')+' · '+x.links+' liens · '+x.credits+' crédits').join('\n'):'Aucune campagne.'),b);
+}
+async function adminAudit(e,u,page=0){
+ const a=await all(e.DB,'SELECT admin_id,action,target,created_at FROM audit ORDER BY id DESC LIMIT 5 OFFSET ?',page*4),nav=[],b=[];
+ if(page>0)nav.push(cb('◀','aw:audit:'+(page-1)));if(a.length>4)nav.push(cb('▶','aw:audit:'+(page+1)));if(nav.length)b.push(nav);b.push(adminBack);
+ return send(e,u,'🛡 Journal administratif\n'+(a.length?a.slice(0,4).map(x=>fmtDate(x.created_at)+' · '+x.action+'\n'+String(x.target).slice(0,100)+' · Admin '+x.admin_id).join('\n'):'Aucune action enregistrée.'),b);
+}
+async function adminReportingAction(e,u,action){
+ if(!admins(e).has(u))return send(e,u,'🔒 Accès réservé à l’administration.');
+ const [,a,v,w]=action.split(':');const page=s=>/^\d{1,3}$/.test(s||'')?Number(s):0;
+ if(a==='overview')return adminOverview(e,u,v);
+ if(a==='trend')return adminTrend(e,u);
+ if(a==='rank'||a==='leaders')return adminRank(e,u,v,page(w),a==='leaders');
+ if(a==='users')return adminUsers(e,u,page(v));
+ if(a==='user')return adminUser(e,u,v,page(w));
+ if(a==='packs')return adminPacks(e,u,page(v));
+ if(a==='campaignlist')return adminCampaignDirectory(e,u,page(v));
+ if(a==='audit')return adminAudit(e,u,page(v));
+ return wizMenu(e,u);
+}
+
 async function detailedStats(e,u,kind,page=0){
  if(!admins(e).has(u))return send(e,u,'🔒 Accès réservé à l’administration.');
  const byChannel=kind==='channels';
  const q=byChannel?"SELECT c.channel_id label,COUNT(DISTINCT c.id) campaigns,(SELECT COUNT(*) FROM discovery_visits d JOIN campaigns dc ON dc.id=d.campaign_id WHERE dc.channel_id=c.channel_id AND d.owner_id IS NOT NULL) contacts,(SELECT COUNT(DISTINCT i.pack_id) FROM referral_pack_items i JOIN campaigns pc ON pc.id=i.campaign_id WHERE pc.channel_id=c.channel_id) packs,(SELECT COUNT(*) FROM referral_pack_visits v WHERE EXISTS(SELECT 1 FROM referral_pack_items i JOIN campaigns pc ON pc.id=i.campaign_id WHERE i.pack_id=v.pack_id AND pc.channel_id=c.channel_id)) pack_contacts FROM campaigns c GROUP BY c.channel_id ORDER BY contacts DESC,label LIMIT 9 OFFSET ?":"SELECT p.title label,(SELECT COUNT(*) FROM campaigns c WHERE c.product_id=p.id) campaigns,(SELECT COUNT(*) FROM discovery_visits d WHERE d.product_id=p.id AND d.owner_id IS NOT NULL) contacts,(SELECT COUNT(*) FROM referral_pack_items i WHERE i.product_id=p.id) packs,(SELECT COUNT(*) FROM referral_pack_visits v JOIN referral_pack_items i ON i.pack_id=v.pack_id WHERE i.product_id=p.id) pack_contacts,(SELECT COUNT(*) FROM entitlements t WHERE t.product_id=p.id) acquired FROM products p ORDER BY contacts DESC,p.id LIMIT 9 OFFSET ?";
  const a=await all(e.DB,q.replace('LIMIT 9 OFFSET','LIMIT 5 OFFSET'),page*4),b=[],nav=[];if(page>0)nav.push(cb('◀','st:'+kind+':'+(page-1)));if(a.length>4)nav.push(cb('▶','st:'+kind+':'+(page+1)));if(nav.length)b.push(nav);
  b.push([cb('⬅ Statistiques','aw:stats')]);
- return send(e,u,'📊 Statistiques par '+(byChannel?'canal':'formation')+'\n\n'+a.slice(0,4).map(x=>(x.label||'Sans canal')+'\n'+x.contacts+' contacts · '+x.pack_contacts+' contacts packs · '+x.campaigns+' campagnes · '+x.packs+' packs'+(!byChannel?' · '+x.acquired+' accès acquis':'')).join('\n'),b);
+ return send(e,u,'📊 Statistiques historiques par '+(byChannel?'canal':'formation')+'\n\n'+a.slice(0,4).map(x=>(x.label||'Sans canal')+'\n'+x.contacts+' contacts · '+x.pack_contacts+' contacts packs · '+x.campaigns+' campagnes · '+x.packs+' packs'+(!byChannel?' · '+x.acquired+' accès acquis':'')).join('\n'),b);
 }
 
 async function counts(e,c,u){const r=await all(e.DB,'SELECT state,COUNT(*) n FROM referrals WHERE campaign_id=? AND owner_id=? GROUP BY state',c,u);return Object.fromEntries(r.map(x=>[x.state,Number(x.n)]));}
@@ -594,8 +680,7 @@ async function adminCommand(e,u,cmd,arg,msg,statsOnly=false){
  if(!admins(e).has(u))return send(e,u,'🔒 Accès réservé à l’administration.');
  if(cmd==='admin'){
   if(!statsOnly)return wizMenu(e,u);
-  const s=await row(e.DB,`SELECT (SELECT COUNT(*) FROM users) users,(SELECT COUNT(*) FROM products) products,(SELECT COUNT(*) FROM discovery_visits WHERE owner_id IS NOT NULL) valid,(SELECT COUNT(*) FROM referral_packs) packs,(SELECT COUNT(*) FROM referral_pack_visits) pack_contacts,(SELECT COUNT(DISTINCT visitor_id) FROM (SELECT visitor_id FROM discovery_visits WHERE owner_id IS NOT NULL UNION SELECT visitor_id FROM referral_pack_visits)) distinct_contacts,(SELECT COUNT(*) FROM entitlements WHERE source='referral') rewards,(SELECT COUNT(*) FROM entitlements WHERE source='purchase') purchases,(SELECT COUNT(*) FROM deliveries) deliveries`);
-  return send(e,u,`ADMIN • MR X ACADEMY\nUtilisateurs : ${s.users}\nProduits : ${s.products}\nContacts individuels : ${s.valid}\nPacks : ${s.packs}\nContacts de packs : ${s.pack_contacts}\nContacts uniques (tous produits) : ${s.distinct_contacts}\nRécompenses : ${s.rewards}\nAchats validés : ${s.purchases}\nLivraisons uniques : ${s.deliveries}`,[[cb('Par formation','st:products:0'),cb('Par canal','st:channels:0')],[cb('⬅ Administration','aw:menu')]]);
+  return adminOverview(e,u,'all');
  }
  if(cmd==='product'){
   const p=JSON.parse(arg);if(!slug(p.id)||typeof p.title!=='string'||!p.title.trim()||p.title.length>120||typeof p.category!=='string'||p.category.length>60||typeof p.description!=='string'||p.description.length>3200||!Number.isSafeInteger(p.price_xof)||p.price_xof<0||p.price_xof>100000000)throw new Error('Invalid product');
@@ -688,9 +773,10 @@ async function wizRead(e,u){const r=await row(e.DB,'SELECT value FROM settings W
 const wizSave=(e,u,d)=>run(e.DB,'INSERT INTO settings(key,value) VALUES (?,?) ON CONFLICT(key) DO UPDATE SET value=excluded.value',wizKey(u),JSON.stringify(d));
 async function wizMenu(e,u){
  const d=await wizRead(e,u);if(d&&!d.paused){d.paused=true;await wizSave(e,u,d);}
- return send(e,u,'⚙️ MR X ACADEMY · Administration\nGérez vos formations, campagnes et publications.\nChoisissez une action :',[
- [cb(d?'▶ Reprendre la création':'➕ Nouvelle formation',d?'aw:resume':'aw:new')],
- [cb('📚 Gérer les formations','aw:list:0')],[cb('📣 Promouvoir les formations','ad:menu')],[cb('🔗 Activer le partage natif','ri:enable')],[cb('📊 Statistiques','aw:stats')],home]);
+ const s=await row(e.DB,"SELECT (SELECT COUNT(*) FROM users) users,(SELECT COUNT(*) FROM products WHERE active=1) published,(SELECT COUNT(*) FROM campaigns c JOIN products p ON p.id=c.product_id WHERE c.active=1 AND p.active=1) campaigns,(SELECT COUNT(*) FROM entitlements) acquired");
+ return send(e,u,'⚙️ MR X ACADEMY · Administration\n\n👥 '+num(s.users)+' comptes · 📚 '+num(s.published)+' formations publiées\n🎁 '+num(s.campaigns)+' campagnes actives · '+num(s.acquired)+' accès acquis\n'+(d?'📝 Un brouillon est en attente.':'Choisissez une action :'),[
+ [cb('📊 Tableau de bord','aw:stats')], [cb(d?'▶ Reprendre la création':'➕ Nouvelle formation',d?'aw:resume':'aw:new')],
+ [cb('📚 Formations','aw:list:0'),cb('🎁 Campagnes','aw:campaignlist:0')],[cb('👥 Utilisateurs','aw:users:0'),cb('📦 Packs','aw:packs:0')],[cb('📣 Promotions','ad:menu')],[cb('🛡 Journal','aw:audit:0'),cb('🔗 Partage natif','ri:enable')],home]);
 }
 async function wizPrompt(e,u,d){
  const steps=wizSteps(d),n=steps.indexOf(d.step)+1;
@@ -737,7 +823,8 @@ async function adminCampaigns(e,u,pid,page=0){const cs=await all(e.DB,'SELECT id
 async function wizardCallback(e,u,action){
  if(!admins(e).has(u))return send(e,u,'🔒 Accès réservé à l’administration.');
  if(action==='aw:menu')return wizMenu(e,u);
- if(action==='aw:stats')return adminCommand(e,u,'admin','',null,true);
+ if(action==='aw:stats')return adminOverview(e,u,'all');
+ if(/^aw:(overview|trend|rank|leaders|users|user|packs|campaignlist|audit)(:|$)/.test(action))return adminReportingAction(e,u,action);
  if(action==='aw:resume'){const d=await wizRead(e,u);if(!d)return wizMenu(e,u);d.paused=false;await wizSave(e,u,d);return wizPrompt(e,u,d);}
  if(action==='aw:new'){
   const old=await wizRead(e,u);if(old){old.paused=false;await wizSave(e,u,old);return wizPrompt(e,u,old);}
@@ -1009,6 +1096,7 @@ async function dispatch(e,update){
   const cmd=match[1],arg=(match[2]||'').trim();
   if(adminCmds.has(cmd)){try{if(cmd==='admin'&&admins(e).has(u)){const ad=await promoRead(e,u);if(ad&&!ad.paused){ad.paused=true;await promoSave(e,u,ad);}}return await adminCommand(e,u,cmd,arg,m);}catch(err){console.warn('Admin command rejected',cmd,err.message);return send(e,u,'Commande refusée ou configuration incomplète. Consultez le README et vérifiez les paramètres.');}}
   if(cmd==='start'&&admins(e).has(u)){const d=await wizRead(e,u);if(d&&!d.paused){d.paused=true;await wizSave(e,u,d);if(d.step==='channel')await closePicker(e,u);}const ad=await promoRead(e,u);if(ad&&!ad.paused){ad.paused=true;await promoSave(e,u,ad);if(ad.step==='destination')await closePicker(e,u);}}
+  if(cmd==='user'){if(!admins(e).has(u))return send(e,u,'🔒 Accès réservé à l’administration.');return adminUser(e,u,arg);}
   if(cmd==='id')return send(e,u,`Votre identifiant : ${u}`);
   if(cmd==='start'&&arg.startsWith('b_'))return packDiscover(e,u,arg.slice(2));
   if(cmd==='start'&&arg.startsWith('r_'))return discover(e,u,arg.slice(2));
@@ -1134,5 +1222,5 @@ async function handleAcademyImport(request,e,p){
  finally{await run(e.DB,'DELETE FROM settings WHERE key=?',lockKey);}
 }
 
-export default {async fetch(request,e){const p=new URL(request.url).pathname;if(p.startsWith('/academy-import/'))return new Response('Importateur historique désactivé',{status:410});if(p==='/health'&&request.method==='GET')return Response.json({service:'mr-x-academy',version:'1.9.3',telegram_configured:Boolean(e.BOT_TOKEN&&e.WEBHOOK_SECRET),storage_configured:validChannel(String(e.STORAGE_CHANNEL_ID||'')),admin_configured:admins(e).size>0});if(p==='/telegram/webhook'&&request.method==='POST')return handleWebhook(request,e);return new Response('Not found',{status:404});},async scheduled(_event,e,ctx){ctx.waitUntil((async()=>{if(!e.BOT_TOKEN)return;await autoReward(e);await run(e.DB,"DELETE FROM updates WHERE state='done' AND created_at<?",now()-7*86400);})());}};
-export const internals={member,slug,validJoinURL,validChannel,sendPDF,claim,makeLink,dispatch,counts,wizRead,wizardCallback,wizardMessage,channelDetails,premiumChannel,promoValid,promoAction,promoMessage,promoPreview,promoRead,showProduct,readAsset,productAssets,sendAsset,resourceAction,genericPromoPreview,genericPromoAction,referralCaption,referralPost,referralShare,referralInline,enableReferralInline,discover,discoveryCount,showCampaign,makeLink,unlock,packQuote,createPack,packDiscover,packCount,packDashboard,packClaim,packPost,packAction,personalDashboard,packDiscount,directFree,accessText,purchaseInfo,shortDescription,productShort,productDetails,detailPages,compactMessage,progressBar,captureRich,cleanEntities,composeRich,richPages,productShortRich,productDetailRich,validShort,noChannel};
+export default {async fetch(request,e){const p=new URL(request.url).pathname;if(p.startsWith('/academy-import/'))return new Response('Importateur historique désactivé',{status:410});if(p==='/health'&&request.method==='GET')return Response.json({service:'mr-x-academy',version:'2.0.0',telegram_configured:Boolean(e.BOT_TOKEN&&e.WEBHOOK_SECRET),storage_configured:validChannel(String(e.STORAGE_CHANNEL_ID||'')),admin_configured:admins(e).size>0});if(p==='/telegram/webhook'&&request.method==='POST')return handleWebhook(request,e);return new Response('Not found',{status:404});},async scheduled(_event,e,ctx){ctx.waitUntil((async()=>{if(!e.BOT_TOKEN)return;await autoReward(e);await run(e.DB,"DELETE FROM updates WHERE state='done' AND created_at<?",now()-7*86400);})());}};
+export const internals={member,slug,validJoinURL,validChannel,sendPDF,claim,makeLink,dispatch,counts,wizRead,wizardCallback,wizardMessage,channelDetails,premiumChannel,promoValid,promoAction,promoMessage,promoPreview,promoRead,showProduct,readAsset,productAssets,sendAsset,resourceAction,genericPromoPreview,genericPromoAction,referralCaption,referralPost,referralShare,referralInline,enableReferralInline,discover,discoveryCount,showCampaign,makeLink,unlock,packQuote,createPack,packDiscover,packCount,packDashboard,packClaim,packPost,packAction,personalDashboard,packDiscount,directFree,accessText,purchaseInfo,shortDescription,productShort,productDetails,detailPages,compactMessage,progressBar,captureRich,cleanEntities,composeRich,richPages,productShortRich,productDetailRich,validShort,noChannel,adminOverview,adminTrend,adminRank,adminUsers,adminUser,adminPacks,adminCampaignDirectory,adminAudit,statSince};
