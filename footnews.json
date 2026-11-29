@@ -54,7 +54,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T20:40:18.005963+00:00"
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -476,69 +476,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "9054dc0e5ac3cf08",
-    "title": "Premier League : plombé par Donnarumma et l’arbitrage, City concède le nul face à Arsenal",
-    "summary": "Au terme d’un choc particulièrement disputé, Arsenal et Manchester City se sont neutralisés (2-2). Malgré une grosse prestation d’Ayyoub Bouaddi, les Skyblues ont laissé filer la victoire sur une (…)",
-    "summary_short": "Au terme d’un choc particulièrement disputé, Arsenal et Manchester City se sont neutralisés (2-2). Malgré une grosse prestation d’Ayyoub Bouaddi, les Skyblues ont laissé filer la victoire sur une (…)",
-    "content": "Au terme d’un choc particulièrement disputé, Arsenal et Manchester City se sont neutralisés (2-2). Malgré une grosse prestation d’Ayyoub Bouaddi, les Skyblues ont laissé filer la victoire sur une (…)",
-    "paragraphs": [
-      "Au terme d’un choc particulièrement disputé, Arsenal et Manchester City se sont neutralisés (2-2). Malgré une grosse prestation d’Ayyoub Bouaddi, les Skyblues ont laissé filer la victoire sur une (…)"
-    ],
-    "key_points": [
-      "Au terme d’un choc particulièrement disputé, Arsenal et Manchester City se sont neutralisés (2-2).",
-      "Malgré une grosse prestation d’Ayyoub Bouaddi, les Skyblues ont laissé filer la victoire sur une (…)"
-    ],
-    "telegram_summary": "Au terme d’un choc particulièrement disputé, Arsenal et Manchester City se sont neutralisés (2-2). Malgré une grosse prestation d’Ayyoub Bouaddi, les Skyblues ont laissé filer la victoire sur une (…)",
-    "link": "https://www.footmercato.net/a1954094363842995932-premier-league-plombe-par-donnarumma-et-larbitrage-city-concede-le-nul-face-a-arsenal",
-    "source_url": "https://www.footmercato.net/a1954094363842995932-premier-league-plombe-par-donnarumma-et-larbitrage-city-concede-le-nul-face-a-arsenal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9054dc0e5ac3cf08",
-    "published": "2026-11-29T18:33:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour817093-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour817093-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50614433",
-      "url": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
-      "published": "2026-11-29T20:05:38Z",
-      "score": 0.308,
-      "matched_terms": [
-        "arsenal",
-        "city",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Brighton & Hove Albion",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-29T20:40:18.005963+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "41f86a8c64d5f77d",
@@ -1293,6 +1230,329 @@
     "quality_score": 86
   },
   {
+    "slug": "3e9775848b081d9b",
+    "title": "Santos : l’incroyable coup franc de Neymar pour son 499e et 500e but en carrière",
+    "summary": "Neymar a encore régalé le Brésil. Face à Vitória, l’attaquant de Santos a inscrit un sublime coup franc pour permettre aux siens de faire la différence dans une rencontre spectaculaire.",
+    "summary_short": "Neymar a encore régalé le Brésil. Face à Vitória, l’attaquant de Santos a inscrit un sublime coup franc pour permettre aux siens de faire la différence dans une rencontre spectaculaire.",
+    "content": "Neymar a encore régalé le Brésil. Face à Vitória, l’attaquant de Santos a inscrit un sublime coup franc pour permettre aux siens de faire la différence dans une rencontre spectaculaire. Mais le numéro (…)",
+    "paragraphs": [
+      "Neymar a encore régalé le Brésil. Face à Vitória, l’attaquant de Santos a inscrit un sublime coup franc pour permettre aux siens de faire la différence dans une rencontre spectaculaire. Mais le numéro (…)"
+    ],
+    "key_points": [
+      "Face à Vitória, l’attaquant de Santos a inscrit un sublime coup franc pour permettre aux siens de faire la différence dans une rencontre spectaculaire."
+    ],
+    "telegram_summary": "Neymar a encore régalé le Brésil. Face à Vitória, l’attaquant de Santos a inscrit un sublime coup franc pour permettre aux siens de faire la différence dans une rencontre spectaculaire.",
+    "link": "https://www.footmercato.net/a7098701277318583777-santos-lincroyable-coup-franc-de-neymar-pour-son-499e-et-500e-but-en-carriere",
+    "source_url": "https://www.footmercato.net/a7098701277318583777-santos-lincroyable-coup-franc-de-neymar-pour-son-499e-et-500e-but-en-carriere",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e9775848b081d9b",
+    "published": "2026-11-29T21:08:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2425-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2425-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "cafe1fa3d1b61d5a",
+    "title": "Mercato : le cadeau inattendu à 1M€ pour le Barça",
+    "summary": "Grâce au sacre de Palmeiras en Copa Libertadores, le FC Barcelone va récupérer un million d'euros supplémentaire dans le cadre du transfert de Vitor Roque.",
+    "summary_short": "Grâce au sacre de Palmeiras en Copa Libertadores, le FC Barcelone va récupérer un million d'euros supplémentaire dans le cadre du transfert de Vitor Roque.",
+    "content": "Grâce au sacre de Palmeiras en Copa Libertadores, le FC Barcelone va récupérer un million d'euros supplémentaire dans le cadre du transfert de Vitor Roque.",
+    "paragraphs": [
+      "Grâce au sacre de Palmeiras en Copa Libertadores, le FC Barcelone va récupérer un million d'euros supplémentaire dans le cadre du transfert de Vitor Roque."
+    ],
+    "key_points": [
+      "Grâce au sacre de Palmeiras en Copa Libertadores, le FC Barcelone va récupérer un million d'euros supplémentaire dans le cadre du transfert de Vitor Roque."
+    ],
+    "telegram_summary": "Grâce au sacre de Palmeiras en Copa Libertadores, le FC Barcelone va récupérer un million d'euros supplémentaire dans le cadre du transfert de Vitor Roque.",
+    "link": "https://www.onzemondial.com/transferts/mercato-le-cadeau-inattendu-a-1me-pour-le-barca-1012117",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-le-cadeau-inattendu-a-1me-pour-le-barca-1012117",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cafe1fa3d1b61d5a",
+    "published": "2026-11-29T21:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012117/411817/1200-L-mercato-le-cadeau-inattendu-1m-pour-le-bara.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012117/411817/1200-L-mercato-le-cadeau-inattendu-1m-pour-le-bara.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "708cd77f5db1ebd3",
+    "title": "Premier League : Enzo Maresca regrette une injustice face à Arsenal",
+    "summary": "Un peu de tarte au ouin-ouin. Après le match nul entre Arsenal et Manchester City (2-2), Enzo Maresca…",
+    "summary_short": "Un peu de tarte au ouin-ouin. Après le match nul entre Arsenal et Manchester City (2-2), Enzo Maresca…",
+    "content": "Un peu de tarte au ouin-ouin. Après le match nul entre Arsenal et Manchester City (2-2), Enzo Maresca…",
+    "paragraphs": [
+      "Un peu de tarte au ouin-ouin. Après le match nul entre Arsenal et Manchester City (2-2), Enzo Maresca…"
+    ],
+    "key_points": [
+      "Après le match nul entre Arsenal et Manchester City (2-2), Enzo Maresca…"
+    ],
+    "telegram_summary": "Un peu de tarte au ouin-ouin. Après le match nul entre Arsenal et Manchester City (2-2), Enzo Maresca…",
+    "link": "https://www.sofoot.com/breves/premier-league-enzo-maresca-regrette-une-injustice-face-a-arsenal",
+    "source_url": "https://www.sofoot.com/breves/premier-league-enzo-maresca-regrette-une-injustice-face-a-arsenal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=708cd77f5db1ebd3",
+    "published": "2026-11-29T20:58:27+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29214809/15453467.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29214809/15453467.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50614433",
+      "url": "https://www.espn.com/soccer/story/_/id/50614433/live-updates-everton-liverpool-arsenal-manchester-city",
+      "published": "2026-11-29T20:05:38Z",
+      "score": 0.231,
+      "matched_terms": [
+        "arsenal",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Brighton & Hove Albion",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "675c257fcd7a9ca1",
+    "title": "Football: Arsenal et Manchester City se quittent dos à dos",
+    "summary": "Dans ce sommet de la 12e journée de Premier League, le leader Arsenal a été accroché à domicile par Manchester City (2-2) ce dimanche 29 novembre après une rencontre animée.",
+    "summary_short": "Dans ce sommet de la 12e journée de Premier League, le leader Arsenal a été accroché à domicile par Manchester City (2-2) ce dimanche 29 novembre après une rencontre animée.",
+    "content": "Dans ce sommet de la 12e journée de Premier League, le leader Arsenal a été accroché à domicile par Manchester City (2-2) ce dimanche 29 novembre après une rencontre animée. Les Gunners sont parvenus à égaliser à dix minutes du terme alors que City aurait pu bénéficier d’un pénalty en toute fin de match après une main de Viktor Gyökeres en pleine surface sur une tête de Josko Gvardiol.",
+    "paragraphs": [
+      "Dans ce sommet de la 12e journée de Premier League, le leader Arsenal a été accroché à domicile par Manchester City (2-2) ce dimanche 29 novembre après une rencontre animée. Les Gunners sont parvenus à égaliser à dix minutes du terme alors que City aurait pu bénéficier d’un pénalty en toute fin de match après une main de Viktor Gyökeres en pleine surface sur une tête de Josko Gvardiol."
+    ],
+    "key_points": [
+      "Dans ce sommet de la 12e journée de Premier League, le leader Arsenal a été accroché à domicile par Manchester City (2-2) ce dimanche 29 novembre après une rencontre animée.",
+      "Les Gunners sont parvenus à égaliser à dix minutes du terme alors que City aurait pu bénéficier d’un pénalty en toute fin de match après une main de Viktor Gyökeres en pleine surface sur une tête de Josko Gvardiol."
+    ],
+    "telegram_summary": "Dans ce sommet de la 12e journée de Premier League, le leader Arsenal a été accroché à domicile par Manchester City (2-2) ce dimanche 29 novembre après une rencontre animée.",
+    "link": "https://www.rfi.fr/fr/sports/20261129-football-arsenal-et-manchester-city-se-quittent-dos-%C3%A0-dos",
+    "source_url": "https://www.rfi.fr/fr/sports/20261129-football-arsenal-et-manchester-city-se-quittent-dos-%C3%A0-dos",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=675c257fcd7a9ca1",
+    "published": "2026-11-29T20:54:18+00:00",
+    "image": "https://s.rfi.fr/media/display/e7f9038c-ec36-11f1-bf4b-f9cf020caef6/w:1024/p:16x9/AP26333666949391.jpg",
+    "source_image": "https://s.rfi.fr/media/display/e7f9038c-ec36-11f1-bf4b-f9cf020caef6/w:1024/p:16x9/AP26333666949391.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "49703019",
+      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
+      "published": "2026-11-29T20:47:02Z",
+      "score": 0.286,
+      "matched_terms": [
+        "arsenal",
+        "city"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
+    },
+    "quality_sources": [
+      "RFI",
+      "ESPN"
+    ],
+    "quality_score": 94
+  },
+  {
+    "slug": "448bd58a0ba3c330",
+    "title": "Côme : le coup franc somptueux de Nico Paz contre la Juventus",
+    "summary": "Le Como mène face à la Juventus à la pause (1-0) grâce à un coup de génie de Nico Paz. Dans le temps additionnel, l’Argentin a parfaitement ajusté une magnifique frappe sur coup franc, trouvant le (…)",
+    "summary_short": "Le Como mène face à la Juventus à la pause (1-0) grâce à un coup de génie de Nico Paz. Dans le temps additionnel, l’Argentin a parfaitement ajusté une magnifique frappe sur coup franc, trouvant le (…)",
+    "content": "Le Como mène face à la Juventus à la pause (1-0) grâce à un coup de génie de Nico Paz. Dans le temps additionnel, l’Argentin a parfaitement ajusté une magnifique frappe sur coup franc, trouvant le (…)",
+    "paragraphs": [
+      "Le Como mène face à la Juventus à la pause (1-0) grâce à un coup de génie de Nico Paz. Dans le temps additionnel, l’Argentin a parfaitement ajusté une magnifique frappe sur coup franc, trouvant le (…)"
+    ],
+    "key_points": [
+      "Le Como mène face à la Juventus à la pause (1-0) grâce à un coup de génie de Nico Paz.",
+      "Dans le temps additionnel, l’Argentin a parfaitement ajusté une magnifique frappe sur coup franc, trouvant le (…)"
+    ],
+    "telegram_summary": "Le Como mène face à la Juventus à la pause (1-0) grâce à un coup de génie de Nico Paz. Dans le temps additionnel, l’Argentin a parfaitement ajusté une magnifique frappe sur coup franc, trouvant le (…)",
+    "link": "https://www.footmercato.net/a8814479083113107888-come-le-coup-franc-somptueux-de-nico-paz-contre-la-juventus",
+    "source_url": "https://www.footmercato.net/a8814479083113107888-come-le-coup-franc-somptueux-de-nico-paz-contre-la-juventus",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=448bd58a0ba3c330",
+    "published": "2026-11-29T20:54:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-paz-2526-3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-paz-2526-3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c3580a3cab73c7a6",
+    "title": "Blatant handball? Foul? Hair pull? - Man City fury in Arsenal draw",
+    "summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+    "summary_short": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+    "content": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+    "paragraphs": [
+      "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?"
+    ],
+    "key_points": [
+      "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal."
+    ],
+    "telegram_summary": "Manchester City will make an official complaint about a number of key decisions in the loss to Arsenal. Were they right?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m2j7nxg8kmo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3580a3cab73c7a6",
+    "published": "2026-11-29T20:44:18+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7a50/live/98d665a0-ec37-11f1-be29-e31c0c0834eb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50636131",
+      "url": "https://www.espn.com/soccer/story/_/id/50636131/jurrien-timber-jeremy-doku-arsenal-man-city",
+      "published": "2026-11-29T20:21:18Z",
+      "score": 0.333,
+      "matched_terms": [
+        "arsenal",
+        "city",
+        "draw",
+        "hair",
+        "pull"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Manchester City"
+      ],
+      "athletes": [
+        "Jurriën Timber",
+        "Jérémy Doku"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "0cafd4648717659a",
+    "title": "Stade Rennais : Valentin Rongier tire la sonnette d'alarme après la défaite face au TFC",
+    "summary": "La réaction de Valentin Rongier, milieu de terrain du Stade Rennais, après la défaite des Rouge-et-Noir face au TFC (3-2), ce dimanche 29 novembre.",
+    "summary_short": "La réaction de Valentin Rongier, milieu de terrain du Stade Rennais, après la défaite des Rouge-et-Noir face au TFC (3-2), ce dimanche 29 novembre.",
+    "content": "La réaction de Valentin Rongier, milieu de terrain du Stade Rennais, après la défaite des Rouge-et-Noir face au TFC (3-2), ce dimanche 29 novembre.",
+    "paragraphs": [
+      "La réaction de Valentin Rongier, milieu de terrain du Stade Rennais, après la défaite des Rouge-et-Noir face au TFC (3-2), ce dimanche 29 novembre."
+    ],
+    "key_points": [
+      "La réaction de Valentin Rongier, milieu de terrain du Stade Rennais, après la défaite des Rouge-et-Noir face au TFC (3-2), ce dimanche 29 novembre."
+    ],
+    "telegram_summary": "La réaction de Valentin Rongier, milieu de terrain du Stade Rennais, après la défaite des Rouge-et-Noir face au TFC (3-2), ce dimanche 29 novembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-valentin-rongier-tire-la-sonnette-d-alarme-apres-la-defaite-face-au-tfc-547482.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-valentin-rongier-tire-la-sonnette-d-alarme-apres-la-defaite-face-au-tfc-547482.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0cafd4648717659a",
+    "published": "2026-11-29T20:44:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129214624-9286.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129214624-9286.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "3bbad2dc87d0aefa",
     "title": "Arsenal not at their best - but do they have realistic title rivals?",
     "summary": "BBC Sport looks at if there is still a title race following Arsenal's draw with Manchester City.",
@@ -1309,8 +1569,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cmq8l3xvp0vdo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3bbad2dc87d0aefa",
     "published": "2026-11-29T20:30:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f5/live/7a26feb0-ec2f-11f1-8af5-9744093ca9e9.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8f5/live/7a26feb0-ec2f-11f1-8af5-9744093ca9e9.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb1d/live/6d361a00-ec35-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb1d/live/6d361a00-ec35-11f1-99b6-a35a62fa4264.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1361,6 +1621,68 @@
     "quality_score": 80
   },
   {
+    "slug": "33b3c5e624d608d9",
+    "title": "Bundesliga : Le Borussia Dortmund se fait renverser par le Bayer Leverkusen",
+    "summary": "Borussia Dortmund 1-2 Bayer Leverkusen",
+    "summary_short": "Borussia Dortmund 1-2 Bayer Leverkusen",
+    "content": "Borussia Dortmund 1-2 Bayer Leverkusen",
+    "paragraphs": [
+      "Borussia Dortmund 1-2 Bayer Leverkusen"
+    ],
+    "key_points": [
+      "Borussia Dortmund 1-2 Bayer Leverkusen"
+    ],
+    "telegram_summary": "Borussia Dortmund 1-2 Bayer Leverkusen",
+    "link": "https://www.sofoot.com/breves/bundesliga-le-borussia-dortmund-se-fait-renverser-par-le-bayer-leverkusen",
+    "source_url": "https://www.sofoot.com/breves/bundesliga-le-borussia-dortmund-se-fait-renverser-par-le-bayer-leverkusen",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33b3c5e624d608d9",
+    "published": "2026-11-29T20:25:54+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29212437/15454068.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29212437/15454068.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50611065",
+      "url": "https://www.espn.com/soccer/story/_/id/50611065/borussia-dortmund-vs-bayer-leverkusen-tv-channel-how-watch-uk-kickoff-live-stream-team-news-referee-predicted-lineups",
+      "published": "2026-11-27T16:53:06Z",
+      "score": 0.4,
+      "matched_terms": [
+        "bayer",
+        "borussia",
+        "dortmund",
+        "leverkusen"
+      ],
+      "topics": [
+        "evergreen",
+        "news - uk football"
+      ],
+      "teams": [
+        "Bayer Leverkusen",
+        "Borussia Dortmund"
+      ],
+      "athletes": [],
+      "leagues": [
+        "German Bundesliga"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "5c2b934c08780f47",
     "title": "Holders Celtic drawn with Motherwell in Scottish Cup",
     "summary": "Holders Celtic are drawn away to Motherwell in one of two all-Premiership ties in the fourth round of the Scottish Cup.",
@@ -1393,6 +1715,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "c258f19d63c3dadb",
+    "title": "Serie A : Randal Kolo Muani met une droite face à Côme",
+    "summary": "Bientôt dans les highlights ? Alors que Côme et la Juventus s’affrontent en Serie A, Randal Kolo Muani a pété…",
+    "summary_short": "Bientôt dans les highlights ? Alors que Côme et la Juventus s’affrontent en Serie A, Randal Kolo Muani a pété…",
+    "content": "Bientôt dans les highlights ? Alors que Côme et la Juventus s’affrontent en Serie A, Randal Kolo Muani a pété…",
+    "paragraphs": [
+      "Bientôt dans les highlights ? Alors que Côme et la Juventus s’affrontent en Serie A, Randal Kolo Muani a pété…"
+    ],
+    "key_points": [
+      "Alors que Côme et la Juventus s’affrontent en Serie A, Randal Kolo Muani a pété…"
+    ],
+    "telegram_summary": "Bientôt dans les highlights ? Alors que Côme et la Juventus s’affrontent en Serie A, Randal Kolo Muani a pété…",
+    "link": "https://www.sofoot.com/breves/serie-a-randal-kolo-muani-met-une-droite-face-a-come",
+    "source_url": "https://www.sofoot.com/breves/serie-a-randal-kolo-muani-met-une-droite-face-a-come",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c258f19d63c3dadb",
+    "published": "2026-11-29T20:16:52+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29210747/15454041.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29210747/15454041.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "c0500228b30874f3",
@@ -1465,7 +1821,7 @@
   },
   {
     "slug": "69a7a66890f5748e",
-    "title": "RC Lens : Yannick Cahuzac prend la parole suite à son éviction",
+    "title": "RC Lens : Yannick Cahuzac prend la parole à la suite de son éviction",
     "summary": "Le mot de la fin. Presque vingt jours après son éviction du RC Lens, Yannick Cahuzac se confie…",
     "summary_short": "Le mot de la fin. Presque vingt jours après son éviction du RC Lens, Yannick Cahuzac se confie…",
     "content": "Le mot de la fin. Presque vingt jours après son éviction du RC Lens, Yannick Cahuzac se confie…",
@@ -1616,7 +1972,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T20:40:18.005963+00:00"
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1678,7 +2034,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T20:40:18.005963+00:00"
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1719,7 +2075,7 @@
       "source": "ESPN News API",
       "article_id": "50634488",
       "url": "https://www.espn.com/soccer/story/_/id/50634488/arsenal-man-city-referee-controversy-var-penalty-thriller-premier-league",
-      "published": "2026-11-29T20:37:15Z",
+      "published": "2026-11-29T20:54:47Z",
       "score": 0.333,
       "matched_terms": [
         "arsenal",
@@ -1737,7 +2093,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T20:40:18.005963+00:00"
+      "checked_at": "2026-11-29T21:10:54.169311+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1948,302 +2304,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "fdabaf9ce99a43fc",
-    "title": "OL : Loïs Openda forfait pour le choc face à l'AS Monaco",
-    "summary": "Loïs Openda ne figure pas sur la feuille de match pour le choc entre l'OL et l'AS Monaco, ce dimanche 29 novembre (20h45, J12 Ligue 1).",
-    "summary_short": "Loïs Openda ne figure pas sur la feuille de match pour le choc entre l'OL et l'AS Monaco, ce dimanche 29 novembre (20h45, J12 Ligue 1).",
-    "content": "Loïs Openda ne figure pas sur la feuille de match pour le choc entre l'OL et l'AS Monaco, ce dimanche 29 novembre (20h45, J12 Ligue 1).",
-    "paragraphs": [
-      "Loïs Openda ne figure pas sur la feuille de match pour le choc entre l'OL et l'AS Monaco, ce dimanche 29 novembre (20h45, J12 Ligue 1)."
-    ],
-    "key_points": [
-      "Loïs Openda ne figure pas sur la feuille de match pour le choc entre l'OL et l'AS Monaco, ce dimanche 29 novembre (20h45, J12 Ligue 1)."
-    ],
-    "telegram_summary": "Loïs Openda ne figure pas sur la feuille de match pour le choc entre l'OL et l'AS Monaco, ce dimanche 29 novembre (20h45, J12 Ligue 1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-lois-openda-forfait-pour-le-choc-face-a-l-as-monaco-547475.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-lois-openda-forfait-pour-le-choc-face-a-l-as-monaco-547475.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fdabaf9ce99a43fc",
-    "published": "2026-11-29T19:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260812083556-1332.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260812083556-1332.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "588db97cb666ba49",
-    "title": "OM : Bruno Genesio fait presque aussi bien que Roberto De Zerbi malgré un budget minime",
-    "summary": "Malgré un budget plus que restreint, Bruno Genesio fait quand même quelques merveilles du côté de l'Olympique de Marseille.",
-    "summary_short": "Malgré un budget plus que restreint, Bruno Genesio fait quand même quelques merveilles du côté de l'Olympique de Marseille.",
-    "content": "Malgré un budget plus que restreint, Bruno Genesio fait quand même quelques merveilles du côté de l'Olympique de Marseille.",
-    "paragraphs": [
-      "Malgré un budget plus que restreint, Bruno Genesio fait quand même quelques merveilles du côté de l'Olympique de Marseille."
-    ],
-    "key_points": [
-      "Malgré un budget plus que restreint, Bruno Genesio fait quand même quelques merveilles du côté de l'Olympique de Marseille."
-    ],
-    "telegram_summary": "Malgré un budget plus que restreint, Bruno Genesio fait quand même quelques merveilles du côté de l'Olympique de Marseille.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-fait-presque-aussi-bien-que-roberto-de-zerbi-malgre-un-budget-minime-547474.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-fait-presque-aussi-bien-que-roberto-de-zerbi-malgre-un-budget-minime-547474.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=588db97cb666ba49",
-    "published": "2026-11-29T19:33:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260918091550-5105.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260918091550-5105.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "5e33e973b59151c2",
-    "title": "Manchester City est fou furieux après le vol arbitral face à Arsenal !",
-    "summary": "Manchester City a vécu un véritable cauchemar arbitral face à Arsenal (2-2). Entre le coup de coude sur Donnarumma, la main flagrante de Gyökeres et le geste de Guimarães sur Doku, les Skyblues ont de (…)",
-    "summary_short": "Manchester City a vécu un véritable cauchemar arbitral face à Arsenal (2-2). Entre le coup de coude sur Donnarumma, la main flagrante de Gyökeres et le geste de Guimarães sur Doku, les Skyblues ont de (…)",
-    "content": "Manchester City a vécu un véritable cauchemar arbitral face à Arsenal (2-2). Entre le coup de coude sur Donnarumma, la main flagrante de Gyökeres et le geste de Guimarães sur Doku, les Skyblues ont de (…)",
-    "paragraphs": [
-      "Manchester City a vécu un véritable cauchemar arbitral face à Arsenal (2-2). Entre le coup de coude sur Donnarumma, la main flagrante de Gyökeres et le geste de Guimarães sur Doku, les Skyblues ont de (…)"
-    ],
-    "key_points": [
-      "Manchester City a vécu un véritable cauchemar arbitral face à Arsenal (2-2).",
-      "Entre le coup de coude sur Donnarumma, la main flagrante de Gyökeres et le geste de Guimarães sur Doku, les Skyblues ont de (…)"
-    ],
-    "telegram_summary": "Manchester City a vécu un véritable cauchemar arbitral face à Arsenal (2-2). Entre le coup de coude sur Donnarumma, la main flagrante de Gyökeres et le geste de Guimarães sur Doku, les Skyblues ont de (…)",
-    "link": "https://www.footmercato.net/a5198105979266843218-manchester-city-est-fou-furieux-apres-le-vol-arbitral-face-a-arsenal",
-    "source_url": "https://www.footmercato.net/a5198105979266843218-manchester-city-est-fou-furieux-apres-le-vol-arbitral-face-a-arsenal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e33e973b59151c2",
-    "published": "2026-11-29T19:20:15+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour817230-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour817230-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "49703019",
-      "url": "https://www.espn.com/soccer/story/_/id/49703019/premier-league-var-review-red-card-penalty-handball-goal-line-technology",
-      "published": "2026-11-29T20:20:19Z",
-      "score": 0.2,
-      "matched_terms": [
-        "arsenal",
-        "city"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-29T20:40:18.005963+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "4493284a3d7a6fc2",
-    "title": "RC Lens : Yannick Cahuzac sort du silence après son éviction du RC Lens",
-    "summary": "Dans une interview accordée au Canal Football Club, ce dimanche 29 novembre, Yannick Cahuzac est revenu sur son éviction du RC Lens.",
-    "summary_short": "Dans une interview accordée au Canal Football Club, ce dimanche 29 novembre, Yannick Cahuzac est revenu sur son éviction du RC Lens.",
-    "content": "Dans une interview accordée au Canal Football Club, ce dimanche 29 novembre, Yannick Cahuzac est revenu sur son éviction du RC Lens.",
-    "paragraphs": [
-      "Dans une interview accordée au Canal Football Club, ce dimanche 29 novembre, Yannick Cahuzac est revenu sur son éviction du RC Lens."
-    ],
-    "key_points": [
-      "Dans une interview accordée au Canal Football Club, ce dimanche 29 novembre, Yannick Cahuzac est revenu sur son éviction du RC Lens."
-    ],
-    "telegram_summary": "Dans une interview accordée au Canal Football Club, ce dimanche 29 novembre, Yannick Cahuzac est revenu sur son éviction du RC Lens.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-yannick-cahuzac-sort-du-silence-apres-son-eviction-du-rc-lens-547472.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-yannick-cahuzac-sort-du-silence-apres-son-eviction-du-rc-lens-547472.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4493284a3d7a6fc2",
-    "published": "2026-11-29T19:17:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261007190434-4306.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261007190434-4306.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "cdb586a286a1da3b",
-    "title": "Police charge Hearts fan over alleged hate crime at Celtic match",
-    "summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-    "summary_short": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-    "content": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-    "paragraphs": [
-      "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime."
-    ],
-    "key_points": [
-      "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime."
-    ],
-    "telegram_summary": "Police Scotland said a 36-year-old man has been arrested and charged with a hate crime.",
-    "link": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmkg51j3rp32o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdb586a286a1da3b",
-    "published": "2026-11-29T19:02:26+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/81e2/live/9c0b3b90-ec1b-11f1-b11d-3991e70125bb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "1d9962aec02f12da",
-    "title": "Liga : la menace Raphinha plane au-dessus de Kylian Mbappé",
-    "summary": "Auteur d’un triplé face au Deportivo La Corogne, Raphinha porte désormais son total à 18 buts en Liga cette saison. Le Brésilien fait mieux que Kylian Mbappé, bloqué à 14 réalisations avec le Real (…)",
-    "summary_short": "Auteur d’un triplé face au Deportivo La Corogne, Raphinha porte désormais son total à 18 buts en Liga cette saison. Le Brésilien fait mieux que Kylian Mbappé, bloqué à 14 réalisations avec le Real (…)",
-    "content": "Auteur d’un triplé face au Deportivo La Corogne, Raphinha porte désormais son total à 18 buts en Liga cette saison. Le Brésilien fait mieux que Kylian Mbappé, bloqué à 14 réalisations avec le Real (…)",
-    "paragraphs": [
-      "Auteur d’un triplé face au Deportivo La Corogne, Raphinha porte désormais son total à 18 buts en Liga cette saison. Le Brésilien fait mieux que Kylian Mbappé, bloqué à 14 réalisations avec le Real (…)"
-    ],
-    "key_points": [
-      "Auteur d’un triplé face au Deportivo La Corogne, Raphinha porte désormais son total à 18 buts en Liga cette saison.",
-      "Le Brésilien fait mieux que Kylian Mbappé, bloqué à 14 réalisations avec le Real (…)"
-    ],
-    "telegram_summary": "Auteur d’un triplé face au Deportivo La Corogne, Raphinha porte désormais son total à 18 buts en Liga cette saison. Le Brésilien fait mieux que Kylian Mbappé, bloqué à 14 réalisations avec le Real (…)",
-    "link": "https://www.footmercato.net/a5985578960367071737-liga-la-menace-raphinha-plane-au-dessus-de-kylian-mbappe",
-    "source_url": "https://www.footmercato.net/a5985578960367071737-liga-la-menace-raphinha-plane-au-dessus-de-kylian-mbappe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d9962aec02f12da",
-    "published": "2026-11-29T19:00:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3cb11cce02c8ac7a",
-    "title": "Serie A : L’AS Roma toujours inarrêtable face à Monza",
-    "summary": "AS Roma 4-0 Monza",
-    "summary_short": "AS Roma 4-0 Monza",
-    "content": "AS Roma 4-0 Monza",
-    "paragraphs": [
-      "AS Roma 4-0 Monza"
-    ],
-    "key_points": [],
-    "telegram_summary": "AS Roma 4-0 Monza",
-    "link": "https://www.sofoot.com/breves/serie-a-las-roma-toujours-inarretable-face-a-monza",
-    "source_url": "https://www.sofoot.com/breves/serie-a-las-roma-toujours-inarretable-face-a-monza",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3cb11cce02c8ac7a",
-    "published": "2026-11-29T18:59:26+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29193810/ICONSPORT_380811_0042-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29193810/ICONSPORT_380811_0042-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "85528288322d6d13",
-    "title": "Serie A : l’AS Rome terrasse Monza et reprend la seconde place",
-    "summary": "Tout comme la Lazio et l’Inter Milan la veille, l’AS Rome (3e) a assuré l’essentiel lors de cette 13e journée de Serie A. Ce dimanche, les hommes de Gian Piero Gasperini ont fait le boulot contre (…)",
-    "summary_short": "Tout comme la Lazio et l’Inter Milan la veille, l’AS Rome (3e) a assuré l’essentiel lors de cette 13e journée de Serie A. Ce dimanche, les hommes de Gian Piero Gasperini ont fait le boulot contre (…)",
-    "content": "Tout comme la Lazio et l’Inter Milan la veille, l’AS Rome (3e) a assuré l’essentiel lors de cette 13e journée de Serie A. Ce dimanche, les hommes de Gian Piero Gasperini ont fait le boulot contre (…)",
-    "paragraphs": [
-      "Tout comme la Lazio et l’Inter Milan la veille, l’AS Rome (3e) a assuré l’essentiel lors de cette 13e journée de Serie A. Ce dimanche, les hommes de Gian Piero Gasperini ont fait le boulot contre (…)"
-    ],
-    "key_points": [
-      "Tout comme la Lazio et l’Inter Milan la veille, l’AS Rome (3e) a assuré l’essentiel lors de cette 13e journée de Serie A.",
-      "Ce dimanche, les hommes de Gian Piero Gasperini ont fait le boulot contre (…)"
-    ],
-    "telegram_summary": "Tout comme la Lazio et l’Inter Milan la veille, l’AS Rome (3e) a assuré l’essentiel lors de cette 13e journée de Serie A. Ce dimanche, les hommes de Gian Piero Gasperini ont fait le boulot contre (…)",
-    "link": "https://www.footmercato.net/a6588320763205434067-serie-a-las-rome-terrasse-monza-et-reprend-la-seconde-place",
-    "source_url": "https://www.footmercato.net/a6588320763205434067-serie-a-las-rome-terrasse-monza-et-reprend-la-seconde-place",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=85528288322d6d13",
-    "published": "2026-11-29T18:56:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree205153-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree205153-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
