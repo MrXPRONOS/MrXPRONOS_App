@@ -1,5 +1,39 @@
 [
   {
+    "slug": "e24b55526dc1e2e8",
+    "title": "Ligue 1 : TFC - Stade Rennais : les compos probables",
+    "summary": "Découvrez les compositions probables du match entre le TFC et le Stade Rennais (J12 Ligue 1), prévu ce dimanche 29 novembre.",
+    "summary_short": "Découvrez les compositions probables du match entre le TFC et le Stade Rennais (J12 Ligue 1), prévu ce dimanche 29 novembre.",
+    "content": "Découvrez les compositions probables du match entre le TFC et le Stade Rennais (J12 Ligue 1), prévu ce dimanche 29 novembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du match entre le TFC et le Stade Rennais (J12 Ligue 1), prévu ce dimanche 29 novembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du match entre le TFC et le Stade Rennais (J12 Ligue 1), prévu ce dimanche 29 novembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du match entre le TFC et le Stade Rennais (J12 Ligue 1), prévu ce dimanche 29 novembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-tfc-stade-rennais-les-compos-probables-547403.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-tfc-stade-rennais-les-compos-probables-547403.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e24b55526dc1e2e8",
+    "published": "2026-11-29T08:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261015225338-9899.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261015225338-9899.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "29101d8e1a8909d0",
     "title": "Ligue 1 : AJ Auxerre - OM : les compos probables",
     "summary": "Découvrez les compositions probables du match entre l'AJ Auxerre et l'Olympique de Marseille (J12 Ligue 1), prévu ce dimanche 29 novembre.",
@@ -523,67 +557,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "68cd6114e319a7a4",
-    "title": "Real Madrid : le gros coup de sang de José Mourinho en plein match !",
-    "summary": "José Mourinho a terminé la première période particulièrement remonté au Santiago Bernabéu. Alors que le Real Madrid est mené par Alavés, le technicien portugais a laissé éclater sa colère auprès du (…)",
-    "summary_short": "José Mourinho a terminé la première période particulièrement remonté au Santiago Bernabéu. Alors que le Real Madrid est mené par Alavés, le technicien portugais a laissé éclater sa colère auprès du (…)",
-    "content": "José Mourinho a terminé la première période particulièrement remonté au Santiago Bernabéu. Alors que le Real Madrid est mené par Alavés, le technicien portugais a laissé éclater sa colère auprès du (…)",
-    "paragraphs": [
-      "José Mourinho a terminé la première période particulièrement remonté au Santiago Bernabéu. Alors que le Real Madrid est mené par Alavés, le technicien portugais a laissé éclater sa colère auprès du (…)"
-    ],
-    "key_points": [
-      "José Mourinho a terminé la première période particulièrement remonté au Santiago Bernabéu.",
-      "Alors que le Real Madrid est mené par Alavés, le technicien portugais a laissé éclater sa colère auprès du (…)"
-    ],
-    "telegram_summary": "José Mourinho a terminé la première période particulièrement remonté au Santiago Bernabéu. Alors que le Real Madrid est mené par Alavés, le technicien portugais a laissé éclater sa colère auprès du (…)",
-    "link": "https://www.footmercato.net/a8268064465165962769-real-madrid-le-gros-coup-de-sang-de-jose-mourinho-en-plein-match",
-    "source_url": "https://www.footmercato.net/a8268064465165962769-real-madrid-le-gros-coup-de-sang-de-jose-mourinho-en-plein-match",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68cd6114e319a7a4",
-    "published": "2026-11-28T21:06:52+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldseven328414-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldseven328414-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50625823",
-      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
-      "published": "2026-11-28T22:33:37Z",
-      "score": 0.364,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Alavés",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-29T07:40:14.841118+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "f673745c13b3ed6f",
@@ -1308,6 +1281,142 @@
     "quality_score": 83
   },
   {
+    "slug": "9aa1c308c7436f27",
+    "title": "PSG : \"C'est un joueur vital...\", Luis Enrique s'enflamme pour Warren Zaïre-Emery après son 200e match",
+    "summary": "Luis Enrique s'est exprimé sur Warren Zaïre-Emery concernant son 200e match avec le PSG en conférence de presse après le succès face au FC Lorient.",
+    "summary_short": "Luis Enrique s'est exprimé sur Warren Zaïre-Emery concernant son 200e match avec le PSG en conférence de presse après le succès face au FC Lorient.",
+    "content": "Luis Enrique s'est exprimé sur Warren Zaïre-Emery concernant son 200e match avec le PSG en conférence de presse après le succès face au FC Lorient.",
+    "paragraphs": [
+      "Luis Enrique s'est exprimé sur Warren Zaïre-Emery concernant son 200e match avec le PSG en conférence de presse après le succès face au FC Lorient."
+    ],
+    "key_points": [
+      "Luis Enrique s'est exprimé sur Warren Zaïre-Emery concernant son 200e match avec le PSG en conférence de presse après le succès face au FC Lorient."
+    ],
+    "telegram_summary": "Luis Enrique s'est exprimé sur Warren Zaïre-Emery concernant son 200e match avec le PSG en conférence de presse après le succès face au FC Lorient.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-c-est-un-joueur-vital-luis-enrique-s-enflamme-pour-warren-zaire-emery-apres-son-200e-match-547408.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-c-est-un-joueur-vital-luis-enrique-s-enflamme-pour-warren-zaire-emery-apres-son-200e-match-547408.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9aa1c308c7436f27",
+    "published": "2026-11-29T08:03:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260823222236-7306.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260823222236-7306.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7c80ceb6acb579c6",
+    "title": "PSG : cinq personnes écrouées après la mort d’un adolescent lors du deuxième sacre européen",
+    "summary": "L’enquête sur la mort d’un adolescent de 17 ans en marge des célébrations du deuxième sacre du Paris Saint-Germain en Ligue des champions connaît une avancée judiciaire. Selon les informations (…)",
+    "summary_short": "L’enquête sur la mort d’un adolescent de 17 ans en marge des célébrations du deuxième sacre du Paris Saint-Germain en Ligue des champions connaît une avancée judiciaire. Selon les informations (…)",
+    "content": "L’enquête sur la mort d’un adolescent de 17 ans en marge des célébrations du deuxième sacre du Paris Saint-Germain en Ligue des champions connaît une avancée judiciaire. Selon les informations (…)",
+    "paragraphs": [
+      "L’enquête sur la mort d’un adolescent de 17 ans en marge des célébrations du deuxième sacre du Paris Saint-Germain en Ligue des champions connaît une avancée judiciaire. Selon les informations (…)"
+    ],
+    "key_points": [
+      "L’enquête sur la mort d’un adolescent de 17 ans en marge des célébrations du deuxième sacre du Paris Saint-Germain en Ligue des champions connaît une avancée judiciaire."
+    ],
+    "telegram_summary": "L’enquête sur la mort d’un adolescent de 17 ans en marge des célébrations du deuxième sacre du Paris Saint-Germain en Ligue des champions connaît une avancée judiciaire. Selon les informations (…)",
+    "link": "https://www.footmercato.net/a4775955232807432121-psg-cinq-personnes-ecrouees-apres-la-mort-dun-adolescent-lors-du-deuxieme-sacre-europeen",
+    "source_url": "https://www.footmercato.net/a4775955232807432121-psg-cinq-personnes-ecrouees-apres-la-mort-dun-adolescent-lors-du-deuxieme-sacre-europeen",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c80ceb6acb579c6",
+    "published": "2026-11-29T07:54:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworld743101-6987c4f38268e.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworld743101-6987c4f38268e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "eda9a3a52a1f528f",
+    "title": "AS Monaco : Les nouvelles ne sont pas bonnes pour Paris Brunner, une longue indisponibilité se dessine",
+    "summary": "Paris Brunner devrait manquer trois mois de compétition à en croire les informations de L'Équipe.",
+    "summary_short": "Paris Brunner devrait manquer trois mois de compétition à en croire les informations de L'Équipe.",
+    "content": "Paris Brunner devrait manquer trois mois de compétition à en croire les informations de L'Équipe.",
+    "paragraphs": [
+      "Paris Brunner devrait manquer trois mois de compétition à en croire les informations de L'Équipe."
+    ],
+    "key_points": [
+      "Paris Brunner devrait manquer trois mois de compétition à en croire les informations de L'Équipe."
+    ],
+    "telegram_summary": "Paris Brunner devrait manquer trois mois de compétition à en croire les informations de L'Équipe.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-les-nouvelles-ne-sont-pas-bonnes-pour-paris-brunner-une-longue-indisponibilite-se-dessine-547407.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-les-nouvelles-ne-sont-pas-bonnes-pour-paris-brunner-une-longue-indisponibilite-se-dessine-547407.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eda9a3a52a1f528f",
+    "published": "2026-11-29T07:48:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261121223849-3571.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261121223849-3571.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ec0e2ea4b96fa659",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9e85715my6zo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec0e2ea4b96fa659",
+    "published": "2026-11-29T07:39:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "cf37357c7cab14fa",
     "title": "PSG : Les fortes confidences de Luis Campos sur ses problèmes de santé et sa mise au point musclée sur le mercato",
     "summary": "Quelques heures après la victoire du PSG face au FC Lorient, dans la nuit de samedi à dimanche, Luis Campos a pris la parole sur X.",
@@ -1374,66 +1483,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "b750e4739677a212",
-    "title": "Who am I? Guess Premier League star No 132",
-    "summary": "Work out the identity of today's player in as few attempts as possible.",
-    "summary_short": "Work out the identity of today's player in as few attempts as possible.",
-    "content": "Work out the identity of today's player in as few attempts as possible.",
-    "paragraphs": [
-      "Work out the identity of today's player in as few attempts as possible."
-    ],
-    "key_points": [
-      "Work out the identity of today's player in as few attempts as possible."
-    ],
-    "telegram_summary": "Work out the identity of today's player in as few attempts as possible.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c8r4ge25eg30o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c8r4ge25eg30o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b750e4739677a212",
-    "published": "2026-11-29T07:17:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb38/live/55cf7c10-85b2-11f1-926f-c90d1bcfbc84.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb38/live/55cf7c10-85b2-11f1-926f-c90d1bcfbc84.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50610420",
-      "url": "https://www.espn.com/soccer/story/_/id/50610420/cole-palmer-best-no-10-premier-league-says-tosin",
-      "published": "2026-11-27T10:07:07Z",
-      "score": 0.222,
-      "matched_terms": [
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [],
-      "athletes": [
-        "Cole Palmer",
-        "Tosin Adarabioyo"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-29T07:40:14.841118+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "7f2061d5c60da6d3",
@@ -1554,8 +1603,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cmn4k7vdqx4vo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c974271e572b559e",
     "published": "2026-11-29T06:08:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff56/live/93a2e1a0-ea73-11f1-a828-d384c0290f6b.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/803b/live/1bbc2af0-ebc4-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/803b/live/1bbc2af0-ebc4-11f1-a094-5fdc692f3e33.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1912,7 +1961,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T07:40:14.841118+00:00"
+      "checked_at": "2026-11-29T08:10:13.943789+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2090,108 +2139,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "80efbdb48773b8dd",
-    "title": "\"Marseillais sales singes\" : la banderole raciste des supporters de la Lazio contre ceux de l’OM",
-    "summary": "Ce samedi, quelques heures avant la rencontre de Serie A entre le Torino et la Lazio (1-2), les ultras romains ont déployé une banderole à caractère raciste visant les fans marseillais.",
-    "summary_short": "Ce samedi, quelques heures avant la rencontre de Serie A entre le Torino et la Lazio (1-2), les ultras romains ont déployé une banderole à caractère raciste visant les fans marseillais.",
-    "content": "Ce samedi, quelques heures avant la rencontre de Serie A entre le Torino et la Lazio (1-2), les ultras romains ont déployé une banderole à caractère raciste visant les fans marseillais. « Marseillais, (…)",
-    "paragraphs": [
-      "Ce samedi, quelques heures avant la rencontre de Serie A entre le Torino et la Lazio (1-2), les ultras romains ont déployé une banderole à caractère raciste visant les fans marseillais. « Marseillais, (…)"
-    ],
-    "key_points": [
-      "Ce samedi, quelques heures avant la rencontre de Serie A entre le Torino et la Lazio (1-2), les ultras romains ont déployé une banderole à caractère raciste visant les fans marseillais."
-    ],
-    "telegram_summary": "Ce samedi, quelques heures avant la rencontre de Serie A entre le Torino et la Lazio (1-2), les ultras romains ont déployé une banderole à caractère raciste visant les fans marseillais.",
-    "link": "https://www.footmercato.net/a6689741947245935151-marseillais-sales-singes-la-banderole-raciste-des-supporters-de-la-lazio-contre-ceux-de-lom",
-    "source_url": "https://www.footmercato.net/a6689741947245935151-marseillais-sales-singes-la-banderole-raciste-des-supporters-de-la-lazio-contre-ceux-de-lom",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80efbdb48773b8dd",
-    "published": "2026-11-28T23:08:39+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine423701.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine423701.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "bf2956d48b51f3d2",
-    "title": "« Cet arbitre aime montrer qu’il est un phénomène » : José Mourinho allume l’arbitre et l’équipe d’Alavés !",
-    "summary": "Battu à domicile par Alavés (1-2), le Real Madrid a vécu une soirée cauchemardesque au Santiago-Bernabéu. Furieux contre l’arbitrage de Soto Grado, José Mourinho n’a pas mâché ses mots après la (…)",
-    "summary_short": "Battu à domicile par Alavés (1-2), le Real Madrid a vécu une soirée cauchemardesque au Santiago-Bernabéu. Furieux contre l’arbitrage de Soto Grado, José Mourinho n’a pas mâché ses mots après la (…)",
-    "content": "Battu à domicile par Alavés (1-2), le Real Madrid a vécu une soirée cauchemardesque au Santiago-Bernabéu. Furieux contre l’arbitrage de Soto Grado, José Mourinho n’a pas mâché ses mots après la (…)",
-    "paragraphs": [
-      "Battu à domicile par Alavés (1-2), le Real Madrid a vécu une soirée cauchemardesque au Santiago-Bernabéu. Furieux contre l’arbitrage de Soto Grado, José Mourinho n’a pas mâché ses mots après la (…)"
-    ],
-    "key_points": [
-      "Battu à domicile par Alavés (1-2), le Real Madrid a vécu une soirée cauchemardesque au Santiago-Bernabéu.",
-      "Furieux contre l’arbitrage de Soto Grado, José Mourinho n’a pas mâché ses mots après la (…)"
-    ],
-    "telegram_summary": "Battu à domicile par Alavés (1-2), le Real Madrid a vécu une soirée cauchemardesque au Santiago-Bernabéu. Furieux contre l’arbitrage de Soto Grado, José Mourinho n’a pas mâché ses mots après la (…)",
-    "link": "https://www.footmercato.net/a13788862882766688-cet-arbitre-aime-montrer-quil-est-un-phenomene-jose-mourinho-allume-larbitre-et-lequipe-alaves",
-    "source_url": "https://www.footmercato.net/a13788862882766688-cet-arbitre-aime-montrer-quil-est-un-phenomene-jose-mourinho-allume-larbitre-et-lequipe-alaves",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bf2956d48b51f3d2",
-    "published": "2026-11-28T22:55:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhoamical.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhoamical.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c7d5f11645874a99",
-    "title": "Ex-OL : \"Ma meilleure expérience en club\", Toko-Ekambi déclare sa flamme",
-    "summary": "L'ancien joueur de Lyon et d'Angers est revenu sur son passage au Groupama Stadium dans une interview.",
-    "summary_short": "L'ancien joueur de Lyon et d'Angers est revenu sur son passage au Groupama Stadium dans une interview.",
-    "content": "L'ancien joueur de Lyon et d'Angers est revenu sur son passage au Groupama Stadium dans une interview.",
-    "paragraphs": [
-      "L'ancien joueur de Lyon et d'Angers est revenu sur son passage au Groupama Stadium dans une interview."
-    ],
-    "key_points": [
-      "L'ancien joueur de Lyon et d'Angers est revenu sur son passage au Groupama Stadium dans une interview."
-    ],
-    "telegram_summary": "L'ancien joueur de Lyon et d'Angers est revenu sur son passage au Groupama Stadium dans une interview.",
-    "link": "https://www.onzemondial.com/ligue-1/ex-ol-ma-meilleure-experience-en-club-toko-ekambi-1011910",
-    "source_url": "https://www.onzemondial.com/ligue-1/ex-ol-ma-meilleure-experience-en-club-toko-ekambi-1011910",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c7d5f11645874a99",
-    "published": "2026-11-28T22:55:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011910/411765/1200-L-ex-ol-ma-meilleure-exprience-en-club-toko-ekambi-dclare-sa-flamme.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011910/411765/1200-L-ex-ol-ma-meilleure-exprience-en-club-toko-ekambi-dclare-sa-flamme.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
