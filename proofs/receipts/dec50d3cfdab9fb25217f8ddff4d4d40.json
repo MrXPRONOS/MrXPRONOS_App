@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-c899e8c8f8fac1f2:1X",
+    "recorded_at_utc": "2026-11-29T00:14:47+00:00",
+    "kickoff_utc": "2026-11-30T18:00:00+00:00",
+    "fixture": {
+      "home_team": "Académica Coimbra",
+      "away_team": "Torreense",
+      "league": "Liga Portugal 2"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 79.6,
+      "odds": 1.422,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "8376b33625855bf2a2ea2b151ae84c3333d7f1bafbdac6a5ddd7ea5a5dc3afc2"
+}

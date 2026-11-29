@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-2d9b16b395fcad9b:UNDER_35",
+    "recorded_at_utc": "2026-11-29T00:14:47+00:00",
+    "kickoff_utc": "2026-11-29T15:15:00+00:00",
+    "fixture": {
+      "home_team": "Mallorca",
+      "away_team": "CD Castellón",
+      "league": "Spanish Segunda Division"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.0,
+      "odds": 1.383,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "0a4da835f6fb28bf60e205c58133498752b0a70dcf496794fc5a33a2a107b487"
+}
