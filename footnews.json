@@ -86,7 +86,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -389,7 +389,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -489,7 +489,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -530,41 +530,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "326428c32dce1429",
-    "title": "LOSC : le coup de gueule cinglant d’Olivier Létang après la défaite contre Le Mans",
-    "summary": "Pour Olivier Létang, le match entre le LOSC et Le Mans avait une saveur particulière hier soir. Originaire de la ville sarthoise, le président lillois a pu retrouver quelques visages familiers, mais (…)",
-    "summary_short": "Pour Olivier Létang, le match entre le LOSC et Le Mans avait une saveur particulière hier soir. Originaire de la ville sarthoise, le président lillois a pu retrouver quelques visages familiers, mais (…)",
-    "content": "Pour Olivier Létang, le match entre le LOSC et Le Mans avait une saveur particulière hier soir. Originaire de la ville sarthoise, le président lillois a pu retrouver quelques visages familiers, mais (…)",
-    "paragraphs": [
-      "Pour Olivier Létang, le match entre le LOSC et Le Mans avait une saveur particulière hier soir. Originaire de la ville sarthoise, le président lillois a pu retrouver quelques visages familiers, mais (…)"
-    ],
-    "key_points": [
-      "Pour Olivier Létang, le match entre le LOSC et Le Mans avait une saveur particulière hier soir.",
-      "Originaire de la ville sarthoise, le président lillois a pu retrouver quelques visages familiers, mais (…)"
-    ],
-    "telegram_summary": "Pour Olivier Létang, le match entre le LOSC et Le Mans avait une saveur particulière hier soir. Originaire de la ville sarthoise, le président lillois a pu retrouver quelques visages familiers, mais (…)",
-    "link": "https://www.footmercato.net/a1484346291906797382-losc-le-coup-de-gueule-cinglant-dolivier-letang",
-    "source_url": "https://www.footmercato.net/a1484346291906797382-losc-le-coup-de-gueule-cinglant-dolivier-letang",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=326428c32dce1429",
-    "published": "2026-11-29T10:41:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecial865498-1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecial865498-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "55e1725e195a343e",
@@ -641,40 +606,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "826835663642d796",
-    "title": "Uruguay : Muslera raccroche (officiel)",
-    "summary": "Véritable légende de l'Uruguay ou encore de Galatasaray, Fernando Muslera (40 ans) a annoncé la fin de sa carrière suite à la défaite d'Estudiantes de......",
-    "summary_short": "Véritable légende de l'Uruguay ou encore de Galatasaray, Fernando Muslera (40 ans) a annoncé la fin de sa carrière suite à la défaite d'Estudiantes de......",
-    "content": "Véritable légende de l'Uruguay ou encore de Galatasaray, Fernando Muslera (40 ans) a annoncé la fin de sa carrière suite à la défaite d'Estudiantes de......",
-    "paragraphs": [
-      "Véritable légende de l'Uruguay ou encore de Galatasaray, Fernando Muslera (40 ans) a annoncé la fin de sa carrière suite à la défaite d'Estudiantes de......"
-    ],
-    "key_points": [
-      "Véritable légende de l'Uruguay ou encore de Galatasaray, Fernando Muslera (40 ans) a annoncé la fin de sa carrière suite à la défaite d'Estudiantes de......"
-    ],
-    "telegram_summary": "Véritable légende de l'Uruguay ou encore de Galatasaray, Fernando Muslera (40 ans) a annoncé la fin de sa carrière suite à la défaite d'Estudiantes de......",
-    "link": "https://www.maxifoot.fr/uruguay/muslera-raccroche-officiel-foot-468614.htm",
-    "source_url": "https://www.maxifoot.fr/uruguay/muslera-raccroche-officiel-foot-468614.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=826835663642d796",
-    "published": "2026-11-29T09:16:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468614.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468614.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "0e84defba8d3fc54",
@@ -1434,6 +1365,306 @@
     "quality_score": 86
   },
   {
+    "slug": "77d16a8ccc0fa80b",
+    "title": "Maroc : le FC Barcelone veut piocher à l’Académie Mohammed VI",
+    "summary": "Selon différents médias catalans, le FC Barcelone s’intéresse à l’un des gros espoirs de l’Académie Mohamed VI.Ces dernières années, le Maroc a clairement franchi un cap sur la scène internationale, (…)",
+    "summary_short": "Selon différents médias catalans, le FC Barcelone s’intéresse à l’un des gros espoirs de l’Académie Mohamed VI.Ces dernières années, le Maroc a clairement franchi un cap sur la scène internationale, (…)",
+    "content": "Selon différents médias catalans, le FC Barcelone s’intéresse à l’un des gros espoirs de l’Académie Mohamed VI.Ces dernières années, le Maroc a clairement franchi un cap sur la scène internationale, (…)",
+    "paragraphs": [
+      "Selon différents médias catalans, le FC Barcelone s’intéresse à l’un des gros espoirs de l’Académie Mohamed VI.Ces dernières années, le Maroc a clairement franchi un cap sur la scène internationale, (…)"
+    ],
+    "key_points": [
+      "Selon différents médias catalans, le FC Barcelone s’intéresse à l’un des gros espoirs de l’Académie Mohamed VI.Ces dernières années, le Maroc a clairement franchi un cap sur la scène internationale, (…)"
+    ],
+    "telegram_summary": "Selon différents médias catalans, le FC Barcelone s’intéresse à l’un des gros espoirs de l’Académie Mohamed VI.Ces dernières années, le Maroc a clairement franchi un cap sur la scène internationale, (…)",
+    "link": "https://www.footmercato.net/a5962060713601398529-maroc-le-fc-barcelone-veut-piocher-a-lacademie-mohammed-vi",
+    "source_url": "https://www.footmercato.net/a5962060713601398529-maroc-le-fc-barcelone-veut-piocher-a-lacademie-mohammed-vi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77d16a8ccc0fa80b",
+    "published": "2026-11-29T15:01:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barcelonasabah.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barcelonasabah.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "8b2675a274a6505b",
+    "title": "Police at Man Utd training ground over fan protest",
+    "summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+    "summary_short": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+    "content": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+    "paragraphs": [
+      "Police say the protest at Manchester United's Carrington training ground passed peacefully."
+    ],
+    "key_points": [
+      "Police say the protest at Manchester United's Carrington training ground passed peacefully."
+    ],
+    "telegram_summary": "Police say the protest at Manchester United's Carrington training ground passed peacefully.",
+    "link": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqlyklkdkg3eo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8b2675a274a6505b",
+    "published": "2026-11-29T14:59:24+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c7d/live/400cefd0-ec04-11f1-869f-09f725991889.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "82bb8c7a091cce78",
+    "title": "OM : Amine Gouiri affole les compteurs et égale une performance d'André-Pierre Gignac vieille de près de 13 ans",
+    "summary": "Amine Gouiri a encore trouvé le chemin des filets dans cette première période contre l'AJ Auxerre.",
+    "summary_short": "Amine Gouiri a encore trouvé le chemin des filets dans cette première période contre l'AJ Auxerre.",
+    "content": "Amine Gouiri a encore trouvé le chemin des filets dans cette première période contre l'AJ Auxerre.",
+    "paragraphs": [
+      "Amine Gouiri a encore trouvé le chemin des filets dans cette première période contre l'AJ Auxerre."
+    ],
+    "key_points": [
+      "Amine Gouiri a encore trouvé le chemin des filets dans cette première période contre l'AJ Auxerre."
+    ],
+    "telegram_summary": "Amine Gouiri a encore trouvé le chemin des filets dans cette première période contre l'AJ Auxerre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-gouiri-affole-les-compteurs-et-egale-une-performance-d-andre-pierre-gignac-vieille-de-pres-de-13-ans-547447.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-gouiri-affole-les-compteurs-et-egale-une-performance-d-andre-pierre-gignac-vieille-de-pres-de-13-ans-547447.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82bb8c7a091cce78",
+    "published": "2026-11-29T14:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261101221221-2311.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261101221221-2311.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "6f2b3122745da05b",
+    "title": "Moyes praises 'excellent' Everton players after derby draw",
+    "summary": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+    "summary_short": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+    "content": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+    "paragraphs": [
+      "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby."
+    ],
+    "key_points": [
+      "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby."
+    ],
+    "telegram_summary": "Everton manager David Moyes says his players delivered some \"excellent performances\" as they fought back to earn a draw in the Merseyside derby.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c50mdlepwvg4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f2b3122745da05b",
+    "published": "2026-11-29T14:51:19+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3f3/live/d1530f40-ec01-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c3f3/live/d1530f40-ec01-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50632276",
+      "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
+      "published": "2026-11-29T14:58:39Z",
+      "score": 0.25,
+      "matched_terms": [
+        "derby",
+        "draw",
+        "everton"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Everton",
+        "Liverpool"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1f3427adaea715b9",
+    "title": "Bayern Munich : Manuel Neuer annonce la fin de sa carrière à la fin de la saison !",
+    "summary": "Champion du Monde en 2014 avec l'Allemagne et aujourd'hui âgé de 40 ans, Manuel Neuer, le gardien du Bayern Munich, où il n'est pas loin de franchir la barre des 400 matches joués, devrait mettre un…",
+    "summary_short": "Champion du Monde en 2014 avec l'Allemagne et aujourd'hui âgé de 40 ans, Manuel Neuer, le gardien du Bayern Munich, où il n'est pas loin de franchir la barre des 400 matches joués, devrait mettre un…",
+    "content": "Champion du Monde en 2014 avec l'Allemagne et aujourd'hui âgé de 40 ans, Manuel Neuer, le gardien du Bayern Munich, où il n'est pas loin de franchir la barre des 400 matches joués, devrait mettre un…",
+    "paragraphs": [
+      "Champion du Monde en 2014 avec l'Allemagne et aujourd'hui âgé de 40 ans, Manuel Neuer, le gardien du Bayern Munich, où il n'est pas loin de franchir la barre des 400 matches joués, devrait mettre un…"
+    ],
+    "key_points": [
+      "Champion du Monde en 2014 avec l'Allemagne et aujourd'hui âgé de 40 ans, Manuel Neuer, le gardien du Bayern Munich, où il n'est pas loin de franchir la barre des 400 matches joués, devrait mettre un…"
+    ],
+    "telegram_summary": "Champion du Monde en 2014 avec l'Allemagne et aujourd'hui âgé de 40 ans, Manuel Neuer, le gardien du Bayern Munich, où il n'est pas loin de franchir la barre des 400 matches joués, devrait mettre un…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-bayern-munich-manuel-neuer-annonce-la-fin-de-sa-carriere-a-la-fin-de-la-saison-547446.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bayern-munich-manuel-neuer-annonce-la-fin-de-sa-carriere-a-la-fin-de-la-saison-547446.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f3427adaea715b9",
+    "published": "2026-11-29T14:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251104084158-9117.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251104084158-9117.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e94a46f5673ee129",
+    "title": "Bayern Munich : le légendaire Manuel Neuer annonce sa retraite pour la fin de saison",
+    "summary": "Ce qui dessinait est désormais acté. À 40 ans, Manuel Neuer vient d’annoncer qu’il prendrait sa retraite à l’issue de son contrat, lequel expirera en juin prochain (il aura 41 ans en mars).",
+    "summary_short": "Ce qui dessinait est désormais acté. À 40 ans, Manuel Neuer vient d’annoncer qu’il prendrait sa retraite à l’issue de son contrat, lequel expirera en juin prochain (il aura 41 ans en mars).",
+    "content": "Ce qui dessinait est désormais acté. À 40 ans, Manuel Neuer vient d’annoncer qu’il prendrait sa retraite à l’issue de son contrat, lequel expirera en juin prochain (il aura 41 ans en mars). Souvent (…)",
+    "paragraphs": [
+      "Ce qui dessinait est désormais acté. À 40 ans, Manuel Neuer vient d’annoncer qu’il prendrait sa retraite à l’issue de son contrat, lequel expirera en juin prochain (il aura 41 ans en mars). Souvent (…)"
+    ],
+    "key_points": [
+      "Ce qui dessinait est désormais acté.",
+      "À 40 ans, Manuel Neuer vient d’annoncer qu’il prendrait sa retraite à l’issue de son contrat, lequel expirera en juin prochain (il aura 41 ans en mars)."
+    ],
+    "telegram_summary": "Ce qui dessinait est désormais acté. À 40 ans, Manuel Neuer vient d’annoncer qu’il prendrait sa retraite à l’issue de son contrat, lequel expirera en juin prochain (il aura 41 ans en mars).",
+    "link": "https://www.footmercato.net/a2187194588881358363-bayern-munich-le-legendaire-manuel-neuer-annonce-a-la-retraite-a-la-fin-de-la-saison",
+    "source_url": "https://www.footmercato.net/a2187194588881358363-bayern-munich-le-legendaire-manuel-neuer-annonce-a-la-retraite-a-la-fin-de-la-saison",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e94a46f5673ee129",
+    "published": "2026-11-29T14:49:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/sven-ulreich-manuel-neuer-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/sven-ulreich-manuel-neuer-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5b33c76d431c025e",
+    "title": "Point not good enough for Liverpool - Iraola",
+    "summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+    "summary_short": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+    "content": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+    "paragraphs": [
+      "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1."
+    ],
+    "key_points": [
+      "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1."
+    ],
+    "telegram_summary": "Liverpool's Andoni Iraola says a draw was not \"a good result for us\" after the Merseyside derby finished 1-1.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqd01d9k4k0zo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5b33c76d431c025e",
+    "published": "2026-11-29T14:45:28+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ae3/live/4c7c1a00-ec01-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "1a983b376ed9c647",
+    "title": "OM : encore buteur face à Auxerre, la folle série de Gouiri sous Genesio",
+    "summary": "En pleine confiance, Amine Gouiri enchaîne les buts avec l'OM et confirme semaine après semaine son statut d'homme fort de l'attaque marseillaise.",
+    "summary_short": "En pleine confiance, Amine Gouiri enchaîne les buts avec l'OM et confirme semaine après semaine son statut d'homme fort de l'attaque marseillaise.",
+    "content": "En pleine confiance, Amine Gouiri enchaîne les buts avec l'OM et confirme semaine après semaine son statut d'homme fort de l'attaque marseillaise.",
+    "paragraphs": [
+      "En pleine confiance, Amine Gouiri enchaîne les buts avec l'OM et confirme semaine après semaine son statut d'homme fort de l'attaque marseillaise."
+    ],
+    "key_points": [
+      "En pleine confiance, Amine Gouiri enchaîne les buts avec l'OM et confirme semaine après semaine son statut d'homme fort de l'attaque marseillaise."
+    ],
+    "telegram_summary": "En pleine confiance, Amine Gouiri enchaîne les buts avec l'OM et confirme semaine après semaine son statut d'homme fort de l'attaque marseillaise.",
+    "link": "https://www.onzemondial.com/ligue-1/om-encore-buteur-face-a-auxerre-la-folle-serie-de-gouiri-sous-genesio-1012140",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-encore-buteur-face-a-auxerre-la-folle-serie-de-gouiri-sous-genesio-1012140",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a983b376ed9c647",
+    "published": "2026-11-29T14:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012140/411822/1200-L-om-encore-buteur-face-auxerre-la-folle-srie-de-gouiri-sous-genesio.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012140/411822/1200-L-om-encore-buteur-face-auxerre-la-folle-srie-de-gouiri-sous-genesio.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "c9218045f36539d6",
     "title": "« GTA, GTA »... La réaction géniale des joueurs du Mans après le cadeau de Videira",
     "summary": "Après leur deuxième victoire consécutive en Ligue 1 face au LOSC pour la journée 12 de Ligue 1, les joueurs du Mans ont célébré leur succès dans une ambiance festive, notamment après une annonce inattendue de leur entraîneur Patrick Videira.",
@@ -1521,7 +1752,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1666,9 +1897,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50620956",
-      "url": "https://www.espn.com/soccer/story/_/id/50620956/liverpool-everton-meryseside-james-tarkowski",
-      "published": "2026-11-28T13:44:54Z",
+      "article_id": "50632276",
+      "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
+      "published": "2026-11-29T14:58:39Z",
       "score": 0.2,
       "matched_terms": [
         "derby",
@@ -1682,15 +1913,13 @@
         "Everton",
         "Liverpool"
       ],
-      "athletes": [
-        "James Tarkowski"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1761,9 +1990,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50620956",
-      "url": "https://www.espn.com/soccer/story/_/id/50620956/liverpool-everton-meryseside-james-tarkowski",
-      "published": "2026-11-28T13:44:54Z",
+      "article_id": "50632276",
+      "url": "https://www.espn.com/soccer/story/_/id/50632276/everton-liverpool-merseyside-derby-frimpong",
+      "published": "2026-11-29T14:58:39Z",
       "score": 0.231,
       "matched_terms": [
         "derby",
@@ -1777,15 +2006,13 @@
         "Everton",
         "Liverpool"
       ],
-      "athletes": [
-        "James Tarkowski"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1885,7 +2112,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
+      "checked_at": "2026-11-29T15:09:59.725235+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2099,237 +2326,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4b5d01ed5c823ef7",
-    "title": "Barça : Liverpool lance l’offensive pour Alejandro Baldé",
-    "summary": "Liverpool passe à l’offensive pour s’attacher les services d’Alejandro Baldé dès le prochain mercato hivernal, en quête de renforts sur le flanc gauche de sa défense. D’après les informations du (…)",
-    "summary_short": "Liverpool passe à l’offensive pour s’attacher les services d’Alejandro Baldé dès le prochain mercato hivernal, en quête de renforts sur le flanc gauche de sa défense. D’après les informations du (…)",
-    "content": "Liverpool passe à l’offensive pour s’attacher les services d’Alejandro Baldé dès le prochain mercato hivernal, en quête de renforts sur le flanc gauche de sa défense. D’après les informations du (…)",
-    "paragraphs": [
-      "Liverpool passe à l’offensive pour s’attacher les services d’Alejandro Baldé dès le prochain mercato hivernal, en quête de renforts sur le flanc gauche de sa défense. D’après les informations du (…)"
-    ],
-    "key_points": [
-      "Liverpool passe à l’offensive pour s’attacher les services d’Alejandro Baldé dès le prochain mercato hivernal, en quête de renforts sur le flanc gauche de sa défense."
-    ],
-    "telegram_summary": "Liverpool passe à l’offensive pour s’attacher les services d’Alejandro Baldé dès le prochain mercato hivernal, en quête de renforts sur le flanc gauche de sa défense. D’après les informations du (…)",
-    "link": "https://www.footmercato.net/a3302205135579611279-barca-liverpool-lance-loffensive-pour-alejandro-balde",
-    "source_url": "https://www.footmercato.net/a3302205135579611279-barca-liverpool-lance-loffensive-pour-alejandro-balde",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b5d01ed5c823ef7",
-    "published": "2026-11-29T12:37:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/balde-2526-68dd134355933.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/balde-2526-68dd134355933.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "acc5346a2563e891",
-    "title": "Liga : José Mourinho s’en prend encore à l’arbitrage après la défaite du Real Madrid face au Deportivo Alavés et l’expulsion de Jude Bellingham",
-    "summary": "La répétition sans le comique. Après la défaite du Real Madrid contre Alavés samedi soir (1-2), José Mourinho…",
-    "summary_short": "La répétition sans le comique. Après la défaite du Real Madrid contre Alavés samedi soir (1-2), José Mourinho…",
-    "content": "La répétition sans le comique. Après la défaite du Real Madrid contre Alavés samedi soir (1-2), José Mourinho…",
-    "paragraphs": [
-      "La répétition sans le comique. Après la défaite du Real Madrid contre Alavés samedi soir (1-2), José Mourinho…"
-    ],
-    "key_points": [
-      "Après la défaite du Real Madrid contre Alavés samedi soir (1-2), José Mourinho…"
-    ],
-    "telegram_summary": "La répétition sans le comique. Après la défaite du Real Madrid contre Alavés samedi soir (1-2), José Mourinho…",
-    "link": "https://www.sofoot.com/breves/liga-jose-mourinho-sen-prend-encore-a-larbitrage-apres-la-defaite-du-real-madrid-face-au-deportivo-alaves-et-lexpulsion-de-jude-bellingham",
-    "source_url": "https://www.sofoot.com/breves/liga-jose-mourinho-sen-prend-encore-a-larbitrage-apres-la-defaite-du-real-madrid-face-au-deportivo-alaves-et-lexpulsion-de-jude-bellingham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=acc5346a2563e891",
-    "published": "2026-11-29T12:29:15+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29132306/15438519.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29132306/15438519.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50625823",
-      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
-      "published": "2026-11-28T22:33:37Z",
-      "score": 0.222,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Alavés",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-29T14:40:14.067314+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "9d790f46e4500b0b",
-    "title": "Comment le promu manceau est devenu la terreur des cadors de Ligue 1 ?",
-    "summary": "Battu seulement par le PSG parmi les clubs du TOP 9 de Ligue 1, Le Mans a étiré sa folle série hier soir en s’imposant face à Lille (2-1). Une réussite qui ne doit rien au hasard.L’incroyable est (…)",
-    "summary_short": "Battu seulement par le PSG parmi les clubs du TOP 9 de Ligue 1, Le Mans a étiré sa folle série hier soir en s’imposant face à Lille (2-1). Une réussite qui ne doit rien au hasard.L’incroyable est (…)",
-    "content": "Battu seulement par le PSG parmi les clubs du TOP 9 de Ligue 1, Le Mans a étiré sa folle série hier soir en s’imposant face à Lille (2-1). Une réussite qui ne doit rien au hasard.L’incroyable est (…)",
-    "paragraphs": [
-      "Battu seulement par le PSG parmi les clubs du TOP 9 de Ligue 1, Le Mans a étiré sa folle série hier soir en s’imposant face à Lille (2-1). Une réussite qui ne doit rien au hasard.L’incroyable est (…)"
-    ],
-    "key_points": [
-      "Battu seulement par le PSG parmi les clubs du TOP 9 de Ligue 1, Le Mans a étiré sa folle série hier soir en s’imposant face à Lille (2-1).",
-      "Une réussite qui ne doit rien au hasard.L’incroyable est (…)"
-    ],
-    "telegram_summary": "Battu seulement par le PSG parmi les clubs du TOP 9 de Ligue 1, Le Mans a étiré sa folle série hier soir en s’imposant face à Lille (2-1). Une réussite qui ne doit rien au hasard.L’incroyable est (…)",
-    "link": "https://www.footmercato.net/a6275606275060456293-comment-le-promu-manceau-est-devenu-la-terreur-des-cadors-de-ligue-1",
-    "source_url": "https://www.footmercato.net/a6275606275060456293-comment-le-promu-manceau-est-devenu-la-terreur-des-cadors-de-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d790f46e4500b0b",
-    "published": "2026-11-29T12:19:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo816163-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo816163-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a8e8ec8c9ad9bcd0",
-    "title": "AJ Auxerre : Cinq absents et un retour dans le groupe de l'AJA pour la réception de l'OM",
-    "summary": "Le groupe de l'AJ Auxerre pour la réception de l'Olympique de Marseille (J12 Ligue 1), ce dimanche 29 novembre.",
-    "summary_short": "Le groupe de l'AJ Auxerre pour la réception de l'Olympique de Marseille (J12 Ligue 1), ce dimanche 29 novembre.",
-    "content": "Le groupe de l'AJ Auxerre pour la réception de l'Olympique de Marseille (J12 Ligue 1), ce dimanche 29 novembre.",
-    "paragraphs": [
-      "Le groupe de l'AJ Auxerre pour la réception de l'Olympique de Marseille (J12 Ligue 1), ce dimanche 29 novembre."
-    ],
-    "key_points": [
-      "Le groupe de l'AJ Auxerre pour la réception de l'Olympique de Marseille (J12 Ligue 1), ce dimanche 29 novembre."
-    ],
-    "telegram_summary": "Le groupe de l'AJ Auxerre pour la réception de l'Olympique de Marseille (J12 Ligue 1), ce dimanche 29 novembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-cinq-absents-et-un-retour-dans-le-groupe-de-l-aja-pour-la-reception-de-l-om-547432.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-cinq-absents-et-un-retour-dans-le-groupe-de-l-aja-pour-la-reception-de-l-om-547432.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8e8ec8c9ad9bcd0",
-    "published": "2026-11-29T12:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260313221751-9307.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260313221751-9307.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "09152a5e8e2cb001",
-    "title": "Bristol Rovers sack Evans after latest home defeat",
-    "summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-    "summary_short": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-    "content": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-    "paragraphs": [
-      "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers."
-    ],
-    "key_points": [
-      "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers."
-    ],
-    "telegram_summary": "Bristol Rovers part company with manager Steve Evans following a 10th defeat of the season against Tranmere Rovers.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwkgry7e4g39o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09152a5e8e2cb001",
-    "published": "2026-11-29T12:03:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1151/live/4212e5e0-ebec-11f1-a13d-afbe46c7013a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1151/live/4212e5e0-ebec-11f1-a13d-afbe46c7013a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "7fb54d590a106b39",
-    "title": "\"Le grand responsable des pires soirées du Real Madrid\" ... La presse madrilène sans pitié avec Vinicius",
-    "summary": "Vinicius Jr n'est pas épargné par la presse espagnole au lendemain de la défaite du Real Madrid à domicile contre Alavés. Pour les journalistes, José Mourinho s'est trompé.",
-    "summary_short": "Vinicius Jr n'est pas épargné par la presse espagnole au lendemain de la défaite du Real Madrid à domicile contre Alavés. Pour les journalistes, José Mourinho s'est trompé.",
-    "content": "Vinicius Jr n'est pas épargné par la presse espagnole au lendemain de la défaite du Real Madrid à domicile contre Alavés. Pour les journalistes, José Mourinho s'est trompé.",
-    "paragraphs": [
-      "Vinicius Jr n'est pas épargné par la presse espagnole au lendemain de la défaite du Real Madrid à domicile contre Alavés. Pour les journalistes, José Mourinho s'est trompé."
-    ],
-    "key_points": [
-      "Vinicius Jr n'est pas épargné par la presse espagnole au lendemain de la défaite du Real Madrid à domicile contre Alavés.",
-      "Pour les journalistes, José Mourinho s'est trompé."
-    ],
-    "telegram_summary": "Vinicius Jr n'est pas épargné par la presse espagnole au lendemain de la défaite du Real Madrid à domicile contre Alavés. Pour les journalistes, José Mourinho s'est trompé.",
-    "link": "https://www.onzemondial.com/liga/le-grand-responsable-des-pires-soirees-du-real-madrid-la-presse-madrilene-sans-pitie-avec-vinicius-1012069",
-    "source_url": "https://www.onzemondial.com/liga/le-grand-responsable-des-pires-soirees-du-real-madrid-la-presse-madrilene-sans-pitie-avec-vinicius-1012069",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7fb54d590a106b39",
-    "published": "2026-11-29T12:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012069/411803/1200-L-le-grand-responsable-des-pires-soires-du-real-madrid-la-presse-madrilne-sans-piti-avec-vinicius.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012069/411803/1200-L-le-grand-responsable-des-pires-soires-du-real-madrid-la-presse-madrilne-sans-piti-avec-vinicius.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
