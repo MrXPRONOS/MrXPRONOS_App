@@ -363,7 +363,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T00:10:17.099929+00:00"
+      "checked_at": "2026-11-29T00:40:14.381632+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1094,6 +1094,41 @@
     "quality_score": 83
   },
   {
+    "slug": "5c4604f1220fb692",
+    "title": "PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne",
+    "summary": "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but. Une prestation rassurante pour Luis Enrique, (…)",
+    "summary_short": "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but. Une prestation rassurante pour Luis Enrique, (…)",
+    "content": "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but. Une prestation rassurante pour Luis Enrique, (…)",
+    "paragraphs": [
+      "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but. Une prestation rassurante pour Luis Enrique, (…)"
+    ],
+    "key_points": [
+      "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but.",
+      "Une prestation rassurante pour Luis Enrique, (…)"
+    ],
+    "telegram_summary": "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but. Une prestation rassurante pour Luis Enrique, (…)",
+    "link": "https://www.footmercato.net/a7605779365530347143-psg-ousmane-dembele-reprend-les-commandes-de-lattaque-parisienne",
+    "source_url": "https://www.footmercato.net/a7605779365530347143-psg-ousmane-dembele-reprend-les-commandes-de-lattaque-parisienne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5c4604f1220fb692",
+    "published": "2026-11-29T00:29:38+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo816217-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo816217-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "93279cc530db046e",
     "title": "What Farke is doing right at Leeds United",
     "summary": "Kasper Schmeichel and Danny Murphy talk about how Daniel Farke has got Leeds United playing so well as they get another good win in the Premier League.",
@@ -1726,7 +1761,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T00:10:17.099929+00:00"
+      "checked_at": "2026-11-29T00:40:14.381632+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1791,7 +1826,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T00:10:17.099929+00:00"
+      "checked_at": "2026-11-29T00:40:14.381632+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1857,7 +1892,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T00:10:17.099929+00:00"
+      "checked_at": "2026-11-29T00:40:14.381632+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1920,7 +1955,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T00:10:17.099929+00:00"
+      "checked_at": "2026-11-29T00:40:14.381632+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1985,7 +2020,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T00:10:17.099929+00:00"
+      "checked_at": "2026-11-29T00:40:14.381632+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2226,40 +2261,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c5e684c291483f34",
-    "title": "Ligue 1 : Les notes de PSG - FC Lorient : Paris enchaîne un nouveau succès en L1 et conforte sa première place",
-    "summary": "Le Paris Saint-Germain s'est imposé contre le FC Lorient (1-0), ce samedi 28 novembre, pour le compte de la 12e journée de Ligue 1.",
-    "summary_short": "Le Paris Saint-Germain s'est imposé contre le FC Lorient (1-0), ce samedi 28 novembre, pour le compte de la 12e journée de Ligue 1.",
-    "content": "Le Paris Saint-Germain s'est imposé contre le FC Lorient (1-0), ce samedi 28 novembre, pour le compte de la 12e journée de Ligue 1.",
-    "paragraphs": [
-      "Le Paris Saint-Germain s'est imposé contre le FC Lorient (1-0), ce samedi 28 novembre, pour le compte de la 12e journée de Ligue 1."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain s'est imposé contre le FC Lorient (1-0), ce samedi 28 novembre, pour le compte de la 12e journée de Ligue 1."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain s'est imposé contre le FC Lorient (1-0), ce samedi 28 novembre, pour le compte de la 12e journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-psg-fc-lorient-paris-enchaine-un-nouveau-succes-en-l1-et-conforte-sa-premiere-place-547380.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-psg-fc-lorient-paris-enchaine-un-nouveau-succes-en-l1-et-conforte-sa-premiere-place-547380.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5e684c291483f34",
-    "published": "2026-11-28T21:39:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128221326-4027.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128221326-4027.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
