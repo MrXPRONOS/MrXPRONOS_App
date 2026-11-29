@@ -401,7 +401,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T04:10:14.077421+00:00"
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1132,6 +1132,72 @@
     "quality_score": 83
   },
   {
+    "slug": "cf7cd0c72f0fa1a0",
+    "title": "Arsenal-Manchester City : chaîne TV, streaming… À quelle heure et où suivre le choc de la 12ème journée de Premier League ?",
+    "summary": "La 12ème journée de Premier League propose ce dimanche après-midi, une affiche, devenue ces dernières saisons, un classique. Arsenal accueille Manchester City, dans un choc qui pourrait déjà avoir des conséquences importantes dans la course au titre.",
+    "summary_short": "La 12ème journée de Premier League propose ce dimanche après-midi, une affiche, devenue ces dernières saisons, un classique. Arsenal accueille Manchester City, dans un choc qui pourrait déjà avoir des conséquences importantes dans la course au titre.",
+    "content": "La 12ème journée de Premier League propose ce dimanche après-midi, une affiche, devenue ces dernières saisons, un classique. Arsenal accueille Manchester City, dans un choc qui pourrait déjà avoir des conséquences importantes dans la course au titre. Leaders du championnat avec 28 points, les Gunners réalisent un début de saison presque parfait. En face, les Citizens, actuellement troisièmes, traversent une période particulièrement délicate et doivent impérativement réagir pour ne pas laisser filer son concurrent.",
+    "paragraphs": [
+      "La 12ème journée de Premier League propose ce dimanche après-midi, une affiche, devenue ces dernières saisons, un classique. Arsenal accueille Manchester City, dans un choc qui pourrait déjà avoir des conséquences importantes dans la course au titre. Leaders du championnat avec 28 points, les Gunners réalisent un début de saison presque parfait.",
+      "En face, les Citizens, actuellement troisièmes, traversent une période particulièrement délicate et doivent impérativement réagir pour ne pas laisser filer son concurrent."
+    ],
+    "key_points": [
+      "La 12ème journée de Premier League propose ce dimanche après-midi, une affiche, devenue ces dernières saisons, un classique.",
+      "Arsenal accueille Manchester City, dans un choc qui pourrait déjà avoir des conséquences importantes dans la course au titre.",
+      "Leaders du championnat avec 28 points, les Gunners réalisent un début de saison presque parfait.",
+      "En face, les Citizens, actuellement troisièmes, traversent une période particulièrement délicate et doivent impérativement réagir pour ne pas laisser filer son concurrent."
+    ],
+    "telegram_summary": "La 12ème journée de Premier League propose ce dimanche après-midi, une affiche, devenue ces dernières saisons, un classique. Arsenal accueille Manchester City, dans un choc qui pourrait déjà avoir des conséquences importantes dans la course au titre.",
+    "link": "https://www.onzemondial.com/premier-league/arsenal-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-de-la-12eme-journee-de-premier-league-1011454",
+    "source_url": "https://www.onzemondial.com/premier-league/arsenal-manchester-city-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-de-la-12eme-journee-de-premier-league-1011454",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf7cd0c72f0fa1a0",
+    "published": "2026-11-29T04:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1011454/411655/1200-L-arsenal-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-le-choc-de-la-12me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1011454/411655/1200-L-arsenal-manchester-city-chane-tv-streaming-quelle-heure-et-o-suivre-le-choc-de-la-12me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50611692",
+      "url": "https://www.espn.com/soccer/story/_/id/50611692/arsenal-man-city-mikel-arteta-premier-league-case",
+      "published": "2026-11-28T09:54:35Z",
+      "score": 0.235,
+      "matched_terms": [
+        "arsenal",
+        "city",
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "5c4604f1220fb692",
     "title": "PSG : Ousmane Dembélé reprend les commandes de l’attaque parisienne",
     "summary": "De retour dans le onze titulaire du PSG face à Lorient (2-0), Ousmane Dembélé a multiplié les initiatives offensives avant d’être récompensé par un but. Une prestation rassurante pour Luis Enrique, (…)",
@@ -1799,7 +1865,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T04:10:14.077421+00:00"
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1864,7 +1930,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T04:10:14.077421+00:00"
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1930,7 +1996,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T04:10:14.077421+00:00"
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1993,7 +2059,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T04:10:14.077421+00:00"
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2058,7 +2124,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-29T04:10:14.077421+00:00"
+      "checked_at": "2026-11-29T04:40:47.859281+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2236,40 +2302,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "6384bb383131abb3",
-    "title": "Serie A : l’Inter Milan d’un excellent Marcus Thuram déroule contre le Genoa",
-    "summary": "Dauphin de la Lazio Rome, l’Inter Milan l’a emporté assez facilement contre le Genoa à Giuseppe Meazza (4-0), ce samedi soir en Serie A. Les hommes de Cristian Chivu ont parfaitement débuté la (…)",
-    "summary_short": "Dauphin de la Lazio Rome, l’Inter Milan l’a emporté assez facilement contre le Genoa à Giuseppe Meazza (4-0), ce samedi soir en Serie A. Les hommes de Cristian Chivu ont parfaitement débuté la (…)",
-    "content": "Dauphin de la Lazio Rome, l’Inter Milan l’a emporté assez facilement contre le Genoa à Giuseppe Meazza (4-0), ce samedi soir en Serie A. Les hommes de Cristian Chivu ont parfaitement débuté la (…)",
-    "paragraphs": [
-      "Dauphin de la Lazio Rome, l’Inter Milan l’a emporté assez facilement contre le Genoa à Giuseppe Meazza (4-0), ce samedi soir en Serie A. Les hommes de Cristian Chivu ont parfaitement débuté la (…)"
-    ],
-    "key_points": [
-      "Dauphin de la Lazio Rome, l’Inter Milan l’a emporté assez facilement contre le Genoa à Giuseppe Meazza (4-0), ce samedi soir en Serie A.",
-      "Les hommes de Cristian Chivu ont parfaitement débuté la (…)"
-    ],
-    "telegram_summary": "Dauphin de la Lazio Rome, l’Inter Milan l’a emporté assez facilement contre le Genoa à Giuseppe Meazza (4-0), ce samedi soir en Serie A. Les hommes de Cristian Chivu ont parfaitement débuté la (…)",
-    "link": "https://www.footmercato.net/a8266138604485554152-serie-a-linter-milan-dun-excellent-marcus-thuram-deroule-contre-le-genoa",
-    "source_url": "https://www.footmercato.net/a8266138604485554152-serie-a-linter-milan-dun-excellent-marcus-thuram-deroule-contre-le-genoa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6384bb383131abb3",
-    "published": "2026-11-28T21:47:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine494417.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine494417.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
