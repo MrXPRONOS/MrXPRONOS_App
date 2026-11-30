@@ -9,3 +9,43 @@ Deno.test("season episodes",()=>{const p=item(1,"poster","Le Voyageur Saison 1")
 Deno.test("never mix sources or duplicate forward",()=>{const a=item(1,"poster","A"),b=item(2,"video","A"),c=item(3,"video","C","-1001000000002"),d=item(4,"poster","D"),e=item(5,"video","D");const plan=groupItems([e,b,a,c,d,b]);equal(plan.groups.map(g=>g.videos.length),[1,1]);equal(plan.orphans.length,1);});
 Deno.test("ambiguous groups are rejected",()=>{const p=item(1,"poster","Le Voyageur");fails(()=>labelsFor({poster:p,videos:[item(2,"video","Autre film")]}));fails(()=>labelsFor({poster:p,videos:[item(2,"video","Le Voyageur"),item(3,"video","Le Voyageur")]}));fails(()=>labelsFor({poster:p,videos:[item(2,"video","Le Voyageur Partie 1"),item(3,"video","Le Voyageur Partie 1")]}));});
 Deno.test("owner selection permits unnamed adjacent single file",()=>{equal(labelsFor({poster:item(1,"poster","Le Voyageur"),videos:[item(2,"video","")]}).map(x=>x.label),["Film"]);});
+
+import {archivePermissions,manualArchiveLabels} from "./cinex-archive.ts";
+import {missingArchiveLabels} from "./cinex-manager-ui.ts";
+Deno.test("source administrator can read without posting or editing; destination needs post",()=>{
+ equal(archivePermissions({status:"administrator",can_post_messages:false,can_edit_messages:false}),{admin:true,post:false,edit:false,remove:false});
+ equal(archivePermissions({status:"administrator",can_post_messages:true}),{admin:true,post:true,edit:false,remove:false});
+ equal(archivePermissions({status:"creator"}),{admin:true,post:true,edit:true,remove:true});
+ equal(archivePermissions({status:"member",can_post_messages:true}),{admin:false,post:false,edit:false,remove:false});
+});
+Deno.test("manual association is bound to exact video identities and labels",()=>{
+ const p=item(1,"poster","Saga"),vs=[item(2,"video","Generic"),item(3,"video","Other")],g={poster:p,videos:vs};
+ equal(manualArchiveLabels(g,"Partie 1, Partie 2").map(x=>x.label),["Partie 1","Partie 2"]);
+ fails(()=>manualArchiveLabels(g,"Film"));fails(()=>manualArchiveLabels(g,"Partie 1,Partie 1"));
+ fails(()=>manualArchiveLabels({poster:p,videos:[vs[0],{...vs[1],source_chat:"-1001000000002"}]},"Partie 1, Partie 2"));
+ const manual_labels=vs.map((v,i)=>({unique:v.unique,message:v.source_message,label:"Partie "+(i+1)}));
+ equal(labelsFor({poster:{...p,manual_labels},videos:vs}).map(x=>x.label),["Partie 1","Partie 2"]);
+ fails(()=>labelsFor({poster:{...p,manual_labels},videos:vs.slice().reverse()}));
+});
+Deno.test("missing numbers across seasons without assumed season lengths",()=>{
+ equal(missingArchiveLabels(["S01E01","S01E03","S02E02","S02E04"]),["S01E02","S02E03"]);
+ equal(missingArchiveLabels(["Partie 2"],4),["Partie 1","Partie 3","Partie 4"]);
+ equal(missingArchiveLabels(["S01E05"]),[]);
+});
+
+import {verifyChannel,safeMarkup,preservesKeyboard} from "./cinex-archive.ts";
+Deno.test("permission verification separates original and destination operations",async()=>{
+ const source={chat_id:"-1001234567890",username:"sample",title:"Source",is_private:false};
+ const dest={chat_id:"-1001234567891",title:"Private",is_private:true};
+ const api=async(method:string,data:Record<string,any>)=>method==="getChat"?{id:data.chat_id,type:"channel",...(data.chat_id===source.chat_id?{username:"sample"}:{})}:{status:"administrator",can_post_messages:data.chat_id===dest.chat_id,can_edit_messages:false};
+ equal((await verifyChannel(api,source,true)).rights.post,false);
+ equal((await verifyChannel(api,dest,false)).rights.post,true);
+ let refused=false;try{await verifyChannel(async(method,data)=>method==="getChat"?{id:data.chat_id,type:"channel"}:{status:"administrator"},dest,false);}catch(e){refused=String(e).includes("Publier des messages");}equal(refused,true);
+});
+Deno.test("existing duplicate URLs and all original labels are preserved",()=>{
+ const old={inline_keyboard:[[{text:"A",url:"https://example.org"},{text:"B",url:"https://example.org"}],[{text:"C",callback_data:"abc"}]]};
+ const result=safeMarkup(old,[[{text:"Dupe",url:"https://example.org"},{text:"New",url:"https://example.com"}]]);
+ equal(result.inline_keyboard.slice(0,2),old.inline_keyboard);
+ equal(preservesKeyboard(result,{inline_keyboard:[...old.inline_keyboard,[{url:"https://example.com",text:"New"}]]}),true);
+ equal(preservesKeyboard(result,{inline_keyboard:[old.inline_keyboard[0]]}),false);
+});
