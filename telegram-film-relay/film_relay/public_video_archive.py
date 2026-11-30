@@ -385,6 +385,10 @@ async def execute(*, apply: bool = False, limit: int = MAX_HISTORY, max_archived
     if apply and os.environ.get("TG_RIGHTS_ATTESTED", "").lower() != "true":
         raise RuntimeError("TG_RIGHTS_ATTESTED=true requis pour archiver des films")
 
+    if apply:
+        from .manager_interlock import require_legacy_mutation
+        require_legacy_mutation()
+
     report = {"mode": "APPLY" if apply else "DRY_RUN", "videos": 0,
               "kept": 0, "eligible": 0, "archived": 0, "skipped": 0, "errors": 0}
     client = TelegramClient(StringSession(session), int(api_id), api_hash,
@@ -534,10 +538,12 @@ async def execute(*, apply: bool = False, limit: int = MAX_HISTORY, max_archived
                 # whose actual delete permission was checked above. Never
                 # bypass the verified poster, private copy or latest-ten guards.
                 if not bot_can_delete:
+                    require_legacy_mutation()
                     await client.delete_messages(public, [video.id], revoke=True)
                     LOG.info("Vidéo #%s retirée par le compte administrateur", video.id)
                 else:
                     try:
+                        require_legacy_mutation()
                         await bot.delete_message(public, video.id)
                         LOG.info("Vidéo #%s supprimée par le bot", video.id)
                     except TelegramBotHTTPError as exc:
@@ -552,12 +558,14 @@ async def execute(*, apply: bool = False, limit: int = MAX_HISTORY, max_archived
                         LOG.warning("Bot limité sur #%s ; passage au propriétaire : %s",
                                     video.id, str(exc)[:120])
                         await asyncio.sleep(30)
+                        require_legacy_mutation()
                         await client.delete_messages(public, [video.id], revoke=True)
                 after = await client.get_messages(public, ids=video.id)
                 if after and is_video_message(after):
                     raise RuntimeError("Suppression non confirmée par Telegram")
                 report["archived"] += 1
                 if replacement_id:
+                    require_legacy_mutation()
                     await client.delete_messages(public, [poster.id], revoke=True)
                     old_poster = await client.get_messages(public, ids=poster.id)
                     if old_poster and getattr(old_poster, "photo", None):
