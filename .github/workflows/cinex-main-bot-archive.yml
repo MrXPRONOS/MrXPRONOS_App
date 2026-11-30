@@ -26,8 +26,8 @@ jobs:
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
-      - run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/cinex-archive.test.ts
-      - run: deno test --allow-env supabase/functions/telegram-membership/cinex-archive.test.ts
+      - run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts
+      - run: deno test --allow-env supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts
       - run: python3 -m py_compile scripts/cinex_main_bot_archive_setup.py
   deploy:
     if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
@@ -44,7 +44,21 @@ jobs:
       - uses: supabase/setup-cli@v1
         with:
           version: latest
+      - name: Configurer la connexion au registre CineRadar sans afficher le secret
+        env:
+          CINEX_CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN }}
+        run: |
+          set -euo pipefail
+          if [ -z "$CINEX_CF_API_TOKEN" ]; then
+            echo "::warning::Registre CineRadar non configuré ; les publications simples restent possibles."
+          else
+            umask 077
+            secret_file="$(mktemp)"
+            trap 'rm -f "$secret_file"' EXIT
+            printf 'CINEX_CF_API_TOKEN=%s\n' "$CINEX_CF_API_TOKEN" > "$secret_file"
+            supabase secrets set --project-ref nhwafcpndlufzzxexikh --env-file "$secret_file" --yes
+          fi
       - name: Déployer le webhook existant avec le module CinéX
-        run: supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt
+        run: supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt --yes
       - name: Vérifier le prévol puis activer les commandes et le webhook
         run: python3 scripts/cinex_main_bot_archive_setup.py
