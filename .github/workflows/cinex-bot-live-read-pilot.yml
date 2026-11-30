@@ -1,0 +1,50 @@
+name: CineX - Pilotage preuve réelle bot seul (lecture seule)
+on:
+  pull_request:
+    paths:
+      - 'scripts/cinex_bot_live_read_pilot.py'
+      - 'telegram-film-relay/tests/test_bot_live_read_pilot.py'
+      - '.github/workflows/cinex-bot-live-read-pilot.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'scripts/cinex_bot_live_read_pilot.py'
+      - 'telegram-film-relay/tests/test_bot_live_read_pilot.py'
+      - '.github/workflows/cinex-bot-live-read-pilot.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinex-principal-bot-live-read-pilot
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m unittest discover -s telegram-film-relay/tests -p 'test_bot_live_read_pilot.py' -v
+  read_only:
+    if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    env:
+      TG_API_ID: ${{ secrets.TG_API_ID }}
+      TG_API_HASH: ${{ secrets.TG_API_HASH }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
+      MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install telethon==1.45.0
+      - run: python scripts/cinex_bot_live_read_pilot.py
