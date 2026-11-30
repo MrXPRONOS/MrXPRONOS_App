@@ -139,6 +139,9 @@ async def process_public(client, *, category: str, public, private_id: int,
 
 async def execute(*, apply: bool = False, max_deleted: int = MAX_PER_CHANNEL,
                   history: int = MAX_HISTORY):
+    if apply:
+        from .manager_interlock import require_legacy_mutation
+        require_legacy_mutation()
     from telethon import TelegramClient, utils
     from telethon.sessions import StringSession
     if not 1 <= max_deleted <= MAX_PER_CHANNEL:
