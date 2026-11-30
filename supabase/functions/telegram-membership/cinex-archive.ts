@@ -209,8 +209,10 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  if(!work){
   const previous=await records(),plan=planArchiveAdditions(previous,annotated,dest.chat_id);
   const pending=plan.pending.sort((a,b)=>String(a.label).localeCompare(String(b.label),"fr",{numeric:true}));
-  for(const v of pending){
-   const existing=await db("receipts",{source_chat:"eq."+source.chat_id,source_unique:"eq."+v.unique,limit:1});
+  if(pending.length){
+   const unique=pending.map(v=>String(v.unique||""));
+   if(unique.some(x=>!/^[A-Za-z0-9_-]{3,128}$/.test(x)))throw new Review("Identifiant de fichier non vérifiable.");
+   const existing=await db("receipts",{source_chat:"eq."+source.chat_id,source_unique:"in.("+unique.join(",")+")",limit:1});
    if(existing.length)throw new Review("Fichier déjà présent dans une autre archive du canal.");
   }
   if(previous.length+pending.length>48)throw new Review("Trop de liens pour une seule affiche ; divise la saison ou l’œuvre.");
