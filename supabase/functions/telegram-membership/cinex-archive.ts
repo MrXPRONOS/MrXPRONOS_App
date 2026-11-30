@@ -446,7 +446,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const txt=String(m.text||"").trim();
  const download=/^\/start(?:@[A-Za-z0-9_]+)?\s+arc_([a-f0-9]{32})$/i.exec(txt);
  if(download&&!cb)return serveDownload(api,m,download[1]);
- const command=txt.replace(/@[A-Za-z0-9_]+(?=\s|$)/,"");
+ const command=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
  const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
  const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
  const f=media(m);
