@@ -103,7 +103,7 @@ export function labelsFor(group:Row){
   if(new Set(numbered.map(x=>x.label)).size>1)throw new Review("Numéros contradictoires dans le titre et le fichier.");
   const result=numbered[0]||ids[0];
   if(!result){
-   if(vs.length===1&&!evidence.length&&v.source_message-p.source_message<=3)return {kind:"film",label:"Film"};
+   if(vs.length===1&&!evidence.length&&v.source_message-p.source_message<=3){kinds.add("film");return {kind:"film",label:"Film"};}
    throw new Review("Titre vidéo/affiche non concordant.");
   }
   if(pPart&&result.label!=="Partie "+pPart.n)throw new Review("Partie différente de l’affiche.");
@@ -195,7 +195,7 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
  // No personal account, no alternate API, no deletion of posters.
  for(const r of saved){
   const v=r.original;
-  if(!v.original_date||Date.now()/1000-v.original_date>=47.8*3600||!(member.status==="creator"||member.can_delete_messages)){kept++;continue;}
+  if(!v.original_date||v.original_date>Date.now()/1000+60||Date.now()/1000-v.original_date>=47.8*3600||!(member.status==="creator"||member.can_delete_messages)){kept++;continue;}
   try{
    const ok=await api("deleteMessage",{chat_id:source.chat_id,message_id:v.source_message});
    if(ok!==true){kept++;continue;}
@@ -247,6 +247,7 @@ async function processBatch(api:Api,s:Row){
    const g=plan.groups[i],source=src.find(x=>x.code===g.poster.category),d=dest.find(x=>x.code===source?.destination_code);
    try{
     if(!source||!d)throw new Review("Destination privée manquante.");
+    if(g.videos.length>20)throw new Review("Plus de 20 vidéos sous une affiche : divise le lot avant traitement.");
     const r=await archiveGroup(api,source,d,g,s.owner_id);
     for(const k of ["saved","removed","kept","already"])result[k]=(result[k]||0)+(r as Row)[k];
    }catch(e){
@@ -256,6 +257,19 @@ async function processBatch(api:Api,s:Row){
    const updated=await cas(current,{payload:{...current.payload,result,cursor:i+1}});
    if(!updated)throw new Review("Session modifiée pendant traitement.");
    current=updated;
+   if(i+1<plan.groups.length){
+    // Hand off to a fresh authenticated webhook invocation after each group.
+    const nonce=crypto.randomUUID();
+    const handoff=await cas(current,{payload:{...current.payload,continuation:nonce}});
+    if(!handoff)throw new Review("Relais du traitement impossible.");
+    current=handoff;
+    const response=await fetch(DB_URL+"/functions/v1/telegram-membership",{
+      method:"POST",headers:{"Content-Type":"application/json","x-cinex-archive-internal":DB_KEY},
+      body:JSON.stringify({owner:s.owner_id,batch:s.batch_id,nonce}),signal:AbortSignal.timeout(10000)
+    });
+    if(!response.ok)throw new Review("Relais du traitement refusé.");
+    return;
+   }
   }
   const final=await cas(current,{state:result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result}});
   if(final)await send(api,s.owner_id,"✅ Traitement terminé.\n"+stateText(final),MENU);
@@ -355,4 +369,20 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   throw new Error("archive_concurrent_intake");
  }
  return known;
+}
+
+export async function archiveContinuation(req:Request,api:Api):Promise<Response|null>{
+ const key=req.headers.get("x-cinex-archive-internal");
+ if(key===null)return null;
+ const reply=(status:number)=>new Response(JSON.stringify({ok:status===200}),{status,headers:{"Content-Type":"application/json"}});
+ if(!DB_KEY||key!==DB_KEY||req.method!=="POST")return reply(401);
+ try{
+  const {owner:uid,batch,nonce}=await req.json();
+  if(!Number.isSafeInteger(uid)||typeof batch!=="string"||typeof nonce!=="string")return reply(400);
+  const s=await session(uid);
+  if(!s||s.state!=="running"||s.batch_id!==batch||s.payload.continuation!==nonce)return reply(200);
+  const n=await cas(s,{payload:{...s.payload,continuation:null}});
+  if(n)wait(processBatch(api,n).catch(()=>console.error("cinex_archive_continuation_interrupted")));
+  return reply(200);
+ }catch{return reply(503);}
 }
