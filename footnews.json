@@ -159,7 +159,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T04:40:00.143066+00:00"
+      "checked_at": "2026-11-30T05:10:16.298597+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -361,7 +361,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T04:40:00.143066+00:00"
+      "checked_at": "2026-11-30T05:10:16.298597+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1121,6 +1121,74 @@
     "quality_score": 90
   },
   {
+    "slug": "40dfa7ea815d673b",
+    "title": "ENTRETIEN – Cyrille Strobbe, entraîneur de l’US Pays de Saint-Omer : « Le matin du match contre Caen, je suis allé au travail »",
+    "summary": "Entretien avec le coach de Saint-Omer, tombeur de Caen en Coupe de France ce week-end.",
+    "summary_short": "Entretien avec le coach de Saint-Omer, tombeur de Caen en Coupe de France ce week-end.",
+    "content": "Entretien avec le coach de Saint-Omer, tombeur de Caen en Coupe de France ce week-end.",
+    "paragraphs": [
+      "Entretien avec le coach de Saint-Omer, tombeur de Caen en Coupe de France ce week-end."
+    ],
+    "key_points": [
+      "Entretien avec le coach de Saint-Omer, tombeur de Caen en Coupe de France ce week-end."
+    ],
+    "telegram_summary": "Entretien avec le coach de Saint-Omer, tombeur de Caen en Coupe de France ce week-end.",
+    "link": "https://www.sofoot.com/articles/entretien-cyrille-strobbe-entraineur-de-lus-pays-de-saint-omer-le-matin-du-match-contre-caen-je-suis-alle-au-travail",
+    "source_url": "https://www.sofoot.com/articles/entretien-cyrille-strobbe-entraineur-de-lus-pays-de-saint-omer-le-matin-du-match-contre-caen-je-suis-alle-au-travail",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40dfa7ea815d673b",
+    "published": "2026-11-30T05:00:33+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29225340/Capture-decran-2026-11-29-a-22.53.21.png",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29225340/Capture-decran-2026-11-29-a-22.53.21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "aab0a89e070bfe50",
+    "title": "OM : six matchs, six victoires, l'impressionnante statistique de Højbjerg sous le maillot olympien",
+    "summary": "Avec Pierre-Emile Højbjerg sur la pelouse, l'Olympique de Marseille reste sur six victoires consécutives et n'a encaissé que deux petits buts.",
+    "summary_short": "Avec Pierre-Emile Højbjerg sur la pelouse, l'Olympique de Marseille reste sur six victoires consécutives et n'a encaissé que deux petits buts.",
+    "content": "Avec Pierre-Emile Højbjerg sur la pelouse, l'Olympique de Marseille reste sur six victoires consécutives et n'a encaissé que deux petits buts.",
+    "paragraphs": [
+      "Avec Pierre-Emile Højbjerg sur la pelouse, l'Olympique de Marseille reste sur six victoires consécutives et n'a encaissé que deux petits buts."
+    ],
+    "key_points": [
+      "Avec Pierre-Emile Højbjerg sur la pelouse, l'Olympique de Marseille reste sur six victoires consécutives et n'a encaissé que deux petits buts."
+    ],
+    "telegram_summary": "Avec Pierre-Emile Højbjerg sur la pelouse, l'Olympique de Marseille reste sur six victoires consécutives et n'a encaissé que deux petits buts.",
+    "link": "https://www.onzemondial.com/ligue-1/om-six-matchs-six-victoires-limpressionnante-statistique-de-hojbjerg-sous-le-maillot-olympien-1012179",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-six-matchs-six-victoires-limpressionnante-statistique-de-hojbjerg-sous-le-maillot-olympien-1012179",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aab0a89e070bfe50",
+    "published": "2026-11-30T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012179/411832/1200-L-om-six-matchs-six-victoires-l-impressionnante-statistique-de-hjbjerg-sous-le-maillot-olympien.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012179/411832/1200-L-om-six-matchs-six-victoires-l-impressionnante-statistique-de-hjbjerg-sous-le-maillot-olympien.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "cd877a258ba39181",
     "title": "AS Monaco : Filipe Luís estime que la Ligue 1 est un championnat difficile",
     "summary": "En extase. Après avoir battu l’Olympique lyonnais de Carlos Vicens, Filipe Luís a tenu à rappeler que la…",
@@ -1314,7 +1382,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T04:40:00.143066+00:00"
+      "checked_at": "2026-11-30T05:10:16.298597+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1820,7 +1888,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T04:40:00.143066+00:00"
+      "checked_at": "2026-11-30T05:10:16.298597+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2128,72 +2196,6 @@
     "source_feed": "https://www.sofoot.com/rss",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "f688e06cb6b012c5",
-    "title": "Monaco s'impose sur la pelouse de l'OL et se relance pour l'Europe !",
-    "summary": "Dans un match peu emballant, l'AS Monaco réalise la belle opération en",
-    "summary_short": "Dans un match peu emballant, l'AS Monaco réalise la belle opération en",
-    "content": "Dans un match peu emballant, l'AS Monaco réalise la belle opération en",
-    "paragraphs": [
-      "Dans un match peu emballant, l'AS Monaco réalise la belle opération en"
-    ],
-    "key_points": [
-      "Dans un match peu emballant, l'AS Monaco réalise la belle opération en"
-    ],
-    "telegram_summary": "Dans un match peu emballant, l'AS Monaco réalise la belle opération en",
-    "link": "https://www.onzemondial.com/ligue-1/monaco-simpose-sur-la-pelouse-de-lol-et-se-relance-pour-leurope-1012223",
-    "source_url": "https://www.onzemondial.com/ligue-1/monaco-simpose-sur-la-pelouse-de-lol-et-se-relance-pour-leurope-1012223",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f688e06cb6b012c5",
-    "published": "2026-11-29T21:46:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012223/411845/1200-L-monaco-s-impose-sur-la-pelouse-de-l-ol-et-se-relance-pour-l-europe.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012223/411845/1200-L-monaco-s-impose-sur-la-pelouse-de-l-ol-et-se-relance-pour-l-europe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5f2ddb6758cccf3c",
-    "title": "Serie A : Côme bat la Juventus sans trembler",
-    "summary": "Como 1907 3-0 Juventus",
-    "summary_short": "Como 1907 3-0 Juventus",
-    "content": "Como 1907 3-0 Juventus",
-    "paragraphs": [
-      "Como 1907 3-0 Juventus"
-    ],
-    "key_points": [],
-    "telegram_summary": "Como 1907 3-0 Juventus",
-    "link": "https://www.sofoot.com/breves/serie-a-come-bat-la-juventus-sans-trembler",
-    "source_url": "https://www.sofoot.com/breves/serie-a-come-bat-la-juventus-sans-trembler",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f2ddb6758cccf3c",
-    "published": "2026-11-29T21:39:06+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29221245/15454397.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29221245/15454397.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
