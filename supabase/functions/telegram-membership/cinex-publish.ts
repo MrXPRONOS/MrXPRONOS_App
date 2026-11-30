@@ -1,3 +1,5 @@
+import { cleanText, styleText, remapFormatting } from "./cinex-text.ts";
+export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
 import { labelsFor, drainArchive } from "./cinex-archive.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
@@ -73,46 +75,6 @@ async function selectChannels(api:Api,s:R,page:number){
  const opts=all.slice(page*size,(page+1)*size).map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"toggle",String(c.chat_id)+","+page))]);
  await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.ceil(all.length/size),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("🔍 Rechercher",action(s,"search")),btn("Tous les résultats",action(s,"clearsearch"))],[btn("Vider la sélection",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
 }
-export function cleanText(raw:string,entities:R[]=[],enabled=true){
- if(!enabled)return String(raw||"");
- const source=String(raw||"");
- // Bot API offsets are UTF-16 code units, matching JS slice. Remove actual
- // URL/mention spans, but retain meaningful labels of hidden hyperlinks.
- // Legal credits/rights notices are preserved, not rewritten as our own.
- const credits=/\b(?:cr[eé]dits?|copyright|licen[cs]e|droits? d['’]auteur|source officielle|distribution autoris[eé]e|attribution|©)\b|©/i;
- const intervals:Array<[number,number]>=[];
- for(const e of entities||[]){
-  if(!Number.isInteger(e.offset)||!Number.isInteger(e.length)||e.offset<0||e.length<1||e.offset+e.length>source.length)continue;
-  const start=source.lastIndexOf("\n",e.offset-1)+1,end=source.indexOf("\n",e.offset),line=source.slice(start,end<0?source.length:end);
-  if(credits.test(line))continue;
-  if(["url","mention","text_mention"].includes(e.type))intervals.push([e.offset,e.offset+e.length]);
-  else if(e.type==="text_link"&&/^(?:clique(?:z)? ici|rejoindre|t[eé]l[eé]charger|lien|canal|dossier|voir ici|join|subscribe)$/i.test(source.slice(e.offset,e.offset+e.length).trim()))intervals.push([e.offset,e.offset+e.length]);
- }
- let text=source;
- const merged:Array<[number,number]>=[];for(const span of intervals.sort((a,b)=>a[0]-b[0])){const last=merged.at(-1);if(last&&span[0]<=last[1])last[1]=Math.max(last[1],span[1]);else merged.push(span);}
- for(const [a,b] of merged.reverse())text=text.slice(0,a)+text.slice(b);
- return text.split("\n").map(l=>{
-  if(credits.test(l))return l.trimEnd();
-  const cleaned=l.replace(/(?:https?:\/\/|tg:\/\/|www\.|(?:t\.me|telegram\.me|telegram\.dog)\/)[^\s<>()]+/gi,"")
-   .replace(/(^|[\s([{,:;])@[A-Za-z0-9_]{3,32}\b/g,"$1").replace(/[ \t]{2,}/g," ").trim();
-  if(/^(?:👉|🔗|📢|➡️|⬇️|📥|📌|[-–—:| ])*$/u.test(cleaned))return "";
-  if(/^(?:[📢🔗👉➡️⬇️📁 ]*)?(?:rejoins?|rejoignez|abonnez-vous|abonne-toi|join|subscribe|clique(?:z)?|notre canal|notre dossier|canal telegram|lien telegram|dossier telegram)(?:\s+(?:ici|nous|sur|le|notre|pour|:|maintenant))*[.! :]*$/iu.test(cleaned))return "";
-  return cleaned;
- }).join("\n").replace(/\n{3,}/g,"\n\n").trim();
-}
-export function styleText(raw:string){
- const lines=raw.split("\n").map(x=>x.trim());let title=false,quote=false;
- const out=lines.map(l=>{
-  if(!l)return "";
-  if(!title){title=true;return "<b>"+esc(l)+"</b>";}
-  const meta=l.match(/^((?:🎭|🇫🇷|📅|⭐|⏱|🎬|📺|🌍|🎞️)?\s*(?:genre|langue|ann[eé]e|dur[eé]e|note|saison|[eé]pisode|qualit[eé]|pays|r[eé]alisateur|casting|titre|synopsis|r[eé]sum[eé]|description))\s*:\s*(.*)$/iu);
-  if(meta){if(/synopsis|r[eé]sum[eé]|description/i.test(meta[1])){quote=true;return "<b>"+esc(meta[1])+" :</b>"+(meta[2]?"\n<blockquote>"+esc(meta[2])+"</blockquote>":"");}return "<b>"+esc(meta[1])+" :</b> <i>"+esc(meta[2])+"</i>";}
-  if(/^(?:©|copyright|cr[eé]dits?|source officielle|licen[cs]e)/i.test(l))return "<i>"+esc(l)+"</i>";
-  if(quote||l.length>100)return "<blockquote>"+esc(l)+"</blockquote>";
-  return esc(l);
- });
- return out.join("\n");
-}
 function classify(m:R){
  if(m.photo?.length){const f=m.photo.at(-1);return {kind:"poster",file:f.file_id,unique:f.file_unique_id};}
  if(m.video||m.document){const f=m.video||m.document;const video=!!m.video||String(f.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(f.file_name||"");
@@ -128,7 +90,7 @@ function content(i:R,l:R,limit:number){
  let t=cleanText(i.raw,i.entities,l.clean);
  // Telegram length is UTF-16. Do not silently truncate required credits.
  if(t.length>limit)throw new Review("Description trop longue ("+limit+" caractères).");
- return l.style?{text:styleText(t),parse_mode:"HTML"}:l.clean?{text:t}:{text:t,entities:i.entities||[]};
+ return l.style?{text:styleText(t),parse_mode:"HTML"}:l.clean?{text:t,entities:remapFormatting(i.raw,t,i.entities)}:{text:t,entities:i.entities||[]};
 }
 function assertContent(items:R[],l:R){
  if(!items.length)throw new Review("Aucun contenu reçu.");
