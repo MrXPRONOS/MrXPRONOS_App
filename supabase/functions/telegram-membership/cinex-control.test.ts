@@ -148,3 +148,15 @@ Deno.test("copy publication never carries execution proof, schedule or old list 
  eq(Object.keys(c).sort(),["items","list"]);eq(c.list.targets,["new"]);c.items[0].raw="Changed";eq(j.items[0].raw,"Film");
  fails(()=>copyPublication(j,{...l,owner_id:43}));fails(()=>copyPublication(j,{...l,active:false}));
 });
+
+import {archivePhaseRetryable,archiveVideoRetryable} from "./cinex-archive.ts";
+Deno.test("archive media and cover inflight checkpoints cannot be replayed blindly",()=>{
+ for(const phase of ["cover_inflight","finish_inflight","public_inflight","unknown"])eq(archivePhaseRetryable({phase}),false);
+ for(const phase of ["cover","video","finish","confirm","public"])eq(archivePhaseRetryable({phase}),true);
+ const v={unique:"u1"},r={stage:"photo_saved",proof:{batch_id:"b",video_attempt:"not_sent"},destination_chat:"-1001234567890",archive_photo:123,source_unique:"u1"};
+ eq(archiveVideoRetryable(r,"b",v,"-1001234567890",123),true);
+ eq(archiveVideoRetryable({...r,proof:{...r.proof,video_attempt:"inflight"}},"b",v,"-1001234567890",123),false);
+ eq(archiveVideoRetryable(r,"other",v,"-1001234567890",123),false);
+ eq(archiveVideoRetryable(r,"b",{unique:"other"},"-1001234567890",123),false);
+ eq(archiveVideoRetryable(r,"b",v,"-1001234567890",124),false);
+});
