@@ -66,3 +66,40 @@ Deno.test("old or mismatching keyboard cannot authorize an original edit",()=>{
  eq(freshKeyboard({...snapshot,photo_unique:"other"},p,clock),false);
  eq(freshKeyboard(undefined,p,clock),false);
 });
+
+import {searchLists,paginate,theme,expectedRange,preflightTargets,shouldRunTask,confirmationAvailable,stateLabel} from "./cinex-manager-ui.ts";
+Deno.test("list search folds accents and paginates without dropping last page",()=>{
+ const rows=Array.from({length:30},(_,i)=>({name:"Séries "+i}));
+ eq(searchLists(rows,"series").length,30);eq(searchLists(rows,"Séries 29").length,1);
+ eq(paginate(rows,99).rows.length,6);eq(paginate([],99).page,0);
+});
+Deno.test("channel themes distinguish cinema, sport, crypto and unknown",()=>{
+ eq(theme("CinéX Films"),"films");eq(theme("K-Drama Zone"),"series");eq(theme("Anime Zone"),"anime");eq(theme("Football Pronos"),"sport");eq(theme("Fast Deal Crypto"),"crypto");eq(theme("Fichiers Cloud"),"autre");
+});
+Deno.test("expected episode range includes beginning, middle and end",()=>{
+ eq(expectedRange(["S02E02","S02E04"],5),["S02E01","S02E03","S02E05"]);
+ eq(expectedRange(["Partie 2"],3),["Partie 1","Partie 3"]);
+ eq(expectedRange(["S01E01","S02E02"],5),[]);
+ eq(expectedRange(["Film"],5),[]);
+});
+Deno.test("preflight covers all channels and distinct archive",()=>{
+ const targets=Array.from({length:69},(_,i)=>String(-1001000000000-i));
+ eq(preflightTargets({mode:"smart",targets,archive_chat:"-1002000000000"}).length,70);
+ eq(preflightTargets({mode:"simple",targets}).length,69);
+ fails(()=>preflightTargets({mode:"smart",targets,archive_chat:targets[0]}));
+ fails(()=>preflightTargets({mode:"simple",targets:[targets[0],targets[0]]}));
+});
+Deno.test("targeted retry skips completed and nonfailed tasks",()=>{
+ const s={completed:[0],failed_tasks:[1,2],retry_chat:"-1002000000000"};
+ eq(shouldRunTask(s,0,"-1002000000000"),false);
+ eq(shouldRunTask(s,1,"-1002000000000"),true);
+ eq(shouldRunTask(s,2,"-1003000000000"),false);
+ eq(shouldRunTask(s,3,"-1002000000000"),false);
+});
+Deno.test("only a paused, verified and unstarted job can confirm",()=>{
+ const j={state:"queued",paused:true,cursor:0,stats:{phase:"preflight_ready"}};
+ eq(confirmationAvailable(j),true);eq(confirmationAvailable({...j,paused:false}),false);
+ eq(confirmationAvailable({...j,cursor:1}),false);
+ eq(confirmationAvailable({...j,stats:{phase:"preflight"}}),false);
+ eq(stateLabel("running",true),"Suspendu");eq(stateLabel("partial"),"Partiellement terminé");
+});
