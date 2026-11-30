@@ -1,6 +1,6 @@
 {
   "period_days": 30,
-  "generated_at": "2026-11-29T06:18:21.508211+00:00",
+  "generated_at": "2026-11-30T06:18:14.174762+00:00",
   "data_origin": "Supabase analytics events; anonymous attributed page reads",
   "attributed_visits": 0,
   "promo_copy_actions": 0,
@@ -366,7 +366,7 @@
       "kind": "article",
       "slug": "bsd-match-649330",
       "variant": "b",
-      "impressions": 1,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
