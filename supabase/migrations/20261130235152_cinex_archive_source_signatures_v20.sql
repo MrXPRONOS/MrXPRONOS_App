@@ -1,0 +1,1 @@
+alter table public.cinex_archive_sources add column if not exists cleanup_signatures jsonb not null default '[]'::jsonb check(jsonb_typeof(cleanup_signatures)='array' and jsonb_array_length(cleanup_signatures)<=30);

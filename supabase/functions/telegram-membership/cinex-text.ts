@@ -31,15 +31,16 @@ function cut(m:Mapped,spans:Array<[number,number]>):Mapped{
 }
 function trim(m:Mapped):Mapped{const start=m.text.length-m.text.trimStart().length;return slice(m,start,Math.max(start,m.text.trimEnd().length));}
 function promotionalLine(s:string){const t=s.replace(startPromo,"");const m=promo.exec(t);return !!m&&m.index===0;}
-export function normalizeSignatures(value:unknown):string[]{
+export function normalizeSignatures(value:unknown,max=30):string[]{
  if(!Array.isArray(value))return [];
- return [...new Set(value.filter((s):s is string=>typeof s==="string"&&s.trim().length>0&&s.trim().length<=200).map(s=>s.trim()))].slice(0,30);
+ return [...new Set(value.filter((s):s is string=>typeof s==="string"&&s.trim().length>0&&s.trim().length<=200).map(s=>s.trim()))].slice(0,Math.min(60,Math.max(0,max)));
 }
+export function mergeSourceSignatures(global:unknown,source:unknown){return normalizeSignatures([...normalizeSignatures(global),...normalizeSignatures(source)],60);}
 export function cleanTextDetailed(raw:string,entities:R[]=[],enabled=true,signatures:unknown=[]):Mapped{
  const source=String(raw||"");
  if(!enabled)return from(source);
  const es=Array.isArray(entities)?entities:[];
- const configured=new Set(normalizeSignatures(signatures).map(fold));
+ const configured=new Set(normalizeSignatures(signatures,60).map(fold));
  const intervals:Array<[number,number]>=[];
  const creditLinks=new Map<number,string[]>();
  for(const e of es){
