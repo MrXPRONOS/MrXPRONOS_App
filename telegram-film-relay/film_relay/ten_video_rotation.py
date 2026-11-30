@@ -475,9 +475,6 @@ async def rotate_channel(client, category: str, public, private,
 async def execute(*, apply: bool = False, max_deleted: int = 10,
                   purge_unmatched: bool = False,
                   main_films_cleanup: bool = False):
-    if apply:
-        from .manager_interlock import require_legacy_mutation
-        require_legacy_mutation()
     from telethon import TelegramClient, utils
     from telethon.sessions import StringSession
     from .runner import resolve_peer
@@ -493,6 +490,9 @@ async def execute(*, apply: bool = False, max_deleted: int = 10,
                          ("CINEX_ARCHIVE_ENABLED", "CINEX_ARCHIVE_DELETE_APPROVED",
                           "CINEX_RIGHTS_VERIFIED")):
         raise RuntimeError("Les trois confirmations d'archivage sont requises")
+    if apply:
+        from .manager_interlock import require_legacy_mutation
+        require_legacy_mutation()
     targets = category_targets()
     if main_films_cleanup:
         targets = [row for row in targets if row[0] == "films"
