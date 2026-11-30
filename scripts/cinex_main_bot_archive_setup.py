@@ -56,7 +56,7 @@ def main():
     if current.get("url") not in ("",URL):
         raise RuntimeError("Webhook différent : aucun remplacement automatique")
     report=post(URL,{"cinex_archive_preflight":True},{"X-Telegram-Bot-Api-Secret-Token":secret})
-    if not report.get("ok") or report.get("bot","").lower()!=EXPECTED_NAME or report.get("source_count")!=12:
+    if not report.get("ok") or not report.get("publish_ready") or report.get("bot","").lower()!=EXPECTED_NAME or report.get("source_count")!=12:
         raise RuntimeError("Prévol du webhook et inventaire non confirmés")
     admins=call(token,"getChatAdministrators",{"chat_id":"@CineXFilms_vf"})
     creators=[a["user"]["id"] for a in admins if a.get("status")=="creator" and not a["user"].get("is_bot")]
@@ -79,6 +79,6 @@ def main():
     confirmed=call(token,"getMyCommands",{"scope":scope}) or []
     if not {c["command"] for c in COMMANDS}.issubset({c["command"] for c in confirmed}):
         raise RuntimeError("Menu propriétaire non confirmé")
-    print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True},ensure_ascii=False))
+    print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True,"publish_ready":report.get("publish_ready"),"publish_channels":report.get("publish_channel_count"),"publish_archives":report.get("publish_archive_count"),"radar_stock_ready":report.get("radar_stock_ready"),"scheduler_configured":report.get("scheduler_configured")},ensure_ascii=False))
 if __name__=="__main__":
     main()
