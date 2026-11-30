@@ -179,6 +179,16 @@ function verifyMessage(m:R,i:R,chat:any,markup?:R){
  if(markup){const urls=new Set((m.reply_markup?.inline_keyboard||[]).flat().map((b:R)=>b.url));if(!markup.inline_keyboard.flat().every((b:R)=>urls.has(b.url)))throw new Review("Boutons non confirmés.");}
 }
 function privateLink(chat:any,mid:any){return "https://t.me/c/"+String(chat).slice(4)+"/"+mid;}
+async function rescueButton(api:Api,all:R[],source:R){
+ const base=String(source.title||"").trim().toLocaleLowerCase();
+ const candidates=all.filter(x=>x.role==="protected"&&x.is_private&&String(x.title||"").trim().toLocaleLowerCase()===base+" secours");
+ if(candidates.length!==1)return null;
+ try{const c=await api("getChat",{chat_id:candidates[0].chat_id});
+  if(!eq(c.id,candidates[0].chat_id)||c.type!=="channel"||c.username||!/^https:\/\/t\.me\/(?:\+|joinchat\/)[A-Za-z0-9_-]{12,}$/.test(String(c.invite_link||"")))return null;
+  return {text:"📢 Canal de secours",url:c.invite_link};
+ }catch{return null;}
+}
+
 async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:R){
  const q={job_id:"eq."+j.id,chat_id:"eq."+chat,item_key:"eq."+key};
  const old=(await db("receipts",{...q,limit:1}))[0];
@@ -272,6 +282,7 @@ async function processTask(api:Api,j:R,t:R){
   if(!a||!/^https:\/\/t\.me\/CineRadarFr_Bot\?start=d_[A-Za-z0-9_-]{24}$/.test(a.proof?.download||""))throw new Review("Archive ou téléchargement manquant.");
   markup.push([{text:"▶️ "+label(vs[n],n,vs.length),url:privateLink(l.archive_chat,a.message_id)},{text:"⬇️ Télécharger",url:a.proof.download}]);videos.push(a);
  }
+ const rescue=await rescueButton(api,all,c);if(rescue)markup.push([rescue]);
  markup.push([{text:"📁 Rejoindre le dossier",url:FOLDER}]);
  const pp=await receipt(j,t.chat,key("poster"),()=>sendItem(api,t.chat,poster,l,kb(markup)),poster,kb(markup));
  for(let n=0;n<vs.length;n++){
@@ -298,7 +309,7 @@ async function expire(api:Api){
    const p=proofs.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.poster_message)&&x.proof?.urls?.includes(privateLink(r.archive_chat,r.archive_message))&&x.proof.urls.includes(a?.proof?.download));
    const v=proofs.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.message_id)&&x.proof?.unique===a?.proof?.unique);
    if(!a||!p||!v||eq(r.chat_id,r.archive_chat))throw new Review("Preuves d’archive absentes.");
-   const registered=await d1("SELECT status FROM cine_classic_links WHERE token=? LIMIT 1",[String(a.proof.download).split("d_").at(-1)]);
+   const registered=await d1("SELECT status FROM cine_classic_links WHERE token=? LIMIT 1",[String(a.proof.download).replace(/^https:\/\/t\.me\/CineRadarFr_Bot\?start=d_/,"")]);
    if(registered.length!==1||registered[0].status!=="published")throw new Review("Téléchargement non confirmé.");
    const archive=await api("getChat",{chat_id:r.archive_chat});
    if(!eq(archive.id,r.archive_chat)||archive.username||archive.type!=="channel")throw new Review("Vidéothèque non confirmée.");
