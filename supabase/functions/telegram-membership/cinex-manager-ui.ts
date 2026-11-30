@@ -59,3 +59,15 @@ export function copyPublication(j:R,l:R){
  // Copy content only. Never inherit previous delivery receipts, timestamps or permissions.
  return {list:structuredClone(l),items:structuredClone(j.items)};
 }
+
+export function missingArchiveLabels(labels:string[],expected=0){
+ const groups=new Map<string,Set<number>>();
+ for(const label of labels){const m=label.match(/^(S\d+E|Partie )(\d+)$/);if(!m)continue;const seen=groups.get(m[1])||new Set<number>();const n=Number(m[2]);if(n>=1&&n<=999){seen.add(n);groups.set(m[1],seen);}}
+ const out:string[]=[];
+ for(const [prefix,seen] of groups){
+  const lo=groups.size===1&&expected>0?1:Math.min(...seen);
+  const hi=groups.size===1&&expected>0?Math.max(expected,...seen):Math.max(...seen);
+  for(let n=lo;n<=hi;n++)if(!seen.has(n))out.push(prefix+(prefix.startsWith("S")?String(n).padStart(2,"0"):String(n)));
+ }
+ return out;
+}
