@@ -400,7 +400,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T14:40:16.209989+00:00"
+      "checked_at": "2026-11-30T15:09:59.930332+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -842,39 +842,141 @@
     "quality_score": 83
   },
   {
-    "slug": "8bc9eae514824f65",
-    "title": "TEMOIGNAGES. \"Ils ont provoqué en faisant des signes nazis, des cris racistes\" : des supporters marseillais reviennent sur les violences survenues lors du match OM - Levski Sofia",
-    "summary": "Jeudi, peu avant le coup d'envoi, des centaines de supporters marseillais se sont ruées sur plusieurs dizaines de supporters bulgares. Selon les personnes présentes interrogées par franceinfo, les Bulgares auraient provoqué les Marseillais.",
-    "summary_short": "Jeudi, peu avant le coup d'envoi, des centaines de supporters marseillais se sont ruées sur plusieurs dizaines de supporters bulgares. Selon les personnes présentes interrogées par franceinfo, les Bulgares auraient provoqué les Marseillais.",
-    "content": "Jeudi, peu avant le coup d'envoi, des centaines de supporters marseillais se sont ruées sur plusieurs dizaines de supporters bulgares. Selon les personnes présentes interrogées par franceinfo, les Bulgares auraient provoqué les Marseillais.",
+    "slug": "a6921cbd2d9b987c",
+    "title": "Mercato : Pisté par le PSG, Ibrahim Maza prolonge avec le Bayer Leverkusen (officiel)",
+    "summary": "Le Bayer Leverkusen a officialisé ce lundi 30 novembre la prolongation d'Ibrahim Maza jusqu'en 2031.",
+    "summary_short": "Le Bayer Leverkusen a officialisé ce lundi 30 novembre la prolongation d'Ibrahim Maza jusqu'en 2031.",
+    "content": "Le Bayer Leverkusen a officialisé ce lundi 30 novembre la prolongation d'Ibrahim Maza jusqu'en 2031.",
     "paragraphs": [
-      "Jeudi, peu avant le coup d'envoi, des centaines de supporters marseillais se sont ruées sur plusieurs dizaines de supporters bulgares. Selon les personnes présentes interrogées par franceinfo, les Bulgares auraient provoqué les Marseillais."
+      "Le Bayer Leverkusen a officialisé ce lundi 30 novembre la prolongation d'Ibrahim Maza jusqu'en 2031."
     ],
     "key_points": [
-      "Jeudi, peu avant le coup d'envoi, des centaines de supporters marseillais se sont ruées sur plusieurs dizaines de supporters bulgares.",
-      "Selon les personnes présentes interrogées par franceinfo, les Bulgares auraient provoqué les Marseillais."
+      "Le Bayer Leverkusen a officialisé ce lundi 30 novembre la prolongation d'Ibrahim Maza jusqu'en 2031."
     ],
-    "telegram_summary": "Jeudi, peu avant le coup d'envoi, des centaines de supporters marseillais se sont ruées sur plusieurs dizaines de supporters bulgares. Selon les personnes présentes interrogées par franceinfo, les Bulgares auraient provoqué les Marseillais.",
-    "link": "https://www.franceinfo.fr/sports/foot/om/temoignages-ils-ont-provoque-en-faisant-des-signes-nazis-des-cris-racistes-des-supporters-marseillais-reviennent-sur-les-violences-survenues-lors-du-match-om-levski-sofia_8303151.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/om/temoignages-ils-ont-provoque-en-faisant-des-signes-nazis-des-cris-racistes-des-supporters-marseillais-reviennent-sur-les-violences-survenues-lors-du-match-om-levski-sofia_8303151.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8bc9eae514824f65",
-    "published": "2026-11-27T14:50:41+00:00",
-    "image": "https://www.franceinfo.fr/pictures/V8Uy4lbN1lEAkg4JbI-OOBLKZZk/0x428:8192x5036/432x243/filters:format(jpg)/2026/11/27/6b098f3cbe3dd077172279.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/V8Uy4lbN1lEAkg4JbI-OOBLKZZk/0x428:8192x5036/432x243/filters:format(jpg)/2026/11/27/6b098f3cbe3dd077172279.jpg",
+    "telegram_summary": "Le Bayer Leverkusen a officialisé ce lundi 30 novembre la prolongation d'Ibrahim Maza jusqu'en 2031.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-piste-par-le-psg-ibrahim-maza-prolonge-avec-le-bayer-leverkusen-officiel-547557.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-piste-par-le-psg-ibrahim-maza-prolonge-avec-le-bayer-leverkusen-officiel-547557.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a6921cbd2d9b987c",
+    "published": "2026-11-30T15:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261031172936-1014.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261031172936-1014.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "Franceinfo"
+      "MadeInFoot"
     ],
-    "quality_score": 82
+    "quality_score": 88
+  },
+  {
+    "slug": "b9f35e0ea6383a8d",
+    "title": "Un supporter célèbre la victoire de son club en Coupe de France en traversant le terrain à poil",
+    "summary": "La fameuse magie de la Coupe de France. Ce dimanche en Moselle, le huitième tour accueillait un duel 100 %…",
+    "summary_short": "La fameuse magie de la Coupe de France. Ce dimanche en Moselle, le huitième tour accueillait un duel 100 %…",
+    "content": "La fameuse magie de la Coupe de France. Ce dimanche en Moselle, le huitième tour accueillait un duel 100 %…",
+    "paragraphs": [
+      "La fameuse magie de la Coupe de France. Ce dimanche en Moselle, le huitième tour accueillait un duel 100 %…"
+    ],
+    "key_points": [
+      "La fameuse magie de la Coupe de France.",
+      "Ce dimanche en Moselle, le huitième tour accueillait un duel 100 %…"
+    ],
+    "telegram_summary": "La fameuse magie de la Coupe de France. Ce dimanche en Moselle, le huitième tour accueillait un duel 100 %…",
+    "link": "https://www.sofoot.com/breves/un-supporter-celebre-la-victoire-de-son-club-en-coupe-de-france-en-traversant-le-terrain-a-poil",
+    "source_url": "https://www.sofoot.com/breves/un-supporter-celebre-la-victoire-de-son-club-en-coupe-de-france-en-traversant-le-terrain-a-poil",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9f35e0ea6383a8d",
+    "published": "2026-11-30T14:51:41+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/09/08143200/11991306.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/09/08143200/11991306.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "24993a09a497e0ac",
+    "title": "Attempted murder investigation into Marseille violence",
+    "summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
+    "summary_short": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
+    "content": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
+    "paragraphs": [
+      "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France."
+    ],
+    "key_points": [
+      "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France."
+    ],
+    "telegram_summary": "Bulgarian prosecutors open an attempted murder investigation after violence at a Europa League match between Levski Sofia and Marseille in France.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmlydkkg344ko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24993a09a497e0ac",
+    "published": "2026-11-30T14:48:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51d6/live/99091de0-ecc5-11f1-b324-798a232d0975.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f35a08c0089f8e55",
+    "title": "Mercato PSG : Le PSG a trouvé le successeur de Marquinhos et prépare une offre !",
+    "summary": "Le PSG devrait formuler une offre dans les prochaines heures pour Facundo Herrera.",
+    "summary_short": "Le PSG devrait formuler une offre dans les prochaines heures pour Facundo Herrera.",
+    "content": "Le PSG devrait formuler une offre dans les prochaines heures pour Facundo Herrera.",
+    "paragraphs": [
+      "Le PSG devrait formuler une offre dans les prochaines heures pour Facundo Herrera."
+    ],
+    "key_points": [
+      "Le PSG devrait formuler une offre dans les prochaines heures pour Facundo Herrera."
+    ],
+    "telegram_summary": "Le PSG devrait formuler une offre dans les prochaines heures pour Facundo Herrera.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-a-trouve-le-successeur-de-marquinhos-et-prepare-une-offre-547556.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-a-trouve-le-successeur-de-marquinhos-et-prepare-une-offre-547556.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f35a08c0089f8e55",
+    "published": "2026-11-30T14:38:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260920222403-3087.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260920222403-3087.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "8f44b4477081e6c1",
@@ -1326,6 +1428,40 @@
     "quality_score": 88
   },
   {
+    "slug": "c1401fdf638a80f5",
+    "title": "West Ham's Bowen might face lengthy injury lay-off",
+    "summary": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
+    "summary_short": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
+    "content": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
+    "paragraphs": [
+      "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence."
+    ],
+    "key_points": [
+      "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence."
+    ],
+    "telegram_summary": "West Ham captain Jarrod Bowen will have further scans on the injury sustained against Stoke, amid fears of an extended absence.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmp3vxq7y4yqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1401fdf638a80f5",
+    "published": "2026-11-30T13:35:18+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9032/live/839933c0-ecb4-11f1-8c26-c73f200610dd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9032/live/839933c0-ecb4-11f1-8c26-c73f200610dd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "ff2d232623e079bf",
     "title": "Ligue 2 : Montpellier-Nantes décalé au vendredi 4 décembre au soir",
     "summary": "Réservez votre vendredi soir. Eh oui, il y a encore des matchs décalés dans le foot français. La Ligue 2…",
@@ -1553,7 +1689,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T14:40:16.209989+00:00"
+      "checked_at": "2026-11-30T15:09:59.930332+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1618,7 +1754,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-11-30T14:40:16.209989+00:00"
+      "checked_at": "2026-11-30T15:09:59.930332+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1659,40 +1795,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4173b567cdf06b06",
-    "title": "Morocco and Senegal face off again at African football awards",
-    "summary": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-    "summary_short": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-    "content": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-    "paragraphs": [
-      "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday."
-    ],
-    "key_points": [
-      "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday."
-    ],
-    "telegram_summary": "Morocco and Senegal dominate the men's categories at the 2026 Confederation of African Football awards, which will be held in Lagos on Wednesday.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4173b567cdf06b06",
-    "published": "2026-11-30T12:40:53+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4945/live/1ac94a50-ea62-11f1-99b6-a35a62fa4264.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "44d849ab64fd4056",
@@ -1785,7 +1887,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T14:40:16.209989+00:00"
+      "checked_at": "2026-11-30T15:09:59.930332+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2100,169 +2202,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "393dec1d5d5c5bd0",
-    "title": "Coupe de France - OM : Genesio affiche une préférence pour le tirage au sort",
-    "summary": "Bruno Genesio n'a pas caché avoir une petite préférence pour le tirage au sort de la Coupe de France.",
-    "summary_short": "Bruno Genesio n'a pas caché avoir une petite préférence pour le tirage au sort de la Coupe de France.",
-    "content": "Bruno Genesio n'a pas caché avoir une petite préférence pour le tirage au sort de la Coupe de France.",
-    "paragraphs": [
-      "Bruno Genesio n'a pas caché avoir une petite préférence pour le tirage au sort de la Coupe de France."
-    ],
-    "key_points": [
-      "Bruno Genesio n'a pas caché avoir une petite préférence pour le tirage au sort de la Coupe de France."
-    ],
-    "telegram_summary": "Bruno Genesio n'a pas caché avoir une petite préférence pour le tirage au sort de la Coupe de France.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-om-genesio-affiche-une-preference-pour-le-tirage-au-sort-1012281",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-om-genesio-affiche-une-preference-pour-le-tirage-au-sort-1012281",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=393dec1d5d5c5bd0",
-    "published": "2026-11-30T11:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012281/411860/1200-L-coupe-de-france-om-genesio-affiche-une-prfrence-pour-le-tirage-au-sort.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012281/411860/1200-L-coupe-de-france-om-genesio-affiche-une-prfrence-pour-le-tirage-au-sort.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "024d5498ac42d036",
-    "title": "Le Deportivo Alavés se moque du Real Madrid",
-    "summary": "Ce samedi, le Real Madrid a chuté contre le Deportivo Alavés. En s’inclinant 2-1 à domicile, la Casa Blanca laisse le FC Barcelone prendre 6 points d’avance en tête de la Liga. Depuis quelques (…)",
-    "summary_short": "Ce samedi, le Real Madrid a chuté contre le Deportivo Alavés. En s’inclinant 2-1 à domicile, la Casa Blanca laisse le FC Barcelone prendre 6 points d’avance en tête de la Liga. Depuis quelques (…)",
-    "content": "Ce samedi, le Real Madrid a chuté contre le Deportivo Alavés. En s’inclinant 2-1 à domicile, la Casa Blanca laisse le FC Barcelone prendre 6 points d’avance en tête de la Liga. Depuis quelques (…)",
-    "paragraphs": [
-      "Ce samedi, le Real Madrid a chuté contre le Deportivo Alavés. En s’inclinant 2-1 à domicile, la Casa Blanca laisse le FC Barcelone prendre 6 points d’avance en tête de la Liga. Depuis quelques (…)"
-    ],
-    "key_points": [
-      "Ce samedi, le Real Madrid a chuté contre le Deportivo Alavés.",
-      "En s’inclinant 2-1 à domicile, la Casa Blanca laisse le FC Barcelone prendre 6 points d’avance en tête de la Liga."
-    ],
-    "telegram_summary": "Ce samedi, le Real Madrid a chuté contre le Deportivo Alavés. En s’inclinant 2-1 à domicile, la Casa Blanca laisse le FC Barcelone prendre 6 points d’avance en tête de la Liga. Depuis quelques (…)",
-    "link": "https://www.footmercato.net/a2117661120558405513-le-deportivo-alaves-se-moque-du-real-madrid",
-    "source_url": "https://www.footmercato.net/a2117661120558405513-le-deportivo-alaves-se-moque-du-real-madrid",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=024d5498ac42d036",
-    "published": "2026-11-30T11:21:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhovinicius.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhovinicius.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50625519",
-      "url": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
-      "published": "2026-11-28T22:06:16Z",
-      "score": 0.429,
-      "matched_terms": [
-        "alaves",
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Alavés",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Carlos Espí",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Toni Martínez",
-        "Ángel Pérez"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-30T14:40:16.209989+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "37d38c298e3d86fe",
-    "title": "Juventus : Randal Kolo Muani s’excuse après son carton rouge contre Côme",
-    "summary": "Mea culpa. Expulsé dès la 5e minute de Côme-Juventus ce dimanche soir pour une baffe à Álex Valle,…",
-    "summary_short": "Mea culpa. Expulsé dès la 5e minute de Côme-Juventus ce dimanche soir pour une baffe à Álex Valle,…",
-    "content": "Mea culpa. Expulsé dès la 5e minute de Côme-Juventus ce dimanche soir pour une baffe à Álex Valle,…",
-    "paragraphs": [
-      "Mea culpa. Expulsé dès la 5e minute de Côme-Juventus ce dimanche soir pour une baffe à Álex Valle,…"
-    ],
-    "key_points": [
-      "Expulsé dès la 5e minute de Côme-Juventus ce dimanche soir pour une baffe à Álex Valle,…"
-    ],
-    "telegram_summary": "Mea culpa. Expulsé dès la 5e minute de Côme-Juventus ce dimanche soir pour une baffe à Álex Valle,…",
-    "link": "https://www.sofoot.com/breves/juventus-randal-kolo-muani-sexcuse-apres-son-carton-rouge-contre-come",
-    "source_url": "https://www.sofoot.com/breves/juventus-randal-kolo-muani-sexcuse-apres-son-carton-rouge-contre-come",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37d38c298e3d86fe",
-    "published": "2026-11-30T11:19:05+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30122717/ICONSPORT_380818_0020-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30122717/ICONSPORT_380818_0020-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50638068",
-      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-      "published": "2026-11-29T22:42:25Z",
-      "score": 0.267,
-      "matched_terms": [
-        "juventus",
-        "kolo",
-        "muani",
-        "randal"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Como",
-        "Juventus"
-      ],
-      "athletes": [
-        "Randal Kolo Muani"
-      ],
-      "leagues": [
-        "Italian Serie A",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-30T14:40:16.209989+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
