@@ -1,3 +1,4 @@
+import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable } from "./cinex-manager-ui.ts";
 import { cleanText, styleText, remapFormatting } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
@@ -48,10 +49,9 @@ async function listBy(uid:number,key:string){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-async function showLists(api:Api,uid:number,page=0){
- const ls=await lists(uid),size=12;
- page=Math.max(0,Math.min(Math.max(0,Math.ceil(ls.length/size)-1),page));
- await say(api,uid,ls.length?"📋 Tes listes — "+ls.length+" · Page "+(page+1)+"/"+Math.ceil(ls.length/size):"Aucune liste. Crée ta première liste.",kb([...ls.slice(page*size,(page+1)*size).map(l=>[btn(l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(ls.length>size?[[btn("◀", "pub:page:"+Math.max(0,page-1)),btn("▶","pub:page:"+(page+1))]]:[]),[btn("➕ Créer une liste","pub:new"),btn("🏠 Menu","pub:menu")]]));
+async function showLists(api:Api,uid:number,page=0,query=""){
+ const all=await lists(uid),ls=searchLists(all,query),p=paginate(ls,page);
+ await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn(l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("➕ Créer une liste","pub:new"),btn("🏠 Menu","pub:menu")]]));
 }
 async function listMenu(api:Api,uid:number,l:R){
  await say(api,uid,l.name+"\n"+(l.mode==="smart"?"Intelligente":"Simple")+" · "+l.targets.length+" canaux\nNettoyage : "+(l.clean?"oui":"non")+" · Style : "+(l.style?"oui":"non")+(l.mode==="smart"?"\nVidéos : "+(l.hours?l.hours+" h":"permanentes"):""),kb([
@@ -66,14 +66,14 @@ async function editPanel(api:Api,s:R){
  ...(p.mode==="smart"?[[btn("Vidéothèque",action(s,"archive")),btn("Durée",action(s,"hours"))]]:[]),
  [btn("Nettoyage "+(p.clean?"✅":"❌"),action(s,"clean")),btn("Style "+(p.style?"✅":"❌"),action(s,"style"))],
  [btn("Silencieux "+(p.silent?"✅":"❌"),action(s,"silent"))],
- [btn("✅ Enregistrer",action(s,"save")),btn("Annuler","pub:lists")]]));
+ [btn("✅ Enregistrer",action(s,"save")),btn("Annuler","pub:cancel")]]));
 }
 async function selectChannels(api:Api,s:R,page:number){
- const all=(await channels()).filter(c=>c.role==="distribution"&&(!s.payload.search||String(c.title).toLowerCase().includes(String(s.payload.search).toLowerCase())||String(c.username||"").toLowerCase().includes(String(s.payload.search).toLowerCase()))),size=12;
+ const all=(await channels()).filter(c=>c.role==="distribution"&&(!s.payload.channel_theme||theme(c.title,c.username)===s.payload.channel_theme)&&(!s.payload.channel_visibility||(s.payload.channel_visibility==="private")===c.is_private)&&(!s.payload.search||fold(c.title).includes(fold(s.payload.search))||fold(c.username).includes(fold(s.payload.search)))),size=12;
  page=Math.max(0,Math.min(Math.max(0,Math.ceil(all.length/size)-1),page));
  const p=s.payload,selected=new Set((p.targets||[]).map(String));
  const opts=all.slice(page*size,(page+1)*size).map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"toggle",String(c.chat_id)+","+page))]);
- await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.ceil(all.length/size),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("🔍 Rechercher",action(s,"search")),btn("Tous les résultats",action(s,"clearsearch"))],[btn("Vider la sélection",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
+ await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.max(1,Math.ceil(all.length/size)),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("🔍 Rechercher",action(s,"search")),btn("Thème",action(s,"theme")),btn("Visibilité",action(s,"visibility"))],[btn("Tous les résultats",action(s,"clearsearch"))],[btn("Vider la sélection",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
 }
 function classify(m:R){
  if(m.photo?.length){const f=m.photo.at(-1);return {kind:"poster",file:f.file_id,unique:f.file_unique_id};}
@@ -344,9 +344,9 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  await db("jobs",{state:"eq.running",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString()},"PATCH",{state:"review",updated_at:now()});
  await db("expiry",{state:"eq.running",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString()},"PATCH",{state:"review",updated_at:now()});
  await expire(api);
- const q:R={state:"eq.queued",run_at:"lte."+now(),order:"run_at.asc",limit:1};if(exact)q.id="eq."+exact;
+ const q:R={state:"eq.queued",paused:"eq.false",run_at:"lte."+now(),order:"run_at.asc",limit:1};if(exact)q.id="eq."+exact;
  const j=(await db("jobs",q))[0];if(!j)return;
- const locked=await db("jobs",{id:"eq."+j.id,state:"eq.queued",cursor:"eq."+j.cursor},"PATCH",{state:"running",updated_at:now()});
+ const locked=await db("jobs",{id:"eq."+j.id,state:"eq.queued",paused:"eq.false",cursor:"eq."+j.cursor},"PATCH",{state:"running",updated_at:now()});
  if(!locked.length)return;
  let stats={...j.stats,notes:[...(j.stats?.notes||[])],completed:[...(j.stats?.completed||[])],failed_tasks:[...(j.stats?.failed_tasks||[])]};
  try{
@@ -410,8 +410,25 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
  if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal",menu);return true;}
- if(raw==="pub:lists"||raw==="pub:cancel"){if(raw==="pub:cancel"&&s)await change(s,"idle",{});await showLists(api,uid);return true;}
- if(/^pub:page:\d+$/.test(String(raw))){await showLists(api,uid,Number(String(raw).split(":").at(-1)));return true;}
+ if(raw==="pub:cancel"){
+  if(!s||s.state==="idle"){await showLists(api,uid);return true;}
+  await say(api,uid,"Abandonner le brouillon actuel ? Cette action efface uniquement ce brouillon, jamais les publications.",kb([[btn("Confirmer l’abandon",action(s,"discard")),btn("Conserver","pub:keepdraft")]]));return true;
+ }
+ if(raw==="pub:keepdraft"){
+  if(s?.state==="preview"){await preview(api,s);return true;}
+  if(s?.state==="collect"){await say(api,uid,"Brouillon conservé. Continue ou prévisualise.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
+  if(s?.state==="edit"){await editPanel(api,s);return true;}
+  await say(api,uid,"Brouillon conservé. Reprends l’action en cours.");return true;
+ }
+ if(raw==="pub:lists"||raw==="pub:clearlist"){
+  if(s?.state==="idle"&&raw==="pub:clearlist")s=await change(s,"idle",{});
+  await showLists(api,uid,0,s?.state==="idle"?String(s.payload.list_query||""):"");return true;
+ }
+ if(raw==="pub:searchlist"){
+  if(s&&s.state!=="idle"){await say(api,uid,"Termine ou conserve le brouillon avant de rechercher une liste.",kb([[btn("Revenir au brouillon","pub:keepdraft")]]));return true;}
+  await begin(uid,"list_search",{});await say(api,uid,"Envoie une partie du nom de la liste.",kb([[btn("Annuler","pub:cancel")]]));return true;
+ }
+ if(/^pub:page:\d+$/.test(String(raw))){await showLists(api,uid,Number(String(raw).split(":").at(-1)),s?.state==="idle"?String(s.payload.list_query||""):"");return true;}
  if(raw==="pub:new"){if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon est ouvert. Termine-le ou annule-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"name",{name:"",mode:"simple",targets:[],archive_chat:null,hours:null,clean:false,style:false,silent:false});await say(api,uid,"Quel nom souhaites-tu donner à la liste ?");return true;}
  if(raw==="pub:history"){
   const jobs=await db("jobs",{owner_id:"eq."+uid,order:"created_at.desc",limit:10});
@@ -453,6 +470,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const name=txt.trim();if(!name||name.length>60)throw new Review("Nom de 1 à 60 caractères.");if((await lists(uid)).some(l=>l.id!==s.payload.id&&String(l.name).toLowerCase()===name.toLowerCase()))throw new Review("Ce nom est déjà utilisé.");
   s=await change(s,"edit",{...s.payload,name});await editPanel(api,s);return true;
  }
+ if(s.state==="list_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"idle",{list_query:txt.slice(0,80)});await showLists(api,uid,0,s.payload.list_query);return true;}
  if(s.state==="channel_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"edit",{...s.payload,search:txt.slice(0,80)});await selectChannels(api,s,0);return true;}
  if(s.state==="schedule"&&!relevant&&m.text&&!cmd.startsWith("/")){
   const match=txt.match(/^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})$/);const time=match?Date.parse(match[1]+"T"+match[2]+":00Z"):NaN;
@@ -463,6 +481,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a&&a[1]!==nonce(s)){await say(api,uid,"Ce menu a expiré. Ouvre /listes.");return true;}
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
+  if(op==="discard"&&s.state!=="idle"){await change(s,"idle",{},true);await say(api,uid,"Brouillon abandonné.");await showLists(api,uid);return true;}
   if(op==="finish"&&s.state==="collect"){assertContent(p.items||[],p.list);s=await change(s,"preview",p);await preview(api,s);return true;}
   if(op==="resume"&&s.state==="preview"){s=await change(s,"collect",p);await say(api,uid,"Tu peux ajouter du contenu.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
   if(["draftclean","draftstyle"].includes(op)&&s.state==="preview"){const k=op==="draftclean"?"clean":"style";s=await change(s,"preview",{...p,list:{...p.list,[k]:!p.list[k]},mass_confirmed:false});await preview(api,s);return true;}
@@ -488,7 +507,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="mode"&&["simple","smart"].includes(v)){s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.hours||24):null});await editPanel(api,s);return true;}
   if(op==="channels"){await selectChannels(api,s,Number(v)||0);return true;}
   if(op==="search"){await change(s,"channel_search",p);await say(api,uid,"Envoie une partie du nom du canal.");return true;}
-  if(op==="clearsearch"){s=await change(s,"edit",{...p,search:""});await selectChannels(api,s,0);return true;}
+  if(op==="clearsearch"){s=await change(s,"edit",{...p,search:"",channel_theme:null,channel_visibility:null});await selectChannels(api,s,0);return true;}
+  if(op==="theme"){await say(api,uid,"Filtrer par thème (classification indicative)",kb([...[["films","Films"],["series","Séries"],["anime","Animés"],["sport","Sport"],["crypto","Crypto"],["autre","Autres"]].map(([k,l])=>[btn(l,action(s,"settheme",k))]),[btn("Tous",action(s,"settheme","all")),btn("Retour",action(s,"channels","0"))]]));return true;}
+  if(op==="settheme"&&["all","films","series","anime","sport","crypto","autre"].includes(v)){s=await change(s,"edit",{...p,channel_theme:v==="all"?null:v});await selectChannels(api,s,0);return true;}
+  if(op==="visibility"){await say(api,uid,"Filtrer les canaux",kb([[btn("Publics",action(s,"setvis","public")),btn("Privés",action(s,"setvis","private"))],[btn("Tous",action(s,"setvis","all")),btn("Retour",action(s,"channels","0"))]]));return true;}
+  if(op==="setvis"&&["all","public","private"].includes(v)){s=await change(s,"edit",{...p,channel_visibility:v==="all"?null:v});await selectChannels(api,s,0);return true;}
   if(op==="toggle"){
    const [chat,page]=v.split(",");if(!(await channels()).some(c=>eq(c.chat_id,chat)&&c.role==="distribution"))throw new Review("Canal non autorisé.");
    const ids=new Set((p.targets||[]).map(String));ids.has(chat)?ids.delete(chat):ids.add(chat);
@@ -512,7 +535,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   return true;
  }
  if(s.state==="collect"&&!cb){
-  if(cmd==="/annuler"||cmd==="/annuler_archivage"){await change(s,"idle",{});await say(api,uid,"Brouillon annulé.");return true;}
+  if(cmd==="/annuler"||cmd==="/annuler_archivage"){await say(api,uid,"Abandonner le brouillon ?",kb([[btn("Confirmer",action(s,"discard")),btn("Conserver","pub:keepdraft")]]));return true;}
   if(cmd.startsWith("/bouton ")){const parts=cmd.slice(8).split("|").map(x=>x.trim());if(parts.length!==2||!parts[0]||parts[0].length>60||!/^https:\/\/[^\s]+$/.test(parts[1]))throw new Review("Format : /bouton Nom | https://adresse");const items=s.payload.items||[];if(s.payload.list.mode!=="simple"||!items.length)throw new Review("Ajoute un contenu dans une liste simple avant le bouton.");const i=items[items.length-1],buttons=i.custom_buttons||[];if(buttons.length>=8)throw new Review("Maximum 8 boutons personnalisés.");await change(s,"collect",{...s.payload,items:[...items.slice(0,-1),{...i,custom_buttons:[...buttons,{text:parts[0],url:parts[1]}]}]});await say(api,uid,"Bouton ajouté au dernier message.");return true;}
   if(cmd==="/terminer"||txt==="✅ Terminer et archiver"){assertContent(s.payload.items||[],s.payload.list);s=await change(s,"preview",s.payload);await preview(api,s);return true;}
   if(cmd.startsWith("/"))return false;
