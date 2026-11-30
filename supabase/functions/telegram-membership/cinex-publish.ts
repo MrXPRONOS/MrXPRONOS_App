@@ -679,7 +679,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(op==="draftdestok"||op==="draftdestcancel"){
     const targets=op==="draftdestok"?p.target_edit:p.list.targets;
     if(!targets?.length)throw new Review("Sélectionne au moins un canal.");
-    const list={...p.list,targets};preflightTargets(list);const next={...p,list,mass_confirmed:false};delete next.target_edit;
+    const list={...p.list,targets};preflightTargets(list);const next:R={...p,list,mass_confirmed:false};delete next.target_edit;
     s=await change(s,"preview",next,true);await preview(api,s);return true;
    }
   }
@@ -695,6 +695,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="edittext"&&s.state==="preview"){if(!p.items.some((i:R)=>String(i.id)===v))throw new Review("Contenu introuvable.");await change(s,"edit_text",{...p,edit_id:v});await say(api,uid,"Envoie le nouveau texte (ou /annuler pour revenir).");return true;}
   if(op==="schedule"&&s.state==="preview"){s=await change(s,"schedule",p);await say(api,uid,"Date et heure UTC (Togo) : AAAA-MM-JJ HH:MM");return true;}
   if(op==="confirm"&&s.state==="preview"){
+   if(!await listBy(uid,p.list.id))throw new Review("Liste supprimée ou indisponible ; aucune diffusion.");
    assertContent(p.items,p.list);
    const inventory=await channels(),mixed=p.list.mode==="smart"&&inventory.some(c=>p.list.targets.some((id:any)=>eq(id,c.chat_id))&&["crypto","sport","autre"].includes(channelTheme(c)));
    if((p.list.targets.length>=15||mixed)&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires."+ (mixed?" Certains ne sont pas classés cinéma.":"")+" Confirme expressément ces destinations.",kb([[btn("Confirmer tous ces canaux",action(s,"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
