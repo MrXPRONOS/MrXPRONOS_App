@@ -1,7 +1,7 @@
 [
   {
     "slug": "33db4e42126f5892",
-    "title": "\"S’il te touche, tu seras à l’hôpital\" : quand Kylian Mbappé recadre le gardien d’Alavés",
+    "title": "« S’il te touche, tu seras à l’hôpital » : quand Kylian Mbappé recadre le gardien d’Alavés",
     "summary": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
     "summary_short": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
     "content": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
@@ -85,7 +85,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -286,7 +286,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -454,7 +454,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -517,41 +517,6 @@
     "published": "2026-11-29T21:59:01+00:00",
     "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo705750.jpg",
     "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo705750.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d76fb2903f58a968",
-    "title": "Ligue 1 : l’OL chute à domicile contre l’AS Monaco et laisse filer le podium",
-    "summary": "La 120e confrontation entre l’Olympique Lyonnais (6e) et l’AS Monaco (10e) clôturait le 12e chapitre de la saison de Ligue 1, ce dimanche soir. Quatre jours après leur match nul contre Lillestrøm en (…)",
-    "summary_short": "La 120e confrontation entre l’Olympique Lyonnais (6e) et l’AS Monaco (10e) clôturait le 12e chapitre de la saison de Ligue 1, ce dimanche soir. Quatre jours après leur match nul contre Lillestrøm en (…)",
-    "content": "La 120e confrontation entre l’Olympique Lyonnais (6e) et l’AS Monaco (10e) clôturait le 12e chapitre de la saison de Ligue 1, ce dimanche soir. Quatre jours après leur match nul contre Lillestrøm en (…)",
-    "paragraphs": [
-      "La 120e confrontation entre l’Olympique Lyonnais (6e) et l’AS Monaco (10e) clôturait le 12e chapitre de la saison de Ligue 1, ce dimanche soir. Quatre jours après leur match nul contre Lillestrøm en (…)"
-    ],
-    "key_points": [
-      "La 120e confrontation entre l’Olympique Lyonnais (6e) et l’AS Monaco (10e) clôturait le 12e chapitre de la saison de Ligue 1, ce dimanche soir.",
-      "Quatre jours après leur match nul contre Lillestrøm en (…)"
-    ],
-    "telegram_summary": "La 120e confrontation entre l’Olympique Lyonnais (6e) et l’AS Monaco (10e) clôturait le 12e chapitre de la saison de Ligue 1, ce dimanche soir. Quatre jours après leur match nul contre Lillestrøm en (…)",
-    "link": "https://www.footmercato.net/a5143291051860463727-ligue-1-lol-chute-a-domicile-contre-las-monaco-et-laisse-filer-le-podium",
-    "source_url": "https://www.footmercato.net/a5143291051860463727-ligue-1-lol-chute-a-domicile-contre-las-monaco-et-laisse-filer-le-podium",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d76fb2903f58a968",
-    "published": "2026-11-29T21:46:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo817327-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo817327-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
@@ -1250,6 +1215,213 @@
     "quality_score": 90
   },
   {
+    "slug": "ea0529daab97fbb2",
+    "title": "L’OL a un énorme problème avec son attaque !",
+    "summary": "Minée par l’absence de plusieurs noms, l’attaque de l’OL est alarmante. Avec 5 buts inscrits sur les 8 derniers matches toutes compétitions confondues, quelque chose ne tourne pas rond dans le secteur (…)",
+    "summary_short": "Minée par l’absence de plusieurs noms, l’attaque de l’OL est alarmante. Avec 5 buts inscrits sur les 8 derniers matches toutes compétitions confondues, quelque chose ne tourne pas rond dans le secteur (…)",
+    "content": "Minée par l’absence de plusieurs noms, l’attaque de l’OL est alarmante. Avec 5 buts inscrits sur les 8 derniers matches toutes compétitions confondues, quelque chose ne tourne pas rond dans le secteur (…)",
+    "paragraphs": [
+      "Minée par l’absence de plusieurs noms, l’attaque de l’OL est alarmante. Avec 5 buts inscrits sur les 8 derniers matches toutes compétitions confondues, quelque chose ne tourne pas rond dans le secteur (…)"
+    ],
+    "key_points": [
+      "Minée par l’absence de plusieurs noms, l’attaque de l’OL est alarmante.",
+      "Avec 5 buts inscrits sur les 8 derniers matches toutes compétitions confondues, quelque chose ne tourne pas rond dans le secteur (…)"
+    ],
+    "telegram_summary": "Minée par l’absence de plusieurs noms, l’attaque de l’OL est alarmante. Avec 5 buts inscrits sur les 8 derniers matches toutes compétitions confondues, quelque chose ne tourne pas rond dans le secteur (…)",
+    "link": "https://www.footmercato.net/a1773686539716999068-lol-a-un-enorme-probleme-avec-son-attaque",
+    "source_url": "https://www.footmercato.net/a1773686539716999068-lol-a-un-enorme-probleme-avec-son-attaque",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea0529daab97fbb2",
+    "published": "2026-11-30T08:33:10+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo753984-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo753984-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "3c25770dbd0ccd69",
+    "title": "Une bagarre entre supporters de Naples et de la Fiorentina éclate sur l’autoroute",
+    "summary": "Après tout, il n’y a pas de mauvais endroit pour une bonne baston. De retour de déplacements respectivements à Udine…",
+    "summary_short": "Après tout, il n’y a pas de mauvais endroit pour une bonne baston. De retour de déplacements respectivements à Udine…",
+    "content": "Après tout, il n’y a pas de mauvais endroit pour une bonne baston. De retour de déplacements respectivements à Udine…",
+    "paragraphs": [
+      "Après tout, il n’y a pas de mauvais endroit pour une bonne baston. De retour de déplacements respectivements à Udine…"
+    ],
+    "key_points": [
+      "Après tout, il n’y a pas de mauvais endroit pour une bonne baston.",
+      "De retour de déplacements respectivements à Udine…"
+    ],
+    "telegram_summary": "Après tout, il n’y a pas de mauvais endroit pour une bonne baston. De retour de déplacements respectivements à Udine…",
+    "link": "https://www.sofoot.com/breves/une-bagarre-entre-supporters-de-naples-et-de-la-fiorentina-eclate-sur-lautoroute",
+    "source_url": "https://www.sofoot.com/breves/une-bagarre-entre-supporters-de-naples-et-de-la-fiorentina-eclate-sur-lautoroute",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c25770dbd0ccd69",
+    "published": "2026-11-30T08:32:41+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30091741/ICONSPORT_380800_0042-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30091741/ICONSPORT_380800_0042-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "411c33cceb0be8df",
+    "title": "OL : Du jamais vu depuis 1989, Carlos Vicens entre dans l'histoire de l'OL après le revers face à l'AS Monaco !",
+    "summary": "Carlos Vicens est entré dans l'histoire de l'Olympique Lyonnais pour de tristes raisons après la défaite face à l'AS Monaco (1-2), ce dimanche 29 novembre.",
+    "summary_short": "Carlos Vicens est entré dans l'histoire de l'Olympique Lyonnais pour de tristes raisons après la défaite face à l'AS Monaco (1-2), ce dimanche 29 novembre.",
+    "content": "Carlos Vicens est entré dans l'histoire de l'Olympique Lyonnais pour de tristes raisons après la défaite face à l'AS Monaco (1-2), ce dimanche 29 novembre.",
+    "paragraphs": [
+      "Carlos Vicens est entré dans l'histoire de l'Olympique Lyonnais pour de tristes raisons après la défaite face à l'AS Monaco (1-2), ce dimanche 29 novembre."
+    ],
+    "key_points": [
+      "Carlos Vicens est entré dans l'histoire de l'Olympique Lyonnais pour de tristes raisons après la défaite face à l'AS Monaco (1-2), ce dimanche 29 novembre."
+    ],
+    "telegram_summary": "Carlos Vicens est entré dans l'histoire de l'Olympique Lyonnais pour de tristes raisons après la défaite face à l'AS Monaco (1-2), ce dimanche 29 novembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-du-jamais-vu-depuis-1989-carlos-vicens-entre-dans-l-histoire-de-l-ol-apres-le-revers-face-a-l-as-monaco-547520.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-du-jamais-vu-depuis-1989-carlos-vicens-entre-dans-l-histoire-de-l-ol-apres-le-revers-face-a-l-as-monaco-547520.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=411c33cceb0be8df",
+    "published": "2026-11-30T08:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "aee0658b33c1d45d",
+    "title": "OM : les chiffres totalement fous des Minots, Genesio suit ça de près",
+    "summary": "Les U17 de l'OM sont en forme olympique en National, une aubaine pour le futur du club phocéen.",
+    "summary_short": "Les U17 de l'OM sont en forme olympique en National, une aubaine pour le futur du club phocéen.",
+    "content": "Les U17 de l'OM sont en forme olympique en National, une aubaine pour le futur du club phocéen.",
+    "paragraphs": [
+      "Les U17 de l'OM sont en forme olympique en National, une aubaine pour le futur du club phocéen."
+    ],
+    "key_points": [
+      "Les U17 de l'OM sont en forme olympique en National, une aubaine pour le futur du club phocéen."
+    ],
+    "telegram_summary": "Les U17 de l'OM sont en forme olympique en National, une aubaine pour le futur du club phocéen.",
+    "link": "https://www.onzemondial.com/ligue-1/om-les-chiffres-totalement-fous-des-minots-genesio-suit-ca-de-pres-1012240",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-les-chiffres-totalement-fous-des-minots-genesio-suit-ca-de-pres-1012240",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aee0658b33c1d45d",
+    "published": "2026-11-30T08:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012240/411851/1200-L-om-les-chiffres-totalement-fous-des-minots-genesio-suit-a-de-prs.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012240/411851/1200-L-om-les-chiffres-totalement-fous-des-minots-genesio-suit-a-de-prs.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d02978d590a4270a",
+    "title": "Santos : la réaction forte de Neymar après avoir atteint la barre des 500 buts",
+    "summary": "Neymar a franchi un cap monumental dans sa carrière. En effet, le Brésilien vient d’atteindre la barre symbolique des 500 buts inscrits en professionnel, un total bâti entre Santos (161), le PSG (…)",
+    "summary_short": "Neymar a franchi un cap monumental dans sa carrière. En effet, le Brésilien vient d’atteindre la barre symbolique des 500 buts inscrits en professionnel, un total bâti entre Santos (161), le PSG (…)",
+    "content": "Neymar a franchi un cap monumental dans sa carrière. En effet, le Brésilien vient d’atteindre la barre symbolique des 500 buts inscrits en professionnel, un total bâti entre Santos (161), le PSG (…)",
+    "paragraphs": [
+      "Neymar a franchi un cap monumental dans sa carrière. En effet, le Brésilien vient d’atteindre la barre symbolique des 500 buts inscrits en professionnel, un total bâti entre Santos (161), le PSG (…)"
+    ],
+    "key_points": [
+      "Neymar a franchi un cap monumental dans sa carrière.",
+      "En effet, le Brésilien vient d’atteindre la barre symbolique des 500 buts inscrits en professionnel, un total bâti entre Santos (161), le PSG (…)"
+    ],
+    "telegram_summary": "Neymar a franchi un cap monumental dans sa carrière. En effet, le Brésilien vient d’atteindre la barre symbolique des 500 buts inscrits en professionnel, un total bâti entre Santos (161), le PSG (…)",
+    "link": "https://www.footmercato.net/a4184558424825473136-santos-la-reaction-forte-de-neymar-apres-avoir-atteint-la-barre-des-500-buts",
+    "source_url": "https://www.footmercato.net/a4184558424825473136-santos-la-reaction-forte-de-neymar-apres-avoir-atteint-la-barre-des-500-buts",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d02978d590a4270a",
+    "published": "2026-11-30T08:27:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2425-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2425-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "0ef603ea61e20c67",
+    "title": "Lille : le président de Lille Olivier Létang n’a pas été tendre après la défaite contre Le Mans",
+    "summary": "Tous aux abris. Deux défaites d’affilée en Ligue 1, dont une cette fois au Mans (1-2) trois jours…",
+    "summary_short": "Tous aux abris. Deux défaites d’affilée en Ligue 1, dont une cette fois au Mans (1-2) trois jours…",
+    "content": "Tous aux abris. Deux défaites d’affilée en Ligue 1, dont une cette fois au Mans (1-2) trois jours…",
+    "paragraphs": [
+      "Tous aux abris. Deux défaites d’affilée en Ligue 1, dont une cette fois au Mans (1-2) trois jours…"
+    ],
+    "key_points": [
+      "Deux défaites d’affilée en Ligue 1, dont une cette fois au Mans (1-2) trois jours…"
+    ],
+    "telegram_summary": "Tous aux abris. Deux défaites d’affilée en Ligue 1, dont une cette fois au Mans (1-2) trois jours…",
+    "link": "https://www.sofoot.com/breves/lille-le-president-de-lille-olivier-letang-na-pas-ete-tendre-apres-la-defaite-contre-le-mans",
+    "source_url": "https://www.sofoot.com/breves/lille-le-president-de-lille-olivier-letang-na-pas-ete-tendre-apres-la-defaite-contre-le-mans",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ef603ea61e20c67",
+    "published": "2026-11-30T08:15:54+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30091804/ICONSPORT_380336_0372-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30091804/ICONSPORT_380336_0372-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "eeaa7a009f37b351",
     "title": "Brazil legend Neymar passes 500 career goals",
     "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
@@ -1282,6 +1454,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "15413a6e221e8ff9",
+    "title": "Rennes double le Barça et signe un crack de seulement... 14 ans !",
+    "summary": "Le Stade Rennais devrait offrir un premier contrat professionnel à Thyméo Hanyurwimana Ferreira Cruz, jeune talent de seulement 14 ans.",
+    "summary_short": "Le Stade Rennais devrait offrir un premier contrat professionnel à Thyméo Hanyurwimana Ferreira Cruz, jeune talent de seulement 14 ans.",
+    "content": "Le Stade Rennais devrait offrir un premier contrat professionnel à Thyméo Hanyurwimana Ferreira Cruz, jeune talent de seulement 14 ans.",
+    "paragraphs": [
+      "Le Stade Rennais devrait offrir un premier contrat professionnel à Thyméo Hanyurwimana Ferreira Cruz, jeune talent de seulement 14 ans."
+    ],
+    "key_points": [
+      "Le Stade Rennais devrait offrir un premier contrat professionnel à Thyméo Hanyurwimana Ferreira Cruz, jeune talent de seulement 14 ans."
+    ],
+    "telegram_summary": "Le Stade Rennais devrait offrir un premier contrat professionnel à Thyméo Hanyurwimana Ferreira Cruz, jeune talent de seulement 14 ans.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-double-le-barca-et-signe-un-crack-de-seulement-14-ans-1012236",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-double-le-barca-et-signe-un-crack-de-seulement-14-ans-1012236",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=15413a6e221e8ff9",
+    "published": "2026-11-30T08:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012236/411850/1200-L-rennes-double-le-bara-et-signe-un-crack-de-seulement-14-ans.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012236/411850/1200-L-rennes-double-le-bara-et-signe-un-crack-de-seulement-14-ans.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "08647729a5a67225",
@@ -1373,7 +1579,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1569,7 +1775,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1701,7 +1907,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1835,7 +2041,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+      "checked_at": "2026-11-30T08:40:26.905915+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2080,239 +2286,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "4a1d73008ccff10a",
-    "title": "L'équipe type de L1 - 12e journée",
-    "summary": "Auteur d'un incroyable quintuplé, le Lensois Abdallah Sima est le joueur de la journée. Le Niçois Elye Wahi, le Toulousain Th...",
-    "summary_short": "Auteur d'un incroyable quintuplé, le Lensois Abdallah Sima est le joueur de la journée. Le Niçois Elye Wahi, le Toulousain Th...",
-    "content": "Auteur d'un incroyable quintuplé, le Lensois Abdallah Sima est le joueur de la journée. Le Niçois Elye Wahi, le Toulousain Th...",
-    "paragraphs": [
-      "Auteur d'un incroyable quintuplé, le Lensois Abdallah Sima est le joueur de la journée. Le Niçois Elye Wahi, le Toulousain Th..."
-    ],
-    "key_points": [
-      "Auteur d'un incroyable quintuplé, le Lensois Abdallah Sima est le joueur de la journée.",
-      "Le Niçois Elye Wahi, le Toulousain Th..."
-    ],
-    "telegram_summary": "Auteur d'un incroyable quintuplé, le Lensois Abdallah Sima est le joueur de la journée. Le Niçois Elye Wahi, le Toulousain Th...",
-    "link": "https://m.maxifoot.fr/football/article-66717.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66717.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a1d73008ccff10a",
-    "published": "2026-11-29T22:57:49+00:00",
-    "image": "https://photo.maxifoot.fr/lens-sima-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/lens-sima-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "63c95f9500e782dd",
-    "title": "Juventus : Luciano Spalletti dézingue Randal Kolo Muani après son expulsion",
-    "summary": "Un sabordage en bonne et due forme. Expulsé après seulement quelques minutes pour un coup dans…",
-    "summary_short": "Un sabordage en bonne et due forme. Expulsé après seulement quelques minutes pour un coup dans…",
-    "content": "Un sabordage en bonne et due forme. Expulsé après seulement quelques minutes pour un coup dans…",
-    "paragraphs": [
-      "Un sabordage en bonne et due forme. Expulsé après seulement quelques minutes pour un coup dans…"
-    ],
-    "key_points": [
-      "Un sabordage en bonne et due forme.",
-      "Expulsé après seulement quelques minutes pour un coup dans…"
-    ],
-    "telegram_summary": "Un sabordage en bonne et due forme. Expulsé après seulement quelques minutes pour un coup dans…",
-    "link": "https://www.sofoot.com/breves/juventus-luciano-spalletti-dezingue-randal-kolo-muani-apres-son-expulsion",
-    "source_url": "https://www.sofoot.com/breves/juventus-luciano-spalletti-dezingue-randal-kolo-muani-apres-son-expulsion",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63c95f9500e782dd",
-    "published": "2026-11-29T22:56:34+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29234050/15454337.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29234050/15454337.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50638068",
-      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-      "published": "2026-11-29T22:42:25Z",
-      "score": 0.286,
-      "matched_terms": [
-        "juventus",
-        "kolo",
-        "muani",
-        "randal"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Como",
-        "Juventus"
-      ],
-      "athletes": [
-        "Randal Kolo Muani"
-      ],
-      "leagues": [
-        "Italian Serie A",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-11-30T08:10:09.441460+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "e332614de2fdedb2",
-    "title": "Ligue 1 : Moussa Niakhaté chante les louanges de Carlos Vicens",
-    "summary": "Un peu de douceur. Alors que l’Olympique lyonnais s’est fait surprendre par l’AS Monaco (1-2), Moussa Niakhaté a…",
-    "summary_short": "Un peu de douceur. Alors que l’Olympique lyonnais s’est fait surprendre par l’AS Monaco (1-2), Moussa Niakhaté a…",
-    "content": "Un peu de douceur. Alors que l’Olympique lyonnais s’est fait surprendre par l’AS Monaco (1-2), Moussa Niakhaté a…",
-    "paragraphs": [
-      "Un peu de douceur. Alors que l’Olympique lyonnais s’est fait surprendre par l’AS Monaco (1-2), Moussa Niakhaté a…"
-    ],
-    "key_points": [
-      "Alors que l’Olympique lyonnais s’est fait surprendre par l’AS Monaco (1-2), Moussa Niakhaté a…"
-    ],
-    "telegram_summary": "Un peu de douceur. Alors que l’Olympique lyonnais s’est fait surprendre par l’AS Monaco (1-2), Moussa Niakhaté a…",
-    "link": "https://www.sofoot.com/breves/ligue-1-moussa-niakhate-chante-les-louanges-de-carlos-vicens",
-    "source_url": "https://www.sofoot.com/breves/ligue-1-moussa-niakhate-chante-les-louanges-de-carlos-vicens",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e332614de2fdedb2",
-    "published": "2026-11-29T22:52:35+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29234340/15454166.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29234340/15454166.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "486c93c2fd12b0f2",
-    "title": "OL : Matthieu Louis-Jean hurle au \"vol\" après la défaite de l'OL contre Monaco et s'embrouille avec un journaliste",
-    "summary": "Matthieu Louis-Jean s'est emporté contre l'arbitrage après la défaite de l'OL face à Monaco.",
-    "summary_short": "Matthieu Louis-Jean s'est emporté contre l'arbitrage après la défaite de l'OL face à Monaco.",
-    "content": "Matthieu Louis-Jean s'est emporté contre l'arbitrage après la défaite de l'OL face à Monaco.",
-    "paragraphs": [
-      "Matthieu Louis-Jean s'est emporté contre l'arbitrage après la défaite de l'OL face à Monaco."
-    ],
-    "key_points": [
-      "Matthieu Louis-Jean s'est emporté contre l'arbitrage après la défaite de l'OL face à Monaco."
-    ],
-    "telegram_summary": "Matthieu Louis-Jean s'est emporté contre l'arbitrage après la défaite de l'OL face à Monaco.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-matthieu-louis-jean-hurle-au-vol-apres-la-defaite-de-l-ol-contre-monaco-et-s-embrouille-avec-un-journaliste-547495.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-matthieu-louis-jean-hurle-au-vol-apres-la-defaite-de-l-ol-contre-monaco-et-s-embrouille-avec-un-journaliste-547495.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=486c93c2fd12b0f2",
-    "published": "2026-11-29T22:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250221142617-1851.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250221142617-1851.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "53e498063cfd4248",
-    "title": "Portugal : Porto se défait du Sporting et continue son cavalier seul",
-    "summary": "Porto 2-0 Sporting CP",
-    "summary_short": "Porto 2-0 Sporting CP",
-    "content": "Porto 2-0 Sporting CP",
-    "paragraphs": [
-      "Porto 2-0 Sporting CP"
-    ],
-    "key_points": [],
-    "telegram_summary": "Porto 2-0 Sporting CP",
-    "link": "https://www.sofoot.com/breves/portugal-porto-se-defait-du-sporting-et-continue-son-cavalier-seul",
-    "source_url": "https://www.sofoot.com/breves/portugal-porto-se-defait-du-sporting-et-continue-son-cavalier-seul",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=53e498063cfd4248",
-    "published": "2026-11-29T22:37:32+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29232406/15167464.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29232406/15167464.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "37ef07cbdc00d40c",
-    "title": "AS Monaco : Filipe Luis explique comment il a agi pour renverser le match face à l'OL",
-    "summary": "La réaction de Filipe Luis, coach de l'AS Monaco, après le joli coup des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "summary_short": "La réaction de Filipe Luis, coach de l'AS Monaco, après le joli coup des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "content": "La réaction de Filipe Luis, coach de l'AS Monaco, après le joli coup des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "paragraphs": [
-      "La réaction de Filipe Luis, coach de l'AS Monaco, après le joli coup des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre."
-    ],
-    "key_points": [
-      "La réaction de Filipe Luis, coach de l'AS Monaco, après le joli coup des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre."
-    ],
-    "telegram_summary": "La réaction de Filipe Luis, coach de l'AS Monaco, après le joli coup des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-explique-comment-il-a-agi-pour-renverser-le-match-face-a-l-ol-547494.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-explique-comment-il-a-agi-pour-renverser-le-match-face-a-l-ol-547494.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37ef07cbdc00d40c",
-    "published": "2026-11-29T22:36:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260726081945-4183.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260726081945-4183.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
