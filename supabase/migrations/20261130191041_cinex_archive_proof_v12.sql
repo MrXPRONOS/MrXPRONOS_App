@@ -1,0 +1,1 @@
+alter table public.cinex_archive_receipts add column if not exists proof jsonb not null default '{}'::jsonb; alter table public.cinex_archive_receipts add column if not exists label text;

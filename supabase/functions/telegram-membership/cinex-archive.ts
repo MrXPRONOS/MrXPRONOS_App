@@ -1,3 +1,4 @@
+import {cleanText,styleText,remapFormatting} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
 type Row = Record<string, any>;
@@ -144,58 +145,104 @@ async function receiptPatch(source:any,mid:any,stage:string,data:Row){
  if(r.length!==1)throw new Review("Reçu d’archive modifié ou introuvable.");
  return r[0];
 }
+export function planArchiveAdditions(previous:Row[],videos:Row[],destination:any){
+ const reusable=previous.filter(r=>["published","deleted"].includes(r.stage)||(r.stage==="saved"&&r.proof?.private_ready===true));
+ if(reusable.length!==previous.length||reusable.some(r=>!eq(r.destination_chat,destination)||!r.archive_photo||!r.archive_video||!r.token))throw new Review("Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
+ const already:Row[]=[],pending:Row[]=[];
+ for(const v of videos){
+  const old=reusable.find(r=>eq(r.source_message,v.source_message));
+  if(old){if(old.source_unique!==v.unique)throw new Review("Le fichier original a changé.");already.push(old);}
+  else{
+   if(reusable.some(r=>r.source_unique===v.unique))throw new Review("Vidéo déjà archivée sous un autre message.");
+   if(v.label&&reusable.some(r=>r.label===v.label))throw new Review("Numéro déjà archivé avec un autre fichier ; vérifie la version.");
+   pending.push(v);
+  }
+ }
+ return {already,pending};
+}
+export function freshKeyboard(snapshot:Row|undefined,poster:Row,clock=Date.now()){
+ if(!snapshot||snapshot.photo_unique!==poster.unique||!Array.isArray(snapshot.markup?.inline_keyboard))return false;
+ const t=Date.parse(snapshot.observed_at||"");
+ return Number.isFinite(t)&&t<=clock+5000&&clock-t<=5*60*1000;
+}
+async function rememberKeyboard(m:Row){
+ const p=media(m);
+ if(m?.chat?.type!=="channel"||p?.kind!=="poster"||!p.unique||!m.message_id)return;
+ const ts=Number(m.edit_date||m.date)*1000;if(!Number.isFinite(ts)||ts<=0||ts>Date.now()+30000)return;
+ const r=await fetch(DB_URL+"/rest/v1/rpc/cinex_archive_observe_keyboard",{method:"POST",headers:{apikey:DB_KEY,Authorization:"Bearer "+DB_KEY,"Content-Type":"application/json"},body:JSON.stringify({p_chat:m.chat.id,p_message:m.message_id,p_photo:p.unique,p_markup:m.reply_markup||{inline_keyboard:[]},p_observed:new Date(ts).toISOString()}),signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error("archive_keyboard_snapshot_failed");
+}
+function privateCaption(raw:string,entities:Row[]){
+ const original=String(raw||"");
+ const cleaned=cleanText(original,entities||[]);
+ if(cleaned.length>1024)return {caption:original||undefined,caption_entities:entities||[]};
+ return {caption:cleaned?styleText(cleaned):undefined,parse_mode:"HTML"};
+}
 async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number){
  const p=group.poster,vs=group.videos,labels=labelsFor(group);
  if(!eq(source.chat_id,p.source_chat)||eq(source.chat_id,dest.chat_id))throw new Review("Source et destination doivent être différentes.");
- const {member}=await verifyChannel(api,source,true);
- await verifyChannel(api,dest,false);
+ await verifyChannel(api,source,true);await verifyChannel(api,dest,false);
  const previous=await db("receipts",{source_chat:"eq."+source.chat_id,source_poster:"eq."+p.source_message});
- if(previous.length){
-  if(previous.length===vs.length&&vs.every((v:Row)=>previous.some(r=>eq(r.source_message,v.source_message)&&r.source_unique===v.unique&&eq(r.destination_chat,dest.chat_id)&&["published","deleted"].includes(r.stage))))
-   return {saved:0,removed:0,kept:0,already:vs.length};
-  throw new Review("Reçu antérieur ou incomplet : aucun nouvel envoi automatique.");
- }
- const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+source.chat_id,message_id:"eq."+p.source_message,limit:1}))[0];
- if(snapshot&&snapshot.photo_unique!==p.unique)throw new Review("L’affiche originale a changé.");
- // Forwarded photos cannot prove the original inline keyboard.
- if(!snapshot)throw new Review("Affiche historique sans clavier vérifié. Aucun bouton écrasé, aucune suppression ; une réconciliation est nécessaire.");
- const initial=safeMarkup(snapshot.markup,[]);
- if(initial.inline_keyboard.flat().length+vs.length*2+2>100)throw new Review("Trop de boutons sur l’affiche.");
- const all=await db("receipts",{},"POST",vs.map((v:Row)=>({source_chat:source.chat_id,source_message:v.source_message,source_unique:v.unique,source_poster:p.source_message,destination_chat:dest.chat_id,stage:"reserved"})));
- if(all.length!==vs.length)throw new Review("Réservation des archives incomplète.");
- const cover=await api("sendPhoto",{chat_id:dest.chat_id,photo:p.file,caption:p.caption||undefined,caption_entities:p.entities||undefined,disable_notification:true});
- if(!eq(cover.chat?.id,dest.chat_id)||!cover.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!cover.message_id)throw new Review("Copie de l’affiche non confirmée.");
+ const annotated=vs.map((v:Row,i:number)=>({...v,label:labels[i].label}));
+ const plan=planArchiveAdditions(previous,annotated,dest.chat_id);
+ const pending=plan.pending.sort((a,b)=>String(a.label).localeCompare(String(b.label),"fr",{numeric:true}));
+ const notes:string[]=[];
  const saved:Row[]=[];
- for(let i=0;i<vs.length;i++){
-  const v=vs[i];
-  await receiptPatch(source.chat_id,v.source_message,"reserved",{stage:"photo_saved",archive_photo:cover.message_id});
-  // Forward from the EXACT original source message, not merely a similarly titled file.
-  const copy=await api("forwardMessage",{chat_id:dest.chat_id,from_chat_id:source.chat_id,message_id:v.source_message,disable_notification:true});
-  const actual=media(copy);
-  if(!eq(copy.chat?.id,dest.chat_id)||copy.forward_origin?.type!=="channel"||!eq(copy.forward_origin.chat?.id,source.chat_id)||!eq(copy.forward_origin.message_id,v.source_message)||actual?.kind!=="video"||actual.unique!==v.unique||(v.size&&actual.size!==v.size)||!copy.message_id)throw new Review("Document archivé différent de l’original.");
-  if(copy.message_id<=cover.message_id)throw new Review("Ordre des messages d’archive invalide.");
-  const record=await receiptPatch(source.chat_id,v.source_message,"photo_saved",{stage:"saved",archive_video:copy.message_id});
-  saved.push({...record,label:labels[i].label,original:v});
+ if(pending.length){
+  for(const v of pending){
+   const existing=await db("receipts",{source_chat:"eq."+source.chat_id,source_unique:"eq."+v.unique,limit:1});
+   if(existing.length)throw new Review("Fichier déjà présent dans une autre archive du canal.");
+  }
+  const all=await db("receipts",{},"POST",pending.map(v=>({source_chat:source.chat_id,source_message:v.source_message,source_unique:v.unique,source_poster:p.source_message,destination_chat:dest.chat_id,stage:"reserved",label:v.label})));
+  if(all.length!==pending.length)throw new Review("Réservation des archives incomplète.");
+  const cover=await api("sendPhoto",{chat_id:dest.chat_id,photo:p.file,...privateCaption(p.caption,p.entities),disable_notification:true});
+  if(!eq(cover.chat?.id,dest.chat_id)||!cover.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!cover.message_id)throw new Review("Copie de l’affiche non confirmée.");
+  for(const v of pending){
+   await receiptPatch(source.chat_id,v.source_message,"reserved",{stage:"photo_saved",archive_photo:cover.message_id});
+   const copy=await api("forwardMessage",{chat_id:dest.chat_id,from_chat_id:source.chat_id,message_id:v.source_message,disable_notification:true});
+   const actual=media(copy);
+   if(!eq(copy.chat?.id,dest.chat_id)||copy.forward_origin?.type!=="channel"||!eq(copy.forward_origin.chat?.id,source.chat_id)||!eq(copy.forward_origin.message_id,v.source_message)||actual?.kind!=="video"||actual.unique!==v.unique||(v.size&&actual.size!==v.size)||!copy.message_id||copy.message_id<=cover.message_id)throw new Review("Document archivé différent de l’original.");
+   let record=await receiptPatch(source.chat_id,v.source_message,"photo_saved",{stage:"saved",archive_video:copy.message_id,proof:{media_unique:actual.unique,media_confirmed_at:now()}});
+   const original=String(copy.caption||""),cleaned=cleanText(original,copy.caption_entities||[]);
+   if(cleaned!==original&&cleaned.length<=1024){
+    try{
+     const edited=await api("editMessageCaption",{chat_id:dest.chat_id,message_id:copy.message_id,caption:cleaned,caption_entities:remapFormatting(original,cleaned,copy.caption_entities||[])});
+     if(!eq(edited?.chat?.id,dest.chat_id)||!eq(edited?.message_id,copy.message_id)||media(edited)?.unique!==actual.unique||String(edited.caption||"")!==cleaned)throw new Review("Nettoyage de la copie non confirmé.");
+     record=await receiptPatch(source.chat_id,v.source_message,"saved",{proof:{...record.proof,caption_cleaned:true}});
+    }catch{notes.push("Description vidéo non nettoyée ou à vérifier : "+v.label);}
+   }
+   saved.push({...record,label:v.label});
+  }
+  const privateButtons:Row[][]=saved.map(r=>[{text:"⬇️ "+r.label,url:archiveLink(r.token)}]);
+  privateButtons.push([{text:"📢 Canal d’origine",url:messageUrl(source,p.source_message)},{text:"📁 Dossier",url:FOLDER}]);
+  const privateEdit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover.message_id,reply_markup:{inline_keyboard:privateButtons}});
+  if(!eq(privateEdit?.chat?.id,dest.chat_id)||!eq(privateEdit?.message_id,cover.message_id)||!privateEdit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!hasUrls(privateEdit,privateButtons.flat().map(b=>b.url)))throw new Review("Boutons privés non confirmés.");
+  for(let i=0;i<saved.length;i++){
+   const r=saved[i];
+   saved[i]=await receiptPatch(source.chat_id,r.source_message,"saved",{proof:{...r.proof,private_ready:true,photo_unique:p.unique,private_urls:privateButtons.flat().map(b=>b.url),private_confirmed_at:now()}});
+  }
  }
- const privateButtons:Row[][]=saved.map(r=>[{text:"⬇️ "+r.label,url:archiveLink(r.token)}]);
- privateButtons.push([{text:"📢 Canal d’origine",url:messageUrl(source,p.source_message)},{text:"📁 Dossier",url:FOLDER}]);
- const privateEdit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover.message_id,reply_markup:{inline_keyboard:privateButtons}});
- if(!eq(privateEdit?.chat?.id,dest.chat_id)||!eq(privateEdit?.message_id,cover.message_id)||!privateEdit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!hasUrls(privateEdit,privateButtons.flat().map(b=>b.url)))throw new Review("Boutons privés non confirmés.");
- const publicButtons:Row[][]=saved.map(r=>[{text:"▶️ "+r.label,url:privateUrl(dest.chat_id,r.archive_video)},{text:"⬇️ Télécharger",url:archiveLink(r.token)}]);
+ // Never rewrite an old original from a forwarded photo. Archive-only is safe.
+ const currentRows=[...plan.already,...saved];
+ const selected:Row[]=currentRows.map(r=>({...r,label:r.label||annotated.find((v:Row)=>eq(v.source_message,r.source_message))?.label||"Vidéo"}));
+ const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+source.chat_id,message_id:"eq."+p.source_message,limit:1}))[0];
+ if(!freshKeyboard(snapshot,p)){
+  notes.push("Archive privée conservée ; affiche originale intacte (clavier récent non vérifié).");
+  return {saved:saved.length,removed:0,kept:saved.length,already:plan.already.length,notes};
+ }
+ const initial=safeMarkup(snapshot.markup,[]);
+ const publicButtons:Row[][]=selected.map(r=>[{text:"▶️ "+r.label,url:privateUrl(dest.chat_id,r.archive_video)},{text:"⬇️ Télécharger",url:archiveLink(r.token)}]);
  publicButtons.push([{text:"📁 Dossier",url:FOLDER}]);
  const markup=safeMarkup(initial,publicButtons);
- const edited=await api("editMessageReplyMarkup",{chat_id:source.chat_id,message_id:p.source_message,reply_markup:markup});
- if(!eq(edited?.chat?.id,source.chat_id)||!eq(edited?.message_id,p.source_message)||!edited?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edited.caption||"")!==String(p.caption||"")||!hasUrls(edited,publicButtons.flat().map(b=>b.url)))throw new Review("Affiche originale ou boutons non confirmés. Aucune suppression.");
- for(const r of saved)await receiptPatch(source.chat_id,r.source_message,"saved",{stage:"published"});
- let removed=0,kept=0;
- // Telegram only permits bot deletion inside its documented 48h window.
- // No personal account, no alternate API, no deletion of posters.
- for(const r of saved){
-  // Bot API readback of the live archive and original poster is not certified.
-  // Preserve the source until an independent proof path exists.
-  kept++;
+ const urls=publicButtons.flat().map(b=>b.url);
+ if(!hasUrls({reply_markup:snapshot.markup},urls)){
+  const edited=await api("editMessageReplyMarkup",{chat_id:source.chat_id,message_id:p.source_message,reply_markup:markup});
+  if(!eq(edited?.chat?.id,source.chat_id)||!eq(edited?.message_id,p.source_message)||!edited?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edited.caption||"")!==String(p.caption||"")||!hasUrls(edited,urls))throw new Review("Affiche originale ou boutons non confirmés. Aucune suppression.");
+  await rememberKeyboard(edited);
  }
- return {saved:saved.length,removed,kept,already:0};
+ for(const r of selected)if(r.stage==="saved"&&r.proof?.private_ready===true)await receiptPatch(source.chat_id,r.source_message,"saved",{stage:"published",proof:{...r.proof,public_confirmed_at:now()}});
+ // Live readback remains unverified; originals are never deleted in this release.
+ return {saved:saved.length,removed:0,kept:saved.length,already:plan.already.length,notes};
 }
 async function answer(api:Api,cb:any){if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}}
 function active(s:Row){return s&&["collecting","choosing","running"].includes(s.state);}
@@ -243,6 +290,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
     if(g.videos.length>20)throw new Review("Plus de 20 vidéos sous une affiche : divise le lot avant traitement.");
     const r=await archiveGroup(api,source,d,g,s.owner_id);
     for(const k of ["saved","removed","kept","already"])result[k]=(result[k]||0)+(r as Row)[k];
+    if(Array.isArray(r.notes))result.notes.push(...r.notes);
    }catch(e){
     result.notes.push((source?.title||"Lot")+" : "+(e instanceof Review?e.message:"Opération interrompue ; reçus conservés pour vérification."));
     if(!(e instanceof Review))throw e;
@@ -269,8 +317,8 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
 async function serveDownload(api:Api,m:Row,key:string){
  // Links work only for members of the original channel. Nothing is fetched from CineRadar.
  const token=key.replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,"$1-$2-$3-$4-$5");
- const receipt=(await db("receipts",{token:"eq."+token,stage:"in.(published,deleted)",limit:1}))[0];
- if(!receipt){await send(api,m.chat.id,"Archive indisponible.");return true;}
+ const receipt=(await db("receipts",{token:"eq."+token,stage:"in.(saved,published,deleted)",limit:1}))[0];
+ if(!receipt||!receipt.archive_video||(receipt.stage==="saved"&&receipt.proof?.private_ready!==true)){await send(api,m.chat.id,"Archive indisponible.");return true;}
  try{
   const member=await api("getChatMember",{chat_id:receipt.source_chat,user_id:m.from.id});
   if(!["member","administrator","creator"].includes(member?.status))throw new Review("not_member");
@@ -282,8 +330,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const post=update.channel_post||update.edited_channel_post;
  if(post?.chat?.type==="channel"&&post.photo?.length){
   if((await routes()).some(r=>eq(r.chat_id,post.chat.id))){
-   const p=media(post);
-   await db("keyboard_snapshots",{on_conflict:"chat_id,message_id"},"POST",{chat_id:post.chat.id,message_id:post.message_id,photo_unique:p?.unique,markup:post.reply_markup||{inline_keyboard:[]},observed_at:now()},"resolution=merge-duplicates,return=minimal");
+   await rememberKeyboard(post);
   }
   return true;
  }
@@ -309,7 +356,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
   else await db("sessions",{},"POST",n);
-  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les affiches sans clavier original vérifié sont protégées. Les suppressions sont suspendues jusqu’à certification.",MENU);
+  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les affiches sans clavier original récent sont sauvegardées sans modification publique. Les suppressions sont suspendues jusqu’à certification.",MENU);
   return true;
  }
  if(action==="/statut_archivage"){

@@ -1,3 +1,5 @@
+import { cleanText, styleText, remapFormatting } from "./cinex-text.ts";
+export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
 import { labelsFor, drainArchive } from "./cinex-archive.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
@@ -73,46 +75,6 @@ async function selectChannels(api:Api,s:R,page:number){
  const opts=all.slice(page*size,(page+1)*size).map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"toggle",String(c.chat_id)+","+page))]);
  await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.ceil(all.length/size),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("🔍 Rechercher",action(s,"search")),btn("Tous les résultats",action(s,"clearsearch"))],[btn("Vider la sélection",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
 }
-export function cleanText(raw:string,entities:R[]=[],enabled=true){
- if(!enabled)return String(raw||"");
- const source=String(raw||"");
- // Bot API offsets are UTF-16 code units, matching JS slice. Remove actual
- // URL/mention spans, but retain meaningful labels of hidden hyperlinks.
- // Legal credits/rights notices are preserved, not rewritten as our own.
- const credits=/\b(?:cr[eé]dits?|copyright|licen[cs]e|droits? d['’]auteur|source officielle|distribution autoris[eé]e|attribution|©)\b|©/i;
- const intervals:Array<[number,number]>=[];
- for(const e of entities||[]){
-  if(!Number.isInteger(e.offset)||!Number.isInteger(e.length)||e.offset<0||e.length<1||e.offset+e.length>source.length)continue;
-  const start=source.lastIndexOf("\n",e.offset-1)+1,end=source.indexOf("\n",e.offset),line=source.slice(start,end<0?source.length:end);
-  if(credits.test(line))continue;
-  if(["url","mention","text_mention"].includes(e.type))intervals.push([e.offset,e.offset+e.length]);
-  else if(e.type==="text_link"&&/^(?:clique(?:z)? ici|rejoindre|t[eé]l[eé]charger|lien|canal|dossier|voir ici|join|subscribe)$/i.test(source.slice(e.offset,e.offset+e.length).trim()))intervals.push([e.offset,e.offset+e.length]);
- }
- let text=source;
- const merged:Array<[number,number]>=[];for(const span of intervals.sort((a,b)=>a[0]-b[0])){const last=merged.at(-1);if(last&&span[0]<=last[1])last[1]=Math.max(last[1],span[1]);else merged.push(span);}
- for(const [a,b] of merged.reverse())text=text.slice(0,a)+text.slice(b);
- return text.split("\n").map(l=>{
-  if(credits.test(l))return l.trimEnd();
-  const cleaned=l.replace(/(?:https?:\/\/|tg:\/\/|www\.|(?:t\.me|telegram\.me|telegram\.dog)\/)[^\s<>()]+/gi,"")
-   .replace(/(^|[\s([{,:;])@[A-Za-z0-9_]{3,32}\b/g,"$1").replace(/[ \t]{2,}/g," ").trim();
-  if(/^(?:👉|🔗|📢|➡️|⬇️|📥|📌|[-–—:| ])*$/u.test(cleaned))return "";
-  if(/^(?:[📢🔗👉➡️⬇️📁 ]*)?(?:rejoins?|rejoignez|abonnez-vous|abonne-toi|join|subscribe|clique(?:z)?|notre canal|notre dossier|canal telegram|lien telegram|dossier telegram)(?:\s+(?:ici|nous|sur|le|notre|pour|:|maintenant))*[.! :]*$/iu.test(cleaned))return "";
-  return cleaned;
- }).join("\n").replace(/\n{3,}/g,"\n\n").trim();
-}
-export function styleText(raw:string){
- const lines=raw.split("\n").map(x=>x.trim());let title=false,quote=false;
- const out=lines.map(l=>{
-  if(!l)return "";
-  if(!title){title=true;return "<b>"+esc(l)+"</b>";}
-  const meta=l.match(/^((?:🎭|🇫🇷|📅|⭐|⏱|🎬|📺|🌍|🎞️)?\s*(?:genre|langue|ann[eé]e|dur[eé]e|note|saison|[eé]pisode|qualit[eé]|pays|r[eé]alisateur|casting|titre|synopsis|r[eé]sum[eé]|description))\s*:\s*(.*)$/iu);
-  if(meta){if(/synopsis|r[eé]sum[eé]|description/i.test(meta[1])){quote=true;return "<b>"+esc(meta[1])+" :</b>"+(meta[2]?"\n<blockquote>"+esc(meta[2])+"</blockquote>":"");}return "<b>"+esc(meta[1])+" :</b> <i>"+esc(meta[2])+"</i>";}
-  if(/^(?:©|copyright|cr[eé]dits?|source officielle|licen[cs]e)/i.test(l))return "<i>"+esc(l)+"</i>";
-  if(quote||l.length>100)return "<blockquote>"+esc(l)+"</blockquote>";
-  return esc(l);
- });
- return out.join("\n");
-}
 function classify(m:R){
  if(m.photo?.length){const f=m.photo.at(-1);return {kind:"poster",file:f.file_id,unique:f.file_unique_id};}
  if(m.video||m.document){const f=m.video||m.document;const video=!!m.video||String(f.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(f.file_name||"");
@@ -128,11 +90,11 @@ function content(i:R,l:R,limit:number){
  let t=cleanText(i.raw,i.entities,l.clean);
  // Telegram length is UTF-16. Do not silently truncate required credits.
  if(t.length>limit)throw new Review("Description trop longue ("+limit+" caractères).");
- return l.style?{text:styleText(t),parse_mode:"HTML"}:l.clean?{text:t}:{text:t,entities:i.entities||[]};
+ return l.style?{text:styleText(t),parse_mode:"HTML"}:l.clean?{text:t,entities:remapFormatting(i.raw,t,i.entities)}:{text:t,entities:i.entities||[]};
 }
 function assertContent(items:R[],l:R){
  if(!items.length)throw new Review("Aucun contenu reçu.");
- if(l.mode==="smart"){smartGroups(items);}
+ if(l.mode==="smart"){for(const g of smartGroups(items)){content(g.poster,l,1024);for(const v of g.videos)content(v,l,1024);}}
  for(const i of items)content(i,l,i.kind==="text"?4096:1024);
 }
 export function group(items:R[]){
@@ -146,7 +108,7 @@ export function group(items:R[]){
  if(!groups.length)throw new Review("Aucune affiche.");
  return groups;
 }
-export function smartGroups(items:R[]){
+export function smartGroups(items:R[]):R[]{
  const gs=group(items);
  return gs.map(g=>{
   if(!g.videos.length||g.videos.length>40)throw new Review("Une affiche doit avoir de 1 à 40 vidéos.");
@@ -189,7 +151,9 @@ async function sendItem(api:Api,chat:any,i:R,l:R,markup?:R){
  const method=i.kind==="poster"?"sendPhoto":i.method||"sendDocument",param=method==="sendPhoto"?"photo":method==="sendVideo"?"video":"document";
  return api(method,{chat_id:chat,[param]:i.file,caption:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{caption_entities:c.entities}),disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
 }
-function verifyMessage(m:R,i:R,chat:any,markup?:R){
+function verifyMessage(m:R,i:R,chat:any,markup?:R,l?:R){
+ if(l){const expected=content(i,l,i.kind==="text"?4096:1024);const visible=expected.parse_mode?expected.text.replace(/<\/?(?:b|i|blockquote)>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&"):expected.text;
+ const actual=String(i.kind==="text"?m?.text??"":m?.caption??"");if(actual.replace(/\s+/g," ").trim()!==visible.replace(/\s+/g," ").trim())throw new Review("Texte Telegram différent du contenu validé.");}
  if(!m?.message_id||!eq(m.chat?.id,chat))throw new Review("Reçu Telegram non confirmé.");
  if(i.kind==="poster"&&!m.photo?.some((p:R)=>p.file_unique_id===i.unique))throw new Review("Affiche copiée non identique.");
  if(["video","document"].includes(i.kind)){const f=m.video||m.document;if(f?.file_unique_id!==i.unique||(i.size&&f.file_size!==i.size))throw new Review("Fichier copié non identique.");}
@@ -206,7 +170,7 @@ async function rescueButton(api:Api,all:R[],source:R){
  }catch{return null;}
 }
 
-async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:R){
+async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:R,expiry?:R){
  const q={job_id:"eq."+j.id,chat_id:"eq."+chat,item_key:"eq."+key};
  const old=(await db("receipts",{...q,limit:1}))[0];
  if(old){if(old.stage==="confirmed")return old;throw new Review("Écriture précédente incertaine, aucun doublon automatique.");}
@@ -224,8 +188,8 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
   if(type==="rejected")throw new Review(e instanceof Error?e.message:"Telegram a refusé l'envoi.");
   throw e;
  }
- verifyMessage(m,i,chat,markup);
- const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url)}});
+ verifyMessage(m,i,chat,markup,j.config);
+ const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url),...(expiry?{expiry}:{})}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
  await new Promise(resolve=>setTimeout(resolve,1100));
  return r[0];
@@ -338,8 +302,10 @@ async function processTask(api:Api,j:R,t:R){
  const pp=(await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+t.chat,item_key:"eq."+key("poster"),stage:"eq.confirmed",limit:1}))[0];
  const n=t.n,v=vs[n];
  if(!pp?.proof?.urls?.includes(privateLink(l.archive_chat,videos[n].message_id))||!pp.proof.urls.includes(videos[n].proof.download))throw new Review("Affiche de diffusion non vérifiée.");
- const rr=await receipt(j,t.chat,key("v"+n),()=>sendItem(api,t.chat,v,l),v);
+ const rr=await receipt(j,t.chat,key("v"+n),()=>sendItem(api,t.chat,v,l),v,undefined,l.hours?{archive_chat:l.archive_chat,archive_message:videos[n].message_id,poster_message:pp.message_id}:undefined);
  if(l.hours){
+  // For newly confirmed receipts, SQL creates the expiry in the same transaction.
+  // The idempotent fallback also reconciles older receipts on safe retries.
   const sent=Number(rr.proof?.date)*1000;if(!Number.isFinite(sent)||sent<=0)throw new Review("Date de publication non confirmée.");
   await db("expiry",{on_conflict:"chat_id,message_id"},"POST",{job_id:j.id,chat_id:t.chat,message_id:rr.message_id,archive_chat:l.archive_chat,archive_message:videos[n].message_id,poster_message:pp.message_id,sent_at:new Date(sent).toISOString(),due_at:new Date(sent+l.hours*3600000).toISOString()},"resolution=ignore-duplicates,return=minimal");
  }
@@ -510,6 +476,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(p.list.targets.length>=15&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires. Confirme expressément cette diffusion massive.",kb([[btn("Confirmer tous ces canaux",action(s,"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
    const all=await channels();for(const id of p.list.targets){const c=all.find(x=>eq(x.chat_id,id));if(!c||c.role!=="distribution")throw new Review("Destination non autorisée.");}
    if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
+   if(p.list.targets.length<=5){for(const id of p.list.targets)await checkChannel(api,all.find(x=>eq(x.chat_id,id))!,"distribution",!!p.list.hours);if(p.list.mode==="smart")await checkChannel(api,all.find(x=>eq(x.chat_id,p.list.archive_chat))!,"archive");}
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
    await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:p.list,items:p.items,state:"queued",run_at:p.run_at||now(),stats:{}},"resolution=ignore-duplicates,return=representation");
    await change(s,"idle",{});await say(api,uid,p.run_at?"✅ Publication programmée.":"✅ Publication déclenchée.");
