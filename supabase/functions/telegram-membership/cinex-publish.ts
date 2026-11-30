@@ -1,3 +1,5 @@
+import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
+import { labelsFor, drainArchive } from "./cinex-archive.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -10,7 +12,7 @@ const TABLES=new Set(["channels","lists","sessions","jobs","receipts","expiry","
 const now=()=>new Date().toISOString();
 const eq=(a:any,b:any)=>String(a)===String(b);
 const esc=(s:string)=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
-const menu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📋 Mes listes"},{text:"➕ Créer une liste"}],[{text:"🕘 Historique"},{text:"📊 Statut"}]],resize_keyboard:true,is_persistent:true};
+const menu=managerMenu;
 export class Review extends Error{}
 async function db(t:string,q:R={},method="GET",data?:any,prefer="return=representation"):Promise<R[]>{
  if(!TABLES.has(t)||!URL||!KEY)throw Error("publish_db_unavailable");
@@ -22,13 +24,8 @@ async function db(t:string,q:R={},method="GET",data?:any,prefer="return=represen
 const btn=(text:string,callback_data:string)=>({text,callback_data});
 const kb=(inline_keyboard:R[][])=>({inline_keyboard});
 async function say(api:Api,uid:number,text:string,markup:R=menu){return api("sendMessage",{chat_id:uid,text:text.slice(0,3900),reply_markup:markup,disable_web_page_preview:true});}
-async function owner(api:Api,uid:number){
- if(!Number.isSafeInteger(uid)||uid<=0)return false;
- const me=await api("getMe",{});
- if(me?.id!==BOT||String(me.username).toLowerCase()!=="mrxpronos_canal_bot")return false;
- const m=await api("getChatMember",{chat_id:"@CineXFilms_vf",user_id:uid});
- return m?.status==="creator";
-}
+async function owner(api:Api,uid:number){return isOwner(api,uid);}
+
 async function getSession(uid:number){return (await db("sessions",{owner_id:"eq."+uid,limit:1}))[0];}
 async function begin(uid:number,state:string,payload:R){
  const old=await getSession(uid);
@@ -49,9 +46,10 @@ async function listBy(uid:number,key:string){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-async function showLists(api:Api,uid:number){
- const ls=await lists(uid);
- await say(api,uid,ls.length?"📋 Tes listes de diffusion":"Aucune liste. Crée ta première liste.",kb([...ls.slice(0,50).map(l=>[btn(l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),[btn("➕ Créer une liste","pub:new"),btn("🏠 Menu","pub:menu")]]));
+async function showLists(api:Api,uid:number,page=0){
+ const ls=await lists(uid),size=12;
+ page=Math.max(0,Math.min(Math.max(0,Math.ceil(ls.length/size)-1),page));
+ await say(api,uid,ls.length?"📋 Tes listes — "+ls.length+" · Page "+(page+1)+"/"+Math.ceil(ls.length/size):"Aucune liste. Crée ta première liste.",kb([...ls.slice(page*size,(page+1)*size).map(l=>[btn(l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(ls.length>size?[[btn("◀", "pub:page:"+Math.max(0,page-1)),btn("▶","pub:page:"+(page+1))]]:[]),[btn("➕ Créer une liste","pub:new"),btn("🏠 Menu","pub:menu")]]));
 }
 async function listMenu(api:Api,uid:number,l:R){
  await say(api,uid,l.name+"\n"+(l.mode==="smart"?"Intelligente":"Simple")+" · "+l.targets.length+" canaux\nNettoyage : "+(l.clean?"oui":"non")+" · Style : "+(l.style?"oui":"non")+(l.mode==="smart"?"\nVidéos : "+(l.hours?l.hours+" h":"permanentes"):""),kb([
@@ -69,11 +67,11 @@ async function editPanel(api:Api,s:R){
  [btn("✅ Enregistrer",action(s,"save")),btn("Annuler","pub:lists")]]));
 }
 async function selectChannels(api:Api,s:R,page:number){
- const all=(await channels()).filter(c=>c.role==="distribution"),size=12;
- page=Math.max(0,Math.min(Math.ceil(all.length/size)-1,page));
+ const all=(await channels()).filter(c=>c.role==="distribution"&&(!s.payload.search||String(c.title).toLowerCase().includes(String(s.payload.search).toLowerCase())||String(c.username||"").toLowerCase().includes(String(s.payload.search).toLowerCase()))),size=12;
+ page=Math.max(0,Math.min(Math.max(0,Math.ceil(all.length/size)-1),page));
  const p=s.payload,selected=new Set((p.targets||[]).map(String));
  const opts=all.slice(page*size,(page+1)*size).map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"toggle",String(c.chat_id)+","+page))]);
- await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.ceil(all.length/size),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("Tout sélectionner",action(s,"all")),btn("Vider",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
+ await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.ceil(all.length/size),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("🔍 Rechercher",action(s,"search")),btn("Tous les résultats",action(s,"clearsearch"))],[btn("Vider la sélection",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
 }
 export function cleanText(raw:string,entities:R[]=[],enabled=true){
  if(!enabled)return String(raw||"");
@@ -134,9 +132,7 @@ function content(i:R,l:R,limit:number){
 }
 function assertContent(items:R[],l:R){
  if(!items.length)throw new Review("Aucun contenu reçu.");
- if(l.mode==="smart"){
-  for(const g of group(items)){if(!g.videos.length)throw new Review("Affiche sans vidéo.");if(g.videos.length>20)throw new Review("Maximum 20 vidéos par affiche.");}
- }
+ if(l.mode==="smart"){smartGroups(items);}
  for(const i of items)content(i,l,i.kind==="text"?4096:1024);
 }
 export function group(items:R[]){
@@ -150,7 +146,28 @@ export function group(items:R[]){
  if(!groups.length)throw new Review("Aucune affiche.");
  return groups;
 }
+export function smartGroups(items:R[]){
+ const gs=group(items);
+ return gs.map(g=>{
+  if(!g.videos.length||g.videos.length>40)throw new Review("Une affiche doit avoir de 1 à 40 vidéos.");
+  let ids;
+  try{
+   ids=labelsFor({poster:{...g.poster,caption:g.poster.raw,source_message:g.poster.id},videos:g.videos.map((v:R)=>({...v,caption:v.raw,source_message:v.id}))});
+  }catch(e){throw new Review(e instanceof Error?e.message:"Association affiche/vidéo incertaine.");}
+  const pairs=g.videos.map((v:R,i:number)=>({...v,verified_label:ids[i].label,verified_kind:ids[i].kind}));
+  pairs.sort((a:R,b:R)=>String(a.verified_label).localeCompare(String(b.verified_label),"fr",{numeric:true}));
+  return {...g,videos:pairs};
+ });
+}
+export function missingNumbers(labels:string[]){
+ const groups=new Map<string,number[]>();
+ for(const l of labels){const m=l.match(/^(S\d+E|Partie )(\d+)$/);if(m){const n=Number(m[2]);if(n>0&&n<=1000)groups.set(m[1],[...(groups.get(m[1])||[]),n]);}}
+ const missing:string[]=[];
+ for(const [prefix,nums] of groups){const seen=new Set(nums);for(let n=Math.min(...nums);n<=Math.max(...nums);n++){if(!seen.has(n))missing.push(prefix+(prefix.startsWith("S")?String(n).padStart(2,"0"):n));}}
+ return missing;
+}
 function label(v:R,n:number,count:number){
+ if(v.verified_label)return String(v.verified_label);
  const raw=String(v.name||"")+" "+String(v.raw||"");
  const ep=raw.match(/\bS(\d{1,2})[ ._-]*E(\d{1,3})\b/i);
  const part=raw.match(/\b(?:partie|part|pt|volume)[ ._-]*(\d{1,3})\b/i);
@@ -193,8 +210,21 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
  const q={job_id:"eq."+j.id,chat_id:"eq."+chat,item_key:"eq."+key};
  const old=(await db("receipts",{...q,limit:1}))[0];
  if(old){if(old.stage==="confirmed")return old;throw new Review("Écriture précédente incertaine, aucun doublon automatique.");}
- await db("receipts",{},"POST",{job_id:j.id,chat_id:chat,item_key:key,stage:"reserved"});
- const m=await write();verifyMessage(m,i,chat,markup);
+ if(j.config.mode==="smart"&&i.kind==="video"&&i.unique){
+  const existing=await db("receipts",{chat_id:"eq."+chat,job_id:"neq."+j.id,stage:"eq.confirmed","proof->>unique":"eq."+i.unique,limit:1});
+  if(existing.length)throw new Review("Cette vidéo existe déjà dans cette destination ; archive à rapprocher.");
+ }
+ await db("receipts",{},"POST",{job_id:j.id,chat_id:chat,item_key:key,stage:"reserved",proof:{unique:i.unique||null}});
+ let m:R;
+ try{m=await write();}
+ catch(e){
+  const type=classifyFailure(e);
+  // A Telegram rejection is definite; timeouts or unknown responses never are.
+  if(type==="rate_limit"||type==="rejected"||type==="hold")await db("receipts",{...q,stage:"eq.reserved"},"DELETE",undefined,"return=minimal");
+  if(type==="rejected")throw new Review(e instanceof Error?e.message:"Telegram a refusé l'envoi.");
+  throw e;
+ }
+ verifyMessage(m,i,chat,markup);
  const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url)}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
  await new Promise(resolve=>setTimeout(resolve,1100));
@@ -231,9 +261,14 @@ async function radarRegister(chat:any,mid:number,title:string,handle:string){
 }
 function tasks(j:R){
  const l=j.config,items=j.items;
- if(l.mode==="simple")return l.targets.map((chat:any)=>({chat,kind:"simple",items}));
- const groups=group(items);
- return groups.flatMap((g:R,i:number)=>[{kind:"archive",g,i,chat:l.archive_chat},...l.targets.map((chat:any)=>({kind:"smart",g,i,chat}))]);
+ if(l.mode==="simple")return l.targets.flatMap((chat:any)=>items.map((item:R)=>({chat,kind:"simple",items:[item]})));
+ const groups=smartGroups(items);
+ return groups.flatMap((g:R,i:number)=>[
+  {kind:"archive_cover",g,i,chat:l.archive_chat},
+  ...g.videos.map((_:R,n:number)=>({kind:"archive_video",g,i,n,chat:l.archive_chat})),
+  {kind:"archive_finish",g,i,chat:l.archive_chat},
+  ...l.targets.flatMap((chat:any)=>[{kind:"smart_poster",g,i,chat},...g.videos.map((_:R,n:number)=>({kind:"smart_video",g,i,n,chat}))])
+ ]);
 }
 async function processTask(api:Api,j:R,t:R){
  const l=j.config,all=await channels(),c=all.find(x=>eq(x.chat_id,t.chat));
@@ -253,24 +288,36 @@ async function processTask(api:Api,j:R,t:R){
  const publicSource=all.find(x=>l.targets.some((id:any)=>eq(id,x.chat_id))&&x.username&&x.role==="distribution");
  if(!publicSource)throw new Review("Une liste CineRadar nécessite au moins un canal public.");
  const handle="@"+publicSource.username.replace(/^@/,"");
- if(t.kind==="archive"){
+ if(t.kind.startsWith("archive_")){
   await checkChannel(api,archive,"archive");
   const stock=await radarStock(api);if(eq(stock,l.archive_chat)||l.targets.some((x:any)=>eq(x,stock)))throw new Review("Le stock doit rester distinct.");
-  const ap=await receipt(j,l.archive_chat,key("poster"),()=>sendItem(api,l.archive_chat,poster,l),poster);
-  const links:R[][]=[];
-  for(let n=0;n<vs.length;n++){
-   const v=vs[n],a=await receipt(j,l.archive_chat,key("v"+n),()=>sendItem(api,l.archive_chat,v,l),v);
+  if(t.kind==="archive_cover"){
+   await receipt(j,l.archive_chat,key("poster"),()=>sendItem(api,l.archive_chat,poster,l),poster);
+   return;
+  }
+  const proofs=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,stage:"eq.confirmed"});
+  const ap=proofs.find(x=>x.item_key===key("poster"));if(!ap)throw new Review("Affiche privée non confirmée.");
+  if(t.kind==="archive_video"){
+   const n=t.n,v=vs[n];
+   const a=await receipt(j,l.archive_chat,key("v"+n),()=>sendItem(api,l.archive_chat,v,l),v);
    await receipt(j,stock,key("stock-p"+n),()=>sendItem(api,stock,poster,l),poster);
    const sv=await receipt(j,stock,key("stock-v"+n),()=>sendItem(api,stock,v,l),v);
    const dl=await radarRegister(stock,sv.message_id,cleanText(poster.raw,poster.entities,l.clean).split("\n")[0]||"Vidéo",handle);
-   links.push([{text:"⬇️ "+label(v,n,vs.length),url:dl}]);
-   await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+key("v"+n),stage:"eq.confirmed"},"PATCH",{proof:{...a.proof,download:dl}});
+   await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+key("v"+n),stage:"eq.confirmed"},"PATCH",{proof:{...a.proof,download:dl,stock_chat:stock,stock_message:sv.message_id}});
+   return;
+  }
+  const links:R[][]=[];
+  for(let n=0;n<vs.length;n++){
+   const a=proofs.find(x=>x.item_key===key("v"+n));
+   if(!a?.proof?.download)throw new Review("Archive incomplète : un téléchargement manque.");
+   links.push([{text:"⬇️ "+label(vs[n],n,vs.length),url:a.proof.download}]);
   }
   links.push([{text:"📢 Canal principal",url:"https://t.me/"+handle.slice(1)},{text:"📁 Dossier",url:FOLDER}]);
+  if(ap.proof?.buttons)return;
   const edited=await api("editMessageReplyMarkup",{chat_id:l.archive_chat,message_id:ap.message_id,reply_markup:kb(links)});
   verifyMessage(edited,poster,l.archive_chat,kb(links));
   if(!eq(edited.message_id,ap.message_id))throw new Review("Affiche privée différente.");
-  await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+key("poster"),stage:"eq.confirmed"},"PATCH",{proof:{...ap.proof,buttons:true}});
+  await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+key("poster"),stage:"eq.confirmed"},"PATCH",{proof:{...ap.proof,buttons:true,urls:links.flat().map(b=>b.url)}});
   return;
  }
  await checkChannel(api,c,"distribution",!!l.hours);
@@ -282,19 +329,26 @@ async function processTask(api:Api,j:R,t:R){
   if(!a||!/^https:\/\/t\.me\/CineRadarFr_Bot\?start=d_[A-Za-z0-9_-]{24}$/.test(a.proof?.download||""))throw new Review("Archive ou téléchargement manquant.");
   markup.push([{text:"▶️ "+label(vs[n],n,vs.length),url:privateLink(l.archive_chat,a.message_id)},{text:"⬇️ Télécharger",url:a.proof.download}]);videos.push(a);
  }
- const rescue=await rescueButton(api,all,c);if(rescue)markup.push([rescue]);
- markup.push([{text:"📁 Rejoindre le dossier",url:FOLDER}]);
- const pp=await receipt(j,t.chat,key("poster"),()=>sendItem(api,t.chat,poster,l,kb(markup)),poster,kb(markup));
- for(let n=0;n<vs.length;n++){
-  const v=vs[n],r=await receipt(j,t.chat,key("v"+n),()=>sendItem(api,t.chat,v,l),v);
-  if(l.hours){
-   const sent=Number(r.proof?.date)*1000;if(!Number.isFinite(sent)||sent<=0)throw new Review("Date de publication non confirmée.");
-   await db("expiry",{on_conflict:"chat_id,message_id"},"POST",{job_id:j.id,chat_id:t.chat,message_id:r.message_id,archive_chat:l.archive_chat,archive_message:videos[n].message_id,poster_message:pp.message_id,sent_at:new Date(sent).toISOString(),due_at:new Date(sent+l.hours*3600000).toISOString()},"resolution=ignore-duplicates,return=minimal");
-  }
+ if(t.kind==="smart_poster"){
+  const rescue=await rescueButton(api,all,c);if(rescue)markup.push([rescue]);
+  markup.push([{text:"📁 Rejoindre le dossier",url:FOLDER}]);
+  await receipt(j,t.chat,key("poster"),()=>sendItem(api,t.chat,poster,l,kb(markup)),poster,kb(markup));
+  return;
+ }
+ const pp=(await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+t.chat,item_key:"eq."+key("poster"),stage:"eq.confirmed",limit:1}))[0];
+ const n=t.n,v=vs[n];
+ if(!pp?.proof?.urls?.includes(privateLink(l.archive_chat,videos[n].message_id))||!pp.proof.urls.includes(videos[n].proof.download))throw new Review("Affiche de diffusion non vérifiée.");
+ const rr=await receipt(j,t.chat,key("v"+n),()=>sendItem(api,t.chat,v,l),v);
+ if(l.hours){
+  const sent=Number(rr.proof?.date)*1000;if(!Number.isFinite(sent)||sent<=0)throw new Review("Date de publication non confirmée.");
+  await db("expiry",{on_conflict:"chat_id,message_id"},"POST",{job_id:j.id,chat_id:t.chat,message_id:rr.message_id,archive_chat:l.archive_chat,archive_message:videos[n].message_id,poster_message:pp.message_id,sent_at:new Date(sent).toISOString(),due_at:new Date(sent+l.hours*3600000).toISOString()},"resolution=ignore-duplicates,return=minimal");
  }
 }
 async function updateJob(j:R,data:R){const r=await db("jobs",{id:"eq."+j.id,state:"eq.running",cursor:"eq."+j.cursor},"PATCH",{...data,updated_at:now()});if(r.length!==1)throw new Review("Lot modifié pendant traitement.");return r[0];}
 async function expire(api:Api){
+ // A stored receipt alone cannot prove that a Telegram message still exists.
+ // Until a private readback route is certified, keep ALL originals intact.
+ if((await safetyState()).deleteHeld)return;
  const rows=await db("expiry",{state:"eq.pending",due_at:"lte."+now(),order:"due_at.asc",limit:10});
  for(const r of rows){
   const q={chat_id:"eq."+r.chat_id,message_id:"eq."+r.message_id};
@@ -313,12 +367,13 @@ async function expire(api:Api){
    if(registered.length!==1||registered[0].status!=="published")throw new Review("Téléchargement non confirmé.");
    const archive=await api("getChat",{chat_id:r.archive_chat});
    if(!eq(archive.id,r.archive_chat)||archive.username||archive.type!=="channel")throw new Review("Vidéothèque non confirmée.");
-   if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})===true)state="deleted";
+   // No Bot API getMessage readback exists here: historical receipts cannot authorize deletion.
+   throw new Review("Vérification directe du média et de l’affiche non disponible ; conserver la vidéo.");
   }catch{/* preserve original on all unverified outcomes */}
   await db("expiry",{...q,state:"eq.running"},"PATCH",{state,updated_at:now()});
  }
 }
-async function tick(api:Api,exact?:string){
+async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  // Recover interrupted executions as review, never blindly replay Telegram writes.
  await db("jobs",{state:"eq.running",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString()},"PATCH",{state:"review",updated_at:now()});
  await db("expiry",{state:"eq.running",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString()},"PATCH",{state:"review",updated_at:now()});
@@ -327,53 +382,93 @@ async function tick(api:Api,exact?:string){
  const j=(await db("jobs",q))[0];if(!j)return;
  const locked=await db("jobs",{id:"eq."+j.id,state:"eq.queued",cursor:"eq."+j.cursor},"PATCH",{state:"running",updated_at:now()});
  if(!locked.length)return;
- let stats={...j.stats,notes:[...(j.stats?.notes||[])]};
+ let stats={...j.stats,notes:[...(j.stats?.notes||[])],completed:[...(j.stats?.completed||[])],failed_tasks:[...(j.stats?.failed_tasks||[])]};
  try{
   if(!await owner(api,j.owner_id))throw new Review("Propriétaire non confirmé.");
   const ts=tasks(j);const t=ts[j.cursor];
-  if(t)try{await processTask(api,j,t);stats.ok=(stats.ok||0)+1;}catch(e){stats.failed=(stats.failed||0)+1;stats.notes.push(e instanceof Review?e.message:"Envoi incertain ; aucun renvoi automatique.");if(!(e instanceof Review))throw e;}
+  if(t&&!stats.completed.includes(j.cursor))try{await processTask(api,j,t);stats.completed.push(j.cursor);stats.failed_tasks=stats.failed_tasks.filter((n:number)=>n!==j.cursor);}catch(e){
+   if(e instanceof Hold||classifyFailure(e)==="rate_limit"){const pause=await safetyState();await updateJob(j,{state:"queued",run_at:new Date(Math.max(Date.now()+60000,pause.cooldown)).toISOString(),stats});return;}
+   stats.notes.push(e instanceof Review?e.message:"Envoi incertain ; aucun renvoi automatique.");
+   if(!stats.failed_tasks.includes(j.cursor))stats.failed_tasks.push(j.cursor);
+   if(!(e instanceof Review))throw e;
+  }
+  stats.ok=stats.completed.length;stats.failed=stats.failed_tasks.length;
   const done=j.cursor+1>=ts.length;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed?"partial":"complete"):"queued",stats});
   if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):""));
-  else await kick(j.id);
+  else return j.id;
  }catch(e){await updateJob(j,{state:"review",stats:{...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]}}).catch(()=>{});}
+}
+async function tick(api:Api,exact?:string){
+ if(!await ready())return;
+ const lock=await takeLease();if(!lock)return;
+ let next:string|undefined;
+ try{next=await tickInner(api,exact);}finally{await releaseLease(lock);}
+ if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
 async function schedulerKey(){return (await db("settings",{key:"eq.scheduler_key",limit:1}))[0]?.value;}
-async function kick(job?:string){const key=await schedulerKey();if(!key)return;await fetch(URL+"/functions/v1/telegram-membership",{method:"POST",headers:{"Content-Type":"application/json","x-cinex-publish-tick":key},body:JSON.stringify({job}),signal:AbortSignal.timeout(10000)});}
+async function kick(job?:string){const key=await schedulerKey();if(!key)return;const r=await fetch(URL+"/functions/v1/telegram-membership",{method:"POST",headers:{"Content-Type":"application/json","x-cinex-publish-tick":key},body:JSON.stringify({job}),signal:AbortSignal.timeout(10000)});if(!r.ok)throw new Error("Relais non confirmé ; le planificateur reprendra.");}
 export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  const provided=req.headers.get("x-cinex-publish-tick");if(provided===null)return null;
  const response=(status:number)=>new Response(JSON.stringify({ok:status===200}),{status,headers:{"Content-Type":"application/json"}});
  try{const key=await schedulerKey();if(!key||provided!==key||req.method!=="POST")return response(401);
  const data=await req.json();if(data.job&&!/^[a-f0-9-]{36}$/.test(data.job))return response(400);
- background(tick(api,data.job));return response(200);}catch{return response(503);}
+ background((async()=>{if(!data.job&&await drainArchive(api))return;await tick(api,data.job);})());return response(200);}catch{return response(503);}
 }
 async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];assertContent(items,l);
- const first=items.find((x:R)=>x.kind==="poster"||x.kind==="text")||items[0];
- await say(api,s.owner_id,"Aperçu du premier contenu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+(l.mode==="smart"?"Archivage permanent et boutons vérifiés ; "+(l.hours?l.hours+" h":"sans retrait"):"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("✅ Publier maintenant",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("❌ Annuler","pub:cancel")]]));
- await sendItem(api,s.owner_id,first,l,first.custom_buttons?.length?kb(first.custom_buttons.map((b:R)=>[b])):undefined);
+ const gs=l.mode==="smart"?smartGroups(items):[];
+ const notes=gs.map((g:R)=>{const absent=missingNumbers(g.videos.map((v:R)=>v.verified_label));return shorten(g.poster.raw||"Affiche",80)+" : "+g.videos.length+" vidéo(s)"+(absent.length?" — numéros manquants "+absent.slice(0,12).join(", "):"");});
+ const all=await channels(),targets=all.filter(c=>l.targets.some((id:any)=>eq(id,c.chat_id))).map(c=>c.title);
+ await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+targets.slice(0,20).join(", ")+(targets.length>20?" …":"")+"\n"+notes.slice(0,12).join("\n")+"\n"+(l.mode==="smart"?"Archives permanentes. Suppression actuellement suspendue jusqu’à certification.":"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("👁 Examiner tous les contenus",action(s,"inspect","0"))],[btn("⚙ Nettoyage : "+(l.clean?"oui":"non"),action(s,"draftclean")),btn("Style : "+(l.style?"oui":"non"),action(s,"draftstyle"))],[btn("✅ Publier maintenant",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("↩ Revenir au lot",action(s,"resume"))],[btn("❌ Annuler","pub:cancel")]]));
 }
 export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const cb=update.callback_query,m=update.message||cb?.message;
  if(m?.chat?.type!=="private")return false;
  const uid=cb?.from?.id||m.from?.id;if(uid!==m.chat.id||!Number.isSafeInteger(uid))return false;
  const txt=String(m.text||"").trim(),cmd=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
+ const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
- if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid))await change(current,"idle",{});return false;}
- if(!relevant&&(!current||!["name","collect","schedule"].includes(current.state)||(!m.text&&!classify(m))))return false;
+ if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
+ if(!relevant&&(!current||!["name","collect","schedule","edit_text","channel_search","list_search"].includes(current.state)||(!m.text&&!classify(m))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
  if(!await owner(api,uid))return false;
+ if(["pub:control","pub:pause","pub:resume"].includes(String(raw))){
+  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
+  if(raw==="pub:pause")await setSetting("manager_paused","true");
+  if(raw==="pub:resume")await setSetting("manager_paused","false");
+  const ctl=await safetyState();await say(api,uid,"⚙️ Contrôle\nPublications : "+(ctl.paused?"suspendues":"autorisées")+"\nSuppression automatique : "+(ctl.deleteHeld?"suspendue (preuve directe à certifier)":"sous contrôle")+"\nAnciennes rotations : "+(ctl.legacyHeld?"suspendues":"actives")+"\nQuota Telegram : "+(ctl.cooldown>Date.now()?new Date(ctl.cooldown).toISOString():"normal"),kb([[btn("⏸ Suspendre","pub:pause"),btn("▶ Reprendre les publications","pub:resume")],[btn("🏠 Menu","pub:menu")]]));return true;
+ }
  if(relevant){const ar=await fetch(URL+"/rest/v1/cinex_archive_sessions?owner_id=eq."+uid+"&state=in.(collecting,choosing,running)&select=state",{headers:{apikey:KEY,Authorization:"Bearer "+KEY}});if(!ar.ok)throw Error("archive_session_check_failed");if((await ar.json()).length){await say(api,uid,"Un archivage est actif. Termine-le ou utilise /annuler_archivage avant de publier.");return true;}}
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
  if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal",menu);return true;}
- if(raw==="pub:lists"||raw==="pub:cancel"){if(s)await change(s,"idle",{});await showLists(api,uid);return true;}
- if(raw==="pub:new"){s=await begin(uid,"name",{name:"",mode:"simple",targets:[],archive_chat:null,hours:null,clean:false,style:false,silent:false});await say(api,uid,"Quel nom souhaites-tu donner à la liste ?");return true;}
+ if(raw==="pub:lists"||raw==="pub:cancel"){if(raw==="pub:cancel"&&s)await change(s,"idle",{});await showLists(api,uid);return true;}
+ if(/^pub:page:\d+$/.test(String(raw))){await showLists(api,uid,Number(String(raw).split(":").at(-1)));return true;}
+ if(raw==="pub:new"){if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon est ouvert. Termine-le ou annule-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"name",{name:"",mode:"simple",targets:[],archive_chat:null,hours:null,clean:false,style:false,silent:false});await say(api,uid,"Quel nom souhaites-tu donner à la liste ?");return true;}
  if(raw==="pub:history"){
   const jobs=await db("jobs",{owner_id:"eq."+uid,order:"created_at.desc",limit:10});
-  await say(api,uid,jobs.length?jobs.map(j=>j.config.name+" · "+j.state+" · "+new Date(j.created_at).toISOString().slice(0,16)).join("\n"):"Aucune publication.",menu);return true;
+  await say(api,uid,jobs.length?"🕘 Dernières publications":"Aucune publication.",kb(jobs.map(j=>[btn(shorten(j.config.name,30)+" · "+j.state,"pub:job:"+j.id)])));return true;
+ }
+ const jobAction=String(raw).match(/^pub:(job|canceljob|retryjob):([a-f0-9-]{36})$/);
+ if(jobAction){
+  const j=(await db("jobs",{id:"eq."+jobAction[2],owner_id:"eq."+uid,limit:1}))[0];
+  if(!j){await say(api,uid,"Publication introuvable.");return true;}
+  if(jobAction[1]==="canceljob"){
+   const cancelled=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq.queued",cursor:"eq.0"},"PATCH",{state:"cancelled",updated_at:now()});
+   await say(api,uid,cancelled.length?"Programmation annulée.":"Déjà démarrée : aucune annulation automatique.");return true;
+  }
+  if(jobAction[1]==="retryjob"){
+   if(!["partial","review"].includes(j.state)){await say(api,uid,"Ce lot n'est pas relançable.");return true;}
+   const uncertain=await db("receipts",{job_id:"eq."+j.id,stage:"neq.confirmed",limit:1});
+   if(uncertain.length){await say(api,uid,"Envoi incertain : réconciliation manuelle nécessaire, aucun doublon.");return true;}
+   const retry=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq."+j.state},"PATCH",{state:"queued",cursor:0,run_at:now(),updated_at:now()});
+   if(retry.length)background(kick(j.id));await say(api,uid,retry.length?"Reprise des tâches non confirmées.":"État modifié.");return true;
+  }
+  const ex=await db("expiry",{job_id:"eq."+j.id,order:"due_at.asc",limit:100});
+  const totals=Object.fromEntries(["pending","running","deleted","review","expired"].map(st=>[st,ex.filter(x=>x.state===st).length]));
+  await say(api,uid,j.config.name+" · "+j.state+"\nÉtapes confirmées : "+(j.stats?.completed?.length||j.stats?.ok||0)+"\nÀ vérifier : "+(j.stats?.failed_tasks?.length||j.stats?.failed||0)+"\nÉchéances (100 premières) : "+JSON.stringify(totals)+(j.stats?.notes?.length?"\n"+j.stats.notes.slice(-5).join("\n"):""),kb([...(j.state==="queued"&&j.cursor===0?[[btn("Annuler la programmation","pub:canceljob:"+j.id)]]:[]),...(["review","partial"].includes(j.state)?[[btn("Relancer les échecs sûrs","pub:retryjob:"+j.id)]]:[]),[btn("Retour","pub:history")]]));return true;
  }
  const top=String(raw).match(/^pub:(list|send|edit|duplicate|remove|delete):([a-f0-9-]{36})$/);
  if(top){
@@ -381,15 +476,18 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(top[1]==="list"){await listMenu(api,uid,l);return true;}
   if(top[1]==="remove"){await say(api,uid,"Supprimer la liste "+l.name+" ? Les publications existantes restent intactes.",kb([[btn("Confirmer","pub:delete:"+l.id),btn("Annuler","pub:list:"+l.id)]]));return true;}
   if(top[1]==="delete"){await db("lists",{id:"eq."+l.id,owner_id:"eq."+uid},"PATCH",{active:false,updated_at:now()});await showLists(api,uid);return true;}
-  if(top[1]==="send"){s=await begin(uid,"collect",{list:l,items:[]});await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document. /bouton Nom | https://adresse pour ajouter un bouton au dernier message.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("❌ Annuler","pub:cancel")]]));return true;}
+  if(["edit","duplicate"].includes(top[1])&&s&&s.state!=="idle"){await say(api,uid,"Un brouillon est actif. Termine-le ou annule-le.");return true;}
+  if(top[1]==="send"){if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon existe. Annule-le explicitement avant un nouveau lot.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"collect",{list:l,items:[]});await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document. /bouton Nom | https://adresse pour ajouter un bouton au dernier message.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("❌ Annuler","pub:cancel")]]));return true;}
   const p={...l};delete p.owner_id;delete p.updated_at;delete p.active;
   if(top[1]==="duplicate"){delete p.id;p.name=shorten(l.name,52)+" copie";}s=await begin(uid,"edit",p);await editPanel(api,s);return true;
  }
  if(!s){if(!relevant)return false;await say(api,uid,"Ouvre /listes pour commencer.");return true;}
+ if(s.state==="edit_text"&&!relevant&&m.text){if(cmd==="/annuler"){s=await change(s,"preview",s.payload);await preview(api,s);return true;}const items=s.payload.items.map((i:R)=>String(i.id)===s.payload.edit_id?{...i,raw:m.text,entities:m.entities||[]}:i);s=await change(s,"collect",{...s.payload,items,mass_confirmed:false});await say(api,uid,"Texte modifié.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
  if(s.state==="name"&&!relevant&&m.text&&!cmd.startsWith("/")){
-  const name=txt.trim();if(!name||name.length>60)throw new Review("Nom de 1 à 60 caractères.");
+  const name=txt.trim();if(!name||name.length>60)throw new Review("Nom de 1 à 60 caractères.");if((await lists(uid)).some(l=>l.id!==s.payload.id&&String(l.name).toLowerCase()===name.toLowerCase()))throw new Review("Ce nom est déjà utilisé.");
   s=await change(s,"edit",{...s.payload,name});await editPanel(api,s);return true;
  }
+ if(s.state==="channel_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"edit",{...s.payload,search:txt.slice(0,80)});await selectChannels(api,s,0);return true;}
  if(s.state==="schedule"&&!relevant&&m.text&&!cmd.startsWith("/")){
   const match=txt.match(/^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})$/);const time=match?Date.parse(match[1]+"T"+match[2]+":00Z"):NaN;
   if(!Number.isFinite(time)||time<Date.now()+60000||time>Date.now()+30*86400000){await say(api,uid,"Date UTC invalide. Format : AAAA-MM-JJ HH:MM (dans les 30 prochains jours).");return true;}
@@ -400,9 +498,18 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
   if(op==="finish"&&s.state==="collect"){assertContent(p.items||[],p.list);s=await change(s,"preview",p);await preview(api,s);return true;}
+  if(op==="resume"&&s.state==="preview"){s=await change(s,"collect",p);await say(api,uid,"Tu peux ajouter du contenu.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
+  if(["draftclean","draftstyle"].includes(op)&&s.state==="preview"){const k=op==="draftclean"?"clean":"style";s=await change(s,"preview",{...p,list:{...p.list,[k]:!p.list[k]},mass_confirmed:false});await preview(api,s);return true;}
+  if(op==="inspect"&&s.state==="preview"){const ix=Math.max(0,Math.min(p.items.length-1,Number(v)||0)),item=p.items[ix];await say(api,uid,"Contenu "+(ix+1)+"/"+p.items.length,kb([[btn("◀",action(s,"inspect",String(Math.max(0,ix-1)))),btn("▶",action(s,"inspect",String(Math.min(p.items.length-1,ix+1))))],[btn("Retirer ce contenu",action(s,"removeitem",String(item.id))),btn("Modifier son texte",action(s,"edittext",String(item.id)))],[btn("Retour à l’aperçu",action(s,"preview"))]]));await sendItem(api,uid,item,p.list,item.custom_buttons?.length?kb(item.custom_buttons.map((b:R)=>[b])):undefined);return true;}
+  if(op==="preview"&&s.state==="preview"){await preview(api,s);return true;}
+  if(op==="removeitem"&&s.state==="preview"){const items=p.items.filter((i:R)=>String(i.id)!==v);s=await change(s,"collect",{...p,items,mass_confirmed:false});await say(api,uid,"Contenu retiré du brouillon.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
+  if(op==="edittext"&&s.state==="preview"){if(!p.items.some((i:R)=>String(i.id)===v))throw new Review("Contenu introuvable.");await change(s,"edit_text",{...p,edit_id:v});await say(api,uid,"Envoie le nouveau texte (ou /annuler pour revenir).");return true;}
   if(op==="schedule"&&s.state==="preview"){s=await change(s,"schedule",p);await say(api,uid,"Date et heure UTC (Togo) : AAAA-MM-JJ HH:MM");return true;}
   if(op==="confirm"&&s.state==="preview"){
    assertContent(p.items,p.list);
+   if(p.list.targets.length>=15&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires. Confirme expressément cette diffusion massive.",kb([[btn("Confirmer tous ces canaux",action(s,"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
+   const all=await channels();for(const id of p.list.targets){const c=all.find(x=>eq(x.chat_id,id));if(!c||c.role!=="distribution")throw new Review("Destination non autorisée.");}
+   if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
    await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:p.list,items:p.items,state:"queued",run_at:p.run_at||now(),stats:{}},"resolution=ignore-duplicates,return=representation");
    await change(s,"idle",{});await say(api,uid,p.run_at?"✅ Publication programmée.":"✅ Publication déclenchée.");
@@ -413,12 +520,14 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="type"){await say(api,uid,"Choisis le type de liste",kb([[btn("Simple",action(s,"mode","simple"))],[btn("Intelligente",action(s,"mode","smart"))]]));return true;}
   if(op==="mode"&&["simple","smart"].includes(v)){s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.hours||24):null});await editPanel(api,s);return true;}
   if(op==="channels"){await selectChannels(api,s,Number(v)||0);return true;}
+  if(op==="search"){await change(s,"channel_search",p);await say(api,uid,"Envoie une partie du nom du canal.");return true;}
+  if(op==="clearsearch"){s=await change(s,"edit",{...p,search:""});await selectChannels(api,s,0);return true;}
   if(op==="toggle"){
    const [chat,page]=v.split(",");if(!(await channels()).some(c=>eq(c.chat_id,chat)&&c.role==="distribution"))throw new Review("Canal non autorisé.");
    const ids=new Set((p.targets||[]).map(String));ids.has(chat)?ids.delete(chat):ids.add(chat);
    s=await change(s,"edit",{...p,targets:[...ids]});await selectChannels(api,s,Number(page)||0);return true;
   }
-  if(op==="all"||op==="none"){s=await change(s,"edit",{...p,targets:op==="all"?(await channels()).filter(c=>c.role==="distribution").map(c=>String(c.chat_id)):[]});await selectChannels(api,s,0);return true;}
+  if(op==="none"){s=await change(s,"edit",{...p,targets:[]});await selectChannels(api,s,0);return true;}
   if(op==="archive"){const cs=(await channels()).filter(c=>c.role==="archive");await say(api,uid,"Vidéothèque permanente",kb(cs.map(c=>[btn(c.title,action(s,"dest",String(c.chat_id)))])));return true;}
   if(op==="dest"){if(!(await channels()).some(c=>eq(c.chat_id,v)&&c.role==="archive"))throw new Review("Vidéothèque non autorisée.");s=await change(s,"edit",{...p,archive_chat:v});await editPanel(api,s);return true;}
   if(op==="hours"){await say(api,uid,"Durée de disponibilité (48 h maximum Bot API)",kb([[btn("6 h",action(s,"duration","6")),btn("12 h",action(s,"duration","12"))],[btn("24 h",action(s,"duration","24")),btn("36 h",action(s,"duration","36"))],[btn("47 h",action(s,"duration","47")),btn("Permanente",action(s,"duration","0"))]]));return true;}
@@ -442,7 +551,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(cmd.startsWith("/"))return false;
   const i=normalizedItem(m);if(!i){await say(api,uid,"Message non pris en charge ou protégé.");return true;}
   const items=s.payload.items||[];if(items.some((x:R)=>x.id===i.id))return true;
-  if(items.length>=40){await say(api,uid,"40 messages maximum par lot. Termine ou annule.");return true;}
+  if(items.length>=160){await say(api,uid,"160 messages maximum par lot. Termine ou annule.");return true;}
   s=await change(s,"collect",{...s.payload,items:[...items,i]});
   if(items.length===0)await say(api,uid,"Contenu reçu. Continue ou termine.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));
   return true;
@@ -452,7 +561,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
 
 export async function publishPreflight(api:Api){
  const cs=await channels();
- const ready=!!await schedulerKey();
+ const ready=!!await schedulerKey()&&await bootstrapOwner(api);
  let radar=false;try{radar=!!await radarStock(api);}catch{}
  return {publish_ready:ready&&cs.some(x=>x.role==="distribution")&&cs.some(x=>x.role==="archive"),
   publish_channel_count:cs.filter(x=>x.role==="distribution").length,

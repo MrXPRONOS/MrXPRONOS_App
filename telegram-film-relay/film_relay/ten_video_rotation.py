@@ -449,6 +449,10 @@ async def rotate_channel(client, category: str, public, private,
                     LOG.warning("%s : vidéo #%s conservée (affiche originale non sûre)",
                                 category, video.id)
                     continue
+        if not public_poster or unknown:
+            report["unverified"] += 1
+            LOG.warning("Suppression refusée : archive non vérifiée")
+            continue
         await client.delete_messages(public, [video.id], revoke=True)
         after = await client.get_messages(public, ids=video.id)
         if after and is_video_message(after):
@@ -486,6 +490,9 @@ async def execute(*, apply: bool = False, max_deleted: int = 10,
                          ("CINEX_ARCHIVE_ENABLED", "CINEX_ARCHIVE_DELETE_APPROVED",
                           "CINEX_RIGHTS_VERIFIED")):
         raise RuntimeError("Les trois confirmations d'archivage sont requises")
+    if apply:
+        from .manager_interlock import require_legacy_mutation
+        require_legacy_mutation()
     targets = category_targets()
     if main_films_cleanup:
         targets = [row for row in targets if row[0] == "films"
