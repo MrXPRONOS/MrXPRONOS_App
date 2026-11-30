@@ -1,3 +1,4 @@
+import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
 type Row = Record<string, any>;
 type Api = (method: string, data: Row) => Promise<any>;
@@ -7,7 +8,7 @@ const FOLDER="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
 const MAIN="@CineXFilms_vf";
 const DB_URL=Deno.env.get("SUPABASE_URL")||"";
 const DB_KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
-const MENU={keyboard:[[{text:"📦 Archivage"},{text:"📊 Statut"}],[{text:"✅ Terminer et archiver"},{text:"❌ Annuler"}]],resize_keyboard:true,is_persistent:true};
+const MENU={...managerMenu,keyboard:[...managerMenu.keyboard,[{text:"✅ Terminer et archiver"},{text:"❌ Annuler"}]]};
 const TABLES=new Set(["sources","destinations","sessions","receipts","keyboard_snapshots"]);
 const now=()=>new Date().toISOString();
 const id=(x:any)=>String(x??"");
@@ -27,16 +28,8 @@ async function send(api:Api,owner:any,text:string,markup?:Row){
  return await api("sendMessage",{chat_id:owner,text:text.slice(0,3900),disable_web_page_preview:true,...(markup?{reply_markup:markup}:{})});
 }
 let identityVerified=false;
-async function owner(api:Api,user:any){
- if(!Number.isSafeInteger(user)||user<=0)return false;
- if(!identityVerified){
-  const me=await api("getMe",{});
-  if(me?.id!==BOT_ID||String(me?.username||"").toLowerCase()!==BOT_NAME)throw new Review("Identité du bot principal non confirmée.");
-  identityVerified=true;
- }
- const member=await api("getChatMember",{chat_id:MAIN,user_id:user});
- return member?.status==="creator";
-}
+async function owner(api:Api,user:any){return isOwner(api,user);}
+
 async function session(ownerId:number){return (await db("sessions",{owner_id:"eq."+ownerId,limit:1}))[0];}
 async function cas(s:Row,change:Row){
  const next=await db("sessions",{owner_id:"eq."+s.owner_id,batch_id:"eq."+s.batch_id,revision:"eq."+s.revision},"PATCH",{...change,revision:Number(s.revision)+1,updated_at:now()});
@@ -164,7 +157,9 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
  }
  const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+source.chat_id,message_id:"eq."+p.source_message,limit:1}))[0];
  if(snapshot&&snapshot.photo_unique!==p.unique)throw new Review("L’affiche originale a changé.");
- const initial=safeMarkup(snapshot?.markup||p.markup||{},[]);
+ // Forwarded photos cannot prove the original inline keyboard.
+ if(!snapshot)throw new Review("Affiche historique sans clavier vérifié. Aucun bouton écrasé, aucune suppression ; une réconciliation est nécessaire.");
+ const initial=safeMarkup(snapshot.markup,[]);
  if(initial.inline_keyboard.flat().length+vs.length*2+2>100)throw new Review("Trop de boutons sur l’affiche.");
  const all=await db("receipts",{},"POST",vs.map((v:Row)=>({source_chat:source.chat_id,source_message:v.source_message,source_unique:v.unique,source_poster:p.source_message,destination_chat:dest.chat_id,stage:"reserved"})));
  if(all.length!==vs.length)throw new Review("Réservation des archives incomplète.");
@@ -196,13 +191,9 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
  // Telegram only permits bot deletion inside its documented 48h window.
  // No personal account, no alternate API, no deletion of posters.
  for(const r of saved){
-  const v=r.original;
-  if(!v.original_date||v.original_date>Date.now()/1000+60||Date.now()/1000-v.original_date>=47.8*3600||!(member.status==="creator"||member.can_delete_messages)){kept++;continue;}
-  try{
-   const ok=await api("deleteMessage",{chat_id:source.chat_id,message_id:v.source_message});
-   if(ok!==true){kept++;continue;}
-   await receiptPatch(source.chat_id,v.source_message,"published",{stage:"deleted"});removed++;
-  }catch{kept++;}
+  // Bot API readback of the live archive and original poster is not certified.
+  // Preserve the source until an independent proof path exists.
+  kept++;
  }
  return {saved:saved.length,removed,kept,already:0};
 }
@@ -219,12 +210,12 @@ async function nextChoice(api:Api,s:Row){
  if(!missing)return false;
  const src=(await routes()).find(x=>x.code===missing);
  const dest=await destinations();
- await send(api,s.owner_id,"📂 Choisis la vidéothèque privée pour "+src?.title+". Le choix sera mémorisé.",{inline_keyboard:dest.map(d=>[{text:d.title,callback_data:"arc:dest:"+s.batch_id.slice(0,8)+":"+d.code}])});
+ await send(api,s.owner_id,"📂 Choisis la vidéothèque privée pour "+src?.title+". Le choix sera mémorisé.",{inline_keyboard:dest.map(d=>[{text:d.title,callback_data:"arc:dest:"+s.batch_id.slice(0,8)+":"+missing+":"+d.code}])});
  return true;
 }
 function wait(p:Promise<any>){const runtime=(globalThis as any).EdgeRuntime;if(runtime?.waitUntil)runtime.waitUntil(p);else p.catch(()=>{});}
 async function launch(api:Api,s:Row){
- wait(processBatch(api,s).catch(()=>console.error("cinex_archive_processing_interrupted")));
+ wait(drainArchive(api,s.owner_id).catch(()=>console.error("cinex_archive_processing_interrupted")));
  await send(api,s.owner_id,"▶️ Archivage déclenché maintenant. Le bot traite les fichiers sélectionnés, sans compte personnel. /statut_archivage",MENU);
 }
 async function closeBatch(api:Api,s:Row){
@@ -232,12 +223,12 @@ async function closeBatch(api:Api,s:Row){
  if(!plan.groups.some(g=>g.videos.length)){await send(api,s.owner_id,"Aucune paire affiche/vidéo reçue.",MENU);return;}
  const sourceList=await routes();
  const missing=[...new Set(plan.groups.filter(g=>g.videos.length).map(g=>g.poster.category))].filter(c=>!sourceList.find(r=>r.code===c)?.destination_code);
- const payload={...s.payload,missing,result:{saved:0,removed:0,kept:0,already:0,notes:plan.orphans.length?["Vidéos sans affiche : "+plan.orphans.length]:[]},cursor:0};
+ const payload={...s.payload,missing,result:{saved:0,removed:0,kept:0,already:0,notes:plan.orphans.length?["Vidéos sans affiche : "+plan.orphans.length]:[]},cursor:0,continuation:missing.length?null:crypto.randomUUID()};
  const n=await cas(s,{state:missing.length?"choosing":"running",payload});
  if(!n){await send(api,s.owner_id,"Le lot a changé. Réessaie /terminer.",MENU);return;}
  if(missing.length)await nextChoice(api,n);else await launch(api,n);
 }
-async function processBatch(api:Api,s:Row){
+async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
  // The webhook acquires the running state exactly once. Each checkpoint is durable.
  // If runtime dies during a Telegram write, the reserved receipt prevents blind retries.
  const plan=groupItems(s.payload.items||[]);
@@ -265,12 +256,7 @@ async function processBatch(api:Api,s:Row){
     const handoff=await cas(current,{payload:{...current.payload,continuation:nonce}});
     if(!handoff)throw new Review("Relais du traitement impossible.");
     current=handoff;
-    const response=await fetch(DB_URL+"/functions/v1/telegram-membership",{
-      method:"POST",headers:{"Content-Type":"application/json","x-cinex-archive-internal":DB_KEY},
-      body:JSON.stringify({owner:s.owner_id,batch:s.batch_id,nonce}),signal:AbortSignal.timeout(10000)
-    });
-    if(!response.ok)throw new Review("Relais du traitement refusé.");
-    return;
+    return handoff;
    }
   }
   const final=await cas(current,{state:result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result}});
@@ -323,11 +309,11 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
   else await db("sessions",{},"POST",n);
-  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias et autorises la mise à jour des boutons (anciens boutons non observés remplacés) et le retrait des vidéos vérifiées quand Telegram le permet.",MENU);
+  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les affiches sans clavier original vérifié sont protégées. Les suppressions sont suspendues jusqu’à certification.",MENU);
   return true;
  }
  if(action==="/statut_archivage"){
-  if(s?.state==="running"&&Date.now()-Date.parse(s.updated_at)>10*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
+  if(s?.state==="running"&&!s.payload?.continuation&&Date.now()-Date.parse(s.updated_at)>15*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
   await send(api,uid,stateText(s),MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
@@ -340,21 +326,22 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  }
  if(String(action).startsWith("arc:dest:")){
   if(s?.state!=="choosing"){await send(api,uid,"Choix expiré.",MENU);return true;}
-  const [, ,tag,code]=String(action).split(":");
+  const [, ,tag,selectedSource,code]=String(action).split(":");
   const missing=s.payload.missing?.[0];
-  if(tag!==s.batch_id.slice(0,8)||!missing){await send(api,uid,"Choix expiré.",MENU);return true;}
+  if(tag!==s.batch_id.slice(0,8)||!missing||selectedSource!==missing){await send(api,uid,"Choix expiré.",MENU);return true;}
   const source=(await routes()).find(x=>x.code===missing),dest=(await destinations()).find(x=>x.code===code);
   if(!source||!dest||eq(source.chat_id,dest.chat_id))throw new Review("Destination invalide.");
   await verifyChannel(api,dest,false);
   const selected=await db("sources",{code:"eq."+missing,destination_code:"is.null"},"PATCH",{destination_code:code});
   if(!selected.length&&!(await routes()).some(r=>r.code===missing&&r.destination_code===code))throw new Review("Destination modifiée.");
   const rest=s.payload.missing.slice(1);
-  const n=await cas(s,{state:rest.length?"choosing":"running",payload:{...s.payload,missing:rest}});
+  const n=await cas(s,{state:rest.length?"choosing":"running",payload:{...s.payload,missing:rest,continuation:rest.length?null:crypto.randomUUID()}});
   if(!n)return true;
   if(rest.length)await nextChoice(api,n);else await launch(api,n);
   return true;
  }
  if(f&&!cb&&s?.state==="collecting"){
+  if(m.message_id<=s.payload.opened)return true;
   const o=m.forward_origin;
   if(o?.type!=="channel"||o.chat?.type!=="channel"||!channel(o.chat.id)||!Number.isSafeInteger(o.message_id)||!f.unique||!f.file||m.has_protected_content){await send(api,uid,"⚠️ Transfère le message original avec son canal d’origine visible.",MENU);return true;}
   const source=(await routes()).find(r=>eq(r.chat_id,o.chat.id));
@@ -373,18 +360,37 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  return known;
 }
 
+export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
+ if(!await ready())return false;
+ const lock=await takeLease();if(!lock)return false;
+ let next:Row|undefined;
+ try{
+  const q:Row={state:"eq.running","payload->>continuation":"not.is.null",order:"updated_at.asc",limit:1};
+  if(uid!==undefined)q.owner_id="eq."+uid;
+  const s=(await db("sessions",q))[0];
+  if(!s||typeof s.payload?.continuation!=="string")return false;
+  const n=await cas(s,{payload:{...s.payload,continuation:null}});
+  if(!n)return false;
+  next=await processBatch(api,n);
+ }finally{await releaseLease(lock);}
+ if(next){
+  const key=await setting("scheduler_key");if(!key)return true;
+  const response=await fetch(DB_URL+"/functions/v1/telegram-membership",{method:"POST",headers:{"Content-Type":"application/json","x-cinex-archive-internal":key},body:JSON.stringify({owner:next.owner_id,batch:next.batch_id,nonce:next.payload.continuation}),signal:AbortSignal.timeout(10000)});
+  if(!response.ok)console.error("cinex_archive_handoff_deferred");
+ }
+ return true;
+}
 export async function archiveContinuation(req:Request,api:Api):Promise<Response|null>{
  const key=req.headers.get("x-cinex-archive-internal");
  if(key===null)return null;
  const reply=(status:number)=>new Response(JSON.stringify({ok:status===200}),{status,headers:{"Content-Type":"application/json"}});
- if(!DB_KEY||key!==DB_KEY||req.method!=="POST")return reply(401);
+ if(req.method!=="POST"||key!==await setting("scheduler_key"))return reply(401);
  try{
   const {owner:uid,batch,nonce}=await req.json();
   if(!Number.isSafeInteger(uid)||typeof batch!=="string"||typeof nonce!=="string")return reply(400);
   const s=await session(uid);
   if(!s||s.state!=="running"||s.batch_id!==batch||s.payload.continuation!==nonce)return reply(200);
-  const n=await cas(s,{payload:{...s.payload,continuation:null}});
-  if(n)wait(processBatch(api,n).catch(()=>console.error("cinex_archive_continuation_interrupted")));
+  wait(drainArchive(api,uid).catch(()=>console.error("cinex_archive_continuation_interrupted")));
   return reply(200);
  }catch{return reply(503);}
 }
