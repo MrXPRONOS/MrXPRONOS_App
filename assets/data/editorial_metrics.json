@@ -30,31 +30,31 @@
         "legacy": 60
       },
       "source_types": {
-        "BBC Sport": 3,
+        "BBC Sport": 2,
         "Foot Mercato": 12,
-        "France 24": 6,
-        "Franceinfo": 3,
-        "MadeInFoot": 3,
-        "Maxifoot": 3,
-        "Onze Mondial": 11,
-        "RFI": 6,
+        "France 24": 3,
+        "Franceinfo": 2,
+        "MadeInFoot": 9,
+        "Maxifoot": 2,
+        "Onze Mondial": 9,
+        "RFI": 5,
         "RFI Afrique Foot": 7,
-        "So Foot": 6
+        "So Foot": 9
       },
       "with_social_image": 0
     }
   },
   "delivery": {
-    "items": 1807,
+    "items": 1851,
     "active_items": 119,
-    "retired_items": 1688,
+    "retired_items": 1732,
     "platform_states": {
-      "facebook:not_requested": 1807,
-      "instagram:not_requested": 1807,
-      "telegram:not_requested": 1807,
-      "threads:not_requested": 1807,
-      "tiktok:not_requested": 1807,
-      "youtube:not_requested": 1807
+      "facebook:not_requested": 1851,
+      "instagram:not_requested": 1851,
+      "telegram:not_requested": 1851,
+      "threads:not_requested": 1851,
+      "tiktok:not_requested": 1851,
+      "youtube:not_requested": 1851
     }
   },
   "assets": {
