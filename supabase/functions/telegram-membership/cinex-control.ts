@@ -72,7 +72,7 @@ export function guarded(api:Api):Api{
  };
 }
 
-export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📋 Mes listes"},{text:"➕ Créer une liste"}],[{text:"🕘 Historique"},{text:"📅 Programmations"}],[{text:"⚙️ Contrôle"}]],resize_keyboard:true,is_persistent:true};
+export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📋 Mes listes"},{text:"➕ Créer une liste"}],[{text:"🕘 Historique"},{text:"📅 Programmations"}],[{text:"📁 Brouillons"},{text:"⚙️ Contrôle"}]],resize_keyboard:true,is_persistent:true};
 export async function bootstrapOwner(api:Api){
  const saved=await setting("manager_owner_id");
  if(saved&&/^[1-9]\d{3,15}$/.test(saved))return true;
