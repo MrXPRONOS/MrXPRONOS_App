@@ -24,6 +24,9 @@ COMMANDS = [
     {"command":"archivage","description":"Archiver des affiches et vidéos"},
     {"command":"terminer","description":"Terminer le lot et lancer l’archivage"},
     {"command":"statut_archivage","description":"Voir le résultat de l’archivage"},
+    {"command":"droits_archivage","description":"Vérifier les droits du bot"},
+    {"command":"reprendre_archivage","description":"Reprendre un ancien lot partiel"},
+    {"command":"associer","description":"Confirmer manuellement les titres ambigus"},
     {"command":"annuler_archivage","description":"Annuler le lot en attente"},
 ]
 
@@ -65,6 +68,7 @@ def main():
     report=post(URL,{"cinex_archive_preflight":True},{"X-Telegram-Bot-Api-Secret-Token":secret})
     if not report.get("ok") or not report.get("publish_ready") or report.get("bot","").lower()!=EXPECTED_NAME or report.get("source_count")!=12:
         raise RuntimeError("Prévol du webhook et inventaire non confirmés")
+    print("CINEX_FILMS_PERMISSIONS",json.dumps(report.get("films_permissions",{"available":False})))
     admins=call(token,"getChatAdministrators",{"chat_id":"@CineXFilms_vf"})
     creators=[a["user"]["id"] for a in admins if a.get("status")=="creator" and not a["user"].get("is_bot")]
     if len(creators)!=1:
