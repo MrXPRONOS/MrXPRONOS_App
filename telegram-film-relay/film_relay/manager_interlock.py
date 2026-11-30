@@ -17,7 +17,7 @@ def legacy_mutation_allowed() -> bool:
     key = os.getenv("SUPABASE_SERVICE_ROLE_KEY", "")
     if not url or not key:
         return False
-    params = urlencode({"key": "in.(legacy_mutation_paused,manager_paused)",
+    params = urlencode({"key": "in.(legacy_mutation_paused,manager_paused,deletion_paused)",
                         "select": "key,value"})
     req = Request(url + "/rest/v1/cinex_publish_settings?" + params,
                   headers={"apikey": key, "Authorization": "Bearer " + key})
@@ -26,7 +26,8 @@ def legacy_mutation_allowed() -> bool:
             rows = json.load(response)
         values = {row["key"]: row["value"] for row in rows}
         return (values.get("legacy_mutation_paused") == "false"
-                and values.get("manager_paused") == "false")
+                and values.get("manager_paused") == "false"
+                and values.get("deletion_paused") == "false")
     except Exception:
         return False
 
