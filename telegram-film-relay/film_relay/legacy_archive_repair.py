@@ -731,6 +731,9 @@ def legacy_repair_completion(reports):
 async def execute(*, apply=False, max_repaired=2, history=MAX_HISTORY,
                   manual_category=None, manual_video_id=None, manual_poster_id=None,
                   only_films=False):
+    if apply:
+        from .manager_interlock import require_legacy_mutation
+        require_legacy_mutation()
     from telethon import TelegramClient
     from telethon.sessions import StringSession
     from .runner import resolve_peer
