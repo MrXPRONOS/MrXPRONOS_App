@@ -1,4 +1,4 @@
-import { handlePublish, publishTick, Review as PublishReview } from "./cinex-publish.ts";
+import { handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
 
@@ -97,7 +97,7 @@ serve(async (req) => {
   }
 
   if (update?.cinex_archive_preflight === true) {
-    try { const report = await archivePreflight(telegram); return json(report, report.ok ? 200 : 503); }
+    try { const report = await archivePreflight(telegram); const publication = await publishPreflight(telegram); return json({...report,...publication}, report.ok && publication.publish_ready ? 200 : 503); }
     catch { return json({ ok: false, error: 'archive_preflight_failed' }, 503); }
   }
   if (!update?.chat_join_request) {
