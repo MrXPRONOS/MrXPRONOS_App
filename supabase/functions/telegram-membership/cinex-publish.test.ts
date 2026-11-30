@@ -30,3 +30,16 @@ Deno.test("separate synopsis allowed, unrelated or protected types rejected",()=
  eq(group([p,s,v])[0].poster.raw,"Le Voyageur");
  fails(()=>group([{...v,id:0},p]));fails(()=>group([p,{id:2,kind:"document"}]));
 });
+
+import {assignDraftLabels,smartGroups} from "./cinex-publish.ts";
+Deno.test("ambiguous intelligent draft is reviewable, not automatically published",()=>{
+ const p={id:1,kind:"poster",raw:"Saga"},v={id:2,kind:"video",unique:"u1",raw:"Generic file"},w={id:3,kind:"video",unique:"u2",raw:"Different title"};
+ const items=[p,v,w];
+ fails(()=>smartGroups(items));
+ const assigned=assignDraftLabels(items,"1","Partie 1,Partie 2");
+ eq(smartGroups(assigned)[0].videos.map((x:Record<string,any>)=>x.verified_label),["Partie 1","Partie 2"]);
+ fails(()=>smartGroups([assigned[0],{...v,unique:"other"},w]));
+ fails(()=>assignDraftLabels(items,"1","Partie 1,Partie 1"));
+ fails(()=>assignDraftLabels(items,"1","Film"));
+ eq(p.raw,"Saga");
+});
