@@ -28,5 +28,5 @@ Deno.test("poster and multiple videos in original order",()=>{
 Deno.test("separate synopsis allowed, unrelated or protected types rejected",()=>{
  const p={id:1,kind:"poster",raw:""},s={id:2,kind:"text",raw:"Le Voyageur"},v={id:3,kind:"video",unique:"u1"};
  eq(group([p,s,v])[0].poster.raw,"Le Voyageur");
- fails(()=>group([v,p]));fails(()=>group([p,{id:2,kind:"document"}]));
+ fails(()=>group([{...v,id:0},p]));fails(()=>group([p,{id:2,kind:"document"}]));
 });
