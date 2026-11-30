@@ -103,3 +103,30 @@ Deno.test("only a paused, verified and unstarted job can confirm",()=>{
  eq(confirmationAvailable({...j,stats:{phase:"preflight"}}),false);
  eq(stateLabel("running",true),"Suspendu");eq(stateLabel("partial"),"Partiellement terminé");
 });
+
+import {cleanTextDetailed,normalizeSignatures,styledEntities,extractMetadata} from "./cinex-text.ts";
+Deno.test("custom exact signature removed but explicit rights notice retained",()=>{
+ const raw="Film\nNotre slogan personnalisé\nCrédits : Studio X\nUn texte utile.";
+ eq(cleanText(raw,[],true,["notre slogan personnalisé","Crédits : Studio X"]),"Film\n\nCrédits : Studio X\nUn texte utile.");
+ eq(normalizeSignatures(["  a  ","a","",null,123]),["a"]);
+});
+Deno.test("cleanup maps repeated UTF-16 spans precisely rather than guessing",()=>{
+ const raw="🎬 Film\n@promo_canale\nFilm",m=cleanTextDetailed(raw);
+ const es=[{type:"bold",offset:raw.indexOf("Film"),length:4},{type:"italic",offset:raw.lastIndexOf("Film"),length:4}];
+ eq(remapFormatting(raw,m.text,es,m.offsets),[{type:"bold",offset:m.text.indexOf("Film"),length:4},{type:"italic",offset:m.text.lastIndexOf("Film"),length:4}]);
+});
+Deno.test("fullwidth and invisible promotional mentions and link variants",()=>{
+ eq(cleanText("Film\n＠promo_canale\nhttps://t.\u200bme/+Invite"),"Film");
+});
+Deno.test("style preserves original useful formatting and opt-out hidden link",()=>{
+ const text="Film\nGenre : Action\nSynopsis : Un voyage.";
+ const original=[{type:"underline",offset:0,length:4},{type:"text_link",offset:13,length:6,url:"https://example.org"}];
+ const es=styledEntities(text,original,true);
+ eq(es.some(e=>e.type==="underline"&&e.offset===0),true);
+ eq(es.some(e=>e.type==="text_link"),true);
+ eq(es.some(e=>e.type==="blockquote"&&text.slice(e.offset,e.offset+e.length)==="Synopsis : Un voyage."),true);
+});
+Deno.test("metadata extracted only from supplied description",()=>{
+ const m=extractMetadata("Le Voyageur\nLangue : VF\nQualité : 1080p\nSynopsis : Un voyage.\nPuis un retour.");
+ eq(m.titre,"Le Voyageur");eq(m.langue,"VF");eq(m.qualite,"1080p");eq(m.synopsis,"Un voyage.\nPuis un retour.");eq(m.genre,undefined);
+});
