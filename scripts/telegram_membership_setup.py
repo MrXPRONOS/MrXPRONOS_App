@@ -322,9 +322,9 @@ def setup_webhook(tg: Telegram, token: str, *, replace: bool = False) -> None:
         json_body={
             "url": target,
             "secret_token": webhook_secret(token),
-            "allowed_updates": ["chat_join_request"],
+            "allowed_updates": sorted(set(current.get("allowed_updates") or []) | {"chat_join_request", "message", "callback_query", "channel_post", "edited_channel_post"}),
             "drop_pending_updates": False,
-            "max_connections": 20,
+            "max_connections": 1,  # Preserve ordering of owner-forwarded archive batches.
         },
     )
     after = tg.call("getWebhookInfo") or {}
