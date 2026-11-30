@@ -501,81 +501,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T20:40:00.635413+00:00"
+      "checked_at": "2026-11-30T21:11:47.166120+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
-  },
-  {
-    "slug": "d7dd26a896f8860f",
-    "title": "Barcelone : le club rebaptise sa tribune de presse en hommage à un journaliste catalan",
-    "summary": "La voix de la Catalogne. Dans un communiqué publié ce lundi, le FC Barcelone a annoncé qu’il rebaptisait…",
-    "summary_short": "La voix de la Catalogne. Dans un communiqué publié ce lundi, le FC Barcelone a annoncé qu’il rebaptisait…",
-    "content": "La voix de la Catalogne. Dans un communiqué publié ce lundi, le FC Barcelone a annoncé qu’il rebaptisait…",
-    "paragraphs": [
-      "La voix de la Catalogne. Dans un communiqué publié ce lundi, le FC Barcelone a annoncé qu’il rebaptisait…"
-    ],
-    "key_points": [
-      "Dans un communiqué publié ce lundi, le FC Barcelone a annoncé qu’il rebaptisait…"
-    ],
-    "telegram_summary": "La voix de la Catalogne. Dans un communiqué publié ce lundi, le FC Barcelone a annoncé qu’il rebaptisait…",
-    "link": "https://www.sofoot.com/breves/barcelone-le-club-rebaptise-sa-tribune-de-presse-en-hommage-a-un-journaliste-catalan",
-    "source_url": "https://www.sofoot.com/breves/barcelone-le-club-rebaptise-sa-tribune-de-presse-en-hommage-a-un-journaliste-catalan",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7dd26a896f8860f",
-    "published": "2026-11-30T15:09:49+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2024/10/07122614/2278263.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2024/10/07122614/2278263.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "6757d61424565421",
-    "title": "Mercato Rennes : L'intérim de Sébastien Tambouret pourrait être prolongé",
-    "summary": "Battu sur la pelouse du TFC (3-2) pour sa première rencontre après la mise à l'écart de Franck Haise, le Stade Rennais pourrait encore faire confiance à Sébastien Tambouret pour le derby face au…",
-    "summary_short": "Battu sur la pelouse du TFC (3-2) pour sa première rencontre après la mise à l'écart de Franck Haise, le Stade Rennais pourrait encore faire confiance à Sébastien Tambouret pour le derby face au…",
-    "content": "Battu sur la pelouse du TFC (3-2) pour sa première rencontre après la mise à l'écart de Franck Haise, le Stade Rennais pourrait encore faire confiance à Sébastien Tambouret pour le derby face au…",
-    "paragraphs": [
-      "Battu sur la pelouse du TFC (3-2) pour sa première rencontre après la mise à l'écart de Franck Haise, le Stade Rennais pourrait encore faire confiance à Sébastien Tambouret pour le derby face au…"
-    ],
-    "key_points": [
-      "Battu sur la pelouse du TFC (3-2) pour sa première rencontre après la mise à l'écart de Franck Haise, le Stade Rennais pourrait encore faire confiance à Sébastien Tambouret pour le derby face au…"
-    ],
-    "telegram_summary": "Battu sur la pelouse du TFC (3-2) pour sa première rencontre après la mise à l'écart de Franck Haise, le Stade Rennais pourrait encore faire confiance à Sébastien Tambouret pour le derby face au…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-l-interim-de-sebastien-tambouret-pourrait-etre-prolonge-547551.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-l-interim-de-sebastien-tambouret-pourrait-etre-prolonge-547551.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6757d61424565421",
-    "published": "2026-11-30T13:49:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129212252-6072.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129212252-6072.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "9a8c8b364bd1f695",
@@ -833,38 +765,280 @@
     "quality_score": 86
   },
   {
-    "slug": "dcafc5d50eb1207a",
-    "title": "Listen: The Monday Night Club",
-    "summary": "Mark Chapman and guests debate the weekend's football.",
-    "summary_short": "Mark Chapman and guests debate the weekend's football.",
-    "content": "Mark Chapman and guests debate the weekend's football.",
+    "slug": "5ad53c2e8659f916",
+    "title": "Equipe de France : Cherki écarté pour Arsenal-City, retour à la réalité ou simple accident ?",
+    "summary": "Rayan Cherki a été écarté par Enzo Maresca pour le choc de Premier League contre Arsenal. Un dur retour à la réalité pour l'international français ou un simple accident ?",
+    "summary_short": "Rayan Cherki a été écarté par Enzo Maresca pour le choc de Premier League contre Arsenal. Un dur retour à la réalité pour l'international français ou un simple accident ?",
+    "content": "Rayan Cherki a été écarté par Enzo Maresca pour le choc de Premier League contre Arsenal. Un dur retour à la réalité pour l'international français ou un simple accident ?",
     "paragraphs": [
-      "Mark Chapman and guests debate the weekend's football."
+      "Rayan Cherki a été écarté par Enzo Maresca pour le choc de Premier League contre Arsenal. Un dur retour à la réalité pour l'international français ou un simple accident ?"
     ],
     "key_points": [
-      "Mark Chapman and guests debate the weekend's football."
+      "Rayan Cherki a été écarté par Enzo Maresca pour le choc de Premier League contre Arsenal.",
+      "Un dur retour à la réalité pour l'international français ou un simple accident ?"
     ],
-    "telegram_summary": "Mark Chapman and guests debate the weekend's football.",
-    "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dcafc5d50eb1207a",
-    "published": "2026-11-30T21:00:00+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0n3mq8q.jpg",
+    "telegram_summary": "Rayan Cherki a été écarté par Enzo Maresca pour le choc de Premier League contre Arsenal. Un dur retour à la réalité pour l'international français ou un simple accident ?",
+    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-cherki-ecarte-pour-arsenal-city-retour-a-la-realite-ou-simple-accident-1012334",
+    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-cherki-ecarte-pour-arsenal-city-retour-a-la-realite-ou-simple-accident-1012334",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5ad53c2e8659f916",
+    "published": "2026-11-30T21:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012334/411873/1200-L-equipe-de-france-cherki-cart-pour-arsenal-city-retour-la-ralit-ou-simple-accident.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012334/411873/1200-L-equipe-de-france-cherki-cart-pour-arsenal-city-retour-la-ralit-ou-simple-accident.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f82b860f69010e5f",
+    "title": "Ligue Europa : que risque réellement l’OM après l’enquête pour tentative d’assassinat ?",
+    "summary": "Déjà sanctionné d’un huis clos contre le Celta de Vigo, l’OM pourrait subir de nouvelles conséquences après les violences du Vélodrome. Entre enquête pénale en Bulgarie, procédure disciplinaire de (…)",
+    "summary_short": "Déjà sanctionné d’un huis clos contre le Celta de Vigo, l’OM pourrait subir de nouvelles conséquences après les violences du Vélodrome. Entre enquête pénale en Bulgarie, procédure disciplinaire de (…)",
+    "content": "Déjà sanctionné d’un huis clos contre le Celta de Vigo, l’OM pourrait subir de nouvelles conséquences après les violences du Vélodrome. Entre enquête pénale en Bulgarie, procédure disciplinaire de (…)",
+    "paragraphs": [
+      "Déjà sanctionné d’un huis clos contre le Celta de Vigo, l’OM pourrait subir de nouvelles conséquences après les violences du Vélodrome. Entre enquête pénale en Bulgarie, procédure disciplinaire de (…)"
+    ],
+    "key_points": [
+      "Déjà sanctionné d’un huis clos contre le Celta de Vigo, l’OM pourrait subir de nouvelles conséquences après les violences du Vélodrome.",
+      "Entre enquête pénale en Bulgarie, procédure disciplinaire de (…)"
+    ],
+    "telegram_summary": "Déjà sanctionné d’un huis clos contre le Celta de Vigo, l’OM pourrait subir de nouvelles conséquences après les violences du Vélodrome. Entre enquête pénale en Bulgarie, procédure disciplinaire de (…)",
+    "link": "https://www.footmercato.net/a4651157457430439603-ligue-europa-que-risque-reellement-lom-apres-lenquete-pour-tentative-dassassinat",
+    "source_url": "https://www.footmercato.net/a4651157457430439603-ligue-europa-que-risque-reellement-lom-apres-lenquete-pour-tentative-dassassinat",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f82b860f69010e5f",
+    "published": "2026-11-30T21:01:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "7b4a71aea12bf4df",
+    "title": "OM : Sanctionné par l'UEFA, l'OM réagit",
+    "summary": "L'OM a réagi à la sanction infligée par l'UEFA.",
+    "summary_short": "L'OM a réagi à la sanction infligée par l'UEFA.",
+    "content": "L'OM a réagi à la sanction infligée par l'UEFA.",
+    "paragraphs": [
+      "L'OM a réagi à la sanction infligée par l'UEFA."
+    ],
+    "key_points": [
+      "L'OM a réagi à la sanction infligée par l'UEFA."
+    ],
+    "telegram_summary": "L'OM a réagi à la sanction infligée par l'UEFA.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-sanctionne-par-l-uefa-l-om-reagit-547587.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-sanctionne-par-l-uefa-l-om-reagit-547587.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7b4a71aea12bf4df",
+    "published": "2026-11-30T20:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114252-8227.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114252-8227.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "6c28e8ab41add667",
+    "title": "Un joueur iconique, Álvaro Recoba, remporte son premier titre comme entraîneur",
+    "summary": "Quand on vous dit Álvaro Recoba, vous pensez à quoi ? Aux sacoches qu’il pouvait mettre en lucarne ? Au…",
+    "summary_short": "Quand on vous dit Álvaro Recoba, vous pensez à quoi ? Aux sacoches qu’il pouvait mettre en lucarne ? Au…",
+    "content": "Quand on vous dit Álvaro Recoba, vous pensez à quoi ? Aux sacoches qu’il pouvait mettre en lucarne ? Au…",
+    "paragraphs": [
+      "Quand on vous dit Álvaro Recoba, vous pensez à quoi ? Aux sacoches qu’il pouvait mettre en lucarne ? Au…"
+    ],
+    "key_points": [
+      "Quand on vous dit Álvaro Recoba, vous pensez à quoi ?",
+      "Aux sacoches qu’il pouvait mettre en lucarne ?"
+    ],
+    "telegram_summary": "Quand on vous dit Álvaro Recoba, vous pensez à quoi ? Aux sacoches qu’il pouvait mettre en lucarne ? Au…",
+    "link": "https://www.sofoot.com/breves/un-joueur-iconique-alvaro-recoba-remporte-son-premier-titre-comme-entraineur",
+    "source_url": "https://www.sofoot.com/breves/un-joueur-iconique-alvaro-recoba-remporte-son-premier-titre-comme-entraineur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c28e8ab41add667",
+    "published": "2026-11-30T20:58:31+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30215243/ICONSPORT_014589_0019.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30215243/ICONSPORT_014589_0019.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "BBC Sport"
+      "So Foot"
     ],
-    "quality_score": 85
+    "quality_score": 77
+  },
+  {
+    "slug": "653ec4f269f55c77",
+    "title": "L’OM réagit à la sanction infligée par l’UEFA",
+    "summary": "La première sanction est tombée il y a quelques heures. L’UEFA a infligé un huis clos à l’OM pour sa prochaine rencontre de Ligue Europa, face au Celta Vigo le 10 décembre prochain, suite aux graves (…)",
+    "summary_short": "La première sanction est tombée il y a quelques heures. L’UEFA a infligé un huis clos à l’OM pour sa prochaine rencontre de Ligue Europa, face au Celta Vigo le 10 décembre prochain, suite aux graves (…)",
+    "content": "La première sanction est tombée il y a quelques heures. L’UEFA a infligé un huis clos à l’OM pour sa prochaine rencontre de Ligue Europa, face au Celta Vigo le 10 décembre prochain, suite aux graves (…)",
+    "paragraphs": [
+      "La première sanction est tombée il y a quelques heures. L’UEFA a infligé un huis clos à l’OM pour sa prochaine rencontre de Ligue Europa, face au Celta Vigo le 10 décembre prochain, suite aux graves (…)"
+    ],
+    "key_points": [
+      "La première sanction est tombée il y a quelques heures.",
+      "L’UEFA a infligé un huis clos à l’OM pour sa prochaine rencontre de Ligue Europa, face au Celta Vigo le 10 décembre prochain, suite aux graves (…)"
+    ],
+    "telegram_summary": "La première sanction est tombée il y a quelques heures. L’UEFA a infligé un huis clos à l’OM pour sa prochaine rencontre de Ligue Europa, face au Celta Vigo le 10 décembre prochain, suite aux graves (…)",
+    "link": "https://www.footmercato.net/a8275692471585069152-lom-reagit-a-la-sanction-infligee-par-luefa",
+    "source_url": "https://www.footmercato.net/a8275692471585069152-lom-reagit-a-la-sanction-infligee-par-luefa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=653ec4f269f55c77",
+    "published": "2026-11-30T20:52:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813404-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813404-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "06a3197fd1bbaafb",
+    "title": "Mercato PSG : Les dirigeants parisiens ont défini un plan précis pour le mercato d'hiver !",
+    "summary": "Le PSG devrait bel et bien recruter cet hiver.",
+    "summary_short": "Le PSG devrait bel et bien recruter cet hiver.",
+    "content": "Le PSG devrait bel et bien recruter cet hiver.",
+    "paragraphs": [
+      "Le PSG devrait bel et bien recruter cet hiver."
+    ],
+    "key_points": [
+      "Le PSG devrait bel et bien recruter cet hiver."
+    ],
+    "telegram_summary": "Le PSG devrait bel et bien recruter cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-ont-defini-un-plan-precis-pour-le-mercato-d-hiver-547584.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-ont-defini-un-plan-precis-pour-le-mercato-d-hiver-547584.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06a3197fd1bbaafb",
+    "published": "2026-11-30T20:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231031224137-9135.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231031224137-9135.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5110d11e86c7d64d",
+    "title": "Équipe de France féminine : une star des Bleues, Sandy Baltimore, contrainte de quitter le rassemblement avant le match amical face au Maroc",
+    "summary": "Sandy Baltimore ne sera pas de la partie face au Maroc ce samedi à Sochaux. Touchée à…",
+    "summary_short": "Sandy Baltimore ne sera pas de la partie face au Maroc ce samedi à Sochaux. Touchée à…",
+    "content": "Sandy Baltimore ne sera pas de la partie face au Maroc ce samedi à Sochaux. Touchée à…",
+    "paragraphs": [
+      "Sandy Baltimore ne sera pas de la partie face au Maroc ce samedi à Sochaux. Touchée à…"
+    ],
+    "key_points": [
+      "Sandy Baltimore ne sera pas de la partie face au Maroc ce samedi à Sochaux."
+    ],
+    "telegram_summary": "Sandy Baltimore ne sera pas de la partie face au Maroc ce samedi à Sochaux. Touchée à…",
+    "link": "https://www.sofoot.com/breves/equipe-de-france-feminine-une-star-des-bleues-sandy-baltimore-contrainte-de-quitter-le-rassemblement-avant-le-match-amical-face-au-maroc",
+    "source_url": "https://www.sofoot.com/breves/equipe-de-france-feminine-une-star-des-bleues-sandy-baltimore-contrainte-de-quitter-le-rassemblement-avant-le-match-amical-face-au-maroc",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5110d11e86c7d64d",
+    "published": "2026-11-30T20:32:03+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30212631/ICONSPORT_376180_0428-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30212631/ICONSPORT_376180_0428-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "ac5be4bdc0908a11",
+    "title": "Mercato - Barça : un club se détache comme favori pour Baldé",
+    "summary": "Le latéral gauche devrait quitter le club cet hiver faute de temps de jeu accordé par son coach Hansi Flick.",
+    "summary_short": "Le latéral gauche devrait quitter le club cet hiver faute de temps de jeu accordé par son coach Hansi Flick.",
+    "content": "Le latéral gauche devrait quitter le club cet hiver faute de temps de jeu accordé par son coach Hansi Flick.",
+    "paragraphs": [
+      "Le latéral gauche devrait quitter le club cet hiver faute de temps de jeu accordé par son coach Hansi Flick."
+    ],
+    "key_points": [
+      "Le latéral gauche devrait quitter le club cet hiver faute de temps de jeu accordé par son coach Hansi Flick."
+    ],
+    "telegram_summary": "Le latéral gauche devrait quitter le club cet hiver faute de temps de jeu accordé par son coach Hansi Flick.",
+    "link": "https://www.onzemondial.com/liga/mercato-barca-un-club-se-detache-comme-favori-pour-balde-1012387",
+    "source_url": "https://www.onzemondial.com/liga/mercato-barca-un-club-se-detache-comme-favori-pour-balde-1012387",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac5be4bdc0908a11",
+    "published": "2026-11-30T20:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012387/411887/1200-L-mercato-bara-un-club-se-dtache-comme-favori-pour-bald.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012387/411887/1200-L-mercato-bara-un-club-se-dtache-comme-favori-pour-bald.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "344c5f00044141e3",
@@ -900,6 +1074,38 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "3793ffa6623de69c",
+    "title": "Turquie : Galatasaray prend un point dans le derby face à Beşiktaş et reste leader devant Trabzonspor",
+    "summary": "Beşiktaş 1-1 Galatasaray",
+    "summary_short": "Beşiktaş 1-1 Galatasaray",
+    "content": "Beşiktaş 1-1 Galatasaray",
+    "paragraphs": [
+      "Beşiktaş 1-1 Galatasaray"
+    ],
+    "key_points": [],
+    "telegram_summary": "Beşiktaş 1-1 Galatasaray",
+    "link": "https://www.sofoot.com/breves/turquie-galatasaray-prend-un-point-dans-le-derby-face-a-besiktas-et-reste-leader-devant-trabzonspor",
+    "source_url": "https://www.sofoot.com/breves/turquie-galatasaray-prend-un-point-dans-le-derby-face-a-besiktas-et-reste-leader-devant-trabzonspor",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3793ffa6623de69c",
+    "published": "2026-11-30T20:09:40+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30210142/ICONSPORT_380350_0118-1-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30210142/ICONSPORT_380350_0118-1-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "b6fc91bbda63f7db",
@@ -1028,7 +1234,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T20:40:00.635413+00:00"
+      "checked_at": "2026-11-30T21:11:47.166120+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1090,7 +1296,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T20:40:00.635413+00:00"
+      "checked_at": "2026-11-30T21:11:47.166120+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1239,16 +1445,16 @@
   {
     "slug": "d88deef64a1cf1ff",
     "title": "Premier League : Mauricio Pochettino envoie déjà un signal aux dirigeants de Manchester United",
-    "summary": "Le Diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
-    "summary_short": "Le Diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
-    "content": "Le Diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
+    "summary": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
+    "summary_short": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
+    "content": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
     "paragraphs": [
-      "Le Diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…"
+      "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…"
     ],
     "key_points": [
-      "Le Diable ne fait plus peur à personne, les Red Devils en sont la preuve."
+      "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve."
     ],
-    "telegram_summary": "Le Diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
+    "telegram_summary": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
     "link": "https://www.sofoot.com/breves/premier-league-mauricio-pochettino-envoie-deja-un-signal-aux-dirigeants-de-manchester-united",
     "source_url": "https://www.sofoot.com/breves/premier-league-mauricio-pochettino-envoie-deja-un-signal-aux-dirigeants-de-manchester-united",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d88deef64a1cf1ff",
@@ -1286,7 +1492,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T20:40:00.635413+00:00"
+      "checked_at": "2026-11-30T21:11:47.166120+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1861,7 +2067,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T20:40:00.635413+00:00"
+      "checked_at": "2026-11-30T21:11:47.166120+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2008,211 +2214,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "14d90a43422d9d5b",
-    "title": "OM : le parquet de Sofia justifie l’ouverture de l’enquête pour pour tentative de meurtre",
-    "summary": "Le parquet de Sofia a ouvert une enquête préliminaire pour tentative d’assassinat de deux ressortissants bulgares, victimes d’une violente agression lors du match de Ligue Europa entre l’OM et Levski (…)",
-    "summary_short": "Le parquet de Sofia a ouvert une enquête préliminaire pour tentative d’assassinat de deux ressortissants bulgares, victimes d’une violente agression lors du match de Ligue Europa entre l’OM et Levski (…)",
-    "content": "Le parquet de Sofia a ouvert une enquête préliminaire pour tentative d’assassinat de deux ressortissants bulgares, victimes d’une violente agression lors du match de Ligue Europa entre l’OM et Levski (…)",
-    "paragraphs": [
-      "Le parquet de Sofia a ouvert une enquête préliminaire pour tentative d’assassinat de deux ressortissants bulgares, victimes d’une violente agression lors du match de Ligue Europa entre l’OM et Levski (…)"
-    ],
-    "key_points": [
-      "Le parquet de Sofia a ouvert une enquête préliminaire pour tentative d’assassinat de deux ressortissants bulgares, victimes d’une violente agression lors du match de Ligue Europa entre l’OM et Levski (…)"
-    ],
-    "telegram_summary": "Le parquet de Sofia a ouvert une enquête préliminaire pour tentative d’assassinat de deux ressortissants bulgares, victimes d’une violente agression lors du match de Ligue Europa entre l’OM et Levski (…)",
-    "link": "https://www.footmercato.net/a4988830373017222403-om-le-parquet-de-sofia-ouvre-une-enquete-pour-tentative-de-meurtre",
-    "source_url": "https://www.footmercato.net/a4988830373017222403-om-le-parquet-de-sofia-ouvre-une-enquete-pour-tentative-de-meurtre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14d90a43422d9d5b",
-    "published": "2026-11-30T17:43:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "add2246ebac6a89e",
-    "title": "Ligue 1 : AJ Auxerre - OM : la Direction de l'arbitrage rend son verdict sur l'expulsion d'Axel Tuanzebe",
-    "summary": "La Direction de l'arbitrage (DA) est revenue sur la décision prise par Monsieur Jérémie Pignard d'exclure Axel Tuanzebe à la fin de la première période du match entre l'AJ Auxerre et l'OM (0-2, J12…",
-    "summary_short": "La Direction de l'arbitrage (DA) est revenue sur la décision prise par Monsieur Jérémie Pignard d'exclure Axel Tuanzebe à la fin de la première période du match entre l'AJ Auxerre et l'OM (0-2, J12…",
-    "content": "La Direction de l'arbitrage (DA) est revenue sur la décision prise par Monsieur Jérémie Pignard d'exclure Axel Tuanzebe à la fin de la première période du match entre l'AJ Auxerre et l'OM (0-2, J12…",
-    "paragraphs": [
-      "La Direction de l'arbitrage (DA) est revenue sur la décision prise par Monsieur Jérémie Pignard d'exclure Axel Tuanzebe à la fin de la première période du match entre l'AJ Auxerre et l'OM (0-2, J12…"
-    ],
-    "key_points": [
-      "La Direction de l'arbitrage (DA) est revenue sur la décision prise par Monsieur Jérémie Pignard d'exclure Axel Tuanzebe à la fin de la première période du match entre l'AJ Auxerre et l'OM (0-2, J12…"
-    ],
-    "telegram_summary": "La Direction de l'arbitrage (DA) est revenue sur la décision prise par Monsieur Jérémie Pignard d'exclure Axel Tuanzebe à la fin de la première période du match entre l'AJ Auxerre et l'OM (0-2, J12…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-aj-auxerre-om-la-direction-de-l-arbitrage-rend-son-verdict-sur-l-expulsion-d-axel-tuanzebe-547573.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-aj-auxerre-om-la-direction-de-l-arbitrage-rend-son-verdict-sur-l-expulsion-d-axel-tuanzebe-547573.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=add2246ebac6a89e",
-    "published": "2026-11-30T17:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150519-5973.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150519-5973.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4a4841a9afe43045",
-    "title": "Equipe de France : grande nouvelle, Olise fait son retour à l'entraînement collectif",
-    "summary": "Le joueur de l'Équipe de France a fait son retour à l'entraînement collectif après une blessure survenue il y a 10 jours face à Cologne.",
-    "summary_short": "Le joueur de l'Équipe de France a fait son retour à l'entraînement collectif après une blessure survenue il y a 10 jours face à Cologne.",
-    "content": "Le joueur de l'Équipe de France a fait son retour à l'entraînement collectif après une blessure survenue il y a 10 jours face à Cologne.",
-    "paragraphs": [
-      "Le joueur de l'Équipe de France a fait son retour à l'entraînement collectif après une blessure survenue il y a 10 jours face à Cologne."
-    ],
-    "key_points": [
-      "Le joueur de l'Équipe de France a fait son retour à l'entraînement collectif après une blessure survenue il y a 10 jours face à Cologne."
-    ],
-    "telegram_summary": "Le joueur de l'Équipe de France a fait son retour à l'entraînement collectif après une blessure survenue il y a 10 jours face à Cologne.",
-    "link": "https://www.onzemondial.com/bundesliga/equipe-de-france-grande-nouvelle-olise-fait-son-retour-a-lentrainement-collectif-1012414",
-    "source_url": "https://www.onzemondial.com/bundesliga/equipe-de-france-grande-nouvelle-olise-fait-son-retour-a-lentrainement-collectif-1012414",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a4841a9afe43045",
-    "published": "2026-11-30T17:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012414/411894/1200-L-equipe-de-france-grande-nouvelle-olise-fait-son-retour-l-entranement-collectif.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012414/411894/1200-L-equipe-de-france-grande-nouvelle-olise-fait-son-retour-l-entranement-collectif.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "19ce730032fdf957",
-    "title": "OM : une première sanction tombe après les incidents contre le Levski Sofia",
-    "summary": "L'UEFA a pris une première décision contre l'OM suite aux incidents contre le Levski Sofia.",
-    "summary_short": "L'UEFA a pris une première décision contre l'OM suite aux incidents contre le Levski Sofia.",
-    "content": "L'UEFA a pris une première décision contre l'OM suite aux incidents contre le Levski Sofia.",
-    "paragraphs": [
-      "L'UEFA a pris une première décision contre l'OM suite aux incidents contre le Levski Sofia."
-    ],
-    "key_points": [
-      "L'UEFA a pris une première décision contre l'OM suite aux incidents contre le Levski Sofia."
-    ],
-    "telegram_summary": "L'UEFA a pris une première décision contre l'OM suite aux incidents contre le Levski Sofia.",
-    "link": "https://www.onzemondial.com/europa-league/om-une-premiere-sanction-tombe-apres-les-incidents-contre-le-levski-sofia-1012429",
-    "source_url": "https://www.onzemondial.com/europa-league/om-une-premiere-sanction-tombe-apres-les-incidents-contre-le-levski-sofia-1012429",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=19ce730032fdf957",
-    "published": "2026-11-30T17:23:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012429/411897/1200-L-om-une-premire-sanction-tombe-aprs-les-incidents-contre-le-levski-sofia.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012429/411897/1200-L-om-une-premire-sanction-tombe-aprs-les-incidents-contre-le-levski-sofia.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "95582b7fb3072efa",
-    "title": "Un père et son fils jouent ensemble au Paraguay",
-    "summary": "La transmission, c’est aussi sur le terrain. C’est ce qui est arrivé à Santiago Salcedo et à son fiston Santiago…",
-    "summary_short": "La transmission, c’est aussi sur le terrain. C’est ce qui est arrivé à Santiago Salcedo et à son fiston Santiago…",
-    "content": "La transmission, c’est aussi sur le terrain. C’est ce qui est arrivé à Santiago Salcedo et à son fiston Santiago…",
-    "paragraphs": [
-      "La transmission, c’est aussi sur le terrain. C’est ce qui est arrivé à Santiago Salcedo et à son fiston Santiago…"
-    ],
-    "key_points": [
-      "La transmission, c’est aussi sur le terrain.",
-      "C’est ce qui est arrivé à Santiago Salcedo et à son fiston Santiago…"
-    ],
-    "telegram_summary": "La transmission, c’est aussi sur le terrain. C’est ce qui est arrivé à Santiago Salcedo et à son fiston Santiago…",
-    "link": "https://www.sofoot.com/breves/un-pere-et-son-fils-jouent-ensemble-au-paraguay",
-    "source_url": "https://www.sofoot.com/breves/un-pere-et-son-fils-jouent-ensemble-au-paraguay",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=95582b7fb3072efa",
-    "published": "2026-11-30T17:11:59+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30181136/15396261.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30181136/15396261.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "173e9932d25fca27",
-    "title": "Barcola et le PSG, était-ce un divorce perdant-perdant ?",
-    "summary": "Bradley Barcola n'y arrive pas à Liverpool en Premier League après son transfert pharamineux l'été dernier. Dans le même temps, le PSG se retrouve presque sans ailier après une avalanche de blessures.",
-    "summary_short": "Bradley Barcola n'y arrive pas à Liverpool en Premier League après son transfert pharamineux l'été dernier. Dans le même temps, le PSG se retrouve presque sans ailier après une avalanche de blessures.",
-    "content": "Bradley Barcola n'y arrive pas à Liverpool en Premier League après son transfert pharamineux l'été dernier. Dans le même temps, le PSG se retrouve presque sans ailier après une avalanche de blessures. Le comble.",
-    "paragraphs": [
-      "Bradley Barcola n'y arrive pas à Liverpool en Premier League après son transfert pharamineux l'été dernier. Dans le même temps, le PSG se retrouve presque sans ailier après une avalanche de blessures. Le comble."
-    ],
-    "key_points": [
-      "Bradley Barcola n'y arrive pas à Liverpool en Premier League après son transfert pharamineux l'été dernier.",
-      "Dans le même temps, le PSG se retrouve presque sans ailier après une avalanche de blessures."
-    ],
-    "telegram_summary": "Bradley Barcola n'y arrive pas à Liverpool en Premier League après son transfert pharamineux l'été dernier. Dans le même temps, le PSG se retrouve presque sans ailier après une avalanche de blessures.",
-    "link": "https://www.onzemondial.com/ligue-1/barcola-et-le-psg-etait-ce-un-divorce-perdant-perdant-1012349",
-    "source_url": "https://www.onzemondial.com/ligue-1/barcola-et-le-psg-etait-ce-un-divorce-perdant-perdant-1012349",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=173e9932d25fca27",
-    "published": "2026-11-30T17:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012349/411876/1200-L-barcola-et-le-psg-tait-ce-un-divorce-perdant-perdant.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012349/411876/1200-L-barcola-et-le-psg-tait-ce-un-divorce-perdant-perdant.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
