@@ -28,6 +28,8 @@ jobs:
       - name: Validate syntax
         run: |
           node --check cinecanaux/worker.mjs
+          node --check cinecanaux/owner-archive-inbox.mjs
+          node --test cinecanaux/tests/owner-archive-inbox.test.mjs
           node --check cinecanaux/quota-maintenance.mjs
           node --check cinecanaux/delivery44-client.mjs
           node --check cinecanaux/delivery44-smoke.mjs
