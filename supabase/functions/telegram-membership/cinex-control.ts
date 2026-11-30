@@ -57,7 +57,7 @@ export async function noteCooldown(seconds:number){
  }
  throw new Hold("Conflit de quota ; opération arrêtée.");
 }
-export function isChannelWrite(method:string,chat:unknown){return /^-100\d{5,}$/.test(String(chat))&&/^(?:send|copy|forward|edit|delete|pin|unpin|createChatInviteLink|revokeChatInviteLink)/.test(method);}
+export function isChannelWrite(method:string,chat:unknown){return /^(?:-100\d{5,}|@[A-Za-z0-9_]{5,})$/.test(String(chat))&&/^(?:send|copy|forward|edit|delete|pin|unpin|createChatInviteLink|revokeChatInviteLink)/.test(method);}
 export function guarded(api:Api):Api{
  return async(method,data)=>{
   // DMs and join processing are outside the channel-mutation pause.
@@ -70,4 +70,25 @@ export function guarded(api:Api):Api{
   try{return await api(method,data);}
   catch(e){if(e instanceof TelegramFailure&&e.code===429){await noteCooldown(e.retryAfter).catch(()=>{});}throw e;}
  };
+}
+
+export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📋 Mes listes"},{text:"➕ Créer une liste"}],[{text:"🕘 Historique"},{text:"⚙️ Contrôle"}]],resize_keyboard:true,is_persistent:true};
+export async function bootstrapOwner(api:Api){
+ const saved=await setting("manager_owner_id");
+ if(saved&&/^[1-9]\d{3,15}$/.test(saved))return true;
+ if(saved!==""&&saved!==undefined)return false;
+ const me=await api("getMe",{});
+ if(me?.id!==8586885516||String(me.username||"").toLowerCase()!=="mrxpronos_canal_bot")return false;
+ const admins=await api("getChatAdministrators",{chat_id:"@CineXFilms_vf"});
+ const creators=Array.isArray(admins)?admins.filter(a=>a.status==="creator"&&a.user&&!a.user.is_bot):[];
+ if(creators.length!==1||!Number.isSafeInteger(creators[0].user.id)||creators[0].user.id<=0)return false;
+ return await compareSetting("manager_owner_id","",String(creators[0].user.id))||await setting("manager_owner_id")===String(creators[0].user.id);
+}
+export async function isOwner(api:Api,uid:number){
+ if(!Number.isSafeInteger(uid)||uid<=0)return false;
+ const saved=await setting("manager_owner_id");
+ if(saved&&saved!==String(uid))return false;
+ if(!saved)return false;
+ const me=await api("getMe",{});
+ return me?.id===8586885516&&String(me.username||"").toLowerCase()==="mrxpronos_canal_bot";
 }
