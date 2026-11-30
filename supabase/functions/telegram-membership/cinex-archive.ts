@@ -44,7 +44,7 @@ async function cas(s:Row,change:Row){
 }
 async function routes(){return await db("sources",{order:"code.asc"});}
 async function destinations(){return await db("destinations",{order:"code.asc"});}
-function media(m:Row){
+function media(m:Row):Row|null{
  if(m.photo?.length){const p=m.photo[m.photo.length-1];return {kind:"poster",unique:p.file_unique_id,file:p.file_id};}
  const v=m.video||m.document;
  if(v&&(m.video||String(v.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(v.file_name||"")))
@@ -387,4 +387,11 @@ export async function archiveContinuation(req:Request,api:Api):Promise<Response|
   if(n)wait(processBatch(api,n).catch(()=>console.error("cinex_archive_continuation_interrupted")));
   return reply(200);
  }catch{return reply(503);}
+}
+
+export async function archivePreflight(api:Api){
+ const me=await api("getMe",{});
+ const src=await routes(),dest=await destinations();
+ return {ok:me?.id===BOT_ID&&String(me?.username||"").toLowerCase()===BOT_NAME&&src.length===12&&dest.length>=6,
+  bot:me?.username,source_count:src.length,configured_count:src.filter(r=>r.destination_code).length,destination_count:dest.length};
 }
