@@ -56,9 +56,9 @@ jobs:
             secret_file="$(mktemp)"
             trap 'rm -f "$secret_file"' EXIT
             printf 'CINEX_CF_API_TOKEN=%s\n' "$CINEX_CF_API_TOKEN" > "$secret_file"
-            supabase secrets set --project-ref nhwafcpndlufzzxexikh --env-file "$secret_file"
+            supabase secrets set --project-ref nhwafcpndlufzzxexikh --env-file "$secret_file" --yes
           fi
       - name: Déployer le webhook existant avec le module CinéX
-        run: supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt
+        run: supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt --yes
       - name: Vérifier le prévol puis activer les commandes et le webhook
         run: python3 scripts/cinex_main_bot_archive_setup.py
