@@ -131,7 +131,7 @@ export function archivePermissions(member:Row){
  const admin=["administrator","creator"].includes(member?.status),creator=member?.status==="creator";
  return {admin,post:admin&&(creator||member.can_post_messages===true),edit:admin&&(creator||member.can_edit_messages===true),remove:admin&&(creator||member.can_delete_messages===true)};
 }
-async function verifyChannel(api:Api,r:Row,source:boolean){
+export async function verifyChannel(api:Api,r:Row,source:boolean){
  const chat=await api("getChat",{chat_id:r.chat_id});
  if(!eq(chat.id,r.chat_id)||chat.type!=="channel"||chat.has_protected_content)throw new Review("Canal inaccessible ou contenu protégé.");
  if(source){
@@ -149,17 +149,21 @@ function messageUrl(r:Row,mid:number){
 }
 function privateUrl(chat:any,mid:any){return "https://t.me/c/"+id(chat).slice(4)+"/"+mid;}
 function archiveLink(token:string){return "https://t.me/"+BOT_NAME+"?start=arc_"+token.replaceAll("-","");}
-function safeMarkup(old:Row,additional:Row[][]){
+export function safeMarkup(old:Row,additional:Row[][]){
  const rows:Row[][]=[],seen=new Set<string>();
  for(const row of old?.inline_keyboard||[]){
   if(!Array.isArray(row))throw new Review("Clavier historique non reconnu.");
   // Preserve visible URL/callback buttons exactly; unknown structures are not silently erased.
-  const keep=row.filter((b:Row)=>{if(!b?.text||(!b.url&&!b.callback_data&&!b.switch_inline_query&&!b.web_app&&!b.login_url))throw new Review("Ancien bouton non pris en charge.");if(b.url&&seen.has(b.url))return false;if(b.url)seen.add(b.url);return true;});
+  const keep=row.filter((b:Row)=>{if(!b?.text||(!b.url&&!b.callback_data&&!b.switch_inline_query&&!b.web_app&&!b.login_url))throw new Review("Ancien bouton non pris en charge.");if(b.url)seen.add(b.url);return true;});
   if(keep.length)rows.push(keep);
  }
  for(const row of additional){const keep=row.filter(b=>!seen.has(b.url)&&(seen.add(b.url),true));if(keep.length)rows.push(keep);}
  if(rows.reduce((n,r)=>n+r.length,0)>100)throw new Review("Trop de boutons pour une seule affiche.");
  return {inline_keyboard:rows};
+}
+export function preservesKeyboard(actual:Row,expected:Row){
+ const canonical=(v:any):any=>Array.isArray(v)?v.map(canonical):v&&typeof v==="object"?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
+ return JSON.stringify(canonical(actual?.inline_keyboard))===JSON.stringify(canonical(expected?.inline_keyboard));
 }
 function hasUrls(m:Row,urls:string[]){const actual=new Set((m?.reply_markup?.inline_keyboard||[]).flat().map((b:Row)=>b.url));return urls.every(u=>actual.has(u));}
 async function receiptPatch(source:any,mid:any,stage:string,data:Row){
@@ -335,7 +339,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
     let edit:Row;
     try{edit=await api("editMessageReplyMarkup",{chat_id:source.chat_id,message_id:p.source_message,reply_markup:markup});}
     catch(e){if(definite(e))await save({...work,phase:"public"});throw e;}
-    if(!eq(edit?.chat?.id,source.chat_id)||!eq(edit?.message_id,p.source_message)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edit.caption||"")!==String(p.caption||"")||!hasUrls(edit,urls))throw new Review("Affiche originale ou boutons non confirmés.");
+    if(!eq(edit?.chat?.id,source.chat_id)||!eq(edit?.message_id,p.source_message)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edit.caption||"")!==String(p.caption||"")||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Affiche originale ou boutons non confirmés.");
     await rememberKeyboard(edit);
    }
   }catch(e){if(e instanceof Review)notes.push(e.message);else throw e;}
@@ -462,8 +466,14 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   await send(api,uid,"🔎 Droits d’archivage (lecture seule)\n"+lines.join("\n\n")+(relevant.length>3?"\nTrois sources affichées.":"")+"\nLe retrait des originaux reste suspendu.",MENU);return true;
  }
  if(["/start","/menu"].includes(action)){await send(api,uid,"🎬 CINÉX — MENU PRINCIPAL\n📦 Archivage : transfère une affiche puis la ou les vidéos.\nTermine le lot pour le traiter.",MENU);return true;}
+ if(String(action).startsWith("arc:new:")){
+  if(!s||!["partial","review"].includes(s.state)||String(action).split(":")[2]!==s.batch_id.slice(0,8)){await send(api,uid,"Menu expiré.",MENU);return true;}
+  const n=await cas(s,{batch_id:crypto.randomUUID(),state:"collecting",payload:{items:[],opened:m.message_id,result:{},rights_ack:false}});
+  if(n)await send(api,uid,"Nouveau lot ouvert. Transfère les affiches et vidéos dont tu possèdes les droits.",MENU);return true;
+ }
  if(action==="/archivage"){
   if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
+  if(s?.state==="partial"||s?.state==="review"){await send(api,uid,"Ton ancien lot est conservé. Consulte son statut, ou confirme l’ouverture d’un nouveau lot (le suivi précédent reste dans les reçus).",{inline_keyboard:[[{text:"Ancien lot",callback_data:"arc:status"},{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
   const payload={items:[],opened:m.message_id,result:{},rights_ack:false};
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
