@@ -130,3 +130,21 @@ Deno.test("metadata extracted only from supplied description",()=>{
  const m=extractMetadata("Le Voyageur\nLangue : VF\nQualité : 1080p\nSynopsis : Un voyage.\nPuis un retour.");
  eq(m.titre,"Le Voyageur");eq(m.langue,"VF");eq(m.qualite,"1080p");eq(m.synopsis,"Un voyage.\nPuis un retour.");eq(m.genre,undefined);
 });
+
+import {channelTheme,sortFavorites,changeTargets,copyPublication} from "./cinex-manager-ui.ts";
+Deno.test("explicit categories override guesses and favorites sorted first",()=>{
+ eq(channelTheme({title:"Film",category_override:"anime"}),"anime");
+ eq(channelTheme({title:"Football",category_override:"unknown"}),"sport");
+ eq(sortFavorites([{name:"A"},{name:"Z",favorite:true},{name:"B",favorite:true}]).map(x=>x.name),["B","Z","A"]);
+});
+Deno.test("temporary target selection cannot add archives or mutate saved list",()=>{
+ const targets=["-1001234567890"],rows=[{chat_id:targets[0],role:"distribution"},{chat_id:"-1001234567891",role:"distribution"},{chat_id:"-1001234567892",role:"archive"}];
+ eq(changeTargets(targets,"-1001234567891",rows),[...targets,"-1001234567891"]);eq(targets,["-1001234567890"]);
+ fails(()=>changeTargets(targets,"-1001234567892",rows));
+});
+Deno.test("copy publication never carries execution proof, schedule or old list config",()=>{
+ const j={owner_id:42,list_id:"x",items:[{id:1,raw:"Film"}],stats:{completed:[0]},config:{targets:["old"]},run_at:"old"};
+ const l={id:"x",owner_id:42,active:true,targets:["new"]};const c=copyPublication(j,l);
+ eq(Object.keys(c).sort(),["items","list"]);eq(c.list.targets,["new"]);c.items[0].raw="Changed";eq(j.items[0].raw,"Film");
+ fails(()=>copyPublication(j,{...l,owner_id:43}));fails(()=>copyPublication(j,{...l,active:false}));
+});
