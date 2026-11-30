@@ -76,8 +76,8 @@ function part(s:string){
  const m=s.match(/\b(?:partie|part|film|volume|pt)\s*(\d{1,3})(?:\s*(?:sur|of)\s*\d+)?$/i);
  return m?{n:Number(m[1]),base:s.slice(0,m.index).trim()}:null;
 }
-export function labelsFor(group:Row){
- const p=group.poster,vs=group.videos;
+export function labelsFor(group:Row):{kind:string,label:string}[]{
+ const p=group.poster,vs=group.videos as Row[];
  if(!vs.length||vs.length>40)throw new Review("Une affiche doit avoir entre 1 et 40 vidéos.");
  const heading=clean(first(p.caption));
  if(heading.length<3)throw new Review("Titre de l’affiche non identifiable.");
