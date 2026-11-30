@@ -9,7 +9,11 @@ EXPECTED_ID = 8586885516
 EXPECTED_NAME = "mrxpronos_canal_bot"
 URL = "https://nhwafcpndlufzzxexikh.supabase.co/functions/v1/telegram-membership"
 COMMANDS = [
-    {"command":"menu","description":"Menu principal CinéX"},
+    {"command":"menu","description":"Menu principal Mr XPRONOS"},
+    {"command":"listes","description":"Mes listes de diffusion"},
+    {"command":"creer_liste","description":"Créer une liste de diffusion"},
+    {"command":"publier","description":"Publier dans une liste"},
+    {"command":"historique","description":"Historique des publications"},
     {"command":"archivage","description":"Archiver des affiches et vidéos"},
     {"command":"terminer","description":"Terminer le lot et lancer l’archivage"},
     {"command":"statut_archivage","description":"Voir le résultat de l’archivage"},
