@@ -1,3 +1,4 @@
+import {handleOwnerArchive} from "./owner-archive-inbox.mjs";
 import {serveChannelAvatar} from "./channel-avatar.mjs";
 import {pruneTelegramQuota} from "./telegram-global-quota.mjs";
 import {markD1Maintenance,d1MaintenanceActive,maintenanceResponse,telegramMaintenanceReply} from "./quota-maintenance.mjs";
@@ -116,6 +117,8 @@ async function receiveTelegram(request,env,ctx){
     return Response.json({ok:true});
    }
   }
+  // Owner archive mode precedes all other forwarded-media import handlers.
+  if(await handleOwnerArchive(env,update,telegram))return Response.json({ok:true});
   if(update.message?.forward_origin?.type==="channel"){
    const franchise=await ingestFranchiseOwnerForward(env,update.message);
    await captureOwnerForwardInVault(env,update.message);
