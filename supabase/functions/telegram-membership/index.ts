@@ -1,3 +1,4 @@
+import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
 
 const TELEGRAM_BOT_TOKEN =
@@ -67,8 +68,10 @@ function channelLabel(request: any) {
 
 serve(async (req) => {
   if (req.method !== "POST") {
-    return json({ ok: true, service: "telegram-membership" });
+    return json({ ok: true, service: "telegram-membership", cinex_archive: "main-bot-v1" });
   }
+  const continuation = await archiveContinuation(req, telegram);
+  if (continuation) return continuation;
 
   if (!TELEGRAM_BOT_TOKEN) {
     console.error("TELEGRAM_BOT_TOKEN absent");
@@ -89,6 +92,20 @@ serve(async (req) => {
     return json({ ok: false, error: "JSON invalide" }, 400);
   }
 
+  if (update?.cinex_archive_preflight === true) {
+    try { const report = await archivePreflight(telegram); return json(report, report.ok ? 200 : 503); }
+    catch { return json({ ok: false, error: 'archive_preflight_failed' }, 503); }
+  }
+  if (!update?.chat_join_request) {
+    try {
+      if (await handleArchive(update, telegram)) return json({ ok: true, archive: true });
+    } catch (error) {
+      console.error("CINEX_ARCHIVE_WEBHOOK", error instanceof Error ? error.name : "error");
+      // A retry can safely re-read the persistent session. Telegram writes
+      // are guarded by database receipts and are never blindly replayed.
+      return json({ ok: false, error: "archive_webhook_failed" }, 503);
+    }
+  }
   const request = update?.chat_join_request;
   if (!request) {
     return json({ ok: true, ignored: "not_chat_join_request" });

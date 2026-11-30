@@ -1,0 +1,50 @@
+name: CineX - Archivage interactif bot principal
+on:
+  pull_request:
+    paths:
+      - 'supabase/functions/telegram-membership/**'
+      - 'scripts/cinex_main_bot_archive_setup.py'
+      - '.github/workflows/cinex-main-bot-archive.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'supabase/functions/telegram-membership/**'
+      - 'scripts/cinex_main_bot_archive_setup.py'
+      - '.github/workflows/cinex-main-bot-archive.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: cinex-main-bot-archive-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/cinex-archive.test.ts
+      - run: deno test --allow-env supabase/functions/telegram-membership/cinex-archive.test.ts
+      - run: python3 -m py_compile scripts/cinex_main_bot_archive_setup.py
+  deploy:
+    if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    env:
+      SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      FOOTBALL_NEWS_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN }}
+      MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Déployer le webhook existant avec le module CinéX
+        run: supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt
+      - name: Vérifier le prévol puis activer les commandes et le webhook
+        run: python3 scripts/cinex_main_bot_archive_setup.py

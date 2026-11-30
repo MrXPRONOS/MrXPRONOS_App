@@ -1,0 +1,397 @@
+// CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
+type Row = Record<string, any>;
+type Api = (method: string, data: Row) => Promise<any>;
+const BOT_ID=8586885516;
+const BOT_NAME="mrxpronos_canal_bot";
+const FOLDER="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
+const MAIN="@CineXFilms_vf";
+const DB_URL=Deno.env.get("SUPABASE_URL")||"";
+const DB_KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
+const MENU={keyboard:[[{text:"📦 Archivage"},{text:"📊 Statut"}],[{text:"✅ Terminer et archiver"},{text:"❌ Annuler"}]],resize_keyboard:true,is_persistent:true};
+const TABLES=new Set(["sources","destinations","sessions","receipts","keyboard_snapshots"]);
+const now=()=>new Date().toISOString();
+const id=(x:any)=>String(x??"");
+const eq=(a:any,b:any)=>id(a)===id(b);
+const channel=(x:any)=>/^-100\d{6,}$/.test(id(x));
+const rows=(r:any)=>Array.isArray(r)?r:[];
+class Review extends Error {}
+async function db(table:string, query:Row={}, method="GET", data?:any, prefer="return=representation"):Promise<Row[]>{
+ if(!TABLES.has(table)||!DB_URL||!DB_KEY)throw new Error("archive_database_unavailable");
+ const u=new URL(DB_URL+"/rest/v1/cinex_archive_"+table);
+ for(const [k,v] of Object.entries(query))u.searchParams.set(k,String(v));
+ const r=await fetch(u,{method,headers:{apikey:DB_KEY,Authorization:"Bearer "+DB_KEY,"Content-Type":"application/json",Prefer:prefer},body:data===undefined?undefined:JSON.stringify(data),signal:AbortSignal.timeout(9000)});
+ if(!r.ok)throw new Error("archive_db_"+r.status);
+ return r.status===204?[]:rows(await r.json());
+}
+async function send(api:Api,owner:any,text:string,markup?:Row){
+ return await api("sendMessage",{chat_id:owner,text:text.slice(0,3900),disable_web_page_preview:true,...(markup?{reply_markup:markup}:{})});
+}
+let identityVerified=false;
+async function owner(api:Api,user:any){
+ if(!Number.isSafeInteger(user)||user<=0)return false;
+ if(!identityVerified){
+  const me=await api("getMe",{});
+  if(me?.id!==BOT_ID||String(me?.username||"").toLowerCase()!==BOT_NAME)throw new Review("Identité du bot principal non confirmée.");
+  identityVerified=true;
+ }
+ const member=await api("getChatMember",{chat_id:MAIN,user_id:user});
+ return member?.status==="creator";
+}
+async function session(ownerId:number){return (await db("sessions",{owner_id:"eq."+ownerId,limit:1}))[0];}
+async function cas(s:Row,change:Row){
+ const next=await db("sessions",{owner_id:"eq."+s.owner_id,batch_id:"eq."+s.batch_id,revision:"eq."+s.revision},"PATCH",{...change,revision:Number(s.revision)+1,updated_at:now()});
+ return next[0]||null;
+}
+async function routes(){return await db("sources",{order:"code.asc"});}
+async function destinations(){return await db("destinations",{order:"code.asc"});}
+function media(m:Row):Row|null{
+ if(m.photo?.length){const p=m.photo[m.photo.length-1];return {kind:"poster",unique:p.file_unique_id,file:p.file_id};}
+ const v=m.video||m.document;
+ if(v&&(m.video||String(v.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(v.file_name||"")))
+  return {kind:"video",unique:v.file_unique_id,file:v.file_id,name:v.file_name||"",size:v.file_size||0};
+ return null;
+}
+export function groupItems(items:Row[]){
+ const groups:Row[]=[],orphans:Row[]=[];let current:Row|null=null;
+ const seen=new Set<string>();
+ for(const r of [...items].sort((a,b)=>a.owner_message-b.owner_message)){
+  const k=r.source_chat+":"+r.source_message;if(seen.has(k))continue;seen.add(k);
+  if(r.kind==="poster"){current={poster:r,videos:[]};groups.push(current);}
+  else if(current&&current.poster.source_chat===r.source_chat&&r.source_message>current.poster.source_message)current.videos.push(r);
+  else {orphans.push(r);current=null;}
+ }
+ return {groups,orphans};
+}
+function clean(s:string){
+ return String(s||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/\.(mp4|mkv|avi|mov|webm|m4v)$/i,"")
+ .replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(?:vf|vostfr|french|multi|1080p|720p|480p|x264|x265|h264|h265|webdl|webrip|bluray|hdrip)\b/g," ")
+ .replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ");
+}
+function first(s:any){return String(s||"").split("\n").map(x=>x.trim()).find(Boolean)||"";}
+function episode(s:string){
+ const m=s.match(/\bs\s*(\d{1,2})\s*e\s*(\d{1,3})\b/i)||s.match(/\bsaison\s*(\d{1,2})\s*(?:episode|ep)\s*(\d{1,3})\b/i);
+ return m?{season:Number(m[1]),ep:Number(m[2]),base:s.slice(0,m.index).trim()}:null;
+}
+function part(s:string){
+ const m=s.match(/\b(?:partie|part|film|volume|pt)\s*(\d{1,3})(?:\s*(?:sur|of)\s*\d+)?$/i);
+ return m?{n:Number(m[1]),base:s.slice(0,m.index).trim()}:null;
+}
+export function labelsFor(group:Row):{kind:string,label:string}[]{
+ const p=group.poster,vs=group.videos as Row[];
+ if(!vs.length||vs.length>40)throw new Review("Une affiche doit avoir entre 1 et 40 vidéos.");
+ const heading=clean(first(p.caption));
+ if(heading.length<3)throw new Review("Titre de l’affiche non identifiable.");
+ const range=heading.match(/\s+(?:(?:films|parties|volumes)\s+)?1\s+(?:a|au|to)\s+(\d{1,3})$/);
+ const season=heading.match(/\s+(?:saison|season|s)\s*(\d{1,2})$/);
+ const pPart=part(heading),pEpisode=episode(heading);
+ const base=(range?heading.slice(0,range.index):season?heading.slice(0,season.index):pPart?.base||pEpisode?.base||heading).trim();
+ const seen=new Set<string>(),fileSeen=new Set<string>(),kinds=new Set<string>();
+ const out=vs.map((v:Row)=>{
+  if(fileSeen.has(v.unique))throw new Review("Deux vidéos identiques dans le même lot.");
+  fileSeen.add(v.unique);
+  const evidence=[clean(first(v.caption)),clean(v.name||"")].filter(x=>x.length>2&&!/^(?:video|film|document|file|fichier|movie|upload)\s*\d*$/.test(x));
+  const ids=evidence.map(x=>{
+   const ep=episode(x);
+   if(ep&&ep.base===base&&(!season||ep.season===Number(season[1])))return {kind:"episode",label:"S"+String(ep.season).padStart(2,"0")+"E"+String(ep.ep).padStart(2,"0")};
+   const epShort=x.match(/^(.*) (?:episode|ep) (\d{1,3})$/);
+   if(season&&epShort&&epShort[1]===base)return {kind:"episode",label:"S"+String(Number(season[1])).padStart(2,"0")+"E"+String(Number(epShort[2])).padStart(2,"0")};
+   const pt=part(x);
+   if(pt&&pt.base===base&&(!range||pt.n<=Number(range[1])))return {kind:"part",label:"Partie "+pt.n};
+   const n=x.match(/^(.*) (\d{1,3})$/);
+   if((range||vs.length>1)&&n&&n[1]===base&&Number(n[2])>=1&&Number(n[2])<=(range?Number(range[1]):40))return {kind:"part",label:"Partie "+Number(n[2])};
+   return x===heading||x===base?{kind:"film",label:"Film"}:null;
+  }).filter(Boolean) as {kind:string,label:string}[];
+  const numbered=ids.filter(i=>i.kind!=="film");
+  if(new Set(numbered.map(x=>x.label)).size>1)throw new Review("Numéros contradictoires dans le titre et le fichier.");
+  const result=numbered[0]||ids[0];
+  if(!result){
+   if(vs.length===1&&!evidence.length&&v.source_message-p.source_message<=3){kinds.add("film");return {kind:"film",label:"Film"};}
+   throw new Review("Titre vidéo/affiche non concordant.");
+  }
+  if(pPart&&result.label!=="Partie "+pPart.n)throw new Review("Partie différente de l’affiche.");
+  if(pEpisode&&result.label!=="S"+String(pEpisode.season).padStart(2,"0")+"E"+String(pEpisode.ep).padStart(2,"0"))throw new Review("Épisode différent de l’affiche.");
+  if(vs.length>1&&result.kind==="film")throw new Review("Numéro de partie ou d’épisode manquant.");
+  if(seen.has(result.label))throw new Review("Numéro d’épisode ou de partie dupliqué.");
+  seen.add(result.label);kinds.add(result.kind);return result;
+ });
+ if(kinds.size!==1)throw new Review("Films et épisodes mélangés sous une affiche.");
+ return out;
+}
+async function verifyChannel(api:Api,r:Row,source:boolean){
+ const chat=await api("getChat",{chat_id:r.chat_id});
+ if(!eq(chat.id,r.chat_id)||chat.type!=="channel"||chat.has_protected_content)throw new Review("Canal inaccessible ou contenu protégé.");
+ if(source){
+  if(r.is_private?!!chat.username:String(chat.username||"").toLowerCase()!==String(r.username||"").toLowerCase())throw new Review("Identité du canal source modifiée.");
+ }else if(chat.username)throw new Review("La vidéothèque doit rester privée.");
+ const member=await api("getChatMember",{chat_id:r.chat_id,user_id:BOT_ID});
+ if(member.status!=="administrator"&&member.status!=="creator")throw new Review("Bot non administrateur du canal.");
+ if(member.status!=="creator"&&(!member.can_post_messages||!member.can_edit_messages))throw new Review("Droits de publication ou d’édition manquants.");
+ return {chat,member};
+}
+function messageUrl(r:Row,mid:number){
+ return r.username?"https://t.me/"+r.username+"/"+mid:"https://t.me/c/"+id(r.chat_id).slice(4)+"/"+mid;
+}
+function privateUrl(chat:any,mid:any){return "https://t.me/c/"+id(chat).slice(4)+"/"+mid;}
+function archiveLink(token:string){return "https://t.me/"+BOT_NAME+"?start=arc_"+token.replaceAll("-","");}
+function safeMarkup(old:Row,additional:Row[][]){
+ const rows:Row[][]=[],seen=new Set<string>();
+ for(const row of old?.inline_keyboard||[]){
+  if(!Array.isArray(row))throw new Review("Clavier historique non reconnu.");
+  // Preserve visible URL/callback buttons exactly; unknown structures are not silently erased.
+  const keep=row.filter((b:Row)=>{if(!b?.text||(!b.url&&!b.callback_data&&!b.switch_inline_query&&!b.web_app&&!b.login_url))throw new Review("Ancien bouton non pris en charge.");if(b.url&&seen.has(b.url))return false;if(b.url)seen.add(b.url);return true;});
+  if(keep.length)rows.push(keep);
+ }
+ for(const row of additional){const keep=row.filter(b=>!seen.has(b.url)&&(seen.add(b.url),true));if(keep.length)rows.push(keep);}
+ if(rows.reduce((n,r)=>n+r.length,0)>100)throw new Review("Trop de boutons pour une seule affiche.");
+ return {inline_keyboard:rows};
+}
+function hasUrls(m:Row,urls:string[]){const actual=new Set((m?.reply_markup?.inline_keyboard||[]).flat().map((b:Row)=>b.url));return urls.every(u=>actual.has(u));}
+async function receiptPatch(source:any,mid:any,stage:string,data:Row){
+ const r=await db("receipts",{source_chat:"eq."+source,source_message:"eq."+mid,stage:"eq."+stage},"PATCH",{...data,updated_at:now()});
+ if(r.length!==1)throw new Review("Reçu d’archive modifié ou introuvable.");
+ return r[0];
+}
+async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number){
+ const p=group.poster,vs=group.videos,labels=labelsFor(group);
+ if(!eq(source.chat_id,p.source_chat)||eq(source.chat_id,dest.chat_id))throw new Review("Source et destination doivent être différentes.");
+ const {member}=await verifyChannel(api,source,true);
+ await verifyChannel(api,dest,false);
+ const previous=await db("receipts",{source_chat:"eq."+source.chat_id,source_poster:"eq."+p.source_message});
+ if(previous.length){
+  if(previous.length===vs.length&&vs.every((v:Row)=>previous.some(r=>eq(r.source_message,v.source_message)&&r.source_unique===v.unique&&eq(r.destination_chat,dest.chat_id)&&["published","deleted"].includes(r.stage))))
+   return {saved:0,removed:0,kept:0,already:vs.length};
+  throw new Review("Reçu antérieur ou incomplet : aucun nouvel envoi automatique.");
+ }
+ const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+source.chat_id,message_id:"eq."+p.source_message,limit:1}))[0];
+ if(snapshot&&snapshot.photo_unique!==p.unique)throw new Review("L’affiche originale a changé.");
+ const initial=safeMarkup(snapshot?.markup||p.markup||{},[]);
+ if(initial.inline_keyboard.flat().length+vs.length*2+2>100)throw new Review("Trop de boutons sur l’affiche.");
+ const all=await db("receipts",{},"POST",vs.map((v:Row)=>({source_chat:source.chat_id,source_message:v.source_message,source_unique:v.unique,source_poster:p.source_message,destination_chat:dest.chat_id,stage:"reserved"})));
+ if(all.length!==vs.length)throw new Review("Réservation des archives incomplète.");
+ const cover=await api("sendPhoto",{chat_id:dest.chat_id,photo:p.file,caption:p.caption||undefined,caption_entities:p.entities||undefined,disable_notification:true});
+ if(!eq(cover.chat?.id,dest.chat_id)||!cover.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!cover.message_id)throw new Review("Copie de l’affiche non confirmée.");
+ const saved:Row[]=[];
+ for(let i=0;i<vs.length;i++){
+  const v=vs[i];
+  await receiptPatch(source.chat_id,v.source_message,"reserved",{stage:"photo_saved",archive_photo:cover.message_id});
+  // Forward from the EXACT original source message, not merely a similarly titled file.
+  const copy=await api("forwardMessage",{chat_id:dest.chat_id,from_chat_id:source.chat_id,message_id:v.source_message,disable_notification:true});
+  const actual=media(copy);
+  if(!eq(copy.chat?.id,dest.chat_id)||copy.forward_origin?.type!=="channel"||!eq(copy.forward_origin.chat?.id,source.chat_id)||!eq(copy.forward_origin.message_id,v.source_message)||actual?.kind!=="video"||actual.unique!==v.unique||(v.size&&actual.size!==v.size)||!copy.message_id)throw new Review("Document archivé différent de l’original.");
+  if(copy.message_id<=cover.message_id)throw new Review("Ordre des messages d’archive invalide.");
+  const record=await receiptPatch(source.chat_id,v.source_message,"photo_saved",{stage:"saved",archive_video:copy.message_id});
+  saved.push({...record,label:labels[i].label,original:v});
+ }
+ const privateButtons:Row[][]=saved.map(r=>[{text:"⬇️ "+r.label,url:archiveLink(r.token)}]);
+ privateButtons.push([{text:"📢 Canal d’origine",url:messageUrl(source,p.source_message)},{text:"📁 Dossier",url:FOLDER}]);
+ const privateEdit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover.message_id,reply_markup:{inline_keyboard:privateButtons}});
+ if(!eq(privateEdit?.chat?.id,dest.chat_id)||!eq(privateEdit?.message_id,cover.message_id)||!privateEdit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!hasUrls(privateEdit,privateButtons.flat().map(b=>b.url)))throw new Review("Boutons privés non confirmés.");
+ const publicButtons:Row[][]=saved.map(r=>[{text:"▶️ "+r.label,url:privateUrl(dest.chat_id,r.archive_video)},{text:"⬇️ Télécharger",url:archiveLink(r.token)}]);
+ publicButtons.push([{text:"📁 Dossier",url:FOLDER}]);
+ const markup=safeMarkup(initial,publicButtons);
+ const edited=await api("editMessageReplyMarkup",{chat_id:source.chat_id,message_id:p.source_message,reply_markup:markup});
+ if(!eq(edited?.chat?.id,source.chat_id)||!eq(edited?.message_id,p.source_message)||!edited?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edited.caption||"")!==String(p.caption||"")||!hasUrls(edited,publicButtons.flat().map(b=>b.url)))throw new Review("Affiche originale ou boutons non confirmés. Aucune suppression.");
+ for(const r of saved)await receiptPatch(source.chat_id,r.source_message,"saved",{stage:"published"});
+ let removed=0,kept=0;
+ // Telegram only permits bot deletion inside its documented 48h window.
+ // No personal account, no alternate API, no deletion of posters.
+ for(const r of saved){
+  const v=r.original;
+  if(!v.original_date||v.original_date>Date.now()/1000+60||Date.now()/1000-v.original_date>=47.8*3600||!(member.status==="creator"||member.can_delete_messages)){kept++;continue;}
+  try{
+   const ok=await api("deleteMessage",{chat_id:source.chat_id,message_id:v.source_message});
+   if(ok!==true){kept++;continue;}
+   await receiptPatch(source.chat_id,v.source_message,"published",{stage:"deleted"});removed++;
+  }catch{kept++;}
+ }
+ return {saved:saved.length,removed,kept,already:0};
+}
+async function answer(api:Api,cb:any){if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}}
+function active(s:Row){return s&&["collecting","choosing","running"].includes(s.state);}
+function stateText(s:Row){
+ if(!s)return "Aucun lot. Utilise /archivage.";
+ const items=s.payload?.items||[],r=s.payload?.result||{};
+ return "📦 "+s.state+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nVidéos : "+items.filter((x:Row)=>x.kind==="video").length+
+ "\nArchivées : "+(r.saved||0)+" · Retirées : "+(r.removed||0)+" · Conservées : "+(r.kept||0)+" · Déjà traitées : "+(r.already||0)+(r.notes?.length?"\n"+r.notes.slice(0,12).join("\n"):"");
+}
+async function nextChoice(api:Api,s:Row){
+ const missing=(s.payload.missing||[])[0];
+ if(!missing)return false;
+ const src=(await routes()).find(x=>x.code===missing);
+ const dest=await destinations();
+ await send(api,s.owner_id,"📂 Choisis la vidéothèque privée pour "+src?.title+". Le choix sera mémorisé.",{inline_keyboard:dest.map(d=>[{text:d.title,callback_data:"arc:dest:"+s.batch_id.slice(0,8)+":"+d.code}])});
+ return true;
+}
+function wait(p:Promise<any>){const runtime=(globalThis as any).EdgeRuntime;if(runtime?.waitUntil)runtime.waitUntil(p);else p.catch(()=>{});}
+async function launch(api:Api,s:Row){
+ wait(processBatch(api,s).catch(()=>console.error("cinex_archive_processing_interrupted")));
+ await send(api,s.owner_id,"▶️ Archivage déclenché maintenant. Le bot traite les fichiers sélectionnés, sans compte personnel. /statut_archivage",MENU);
+}
+async function closeBatch(api:Api,s:Row){
+ const plan=groupItems(s.payload.items||[]);
+ if(!plan.groups.some(g=>g.videos.length)){await send(api,s.owner_id,"Aucune paire affiche/vidéo reçue.",MENU);return;}
+ const sourceList=await routes();
+ const missing=[...new Set(plan.groups.filter(g=>g.videos.length).map(g=>g.poster.category))].filter(c=>!sourceList.find(r=>r.code===c)?.destination_code);
+ const payload={...s.payload,missing,result:{saved:0,removed:0,kept:0,already:0,notes:plan.orphans.length?["Vidéos sans affiche : "+plan.orphans.length]:[]},cursor:0};
+ const n=await cas(s,{state:missing.length?"choosing":"running",payload});
+ if(!n){await send(api,s.owner_id,"Le lot a changé. Réessaie /terminer.",MENU);return;}
+ if(missing.length)await nextChoice(api,n);else await launch(api,n);
+}
+async function processBatch(api:Api,s:Row){
+ // The webhook acquires the running state exactly once. Each checkpoint is durable.
+ // If runtime dies during a Telegram write, the reserved receipt prevents blind retries.
+ const plan=groupItems(s.payload.items||[]);
+ let current=s, result={...s.payload.result,notes:[...(s.payload.result?.notes||[])]};
+ try{
+  if(!await owner(api,s.owner_id))throw new Review("Propriétaire non confirmé.");
+  const src=await routes(),dest=await destinations();
+  for(let i=Number(s.payload.cursor||0);i<plan.groups.length;i++){
+   const g=plan.groups[i],source=src.find(x=>x.code===g.poster.category),d=dest.find(x=>x.code===source?.destination_code);
+   try{
+    if(!source||!d)throw new Review("Destination privée manquante.");
+    if(g.videos.length>20)throw new Review("Plus de 20 vidéos sous une affiche : divise le lot avant traitement.");
+    const r=await archiveGroup(api,source,d,g,s.owner_id);
+    for(const k of ["saved","removed","kept","already"])result[k]=(result[k]||0)+(r as Row)[k];
+   }catch(e){
+    result.notes.push((source?.title||"Lot")+" : "+(e instanceof Review?e.message:"Opération interrompue ; reçus conservés pour vérification."));
+    if(!(e instanceof Review))throw e;
+   }
+   const updated=await cas(current,{payload:{...current.payload,result,cursor:i+1}});
+   if(!updated)throw new Review("Session modifiée pendant traitement.");
+   current=updated;
+   if(i+1<plan.groups.length){
+    // Hand off to a fresh authenticated webhook invocation after each group.
+    const nonce=crypto.randomUUID();
+    const handoff=await cas(current,{payload:{...current.payload,continuation:nonce}});
+    if(!handoff)throw new Review("Relais du traitement impossible.");
+    current=handoff;
+    const response=await fetch(DB_URL+"/functions/v1/telegram-membership",{
+      method:"POST",headers:{"Content-Type":"application/json","x-cinex-archive-internal":DB_KEY},
+      body:JSON.stringify({owner:s.owner_id,batch:s.batch_id,nonce}),signal:AbortSignal.timeout(10000)
+    });
+    if(!response.ok)throw new Review("Relais du traitement refusé.");
+    return;
+   }
+  }
+  const final=await cas(current,{state:result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result}});
+  if(final)await send(api,s.owner_id,"✅ Traitement terminé.\n"+stateText(final),MENU);
+ }catch{
+  const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes,"Interruption : aucun renvoi automatique ni suppression non vérifiée."]}}});
+  if(final)await send(api,s.owner_id,stateText(final),MENU).catch(()=>{});
+ }
+}
+async function serveDownload(api:Api,m:Row,key:string){
+ // Links work only for members of the original channel. Nothing is fetched from CineRadar.
+ const token=key.replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,"$1-$2-$3-$4-$5");
+ const receipt=(await db("receipts",{token:"eq."+token,stage:"in.(published,deleted)",limit:1}))[0];
+ if(!receipt){await send(api,m.chat.id,"Archive indisponible.");return true;}
+ try{
+  const member=await api("getChatMember",{chat_id:receipt.source_chat,user_id:m.from.id});
+  if(!["member","administrator","creator"].includes(member?.status))throw new Review("not_member");
+  await api("copyMessage",{chat_id:m.chat.id,from_chat_id:receipt.destination_chat,message_id:receipt.archive_video});
+ }catch{await send(api,m.chat.id,"Accès indisponible. Rejoins le canal d’origine ou réessaie plus tard.");}
+ return true;
+}
+export async function handleArchive(update:Row,api:Api):Promise<boolean>{
+ const post=update.channel_post||update.edited_channel_post;
+ if(post?.chat?.type==="channel"&&post.photo?.length){
+  if((await routes()).some(r=>eq(r.chat_id,post.chat.id))){
+   const p=media(post);
+   await db("keyboard_snapshots",{on_conflict:"chat_id,message_id"},"POST",{chat_id:post.chat.id,message_id:post.message_id,photo_unique:p?.unique,markup:post.reply_markup||{inline_keyboard:[]},observed_at:now()},"resolution=merge-duplicates,return=minimal");
+  }
+  return true;
+ }
+ const cb=update.callback_query,m=update.message||cb?.message;
+ if(m?.chat?.type!=="private"||!Number.isSafeInteger(m.chat.id))return false;
+ const uid=cb?.from?.id||m.from?.id;
+ if(uid!==m.chat.id)return false;
+ const txt=String(m.text||"").trim();
+ const download=/^\/start(?:@[A-Za-z0-9_]+)?\s+arc_([a-f0-9]{32})$/i.exec(txt);
+ if(download&&!cb)return serveDownload(api,m,download[1]);
+ const command=txt.replace(/@[A-Za-z0-9_]+(?=\s|$)/,"");
+ const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
+ const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage)$/.test(action)||String(action).startsWith("arc:");
+ const f=media(m);
+ if(!known&&!f)return false;
+ if(!await owner(api,uid)){if(cb)await answer(api,cb);return false;}
+ await answer(api,cb);
+ let s=await session(uid);
+ if(["/start","/menu"].includes(action)){await send(api,uid,"🎬 CINÉX — MENU PRINCIPAL\n📦 Archivage : transfère une affiche puis la ou les vidéos.\nTermine le lot pour le traiter.",MENU);return true;}
+ if(action==="/archivage"){
+  if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
+  const payload={items:[],opened:m.message_id,result:{},rights_ack:false};
+  const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
+  if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
+  else await db("sessions",{},"POST",n);
+  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias et autorises la mise à jour des boutons (anciens boutons non observés remplacés) et le retrait des vidéos vérifiées quand Telegram le permet.",MENU);
+  return true;
+ }
+ if(action==="/statut_archivage"){
+  if(s?.state==="running"&&Date.now()-Date.parse(s.updated_at)>10*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
+  await send(api,uid,stateText(s),MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
+ }
+ if(action==="/annuler_archivage"){
+  if(s&&["collecting","choosing"].includes(s.state))await cas(s,{state:"cancelled"});
+  await send(api,uid,s?.state==="running"?"Traitement déjà lancé ; impossible d’annuler une opération en cours.":"Lot annulé ou aucun lot actif.",MENU);return true;
+ }
+ if(action==="/terminer"){
+  if(s?.state!=="collecting"){await send(api,uid,stateText(s),MENU);return true;}
+  await closeBatch(api,s);return true;
+ }
+ if(String(action).startsWith("arc:dest:")){
+  if(s?.state!=="choosing"){await send(api,uid,"Choix expiré.",MENU);return true;}
+  const [, ,tag,code]=String(action).split(":");
+  const missing=s.payload.missing?.[0];
+  if(tag!==s.batch_id.slice(0,8)||!missing){await send(api,uid,"Choix expiré.",MENU);return true;}
+  const source=(await routes()).find(x=>x.code===missing),dest=(await destinations()).find(x=>x.code===code);
+  if(!source||!dest||eq(source.chat_id,dest.chat_id))throw new Review("Destination invalide.");
+  await verifyChannel(api,dest,false);
+  const selected=await db("sources",{code:"eq."+missing,destination_code:"is.null"},"PATCH",{destination_code:code});
+  if(!selected.length&&!(await routes()).some(r=>r.code===missing&&r.destination_code===code))throw new Review("Destination modifiée.");
+  const rest=s.payload.missing.slice(1);
+  const n=await cas(s,{state:rest.length?"choosing":"running",payload:{...s.payload,missing:rest}});
+  if(!n)return true;
+  if(rest.length)await nextChoice(api,n);else await launch(api,n);
+  return true;
+ }
+ if(f&&!cb&&s?.state==="collecting"){
+  const o=m.forward_origin;
+  if(o?.type!=="channel"||o.chat?.type!=="channel"||!channel(o.chat.id)||!Number.isSafeInteger(o.message_id)||!f.unique||!f.file||m.has_protected_content){await send(api,uid,"⚠️ Transfère le message original avec son canal d’origine visible.",MENU);return true;}
+  const source=(await routes()).find(r=>eq(r.chat_id,o.chat.id));
+  if(!source){await send(api,uid,"⚠️ Ce canal est exclu ou non autorisé.",MENU);return true;}
+  for(let attempts=0;attempts<6;attempts++){
+   if(!s||s.state!=="collecting")return true;
+   const items=s.payload.items||[];
+   if(items.some((x:Row)=>eq(x.source_chat,o.chat.id)&&x.source_message===o.message_id))return true;
+   if(items.length>=160){await send(api,uid,"Lot limité à 160 messages. Termine-le avant de continuer.",MENU);return true;}
+   const item={...f,owner_message:m.message_id,source_chat:id(o.chat.id),source_message:o.message_id,original_date:o.date,category:source.code,caption:m.caption||"",entities:m.caption_entities||[],markup:m.reply_markup||null};
+   if(await cas(s,{payload:{...s.payload,items:[...items,item]}}))return true;
+   s=await session(uid);
+  }
+  throw new Error("archive_concurrent_intake");
+ }
+ return known;
+}
+
+export async function archiveContinuation(req:Request,api:Api):Promise<Response|null>{
+ const key=req.headers.get("x-cinex-archive-internal");
+ if(key===null)return null;
+ const reply=(status:number)=>new Response(JSON.stringify({ok:status===200}),{status,headers:{"Content-Type":"application/json"}});
+ if(!DB_KEY||key!==DB_KEY||req.method!=="POST")return reply(401);
+ try{
+  const {owner:uid,batch,nonce}=await req.json();
+  if(!Number.isSafeInteger(uid)||typeof batch!=="string"||typeof nonce!=="string")return reply(400);
+  const s=await session(uid);
+  if(!s||s.state!=="running"||s.batch_id!==batch||s.payload.continuation!==nonce)return reply(200);
+  const n=await cas(s,{payload:{...s.payload,continuation:null}});
+  if(n)wait(processBatch(api,n).catch(()=>console.error("cinex_archive_continuation_interrupted")));
+  return reply(200);
+ }catch{return reply(503);}
+}
+
+export async function archivePreflight(api:Api){
+ const me=await api("getMe",{});
+ const src=await routes(),dest=await destinations();
+ return {ok:me?.id===BOT_ID&&String(me?.username||"").toLowerCase()===BOT_NAME&&src.length===12&&dest.length>=6,
+  bot:me?.username,source_count:src.length,configured_count:src.filter(r=>r.destination_code).length,destination_count:dest.length};
+}
