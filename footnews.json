@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2856559641d2a70e",
+    "title": "Cesc Fàbregas se réjouit du résultat des élections en Espagne, remportées par la droite et l’extrême droite",
+    "summary": "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…",
+    "summary_short": "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…",
+    "content": "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…",
+    "paragraphs": [
+      "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…"
+    ],
+    "key_points": [
+      "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…"
+    ],
+    "telegram_summary": "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…",
+    "link": "https://www.sofoot.com/breves/cesc-fabregas-se-rejouit-du-resultat-des-elections-en-espagne-remportees-par-la-droite-et-lextreme-droite",
+    "source_url": "https://www.sofoot.com/breves/cesc-fabregas-se-rejouit-du-resultat-des-elections-en-espagne-remportees-par-la-droite-et-lextreme-droite",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2856559641d2a70e",
+    "published": "2026-11-30T23:06:01+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30203618/ICONSPORT_380818_0108-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30203618/ICONSPORT_380818_0108-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "dc61cc748f8a8c5f",
     "title": "OM : la Bulgarie choquée par le comportement de l’OM à Auxerre",
     "summary": "La polémique autour des violences survenues en marge du match entre l’OM et Levski Sofia ne retombe pas. Selon Sportal.bg, les supporters marseillais se sont de nouveau fait remarquer ce week-end lors (…)",
@@ -276,41 +310,6 @@
     "quality_score": 83
   },
   {
-    "slug": "69fe9f12aaec494f",
-    "title": "OM : le supporter bulgare a été opéré avec succès",
-    "summary": "L’état de santé de Velislav Velkov s’améliore après sa grave agression survenue en marge du match entre l’OM et Levski Sofia au Vélodrome. Le supporter bulgare a subi une opération chirurgicale (…)",
-    "summary_short": "L’état de santé de Velislav Velkov s’améliore après sa grave agression survenue en marge du match entre l’OM et Levski Sofia au Vélodrome. Le supporter bulgare a subi une opération chirurgicale (…)",
-    "content": "L’état de santé de Velislav Velkov s’améliore après sa grave agression survenue en marge du match entre l’OM et Levski Sofia au Vélodrome. Le supporter bulgare a subi une opération chirurgicale (…)",
-    "paragraphs": [
-      "L’état de santé de Velislav Velkov s’améliore après sa grave agression survenue en marge du match entre l’OM et Levski Sofia au Vélodrome. Le supporter bulgare a subi une opération chirurgicale (…)"
-    ],
-    "key_points": [
-      "L’état de santé de Velislav Velkov s’améliore après sa grave agression survenue en marge du match entre l’OM et Levski Sofia au Vélodrome.",
-      "Le supporter bulgare a subi une opération chirurgicale (…)"
-    ],
-    "telegram_summary": "L’état de santé de Velislav Velkov s’améliore après sa grave agression survenue en marge du match entre l’OM et Levski Sofia au Vélodrome. Le supporter bulgare a subi une opération chirurgicale (…)",
-    "link": "https://www.footmercato.net/a2557921056331166910-om-le-supporter-bulgare-a-ete-opere-avec-succes",
-    "source_url": "https://www.footmercato.net/a2557921056331166910-om-le-supporter-bulgare-a-ete-opere-avec-succes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69fe9f12aaec494f",
-    "published": "2026-11-30T18:41:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813404-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813404-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "ba7d1be92209d724",
     "title": "La stat' sans appel en faveur d'Arsenal, qui va accentuer la polémique contre Manchester City",
     "summary": "Manchester City n'a pas manqué de crier au scandale arbitral suite au choc de ce dimanche contre Arsenal (2-2). Une statistique ne risque pas de les calmer...",
@@ -536,7 +535,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T22:40:12.803340+00:00"
+      "checked_at": "2026-11-30T23:10:56.809659+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -800,6 +799,143 @@
     "quality_score": 86
   },
   {
+    "slug": "2927122b2654666e",
+    "title": "OM : la Fédération bulgare porte plainte à l’UEFA !",
+    "summary": "La Fédération bulgare de football (BFU) a décidé de passer à l’offensive après les violents incidents survenus au Vélodrome lors de la rencontre entre l’OM et le Levski Sofia, le 26 novembre dernier (…)",
+    "summary_short": "La Fédération bulgare de football (BFU) a décidé de passer à l’offensive après les violents incidents survenus au Vélodrome lors de la rencontre entre l’OM et le Levski Sofia, le 26 novembre dernier (…)",
+    "content": "La Fédération bulgare de football (BFU) a décidé de passer à l’offensive après les violents incidents survenus au Vélodrome lors de la rencontre entre l’OM et le Levski Sofia, le 26 novembre dernier (…)",
+    "paragraphs": [
+      "La Fédération bulgare de football (BFU) a décidé de passer à l’offensive après les violents incidents survenus au Vélodrome lors de la rencontre entre l’OM et le Levski Sofia, le 26 novembre dernier (…)"
+    ],
+    "key_points": [
+      "La Fédération bulgare de football (BFU) a décidé de passer à l’offensive après les violents incidents survenus au Vélodrome lors de la rencontre entre l’OM et le Levski Sofia, le 26 novembre dernier (…)"
+    ],
+    "telegram_summary": "La Fédération bulgare de football (BFU) a décidé de passer à l’offensive après les violents incidents survenus au Vélodrome lors de la rencontre entre l’OM et le Levski Sofia, le 26 novembre dernier (…)",
+    "link": "https://www.footmercato.net/a425868534104039139-om-la-federation-bulgare-porte-plainte",
+    "source_url": "https://www.footmercato.net/a425868534104039139-om-la-federation-bulgare-porte-plainte",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2927122b2654666e",
+    "published": "2026-11-30T23:10:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "4ee78e68f6a3a2b0",
+    "title": "Dugarry consterné par le niveau de la Ligue 1",
+    "summary": "Le choc entre l’OL et l’AS Monaco dimanche soir ne restera pas dans les annales de la Ligue 1, et il a malgré lui braqué les projecteurs sur le niveau de notre championnat. C’est en tout cas ce sujet (…)",
+    "summary_short": "Le choc entre l’OL et l’AS Monaco dimanche soir ne restera pas dans les annales de la Ligue 1, et il a malgré lui braqué les projecteurs sur le niveau de notre championnat. C’est en tout cas ce sujet (…)",
+    "content": "Le choc entre l’OL et l’AS Monaco dimanche soir ne restera pas dans les annales de la Ligue 1, et il a malgré lui braqué les projecteurs sur le niveau de notre championnat. C’est en tout cas ce sujet (…)",
+    "paragraphs": [
+      "Le choc entre l’OL et l’AS Monaco dimanche soir ne restera pas dans les annales de la Ligue 1, et il a malgré lui braqué les projecteurs sur le niveau de notre championnat. C’est en tout cas ce sujet (…)"
+    ],
+    "key_points": [
+      "Le choc entre l’OL et l’AS Monaco dimanche soir ne restera pas dans les annales de la Ligue 1, et il a malgré lui braqué les projecteurs sur le niveau de notre championnat."
+    ],
+    "telegram_summary": "Le choc entre l’OL et l’AS Monaco dimanche soir ne restera pas dans les annales de la Ligue 1, et il a malgré lui braqué les projecteurs sur le niveau de notre championnat. C’est en tout cas ce sujet (…)",
+    "link": "https://www.footmercato.net/a1577490495115280862-dugarry-consterne-par-le-niveau-de-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a1577490495115280862-dugarry-consterne-par-le-niveau-de-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ee78e68f6a3a2b0",
+    "published": "2026-11-30T23:02:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dugarry.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dugarry.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "734081704dda4e83",
+    "title": "Ex-OL : Fonseca déjà fataliste avec son nouveau club",
+    "summary": "Le coach portugais a quitté Lyon de manière précipitée pour rejoindre le Sporting Portugal avec qui il connaît des débuts délicats.",
+    "summary_short": "Le coach portugais a quitté Lyon de manière précipitée pour rejoindre le Sporting Portugal avec qui il connaît des débuts délicats.",
+    "content": "Le coach portugais a quitté Lyon de manière précipitée pour rejoindre le Sporting Portugal avec qui il connaît des débuts délicats.",
+    "paragraphs": [
+      "Le coach portugais a quitté Lyon de manière précipitée pour rejoindre le Sporting Portugal avec qui il connaît des débuts délicats."
+    ],
+    "key_points": [
+      "Le coach portugais a quitté Lyon de manière précipitée pour rejoindre le Sporting Portugal avec qui il connaît des débuts délicats."
+    ],
+    "telegram_summary": "Le coach portugais a quitté Lyon de manière précipitée pour rejoindre le Sporting Portugal avec qui il connaît des débuts délicats.",
+    "link": "https://www.onzemondial.com/ligue-1/ex-ol-fonseca-deja-fataliste-avec-son-nouveau-club-1012437",
+    "source_url": "https://www.onzemondial.com/ligue-1/ex-ol-fonseca-deja-fataliste-avec-son-nouveau-club-1012437",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=734081704dda4e83",
+    "published": "2026-11-30T22:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012437/411900/1200-L-ex-ol-fonseca-dj-fataliste-avec-son-nouveau-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012437/411900/1200-L-ex-ol-fonseca-dj-fataliste-avec-son-nouveau-club.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "79fc8cc2f9931c68",
+    "title": "Aubameyang justifie sa célébration contre le Barça et taquine les supporters de l'OM",
+    "summary": "Buteur contre le FC Barcelone, Pierre-Emerick Aubameyang a dévoilé la raison pour laquelle il a célébré son but. Il en a profité aussi pour taquiner les supporters de l'OM.",
+    "summary_short": "Buteur contre le FC Barcelone, Pierre-Emerick Aubameyang a dévoilé la raison pour laquelle il a célébré son but. Il en a profité aussi pour taquiner les supporters de l'OM.",
+    "content": "Buteur contre le FC Barcelone, Pierre-Emerick Aubameyang a dévoilé la raison pour laquelle il a célébré son but. Il en a profité aussi pour taquiner les supporters de l'OM.",
+    "paragraphs": [
+      "Buteur contre le FC Barcelone, Pierre-Emerick Aubameyang a dévoilé la raison pour laquelle il a célébré son but. Il en a profité aussi pour taquiner les supporters de l'OM."
+    ],
+    "key_points": [
+      "Buteur contre le FC Barcelone, Pierre-Emerick Aubameyang a dévoilé la raison pour laquelle il a célébré son but.",
+      "Il en a profité aussi pour taquiner les supporters de l'OM."
+    ],
+    "telegram_summary": "Buteur contre le FC Barcelone, Pierre-Emerick Aubameyang a dévoilé la raison pour laquelle il a célébré son but. Il en a profité aussi pour taquiner les supporters de l'OM.",
+    "link": "https://www.onzemondial.com/liga/aubameyang-justifie-sa-celebration-contre-le-barca-et-taquine-les-supporters-de-lom-1012426",
+    "source_url": "https://www.onzemondial.com/liga/aubameyang-justifie-sa-celebration-contre-le-barca-et-taquine-les-supporters-de-lom-1012426",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=79fc8cc2f9931c68",
+    "published": "2026-11-30T22:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012426/411896/1200-L-aubameyang-justifie-sa-clbration-contre-le-bara-et-taquine-les-supporters-de-l-om.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012426/411896/1200-L-aubameyang-justifie-sa-clbration-contre-le-bara-et-taquine-les-supporters-de-l-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "331a4ba2f23a20c4",
     "title": "Palace & Sunderland eye Richarlison - Tuesday's gossip",
     "summary": "Tottenham forward Richarlison is the subject of more interest from Premier League clubs, Brighton eye two rising stars from Barcelona, Brentford are keen on Polish striker Wiktor Nowak, plus more.",
@@ -956,7 +1092,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T22:40:12.803340+00:00"
+      "checked_at": "2026-11-30T23:10:56.809659+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1014,7 +1150,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T22:40:12.803340+00:00"
+      "checked_at": "2026-11-30T23:10:56.809659+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1698,7 +1834,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T22:40:12.803340+00:00"
+      "checked_at": "2026-11-30T23:10:56.809659+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1760,48 +1896,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T22:40:12.803340+00:00"
+      "checked_at": "2026-11-30T23:10:56.809659+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "2856559641d2a70e",
-    "title": "Cesc Fàbregas se réjouit du résultat des élections en Espagne, remportées par la droite et l’extrême droite",
-    "summary": "Nos vieilles idoles nous déçoivent, épisode 837. Ce dimanche 29 novembre a marqué en Espagne la victoire…",
-    "summary_short": "Nos vieilles idoles nous déçoivent, épisode 837. Ce dimanche 29 novembre a marqué en Espagne la victoire…",
-    "content": "Nos vieilles idoles nous déçoivent, épisode 837. Ce dimanche 29 novembre a marqué en Espagne la victoire…",
-    "paragraphs": [
-      "Nos vieilles idoles nous déçoivent, épisode 837. Ce dimanche 29 novembre a marqué en Espagne la victoire…"
-    ],
-    "key_points": [
-      "Nos vieilles idoles nous déçoivent, épisode 837.",
-      "Ce dimanche 29 novembre a marqué en Espagne la victoire…"
-    ],
-    "telegram_summary": "Nos vieilles idoles nous déçoivent, épisode 837. Ce dimanche 29 novembre a marqué en Espagne la victoire…",
-    "link": "https://www.sofoot.com/breves/cesc-fabregas-se-rejouit-du-resultat-des-elections-en-espagne-remportees-par-la-droite-et-lextreme-droite",
-    "source_url": "https://www.sofoot.com/breves/cesc-fabregas-se-rejouit-du-resultat-des-elections-en-espagne-remportees-par-la-droite-et-lextreme-droite",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2856559641d2a70e",
-    "published": "2026-11-30T19:45:01+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30203618/ICONSPORT_380818_0108-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30203618/ICONSPORT_380818_0108-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   },
   {
     "slug": "50795d48090c721e",
@@ -1956,7 +2057,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T22:40:12.803340+00:00"
+      "checked_at": "2026-11-30T23:10:56.809659+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2136,108 +2237,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "70fde01ae18804a1",
-    "title": "Paulo Fonseca révèle que le Sporting CP a piqué une recrue à l’OL",
-    "summary": "Ce week-end, Paulo Fonseca a vécu un mauvais moment avec le Sporting Portugal. Battu 2-0 par le FC Porto dans le choc de la 12e journée du championnat portugais, l’ancien coach de l’Olympique Lyonnais (…)",
-    "summary_short": "Ce week-end, Paulo Fonseca a vécu un mauvais moment avec le Sporting Portugal. Battu 2-0 par le FC Porto dans le choc de la 12e journée du championnat portugais, l’ancien coach de l’Olympique Lyonnais (…)",
-    "content": "Ce week-end, Paulo Fonseca a vécu un mauvais moment avec le Sporting Portugal. Battu 2-0 par le FC Porto dans le choc de la 12e journée du championnat portugais, l’ancien coach de l’Olympique Lyonnais (…)",
-    "paragraphs": [
-      "Ce week-end, Paulo Fonseca a vécu un mauvais moment avec le Sporting Portugal. Battu 2-0 par le FC Porto dans le choc de la 12e journée du championnat portugais, l’ancien coach de l’Olympique Lyonnais (…)"
-    ],
-    "key_points": [
-      "Ce week-end, Paulo Fonseca a vécu un mauvais moment avec le Sporting Portugal.",
-      "Battu 2-0 par le FC Porto dans le choc de la 12e journée du championnat portugais, l’ancien coach de l’Olympique Lyonnais (…)"
-    ],
-    "telegram_summary": "Ce week-end, Paulo Fonseca a vécu un mauvais moment avec le Sporting Portugal. Battu 2-0 par le FC Porto dans le choc de la 12e journée du championnat portugais, l’ancien coach de l’Olympique Lyonnais (…)",
-    "link": "https://www.footmercato.net/a5920813649569229247-paulo-fonseca-revele-que-le-sporting-cp-a-pique-une-recrue-a-lol",
-    "source_url": "https://www.footmercato.net/a5920813649569229247-paulo-fonseca-revele-que-le-sporting-cp-a-pique-une-recrue-a-lol",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70fde01ae18804a1",
-    "published": "2026-11-30T19:00:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paulo-fonseca-2627-y.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paulo-fonseca-2627-y.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e579c79f6e6c754f",
-    "title": "Coupe de France : le PSG et l'OM affronteront une N2, Lyon et Lille pas garnis",
-    "summary": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "summary_short": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "content": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "paragraphs": [
-      "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer."
-    ],
-    "key_points": [
-      "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer."
-    ],
-    "telegram_summary": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-psg-et-lom-affronteront-une-n2-lyon-et-lille-pas-garnis-1012440",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-psg-et-lom-affronteront-une-n2-lyon-et-lille-pas-garnis-1012440",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e579c79f6e6c754f",
-    "published": "2026-11-30T19:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012440/411901/1200-L-coupe-de-france-le-psg-et-l-om-affronteront-une-n2-lyon-et-lille-pas-garnis.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012440/411901/1200-L-coupe-de-france-le-psg-et-l-om-affronteront-une-n2-lyon-et-lille-pas-garnis.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ae5f4649512c6fff",
-    "title": "VAR-style manager challenges set for EFL Trophy trial",
-    "summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-    "summary_short": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-    "content": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-    "paragraphs": [
-      "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
-    ],
-    "key_points": [
-      "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy."
-    ],
-    "telegram_summary": "A variation of VAR which allows managers to challenge referees' decisions will be piloted in this season's Jersey Mike's Trophy.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqj6lnnlj0w2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ae5f4649512c6fff",
-    "published": "2026-11-30T18:59:27+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebd4/live/25077e60-ed0a-11f1-80a2-134e283dd7fd.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
