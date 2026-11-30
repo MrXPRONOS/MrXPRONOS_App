@@ -449,3 +449,14 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  }
  return false;
 }
+
+export async function publishPreflight(api:Api){
+ const cs=await channels();
+ const ready=!!await schedulerKey();
+ let radar=false;try{radar=!!await radarStock(api);}catch{}
+ return {publish_ready:ready&&cs.some(x=>x.role==="distribution")&&cs.some(x=>x.role==="archive"),
+  publish_channel_count:cs.filter(x=>x.role==="distribution").length,
+  publish_archive_count:cs.filter(x=>x.role==="archive").length,
+  publish_protected_count:cs.filter(x=>x.role==="protected").length,
+  scheduler_configured:ready,radar_stock_ready:radar};
+}
