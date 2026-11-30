@@ -1,3 +1,4 @@
+import { guarded, TelegramFailure } from "./cinex-control.ts";
 import { handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
@@ -42,12 +43,12 @@ async function telegram(method: string, payload: Record<string, unknown>) {
   );
   const body = await response.json().catch(() => ({}));
   if (!response.ok || body?.ok !== true) {
-    throw new Error(
-      `Telegram ${method}: ${response.status} ${JSON.stringify(body).slice(0, 500)}`,
-    );
+    throw new TelegramFailure(method, Number(body?.error_code || response.status), Number(body?.parameters?.retry_after || 0));
   }
   return body.result;
 }
+
+const mediaApi = guarded(telegram);
 
 function displayName(request: any) {
   const user = request?.from || {};
@@ -70,11 +71,11 @@ function channelLabel(request: any) {
 
 serve(async (req) => {
   if (req.method !== "POST") {
-    return json({ ok: true, service: "telegram-membership", cinex_archive: "main-bot-v1", cinex_publish: "lists-v1" });
+    return json({ ok: true, service: "telegram-membership", cinex_archive: "main-bot-v1", cinex_publish: "lists-v1.1" });
   }
-  const tick = await publishTick(req, telegram);
+  const tick = await publishTick(req, mediaApi);
   if (tick) return tick;
-  const continuation = await archiveContinuation(req, telegram);
+  const continuation = await archiveContinuation(req, mediaApi);
   if (continuation) return continuation;
 
   if (!TELEGRAM_BOT_TOKEN) {
@@ -103,7 +104,7 @@ serve(async (req) => {
   if (!update?.chat_join_request) {
     try {
       try {
-        if (await handlePublish(update, telegram)) return json({ ok: true, publish: true });
+        if (await handlePublish(update, mediaApi)) return json({ ok: true, publish: true });
       } catch (error) {
         if (error instanceof PublishReview && (update.message || update.callback_query?.message)?.chat?.type === "private") {
           await telegram("sendMessage", {chat_id:(update.message || update.callback_query.message).chat.id,text:error.message});
@@ -111,7 +112,7 @@ serve(async (req) => {
         }
         throw error;
       }
-      if (await handleArchive(update, telegram)) return json({ ok: true, archive: true });
+      if (await handleArchive(update, mediaApi)) return json({ ok: true, archive: true });
     } catch (error) {
       console.error("CINEX_ARCHIVE_WEBHOOK", error instanceof Error ? error.name : "error");
       // A retry can safely re-read the persistent session. Telegram writes
