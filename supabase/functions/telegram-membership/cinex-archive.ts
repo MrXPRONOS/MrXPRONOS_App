@@ -154,6 +154,7 @@ export function planArchiveAdditions(previous:Row[],videos:Row[],destination:any
   if(old){if(old.source_unique!==v.unique)throw new Review("Le fichier original a changé.");already.push(old);}
   else{
    if(reusable.some(r=>r.source_unique===v.unique))throw new Review("Vidéo déjà archivée sous un autre message.");
+   if(v.label&&reusable.some(r=>r.label===v.label))throw new Review("Numéro déjà archivé avec un autre fichier ; vérifie la version.");
    pending.push(v);
   }
  }
@@ -167,7 +168,9 @@ export function freshKeyboard(snapshot:Row|undefined,poster:Row,clock=Date.now()
 async function rememberKeyboard(m:Row){
  const p=media(m);
  if(m?.chat?.type!=="channel"||p?.kind!=="poster"||!p.unique||!m.message_id)return;
- await db("keyboard_snapshots",{on_conflict:"chat_id,message_id"},"POST",{chat_id:m.chat.id,message_id:m.message_id,photo_unique:p.unique,markup:m.reply_markup||{inline_keyboard:[]},observed_at:now()},"resolution=merge-duplicates,return=minimal");
+ const ts=Number(m.edit_date||m.date)*1000;if(!Number.isFinite(ts)||ts<=0||ts>Date.now()+30000)return;
+ const r=await fetch(DB_URL+"/rest/v1/rpc/cinex_archive_observe_keyboard",{method:"POST",headers:{apikey:DB_KEY,Authorization:"Bearer "+DB_KEY,"Content-Type":"application/json"},body:JSON.stringify({p_chat:m.chat.id,p_message:m.message_id,p_photo:p.unique,p_markup:m.reply_markup||{inline_keyboard:[]},p_observed:new Date(ts).toISOString()}),signal:AbortSignal.timeout(10000)});
+ if(!r.ok)throw Error("archive_keyboard_snapshot_failed");
 }
 function privateCaption(raw:string,entities:Row[]){
  const original=String(raw||"");
@@ -327,8 +330,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const post=update.channel_post||update.edited_channel_post;
  if(post?.chat?.type==="channel"&&post.photo?.length){
   if((await routes()).some(r=>eq(r.chat_id,post.chat.id))){
-   const p=media(post);
-   await db("keyboard_snapshots",{on_conflict:"chat_id,message_id"},"POST",{chat_id:post.chat.id,message_id:post.message_id,photo_unique:p?.unique,markup:post.reply_markup||{inline_keyboard:[]},observed_at:now()},"resolution=merge-duplicates,return=minimal");
+   await rememberKeyboard(post);
   }
   return true;
  }
