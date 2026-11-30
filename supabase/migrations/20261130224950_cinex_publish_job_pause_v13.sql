@@ -1,0 +1,1 @@
+alter table public.cinex_publish_jobs add column if not exists paused boolean not null default false; create index if not exists cinex_publish_unpaused_due_idx on public.cinex_publish_jobs(run_at) where state='queued' and not paused;
