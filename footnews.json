@@ -88,7 +88,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-11-30T06:10:28.783612+00:00"
+      "checked_at": "2026-11-30T06:40:45.289862+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -256,7 +256,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T06:10:28.783612+00:00"
+      "checked_at": "2026-11-30T06:40:45.289862+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -458,7 +458,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T06:10:28.783612+00:00"
+      "checked_at": "2026-11-30T06:40:45.289862+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -568,40 +568,6 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "742035fee76b5010",
-    "title": "RC Lens : \"Je pensais que j'aurais trois matchs...\", Cahuzac brise le silence après son éviction à Lens",
-    "summary": "Écarté de son poste du RC Lens après trois défaites de suite, Yannick Cahuzac a pris la parole en évoquant sa frustration suite à la décision de sa direction.",
-    "summary_short": "Écarté de son poste du RC Lens après trois défaites de suite, Yannick Cahuzac a pris la parole en évoquant sa frustration suite à la décision de sa direction.",
-    "content": "Écarté de son poste du RC Lens après trois défaites de suite, Yannick Cahuzac a pris la parole en évoquant sa frustration suite à la décision de sa direction.",
-    "paragraphs": [
-      "Écarté de son poste du RC Lens après trois défaites de suite, Yannick Cahuzac a pris la parole en évoquant sa frustration suite à la décision de sa direction."
-    ],
-    "key_points": [
-      "Écarté de son poste du RC Lens après trois défaites de suite, Yannick Cahuzac a pris la parole en évoquant sa frustration suite à la décision de sa direction."
-    ],
-    "telegram_summary": "Écarté de son poste du RC Lens après trois défaites de suite, Yannick Cahuzac a pris la parole en évoquant sa frustration suite à la décision de sa direction.",
-    "link": "https://www.onzemondial.com/ligue-1/rc-lens-je-pensais-que-jaurais-trois-matchs-cahuzac-brise-le-silence-apres-son-eviction-a-lens-1012207",
-    "source_url": "https://www.onzemondial.com/ligue-1/rc-lens-je-pensais-que-jaurais-trois-matchs-cahuzac-brise-le-silence-apres-son-eviction-a-lens-1012207",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=742035fee76b5010",
-    "published": "2026-11-29T19:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012207/411840/1200-L-rc-lens-je-pensais-que-j-aurais-trois-matchs-cahuzac-brise-le-silence-aprs-son-viction-lens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012207/411840/1200-L-rc-lens-je-pensais-que-j-aurais-trois-matchs-cahuzac-brise-le-silence-aprs-son-viction-lens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "41f86a8c64d5f77d",
@@ -1218,6 +1184,105 @@
     "quality_score": 90
   },
   {
+    "slug": "66aa9cb7e7e41dcc",
+    "title": "Mercato : un duel entre le Barça et le Real Madrid pour un ancien du PSG ?",
+    "summary": "Le FC Barcelone et le Real Madrid auraient tous les deux craqués sur un ancien joueur du Paris Saint-Germain. La bataille s'annonce rude cet été pour le récupérer.",
+    "summary_short": "Le FC Barcelone et le Real Madrid auraient tous les deux craqués sur un ancien joueur du Paris Saint-Germain. La bataille s'annonce rude cet été pour le récupérer.",
+    "content": "Le FC Barcelone et le Real Madrid auraient tous les deux craqués sur un ancien joueur du Paris Saint-Germain. La bataille s'annonce rude cet été pour le récupérer.",
+    "paragraphs": [
+      "Le FC Barcelone et le Real Madrid auraient tous les deux craqués sur un ancien joueur du Paris Saint-Germain. La bataille s'annonce rude cet été pour le récupérer."
+    ],
+    "key_points": [
+      "Le FC Barcelone et le Real Madrid auraient tous les deux craqués sur un ancien joueur du Paris Saint-Germain.",
+      "La bataille s'annonce rude cet été pour le récupérer."
+    ],
+    "telegram_summary": "Le FC Barcelone et le Real Madrid auraient tous les deux craqués sur un ancien joueur du Paris Saint-Germain. La bataille s'annonce rude cet été pour le récupérer.",
+    "link": "https://www.onzemondial.com/transferts/mercato-un-duel-entre-le-barca-et-le-real-madrid-pour-un-ancien-du-psg-1012124",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-un-duel-entre-le-barca-et-le-real-madrid-pour-un-ancien-du-psg-1012124",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=66aa9cb7e7e41dcc",
+    "published": "2026-11-30T06:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012124/411819/1200-L-mercato-un-duel-entre-le-bara-et-le-real-madrid-pour-un-ancien-du-psg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012124/411819/1200-L-mercato-un-duel-entre-le-bara-et-le-real-madrid-pour-un-ancien-du-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50625519",
+      "url": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
+      "published": "2026-11-28T22:06:16Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Alavés",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Carlos Espí",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Toni Martínez",
+        "Ángel Pérez"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-30T06:40:45.289862+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5b82fe1382f80b50",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmp3vep47pk0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5b82fe1382f80b50",
+    "published": "2026-11-30T06:13:33+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "fe8f5c3873e1535a",
     "title": "Match ce soir : A quelle heure et sur quelle chaîne voir les matchs de foot du jour (30/11/2026) ?",
     "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
@@ -1547,7 +1612,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T06:10:28.783612+00:00"
+      "checked_at": "2026-11-30T06:40:45.289862+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2053,7 +2118,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T06:10:28.783612+00:00"
+      "checked_at": "2026-11-30T06:40:45.289862+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2198,40 +2263,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "0039cef570d9b3be",
-    "title": "OL : la déception de Nakamura après le revers contre Monaco",
-    "summary": "L’OL a manqué une belle occasion de grimper sur le podium. Battus à domicile par l’AS Monaco (1-3), ce dimanche soir, les hommes de Carlos Vicens ont pourtant ouvert le score grâce à Keito Nakamura, (…)",
-    "summary_short": "L’OL a manqué une belle occasion de grimper sur le podium. Battus à domicile par l’AS Monaco (1-3), ce dimanche soir, les hommes de Carlos Vicens ont pourtant ouvert le score grâce à Keito Nakamura, (…)",
-    "content": "L’OL a manqué une belle occasion de grimper sur le podium. Battus à domicile par l’AS Monaco (1-3), ce dimanche soir, les hommes de Carlos Vicens ont pourtant ouvert le score grâce à Keito Nakamura, (…)",
-    "paragraphs": [
-      "L’OL a manqué une belle occasion de grimper sur le podium. Battus à domicile par l’AS Monaco (1-3), ce dimanche soir, les hommes de Carlos Vicens ont pourtant ouvert le score grâce à Keito Nakamura, (…)"
-    ],
-    "key_points": [
-      "L’OL a manqué une belle occasion de grimper sur le podium.",
-      "Battus à domicile par l’AS Monaco (1-3), ce dimanche soir, les hommes de Carlos Vicens ont pourtant ouvert le score grâce à Keito Nakamura, (…)"
-    ],
-    "telegram_summary": "L’OL a manqué une belle occasion de grimper sur le podium. Battus à domicile par l’AS Monaco (1-3), ce dimanche soir, les hommes de Carlos Vicens ont pourtant ouvert le score grâce à Keito Nakamura, (…)",
-    "link": "https://www.footmercato.net/a2675247129430412060-ol-la-deception-de-nakamura-apres-le-revers-contre-monaco",
-    "source_url": "https://www.footmercato.net/a2675247129430412060-ol-la-deception-de-nakamura-apres-le-revers-contre-monaco",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0039cef570d9b3be",
-    "published": "2026-11-29T21:50:43+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/keito-nakamura.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/keito-nakamura.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
