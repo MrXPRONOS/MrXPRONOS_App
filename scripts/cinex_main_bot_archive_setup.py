@@ -14,6 +14,8 @@ COMMANDS = [
     {"command":"creer_liste","description":"Créer une liste de diffusion"},
     {"command":"publier","description":"Publier dans une liste"},
     {"command":"historique","description":"Historique des publications"},
+    {"command":"programmations","description":"Publications actives et programmées"},
+    {"command":"calendrier","description":"Calendrier des échéances"},
     {"command":"controle","description":"État et contrôle du gestionnaire"},
     {"command":"suspendre","description":"Suspendre les opérations"},
     {"command":"reprendre","description":"Reprendre les publications"},
