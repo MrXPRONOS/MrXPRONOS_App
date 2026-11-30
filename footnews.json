@@ -1,5 +1,99 @@
 [
   {
+    "slug": "33db4e42126f5892",
+    "title": "\"S’il te touche, tu seras à l’hôpital\" : quand Kylian Mbappé recadre le gardien d’Alavés",
+    "summary": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
+    "summary_short": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
+    "content": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
+    "paragraphs": [
+      "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)"
+    ],
+    "key_points": [
+      "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)"
+    ],
+    "telegram_summary": "La défaite frustrante du Real Madrid face à Alavés a été marquée par une forte nervosité sur la pelouse, notamment à la 74e minute autour d’un accrochage entre Antonio Sivera et Ibrahima Konaté sur un (…)",
+    "link": "https://www.footmercato.net/a8139307699937229203-sil-te-touche-tu-seras-a-lhopital-quand-kylian-mbappe-recadre-le-gardien-dalaves",
+    "source_url": "https://www.footmercato.net/a8139307699937229203-sil-te-touche-tu-seras-a-lhopital-quand-kylian-mbappe-recadre-le-gardien-dalaves",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33db4e42126f5892",
+    "published": "2026-11-30T08:04:43+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "7912b04edc755d77",
+    "title": "José Mourinho a trouvé la solution pour relancer le Real Madrid",
+    "summary": "Décrié après la gestion de son effectif lors de la défaite honteuse contre Alavés à domicile ce week-end (2-1), José Mourinho aurait un plan pour réhabiliter son Real Madrid selon la presse espagnole. (…)",
+    "summary_short": "Décrié après la gestion de son effectif lors de la défaite honteuse contre Alavés à domicile ce week-end (2-1), José Mourinho aurait un plan pour réhabiliter son Real Madrid selon la presse espagnole. (…)",
+    "content": "Décrié après la gestion de son effectif lors de la défaite honteuse contre Alavés à domicile ce week-end (2-1), José Mourinho aurait un plan pour réhabiliter son Real Madrid selon la presse espagnole. (…)",
+    "paragraphs": [
+      "Décrié après la gestion de son effectif lors de la défaite honteuse contre Alavés à domicile ce week-end (2-1), José Mourinho aurait un plan pour réhabiliter son Real Madrid selon la presse espagnole. (…)"
+    ],
+    "key_points": [
+      "Décrié après la gestion de son effectif lors de la défaite honteuse contre Alavés à domicile ce week-end (2-1), José Mourinho aurait un plan pour réhabiliter son Real Madrid selon la presse espagnole. (…)"
+    ],
+    "telegram_summary": "Décrié après la gestion de son effectif lors de la défaite honteuse contre Alavés à domicile ce week-end (2-1), José Mourinho aurait un plan pour réhabiliter son Real Madrid selon la presse espagnole. (…)",
+    "link": "https://www.footmercato.net/a1709177575242274031-jose-mourinho-a-trouve-la-solution-pour-relancer-le-real-madrid",
+    "source_url": "https://www.footmercato.net/a1709177575242274031-jose-mourinho-a-trouve-la-solution-pour-relancer-le-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7912b04edc755d77",
+    "published": "2026-11-30T07:47:54+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-2627-6ad9c03fa892b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-2627-6ad9c03fa892b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50625823",
+      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
+      "published": "2026-11-28T22:33:37Z",
+      "score": 0.444,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Alavés",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "9a8c8b364bd1f695",
     "title": "Ligue Europa : violences au Vélodrome",
     "summary": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
@@ -192,7 +286,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-11-30T07:40:18.272949+00:00"
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -360,7 +454,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T07:40:18.272949+00:00"
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -501,40 +595,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a651ea3a84157b53",
-    "title": "OM : Bruno Genesio satisfait du rebond de Marseille à Auxerre : \"Important de montrer cet orgueil et cette fierté\"",
-    "summary": "Une semaine après sa défaite surprise à domicile contre Le Mans (2-3), l'OM a rectifié le tir en allant s'imposer sur la pelouse d'Auxerre en Championnat ce dimanche (0-2, notes du match).",
-    "summary_short": "Une semaine après sa défaite surprise à domicile contre Le Mans (2-3), l'OM a rectifié le tir en allant s'imposer sur la pelouse d'Auxerre en Championnat ce dimanche (0-2, notes du match).",
-    "content": "Une semaine après sa défaite surprise à domicile contre Le Mans (2-3), l'OM a rectifié le tir en allant s'imposer sur la pelouse d'Auxerre en Championnat ce dimanche (0-2, notes du match).",
-    "paragraphs": [
-      "Une semaine après sa défaite surprise à domicile contre Le Mans (2-3), l'OM a rectifié le tir en allant s'imposer sur la pelouse d'Auxerre en Championnat ce dimanche (0-2, notes du match)."
-    ],
-    "key_points": [
-      "Une semaine après sa défaite surprise à domicile contre Le Mans (2-3), l'OM a rectifié le tir en allant s'imposer sur la pelouse d'Auxerre en Championnat ce dimanche (0-2, notes du match)."
-    ],
-    "telegram_summary": "Une semaine après sa défaite surprise à domicile contre Le Mans (2-3), l'OM a rectifié le tir en allant s'imposer sur la pelouse d'Auxerre en Championnat ce dimanche (0-2, notes du match).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-satisfait-du-rebond-de-marseille-a-auxerre-important-de-montrer-cet-orgueil-et-cette-fierte-547477.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-satisfait-du-rebond-de-marseille-a-auxerre-important-de-montrer-cet-orgueil-et-cette-fierte-547477.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a651ea3a84157b53",
-    "published": "2026-11-29T20:22:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113618-1348.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113618-1348.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
@@ -1190,6 +1250,241 @@
     "quality_score": 90
   },
   {
+    "slug": "eeaa7a009f37b351",
+    "title": "Brazil legend Neymar passes 500 career goals",
+    "summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "summary_short": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "content": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "paragraphs": [
+      "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos."
+    ],
+    "key_points": [
+      "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos."
+    ],
+    "telegram_summary": "Neymar says \"500 goals for a winger or a midfielder is no easy feat\" after scoring twice in a 3-2 win for Santos.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eeaa7a009f37b351",
+    "published": "2026-11-30T08:07:46+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8385/live/1c46b370-ec8f-11f1-bf89-5bbb1169d5f9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "08647729a5a67225",
+    "title": "AS Monaco : La réaction d'Eric Dier après la belle victoire de l'AS Monaco face à l'OL (vidéo)",
+    "summary": "Alors que l'AS Monaco s'est imposée face à l'Olympique lyonnais ce dimanche 29 novembre (3-1), en clôture de la 12ème journée de Ligue 1, Eric Dier, le défenseur central anglais de cette équipe de…",
+    "summary_short": "Alors que l'AS Monaco s'est imposée face à l'Olympique lyonnais ce dimanche 29 novembre (3-1), en clôture de la 12ème journée de Ligue 1, Eric Dier, le défenseur central anglais de cette équipe de…",
+    "content": "Alors que l'AS Monaco s'est imposée face à l'Olympique lyonnais ce dimanche 29 novembre (3-1), en clôture de la 12ème journée de Ligue 1, Eric Dier, le défenseur central anglais de cette équipe de…",
+    "paragraphs": [
+      "Alors que l'AS Monaco s'est imposée face à l'Olympique lyonnais ce dimanche 29 novembre (3-1), en clôture de la 12ème journée de Ligue 1, Eric Dier, le défenseur central anglais de cette équipe de…"
+    ],
+    "key_points": [
+      "Alors que l'AS Monaco s'est imposée face à l'Olympique lyonnais ce dimanche 29 novembre (3-1), en clôture de la 12ème journée de Ligue 1, Eric Dier, le défenseur central anglais de cette équipe de…"
+    ],
+    "telegram_summary": "Alors que l'AS Monaco s'est imposée face à l'Olympique lyonnais ce dimanche 29 novembre (3-1), en clôture de la 12ème journée de Ligue 1, Eric Dier, le défenseur central anglais de cette équipe de…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-la-reaction-d-eric-dier-apres-la-belle-victoire-de-l-as-monaco-face-a-l-ol-video-547505.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-la-reaction-d-eric-dier-apres-la-belle-victoire-de-l-as-monaco-face-a-l-ol-video-547505.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08647729a5a67225",
+    "published": "2026-11-30T08:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261010225701-6990.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261010225701-6990.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9a325e5e5f83c09e",
+    "title": "Juventus : \"Pas tous les fils connectés\", Luciano Spalletti détruit Randal Kolo Muani après son rouge face à Côme",
+    "summary": "Randal Kolo Muani ne pourra pas compter sur le soutien de son entraîneur Luciano Spalletti.",
+    "summary_short": "Randal Kolo Muani ne pourra pas compter sur le soutien de son entraîneur Luciano Spalletti.",
+    "content": "Randal Kolo Muani ne pourra pas compter sur le soutien de son entraîneur Luciano Spalletti.",
+    "paragraphs": [
+      "Randal Kolo Muani ne pourra pas compter sur le soutien de son entraîneur Luciano Spalletti."
+    ],
+    "key_points": [
+      "Randal Kolo Muani ne pourra pas compter sur le soutien de son entraîneur Luciano Spalletti."
+    ],
+    "telegram_summary": "Randal Kolo Muani ne pourra pas compter sur le soutien de son entraîneur Luciano Spalletti.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-juventus-pas-tous-les-fils-connectes-luciano-spalletti-detruit-randal-kolo-muani-apres-son-rouge-face-a-come-547519.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-juventus-pas-tous-les-fils-connectes-luciano-spalletti-detruit-randal-kolo-muani-apres-son-rouge-face-a-come-547519.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a325e5e5f83c09e",
+    "published": "2026-11-30T07:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20260914113917-4069.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20260914113917-4069.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50638068",
+      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
+      "published": "2026-11-29T22:42:25Z",
+      "score": 0.211,
+      "matched_terms": [
+        "juventus",
+        "kolo",
+        "muani",
+        "randal"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Como",
+        "Juventus"
+      ],
+      "athletes": [
+        "Randal Kolo Muani"
+      ],
+      "leagues": [
+        "Italian Serie A",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "2d6d5f0e622fcd27",
+    "title": "Lyon-Monaco : pourquoi le deuxième but lyonnais a été refusé à juste titre",
+    "summary": "Dura Lex, sad Lyon. Ce dimanche soir, en clôture de la 12e journée de Ligue 1 entre Lyon…",
+    "summary_short": "Dura Lex, sad Lyon. Ce dimanche soir, en clôture de la 12e journée de Ligue 1 entre Lyon…",
+    "content": "Dura Lex, sad Lyon. Ce dimanche soir, en clôture de la 12e journée de Ligue 1 entre Lyon…",
+    "paragraphs": [
+      "Dura Lex, sad Lyon. Ce dimanche soir, en clôture de la 12e journée de Ligue 1 entre Lyon…"
+    ],
+    "key_points": [
+      "Ce dimanche soir, en clôture de la 12e journée de Ligue 1 entre Lyon…"
+    ],
+    "telegram_summary": "Dura Lex, sad Lyon. Ce dimanche soir, en clôture de la 12e journée de Ligue 1 entre Lyon…",
+    "link": "https://www.sofoot.com/breves/lyon-monaco-pourquoi-le-deuxieme-but-lyonnais-a-ete-refuse-a-juste-titre",
+    "source_url": "https://www.sofoot.com/breves/lyon-monaco-pourquoi-le-deuxieme-but-lyonnais-a-ete-refuse-a-juste-titre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d6d5f0e622fcd27",
+    "published": "2026-11-30T07:47:38+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30085113/ICONSPORT_380820_0149-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30085113/ICONSPORT_380820_0149-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "edb27b468a428814",
+    "title": "Liga : le Barça est en passe de battre tous les records de buts !",
+    "summary": "Machine à marquer absolument infernale depuis le début de la saison, le FC Barcelone d’Hansi Flick affole tous les compteurs et s’attaque désormais aux plus grands standards de l’histoire du club. (…)",
+    "summary_short": "Machine à marquer absolument infernale depuis le début de la saison, le FC Barcelone d’Hansi Flick affole tous les compteurs et s’attaque désormais aux plus grands standards de l’histoire du club. (…)",
+    "content": "Machine à marquer absolument infernale depuis le début de la saison, le FC Barcelone d’Hansi Flick affole tous les compteurs et s’attaque désormais aux plus grands standards de l’histoire du club. (…)",
+    "paragraphs": [
+      "Machine à marquer absolument infernale depuis le début de la saison, le FC Barcelone d’Hansi Flick affole tous les compteurs et s’attaque désormais aux plus grands standards de l’histoire du club. (…)"
+    ],
+    "key_points": [
+      "Machine à marquer absolument infernale depuis le début de la saison, le FC Barcelone d’Hansi Flick affole tous les compteurs et s’attaque désormais aux plus grands standards de l’histoire du club. (…)"
+    ],
+    "telegram_summary": "Machine à marquer absolument infernale depuis le début de la saison, le FC Barcelone d’Hansi Flick affole tous les compteurs et s’attaque désormais aux plus grands standards de l’histoire du club. (…)",
+    "link": "https://www.footmercato.net/a8352412918529410778-liga-le-barca-est-en-passe-de-battre-tous-les-records-de-buts",
+    "source_url": "https://www.footmercato.net/a8352412918529410778-liga-le-barca-est-en-passe-de-battre-tous-les-records-de-buts",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edb27b468a428814",
+    "published": "2026-11-30T07:42:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ferminlopezlamineyamal.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ferminlopezlamineyamal.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "7df29b3588547891",
+    "title": "Lyon : \"un vol\", l'OL n'en peut plus de l'arbitrage !",
+    "summary": "L'Olympique Lyonnais ne digère plus l'arbitrage. Après le revers contre Monaco (1-3) dimanche en Ligue 1, le directeur sportif M...",
+    "summary_short": "L'Olympique Lyonnais ne digère plus l'arbitrage. Après le revers contre Monaco (1-3) dimanche en Ligue 1, le directeur sportif M...",
+    "content": "L'Olympique Lyonnais ne digère plus l'arbitrage. Après le revers contre Monaco (1-3) dimanche en Ligue 1, le directeur sportif M...",
+    "paragraphs": [
+      "L'Olympique Lyonnais ne digère plus l'arbitrage. Après le revers contre Monaco (1-3) dimanche en Ligue 1, le directeur sportif M..."
+    ],
+    "key_points": [
+      "L'Olympique Lyonnais ne digère plus l'arbitrage.",
+      "Après le revers contre Monaco (1-3) dimanche en Ligue 1, le directeur sportif M..."
+    ],
+    "telegram_summary": "L'Olympique Lyonnais ne digère plus l'arbitrage. Après le revers contre Monaco (1-3) dimanche en Ligue 1, le directeur sportif M...",
+    "link": "https://m.maxifoot.fr/football/article-66718.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66718.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7df29b3588547891",
+    "published": "2026-11-30T07:41:33+00:00",
+    "image": "https://photo.maxifoot.fr/tolisso-lyon-zakaria-monaco-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/tolisso-lyon-zakaria-monaco-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "ff93d61e22b44ec8",
     "title": "In-form McBurnie leading 'surprise package' Hull's rise",
     "summary": "BBC Sport explores the revival of Oli McBurnie, who scored again on Sunday to help Hull City continue their surprising climb up the Premier League table.",
@@ -1222,6 +1517,65 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "f268484a95ea2a27",
+    "title": "Real Madrid : une énorme décision concernant Bellingham, le club saisit les instances",
+    "summary": "Après le carton rouge de Jude Bellingham contre Alaves samedi soir, le Real Madrid ne décolère pas et entend faire appel de cette décision.",
+    "summary_short": "Après le carton rouge de Jude Bellingham contre Alaves samedi soir, le Real Madrid ne décolère pas et entend faire appel de cette décision.",
+    "content": "Après le carton rouge de Jude Bellingham contre Alaves samedi soir, le Real Madrid ne décolère pas et entend faire appel de cette décision.",
+    "paragraphs": [
+      "Après le carton rouge de Jude Bellingham contre Alaves samedi soir, le Real Madrid ne décolère pas et entend faire appel de cette décision."
+    ],
+    "key_points": [
+      "Après le carton rouge de Jude Bellingham contre Alaves samedi soir, le Real Madrid ne décolère pas et entend faire appel de cette décision."
+    ],
+    "telegram_summary": "Après le carton rouge de Jude Bellingham contre Alaves samedi soir, le Real Madrid ne décolère pas et entend faire appel de cette décision.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-une-enorme-decision-concernant-bellingham-le-club-saisit-les-instances-1012233",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-une-enorme-decision-concernant-bellingham-le-club-saisit-les-instances-1012233",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f268484a95ea2a27",
+    "published": "2026-11-30T07:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012233/411849/1200-L-real-madrid-une-norme-dcision-concernant-bellingham-le-club-saisit-les-instances.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012233/411849/1200-L-real-madrid-une-norme-dcision-concernant-bellingham-le-club-saisit-les-instances.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50554950",
+      "url": "https://www.espn.com/video/clip/_/id/50554950/bellingham-espi-rescue-real-madrid-mbappe-missed-penalty",
+      "published": "2026-11-21T22:42:56Z",
+      "score": 0.231,
+      "matched_terms": [
+        "bellingham",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Celta Vigo",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "013b4a970eaeafa1",
@@ -1347,7 +1701,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T07:40:18.272949+00:00"
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1481,7 +1835,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T07:40:18.272949+00:00"
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1819,7 +2173,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-11-30T07:40:18.272949+00:00"
+      "checked_at": "2026-11-30T08:10:09.441460+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1946,280 +2300,6 @@
     "published": "2026-11-29T22:36:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260726081945-4183.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260726081945-4183.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "288aaec1ed3ad16f",
-    "title": "Ligue 1 : Valentin Rongier exprime un sentiment de déception au Stade rennais",
-    "summary": "Le verre de cidre à moitié plein ? Battu par le Toulouse FC (3-2), le Stade rennais s’enfonce…",
-    "summary_short": "Le verre de cidre à moitié plein ? Battu par le Toulouse FC (3-2), le Stade rennais s’enfonce…",
-    "content": "Le verre de cidre à moitié plein ? Battu par le Toulouse FC (3-2), le Stade rennais s’enfonce…",
-    "paragraphs": [
-      "Le verre de cidre à moitié plein ? Battu par le Toulouse FC (3-2), le Stade rennais s’enfonce…"
-    ],
-    "key_points": [
-      "Battu par le Toulouse FC (3-2), le Stade rennais s’enfonce…"
-    ],
-    "telegram_summary": "Le verre de cidre à moitié plein ? Battu par le Toulouse FC (3-2), le Stade rennais s’enfonce…",
-    "link": "https://www.sofoot.com/breves/ligue-1-valentin-rongier-exprime-un-sentiment-de-deception-au-stade-rennais",
-    "source_url": "https://www.sofoot.com/breves/ligue-1-valentin-rongier-exprime-un-sentiment-de-deception-au-stade-rennais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=288aaec1ed3ad16f",
-    "published": "2026-11-29T22:35:10+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29232240/15452314.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29232240/15452314.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "d863c43cb68625dc",
-    "title": "Liga Portugal : le Sporting de Fonseca largement dominé par le FC Porto",
-    "summary": "Le FC Porto a frappé très fort dans ce choc de la 12e journée face au Sporting CP. Devant leur public, les Dragons ont rapidement pris les commandes de la rencontre grâce à Gabri Veiga, parfaitement (…)",
-    "summary_short": "Le FC Porto a frappé très fort dans ce choc de la 12e journée face au Sporting CP. Devant leur public, les Dragons ont rapidement pris les commandes de la rencontre grâce à Gabri Veiga, parfaitement (…)",
-    "content": "Le FC Porto a frappé très fort dans ce choc de la 12e journée face au Sporting CP. Devant leur public, les Dragons ont rapidement pris les commandes de la rencontre grâce à Gabri Veiga, parfaitement (…)",
-    "paragraphs": [
-      "Le FC Porto a frappé très fort dans ce choc de la 12e journée face au Sporting CP. Devant leur public, les Dragons ont rapidement pris les commandes de la rencontre grâce à Gabri Veiga, parfaitement (…)"
-    ],
-    "key_points": [
-      "Le FC Porto a frappé très fort dans ce choc de la 12e journée face au Sporting CP.",
-      "Devant leur public, les Dragons ont rapidement pris les commandes de la rencontre grâce à Gabri Veiga, parfaitement (…)"
-    ],
-    "telegram_summary": "Le FC Porto a frappé très fort dans ce choc de la 12e journée face au Sporting CP. Devant leur public, les Dragons ont rapidement pris les commandes de la rencontre grâce à Gabri Veiga, parfaitement (…)",
-    "link": "https://www.footmercato.net/a4868446257936358607-liga-portugal-le-sporting-de-fonseca-largement-domine-par-le-fc-porto",
-    "source_url": "https://www.footmercato.net/a4868446257936358607-liga-portugal-le-sporting-de-fonseca-largement-domine-par-le-fc-porto",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d863c43cb68625dc",
-    "published": "2026-11-29T22:34:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine497083-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine497083-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "1fa5fe81be2825b8",
-    "title": "OL : Irrégularité, fatigue... Moussa Niakhaté lâche un discours de patron et ne cherche pas d'excuse après la défaite",
-    "summary": "Moussa Niakhaté a pris la parole après la défaite de l'OL face à Monaco.",
-    "summary_short": "Moussa Niakhaté a pris la parole après la défaite de l'OL face à Monaco.",
-    "content": "Moussa Niakhaté a pris la parole après la défaite de l'OL face à Monaco.",
-    "paragraphs": [
-      "Moussa Niakhaté a pris la parole après la défaite de l'OL face à Monaco."
-    ],
-    "key_points": [
-      "Moussa Niakhaté a pris la parole après la défaite de l'OL face à Monaco."
-    ],
-    "telegram_summary": "Moussa Niakhaté a pris la parole après la défaite de l'OL face à Monaco.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-irregularite-fatigue-moussa-niakhate-lache-un-discours-de-patron-et-ne-cherche-pas-d-excuse-apres-la-defaite-547493.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-irregularite-fatigue-moussa-niakhate-lache-un-discours-de-patron-et-ne-cherche-pas-d-excuse-apres-la-defaite-547493.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fa5fe81be2825b8",
-    "published": "2026-11-29T22:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919225437-3685.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919225437-3685.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "679cffe755bc684e",
-    "title": "OL : \"Tu changes alors que les choses se passent bien\", l'amertume de Niakhaté sur Fonseca après la défaite",
-    "summary": "Après le choc du soir entre l'Olympique Lyonnais et l'AS Monaco, Khalis Merah a pris la parole pour évoquer la performance de son équipe.",
-    "summary_short": "Après le choc du soir entre l'Olympique Lyonnais et l'AS Monaco, Khalis Merah a pris la parole pour évoquer la performance de son équipe.",
-    "content": "Après le choc du soir entre l'Olympique Lyonnais et l'AS Monaco, Khalis Merah a pris la parole pour évoquer la performance de son équipe.",
-    "paragraphs": [
-      "Après le choc du soir entre l'Olympique Lyonnais et l'AS Monaco, Khalis Merah a pris la parole pour évoquer la performance de son équipe."
-    ],
-    "key_points": [
-      "Après le choc du soir entre l'Olympique Lyonnais et l'AS Monaco, Khalis Merah a pris la parole pour évoquer la performance de son équipe."
-    ],
-    "telegram_summary": "Après le choc du soir entre l'Olympique Lyonnais et l'AS Monaco, Khalis Merah a pris la parole pour évoquer la performance de son équipe.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-tu-changes-alors-que-les-choses-se-passent-bien-l-amertume-de-niakhate-sur-fonseca-apres-la-defaite-1012216",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-tu-changes-alors-que-les-choses-se-passent-bien-l-amertume-de-niakhate-sur-fonseca-apres-la-defaite-1012216",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=679cffe755bc684e",
-    "published": "2026-11-29T22:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012216/411843/1200-L-ol-tu-changes-alors-que-les-choses-se-passent-bien-l-amertume-de-niakhat-sur-fonseca-aprs-la-dfaite.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012216/411843/1200-L-ol-tu-changes-alors-que-les-choses-se-passent-bien-l-amertume-de-niakhat-sur-fonseca-aprs-la-dfaite.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e0ae590dce9b8acc",
-    "title": "OL : Carlos Vicens débriefe le revers frustrant des Lyonnais face à l'AS Monaco",
-    "summary": "Carlos Vicens a analysé la défaite de l'Olympique Lyonnais face à l'AS Monaco (1-3), ce dimanche 29 novembre.",
-    "summary_short": "Carlos Vicens a analysé la défaite de l'Olympique Lyonnais face à l'AS Monaco (1-3), ce dimanche 29 novembre.",
-    "content": "Carlos Vicens a analysé la défaite de l'Olympique Lyonnais face à l'AS Monaco (1-3), ce dimanche 29 novembre.",
-    "paragraphs": [
-      "Carlos Vicens a analysé la défaite de l'Olympique Lyonnais face à l'AS Monaco (1-3), ce dimanche 29 novembre."
-    ],
-    "key_points": [
-      "Carlos Vicens a analysé la défaite de l'Olympique Lyonnais face à l'AS Monaco (1-3), ce dimanche 29 novembre."
-    ],
-    "telegram_summary": "Carlos Vicens a analysé la défaite de l'Olympique Lyonnais face à l'AS Monaco (1-3), ce dimanche 29 novembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-carlos-vicens-debriefe-le-revers-frustrant-des-lyonnais-face-a-l-as-monaco-547490.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-carlos-vicens-debriefe-le-revers-frustrant-des-lyonnais-face-a-l-as-monaco-547490.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0ae590dce9b8acc",
-    "published": "2026-11-29T22:23:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "760c012c27c3f237",
-    "title": "Les notes d’OL-Monaco",
-    "summary": "Y a-t-il quelque chose que Vanderson ne sache pas faire sur un terrain ?",
-    "summary_short": "Y a-t-il quelque chose que Vanderson ne sache pas faire sur un terrain ?",
-    "content": "Y a-t-il quelque chose que Vanderson ne sache pas faire sur un terrain ?",
-    "paragraphs": [
-      "Y a-t-il quelque chose que Vanderson ne sache pas faire sur un terrain ?"
-    ],
-    "key_points": [
-      "Y a-t-il quelque chose que Vanderson ne sache pas faire sur un terrain ?"
-    ],
-    "telegram_summary": "Y a-t-il quelque chose que Vanderson ne sache pas faire sur un terrain ?",
-    "link": "https://www.sofoot.com/articles/les-notes-dol-monaco",
-    "source_url": "https://www.sofoot.com/articles/les-notes-dol-monaco",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=760c012c27c3f237",
-    "published": "2026-11-29T22:18:27+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29225917/15454013.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/29225917/15454013.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "7d32b6c9b4475729",
-    "title": "OL : la sortie très étonnante de Carlos Vicens après la semaine compliquée",
-    "summary": "Battus par Monaco après avoir déjà déçu en Ligue Europa face à Lillestrøm, les Lyonnais traversent une semaine compliquée. Pourtant, au moment d’analyser cette nouvelle contre-performance, Carlos (…)",
-    "summary_short": "Battus par Monaco après avoir déjà déçu en Ligue Europa face à Lillestrøm, les Lyonnais traversent une semaine compliquée. Pourtant, au moment d’analyser cette nouvelle contre-performance, Carlos (…)",
-    "content": "Battus par Monaco après avoir déjà déçu en Ligue Europa face à Lillestrøm, les Lyonnais traversent une semaine compliquée. Pourtant, au moment d’analyser cette nouvelle contre-performance, Carlos (…)",
-    "paragraphs": [
-      "Battus par Monaco après avoir déjà déçu en Ligue Europa face à Lillestrøm, les Lyonnais traversent une semaine compliquée. Pourtant, au moment d’analyser cette nouvelle contre-performance, Carlos (…)"
-    ],
-    "key_points": [
-      "Battus par Monaco après avoir déjà déçu en Ligue Europa face à Lillestrøm, les Lyonnais traversent une semaine compliquée.",
-      "Pourtant, au moment d’analyser cette nouvelle contre-performance, Carlos (…)"
-    ],
-    "telegram_summary": "Battus par Monaco après avoir déjà déçu en Ligue Europa face à Lillestrøm, les Lyonnais traversent une semaine compliquée. Pourtant, au moment d’analyser cette nouvelle contre-performance, Carlos (…)",
-    "link": "https://www.footmercato.net/a6829010397960125175-ol-la-sortie-tres-etonnante-de-carlos-vicens-apres-la-semaine-tres-compliquee",
-    "source_url": "https://www.footmercato.net/a6829010397960125175-ol-la-sortie-tres-etonnante-de-carlos-vicens-apres-la-semaine-tres-compliquee",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7d32b6c9b4475729",
-    "published": "2026-11-29T22:16:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d1deed912161badd",
-    "title": "AS Monaco : La satisfaction du buteur Matthis Abline après le joli coup des Monégasques face à l'OL",
-    "summary": "La réaction de Matthis Abline, attaquant de l'AS Monaco, après la belle victoire des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "summary_short": "La réaction de Matthis Abline, attaquant de l'AS Monaco, après la belle victoire des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "content": "La réaction de Matthis Abline, attaquant de l'AS Monaco, après la belle victoire des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "paragraphs": [
-      "La réaction de Matthis Abline, attaquant de l'AS Monaco, après la belle victoire des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre."
-    ],
-    "key_points": [
-      "La réaction de Matthis Abline, attaquant de l'AS Monaco, après la belle victoire des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre."
-    ],
-    "telegram_summary": "La réaction de Matthis Abline, attaquant de l'AS Monaco, après la belle victoire des Monégasques sur la pelouse de l'OL (1-3), ce dimanche 29 novembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-la-satisfaction-du-buteur-matthis-abline-apres-le-joli-coup-des-monegasques-face-a-l-ol-547489.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-la-satisfaction-du-buteur-matthis-abline-apres-le-joli-coup-des-monegasques-face-a-l-ol-547489.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d1deed912161badd",
-    "published": "2026-11-29T22:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261010214749-6346.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261010214749-6346.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
