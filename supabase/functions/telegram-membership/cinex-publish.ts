@@ -11,7 +11,7 @@ const now=()=>new Date().toISOString();
 const eq=(a:any,b:any)=>String(a)===String(b);
 const esc=(s:string)=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const menu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📋 Mes listes"},{text:"➕ Créer une liste"}],[{text:"🕘 Historique"},{text:"📊 Statut"}]],resize_keyboard:true,is_persistent:true};
-class Review extends Error{}
+export class Review extends Error{}
 async function db(t:string,q:R={},method="GET",data?:any,prefer="return=representation"):Promise<R[]>{
  if(!TABLES.has(t)||!URL||!KEY)throw Error("publish_db_unavailable");
  const u=new URLSearchParams();for(const [k,v] of Object.entries(q))u.set(k,String(v));
@@ -91,7 +91,8 @@ export function cleanText(raw:string,entities:R[]=[],enabled=true){
   else if(e.type==="text_link"&&/^(?:clique(?:z)? ici|rejoindre|t[eé]l[eé]charger|lien|canal|dossier|voir ici|join|subscribe)$/i.test(source.slice(e.offset,e.offset+e.length).trim()))intervals.push([e.offset,e.offset+e.length]);
  }
  let text=source;
- for(const [a,b] of intervals.sort((x,y)=>y[0]-x[0]))text=text.slice(0,a)+text.slice(b);
+ const merged:Array<[number,number]>=[];for(const span of intervals.sort((a,b)=>a[0]-b[0])){const last=merged.at(-1);if(last&&span[0]<=last[1])last[1]=Math.max(last[1],span[1]);else merged.push(span);}
+ for(const [a,b] of merged.reverse())text=text.slice(0,a)+text.slice(b);
  return text.split("\n").map(l=>{
   if(credits.test(l))return l.trimEnd();
   const cleaned=l.replace(/(?:https?:\/\/|tg:\/\/|www\.|(?:t\.me|telegram\.me|telegram\.dog)\/)[^\s<>()]+/gi,"")
@@ -230,7 +231,8 @@ async function processTask(api:Api,j:R,t:R){
  if(t.kind==="simple"){
   await checkChannel(api,c,"distribution");
   for(const i of t.items){
-   const markup=!l.clean&&i.markup?.inline_keyboard?.every((r:R[])=>r.every(b=>b.url))?i.markup:undefined;
+   const existing=!l.clean&&i.markup?.inline_keyboard?.every((r:R[])=>r.every(b=>b.url))?i.markup.inline_keyboard:[];
+   const buttons=[...existing,...(i.custom_buttons||[]).map((b:R)=>[b])];const markup=buttons.length?kb(buttons):undefined;
    await receipt(j,t.chat,"item:"+i.id,()=>sendItem(api,t.chat,i,l,markup),i,markup);
   }
   return;
@@ -334,17 +336,20 @@ async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];assertContent(items,l);
  const first=items.find((x:R)=>x.kind==="poster"||x.kind==="text")||items[0];
  await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+(l.mode==="smart"?"Archivage permanent et boutons vérifiés ; "+(l.hours?l.hours+" h":"sans retrait"):"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("✅ Publier maintenant",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("❌ Annuler","pub:cancel")]]));
- await sendItem(api,s.owner_id,first,l);
+ await sendItem(api,s.owner_id,first,l,first.custom_buttons?.length?kb(first.custom_buttons.map((b:R)=>[b])):undefined);
 }
 export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const cb=update.callback_query,m=update.message||cb?.message;
  if(m?.chat?.type!=="private")return false;
  const uid=cb?.from?.id||m.from?.id;if(uid!==m.chat.id||!Number.isSafeInteger(uid))return false;
- const txt=String(m.text||"").trim(),cmd=txt.replace(/@[A-Za-z0-9_]+(?=\s|$)/,"");
- const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/menu":"pub:menu"} as R)[cmd]||"";
+ const txt=String(m.text||"").trim(),cmd=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
+ const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
+ if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid))await change(current,"idle",{});return false;}
  if(!relevant&&(!current||!["name","collect","schedule"].includes(current.state)||(!m.text&&!classify(m))))return false;
+ if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
  if(!await owner(api,uid))return false;
+ if(relevant){const ar=await fetch(URL+"/rest/v1/cinex_archive_sessions?owner_id=eq."+uid+"&state=in.(collecting,choosing,running)&select=state",{headers:{apikey:KEY,Authorization:"Bearer "+KEY}});if(!ar.ok)throw Error("archive_session_check_failed");if((await ar.json()).length){await say(api,uid,"Un archivage est actif. Termine-le ou utilise /annuler_archivage avant de publier.");return true;}}
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
  if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal",menu);return true;}
@@ -360,11 +365,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(top[1]==="list"){await listMenu(api,uid,l);return true;}
   if(top[1]==="remove"){await say(api,uid,"Supprimer la liste "+l.name+" ? Les publications existantes restent intactes.",kb([[btn("Confirmer","pub:delete:"+l.id),btn("Annuler","pub:list:"+l.id)]]));return true;}
   if(top[1]==="delete"){await db("lists",{id:"eq."+l.id,owner_id:"eq."+uid},"PATCH",{active:false,updated_at:now()});await showLists(api,uid);return true;}
-  if(top[1]==="send"){s=await begin(uid,"collect",{list:l,items:[]});await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("❌ Annuler","pub:cancel")]]));return true;}
+  if(top[1]==="send"){s=await begin(uid,"collect",{list:l,items:[]});await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document. /bouton Nom | https://adresse pour ajouter un bouton au dernier message.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("❌ Annuler","pub:cancel")]]));return true;}
   const p={...l};delete p.owner_id;delete p.updated_at;delete p.active;
   if(top[1]==="duplicate"){delete p.id;p.name=shorten(l.name,52)+" copie";}s=await begin(uid,"edit",p);await editPanel(api,s);return true;
  }
- if(!s){await say(api,uid,"Ouvre /listes pour commencer.");return true;}
+ if(!s){if(!relevant)return false;await say(api,uid,"Ouvre /listes pour commencer.");return true;}
  if(s.state==="name"&&!relevant&&m.text&&!cmd.startsWith("/")){
   const name=txt.trim();if(!name||name.length>60)throw new Review("Nom de 1 à 60 caractères.");
   s=await change(s,"edit",{...s.payload,name});await editPanel(api,s);return true;
@@ -383,7 +388,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="confirm"&&s.state==="preview"){
    assertContent(p.items,p.list);
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
-   const j=await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:p.list,items:p.items,state:"queued",run_at:p.run_at||now(),stats:{}},"resolution=ignore-duplicates,return=representation");
+   await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:p.list,items:p.items,state:"queued",run_at:p.run_at||now(),stats:{}},"resolution=ignore-duplicates,return=representation");
    await change(s,"idle",{});await say(api,uid,p.run_at?"✅ Publication programmée.":"✅ Publication déclenchée.");
    if(!p.run_at)background(kick(s.nonce));return true;
   }
@@ -415,6 +420,8 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   return true;
  }
  if(s.state==="collect"&&!cb){
+  if(cmd==="/annuler"||cmd==="/annuler_archivage"){await change(s,"idle",{});await say(api,uid,"Brouillon annulé.");return true;}
+  if(cmd.startsWith("/bouton ")){const parts=cmd.slice(8).split("|").map(x=>x.trim());if(parts.length!==2||!parts[0]||parts[0].length>60||!/^https:\/\/[^\s]+$/.test(parts[1]))throw new Review("Format : /bouton Nom | https://adresse");const items=s.payload.items||[];if(s.payload.list.mode!=="simple"||!items.length)throw new Review("Ajoute un contenu dans une liste simple avant le bouton.");const i=items[items.length-1],buttons=i.custom_buttons||[];if(buttons.length>=8)throw new Review("Maximum 8 boutons personnalisés.");await change(s,"collect",{...s.payload,items:[...items.slice(0,-1),{...i,custom_buttons:[...buttons,{text:parts[0],url:parts[1]}]}]});await say(api,uid,"Bouton ajouté au dernier message.");return true;}
   if(cmd==="/terminer"||txt==="✅ Terminer et archiver"){assertContent(s.payload.items||[],s.payload.list);s=await change(s,"preview",s.payload);await preview(api,s);return true;}
   if(cmd.startsWith("/"))return false;
   const i=normalizedItem(m);if(!i){await say(api,uid,"Message non pris en charge ou protégé.");return true;}
