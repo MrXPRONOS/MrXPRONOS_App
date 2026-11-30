@@ -1,5 +1,5 @@
-import {stateLabel,expectedRange,missingArchiveLabels} from "./cinex-manager-ui.ts";
-import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures} from "./cinex-text.ts";
+import {stateLabel,missingArchiveLabels,archivePhaseLabel} from "./cinex-manager-ui.ts";
+import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures,mergeSourceSignatures} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, TelegramFailure, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
 type Row = Record<string, any>;
@@ -11,7 +11,7 @@ const MAIN="@CineXFilms_vf";
 const DB_URL=Deno.env.get("SUPABASE_URL")||"";
 const DB_KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
 const MENU={...managerMenu,keyboard:[...managerMenu.keyboard,[{text:"✅ Terminer et archiver"},{text:"❌ Annuler"}]]};
-const TABLES=new Set(["sources","destinations","sessions","receipts","keyboard_snapshots"]);
+const TABLES=new Set(["sources","destinations","sessions","receipts","keyboard_snapshots","events"]);
 const now=()=>new Date().toISOString();
 const id=(x:any)=>String(x??"");
 const eq=(a:any,b:any)=>id(a)===id(b);
@@ -20,7 +20,7 @@ const rows=(r:any)=>Array.isArray(r)?r:[];
 class Review extends Error {}
 async function db(table:string, query:Row={}, method="GET", data?:any, prefer="return=representation"):Promise<Row[]>{
  if(!TABLES.has(table)||!DB_URL||!DB_KEY)throw new Error("archive_database_unavailable");
- const u=new URL(DB_URL+"/rest/v1/cinex_archive_"+table);
+ const u=new URL(DB_URL+"/rest/v1/"+(table==="events"?"cinex_manager_events":"cinex_archive_"+table));
  for(const [k,v] of Object.entries(query))u.searchParams.set(k,String(v));
  const r=await fetch(u,{method,headers:{apikey:DB_KEY,Authorization:"Bearer "+DB_KEY,"Content-Type":"application/json",Prefer:prefer},body:data===undefined?undefined:JSON.stringify(data),signal:AbortSignal.timeout(9000)});
  if(!r.ok)throw new Error("archive_db_"+r.status);
@@ -249,7 +249,8 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }
  if(!eq(work.source,source.chat_id)||!eq(work.dest,dest.chat_id)||!eq(work.poster,p.source_message)||work.unique!==p.unique)throw new Review("La route d’archivage a changé ; aucun nouvel envoi.");
  if(!archivePhaseRetryable(work))throw new Review("Une écriture précédente reste incertaine ; aucun renvoi automatique.");
- let signatures:string[]=[];try{signatures=normalizeSignatures(JSON.parse(await setting("archive_signatures")||"[]"));}catch{}
+ let globalSignatures:string[]=[];try{globalSignatures=normalizeSignatures(JSON.parse(await setting("archive_signatures")||"[]"));}catch{}
+ const signatures=mergeSourceSignatures(globalSignatures,source.cleanup_signatures);
  if(work.phase==="cover"){
   await save({...work,phase:"cover_inflight"});
   let cover:Row;
@@ -352,8 +353,8 @@ async function answer(api:Api,cb:any){if(cb)try{await api("answerCallbackQuery",
 function active(s:Row){return s&&["collecting","choosing","running"].includes(s.state);}
 function stateText(s:Row){
  if(!s)return "Aucun lot. Utilise /archivage.";
- const items=s.payload?.items||[],r=s.payload?.result||{};
- return "📦 "+stateLabel(s.state)+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nVidéos : "+items.filter((x:Row)=>x.kind==="video").length+
+ const items=s.payload?.items||[],r=s.payload?.result||{},groups=groupItems(items).groups,w=s.payload?.work;
+ return "📦 "+stateLabel(s.state)+(w?"\nÉtape : "+archivePhaseLabel(w.phase):"")+(s.state==="running"?"\nAffiche "+Math.min(groups.length,Number(s.payload.cursor||0)+1)+"/"+groups.length+(w?.phase==="video"?" · vidéo "+Math.min(w.pending?.length||0,Number(w.index||0)+1)+"/"+(w.pending?.length||0):""):"")+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nVidéos : "+items.filter((x:Row)=>x.kind==="video").length+
  "\nArchivées : "+(r.saved||0)+" · Retirées : "+(r.removed||0)+" · Conservées : "+(r.kept||0)+" · Déjà traitées : "+(r.already||0)+(r.notes?.length?"\n"+r.notes.slice(0,12).join("\n"):"");
 }
 async function nextChoice(api:Api,s:Row){
@@ -447,12 +448,43 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  if(download&&!cb)return serveDownload(api,m,download[1]);
  const command=txt.replace(/@[A-Za-z0-9_]+(?=\s|$)/,"");
  const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
- const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer)(?:\s|$)/.test(action);
+ const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
  const f=media(m);
  if(!known&&!f)return false;
  if(!await owner(api,uid)){if(cb)await answer(api,cb);return false;}
  await answer(api,cb);
  let s=await session(uid);
+ if(action==="/signatures_source"||action==="arc:sigmenu"){
+  const list=await routes();
+  await send(api,uid,"Signatures promotionnelles par canal. Elles s’ajoutent aux règles globales ; les crédits sont conservés.",{inline_keyboard:[...list.map(x=>[{text:x.title+" ("+normalizeSignatures(x.cleanup_signatures).length+")",callback_data:"arc:sig:"+x.code}]),[{text:"Retour",callback_data:"arc:status"}]]});return true;
+ }
+ if(String(action).startsWith("arc:sig:")){
+  const code=String(action).split(":")[2],source=(await routes()).find(r=>r.code===code);
+  if(!source){await send(api,uid,"Canal introuvable.",MENU);return true;}
+  const lines=normalizeSignatures(source.cleanup_signatures);
+  await send(api,uid,source.title+"\n"+(lines.join("\n")||"Aucune signature locale.")+"\nPour remplacer ces règles, envoie /signature_source "+code+" | première signature puis une signature exacte par ligne. Utilise - après | pour vider.",{inline_keyboard:[[{text:"Retour",callback_data:"arc:sigmenu"}]]});return true;
+ }
+ if(/^\/signature_source(?:\s|$)/.test(action)&&!cb){
+  const match=String(action).match(/^\/signature_source\s+([a-zA-Z0-9_-]+)\s*\|\s*([\s\S]*)$/);
+  if(!match){await send(api,uid,"Format : /signature_source code | signature exacte",MENU);return true;}
+  const source=(await routes()).find(r=>r.code===match[1]);
+  if(!source){await send(api,uid,"Canal introuvable.",MENU);return true;}
+  if(s?.state==="running"){await send(api,uid,"Termine l’archivage en cours avant de modifier les règles.",MENU);return true;}
+  const lines=match[2].trim()==="-"?[]:match[2].split("\n").map(x=>x.trim()).filter(Boolean);
+  if(lines.length>30||lines.some(x=>x.length>200)){await send(api,uid,"Maximum 30 signatures de 200 caractères par canal.",MENU);return true;}
+  const patched=await db("sources",{code:"eq."+source.code},"PATCH",{cleanup_signatures:normalizeSignatures(lines)});
+  await send(api,uid,patched.length===1?"✅ Signatures enregistrées pour "+source.title+".":"Configuration non confirmée.",MENU);return true;
+ }
+ if(action==="/journal_archivage"||/^arc:journal:\d+$/.test(String(action))){
+  const page=Math.min(10000,Math.max(0,Number(String(action).split(":")[2])||0)),size=10;
+  const src=await routes();
+  const rows=await db("events",{scope:"in.(archive_session,archive_receipt)",or:"(owner_id.eq."+uid+",and(scope.eq.archive_receipt,owner_id.is.null))",select:"id,occurred_at,scope,event,owner_id,current_state,detail",order:"id.desc",offset:page*size,limit:size+1});
+  const lines=rows.slice(0,size).map(x=>{
+   const channel=src.find(r=>eq(r.chat_id,x.detail?.source_chat));
+   return new Date(x.occurred_at).toISOString().slice(0,19).replace("T"," ")+" · "+(x.scope==="archive_receipt"?"Reçu vidéo":"Lot")+" · "+stateLabel(x.current_state)+(channel?" · "+channel.title.slice(0,45):"")+(Number.isInteger(x.detail?.cursor)?" · étape "+x.detail.cursor:"");
+  });
+  await send(api,uid,"📒 Journal des archives — page "+(page+1)+"\n"+(lines.join("\n")||"Aucun événement.")+"\nLes références privées et les clés d’accès ne sont pas affichées.",{inline_keyboard:[[...(page>0?[{text:"◀",callback_data:"arc:journal:"+(page-1)}]:[]),...(rows.length>size?[{text:"▶",callback_data:"arc:journal:"+(page+1)}]:[]),{text:"Retour",callback_data:"arc:status"}]]});return true;
+ }
  if(action==="/droits_archivage"||action==="arc:rights"){
   const src=await routes(),ds=await destinations(),codes=new Set((s?.payload?.items||[]).map((i:Row)=>i.category));
   const relevant=src.filter(x=>codes.size?codes.has(x.code):x.code==="films");
