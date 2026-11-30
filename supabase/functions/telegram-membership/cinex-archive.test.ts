@@ -32,3 +32,20 @@ Deno.test("missing numbers across seasons without assumed season lengths",()=>{
  equal(missingArchiveLabels(["Partie 2"],4),["Partie 1","Partie 3","Partie 4"]);
  equal(missingArchiveLabels(["S01E05"]),[]);
 });
+
+import {verifyChannel,safeMarkup,preservesKeyboard} from "./cinex-archive.ts";
+Deno.test("permission verification separates original and destination operations",async()=>{
+ const source={chat_id:"-1001234567890",username:"sample",title:"Source",is_private:false};
+ const dest={chat_id:"-1001234567891",title:"Private",is_private:true};
+ const api=async(method:string,data:Record<string,any>)=>method==="getChat"?{id:data.chat_id,type:"channel",...(data.chat_id===source.chat_id?{username:"sample"}:{})}:{status:"administrator",can_post_messages:data.chat_id===dest.chat_id,can_edit_messages:false};
+ equal((await verifyChannel(api,source,true)).rights.post,false);
+ equal((await verifyChannel(api,dest,false)).rights.post,true);
+ let refused=false;try{await verifyChannel(async(method,data)=>method==="getChat"?{id:data.chat_id,type:"channel"}:{status:"administrator"},dest,false);}catch(e){refused=String(e).includes("Publier des messages");}equal(refused,true);
+});
+Deno.test("existing duplicate URLs and all original labels are preserved",()=>{
+ const old={inline_keyboard:[[{text:"A",url:"https://example.org"},{text:"B",url:"https://example.org"}],[{text:"C",callback_data:"abc"}]]};
+ const result=safeMarkup(old,[[{text:"Dupe",url:"https://example.org"},{text:"New",url:"https://example.com"}]]);
+ equal(result.inline_keyboard.slice(0,2),old.inline_keyboard);
+ equal(preservesKeyboard(result,{inline_keyboard:[...old.inline_keyboard,[{url:"https://example.com",text:"New"}]]}),true);
+ equal(preservesKeyboard(result,{inline_keyboard:[old.inline_keyboard[0]]}),false);
+});
