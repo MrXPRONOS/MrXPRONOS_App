@@ -93,10 +93,12 @@ export function labelsFor(group:Row){
   const ids=evidence.map(x=>{
    const ep=episode(x);
    if(ep&&ep.base===base&&(!season||ep.season===Number(season[1])))return {kind:"episode",label:"S"+String(ep.season).padStart(2,"0")+"E"+String(ep.ep).padStart(2,"0")};
+   const epShort=x.match(/^(.*) (?:episode|ep) (\d{1,3})$/);
+   if(season&&epShort&&epShort[1]===base)return {kind:"episode",label:"S"+String(Number(season[1])).padStart(2,"0")+"E"+String(Number(epShort[2])).padStart(2,"0")};
    const pt=part(x);
    if(pt&&pt.base===base&&(!range||pt.n<=Number(range[1])))return {kind:"part",label:"Partie "+pt.n};
    const n=x.match(/^(.*) (\d{1,3})$/);
-   if(range&&n&&n[1]===base&&Number(n[2])>=1&&Number(n[2])<=Number(range[1]))return {kind:"part",label:"Partie "+Number(n[2])};
+   if((range||vs.length>1)&&n&&n[1]===base&&Number(n[2])>=1&&Number(n[2])<=(range?Number(range[1]):40))return {kind:"part",label:"Partie "+Number(n[2])};
    return x===heading||x===base?{kind:"film",label:"Film"}:null;
   }).filter(Boolean) as {kind:string,label:string}[];
   const numbered=ids.filter(i=>i.kind!=="film");
@@ -175,7 +177,7 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
   // Forward from the EXACT original source message, not merely a similarly titled file.
   const copy=await api("forwardMessage",{chat_id:dest.chat_id,from_chat_id:source.chat_id,message_id:v.source_message,disable_notification:true});
   const actual=media(copy);
-  if(!eq(copy.chat?.id,dest.chat_id)||actual?.kind!=="video"||actual.unique!==v.unique||(v.size&&actual.size!==v.size)||!copy.message_id)throw new Review("Document archivé différent de l’original.");
+  if(!eq(copy.chat?.id,dest.chat_id)||copy.forward_origin?.type!=="channel"||!eq(copy.forward_origin.chat?.id,source.chat_id)||!eq(copy.forward_origin.message_id,v.source_message)||actual?.kind!=="video"||actual.unique!==v.unique||(v.size&&actual.size!==v.size)||!copy.message_id)throw new Review("Document archivé différent de l’original.");
   if(copy.message_id<=cover.message_id)throw new Review("Ordre des messages d’archive invalide.");
   const record=await receiptPatch(source.chat_id,v.source_message,"photo_saved",{stage:"saved",archive_video:copy.message_id});
   saved.push({...record,label:labels[i].label,original:v});
@@ -222,8 +224,8 @@ async function nextChoice(api:Api,s:Row){
 }
 function wait(p:Promise<any>){const runtime=(globalThis as any).EdgeRuntime;if(runtime?.waitUntil)runtime.waitUntil(p);else p.catch(()=>{});}
 async function launch(api:Api,s:Row){
- await send(api,s.owner_id,"▶️ Archivage déclenché maintenant. Le bot traite les fichiers sélectionnés, sans compte personnel. /statut_archivage",MENU);
  wait(processBatch(api,s).catch(()=>console.error("cinex_archive_processing_interrupted")));
+ await send(api,s.owner_id,"▶️ Archivage déclenché maintenant. Le bot traite les fichiers sélectionnés, sans compte personnel. /statut_archivage",MENU);
 }
 async function closeBatch(api:Api,s:Row){
  const plan=groupItems(s.payload.items||[]);
