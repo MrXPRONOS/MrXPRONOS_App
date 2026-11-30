@@ -1,3 +1,4 @@
+import {stateLabel} from "./cinex-manager-ui.ts";
 import {cleanText,styleText,remapFormatting} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
@@ -249,7 +250,7 @@ function active(s:Row){return s&&["collecting","choosing","running"].includes(s.
 function stateText(s:Row){
  if(!s)return "Aucun lot. Utilise /archivage.";
  const items=s.payload?.items||[],r=s.payload?.result||{};
- return "📦 "+s.state+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nVidéos : "+items.filter((x:Row)=>x.kind==="video").length+
+ return "📦 "+stateLabel(s.state)+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nVidéos : "+items.filter((x:Row)=>x.kind==="video").length+
  "\nArchivées : "+(r.saved||0)+" · Retirées : "+(r.removed||0)+" · Conservées : "+(r.kept||0)+" · Déjà traitées : "+(r.already||0)+(r.notes?.length?"\n"+r.notes.slice(0,12).join("\n"):"");
 }
 async function nextChoice(api:Api,s:Row){
@@ -364,8 +365,17 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   await send(api,uid,stateText(s),MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
-  if(s&&["collecting","choosing"].includes(s.state))await cas(s,{state:"cancelled"});
-  await send(api,uid,s?.state==="running"?"Traitement déjà lancé ; impossible d’annuler une opération en cours.":"Lot annulé ou aucun lot actif.",MENU);return true;
+  if(s&&["collecting","choosing"].includes(s.state)){
+   await send(api,uid,"Abandonner ce lot d’archivage ? Aucun message des canaux ne sera supprimé.",{inline_keyboard:[[{text:"Confirmer",callback_data:"arc:cancel:"+s.batch_id.slice(0,8)},{text:"Conserver",callback_data:"arc:keep:"+s.batch_id.slice(0,8)}]]});return true;
+  }
+  await send(api,uid,s?.state==="running"?"Traitement déjà lancé ; impossible d’annuler une opération en cours.":"Aucun lot actif.",MENU);return true;
+ }
+ if(String(action).startsWith("arc:cancel:")||String(action).startsWith("arc:keep:")){
+  const [,op,tag]=String(action).split(":");
+  if(!s||s.batch_id.slice(0,8)!==tag||!["collecting","choosing"].includes(s.state)){await send(api,uid,"Ce menu a expiré.",MENU);return true;}
+  if(op==="cancel"){const n=await cas(s,{state:"cancelled"});await send(api,uid,n?"Lot annulé.":"État modifié.",MENU);}
+  else{await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);}
+  return true;
  }
  if(action==="/terminer"){
   if(s?.state!=="collecting"){await send(api,uid,stateText(s),MENU);return true;}
