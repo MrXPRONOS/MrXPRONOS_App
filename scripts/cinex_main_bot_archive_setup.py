@@ -1,0 +1,80 @@
+"""Production setup: extend only the verified principal bot's existing webhook."""
+import hashlib
+import json
+import os
+import urllib.request
+import urllib.error
+
+EXPECTED_ID = 8586885516
+EXPECTED_NAME = "mrxpronos_canal_bot"
+URL = "https://nhwafcpndlufzzxexikh.supabase.co/functions/v1/telegram-membership"
+COMMANDS = [
+    {"command":"menu","description":"Menu principal CinéX"},
+    {"command":"archivage","description":"Archiver des affiches et vidéos"},
+    {"command":"terminer","description":"Terminer le lot et lancer l’archivage"},
+    {"command":"statut_archivage","description":"Voir le résultat de l’archivage"},
+    {"command":"annuler_archivage","description":"Annuler le lot en attente"},
+]
+
+def post(url, payload, headers=None):
+    request = urllib.request.Request(url, data=json.dumps(payload).encode(),
+        headers={"Content-Type":"application/json", **(headers or {})}, method="POST")
+    try:
+        with urllib.request.urlopen(request,timeout=25) as result:
+            return json.load(result)
+    except urllib.error.HTTPError as exc:
+        raise RuntimeError("HTTP "+str(exc.code)) from None
+    except Exception:
+        raise RuntimeError("Connexion indisponible") from None
+
+def call(token, method, payload=None):
+    result=post("https://api.telegram.org/bot"+token+"/"+method,payload or {})
+    if result.get("ok") is not True:
+        raise RuntimeError("Telegram "+method+" refusé")
+    return result.get("result")
+
+def main():
+    token=None
+    for name in ("TELEGRAM_BOT_TOKEN","FOOTBALL_NEWS_BOT_TOKEN","MRXPRONOS_CANAL_BOT_TOKEN"):
+        candidate=os.getenv(name,"").strip()
+        if not candidate:
+            continue
+        try:
+            me=call(candidate,"getMe")
+        except RuntimeError:
+            continue
+        if me.get("id")==EXPECTED_ID and me.get("username","").lower()==EXPECTED_NAME:
+            token=candidate;break
+    if not token:
+        raise RuntimeError("Le bot principal exact n'est pas disponible")
+    secret="mx_"+hashlib.sha256(token.encode()).hexdigest()[:48]
+    current=call(token,"getWebhookInfo")
+    if current.get("url") not in ("",URL):
+        raise RuntimeError("Webhook différent : aucun remplacement automatique")
+    report=post(URL,{"cinex_archive_preflight":True},{"X-Telegram-Bot-Api-Secret-Token":secret})
+    if not report.get("ok") or report.get("bot","").lower()!=EXPECTED_NAME or report.get("source_count")!=12:
+        raise RuntimeError("Prévol du webhook et inventaire non confirmés")
+    admins=call(token,"getChatAdministrators",{"chat_id":"@CineXFilms_vf"})
+    creators=[a["user"]["id"] for a in admins if a.get("status")=="creator" and not a["user"].get("is_bot")]
+    if len(creators)!=1:
+        raise RuntimeError("Propriétaire unique non confirmé")
+    user=creators[0]
+    scope={"type":"chat","chat_id":user}
+    previous=call(token,"getMyCommands",{"scope":scope}) or []
+    replacement={c["command"]:c for c in previous}
+    replacement.update({c["command"]:c for c in COMMANDS})
+    call(token,"setMyCommands",{"scope":scope,"commands":list(replacement.values())})
+    call(token,"setChatMenuButton",{"chat_id":user,"menu_button":{"type":"commands"}})
+    allowed=set(current.get("allowed_updates") or [])
+    allowed.update(("chat_join_request","message","callback_query","channel_post","edited_channel_post"))
+    call(token,"setWebhook",{"url":URL,"secret_token":secret,
+        "allowed_updates":sorted(allowed),"drop_pending_updates":False,"max_connections":1})
+    verified=call(token,"getWebhookInfo")
+    if verified.get("url")!=URL or not allowed.issubset(set(verified.get("allowed_updates") or [])):
+        raise RuntimeError("Webhook non confirmé")
+    confirmed=call(token,"getMyCommands",{"scope":scope}) or []
+    if not {c["command"] for c in COMMANDS}.issubset({c["command"] for c in confirmed}):
+        raise RuntimeError("Menu propriétaire non confirmé")
+    print("MAIN_BOT_ARCHIVE_READY",json.dumps({"bot":"@"+EXPECTED_NAME,"source_count":report["source_count"],"configured_count":report["configured_count"],"destination_count":report["destination_count"],"allowed_updates":sorted(allowed),"commands_verified":True},ensure_ascii=False))
+if __name__=="__main__":
+    main()
