@@ -44,3 +44,18 @@ export function shouldRunTask(stats:R,index:number,chat:unknown){
 export function confirmationAvailable(job:R){
  return job.state==="queued"&&job.paused===true&&job.cursor===0&&job.stats?.phase==="preflight_ready";
 }
+
+export const themes=["films","series","anime","sport","crypto","autre"];
+export function channelTheme(c:R){return themes.includes(c.category_override)?c.category_override:theme(c.title,c.username);}
+export function sortFavorites<T extends R>(rows:T[]){return [...rows].sort((a,b)=>Number(!!b.favorite)-Number(!!a.favorite)||String(a.name).localeCompare(String(b.name),"fr",{sensitivity:"base"}));}
+export function changeTargets(targets:unknown,chat:string,inventory:R[]){
+ if(!Array.isArray(targets)||!inventory.some(c=>String(c.chat_id)===chat&&c.role==="distribution"))throw Error("Destination non autorisée.");
+ const next=new Set(targets.map(String));if(next.has(chat))next.delete(chat);else next.add(chat);
+ if(next.size>100)throw Error("Maximum 100 canaux.");
+ return [...next];
+}
+export function copyPublication(j:R,l:R){
+ if(!Array.isArray(j.items)||!j.items.length||!l.active||String(j.list_id)!==String(l.id)||String(j.owner_id)!==String(l.owner_id))throw Error("Publication ou liste indisponible.");
+ // Copy content only. Never inherit previous delivery receipts, timestamps or permissions.
+ return {list:structuredClone(l),items:structuredClone(j.items)};
+}
