@@ -29,7 +29,7 @@ jobs:
       - run: python -m unittest discover -s tests -p 'test_owner_archive_queue.py' -v
         working-directory: telegram-film-relay
   process:
-    if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.CINEX_OWNER_ARCHIVE_ENABLED == 'true' }}
+    if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.CINEX_ARCHIVE_ENABLED == 'true' && vars.CINEX_ARCHIVE_DELETE_APPROVED == 'true' && vars.CINEX_RIGHTS_VERIFIED == 'true' }}
     needs: tests
     runs-on: ubuntu-latest
     timeout-minutes: 120
