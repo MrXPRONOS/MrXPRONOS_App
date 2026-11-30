@@ -105,20 +105,22 @@ export function extractMetadata(text:string){
  }
  return fields;
 }
-export function styledEntities(text:string,original:R[]=[]){
+export function styledEntities(text:string,original:R[]=[],preserveLinks=false){
  const automatic:R[]=[];let pos=0,first=true,quote=false;
  const add=(type:string,offset:number,length:number)=>{if(length>0)automatic.push({type,offset,length});};
  for(const line of text.split("\n")){
   const start=pos;pos+=line.length+1;const t=line.trim(),at=start+line.indexOf(t);if(!t)continue;
   if(first){first=false;add("bold",at,t.length);continue;}
   const m=t.match(meta);
-  if(m){const colon=t.indexOf(":");add("bold",at,colon+1);quote=/synopsis|r[eé]sum[eé]|description/i.test(m[1]);const valueAt=t.indexOf(m[2],colon+1);if(m[2])add(quote?"blockquote":"italic",at+valueAt,m[2].length);}
+  if(m){const colon=t.indexOf(":");quote=/synopsis|r[eé]sum[eé]|description/i.test(m[1]);if(quote){add("blockquote",at,t.length);}else{add("bold",at,colon+1);const valueAt=t.indexOf(m[2],colon+1);if(m[2])add("italic",at+valueAt,m[2].length);}}
   else if(credits.test(t))add("italic",at,t.length);
   else if(quote||t.length>100)add("blockquote",at,t.length);
  }
  const overlaps=(a:R,b:R)=>a.offset<b.offset+b.length&&b.offset<a.offset+a.length;
- const kept=original.filter(e=>formatting.has(e.type)&&!automatic.some(a=>overlaps(a,e)));
- return [...automatic,...kept].sort((a,b)=>a.offset-b.offset||b.length-a.length);
+ const links=new Set(["text_link","url","mention","text_mention","email","phone_number","hashtag","cashtag","bot_command"]);
+ const kept=original.filter(e=>(formatting.has(e.type)||(preserveLinks&&links.has(e.type)))&&Number.isInteger(e.offset)&&Number.isInteger(e.length)&&e.offset>=0&&e.length>0&&e.offset+e.length<=text.length);
+ const additions=automatic.filter(a=>!kept.some(e=>overlaps(a,e)));
+ return [...additions,...kept].sort((a,b)=>a.offset-b.offset||b.length-a.length);
 }
 export function styleText(raw:string){
  const lines=raw.split("\n").map(x=>x.trim());let title=false,quote=false;
