@@ -351,8 +351,31 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  let stats={...j.stats,notes:[...(j.stats?.notes||[])],completed:[...(j.stats?.completed||[])],failed_tasks:[...(j.stats?.failed_tasks||[])]};
  try{
   if(!await owner(api,j.owner_id))throw new Review("Propriétaire non confirmé.");
+  if(stats.phase==="preflight"){
+   const plan=preflightTargets(j.config),idx=Number(stats.preflight_cursor||0);
+   try{
+    if(idx<plan.length){
+     const entry=plan[idx],c=(await channels()).find(x=>eq(x.chat_id,entry.chat));
+     if(!c)throw new Review("Canal absent de l’inventaire.");
+     await checkChannel(api,c,entry.role,entry.role==="distribution"&&!!j.config.hours);
+     stats.preflight_cursor=idx+1;
+     await updateJob(j,{state:"queued",stats});return j.id;
+    }
+    if(j.config.mode==="smart")await radarStock(api);
+   }catch(e){
+    if(e instanceof Hold||classifyFailure(e)==="rate_limit"){const pause=await safetyState();await updateJob(j,{state:"queued",run_at:new Date(Math.max(Date.now()+60000,pause.cooldown)).toISOString(),stats});return;}
+    stats.notes.push(e instanceof Review?e.message:"Prévol indisponible.");
+    await updateJob(j,{state:"review",stats});
+    await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
+   }
+   stats.phase="preflight_ready";stats.preflight_at=now();
+   await updateJob(j,{state:"queued",paused:true,stats});
+   await say(api,j.owner_id,"✅ Prévol réussi : "+plan.length+" destinations vérifiées"+(j.config.mode==="smart"?", connexion CineRadar confirmée":"")+". Aucune diffusion n’a encore eu lieu.",kb([[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)],[btn("Annuler","pub:canceljob:"+j.id)]]));
+   return;
+  }
+  if(stats.phase==="preflight_ready"){await updateJob(j,{state:"queued",paused:true,stats});return;}
   const ts=tasks(j);const t=ts[j.cursor];
-  if(t&&!stats.completed.includes(j.cursor))try{await processTask(api,j,t);stats.completed.push(j.cursor);stats.failed_tasks=stats.failed_tasks.filter((n:number)=>n!==j.cursor);}catch(e){
+  if(t&&shouldRunTask(stats,j.cursor,t.chat))try{await processTask(api,j,t);stats.completed.push(j.cursor);stats.failed_tasks=stats.failed_tasks.filter((n:number)=>n!==j.cursor);}catch(e){
    if(e instanceof Hold||classifyFailure(e)==="rate_limit"){const pause=await safetyState();await updateJob(j,{state:"queued",run_at:new Date(Math.max(Date.now()+60000,pause.cooldown)).toISOString(),stats});return;}
    stats.notes.push(e instanceof Review?e.message:"Envoi incertain ; aucun renvoi automatique.");
    if(!stats.failed_tasks.includes(j.cursor))stats.failed_tasks.push(j.cursor);
@@ -360,6 +383,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   }
   stats.ok=stats.completed.length;stats.failed=stats.failed_tasks.length;
   const done=j.cursor+1>=ts.length;
+  if(done)delete stats.retry_chat;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed?"partial":"complete"):"queued",stats});
   if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):""));
   else return j.id;
@@ -387,7 +411,7 @@ async function preview(api:Api,s:R){
  const gs=l.mode==="smart"?smartGroups(items):[];
  const notes=gs.map((g:R)=>{const absent=missingNumbers(g.videos.map((v:R)=>v.verified_label));return shorten(g.poster.raw||"Affiche",80)+" : "+g.videos.length+" vidéo(s)"+(absent.length?" — numéros manquants "+absent.slice(0,12).join(", "):"");});
  const all=await channels(),targets=all.filter(c=>l.targets.some((id:any)=>eq(id,c.chat_id))).map(c=>c.title);
- await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+targets.slice(0,20).join(", ")+(targets.length>20?" …":"")+"\n"+notes.slice(0,12).join("\n")+"\n"+(l.mode==="smart"?"Archives permanentes. Suppression actuellement suspendue jusqu’à certification.":"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("👁 Examiner tous les contenus",action(s,"inspect","0"))],[btn("⚙ Nettoyage : "+(l.clean?"oui":"non"),action(s,"draftclean")),btn("Style : "+(l.style?"oui":"non"),action(s,"draftstyle"))],[btn("✅ Publier maintenant",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("↩ Revenir au lot",action(s,"resume"))],[btn("❌ Annuler","pub:cancel")]]));
+ await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+targets.slice(0,20).join(", ")+(targets.length>20?" …":"")+"\n"+notes.slice(0,12).join("\n")+"\n"+(l.mode==="smart"?"Archives permanentes. Suppression actuellement suspendue jusqu’à certification.":"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("👁 Examiner tous les contenus",action(s,"inspect","0"))],[btn("⚙ Nettoyage : "+(l.clean?"oui":"non"),action(s,"draftclean")),btn("Style : "+(l.style?"oui":"non"),action(s,"draftstyle"))],[btn("✅ Vérifier avant publication",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("↩ Revenir au lot",action(s,"resume"))],[btn("❌ Annuler","pub:cancel")]]));
 }
 export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const cb=update.callback_query,m=update.message||cb?.message;
@@ -432,26 +456,76 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(raw==="pub:new"){if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon est ouvert. Termine-le ou annule-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"name",{name:"",mode:"simple",targets:[],archive_chat:null,hours:null,clean:false,style:false,silent:false});await say(api,uid,"Quel nom souhaites-tu donner à la liste ?");return true;}
  if(raw==="pub:history"){
   const jobs=await db("jobs",{owner_id:"eq."+uid,order:"created_at.desc",limit:10});
-  await say(api,uid,jobs.length?"🕘 Dernières publications":"Aucune publication.",kb(jobs.map(j=>[btn(shorten(j.config.name,30)+" · "+j.state,"pub:job:"+j.id)])));return true;
+  await say(api,uid,jobs.length?"🕘 Dernières publications":"Aucune publication.",kb(jobs.map(j=>[btn(shorten(j.config.name,30)+" · "+(j.stats?.phase==="preflight_ready"?"À confirmer":stateLabel(j.state,j.paused)),"pub:job:"+j.id)])));return true;
  }
- const jobAction=String(raw).match(/^pub:(job|canceljob|retryjob):([a-f0-9-]{36})$/);
+ const jobAction=String(raw).match(/^pub:(job|canceljob|retryjob|pausejob|resumejob|confirmjob|expiry|retrychoose|retrych):([a-f0-9-]{36})(?::(-?\d+))?$/);
  if(jobAction){
   const j=(await db("jobs",{id:"eq."+jobAction[2],owner_id:"eq."+uid,limit:1}))[0];
   if(!j){await say(api,uid,"Publication introuvable.");return true;}
+  if(jobAction[1]==="confirmjob"){
+   if(!confirmationAvailable(j)){await say(api,uid,"Prévol expiré ou publication déjà confirmée.");return true;}
+   const age=Date.now()-Date.parse(j.stats.preflight_at||"");
+   if(!Number.isFinite(age)||age>15*60000||age<0){
+    const reset=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq.queued",paused:"eq.true",cursor:"eq.0"},"PATCH",{paused:false,run_at:now(),stats:{...j.stats,phase:"preflight",preflight_cursor:0},updated_at:now()});
+    if(reset.length)background(kick(j.id));await say(api,uid,"Le prévol a expiré. Nouvelle vérification avant confirmation.");return true;
+   }
+   const scheduled=j.stats.scheduled_at?Date.parse(j.stats.scheduled_at):NaN;
+   if(j.stats.scheduled_at&&(!Number.isFinite(scheduled)||scheduled<=Date.now())){
+    await say(api,uid,"L’heure programmée est passée. Annule ce lot et programme-le de nouveau.");return true;
+   }
+   const res=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq.queued",paused:"eq.true",cursor:"eq.0"},"PATCH",{paused:false,run_at:j.stats.scheduled_at||now(),stats:{...j.stats,phase:"publish"},updated_at:now()});
+   if(res.length&&!j.stats.scheduled_at)background(kick(j.id));
+   await say(api,uid,res.length?(j.stats.scheduled_at?"✅ Programmation confirmée.":"✅ Diffusion confirmée."):"État du lot modifié.");return true;
+  }
+  if(jobAction[1]==="pausejob"||jobAction[1]==="resumejob"){
+   if(!["queued","running"].includes(j.state)||j.stats?.phase==="preflight_ready"){await say(api,uid,"Ce lot ne peut pas être suspendu ou repris de cette façon.");return true;}
+   const pause=jobAction[1]==="pausejob";
+   const res=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"in.(queued,running)",paused:"eq."+(!pause)},"PATCH",{paused:pause});
+   if(res.length&&!pause)background(kick(j.id));
+   await say(api,uid,res.length?(pause?"Lot suspendu après l’étape déjà engagée.":"Lot repris."):"État déjà modifié.",kb([[btn("Retour au lot","pub:job:"+j.id)]]));return true;
+  }
   if(jobAction[1]==="canceljob"){
    const cancelled=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq.queued",cursor:"eq.0"},"PATCH",{state:"cancelled",updated_at:now()});
    await say(api,uid,cancelled.length?"Programmation annulée.":"Déjà démarrée : aucune annulation automatique.");return true;
   }
-  if(jobAction[1]==="retryjob"){
+  if(jobAction[1]==="expiry"){
+   const page=Math.max(0,Number(jobAction[3])||0),size=8;
+   const rows=await db("expiry",{job_id:"eq."+j.id,order:"due_at.asc,chat_id.asc,message_id.asc",offset:page*size,limit:size+1});
+   const all=await channels(),visible=rows.slice(0,size);
+   const lines=visible.map(x=>(all.find(c=>eq(c.chat_id,x.chat_id))?.title||"Canal archivé")+" · "+new Date(x.due_at).toISOString().slice(0,16).replace("T"," ")+" UTC · "+stateLabel(x.state));
+   await say(api,uid,"Échéances — page "+(page+1)+"\n"+(lines.join("\n")||"Aucune échéance sur cette page.")+"\nRetraits automatiques suspendus.",kb([[...(page>0?[btn("◀","pub:expiry:"+j.id+":"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:expiry:"+j.id+":"+(page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
+  }
+  if(jobAction[1]==="retrychoose"){
+   if(!["partial","review"].includes(j.state)||j.stats?.phase!=="publish"){await say(api,uid,"Aucune reprise par canal disponible.");return true;}
+   const ts=tasks(j),ids=[...new Set((j.stats?.failed_tasks||[]).map((i:number)=>String(ts[i]?.chat||"")).filter(Boolean))];
+   const all=await channels(),pg=paginate(ids,Number(jobAction[3])||0,10);
+   await say(api,uid,"Canaux avec tâches échouées — "+ids.length,kb([...pg.rows.map(id=>[btn(shorten(all.find(c=>eq(c.chat_id,id))?.title||"Destination",45),"pub:retrych:"+j.id+":"+id)]),[...(pg.page>0?[btn("◀","pub:retrychoose:"+j.id+":"+(pg.page-1))]:[]),...(pg.page+1<pg.pages?[btn("▶","pub:retrychoose:"+j.id+":"+(pg.page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
+  }
+  if(jobAction[1]==="retryjob"||jobAction[1]==="retrych"){
    if(!["partial","review"].includes(j.state)){await say(api,uid,"Ce lot n'est pas relançable.");return true;}
    const uncertain=await db("receipts",{job_id:"eq."+j.id,stage:"neq.confirmed",limit:1});
    if(uncertain.length){await say(api,uid,"Envoi incertain : réconciliation manuelle nécessaire, aucun doublon.");return true;}
-   const retry=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq."+j.state},"PATCH",{state:"queued",cursor:0,run_at:now(),updated_at:now()});
+   const stats={...j.stats};
+   if(stats.phase==="preflight"||stats.phase==="preflight_ready"){stats.phase="preflight";stats.preflight_cursor=0;}
+   if(jobAction[1]==="retrych"){
+    const ts=tasks(j),chat=String(jobAction[3]||"");
+    if(stats.phase!=="publish"||!(stats.failed_tasks||[]).some((i:number)=>eq(ts[i]?.chat,chat))){await say(api,uid,"Canal sans échec identifié.");return true;}
+    stats.retry_chat=chat;
+   }else delete stats.retry_chat;
+   const retry=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq."+j.state},"PATCH",{state:"queued",paused:false,cursor:0,stats,run_at:now(),updated_at:now()});
    if(retry.length)background(kick(j.id));await say(api,uid,retry.length?"Reprise des tâches non confirmées.":"État modifié.");return true;
   }
   const ex=await db("expiry",{job_id:"eq."+j.id,order:"due_at.asc",limit:100});
   const totals=Object.fromEntries(["pending","running","deleted","review","expired"].map(st=>[st,ex.filter(x=>x.state===st).length]));
-  await say(api,uid,j.config.name+" · "+j.state+"\nÉtapes confirmées : "+(j.stats?.completed?.length||j.stats?.ok||0)+"\nÀ vérifier : "+(j.stats?.failed_tasks?.length||j.stats?.failed||0)+"\nÉchéances (100 premières) : "+JSON.stringify(totals)+(j.stats?.notes?.length?"\n"+j.stats.notes.slice(-5).join("\n"):""),kb([...(j.state==="queued"&&j.cursor===0?[[btn("Annuler la programmation","pub:canceljob:"+j.id)]]:[]),...(["review","partial"].includes(j.state)?[[btn("Relancer les échecs sûrs","pub:retryjob:"+j.id)]]:[]),[btn("Retour","pub:history")]]));return true;
+  const confirmed=j.stats?.completed?.length||j.stats?.ok||0,failed=j.stats?.failed_tasks?.length||j.stats?.failed||0;
+  let total=0;try{total=tasks(j).length;}catch{}
+  const percent=total?Math.floor(100*confirmed/total):0;
+  await say(api,uid,j.config.name+" · "+(j.stats?.phase==="preflight_ready"?"À confirmer":stateLabel(j.state,j.paused))+"\n"+(j.stats?.phase==="preflight"?"Prévol : "+(j.stats.preflight_cursor||0)+"/"+preflightTargets(j.config).length+"\n":"")+"Progression : "+"█".repeat(Math.min(10,Math.floor(percent/10)))+"░".repeat(Math.max(0,10-Math.floor(percent/10)))+" "+percent+" %\nÉtapes confirmées : "+confirmed+"/"+total+"\nÀ vérifier : "+failed+"\nÉchéances (100 premières) : "+Object.entries(totals).map(([k,v])=>stateLabel(k)+" "+v).join(" · ")+(j.stats?.notes?.length?"\n"+j.stats.notes.slice(-5).join("\n"):""),kb([
+   ...(confirmationAvailable(j)?[[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)]]:[]),
+   ...(["queued","running"].includes(j.state)&&j.stats?.phase!=="preflight_ready"?[[btn(j.paused?"Reprendre ce lot":"Suspendre ce lot","pub:"+(j.paused?"resumejob:":"pausejob:")+j.id)]]:[]),
+   ...(j.state==="queued"&&j.cursor===0?[[btn("Annuler le lot non démarré","pub:canceljob:"+j.id)]]:[]),
+   ...(["review","partial"].includes(j.state)?[[btn("Relancer les échecs sûrs","pub:retryjob:"+j.id)],...(j.stats?.phase==="publish"?[[btn("Choisir un canal à relancer","pub:retrychoose:"+j.id+":0")]]:[])]:[]),
+   [btn("Voir les échéances","pub:expiry:"+j.id+":0")],[btn("Actualiser","pub:job:"+j.id),btn("Retour","pub:history")]]));return true;
  }
  const top=String(raw).match(/^pub:(list|send|edit|duplicate|remove|delete):([a-f0-9-]{36})$/);
  if(top){
@@ -475,7 +549,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(s.state==="schedule"&&!relevant&&m.text&&!cmd.startsWith("/")){
   const match=txt.match(/^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})$/);const time=match?Date.parse(match[1]+"T"+match[2]+":00Z"):NaN;
   if(!Number.isFinite(time)||time<Date.now()+60000||time>Date.now()+30*86400000){await say(api,uid,"Date UTC invalide. Format : AAAA-MM-JJ HH:MM (dans les 30 prochains jours).");return true;}
-  s=await change(s,"preview",{...s.payload,run_at:new Date(time).toISOString()});await say(api,uid,"Programmé pour "+s.payload.run_at,kb([[btn("✅ Confirmer la programmation",action(s,"confirm"))],[btn("Annuler","pub:cancel")]]));return true;
+  s=await change(s,"preview",{...s.payload,run_at:new Date(time).toISOString()});await say(api,uid,"Programmé pour "+s.payload.run_at,kb([[btn("✅ Vérifier la programmation",action(s,"confirm"))],[btn("Annuler","pub:cancel")]]));return true;
  }
  const a=String(raw).match(/^pub:([a-f0-9]{8}):([a-z]+)(?::(.*))?$/);
  if(a&&a[1]!==nonce(s)){await say(api,uid,"Ce menu a expiré. Ouvre /listes.");return true;}
@@ -495,11 +569,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(p.list.targets.length>=15&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires. Confirme expressément cette diffusion massive.",kb([[btn("Confirmer tous ces canaux",action(s,"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
    const all=await channels();for(const id of p.list.targets){const c=all.find(x=>eq(x.chat_id,id));if(!c||c.role!=="distribution")throw new Review("Destination non autorisée.");}
    if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
-   if(p.list.targets.length<=5){for(const id of p.list.targets)await checkChannel(api,all.find(x=>eq(x.chat_id,id))!,"distribution",!!p.list.hours);if(p.list.mode==="smart")await checkChannel(api,all.find(x=>eq(x.chat_id,p.list.archive_chat))!,"archive");}
+   preflightTargets(p.list);
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
-   await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:p.list,items:p.items,state:"queued",run_at:p.run_at||now(),stats:{}},"resolution=ignore-duplicates,return=representation");
-   await change(s,"idle",{});await say(api,uid,p.run_at?"✅ Publication programmée.":"✅ Publication déclenchée.");
-   if(!p.run_at)background(kick(s.nonce));return true;
+   await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:p.list,items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null}},"resolution=ignore-duplicates,return=representation");
+   await change(s,"idle",{},true);await say(api,uid,"Vérification de toutes les destinations lancée. Tu recevras la confirmation finale avant toute diffusion.",kb([[btn("Voir la progression","pub:job:"+s.nonce)]]));
+   background(kick(s.nonce));return true;
   }
   if(!["edit","name"].includes(s.state)){await say(api,uid,"Action indisponible.");return true;}
   if(op==="name"){await change(s,"name",p);await say(api,uid,"Envoie le nouveau nom.");return true;}
