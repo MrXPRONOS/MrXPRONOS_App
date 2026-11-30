@@ -11,7 +11,7 @@ const KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
 const BOT=8586885516;
 const FOLDER="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
 const STOCK_HASH="57b1f0a97d7db124ab9f72f470f7d63b92960e06b876397795e5780f5c5cc2b8";
-const TABLES=new Set(["channels","lists","sessions","jobs","receipts","expiry","settings","events","drafts"]);
+const TABLES=new Set(["channels","lists","sessions","jobs","receipts","expiry","settings","events","drafts","list_backups"]);
 const now=()=>new Date().toISOString();
 const eq=(a:any,b:any)=>String(a)===String(b);
 const esc=(s:string)=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
@@ -24,9 +24,9 @@ async function db(t:string,q:R={},method="GET",data?:any,prefer="return=represen
  if(!r.ok)throw Error("publish_db_"+r.status);
  return r.status===204?[]:await r.json();
 }
-async function workspaceRpc(name:"cinex_save_draft_v16"|"cinex_restore_draft_v16",body:R){
+async function workspaceRpc(name:"cinex_save_draft_v16"|"cinex_restore_draft_v16"|"cinex_backup_lists_v18"|"cinex_restore_list_copy_v18",body:R){
  const res=await fetch(URL+"/rest/v1/rpc/"+name,{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify(body),signal:AbortSignal.timeout(10000)});
- if(!res.ok)throw new Review("Brouillon modifié, indisponible ou limite de 50 atteinte.");
+ if(!res.ok)throw new Review("Opération de sauvegarde ou de restauration refusée ; vérifie les destinations et l’état du brouillon.");
  return await res.json();
 }
 const btn=(text:string,callback_data:string)=>({text,callback_data});
@@ -56,7 +56,7 @@ const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
 async function showLists(api:Api,uid:number,page=0,query=""){
  const all=sortFavorites(await lists(uid)),ls=searchLists(all,query),p=paginate(ls,page);
- await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("➕ Créer une liste","pub:new"),btn("Brouillons","pub:drafts:0")],[btn("Catégories des canaux","pub:categories:0"),btn("🏠 Menu","pub:menu")]]));
+ await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("➕ Créer une liste","pub:new"),btn("Brouillons","pub:drafts:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("🏠 Menu","pub:menu")]]));
 }
 async function showDrafts(api:Api,uid:number,page=0){
  page=Math.min(10000,Math.max(0,Math.floor(page)||0));const size=10;
@@ -458,6 +458,30 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
  if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal"+(s&&s.state!=="idle"?"\nUn brouillon est conservé.":""),menu);return true;}
+ if(raw==="pub:backupnew"){
+  const created=await workspaceRpc("cinex_backup_lists_v18",{p_owner:uid,p_reason:"manual"});
+  await say(api,uid,created?"✅ Sauvegarde créée dans la base privée.":"Aucune liste active à sauvegarder.",kb([[btn("Voir les sauvegardes","pub:backups:0")]]));return true;
+ }
+ const backups=String(raw).match(/^pub:backups:(\d+)$/);
+ if(backups){
+  const page=Math.min(10000,Number(backups[1])),size=10;
+  const rows=await db("list_backups",{owner_id:"eq."+uid,select:"id,created_at,reason",order:"created_at.desc,id.desc",offset:page*size,limit:size+1});
+  await say(api,uid,"🔐 Sauvegardes des listes — page "+(page+1)+"\nSauvegarde automatique quotidienne ; restauration en nouvelle liste, sans écraser l’ancienne.",kb([...rows.slice(0,size).map(x=>[btn(new Date(x.created_at).toISOString().slice(0,16).replace("T"," ")+" · "+(x.reason==="daily"?"Auto":"Manuelle"),"pub:backup:"+x.id+":0")]),[...(page>0?[btn("◀","pub:backups:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:backups:"+(page+1))]:[]),btn("Retour","pub:lists")],[btn("Sauvegarder maintenant","pub:backupnew")]]));return true;
+ }
+ const backup=String(raw).match(/^pub:(backup|restore|restoreok):([a-f0-9-]{36}):(\d+)$/);
+ if(backup){
+  const b=(await db("list_backups",{owner_id:"eq."+uid,id:"eq."+backup[2],limit:1}))[0];
+  if(!b||!Array.isArray(b.lists))throw new Review("Sauvegarde introuvable.");
+  if(backup[1]==="backup"){
+   const size=10,p=paginate(b.lists,Number(backup[3]),size);
+   await say(api,uid,"Sauvegarde du "+new Date(b.created_at).toISOString().slice(0,16).replace("T"," ")+" · "+b.lists.length+" listes",kb([...p.rows.map((l:R,i:number)=>[btn(shorten(l.name,40)+" · "+(l.targets?.length||0)+" canaux","pub:restore:"+b.id+":"+(p.page*size+i))]),[...(p.page>0?[btn("◀","pub:backup:"+b.id+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:backup:"+b.id+":"+(p.page+1))]:[]),btn("Retour","pub:backups:0")]]));return true;
+  }
+  const l=b.lists[Number(backup[3])];if(!l)throw new Review("Liste sauvegardée introuvable.");
+  if(backup[1]==="restore"){await say(api,uid,"Restaurer "+l.name+" en nouvelle liste ? Aucun contenu Telegram ni liste existante ne sera modifié.",kb([[btn("Confirmer la copie","pub:restoreok:"+b.id+":"+backup[3]),btn("Retour","pub:backup:"+b.id+":0")]]));return true;}
+  const id=await workspaceRpc("cinex_restore_list_copy_v18",{p_owner:uid,p_backup:b.id,p_list:l.id});
+  const restored=await listBy(uid,String(id));if(!restored)throw new Review("Restauration à vérifier.");
+  await listMenu(api,uid,restored);return true;
+ }
  if(/^pub:drafts:\d+$/.test(String(raw))){await showDrafts(api,uid,Number(String(raw).split(":").at(-1)));return true;}
  if(/^pub:categories:\d+$/.test(String(raw))){await showCategories(api,uid,Number(String(raw).split(":").at(-1)));return true;}
  const cat=String(raw).match(/^pub:cat:(-100\d+)(?::(films|series|anime|sport|crypto|autre|auto))?$/);
