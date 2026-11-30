@@ -17,6 +17,7 @@ COMMANDS = [
     {"command":"programmations","description":"Publications actives et programmées"},
     {"command":"calendrier","description":"Calendrier des échéances"},
     {"command":"brouillons","description":"Brouillons sauvegardés"},
+    {"command":"episodes","description":"Nombre attendu en archivage : /episodes 8"},
     {"command":"controle","description":"État et contrôle du gestionnaire"},
     {"command":"suspendre","description":"Suspendre les opérations"},
     {"command":"reprendre","description":"Reprendre les publications"},
