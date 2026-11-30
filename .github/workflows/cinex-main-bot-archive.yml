@@ -26,9 +26,11 @@ jobs:
       - uses: denoland/setup-deno@v2
         with:
           deno-version: v2.x
-      - run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts
-      - run: deno test --allow-env supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts
-      - run: python3 -m py_compile scripts/cinex_main_bot_archive_setup.py
+      - run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts supabase/functions/telegram-membership/cinex-control.test.ts
+      - run: deno test --allow-env supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts supabase/functions/telegram-membership/cinex-control.test.ts
+      - run: python3 -m py_compile scripts/cinex_main_bot_archive_setup.py telegram-film-relay/film_relay/manager_interlock.py telegram-film-relay/film_relay/ten_video_rotation.py telegram-film-relay/film_relay/public_video_retention.py telegram-film-relay/film_relay/legacy_archive_repair.py
+      - run: python3 -m unittest discover -s tests -p 'test_manager_interlock.py' -v
+        working-directory: telegram-film-relay
   deploy:
     if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' }}
     needs: tests
