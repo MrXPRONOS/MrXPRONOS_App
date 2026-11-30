@@ -7,7 +7,7 @@ export function paginate<T>(rows:T[],page:number,size=12){
  const at=Math.max(0,Math.min(pages-1,Number.isFinite(page)?Math.floor(page):0));
  return {page:at,pages,rows:rows.slice(at*size,(at+1)*size)};
 }
-export const FR:Record<string,string>={queued:"En attente",running:"En cours",complete:"Terminé",partial:"Partiellement terminé",review:"À vérifier",cancelled:"Annulé",pending:"En attente",deleted:"Supprimé",expired:"Délai dépassé",collecting:"Collecte",choosing:"Choix de destination",saved:"Sauvegardé",published:"Publié",reserved:"Réservé",confirmed:"Confirmé"};
+export const FR:Record<string,string>={queued:"En attente",running:"En cours",complete:"Terminé",partial:"Partiellement terminé",review:"À vérifier",cancelled:"Annulé",pending:"En attente",deleted:"Supprimé",expired:"Délai dépassé",collecting:"Collecte",choosing:"Choix de destination",saved:"Sauvegardé",published:"Publié",reserved:"Réservé",confirmed:"Confirmé",photo_saved:"Affiche sauvegardée",idle:"Inactif",edit:"Configuration",preview:"Aperçu",schedule:"Programmation",retry:"À relancer",uncertain:"Résultat incertain",deleting:"Retrait en cours",already_gone:"Déjà absent",failed:"Échec",not_sent:"Non envoyé",inflight:"Écriture en cours"};
 export function stateLabel(state:string,paused=false){return paused?"Suspendu":FR[state]||"État à vérifier";}
 export function theme(title:unknown,username:unknown=""){
  const s=fold(String(title??"")+" "+String(username??""));
@@ -71,3 +71,5 @@ export function missingArchiveLabels(labels:string[],expected=0){
  }
  return out;
 }
+
+export function archivePhaseLabel(phase:string){const phases:Record<string,string>={cover:"Préparation de l’affiche",cover_inflight:"Envoi de l’affiche à vérifier",video:"Sauvegarde d’une vidéo",finish:"Création des boutons privés",finish_inflight:"Boutons privés à vérifier",confirm:"Validation des reçus",public:"Contrôle de l’affiche originale",public_inflight:"Modification originale à vérifier"};return phases[phase]||"Étape à vérifier";}
