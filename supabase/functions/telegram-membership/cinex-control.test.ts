@@ -160,3 +160,15 @@ Deno.test("archive media and cover inflight checkpoints cannot be replayed blind
  eq(archiveVideoRetryable(r,"b",{unique:"other"},"-1001234567890",123),false);
  eq(archiveVideoRetryable(r,"b",v,"-1001234567890",124),false);
 });
+
+import {mergeSourceSignatures} from "./cinex-text.ts";
+import {archivePhaseLabel} from "./cinex-manager-ui.ts";
+Deno.test("source signatures supplement global rules without leaking to other sources",()=>{
+ const global=Array.from({length:30},(_,i)=>"global signature "+i),local=Array.from({length:30},(_,i)=>"local signature "+i);
+ const both=mergeSourceSignatures(global,local);
+ eq(both.length,60);eq(cleanText("Film\nlocal signature 29\nCrédits : Studio X",[],true,both),"Film\n\nCrédits : Studio X");
+ eq(cleanText("Film\nlocal signature 29",[],true,mergeSourceSignatures(global,[])),"Film\nlocal signature 29");
+});
+Deno.test("archive checkpoints and receipts have explicit French labels",()=>{
+ eq(archivePhaseLabel("cover_inflight"),"Envoi de l’affiche à vérifier");eq(stateLabel("photo_saved"),"Affiche sauvegardée");eq(archivePhaseLabel("unrecognized"),"Étape à vérifier");
+});
