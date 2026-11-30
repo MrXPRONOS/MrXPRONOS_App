@@ -1,3 +1,4 @@
+import { handlePublish, publishTick, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
 
@@ -36,6 +37,7 @@ async function telegram(method: string, payload: Record<string, unknown>) {
       method: "POST",
       headers: { "Content-Type": "application/json" },
       body: JSON.stringify(payload),
+      signal: AbortSignal.timeout(20000),
     },
   );
   const body = await response.json().catch(() => ({}));
@@ -68,8 +70,10 @@ function channelLabel(request: any) {
 
 serve(async (req) => {
   if (req.method !== "POST") {
-    return json({ ok: true, service: "telegram-membership", cinex_archive: "main-bot-v1" });
+    return json({ ok: true, service: "telegram-membership", cinex_archive: "main-bot-v1", cinex_publish: "lists-v1" });
   }
+  const tick = await publishTick(req, telegram);
+  if (tick) return tick;
   const continuation = await archiveContinuation(req, telegram);
   if (continuation) return continuation;
 
@@ -98,6 +102,15 @@ serve(async (req) => {
   }
   if (!update?.chat_join_request) {
     try {
+      try {
+        if (await handlePublish(update, telegram)) return json({ ok: true, publish: true });
+      } catch (error) {
+        if (error instanceof PublishReview && (update.message || update.callback_query?.message)?.chat?.type === "private") {
+          await telegram("sendMessage", {chat_id:(update.message || update.callback_query.message).chat.id,text:error.message});
+          return json({ok:true,review:true});
+        }
+        throw error;
+      }
       if (await handleArchive(update, telegram)) return json({ ok: true, archive: true });
     } catch (error) {
       console.error("CINEX_ARCHIVE_WEBHOOK", error instanceof Error ? error.name : "error");
