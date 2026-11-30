@@ -58,9 +58,9 @@ export function groupItems(items:Row[]){
  return {groups,orphans};
 }
 function clean(s:string){
- return String(s||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/\.(mp4|mkv|avi|mov|webm|m4v)$/i,"")
+ return String(s||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/\.(mp4|mkv|avi|mov|webm|m4v)$/i,"").replace(/(^|\s)@[a-z0-9_]{3,32}\b/g,"$1")
  .replace(/\b(?:19|20)\d{2}\b/g," ").replace(/\b(?:vf|vostfr|french|multi|1080p|720p|480p|x264|x265|h264|h265|webdl|webrip|bluray|hdrip)\b/g," ")
- .replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ");
+ .replace(/[^a-z0-9]+/g," ").trim().replace(/\s+/g," ").replace(/\s+fr$/,"").trim();
 }
 function first(s:any){return String(s||"").split("\n").map(x=>x.trim()).find(Boolean)||"";}
 function episode(s:string){
@@ -68,7 +68,7 @@ function episode(s:string){
  return m?{season:Number(m[1]),ep:Number(m[2]),base:s.slice(0,m.index).trim()}:null;
 }
 function part(s:string){
- const m=s.match(/\b(?:partie|part|film|volume|pt)\s*(\d{1,3})(?:\s*(?:sur|of)\s*\d+)?$/i);
+ const m=s.match(/\b(?:partie|part|film|volume|pt|chapitre|chap)\s*(\d{1,3})(?:\s*(?:sur|of)\s*\d+)?$/i);
  return m?{n:Number(m[1]),base:s.slice(0,m.index).trim()}:null;
 }
 export function manualArchiveLabels(group:Row,raw:string):{kind:string,label:string}[]{
@@ -91,12 +91,19 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
  if(!vs.length||vs.length>40)throw new Review("Une affiche doit avoir entre 1 et 40 vidéos.");
  const heading=clean(first(p.caption));
  if(heading.length<3)throw new Review("Titre de l’affiche non identifiable.");
- const range=heading.match(/\s+(?:(?:films|parties|volumes)\s+)?1\s+(?:a|au|to)\s+(\d{1,3})$/);
+ const range=heading.match(/\s+(?:(?:films|parties|volumes|chapitres?|chap)\s+)?1\s+(?:a|au|to)\s+(\d{1,3})$/)||heading.match(/\s+(?:films|parties|volumes|chapitres?|chap)\s+1\s+(\d{1,3})$/);
  const season=heading.match(/\s+(?:saison|season|s)\s*(\d{1,2})$/);
  const pPart=part(heading),pEpisode=episode(heading);
  const base=(range?heading.slice(0,range.index):season?heading.slice(0,season.index):pPart?.base||pEpisode?.base||heading).trim();
+ // A release suffix is ignorable only when an explicit numbered range, exact
+ // base and the same suffix on every distinct filename corroborate it.
+ const chapterEvidence=vs.map((v:Row)=>{
+  const t=clean(v.name||""),m=t.match(/^(.*?)\s+(?:chapitre|chap|partie|part|volume|pt)\s+([1-9]\d{0,2})\s+(.+)$/);
+  return m&&m[1]===base&&range&&Number(m[2])<=Number(range[1])?{n:Number(m[2]),suffix:m[3]}:null;
+ });
+ const consistentRelease=!!range&&vs.length>=2&&chapterEvidence.every(Boolean)&&new Set(chapterEvidence.map(x=>x?.suffix)).size===1&&new Set(chapterEvidence.map(x=>x?.n)).size===vs.length;
  const seen=new Set<string>(),fileSeen=new Set<string>(),kinds=new Set<string>();
- const out=vs.map((v:Row)=>{
+ const out=vs.map((v:Row,index:number)=>{
   if(fileSeen.has(v.unique))throw new Review("Deux vidéos identiques dans le même lot.");
   fileSeen.add(v.unique);
   const evidence=[clean(first(v.caption)),clean(v.name||"")].filter(x=>x.length>2&&!/^(?:video|film|document|file|fichier|movie|upload)\s*\d*$/.test(x));
@@ -111,6 +118,7 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
    if((range||vs.length>1)&&n&&n[1]===base&&Number(n[2])>=1&&Number(n[2])<=(range?Number(range[1]):40))return {kind:"part",label:"Partie "+Number(n[2])};
    return x===heading||x===base?{kind:"film",label:"Film"}:null;
   }).filter(Boolean) as {kind:string,label:string}[];
+  if(consistentRelease&&chapterEvidence[index])ids.push({kind:"part",label:"Partie "+chapterEvidence[index]!.n});
   const numbered=ids.filter(i=>i.kind!=="film");
   if(new Set(numbered.map(x=>x.label)).size>1)throw new Review("Numéros contradictoires dans le titre et le fichier.");
   const result=numbered[0]||ids[0];
