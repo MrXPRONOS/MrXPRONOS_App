@@ -108,7 +108,7 @@ export function group(items:R[]){
  if(!groups.length)throw new Review("Aucune affiche.");
  return groups;
 }
-export function smartGroups(items:R[]){
+export function smartGroups(items:R[]):R[]{
  const gs=group(items);
  return gs.map(g=>{
   if(!g.videos.length||g.videos.length>40)throw new Review("Une affiche doit avoir de 1 à 40 vidéos.");
