@@ -224,7 +224,7 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
  }
  // Never rewrite an old original from a forwarded photo. Archive-only is safe.
  const currentRows=[...plan.already,...saved];
- const selected=currentRows.map(r=>({...r,label:r.label||annotated.find((v:Row)=>eq(v.source_message,r.source_message))?.label||"Vidéo"}));
+ const selected:Row[]=currentRows.map(r=>({...r,label:r.label||annotated.find((v:Row)=>eq(v.source_message,r.source_message))?.label||"Vidéo"}));
  const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+source.chat_id,message_id:"eq."+p.source_message,limit:1}))[0];
  if(!freshKeyboard(snapshot,p)){
   notes.push("Archive privée conservée ; affiche originale intacte (clavier récent non vérifié).");
