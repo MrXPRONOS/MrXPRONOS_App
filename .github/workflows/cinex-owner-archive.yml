@@ -1,0 +1,102 @@
+name: CineX - Lots archivage propriétaire
+on:
+  pull_request:
+    paths:
+      - 'telegram-film-relay/film_relay/owner_archive_queue.py'
+      - 'telegram-film-relay/tests/test_owner_archive_queue.py'
+      - 'cinecanaux/owner-archive-inbox.mjs'
+      - 'cinecanaux/tests/owner-archive-inbox.test.mjs'
+      - '.github/workflows/cinex-owner-archive.yml'
+  workflow_dispatch:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+permissions:
+  contents: read
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: node --check cinecanaux/owner-archive-inbox.mjs && node --test cinecanaux/tests/owner-archive-inbox.test.mjs
+      - run: python -m pip install -r telegram-film-relay/requirements.txt
+      - run: python -m unittest discover -s tests -p 'test_owner_archive_queue.py' -v
+        working-directory: telegram-film-relay
+  process:
+    if: ${{ github.event_name != 'pull_request' && github.ref == 'refs/heads/main' && vars.CINEX_OWNER_ARCHIVE_ENABLED == 'true' }}
+    needs: tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    concurrency:
+      group: mrx-telegram-personal-account
+      cancel-in-progress: false
+      queue: max
+    env:
+      CINEX_RESCUE_RUNTIME_FILE: /tmp/cinex-rescue-links-${{ github.run_id }}.json
+      TG_API_ID: ${{ secrets.TG_API_ID }}
+      TG_API_HASH: ${{ secrets.TG_API_HASH }}
+      TG_STRING_SESSION: ${{ secrets.TG_SESSION_STRING || secrets.TG_STRING_SESSION || secrets.TG_STREAM_SESSION }}
+      CINEX_BOT_TOKEN: ${{ secrets.FOOTBALL_NEWS_BOT_TOKEN || secrets.TELEGRAM_BOT_TOKEN }}
+      TG_PRIVATE_CHANNEL: ${{ vars.TG_PRIVATE_CHANNEL }}
+      CINEX_UNIFIED_PRIVATE_CHANNEL: ${{ vars.CINEX_UNIFIED_PRIVATE_CHANNEL }}
+      CINEX_UNIFIED_STOCK_APPROVED_SHA256: '57b1f0a97d7db124ab9f72f470f7d63b92960e06b876397795e5780f5c5cc2b8'
+      CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN }}
+      TG_PUBLIC_CHANNEL: '@CineXFilms_vf'
+      SERIES_PUBLIC_CHANNEL: ${{ vars.SERIES_PUBLIC_CHANNEL || '@seriesvf_cinex' }}
+      SERIES_PRIVATE_CHANNEL: ${{ vars.SERIES_PRIVATE_CHANNEL }}
+      DESIR_PUBLIC_CHANNEL: ${{ vars.DESIR_PUBLIC_CHANNEL || '@CineXDesirfr' }}
+      DESIR_PRIVATE_CHANNEL: ${{ vars.DESIR_PRIVATE_CHANNEL }}
+      COMEDIE_PUBLIC_CHANNEL: ${{ vars.COMEDIE_PUBLIC_CHANNEL }}
+      COMEDIE_PRIVATE_CHANNEL: ${{ vars.COMEDIE_PRIVATE_CHANNEL }}
+      ANIME_PUBLIC_CHANNEL: ${{ vars.ANIME_PUBLIC_CHANNEL || '@CineXAnimeFR' }}
+      ANIME_PRIVATE_CHANNEL: ${{ vars.ANIME_PRIVATE_CHANNEL }}
+      ACTION_PUBLIC_CHANNEL: ${{ vars.ACTION_PUBLIC_CHANNEL || '@filmsaction2026vf' }}
+      ACTION_PRIVATE_CHANNEL: ${{ vars.ACTION_PRIVATE_CHANNEL }}
+      CINEX_ARCHIVE_ENABLED: ${{ vars.CINEX_ARCHIVE_ENABLED }}
+      CINEX_ARCHIVE_DELETE_APPROVED: ${{ vars.CINEX_ARCHIVE_DELETE_APPROVED }}
+      CINEX_RIGHTS_VERIFIED: ${{ vars.CINEX_RIGHTS_VERIFIED }}
+      SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+      SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+      CINEX_FILM_FOLDER_URL: ${{ vars.CINEX_FILM_FOLDER_URL || 'https://t.me/addlist/ZmW4vfwcrMAwNzJk' }}
+      TG_RIGHTS_ATTESTED: ${{ vars.CINEX_RIGHTS_VERIFIED || 'false' }}
+      PYTHONPATH: .
+    defaults:
+      run:
+        working-directory: telegram-film-relay
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+          cache-dependency-path: telegram-film-relay/requirements.txt
+      - run: python -m pip install -r requirements.txt
+      - name: Chercher un lot prêt sans connexion à Telegram
+        id: inbox
+        run: |
+          python - <<'PY'
+          import os
+          from film_relay.radar_download_registry import RadarRegistry
+          db=RadarRegistry()
+          exists=db._query("SELECT name FROM sqlite_master WHERE type='table' AND name='cine_owner_archive_batches'").get("results")
+          pending=exists and db._query("SELECT 1 FROM cine_owner_archive_batches WHERE (state='queued' AND closed_at<=datetime('now','-1 minute')) OR (state='processing' AND updated_at<datetime('now','-4 hours')) LIMIT 1").get("results")
+          with open(os.environ["GITHUB_OUTPUT"],"a") as out:
+              out.write("pending="+("true" if pending else "false")+"\n")
+          PY
+      - name: Respecter la restriction Telegram
+        if: steps.inbox.outputs.pending == 'true'
+        env:
+          TG_PERSONAL_COOLDOWN_UNTIL_UTC: ${{ vars.TG_PERSONAL_COOLDOWN_UNTIL_UTC }}
+        run: python scripts/check_personal_cooldown.py
+      - name: Résoudre les invitations de secours
+        if: steps.inbox.outputs.pending == 'true'
+        run: python -m film_relay.rescue_links_runtime --output "$CINEX_RESCUE_RUNTIME_FILE"
+      - name: Traiter le lot explicite sans aucune suppression
+        if: steps.inbox.outputs.pending == 'true'
+        run: python -m film_relay.owner_archive_queue
