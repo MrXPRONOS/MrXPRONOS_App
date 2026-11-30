@@ -1,4 +1,4 @@
-import { handleArchive, archiveContinuation } from "./cinex-archive.ts";
+import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
 
 const TELEGRAM_BOT_TOKEN =
@@ -92,6 +92,10 @@ serve(async (req) => {
     return json({ ok: false, error: "JSON invalide" }, 400);
   }
 
+  if (update?.cinex_archive_preflight === true) {
+    try { const report = await archivePreflight(telegram); return json(report, report.ok ? 200 : 503); }
+    catch { return json({ ok: false, error: 'archive_preflight_failed' }, 503); }
+  }
   if (!update?.chat_join_request) {
     try {
       if (await handleArchive(update, telegram)) return json({ ok: true, archive: true });
