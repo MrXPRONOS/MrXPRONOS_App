@@ -187,6 +187,7 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
  const m=await write();verifyMessage(m,i,chat,markup);
  const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url)}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
+ await new Promise(resolve=>setTimeout(resolve,1100));
  return r[0];
 }
 const CF=Deno.env.get("CINEX_CF_API_TOKEN")||"";
@@ -297,6 +298,10 @@ async function expire(api:Api){
    const p=proofs.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.poster_message)&&x.proof?.urls?.includes(privateLink(r.archive_chat,r.archive_message))&&x.proof.urls.includes(a?.proof?.download));
    const v=proofs.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.message_id)&&x.proof?.unique===a?.proof?.unique);
    if(!a||!p||!v||eq(r.chat_id,r.archive_chat))throw new Review("Preuves d’archive absentes.");
+   const registered=await d1("SELECT status FROM cine_classic_links WHERE token=? LIMIT 1",[String(a.proof.download).split("d_").at(-1)]);
+   if(registered.length!==1||registered[0].status!=="published")throw new Review("Téléchargement non confirmé.");
+   const archive=await api("getChat",{chat_id:r.archive_chat});
+   if(!eq(archive.id,r.archive_chat)||archive.username||archive.type!=="channel")throw new Review("Vidéothèque non confirmée.");
    if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})===true)state="deleted";
   }catch{/* preserve original on all unverified outcomes */}
   await db("expiry",{...q,state:"eq.running"},"PATCH",{state,updated_at:now()});
@@ -315,7 +320,7 @@ async function tick(api:Api,exact?:string){
  try{
   if(!await owner(api,j.owner_id))throw new Review("Propriétaire non confirmé.");
   const ts=tasks(j);const t=ts[j.cursor];
-  if(t)try{await processTask(api,j,t);stats.ok=(stats.ok||0)+1;}catch(e){stats.failed=(stats.failed||0)+1;stats.notes.push(e instanceof Review?e.message:"Envoi incertain ; aucun renvoi automatique.");}
+  if(t)try{await processTask(api,j,t);stats.ok=(stats.ok||0)+1;}catch(e){stats.failed=(stats.failed||0)+1;stats.notes.push(e instanceof Review?e.message:"Envoi incertain ; aucun renvoi automatique.");if(!(e instanceof Review))throw e;}
   const done=j.cursor+1>=ts.length;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed?"partial":"complete"):"queued",stats});
   if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):""));
@@ -335,7 +340,7 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
 async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];assertContent(items,l);
  const first=items.find((x:R)=>x.kind==="poster"||x.kind==="text")||items[0];
- await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+(l.mode==="smart"?"Archivage permanent et boutons vérifiés ; "+(l.hours?l.hours+" h":"sans retrait"):"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("✅ Publier maintenant",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("❌ Annuler","pub:cancel")]]));
+ await say(api,s.owner_id,"Aperçu du premier contenu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+(l.mode==="smart"?"Archivage permanent et boutons vérifiés ; "+(l.hours?l.hours+" h":"sans retrait"):"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("✅ Publier maintenant",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("❌ Annuler","pub:cancel")]]));
  await sendItem(api,s.owner_id,first,l,first.custom_buttons?.length?kb(first.custom_buttons.map((b:R)=>[b])):undefined);
 }
 export async function handlePublish(update:R,api:Api):Promise<boolean>{
