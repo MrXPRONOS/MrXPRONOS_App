@@ -1,4 +1,4 @@
-import {stateLabel} from "./cinex-manager-ui.ts";
+import {stateLabel,expectedRange} from "./cinex-manager-ui.ts";
 import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
@@ -185,6 +185,18 @@ export function archivePhaseRetryable(work:Row|undefined){
 export function archiveVideoRetryable(r:Row,batch:string,v:Row,dest:any,cover:number){
  return r.stage==="photo_saved"&&r.proof?.batch_id===batch&&r.proof?.video_attempt==="not_sent"&&eq(r.destination_chat,dest)&&eq(r.archive_photo,cover)&&r.source_unique===v.unique;
 }
+async function canRetryArchive(s:Row){
+ const w=s.payload?.work;
+ if(!archivePhaseRetryable(w))return false;
+ if(w?.phase==="video"){
+  const mid=w.pending?.[Number(w.index)];
+  if(mid!==undefined){
+   const r=(await db("receipts",{source_chat:"eq."+w.source,source_message:"eq."+mid,limit:1}))[0];
+   if(r&&!(r.stage==="saved"&&r.proof?.batch_id===s.batch_id&&eq(r.archive_photo,w.cover)&&eq(r.destination_chat,w.dest)&&r.archive_video)&&!(r.stage==="photo_saved"&&r.proof?.batch_id===s.batch_id&&r.proof?.video_attempt==="not_sent"&&eq(r.archive_photo,w.cover)&&eq(r.destination_chat,w.dest)))return false;
+  }
+ }
+ return true;
+}
 function definite(e:unknown){
  return ["rate_limit","rejected","hold"].includes(classifyFailure(e));
 }
@@ -202,7 +214,10 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    if(existing.length)throw new Review("Fichier déjà présent dans une autre archive du canal.");
   }
   if(previous.length+pending.length>48)throw new Review("Trop de liens pour une seule affiche ; divise la saison ou l’œuvre.");
-  const w={phase:pending.length?"cover":"public",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes:[]};
+  const expected=Number(p.expected_count||0),allLabels=[...new Set([...previous.map(r=>r.label).filter(Boolean),...annotated.map((v:Row)=>v.label)])] as string[];
+  const absent=expectedRange(allLabels,expected);
+  const notes=absent.length?["Épisodes/parties non recensés : "+absent.slice(0,20).join(", ")]:[];
+  const w={phase:pending.length?"cover":"public",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes};
   await save(w);return null;
  }
  if(!eq(work.source,source.chat_id)||!eq(work.dest,dest.chat_id)||!eq(work.poster,p.source_message)||work.unique!==p.unique)throw new Review("La route d’archivage a changé ; aucun nouvel envoi.");
@@ -369,7 +384,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
    if(archivePhaseRetryable(current.payload.work))return await handoff();
   }
   const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes,e instanceof Review?e.message:"Interruption : aucun renvoi automatique ni suppression non vérifiée."]},continuation:null}});
-  if(final)await send(api,s.owner_id,stateText(final),{inline_keyboard:[...(archivePhaseRetryable(final.payload.work)?[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+final.batch_id.slice(0,8)}]]:[]),[{text:"Statut",callback_data:"arc:status"}]]}).catch(()=>{});
+  if(final)await send(api,s.owner_id,stateText(final),{inline_keyboard:[...(await canRetryArchive(final).catch(()=>false)?[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+final.batch_id.slice(0,8)}]]:[]),[{text:"Statut",callback_data:"arc:status"}]]}).catch(()=>{});
  }
 }
 
@@ -402,7 +417,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  if(download&&!cb)return serveDownload(api,m,download[1]);
  const command=txt.replace(/@[A-Za-z0-9_]+(?=\s|$)/,"");
  const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
- const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage)$/.test(action)||String(action).startsWith("arc:");
+ const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage)$/.test(action)||String(action).startsWith("arc:")||/^\/episodes(?:\s|$)/.test(action);
  const f=media(m);
  if(!known&&!f)return false;
  if(!await owner(api,uid)){if(cb)await answer(api,cb);return false;}
@@ -415,17 +430,26 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
   else await db("sessions",{},"POST",n);
-  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les affiches sans clavier original récent sont sauvegardées sans modification publique. Les suppressions sont suspendues jusqu’à certification.",MENU);
+  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\nPour indiquer le nombre attendu, utilise /episodes 8 après une affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les affiches sans clavier original récent sont sauvegardées sans modification publique. Les suppressions sont suspendues jusqu’à certification.",MENU);
   return true;
  }
+ if(/^\/episodes(?:\s|$)/.test(action)&&!cb){
+  if(s?.state!=="collecting"){await send(api,uid,"Ouvre /archivage et transfère une affiche avant d’indiquer le nombre d’épisodes.",MENU);return true;}
+  const count=Number(String(action).split(/\s+/)[1]);
+  if(!Number.isInteger(count)||count<0||count>120){await send(api,uid,"Format : /episodes 8 (0 pour retirer le total).",MENU);return true;}
+  const items=[...(s.payload.items||[])],poster=items.filter(x=>x.kind==="poster").sort((a,b)=>b.owner_message-a.owner_message)[0];
+  if(!poster)throw new Review("Transfère une affiche avant d’indiquer le total.");
+  const n=await cas(s,{payload:{...s.payload,items:items.map(x=>eq(x.owner_message,poster.owner_message)?{...x,expected_count:count||null}:x)}});
+  await send(api,uid,n?"Total attendu enregistré pour la dernière affiche : "+(count||"non renseigné"):"Lot modifié, réessaie.",MENU);return true;
+ }
  if(String(action).startsWith("arc:retry:")){
-  if(!s||s.state!=="review"||String(action).split(":")[2]!==s.batch_id.slice(0,8)||!archivePhaseRetryable(s.payload.work)){await send(api,uid,"Reprise refusée : écriture incertaine ou lot modifié.",MENU);return true;}
+  if(!s||s.state!=="review"||String(action).split(":")[2]!==s.batch_id.slice(0,8)||!await canRetryArchive(s)){await send(api,uid,"Reprise refusée : écriture incertaine ou lot modifié.",MENU);return true;}
   const n=await cas(s,{state:"running",payload:{...s.payload,continuation:crypto.randomUUID()}});
   if(n)await launch(api,n);return true;
  }
  if(action==="/statut_archivage"||action==="arc:status"){
   if(s?.state==="running"&&!s.payload?.continuation&&Date.now()-Date.parse(s.updated_at)>15*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
-  await send(api,uid,stateText(s),s?.state==="review"&&archivePhaseRetryable(s.payload.work)?{inline_keyboard:[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+s.batch_id.slice(0,8)}]]}:MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
+  await send(api,uid,stateText(s),s?.state==="review"&&await canRetryArchive(s).catch(()=>false)?{inline_keyboard:[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+s.batch_id.slice(0,8)}]]}:MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
   if(s&&["collecting","choosing"].includes(s.state)){
