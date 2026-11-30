@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-435f41b097652803:1X",
+    "recorded_at_utc": "2026-11-30T00:15:28+00:00",
+    "kickoff_utc": "2026-12-01T19:00:00+00:00",
+    "fixture": {
+      "home_team": "Leyton Orient",
+      "away_team": "Peterborough United",
+      "league": "English Football League One"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 84.5,
+      "odds": 1.353,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "6ce51af7d6bcb3b6b2a6aa4ea2b65b40c17373635d72f4057eabbe94b4f140da"
+}

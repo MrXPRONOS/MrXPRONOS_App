@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-d9714a630f04e9ad:UNDER_35",
+    "recorded_at_utc": "2026-11-30T00:15:28+00:00",
+    "kickoff_utc": "2026-11-30T15:00:00+00:00",
+    "fixture": {
+      "home_team": "FK Septemvri Sofia",
+      "away_team": "Levski Sofia",
+      "league": "Bulgarian First League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "d9b307abeaf40a8237c9d26c684e3a82fb97301d8ea444ddbaac6fc1cc96c653"
+}
