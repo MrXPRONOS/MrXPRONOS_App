@@ -384,7 +384,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   stats.ok=stats.completed.length;stats.failed=stats.failed_tasks.length;
   const done=j.cursor+1>=ts.length;
   if(done)delete stats.retry_chat;
-  await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed?"partial":"complete"):"queued",stats});
+  await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed||stats.completed.length<ts.length?"partial":"complete"):"queued",stats});
   if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):""));
   else return j.id;
  }catch(e){await updateJob(j,{state:"review",stats:{...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]}}).catch(()=>{});}
@@ -437,7 +437,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(relevant){const ar=await fetch(URL+"/rest/v1/cinex_archive_sessions?owner_id=eq."+uid+"&state=in.(collecting,choosing,running)&select=state",{headers:{apikey:KEY,Authorization:"Bearer "+KEY}});if(!ar.ok)throw Error("archive_session_check_failed");if((await ar.json()).length){await say(api,uid,"Un archivage est actif. Termine-le ou utilise /annuler_archivage avant de publier.");return true;}}
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
- if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal",menu);return true;}
+ if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal"+(s&&s.state!=="idle"?"\nUn brouillon est conservé.":""),menu);return true;}
  if(raw==="pub:cancel"){
   if(!s||s.state==="idle"){await showLists(api,uid);return true;}
   await say(api,uid,"Abandonner le brouillon actuel ? Cette action efface uniquement ce brouillon, jamais les publications.",kb([[btn("Confirmer l’abandon",action(s,"discard")),btn("Conserver","pub:keepdraft")]]));return true;
@@ -501,7 +501,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   }
   if(jobAction[1]==="retrychoose"){
    if(!["partial","review"].includes(j.state)||j.stats?.phase!=="publish"){await say(api,uid,"Aucune reprise par canal disponible.");return true;}
-   const ts=tasks(j),ids=[...new Set((j.stats?.failed_tasks||[]).map((i:number)=>String(ts[i]?.chat||"")).filter(Boolean))];
+   const ts=tasks(j),ids=[...new Set<string>(((j.stats?.failed_tasks||[]) as number[]).map((i:number)=>String(ts[i]?.chat||"")).filter(Boolean))];
    const all=await channels(),pg=paginate(ids,Number(jobAction[3])||0,10);
    await say(api,uid,"Canaux avec tâches échouées — "+ids.length,kb([...pg.rows.map(id=>[btn(shorten(all.find(c=>eq(c.chat_id,id))?.title||"Destination",45),"pub:retrych:"+j.id+":"+id)]),[...(pg.page>0?[btn("◀","pub:retrychoose:"+j.id+":"+(pg.page-1))]:[]),...(pg.page+1<pg.pages?[btn("▶","pub:retrychoose:"+j.id+":"+(pg.page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
   }
@@ -524,7 +524,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const confirmed=j.stats?.completed?.length||j.stats?.ok||0,failed=j.stats?.failed_tasks?.length||j.stats?.failed||0;
   let total=0;try{total=tasks(j).length;}catch{}
   const percent=total?Math.floor(100*confirmed/total):0;
-  await say(api,uid,j.config.name+" · "+(j.stats?.phase==="preflight_ready"?"À confirmer":stateLabel(j.state,j.paused))+"\n"+(j.stats?.phase==="preflight"?"Prévol : "+(j.stats.preflight_cursor||0)+"/"+preflightTargets(j.config).length+"\n":"")+"Progression : "+"█".repeat(Math.min(10,Math.floor(percent/10)))+"░".repeat(Math.max(0,10-Math.floor(percent/10)))+" "+percent+" %\nÉtapes confirmées : "+confirmed+"/"+total+"\nÀ vérifier : "+failed+"\nÉchéances (100 premières) : "+Object.entries(totals).map(([k,v])=>stateLabel(k)+" "+v).join(" · ")+(j.stats?.notes?.length?"\n"+j.stats.notes.slice(-5).join("\n"):""),kb([
+  await say(api,uid,j.config.name+" · "+(j.stats?.phase==="preflight_ready"?"À confirmer":stateLabel(j.state,j.paused))+"\n"+(j.stats?.phase==="preflight"?"Prévol : "+(j.stats.preflight_cursor||0)+"/"+preflightTargets(j.config).length+"\n":"")+"Progression : "+"█".repeat(Math.min(10,Math.floor(percent/10)))+"░".repeat(Math.max(0,10-Math.floor(percent/10)))+" "+percent+" %\nÉtapes confirmées : "+confirmed+"/"+total+"\nÀ vérifier : "+failed+" · restantes : "+Math.max(0,total-confirmed-failed)+"\nÉchéances (100 premières) : "+Object.entries(totals).map(([k,v])=>stateLabel(k)+" "+v).join(" · ")+(j.stats?.notes?.length?"\n"+j.stats.notes.slice(-5).join("\n"):""),kb([
    ...(confirmationAvailable(j)?[[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)]]:[]),
    ...(["queued","running"].includes(j.state)&&j.stats?.phase!=="preflight_ready"?[[btn(j.paused?"Reprendre ce lot":"Suspendre ce lot","pub:"+(j.paused?"resumejob:":"pausejob:")+j.id)]]:[]),
    ...(j.state==="queued"&&j.cursor===0?[[btn("Annuler le lot non démarré","pub:canceljob:"+j.id)]]:[]),
