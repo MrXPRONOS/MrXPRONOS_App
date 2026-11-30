@@ -1,5 +1,5 @@
 import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable } from "./cinex-manager-ui.ts";
-import { cleanText, styleText, remapFormatting } from "./cinex-text.ts";
+import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
 import { labelsFor, drainArchive } from "./cinex-archive.ts";
@@ -65,6 +65,7 @@ async function editPanel(api:Api,s:R){
  [btn("Choisir les canaux",action(s,"channels","0"))],
  ...(p.mode==="smart"?[[btn("Vidéothèque",action(s,"archive")),btn("Durée",action(s,"hours"))]]:[]),
  [btn("Nettoyage "+(p.clean?"✅":"❌"),action(s,"clean")),btn("Style "+(p.style?"✅":"❌"),action(s,"style"))],
+ [btn("Signatures à retirer ("+normalizeSignatures(p.cleanup_signatures).length+")",action(s,"signatures"))],
  [btn("Silencieux "+(p.silent?"✅":"❌"),action(s,"silent"))],
  [btn("✅ Enregistrer",action(s,"save")),btn("Annuler","pub:cancel")]]));
 }
@@ -87,10 +88,10 @@ function normalizedItem(m:R):R|null{
  return {...f,id:m.message_id,raw:m.caption??m.text??"",entities:m.caption_entities??m.entities??[],markup:m.reply_markup||null};
 }
 function content(i:R,l:R,limit:number){
- let t=cleanText(i.raw,i.entities,l.clean);
- // Telegram length is UTF-16. Do not silently truncate required credits.
+ const m=cleanTextDetailed(i.raw,i.entities,l.clean,l.cleanup_signatures),t=m.text;
  if(t.length>limit)throw new Review("Description trop longue ("+limit+" caractères).");
- return l.style?{text:styleText(t),parse_mode:"HTML"}:l.clean?{text:t,entities:remapFormatting(i.raw,t,i.entities)}:{text:t,entities:i.entities||[]};
+ const original=l.clean?remapFormatting(i.raw,t,i.entities,m.offsets):i.entities||[];
+ return {text:t,entities:l.style?styledEntities(t,original,!l.clean):original,parse_mode:undefined};
 }
 function assertContent(items:R[],l:R){
  if(!items.length)throw new Review("Aucun contenu reçu.");
@@ -266,7 +267,7 @@ async function processTask(api:Api,j:R,t:R){
    const a=await receipt(j,l.archive_chat,key("v"+n),()=>sendItem(api,l.archive_chat,v,l),v);
    await receipt(j,stock,key("stock-p"+n),()=>sendItem(api,stock,poster,l),poster);
    const sv=await receipt(j,stock,key("stock-v"+n),()=>sendItem(api,stock,v,l),v);
-   const dl=await radarRegister(stock,sv.message_id,cleanText(poster.raw,poster.entities,l.clean).split("\n")[0]||"Vidéo",handle);
+   const dl=await radarRegister(stock,sv.message_id,cleanText(poster.raw,poster.entities,l.clean,l.cleanup_signatures).split("\n")[0]||"Vidéo",handle);
    await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+key("v"+n),stage:"eq.confirmed"},"PATCH",{proof:{...a.proof,download:dl,stock_chat:stock,stock_message:sv.message_id}});
    return;
   }
@@ -411,7 +412,8 @@ async function preview(api:Api,s:R){
  const gs=l.mode==="smart"?smartGroups(items):[];
  const notes=gs.map((g:R)=>{const labels=g.videos.map((v:R)=>v.verified_label),expected=Number(g.poster.expected_count||0);
   const absent=[...new Set([...missingNumbers(labels),...expectedRange(labels,expected)])];
-  return shorten(g.poster.raw||"Affiche",80)+" : "+g.videos.length+(expected?"/"+expected:"")+" vidéo(s)"+(absent.length?" — numéros manquants "+absent.slice(0,12).join(", "):"");});
+  const fields=extractMetadata(cleanText(g.poster.raw,g.poster.entities,l.clean,l.cleanup_signatures));
+  return shorten(fields.titre||"Affiche",80)+(fields.langue?" · "+shorten(fields.langue,20):"")+(fields.qualite?" · "+shorten(fields.qualite,20):"")+" : "+g.videos.length+(expected?"/"+expected:"")+" vidéo(s)"+(absent.length?" — numéros manquants "+absent.slice(0,12).join(", "):"");});
  const all=await channels(),selectedChannels=all.filter(c=>l.targets.some((id:any)=>eq(id,c.chat_id))),targets=selectedChannels.map(c=>c.title);
  const themes=[...new Set(selectedChannels.map(c=>theme(c.title,c.username)))];
  const warnings=l.mode==="smart"&&themes.some(t=>["crypto","sport","autre"].includes(t))?"\n⚠️ Certains canaux ne sont pas classés cinéma : vérifie les destinataires.":"";
@@ -425,14 +427,14 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
- if(!relevant&&(!current||!["name","collect","schedule","edit_text","channel_search","list_search","expected_count"].includes(current.state)||(!m.text&&!classify(m))))return false;
+ if(!relevant&&(!current||!["name","collect","schedule","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures"].includes(current.state)||(!m.text&&!classify(m))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
  if(!await owner(api,uid))return false;
  if(["pub:control","pub:pause","pub:resume"].includes(String(raw))){
   if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
   if(raw==="pub:pause")await setSetting("manager_paused","true");
   if(raw==="pub:resume")await setSetting("manager_paused","false");
-  const ctl=await safetyState();await say(api,uid,"⚙️ Contrôle\nPublications : "+(ctl.paused?"suspendues":"autorisées")+"\nSuppression automatique : "+(ctl.deleteHeld?"suspendue (preuve directe à certifier)":"sous contrôle")+"\nAnciennes rotations : "+(ctl.legacyHeld?"suspendues":"actives")+"\nQuota Telegram : "+(ctl.cooldown>Date.now()?new Date(ctl.cooldown).toISOString():"normal"),kb([[btn("⏸ Suspendre","pub:pause"),btn("▶ Reprendre les publications","pub:resume")],[btn("🏠 Menu","pub:menu")]]));return true;
+  const ctl=await safetyState();await say(api,uid,"⚙️ Contrôle\nPublications : "+(ctl.paused?"suspendues":"autorisées")+"\nSuppression automatique : "+(ctl.deleteHeld?"suspendue (preuve directe à certifier)":"sous contrôle")+"\nAnciennes rotations : "+(ctl.legacyHeld?"suspendues":"actives")+"\nQuota Telegram : "+(ctl.cooldown>Date.now()?new Date(ctl.cooldown).toISOString():"normal"),kb([[btn("⏸ Suspendre","pub:pause"),btn("▶ Reprendre les publications","pub:resume")],[btn("Signatures d’archive","pub:arcsign")],[btn("🏠 Menu","pub:menu")]]));return true;
  }
  if(relevant){const ar=await fetch(URL+"/rest/v1/cinex_archive_sessions?owner_id=eq."+uid+"&state=in.(collecting,choosing,running)&select=state",{headers:{apikey:KEY,Authorization:"Bearer "+KEY}});if(!ar.ok)throw Error("archive_session_check_failed");if((await ar.json()).length){await say(api,uid,"Un archivage est actif. Termine-le ou utilise /annuler_archivage avant de publier.");return true;}}
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
@@ -451,6 +453,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(raw==="pub:lists"||raw==="pub:clearlist"){
   if(s?.state==="idle"&&raw==="pub:clearlist")s=await change(s,"idle",{});
   await showLists(api,uid,0,s?.state==="idle"?String(s.payload.list_query||""):"");return true;
+ }
+ if(raw==="pub:arcsign"){
+  if(s&&s.state!=="idle"){await say(api,uid,"Termine ou conserve ton brouillon avant de modifier les signatures.");return true;}
+  let currentRules:string[]=[];try{currentRules=normalizeSignatures(JSON.parse(await setting("archive_signatures")||"[]"));}catch{}
+  await begin(uid,"archive_signatures",{});await say(api,uid,"Signatures d’archive actuelles : "+(currentRules.join("\n")||"aucune")+"\nEnvoie une signature exacte par ligne ; - pour vider ; /annuler pour conserver. Les crédits sont protégés.");return true;
  }
  if(raw==="pub:searchlist"){
   if(s&&s.state!=="idle"){await say(api,uid,"Termine ou conserve le brouillon avant de rechercher une liste.",kb([[btn("Revenir au brouillon","pub:keepdraft")]]));return true;}
@@ -543,6 +550,14 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(top[1]==="duplicate"){delete p.id;p.name=shorten(l.name,52)+" copie";}s=await begin(uid,"edit",p);await editPanel(api,s);return true;
  }
  if(!s){if(!relevant)return false;await say(api,uid,"Ouvre /listes pour commencer.");return true;}
+ if(["signatures","archive_signatures"].includes(s.state)&&!relevant&&m.text){
+  if(cmd==="/annuler"){if(s.state==="signatures"){s=await change(s,"edit",s.payload);await editPanel(api,s);}else{await change(s,"idle",{},true);await say(api,uid,"Configuration conservée.");}return true;}
+  const lines=txt==="-"?[]:m.text.split("\n").map((x:string)=>x.trim()).filter(Boolean);
+  if(lines.length>30||lines.some((x:string)=>x.length>200)){await say(api,uid,"Maximum 30 signatures de 200 caractères chacune.");return true;}
+  const signatures=normalizeSignatures(lines);
+  if(s.state==="archive_signatures"){await setSetting("archive_signatures",JSON.stringify(signatures));await change(s,"idle",{},true);await say(api,uid,"✅ Signatures d’archivage enregistrées : "+signatures.length);return true;}
+  s=await change(s,"edit",{...s.payload,cleanup_signatures:signatures});await editPanel(api,s);return true;
+ }
  if(s.state==="expected_count"&&!relevant&&m.text){
   if(cmd==="/annuler"){s=await change(s,"preview",s.payload);await preview(api,s);return true;}
   const expected=Number(txt);
@@ -594,6 +609,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    background(kick(s.nonce));return true;
   }
   if(!["edit","name"].includes(s.state)){await say(api,uid,"Action indisponible.");return true;}
+  if(op==="signatures"){await change(s,"signatures",p);await say(api,uid,"Signatures actuelles : "+(normalizeSignatures(p.cleanup_signatures).join("\n")||"aucune")+"\nEnvoie une signature exacte par ligne ; - pour vider ; /annuler pour conserver. Les crédits restent protégés.");return true;}
   if(op==="name"){await change(s,"name",p);await say(api,uid,"Envoie le nouveau nom.");return true;}
   if(op==="type"){await say(api,uid,"Choisis le type de liste",kb([[btn("Simple",action(s,"mode","simple"))],[btn("Intelligente",action(s,"mode","smart"))]]));return true;}
   if(op==="mode"&&["simple","smart"].includes(v)){s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.hours||24):null});await editPanel(api,s);return true;}
@@ -620,7 +636,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(!p.name||!p.targets?.length||p.mode==="smart"&&!p.archive_chat)throw new Review("Nom, canaux et vidéothèque requis.");
    const all=await channels();if(!p.targets.every((id:any)=>all.some(c=>eq(c.chat_id,id)&&c.role==="distribution")))throw new Review("Canal invalide.");
    if(p.mode==="smart"&&!all.some(c=>eq(c.chat_id,p.archive_chat)&&c.role==="archive"))throw new Review("Vidéothèque invalide.");
-   const data={owner_id:uid,name:p.name,mode:p.mode,targets:p.targets,archive_chat:p.mode==="smart"?p.archive_chat:null,hours:p.mode==="smart"?p.hours:null,clean:!!p.clean,style:!!p.style,silent:!!p.silent,updated_at:now()};
+   const data={owner_id:uid,name:p.name,mode:p.mode,targets:p.targets,archive_chat:p.mode==="smart"?p.archive_chat:null,hours:p.mode==="smart"?p.hours:null,clean:!!p.clean,style:!!p.style,silent:!!p.silent,cleanup_signatures:normalizeSignatures(p.cleanup_signatures),updated_at:now()};
    if(p.id)await db("lists",{id:"eq."+p.id,owner_id:"eq."+uid},"PATCH",data);else await db("lists",{},"POST",data);
    await change(s,"idle",{});await say(api,uid,"✅ Liste enregistrée.");await showLists(api,uid);return true;
   }

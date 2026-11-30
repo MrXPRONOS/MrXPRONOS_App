@@ -1,0 +1,2 @@
+alter table public.cinex_publish_lists add column if not exists cleanup_signatures jsonb not null default '[]'::jsonb check(jsonb_typeof(cleanup_signatures)='array' and jsonb_array_length(cleanup_signatures)<=30);
+insert into public.cinex_publish_settings(key,value) values ('archive_signatures','[]') on conflict(key) do nothing;

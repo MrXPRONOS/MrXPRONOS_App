@@ -1,5 +1,5 @@
 import {stateLabel} from "./cinex-manager-ui.ts";
-import {cleanText,styleText,remapFormatting} from "./cinex-text.ts";
+import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
 type Row = Record<string, any>;
@@ -173,14 +173,14 @@ async function rememberKeyboard(m:Row){
  const r=await fetch(DB_URL+"/rest/v1/rpc/cinex_archive_observe_keyboard",{method:"POST",headers:{apikey:DB_KEY,Authorization:"Bearer "+DB_KEY,"Content-Type":"application/json"},body:JSON.stringify({p_chat:m.chat.id,p_message:m.message_id,p_photo:p.unique,p_markup:m.reply_markup||{inline_keyboard:[]},p_observed:new Date(ts).toISOString()}),signal:AbortSignal.timeout(10000)});
  if(!r.ok)throw Error("archive_keyboard_snapshot_failed");
 }
-function privateCaption(raw:string,entities:Row[]){
- const original=String(raw||"");
- const cleaned=cleanText(original,entities||[]);
- if(cleaned.length>1024)return {caption:original||undefined,caption_entities:entities||[]};
- return {caption:cleaned?styleText(cleaned):undefined,parse_mode:"HTML"};
+function privateCaption(raw:string,entities:Row[],signatures:string[]){
+ const original=String(raw||""),m=cleanTextDetailed(original,entities||[],true,signatures);
+ if(m.text.length>1024)return {caption:original||undefined,caption_entities:entities||[]};
+ return {caption:m.text||undefined,caption_entities:styledEntities(m.text,remapFormatting(original,m.text,entities||[],m.offsets))};
 }
 async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number){
  const p=group.poster,vs=group.videos,labels=labelsFor(group);
+ let signatures:string[]=[];try{signatures=normalizeSignatures(JSON.parse(await setting("archive_signatures")||"[]"));}catch{}
  if(!eq(source.chat_id,p.source_chat)||eq(source.chat_id,dest.chat_id))throw new Review("Source et destination doivent être différentes.");
  await verifyChannel(api,source,true);await verifyChannel(api,dest,false);
  const previous=await db("receipts",{source_chat:"eq."+source.chat_id,source_poster:"eq."+p.source_message});
@@ -196,7 +196,7 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
   }
   const all=await db("receipts",{},"POST",pending.map(v=>({source_chat:source.chat_id,source_message:v.source_message,source_unique:v.unique,source_poster:p.source_message,destination_chat:dest.chat_id,stage:"reserved",label:v.label})));
   if(all.length!==pending.length)throw new Review("Réservation des archives incomplète.");
-  const cover=await api("sendPhoto",{chat_id:dest.chat_id,photo:p.file,...privateCaption(p.caption,p.entities),disable_notification:true});
+  const cover=await api("sendPhoto",{chat_id:dest.chat_id,photo:p.file,...privateCaption(p.caption,p.entities,signatures),disable_notification:true});
   if(!eq(cover.chat?.id,dest.chat_id)||!cover.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!cover.message_id)throw new Review("Copie de l’affiche non confirmée.");
   for(const v of pending){
    await receiptPatch(source.chat_id,v.source_message,"reserved",{stage:"photo_saved",archive_photo:cover.message_id});
@@ -204,10 +204,10 @@ async function archiveGroup(api:Api,source:Row,dest:Row,group:Row,ownerId:number
    const actual=media(copy);
    if(!eq(copy.chat?.id,dest.chat_id)||copy.forward_origin?.type!=="channel"||!eq(copy.forward_origin.chat?.id,source.chat_id)||!eq(copy.forward_origin.message_id,v.source_message)||actual?.kind!=="video"||actual.unique!==v.unique||(v.size&&actual.size!==v.size)||!copy.message_id||copy.message_id<=cover.message_id)throw new Review("Document archivé différent de l’original.");
    let record=await receiptPatch(source.chat_id,v.source_message,"photo_saved",{stage:"saved",archive_video:copy.message_id,proof:{media_unique:actual.unique,media_confirmed_at:now()}});
-   const original=String(copy.caption||""),cleaned=cleanText(original,copy.caption_entities||[]);
+   const original=String(copy.caption||""),mapped=cleanTextDetailed(original,copy.caption_entities||[],true,signatures),cleaned=mapped.text;
    if(cleaned!==original&&cleaned.length<=1024){
     try{
-     const edited=await api("editMessageCaption",{chat_id:dest.chat_id,message_id:copy.message_id,caption:cleaned,caption_entities:remapFormatting(original,cleaned,copy.caption_entities||[])});
+     const edited=await api("editMessageCaption",{chat_id:dest.chat_id,message_id:copy.message_id,caption:cleaned,caption_entities:remapFormatting(original,cleaned,copy.caption_entities||[],mapped.offsets)});
      if(!eq(edited?.chat?.id,dest.chat_id)||!eq(edited?.message_id,copy.message_id)||media(edited)?.unique!==actual.unique||String(edited.caption||"")!==cleaned)throw new Review("Nettoyage de la copie non confirmé.");
      record=await receiptPatch(source.chat_id,v.source_message,"saved",{proof:{...record.proof,caption_cleaned:true}});
     }catch{notes.push("Description vidéo non nettoyée ou à vérifier : "+v.label);}
