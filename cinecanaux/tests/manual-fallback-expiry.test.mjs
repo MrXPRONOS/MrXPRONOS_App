@@ -39,10 +39,10 @@ test('expired public video deleted once, never private photo or private video',a
  const {sqlite,db}=create();receipt(sqlite);let deletes=0;
  const sender=()=>({async verifyChannel(chat){return {id:Number(chat),username:'public'}},
   async api(){deletes++;return true}});
- const first=await sweepPublicExpiry(db,sender);
+ const first=await sweepPublicExpiry(db,sender,{mayDelete:async()=>true});
  assert.equal(first.deleted,1);
  assert.equal(sqlite.prepare("SELECT status FROM cine_manual_fallback_expiries").get().status,'deleted');
- const second=await sweepPublicExpiry(db,sender);
+ const second=await sweepPublicExpiry(db,sender,{mayDelete:async()=>true});
  assert.equal(second.deleted,0);
  assert.equal(deletes,1);
 });
@@ -50,16 +50,16 @@ test('network ambiguity blocks any duplicate deletion',async()=>{
  const {sqlite,db}=create();receipt(sqlite);let attempts=0;
  const sender=()=>({async verifyChannel(chat){return {id:Number(chat),username:'public'}},
   async api(){attempts++;throw Error('network timeout')}});
- const first=await sweepPublicExpiry(db,sender);
+ const first=await sweepPublicExpiry(db,sender,{mayDelete:async()=>true});
  assert.equal(first.uncertain,1);
- await sweepPublicExpiry(db,sender);
+ await sweepPublicExpiry(db,sender,{mayDelete:async()=>true});
  assert.equal(attempts,1);
  assert.equal(sqlite.prepare("SELECT status FROM cine_manual_fallback_expiries").get().status,'uncertain');
 });
 test('not-yet-expired video cannot be removed',async()=>{
  const {sqlite,db}=create();receipt(sqlite,{date:'2099-11-22 00:00:00'});
  let deletes=0;
- const result=await sweepPublicExpiry(db,()=>({async api(){deletes++}}));
+ const result=await sweepPublicExpiry(db,()=>({async api(){deletes++}}),{mayDelete:async()=>true});
  assert.equal(result.seen,0);
  assert.equal(deletes,0);
 });
@@ -74,7 +74,14 @@ test('forged pending row without a completed public receipt is never deleted',as
  ).run();
  let deletes=0;
  const result=await sweepPublicExpiry(db,()=>({async verifyChannel(c){return {id:Number(c)}},
-  async api(){deletes++;return true}}));
+  async api(){deletes++;return true}}),{mayDelete:async()=>true});
  assert.equal(result.deleted,0);
  assert.equal(deletes,0);
+});
+
+test('public deletion fails closed when manager hold is missing or denied',async()=>{
+ const {sqlite,db}=create();receipt(sqlite);let deletes=0;
+ const sender=()=>({async verifyChannel(chat){return {id:Number(chat),username:'public'}},async api(){deletes++;return true}});
+ for(const opts of [{},{mayDelete:async()=>false},{mayDelete:async()=>{throw Error('network')}}]){const r=await sweepPublicExpiry(db,sender,opts);assert.equal(r.deleted,0);}
+ assert.equal(deletes,0);assert.equal(sqlite.prepare("SELECT status FROM cine_manual_fallback_expiries").get().status,"pending");
 });

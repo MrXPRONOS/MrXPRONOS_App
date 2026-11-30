@@ -94,6 +94,9 @@ def choose_plan(state, private_messages, public_messages, private_id):
 
 
 async def execute(*, apply: bool) -> int:
+    if apply:
+        from film_relay.manager_interlock import require_legacy_mutation
+        require_legacy_mutation()
     api_id = int(os.environ["TG_API_ID"])
     api_hash = os.environ["TG_API_HASH"]
     session = os.environ["TG_STRING_SESSION"]
@@ -127,9 +130,11 @@ async def execute(*, apply: bool) -> int:
                   "La suppression doit être expressément activée dans le workflow.")
             return 0
         if plan.old_public_posts:
+            require_legacy_mutation()
             await client.delete_messages(public, list(plan.old_public_posts))
         private_remove = [*plan.old_private_videos, *plan.old_private_photos]
         if private_remove:
+            require_legacy_mutation()
             await client.delete_messages(private, sorted(set(private_remove)))
         print(
             "NETTOYAGE TERMINÉ : anciennes copies identiques retirées ; "
