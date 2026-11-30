@@ -25,7 +25,7 @@ export async function schedulePublicExpiry(db,category,key){
  if(record.length!==1)throw Error('public_video_expiry_not_registered');
  return record[0];
 }
-export async function sweepPublicExpiry(db,botForCategory,{limit=15}={}){
+export async function sweepPublicExpiry(db,botForCategory,{limit=15,mayDelete=async()=>false}={}){
  await ensureExpirySchema(db);
  // Recovery after DB failure between complete public video copy and expiry
  // creation is based on the original completed Telegram receipt timestamp.
@@ -65,6 +65,7 @@ export async function sweepPublicExpiry(db,botForCategory,{limit=15}={}){
     skipped++;continue;
    }
   }catch{skipped++;continue;}
+  if(!await mayDelete().catch(()=>false)){skipped++;continue;}
   const claim=await db.query(
    "UPDATE cine_manual_fallback_expiries SET status='deleting',"+
    "updated_at=CURRENT_TIMESTAMP WHERE category=? AND content_key=? "+
