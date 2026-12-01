@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-be70e7af25af8ad1:1X",
+    "recorded_at_utc": "2026-12-01T07:01:46+00:00",
+    "kickoff_utc": "2026-12-03T00:30:00+00:00",
+    "fixture": {
+      "home_team": "Palmeiras",
+      "away_team": "Coritiba",
+      "league": "Brazilian Serie A"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.5,
+      "odds": 1.363,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "44a6656d9bf9117d1a9d1b334db2239dc55a1d78c955c3f500ecfe0679c92032"
+}
