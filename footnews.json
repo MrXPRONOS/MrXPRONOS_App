@@ -264,7 +264,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T21:10:13.209622+00:00"
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -306,41 +306,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "aca2c029ff77424c",
-    "title": "Coupe du Monde U17 : la France se qualifie pour les 8es de finale au Qatar",
-    "summary": "L’équipe de France U17 poursuit son aventure au Qatar. Opposés à l’Ouganda ce mardi en 16e de finale de la Coupe du Monde U17, les Bleuets ont dû batailler pour décrocher leur qualification.",
-    "summary_short": "L’équipe de France U17 poursuit son aventure au Qatar. Opposés à l’Ouganda ce mardi en 16e de finale de la Coupe du Monde U17, les Bleuets ont dû batailler pour décrocher leur qualification.",
-    "content": "L’équipe de France U17 poursuit son aventure au Qatar. Opposés à l’Ouganda ce mardi en 16e de finale de la Coupe du Monde U17, les Bleuets ont dû batailler pour décrocher leur qualification. Après une (…)",
-    "paragraphs": [
-      "L’équipe de France U17 poursuit son aventure au Qatar. Opposés à l’Ouganda ce mardi en 16e de finale de la Coupe du Monde U17, les Bleuets ont dû batailler pour décrocher leur qualification. Après une (…)"
-    ],
-    "key_points": [
-      "L’équipe de France U17 poursuit son aventure au Qatar.",
-      "Opposés à l’Ouganda ce mardi en 16e de finale de la Coupe du Monde U17, les Bleuets ont dû batailler pour décrocher leur qualification."
-    ],
-    "telegram_summary": "L’équipe de France U17 poursuit son aventure au Qatar. Opposés à l’Ouganda ce mardi en 16e de finale de la Coupe du Monde U17, les Bleuets ont dû batailler pour décrocher leur qualification.",
-    "link": "https://www.footmercato.net/a1892742106724107412-coupe-du-monde-u17-la-france-se-qualifie-pour-les-8es-de-finale",
-    "source_url": "https://www.footmercato.net/a1892742106724107412-coupe-du-monde-u17-la-france-se-qualifie-pour-les-8es-de-finale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aca2c029ff77424c",
-    "published": "2026-12-01T17:31:06+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zzo2079-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zzo2079-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "192be636f191af4e",
@@ -435,47 +400,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T21:10:13.209622+00:00"
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
-  },
-  {
-    "slug": "f92f880727ce9a31",
-    "title": "Mercato Roma : Malen bientôt verrouillé ?",
-    "summary": "Excellent avec l'AS Rome depuis son arrivée l'hiver dernier, dans le cadre d'un prêt en provenance d'Aston Villa qui s'est transformé en achat définit......",
-    "summary_short": "Excellent avec l'AS Rome depuis son arrivée l'hiver dernier, dans le cadre d'un prêt en provenance d'Aston Villa qui s'est transformé en achat définit......",
-    "content": "Excellent avec l'AS Rome depuis son arrivée l'hiver dernier, dans le cadre d'un prêt en provenance d'Aston Villa qui s'est transformé en achat définit......",
-    "paragraphs": [
-      "Excellent avec l'AS Rome depuis son arrivée l'hiver dernier, dans le cadre d'un prêt en provenance d'Aston Villa qui s'est transformé en achat définit......"
-    ],
-    "key_points": [
-      "Excellent avec l'AS Rome depuis son arrivée l'hiver dernier, dans le cadre d'un prêt en provenance d'Aston Villa qui s'est transformé en achat définit......"
-    ],
-    "telegram_summary": "Excellent avec l'AS Rome depuis son arrivée l'hiver dernier, dans le cadre d'un prêt en provenance d'Aston Villa qui s'est transformé en achat définit......",
-    "link": "https://www.maxifoot.fr/roma/malen-bientot-verrouille-foot-468730.htm",
-    "source_url": "https://www.maxifoot.fr/roma/malen-bientot-verrouille-foot-468730.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f92f880727ce9a31",
-    "published": "2026-12-01T16:53:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468730.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468730.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "8a6e910032c27212",
@@ -532,40 +463,6 @@
     "published": "2026-12-01T15:55:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220401094029-4201.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220401094029-4201.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d17406ec9c74c3fa",
-    "title": "Mercato Rennes : Un crack de 14 ans a signé son premier contrat pro avec le Stade Rennais !",
-    "summary": "Thyméo Hanyurwimana Ferreira Cruz, milieu offensif né en 2012, a signé un accord pour un contrat professionnel de trois saisons avec le Stade Rennais.",
-    "summary_short": "Thyméo Hanyurwimana Ferreira Cruz, milieu offensif né en 2012, a signé un accord pour un contrat professionnel de trois saisons avec le Stade Rennais.",
-    "content": "Thyméo Hanyurwimana Ferreira Cruz, milieu offensif né en 2012, a signé un accord pour un contrat professionnel de trois saisons avec le Stade Rennais.",
-    "paragraphs": [
-      "Thyméo Hanyurwimana Ferreira Cruz, milieu offensif né en 2012, a signé un accord pour un contrat professionnel de trois saisons avec le Stade Rennais."
-    ],
-    "key_points": [
-      "Thyméo Hanyurwimana Ferreira Cruz, milieu offensif né en 2012, a signé un accord pour un contrat professionnel de trois saisons avec le Stade Rennais."
-    ],
-    "telegram_summary": "Thyméo Hanyurwimana Ferreira Cruz, milieu offensif né en 2012, a signé un accord pour un contrat professionnel de trois saisons avec le Stade Rennais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-un-crack-de-14-ans-a-signe-son-premier-contrat-pro-avec-le-stade-rennais-547633.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-un-crack-de-14-ans-a-signe-son-premier-contrat-pro-avec-le-stade-rennais-547633.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d17406ec9c74c3fa",
-    "published": "2026-12-01T13:51:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220703-9268.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220703-9268.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -704,7 +601,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T21:10:13.209622+00:00"
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -818,39 +715,294 @@
     "quality_score": 90
   },
   {
-    "slug": "ac8015b58af779d1",
-    "title": "Ligue des champions CAF: l’Espérance de Tunis en patron, le Pyramids FC et Zamalek assurent",
-    "summary": "Pour la première journée de phase de groupe de la Ligue des champions CAF qui a démarré ce week-end, les clubs candidats à la victoire finale ont assumé leur statut. L’Espérance de Tunis n’a fait qu’une bouchée (3-0) du Wiliete SC tandis que le Pyramids FC a disposé (2-0) du Maghreb Fes au Caire et Zamalek a assuré l’essentiel à domicile (1-0) face à l'équipe du Club Africain.",
-    "summary_short": "Pour la première journée de phase de groupe de la Ligue des champions CAF qui a démarré ce week-end, les clubs candidats à la victoire finale ont assumé leur statut. L’Espérance de Tunis n’a fait qu’une bouchée (3-0) du Wiliete SC tandis que le Pyramids FC a disposé (2-0) du Maghreb Fes au Caire et Zamalek a assuré l’essentiel à domicile (1-0) face à l'équipe du Club Africain.",
-    "content": "Pour la première journée de phase de groupe de la Ligue des champions CAF qui a démarré ce week-end, les clubs candidats à la victoire finale ont assumé leur statut. L’Espérance de Tunis n’a fait qu’une bouchée (3-0) du Wiliete SC tandis que le Pyramids FC a disposé (2-0) du Maghreb Fes au Caire et Zamalek a assuré l’essentiel à domicile (1-0) face à l'équipe du Club Africain.",
+    "slug": "c145aa7947b4a713",
+    "title": "Have England made most of lengthy World Cup qualification?",
+    "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+    "summary_short": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+    "content": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
     "paragraphs": [
-      "Pour la première journée de phase de groupe de la Ligue des champions CAF qui a démarré ce week-end, les clubs candidats à la victoire finale ont assumé leur statut. L’Espérance de Tunis n’a fait qu’une bouchée (3-0) du Wiliete SC tandis que le Pyramids FC a disposé (2-0) du Maghreb Fes au Caire et Zamalek a assuré l’essentiel à domicile (1-0) face à l'équipe du Club Africain."
+      "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final."
     ],
     "key_points": [
-      "Pour la première journée de phase de groupe de la Ligue des champions CAF qui a démarré ce week-end, les clubs candidats à la victoire finale ont assumé leur statut.",
-      "L’Espérance de Tunis n’a fait qu’une bouchée (3-0) du Wiliete SC tandis que le Pyramids FC a disposé (2-0) du Maghreb Fes au Caire et Zamalek a assuré l’essentiel à domicile (1-0) face à l'équipe du Club Africain."
+      "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final."
     ],
-    "telegram_summary": "Pour la première journée de phase de groupe de la Ligue des champions CAF qui a démarré ce week-end, les clubs candidats à la victoire finale ont assumé leur statut.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261128-ligue-des-champions-caf-l-esp%C3%A9rance-de-tunis-en-patron-le-pyramids-fc-et-zamalek-assurent",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261128-ligue-des-champions-caf-l-esp%C3%A9rance-de-tunis-en-patron-le-pyramids-fc-et-zamalek-assurent",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac8015b58af779d1",
-    "published": "2026-11-28T21:14:04+00:00",
-    "image": "https://s.rfi.fr/media/display/23e5e904-ea76-11f1-bee5-81bc2b1dcd65/w:1024/p:16x9/AP25178785061755.jpg",
-    "source_image": "https://s.rfi.fr/media/display/23e5e904-ea76-11f1-bee5-81bc2b1dcd65/w:1024/p:16x9/AP25178785061755.jpg",
+    "telegram_summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckyvdgp70qllo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c145aa7947b4a713",
+    "published": "2026-12-01T21:38:17+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb0f/live/cf0f7730-edca-11f1-a750-ab88967d5025.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb0f/live/cf0f7730-edca-11f1-a750-ab88967d5025.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "BBC Sport"
     ],
-    "quality_score": 90
+    "quality_score": 85
+  },
+  {
+    "slug": "8e1c54be99db965c",
+    "title": "Real Madrid : Une mauvaise nouvelle tombe pour le Real et José Mourinho !",
+    "summary": "Ibrahima Konaté, le défenseur central du Real Madrid, a rejoint l'infirmerie de la Casa Blanca.",
+    "summary_short": "Ibrahima Konaté, le défenseur central du Real Madrid, a rejoint l'infirmerie de la Casa Blanca.",
+    "content": "Ibrahima Konaté, le défenseur central du Real Madrid, a rejoint l'infirmerie de la Casa Blanca.",
+    "paragraphs": [
+      "Ibrahima Konaté, le défenseur central du Real Madrid, a rejoint l'infirmerie de la Casa Blanca."
+    ],
+    "key_points": [
+      "Ibrahima Konaté, le défenseur central du Real Madrid, a rejoint l'infirmerie de la Casa Blanca."
+    ],
+    "telegram_summary": "Ibrahima Konaté, le défenseur central du Real Madrid, a rejoint l'infirmerie de la Casa Blanca.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-une-mauvaise-nouvelle-tombe-pour-le-real-et-jose-mourinho-547678.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-une-mauvaise-nouvelle-tombe-pour-le-real-et-jose-mourinho-547678.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8e1c54be99db965c",
+    "published": "2026-12-01T21:29:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261123163140-2354.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261123163140-2354.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50625823",
+      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
+      "published": "2026-11-28T22:33:37Z",
+      "score": 0.444,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Alavés",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "afaf6269f40d55c3",
+    "title": "Barça - Atlético Madrid : quel accueil pour Julian Alvarez au Camp Nou ?",
+    "summary": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
+    "summary_short": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
+    "content": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
+    "paragraphs": [
+      "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez."
+    ],
+    "key_points": [
+      "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga.",
+      "Avec un joueur au centre des débats : Julian Alvarez."
+    ],
+    "telegram_summary": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
+    "link": "https://www.onzemondial.com/liga/barca-atletico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou-1012560",
+    "source_url": "https://www.onzemondial.com/liga/barca-atletico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou-1012560",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afaf6269f40d55c3",
+    "published": "2026-12-01T21:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012560/411931/1200-L-bara-atltico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012560/411931/1200-L-bara-atltico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "84c9681b1da3ba03",
+    "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
+    "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+    "summary_short": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+    "content": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+    "paragraphs": [
+      "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland."
+    ],
+    "key_points": [
+      "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland."
+    ],
+    "telegram_summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
+    "link": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84c9681b1da3ba03",
+    "published": "2026-12-01T21:24:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "a76ce315f60f781f",
+    "title": "El Xokas fracasse Kylian Mbappé en retour",
+    "summary": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
+    "summary_short": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
+    "content": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
+    "paragraphs": [
+      "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)"
+    ],
+    "key_points": [
+      "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)"
+    ],
+    "telegram_summary": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
+    "link": "https://www.footmercato.net/a307262781446134998-el-xokas-fracasse-kylian-mbappe-en-retour",
+    "source_url": "https://www.footmercato.net/a307262781446134998-el-xokas-fracasse-kylian-mbappe-en-retour",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a76ce315f60f781f",
+    "published": "2026-12-01T21:19:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappevinicius-6ad92d5967551.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappevinicius-6ad92d5967551.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "000dbd0fd587f35e",
+    "title": "OL : Le porte-parole du syndicat des arbitres réclame une sanction exemplaire contre Matthieu Louis-Jean !",
+    "summary": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
+    "summary_short": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
+    "content": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
+    "paragraphs": [
+      "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL."
+    ],
+    "key_points": [
+      "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL."
+    ],
+    "telegram_summary": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-porte-parole-du-syndicat-des-arbitres-reclame-une-sanction-exemplaire-contre-matthieu-louis-jean-547677.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-porte-parole-du-syndicat-des-arbitres-reclame-une-sanction-exemplaire-contre-matthieu-louis-jean-547677.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=000dbd0fd587f35e",
+    "published": "2026-12-01T21:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260302092742-9348.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260302092742-9348.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "44bc9ce859ff14fa",
+    "title": "Real Madrid : c’est le chaos autour de Jude Bellingham",
+    "summary": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
+    "summary_short": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
+    "content": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
+    "paragraphs": [
+      "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)"
+    ],
+    "key_points": [
+      "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)"
+    ],
+    "telegram_summary": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
+    "link": "https://www.footmercato.net/a3028168913224116566-real-madrid-cest-le-chaos-autour-de-jude-bellingham",
+    "source_url": "https://www.footmercato.net/a3028168913224116566-real-madrid-cest-le-chaos-autour-de-jude-bellingham",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44bc9ce859ff14fa",
+    "published": "2026-12-01T21:12:20+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine485116-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine485116-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50554950",
+      "url": "https://www.espn.com/video/clip/_/id/50554950/bellingham-espi-rescue-real-madrid-mbappe-missed-penalty",
+      "published": "2026-11-21T22:42:56Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bellingham",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Celta Vigo",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "e4bf7e7ddad321e3",
@@ -886,6 +1038,40 @@
       "Maxifoot"
     ],
     "quality_score": 78
+  },
+  {
+    "slug": "e3e01bf8269fd922",
+    "title": "Nasri Ballon d'Or ? Les regrets d'un ancien coéquipier !",
+    "summary": "Ancien coéquipier de Samir Nasri à Manchester City, Joleon Lescott estime que le Français avait toutes les qualités pour décrocher le Ballon d'Or et regrette de ne pas avoir pu exploiter davantage son immense potentiel.",
+    "summary_short": "Ancien coéquipier de Samir Nasri à Manchester City, Joleon Lescott estime que le Français avait toutes les qualités pour décrocher le Ballon d'Or et regrette de ne pas avoir pu exploiter davantage son immense potentiel.",
+    "content": "Ancien coéquipier de Samir Nasri à Manchester City, Joleon Lescott estime que le Français avait toutes les qualités pour décrocher le Ballon d'Or et regrette de ne pas avoir pu exploiter davantage son immense potentiel.",
+    "paragraphs": [
+      "Ancien coéquipier de Samir Nasri à Manchester City, Joleon Lescott estime que le Français avait toutes les qualités pour décrocher le Ballon d'Or et regrette de ne pas avoir pu exploiter davantage son immense potentiel."
+    ],
+    "key_points": [
+      "Ancien coéquipier de Samir Nasri à Manchester City, Joleon Lescott estime que le Français avait toutes les qualités pour décrocher le Ballon d'Or et regrette de ne pas avoir pu exploiter davantage son immense potentiel."
+    ],
+    "telegram_summary": "Ancien coéquipier de Samir Nasri à Manchester City, Joleon Lescott estime que le Français avait toutes les qualités pour décrocher le Ballon d'Or et regrette de ne pas avoir pu exploiter davantage son immense potentiel.",
+    "link": "https://www.onzemondial.com/premier-league/nasri-ballon-dor-les-regrets-dun-ancien-coequipier-1012579",
+    "source_url": "https://www.onzemondial.com/premier-league/nasri-ballon-dor-les-regrets-dun-ancien-coequipier-1012579",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e3e01bf8269fd922",
+    "published": "2026-12-01T21:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012579/411935/1200-L-nasri-ballon-d-or-les-regrets-d-un-ancien-coquipier.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012579/411935/1200-L-nasri-ballon-d-or-les-regrets-d-un-ancien-coquipier.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "500bfa42c25917f5",
@@ -1216,7 +1402,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-01T21:10:13.209622+00:00"
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1862,7 +2048,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T21:10:13.209622+00:00"
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2024,7 +2210,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T21:10:13.209622+00:00"
+      "checked_at": "2026-12-01T21:40:17.694906+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2099,140 +2285,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "be89fe6c3118c9ae",
-    "title": "beIN Sports récupère la Ligue Europa et la Ligue Europa Conférence",
-    "summary": "Joli coup réalisé par beIN Sports dans la guerre des droits TV. Après avoir consolidé les droits de la Süper Lig, le championnat turc, le diffuseur qatari vient d’obtenir la sous-licence de la Ligue (…)",
-    "summary_short": "Joli coup réalisé par beIN Sports dans la guerre des droits TV. Après avoir consolidé les droits de la Süper Lig, le championnat turc, le diffuseur qatari vient d’obtenir la sous-licence de la Ligue (…)",
-    "content": "Joli coup réalisé par beIN Sports dans la guerre des droits TV. Après avoir consolidé les droits de la Süper Lig, le championnat turc, le diffuseur qatari vient d’obtenir la sous-licence de la Ligue (…)",
-    "paragraphs": [
-      "Joli coup réalisé par beIN Sports dans la guerre des droits TV. Après avoir consolidé les droits de la Süper Lig, le championnat turc, le diffuseur qatari vient d’obtenir la sous-licence de la Ligue (…)"
-    ],
-    "key_points": [
-      "Joli coup réalisé par beIN Sports dans la guerre des droits TV.",
-      "Après avoir consolidé les droits de la Süper Lig, le championnat turc, le diffuseur qatari vient d’obtenir la sous-licence de la Ligue (…)"
-    ],
-    "telegram_summary": "Joli coup réalisé par beIN Sports dans la guerre des droits TV. Après avoir consolidé les droits de la Süper Lig, le championnat turc, le diffuseur qatari vient d’obtenir la sous-licence de la Ligue (…)",
-    "link": "https://www.footmercato.net/a9074809125904933077-bein-sports-recupere-la-ligue-europa-et-la-ligue-europa-conference",
-    "source_url": "https://www.footmercato.net/a9074809125904933077-bein-sports-recupere-la-ligue-europa-et-la-ligue-europa-conference",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be89fe6c3118c9ae",
-    "published": "2026-12-01T17:48:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tirage-ligue-europa.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tirage-ligue-europa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "71d214b7f0226f64",
-    "title": "Real Madrid : Un retour mais cinq absences dans le groupe du Real pour le match face à la Real Sociedad",
-    "summary": "Le groupe du Real Madrid pour le match face à la Real Sociedad (J23 Liga).",
-    "summary_short": "Le groupe du Real Madrid pour le match face à la Real Sociedad (J23 Liga).",
-    "content": "Le groupe du Real Madrid pour le match face à la Real Sociedad (J23 Liga).",
-    "paragraphs": [
-      "Le groupe du Real Madrid pour le match face à la Real Sociedad (J23 Liga)."
-    ],
-    "key_points": [
-      "Le groupe du Real Madrid pour le match face à la Real Sociedad (J23 Liga)."
-    ],
-    "telegram_summary": "Le groupe du Real Madrid pour le match face à la Real Sociedad (J23 Liga).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-un-retour-mais-cinq-absences-dans-le-groupe-du-real-pour-le-match-face-a-la-real-sociedad-547662.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-un-retour-mais-cinq-absences-dans-le-groupe-du-real-pour-le-match-face-a-la-real-sociedad-547662.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=71d214b7f0226f64",
-    "published": "2026-12-01T17:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261123163140-6694.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261123163140-6694.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "da29cbc626f62d1c",
-    "title": "Coupe du monde 2022 : Nicolas Sarkozy visé par une enquête sur l’attribution du Mondial au Qatar",
-    "summary": "Décidément, ça fait beaucoup. L’ancien président de la République Nicolas Sarkozy a été condamné à cinq ans de…",
-    "summary_short": "Décidément, ça fait beaucoup. L’ancien président de la République Nicolas Sarkozy a été condamné à cinq ans de…",
-    "content": "Décidément, ça fait beaucoup. L’ancien président de la République Nicolas Sarkozy a été condamné à cinq ans de…",
-    "paragraphs": [
-      "Décidément, ça fait beaucoup. L’ancien président de la République Nicolas Sarkozy a été condamné à cinq ans de…"
-    ],
-    "key_points": [
-      "L’ancien président de la République Nicolas Sarkozy a été condamné à cinq ans de…"
-    ],
-    "telegram_summary": "Décidément, ça fait beaucoup. L’ancien président de la République Nicolas Sarkozy a été condamné à cinq ans de…",
-    "link": "https://www.sofoot.com/breves/coupe-du-monde-2022-nicolas-sarkozy-vise-par-une-enquete-sur-lattribution-du-mondial-au-qatar",
-    "source_url": "https://www.sofoot.com/breves/coupe-du-monde-2022-nicolas-sarkozy-vise-par-une-enquete-sur-lattribution-du-mondial-au-qatar",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da29cbc626f62d1c",
-    "published": "2026-12-01T17:42:25+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01165621/ICONSPORT_373470_0027-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01165621/ICONSPORT_373470_0027-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "8691e13873d268e1",
-    "title": "Coupe du monde U17 : La France bat l’Ouganda et se qualifie pour les huitièmes de finale",
-    "summary": "France U17 1-0 Ouganda U17",
-    "summary_short": "France U17 1-0 Ouganda U17",
-    "content": "France U17 1-0 Ouganda U17",
-    "paragraphs": [
-      "France U17 1-0 Ouganda U17"
-    ],
-    "key_points": [],
-    "telegram_summary": "France U17 1-0 Ouganda U17",
-    "link": "https://www.sofoot.com/breves/coupe-du-monde-u17-la-france-bat-louganda-et-se-qualifie-pour-les-huitiemes-de-finale",
-    "source_url": "https://www.sofoot.com/breves/coupe-du-monde-u17-la-france-bat-louganda-et-se-qualifie-pour-les-huitiemes-de-finale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8691e13873d268e1",
-    "published": "2026-12-01T17:38:26+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01182444/ICONSPORT_379882_0021.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01182444/ICONSPORT_379882_0021.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
