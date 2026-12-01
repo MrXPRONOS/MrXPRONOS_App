@@ -40,12 +40,29 @@ async function cas(s:Row,change:Row){
 }
 async function routes(){return await db("sources",{order:"code.asc"});}
 async function destinations(){return await db("destinations",{order:"code.asc"});}
-function media(m:Row):Row|null{
+// Recognize actual Telegram video objects and common video document containers.
+const VIDEO_EXT=/\.(mp4|mkv|avi|mov|webm|m4v|mpg|mpeg|mpe|m1v|m2v|m2p|mpv|ts|mts|m2ts|vob|wmv|asf|flv|f4v|3gp|3g2|ogv|rm|rmvb|divx|xvid|mxf|qt|m4p)$/i;
+const VIDEO_MIME=new Set(["application/mp4","application/x-matroska","application/mxf","application/x-mpeg","application/x-ms-wmv","application/x-shockwave-flash-video"]);
+const GENERIC_MIME=new Set(["","application/octet-stream","binary/octet-stream","application/unknown","application/download","application/x-download","application/force-download","application/x-binary"]);
+const normalizedMime=(v:Row)=>String(v.mime_type||"").split(";")[0].trim().toLowerCase();
+export function media(m:Row):Row|null{
  if(m.photo?.length){const p=m.photo[m.photo.length-1];return {kind:"poster",unique:p.file_unique_id,file:p.file_id};}
  const v=m.video||m.document;
- if(v&&(m.video||String(v.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(v.file_name||"")))
+ if(!v)return null;
+ const mime=normalizedMime(v),name=String(v.file_name||"").trim();
+ const declaredVideo=mime.startsWith("video/")&&!["video/x-mpegurl","video/mpegurl"].includes(mime);
+ const nonVideoSuffix=/\.(exe|msi|apk|bat|cmd|sh|js|zip|rar|7z|tar|gz|pdf|srt|ass|vtt|m3u8?|torrent)$/i.test(name);
+ if(m.video||(!nonVideoSuffix&&(declaredVideo||VIDEO_MIME.has(mime)||(VIDEO_EXT.test(name)&&GENERIC_MIME.has(mime))||(VIDEO_EXT.test(name)&&mime==="application/ogg"))))
   return {kind:"video",unique:v.file_unique_id,file:v.file_id,name:v.file_name||"",size:v.file_size||0};
  return null;
+}
+export function unsupportedArchiveMedia(m:Row):string|null{
+ if(media(m))return null;
+ const type=["document","animation","video_note","audio","voice","sticker"].find(k=>!!m[k]);
+ if(!type)return null;
+ const v=m[type],mime=normalizedMime(v).replace(/[^a-z0-9/+.\-]/g,"").slice(0,100);
+ const ext=String(v.file_name||"").trim().match(/\.([a-z0-9]{1,12})$/i)?.[1]?.toLowerCase();
+ return type+(ext?" · ."+ext:"")+(mime?" · "+mime:"");
 }
 export function groupItems(items:Row[]){
  const groups:Row[]=[],orphans:Row[]=[];let current:Row|null=null;
@@ -89,7 +106,8 @@ export function manualArchiveLabels(group:Row,raw:string):{kind:string,label:str
 export function labelsFor(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
  if(p.manual_labels&&Array.isArray(p.manual_labels)){if(p.manual_labels.length!==vs.length||p.manual_labels.some((x:Row,i:number)=>x.unique!==vs[i].unique||!eq(x.message,vs[i].source_message)))throw new Review("La composition du lot a changé ; nouvelle confirmation requise.");return manualArchiveLabels(group,p.manual_labels.map((x:Row)=>x.label).join(","));}
- if(!vs.length||vs.length>40)throw new Review("Une affiche doit avoir entre 1 et 40 vidéos.");
+ if(!vs.length)throw new Review("Aucune vidéo reconnue pour cette affiche. Vérifie les fichiers transférés.");
+ if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 vidéos.");
  const heading=clean(first(p.caption));
  if(heading.length<3)throw new Review("Titre de l’affiche non identifiable.");
  const range=heading.match(/\s+(?:(?:films|parties|volumes|chapitres?|chap)\s+)?1\s+(?:a|au|to)\s+(\d{1,3})$/)||heading.match(/\s+(?:films|parties|volumes|chapitres?|chap)\s+1\s+(\d{1,3})$/);
@@ -141,7 +159,8 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
 export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
  if(p.manual_labels&&Array.isArray(p.manual_labels))return labelsFor(group);
- if(!vs.length||vs.length>40)throw new Review("Une affiche doit avoir entre 1 et 40 vidéos.");
+ if(!vs.length)throw new Review("Aucune vidéo reconnue pour cette affiche. Vérifie les fichiers transférés.");
+ if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 vidéos.");
  if(new Set(vs.map(v=>v.unique)).size!==vs.length||vs.some(v=>!v.unique||!eq(v.source_chat,p.source_chat)))throw new Review("Fichier dupliqué ou canal d’origine différent.");
  const normalize=(x:unknown)=>String(x||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[._-]+/g," ");
  const signals=(x:unknown)=>{
@@ -655,11 +674,18 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const command=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
  const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
  const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
- const f=media(m);
- if(!known&&!f)return false;
+ const f=media(m),unsupported=cb?null:unsupportedArchiveMedia(m);
+ if(!known&&!f&&!unsupported)return false;
  if(!await owner(api,uid)){if(cb)await answer(api,cb);return false;}
  await answer(api,cb);
  let s=await session(uid);
+ if(unsupported&&!f&&!known){
+  if(s?.state!=="collecting"||m.message_id<=s.payload.opened)return false;
+  // No file IDs, filenames, captions or chat identifiers in diagnostic logs.
+  console.warn("cinex_archive_unsupported_media",unsupported);
+  await send(api,uid,"⚠️ Fichier non reconnu comme vidéo : "+unsupported+". Aucun archivage de ce fichier. Transfère la vidéo originale sous un format vidéo reconnu ; un fichier compressé, audio ou sous-titre ne constitue pas une vidéo.",MENU);
+  return true;
+ }
  if(action==="/signatures_source"||action==="arc:sigmenu"){
   const list=await routes();
   await send(api,uid,"Signatures promotionnelles par canal. Elles s’ajoutent aux règles globales ; les crédits sont conservés.",{inline_keyboard:[...list.map(x=>[{text:x.title+" ("+normalizeSignatures(x.cleanup_signatures).length+")",callback_data:"arc:sig:"+x.code}]),[{text:"Retour",callback_data:"arc:status"}]]});return true;
