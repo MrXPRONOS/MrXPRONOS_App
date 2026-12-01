@@ -33,7 +33,9 @@ test('five ordered files, one request, one 12h notice, only private copies remov
  try{
   assert.equal((await handleBundleStart(env,request())).accepted,true);
   assert.equal((await handleBundleStart(env,request(78))).accepted,false);
-  assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_bundle_jobs').get().n,1);calls.length=0;
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_bundle_jobs').get().n,1);
+  // Duplicate-request acknowledgement consumes the same recipient quota.
+  await new Promise(resolve=>setTimeout(resolve,1100));calls.length=0;
   assert.equal((await processBundleQueue(env)).processed,5);
   assert.equal((await processBundleQueue(env)).processed,0);
   assert.deepEqual(calls.filter(x=>x.method==='copyMessage').map(x=>x.body.message_id),[101,102,103,104,105]);
@@ -51,4 +53,17 @@ test('invalid or unapproved bundle never sends a video',async()=>{
  const {db,env}=fixture(),old=globalThis.fetch;
  globalThis.fetch=async()=>Response.json({ok:true,result:{message_id:99}});
  try{db.exec('UPDATE cine_archive_bundles SET rights_attested=0');assert.equal((await handleBundleStart(env,request())).accepted,false);assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_bundle_jobs').get().n,0)}finally{globalThis.fetch=old;db.close()}
+});
+
+test('one video is delivered by the same Radar route and expires after 12h',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];let next=1000;
+ db.prepare('UPDATE cine_archive_bundles SET items_json=?').run(JSON.stringify([items[0]]));
+ globalThis.fetch=async(url,opt)=>{const method=String(url).split('/').at(-1),body=JSON.parse(opt.body);calls.push({method,body});return Response.json({ok:true,result:method==='deleteMessage'?true:{message_id:next++}})};
+ try{
+  assert.equal((await handleBundleStart(env,request())).accepted,true);
+  assert.equal((await processBundleQueue(env)).processed,1);
+  assert.equal(calls.filter(x=>x.method==='copyMessage').length,1);
+  assert.match(calls.find(x=>x.method==='sendMessage').body.text,/Cette vidéo.*12 heures/);
+  assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().n,1);
+ }finally{globalThis.fetch=old;db.close()}
 });
