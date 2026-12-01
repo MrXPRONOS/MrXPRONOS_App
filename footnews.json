@@ -227,7 +227,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -297,11 +297,35 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 4,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50652790",
+      "url": "https://www.espn.com/soccer/story/_/id/50652790/ac-milan-former-frankfurt-chief-krosche-ceo-football",
+      "published": "2026-12-01T12:19:30Z",
+      "score": 0.375,
+      "matched_terms": [
+        "krosche",
+        "markus",
+        "milan"
+      ],
+      "topics": [],
+      "teams": [
+        "AC Milan"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Italian Serie A",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "b47c53e7aab2d665",
@@ -372,41 +396,6 @@
     "quality_score": 88
   },
   {
-    "slug": "38b5d7dae4b2ff8c",
-    "title": "Espagne : Cesc Fàbregas fait scandale après sa sortie sur la victoire de la droite et de l’extrême droite",
-    "summary": "L’entraîneur de Côme est au cœur d’une controverse après une déclaration sur les élections législatives espagnoles. Critiqué pour ses propos par de nombreux secteurs de la gauche espagnole, l’ancien (…)",
-    "summary_short": "L’entraîneur de Côme est au cœur d’une controverse après une déclaration sur les élections législatives espagnoles. Critiqué pour ses propos par de nombreux secteurs de la gauche espagnole, l’ancien (…)",
-    "content": "L’entraîneur de Côme est au cœur d’une controverse après une déclaration sur les élections législatives espagnoles. Critiqué pour ses propos par de nombreux secteurs de la gauche espagnole, l’ancien (…)",
-    "paragraphs": [
-      "L’entraîneur de Côme est au cœur d’une controverse après une déclaration sur les élections législatives espagnoles. Critiqué pour ses propos par de nombreux secteurs de la gauche espagnole, l’ancien (…)"
-    ],
-    "key_points": [
-      "L’entraîneur de Côme est au cœur d’une controverse après une déclaration sur les élections législatives espagnoles.",
-      "Critiqué pour ses propos par de nombreux secteurs de la gauche espagnole, l’ancien (…)"
-    ],
-    "telegram_summary": "L’entraîneur de Côme est au cœur d’une controverse après une déclaration sur les élections législatives espagnoles. Critiqué pour ses propos par de nombreux secteurs de la gauche espagnole, l’ancien (…)",
-    "link": "https://www.footmercato.net/a196759454468065998-espagne-cesc-fabregas-fait-scandale-apres-sa-sortie-sur-la-victoire-de-la-droite-et-de-lextreme-droite",
-    "source_url": "https://www.footmercato.net/a196759454468065998-espagne-cesc-fabregas-fait-scandale-apres-sa-sortie-sur-la-victoire-de-la-droite-et-de-lextreme-droite",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38b5d7dae4b2ff8c",
-    "published": "2026-12-01T07:45:28+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cesc-fabregas-2425-2-6813434ea0cfd.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cesc-fabregas-2425-2-6813434ea0cfd.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "8f511d2d704b3860",
     "title": "OM : coup de balai au mercato, quatre joueurs poussés dehors en janvier !",
     "summary": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
@@ -439,40 +428,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "28d37879e2a4e58b",
-    "title": "OL : Après son coup de gueule contre l'arbitrage, Matthieu Louis-Jean va faire face à la commision de discipline de la LFP !",
-    "summary": "La commission de discipline de la LFP va convoquer Matthieu Louis-Jean, le directeur sportif de l'OL, suite à ses propos tenus à l'issue du match perdu face à l'AS Monaco (1-3, J12 L1).",
-    "summary_short": "La commission de discipline de la LFP va convoquer Matthieu Louis-Jean, le directeur sportif de l'OL, suite à ses propos tenus à l'issue du match perdu face à l'AS Monaco (1-3, J12 L1).",
-    "content": "La commission de discipline de la LFP va convoquer Matthieu Louis-Jean, le directeur sportif de l'OL, suite à ses propos tenus à l'issue du match perdu face à l'AS Monaco (1-3, J12 L1).",
-    "paragraphs": [
-      "La commission de discipline de la LFP va convoquer Matthieu Louis-Jean, le directeur sportif de l'OL, suite à ses propos tenus à l'issue du match perdu face à l'AS Monaco (1-3, J12 L1)."
-    ],
-    "key_points": [
-      "La commission de discipline de la LFP va convoquer Matthieu Louis-Jean, le directeur sportif de l'OL, suite à ses propos tenus à l'issue du match perdu face à l'AS Monaco (1-3, J12 L1)."
-    ],
-    "telegram_summary": "La commission de discipline de la LFP va convoquer Matthieu Louis-Jean, le directeur sportif de l'OL, suite à ses propos tenus à l'issue du match perdu face à l'AS Monaco (1-3, J12 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-apres-son-coup-de-gueule-contre-l-arbitrage-matthieu-louis-jean-va-faire-face-a-la-commision-de-discipline-de-la-lfp-547590.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-apres-son-coup-de-gueule-contre-l-arbitrage-matthieu-louis-jean-va-faire-face-a-la-commision-de-discipline-de-la-lfp-547590.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28d37879e2a4e58b",
-    "published": "2026-11-30T21:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250422205123-9345.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250422205123-9345.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "68e9862a724b5db5",
@@ -597,7 +552,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -822,6 +777,222 @@
     "quality_score": 86
   },
   {
+    "slug": "46b2a33a12f035c1",
+    "title": "Nouveau coup de théâtre à Manchester United !",
+    "summary": "En pleine crise sportive et institutionnelle, Manchester United a pris la décision de se séparer de son directeur sportif, Jason Wilcox, ce mardi. Rien ne va plus à Manchester United.",
+    "summary_short": "En pleine crise sportive et institutionnelle, Manchester United a pris la décision de se séparer de son directeur sportif, Jason Wilcox, ce mardi. Rien ne va plus à Manchester United.",
+    "content": "En pleine crise sportive et institutionnelle, Manchester United a pris la décision de se séparer de son directeur sportif, Jason Wilcox, ce mardi. Rien ne va plus à Manchester United. Englués dans une (…)",
+    "paragraphs": [
+      "En pleine crise sportive et institutionnelle, Manchester United a pris la décision de se séparer de son directeur sportif, Jason Wilcox, ce mardi. Rien ne va plus à Manchester United. Englués dans une (…)"
+    ],
+    "key_points": [
+      "En pleine crise sportive et institutionnelle, Manchester United a pris la décision de se séparer de son directeur sportif, Jason Wilcox, ce mardi.",
+      "Rien ne va plus à Manchester United."
+    ],
+    "telegram_summary": "En pleine crise sportive et institutionnelle, Manchester United a pris la décision de se séparer de son directeur sportif, Jason Wilcox, ce mardi. Rien ne va plus à Manchester United.",
+    "link": "https://www.footmercato.net/a3485338396740739801-nouveau-coup-de-theatre-a-manchester-united",
+    "source_url": "https://www.footmercato.net/a3485338396740739801-nouveau-coup-de-theatre-a-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46b2a33a12f035c1",
+    "published": "2026-12-01T12:34:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-manchester-united-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-manchester-united-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50646579",
+      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
+      "published": "2026-11-30T18:43:33Z",
+      "score": 0.25,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "a94478cdcdf32b81",
+    "title": "Ex-OM : comment De Zerbi a redressé Tottenham",
+    "summary": "Très mal parti en Premier League avec son équipe des Spurs, l'entraîneur de Tottenham semble enfin avoir lancé son aventure londonienne.",
+    "summary_short": "Très mal parti en Premier League avec son équipe des Spurs, l'entraîneur de Tottenham semble enfin avoir lancé son aventure londonienne.",
+    "content": "Très mal parti en Premier League avec son équipe des Spurs, l'entraîneur de Tottenham semble enfin avoir lancé son aventure londonienne.",
+    "paragraphs": [
+      "Très mal parti en Premier League avec son équipe des Spurs, l'entraîneur de Tottenham semble enfin avoir lancé son aventure londonienne."
+    ],
+    "key_points": [
+      "Très mal parti en Premier League avec son équipe des Spurs, l'entraîneur de Tottenham semble enfin avoir lancé son aventure londonienne."
+    ],
+    "telegram_summary": "Très mal parti en Premier League avec son équipe des Spurs, l'entraîneur de Tottenham semble enfin avoir lancé son aventure londonienne.",
+    "link": "https://www.onzemondial.com/premier-league/ex-om-comment-de-zerbi-a-redresse-tottenham-1012523",
+    "source_url": "https://www.onzemondial.com/premier-league/ex-om-comment-de-zerbi-a-redresse-tottenham-1012523",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a94478cdcdf32b81",
+    "published": "2026-12-01T12:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012523/411922/1200-L-ex-om-comment-de-zerbi-a-redress-tottenham.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012523/411922/1200-L-ex-om-comment-de-zerbi-a-redress-tottenham.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50643710",
+      "url": "https://www.espn.com/soccer/story/_/id/50643710/roberto-de-zerbi-tottenham-sunderland",
+      "published": "2026-11-30T11:57:01Z",
+      "score": 0.222,
+      "matched_terms": [
+        "tottenham",
+        "zerbi"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Fulham",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "74252b1ade1f51c1",
+    "title": "Mercato OM : L'Olympique de Marseille a peut-être trouvé la perle rare pour son prochain mercato estival !",
+    "summary": "Après un mercato estival sans la moindre recrue, l’Olympique de Marseille espère pouvoir se montrer un peu plus actif l'été prochain.",
+    "summary_short": "Après un mercato estival sans la moindre recrue, l’Olympique de Marseille espère pouvoir se montrer un peu plus actif l'été prochain.",
+    "content": "Après un mercato estival sans la moindre recrue, l’Olympique de Marseille espère pouvoir se montrer un peu plus actif l'été prochain.",
+    "paragraphs": [
+      "Après un mercato estival sans la moindre recrue, l’Olympique de Marseille espère pouvoir se montrer un peu plus actif l'été prochain."
+    ],
+    "key_points": [
+      "Après un mercato estival sans la moindre recrue, l’Olympique de Marseille espère pouvoir se montrer un peu plus actif l'été prochain."
+    ],
+    "telegram_summary": "Après un mercato estival sans la moindre recrue, l’Olympique de Marseille espère pouvoir se montrer un peu plus actif l'été prochain.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-olympique-de-marseille-a-peut-etre-trouve-la-perle-rare-pour-son-prochain-mercato-estival-547625.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-olympique-de-marseille-a-peut-etre-trouve-la-perle-rare-pour-son-prochain-mercato-estival-547625.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74252b1ade1f51c1",
+    "published": "2026-12-01T12:19:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e35568635cb10608",
+    "title": "La situation contractuelle incroyable des joueurs du Real Madrid",
+    "summary": "Les prolongations de contrat sont un des plus gros casse-têtes qui existent pour les dirigeants de club de foot, surtout à l’époque où la mode est d’essayer de partir en fin de contrat pour obtenir (…)",
+    "summary_short": "Les prolongations de contrat sont un des plus gros casse-têtes qui existent pour les dirigeants de club de foot, surtout à l’époque où la mode est d’essayer de partir en fin de contrat pour obtenir (…)",
+    "content": "Les prolongations de contrat sont un des plus gros casse-têtes qui existent pour les dirigeants de club de foot, surtout à l’époque où la mode est d’essayer de partir en fin de contrat pour obtenir (…)",
+    "paragraphs": [
+      "Les prolongations de contrat sont un des plus gros casse-têtes qui existent pour les dirigeants de club de foot, surtout à l’époque où la mode est d’essayer de partir en fin de contrat pour obtenir (…)"
+    ],
+    "key_points": [
+      "Les prolongations de contrat sont un des plus gros casse-têtes qui existent pour les dirigeants de club de foot, surtout à l’époque où la mode est d’essayer de partir en fin de contrat pour obtenir (…)"
+    ],
+    "telegram_summary": "Les prolongations de contrat sont un des plus gros casse-têtes qui existent pour les dirigeants de club de foot, surtout à l’époque où la mode est d’essayer de partir en fin de contrat pour obtenir (…)",
+    "link": "https://www.footmercato.net/a4928261287177735482-la-situation-contractuelle-incroyable-des-joueurs-du-real-madrid",
+    "source_url": "https://www.footmercato.net/a4928261287177735482-la-situation-contractuelle-incroyable-des-joueurs-du-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e35568635cb10608",
+    "published": "2026-12-01T12:14:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50625519",
+      "url": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
+      "published": "2026-11-28T22:06:16Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Alavés",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Carlos Espí",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Toni Martínez",
+        "Ángel Pérez"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "b64c63a8ea85299d",
     "title": "Serie A : pour la première fois de son histoire, aucun joueur italien n’a marqué en championnat sur une journée",
     "summary": "Un problème Nazionale. Après le succès du Milan AC (1-0) ce lundi soir, grâce à un but d’Adrien…",
@@ -938,7 +1109,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -979,6 +1150,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "6cffb6b4ae9a6a0e",
+    "title": "Bundesliga : Le Werder Brême dénonce des saluts nazis et des insultes racistes dans son stade",
+    "summary": "Blême, Brême blâme les bruns. Pendant le match nul spectaculaire 3-3 entre le Werder Brême et le Borussia Mönchengladbach vendredi…",
+    "summary_short": "Blême, Brême blâme les bruns. Pendant le match nul spectaculaire 3-3 entre le Werder Brême et le Borussia Mönchengladbach vendredi…",
+    "content": "Blême, Brême blâme les bruns. Pendant le match nul spectaculaire 3-3 entre le Werder Brême et le Borussia Mönchengladbach vendredi…",
+    "paragraphs": [
+      "Blême, Brême blâme les bruns. Pendant le match nul spectaculaire 3-3 entre le Werder Brême et le Borussia Mönchengladbach vendredi…"
+    ],
+    "key_points": [
+      "Pendant le match nul spectaculaire 3-3 entre le Werder Brême et le Borussia Mönchengladbach vendredi…"
+    ],
+    "telegram_summary": "Blême, Brême blâme les bruns. Pendant le match nul spectaculaire 3-3 entre le Werder Brême et le Borussia Mönchengladbach vendredi…",
+    "link": "https://www.sofoot.com/breves/bundesliga-le-werder-breme-denonce-des-saluts-nazis-et-des-insultes-racistes-dans-son-stade",
+    "source_url": "https://www.sofoot.com/breves/bundesliga-le-werder-breme-denonce-des-saluts-nazis-et-des-insultes-racistes-dans-son-stade",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6cffb6b4ae9a6a0e",
+    "published": "2026-12-01T11:48:47+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01130549/ICONSPORTxALAMY_3DKGEPR-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01130549/ICONSPORTxALAMY_3DKGEPR-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "e401561a0a89bfaa",
@@ -1038,7 +1243,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1241,7 +1446,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1442,7 +1647,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1578,7 +1783,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1641,7 +1846,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1945,7 +2150,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T12:10:18.770276+00:00"
+      "checked_at": "2026-12-01T12:40:14.220740+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2224,107 +2429,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "a9ba78e27069b46d",
-    "title": "Rennes : Thiago Motta ou Walid Regragui, le duel final pour remplacer Haise ?",
-    "summary": "Le Stade Rennais n'a toujours pas tranché pour son nouvel entraîneur mais deux profils semblent désormais tenir la corde.",
-    "summary_short": "Le Stade Rennais n'a toujours pas tranché pour son nouvel entraîneur mais deux profils semblent désormais tenir la corde.",
-    "content": "Le Stade Rennais n'a toujours pas tranché pour son nouvel entraîneur mais deux profils semblent désormais tenir la corde.",
-    "paragraphs": [
-      "Le Stade Rennais n'a toujours pas tranché pour son nouvel entraîneur mais deux profils semblent désormais tenir la corde."
-    ],
-    "key_points": [
-      "Le Stade Rennais n'a toujours pas tranché pour son nouvel entraîneur mais deux profils semblent désormais tenir la corde."
-    ],
-    "telegram_summary": "Le Stade Rennais n'a toujours pas tranché pour son nouvel entraîneur mais deux profils semblent désormais tenir la corde.",
-    "link": "https://www.onzemondial.com/ligue-1/rennes-thiago-motta-ou-walid-regragui-le-duel-final-pour-remplacer-haise-1012479",
-    "source_url": "https://www.onzemondial.com/ligue-1/rennes-thiago-motta-ou-walid-regragui-le-duel-final-pour-remplacer-haise-1012479",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9ba78e27069b46d",
-    "published": "2026-12-01T09:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012479/411911/1200-L-rennes-thiago-motta-ou-walid-regragui-le-duel-final-pour-remplacer-haise.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012479/411911/1200-L-rennes-thiago-motta-ou-walid-regragui-le-duel-final-pour-remplacer-haise.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "929198c0c4e38d9d",
-    "title": "Play or play-off? Conflicting priorities in Ward household",
-    "summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
-    "summary_short": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
-    "content": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
-    "paragraphs": [
-      "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland."
-    ],
-    "key_points": [
-      "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland."
-    ],
-    "telegram_summary": "Republic of Ireland manager Carla Ward speaks of her daughter's dilemma and her hopes that her side can focus on themselves in the two legs of their World Cup play-off against Poland.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqwy01wg5gkjo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=929198c0c4e38d9d",
-    "published": "2026-12-01T08:59:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ff6/live/3a29d8d0-ecdb-11f1-bea7-dbdff43ac2cf.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "f34d7733869fd4b2",
-    "title": "Turquie : beIN Sports va continuer de diffuser les championnats de Turquie jusqu’en 2032",
-    "summary": "La voilà, la Ligue à un milliard ! Mohamed Salah, Rafael Leão, Dušan Vlahović, Victor Osimhen… Si le championnat turc…",
-    "summary_short": "La voilà, la Ligue à un milliard ! Mohamed Salah, Rafael Leão, Dušan Vlahović, Victor Osimhen… Si le championnat turc…",
-    "content": "La voilà, la Ligue à un milliard ! Mohamed Salah, Rafael Leão, Dušan Vlahović, Victor Osimhen… Si le championnat turc…",
-    "paragraphs": [
-      "La voilà, la Ligue à un milliard ! Mohamed Salah, Rafael Leão, Dušan Vlahović, Victor Osimhen… Si le championnat turc…"
-    ],
-    "key_points": [
-      "Mohamed Salah, Rafael Leão, Dušan Vlahović, Victor Osimhen…"
-    ],
-    "telegram_summary": "La voilà, la Ligue à un milliard ! Mohamed Salah, Rafael Leão, Dušan Vlahović, Victor Osimhen… Si le championnat turc…",
-    "link": "https://www.sofoot.com/breves/turquie-bein-sports-va-continuer-de-diffuser-les-championnats-de-turquie-jusquen-2032",
-    "source_url": "https://www.sofoot.com/breves/turquie-bein-sports-va-continuer-de-diffuser-les-championnats-de-turquie-jusquen-2032",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f34d7733869fd4b2",
-    "published": "2026-12-01T08:54:15+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01102904/ICONSPORT_377505_0008-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01102904/ICONSPORT_377505_0008-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
