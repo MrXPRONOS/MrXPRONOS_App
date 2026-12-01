@@ -71,8 +71,31 @@ export async function noteCooldown(seconds:number){
  throw new Hold("Conflit de quota ; opération arrêtée.");
 }
 export function isChannelWrite(method:string,chat:unknown){return /^(?:-100\d{5,}|@[A-Za-z0-9_]{5,})$/.test(String(chat))&&/^(?:send|copy|forward|edit|delete|pin|unpin|createChatInviteLink|revokeChatInviteLink)/.test(method);}
+// A manual archive deletion is deliberately separate from scheduled/legacy cleanup.
+export function manualDeleteProof(session:Row,receipt:Row,data:Row,clock=Date.now()){
+ const w=session?.payload?.work,p=receipt?.proof,age=clock-Number(p?.manual_delete?.source_date)*1000;
+ return session?.state==="running"&&session.payload?.rights_ack===true&&String(session.batch_id)===String(data.batch_id)&&String(session.owner_id)===String(data.owner_id)&&w?.phase==="delete_inflight"&&String(w.source)===String(data.chat_id)&&String(w.delete_mid)===String(data.message_id)&&receipt?.stage==="saved"&&String(receipt.source_chat)===String(data.chat_id)&&String(receipt.source_message)===String(data.message_id)&&String(receipt.destination_chat)===String(w.dest)&&String(receipt.source_poster)===String(w.poster)&&receipt.archive_video>0&&receipt.proof?.private_ready===true&&p.manual_delete?.batch_id===session.batch_id&&p.manual_delete?.source_unique===receipt.source_unique&&p.manual_delete?.archive_unique===receipt.source_unique&&p.manual_delete?.public_verified===true&&Number.isFinite(age)&&age>=0&&age<47.95*3600000&&clock-Date.parse(p.manual_delete?.verified_at)>=0&&clock-Date.parse(p.manual_delete?.verified_at)<120000;
+}
+async function authorizeManualDelete(data:Row){
+ if(!/^-100\d{6,}$/.test(String(data.chat_id))||!Number.isSafeInteger(Number(data.message_id))||Number(data.message_id)<=0||!Number.isSafeInteger(Number(data.owner_id))||! /^[a-f0-9-]{36}$/.test(String(data.batch_id)))return false;
+ if(await setting("manager_owner_id")!==String(data.owner_id))return false;
+ const get=async(table:string,q:Row)=>{
+  const r=await fetch(URL+"/rest/v1/"+table+"?"+new URLSearchParams(Object.entries(q).map(([k,v])=>[k,String(v)])),{headers:{apikey:KEY,Authorization:"Bearer "+KEY},signal:AbortSignal.timeout(7000)});
+  if(!r.ok)throw new Hold("Preuves de retrait indisponibles.");
+  return (await r.json())[0];
+ };
+ const s=await get("cinex_archive_sessions",{owner_id:"eq."+data.owner_id,batch_id:"eq."+data.batch_id,limit:1});
+ const r=await get("cinex_archive_receipts",{source_chat:"eq."+data.chat_id,source_message:"eq."+data.message_id,limit:1});
+ return manualDeleteProof(s,r,data);
+}
 export function guarded(api:Api,control={state,noteCooldown,pause:()=>setSetting("manager_paused","true")}):Api{
  return async(method,data)=>{
+  if(method==="cinexDeleteArchivedOriginal"){
+   const st=await control.state();if(st.paused||st.cooldown>Date.now())throw new Hold("Retrait manuel suspendu.");
+   if(!await authorizeManualDelete(data))throw new Hold("Preuves de retrait manuel insuffisantes.");
+   method="deleteMessage";data={chat_id:data.chat_id,message_id:data.message_id};
+   try{return await api(method,data);}catch(e){if(e instanceof TelegramFailure&&e.code===429){try{await control.noteCooldown(e.retryAfter);}catch{await control.pause().catch(()=>{});throw new CooldownUnconfirmed(e);}}throw e;}
+  }
   // DMs and join processing are outside the channel-mutation pause.
   if(isChannelWrite(method,data.chat_id)){
    const s=await control.state();
