@@ -61,3 +61,33 @@ Deno.test("explicit chapter range and corroborated release filenames",()=>{
  fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.6 Release.Club.avi"}]}));
  fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.5 Different.Club.avi"}]}));
 });
+
+import {sequentialArchiveLabels,archiveButtons,canonicalArchiveMarkup,exactProbe} from "./cinex-archive.ts";
+Deno.test("manual archive follows verified owner's order, blank poster and unrelated filenames accepted",()=>{
+ const p=item(1,"poster",""),vs=Array.from({length:4},(_,i)=>item(i+2,"video","","-1001000000001","arbitrary_file_"+i+".mp4"));
+ equal(sequentialArchiveLabels({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4"]);
+ equal(sequentialArchiveLabels({poster:p,videos:[vs[0]]}).map(x=>x.label),["Film"]);
+ fails(()=>sequentialArchiveLabels({poster:p,videos:[vs[0],vs[0]]}));
+ fails(()=>sequentialArchiveLabels({poster:p,videos:[{...vs[0],source_chat:"-1001000000002"}]}));
+});
+Deno.test("series hints are recognized even with inconsistent titles",()=>{
+ const p=item(1,"poster","Saison 2"),vs=[item(2,"video","","-1001000000001","file_EP1.mp4"),item(3,"video","unrelated"),item(4,"video","S2E4"),item(5,"video","S3 EP1")];
+ equal(sequentialArchiveLabels({poster:p,videos:vs}).map(x=>x.label),["S02E01","S02E02","S02E04","S03E01"]);
+ equal(sequentialArchiveLabels({poster:item(1,"poster","Série"),videos:[item(2,"video","EP2")]}).map(x=>x.label),["S01E02"]);
+});
+Deno.test("old archive actions recolored, verified rescue and unrelated buttons retained",()=>{
+ const source={chat_id:"-1001000000001",username:"source_test"},records=[{label:"Partie 1",destination_chat:"-1001000000002",archive_video:21,token:"abcdefab-abcd-abcd-abcd-abcdefabcdef"}];
+ const rows=archiveButtons(records,source,1,true);
+ equal(rows.map(r=>r[0].style),["success","success","primary"]);
+ const old={inline_keyboard:[[{text:"Old",url:rows[0][0].url}],[{text:"Canal secours",url:"https://t.me/+Example123456"}],[{text:"Autre",callback_data:"abc"}]]};
+ const merged=canonicalArchiveMarkup(old,rows).inline_keyboard;
+ equal(merged[0][0].style,"success");equal(merged[1][0].style,"danger");equal(merged[2],old.inline_keyboard[2]);
+});
+Deno.test("exact source probe requires correct message, recipient and media identity",()=>{
+ const m={chat:{id:42,type:"private"},message_id:123,video:{file_unique_id:"fileA"},forward_origin:{type:"channel",chat:{id:-1001000000001},message_id:3,date:1234}};
+ equal(exactProbe(m,42,-1001000000001,3,"fileA","video",true),true);
+ equal(exactProbe(m,42,-1001000000001,4,"fileA","video",true),false);
+ equal(exactProbe(m,43,-1001000000001,3,"fileA","video",true),false);
+ equal(exactProbe(m,42,-1001000000001,3,"fileB","video",true),false);
+ equal(exactProbe(m,42,-1001000000002,8,"fileA","video",false),true);
+});
