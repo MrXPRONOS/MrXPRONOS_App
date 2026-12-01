@@ -72,4 +72,4 @@ export function missingArchiveLabels(labels:string[],expected=0){
  return out;
 }
 
-export function archivePhaseLabel(phase:string){const phases:Record<string,string>={cover:"Préparation de l’affiche",cover_inflight:"Envoi de l’affiche à vérifier",video:"Sauvegarde d’une vidéo",finish:"Création des boutons privés",finish_inflight:"Boutons privés à vérifier",confirm:"Validation des reçus",public:"Contrôle de l’affiche originale",public_inflight:"Modification originale à vérifier"};return phases[phase]||"Étape à vérifier";}
+export function archivePhaseLabel(phase:string){const phases:Record<string,string>={cover:"Préparation de l’affiche",cover_inflight:"Envoi de l’affiche à vérifier",video:"Sauvegarde d’une vidéo",finish:"Création des boutons privés",finish_inflight:"Boutons privés à vérifier",confirm:"Validation des reçus",public:"Contrôle de l’affiche originale",public_inflight:"Modification originale à vérifier",refresh_private:"Actualisation des boutons privés",refresh_private_inflight:"Actualisation privée à vérifier",delete:"Vérification et retrait des vidéos",delete_inflight:"Retrait original à vérifier"};return phases[phase]||"Étape à vérifier";}
