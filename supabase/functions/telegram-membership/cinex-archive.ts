@@ -305,7 +305,15 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  const annotated=vs.map((v:Row,i:number)=>({...v,label:work?.labels?.[String(v.source_message)]||labels[i].label}));
  const records=()=>db("receipts",{source_chat:"eq."+source.chat_id,source_poster:"eq."+p.source_message});
  if(!work){
-  const previous=await records(),plan=planArchiveAdditions(previous,annotated,dest.chat_id);
+  const previous=await records();
+  // Existing exact media keep their already-issued labels. New unnumbered files
+  // under the same poster get the next free number instead of colliding.
+  const taken=new Set(previous.map(r=>String(r.label||"")));
+  for(const v of annotated){const old=previous.find(r=>eq(r.source_message,v.source_message));if(old){v.label=old.label;continue;}
+   if(taken.has(v.label)){const m=String(v.label).match(/^(S\d+E|Partie )(\d+)$/);if(m){let n=Number(m[2]);while(taken.has(m[1]+(m[1].startsWith("S")?String(n).padStart(2,"0"):n)))n++;v.label=m[1]+(m[1].startsWith("S")?String(n).padStart(2,"0"):n);}}
+   taken.add(v.label);
+  }
+  const plan=planArchiveAdditions(previous,annotated,dest.chat_id);
   const pending=plan.pending;
   if(pending.length){
    const unique=pending.map(v=>String(v.unique||""));
@@ -377,7 +385,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }
  selected.sort((a,b)=>String(a.label||"Vidéo").localeCompare(String(b.label||"Vidéo"),"fr",{numeric:true}));
  if(work.phase==="refresh_private"){
-  const covers=[...new Set(selected.map(x=>Number(x.archive_photo)))],index=Number(work.index||0),cover=covers[index];
+  const covers=[...new Set(selected.map(x=>Number(x.archive_photo)))].filter(c=>!pending.length||!eq(c,work.cover)),index=Number(work.index||0),cover=covers[index];
   if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
   const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
   const markup=canonicalArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false));
@@ -544,6 +552,10 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
  }catch(e){
   if(e instanceof Hold||classifyFailure(e)==="rate_limit"){
    if(archivePhaseRetryable(current.payload.work))return await handoff();
+  }
+  if(e instanceof Review&&!current.payload.work&&current.payload.rights_ack===true){
+   const i=Number(current.payload.cursor||0),g=plan.groups[i];
+   if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await cas(current,{payload:{...current.payload,result,cursor:i+1,work:null}});if(n){current=n;return await handoff();}}
   }
   const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes,e instanceof Review?e.message:e instanceof TelegramFailure?"Telegram a refusé "+e.method+" (code "+e.code+"). Vérifie /droits_archivage ; aucun renvoi incertain.":"Interruption : aucun renvoi automatique ni suppression non vérifiée."]},continuation:null}});
   if(final)await send(api,s.owner_id,stateText(final),{inline_keyboard:[...(await canRetryArchive(final).catch(()=>false)?[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+final.batch_id.slice(0,8)}]]:[]),...(!final.payload.work?[[{text:"Examiner l’association",callback_data:"arc:reviewgroup"}]]:[]),[{text:"Statut",callback_data:"arc:status"},{text:"Droits",callback_data:"arc:rights"}]]}).catch(()=>{});
