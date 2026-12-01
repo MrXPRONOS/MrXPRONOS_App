@@ -2,7 +2,7 @@ import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota
 import {queueExpiryNotice,processExpiryNotices} from './expiry-notice-outbox.mjs';
 import {deletionDecision} from './cinex-expiry.mjs';
 const TG='https://api.telegram.org/bot';
-const START=/^\\/start(?:@[A-Za-z0-9_]+)?\\s+ab_([A-Za-z0-9_-]{24})\\s*$/i;
+const START=/^\/start(?:@[A-Za-z0-9_]+)?\s+ab_([A-Za-z0-9_-]{24})\s*$/i;
 const validId=x=>Number.isSafeInteger(Number(x))&&Number(x)>0;
 const validChat=x=>/^-100[0-9]{6,}$/.test(String(x));
 async function telegram(env,method,payload){
