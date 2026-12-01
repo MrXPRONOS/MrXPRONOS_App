@@ -52,7 +52,7 @@ export function groupItems(items:Row[]){
  for(const r of [...items].sort((a,b)=>a.owner_message-b.owner_message)){
   const k=r.source_chat+":"+r.source_message;if(seen.has(k))continue;seen.add(k);
   if(r.kind==="poster"){current={poster:r,videos:[]};groups.push(current);}
-  else if(current&&current.poster.source_chat===r.source_chat&&r.source_message>current.poster.source_message)current.videos.push(r);
+  else if(r.kind==="video"&&current&&eq(current.poster.source_chat,r.source_chat))current.videos.push(r);
   else {orphans.push(r);current=null;}
  }
  return {groups,orphans};
@@ -135,6 +135,38 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
  if(kinds.size!==1)throw new Review("Films et épisodes mélangés sous une affiche.");
  return out;
 }
+// Manual archive: the verified owner's forwarding order is the association.
+// Titles are hints for numbering, never a reason to reject the association.
+export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
+ const p=group.poster,vs=group.videos as Row[];
+ if(p.manual_labels&&Array.isArray(p.manual_labels))return labelsFor(group);
+ if(!vs.length||vs.length>40)throw new Review("Une affiche doit avoir entre 1 et 40 vidéos.");
+ if(new Set(vs.map(v=>v.unique)).size!==vs.length||vs.some(v=>!v.unique||!eq(v.source_chat,p.source_chat)))throw new Review("Fichier dupliqué ou canal d’origine différent.");
+ const normalize=(x:unknown)=>String(x||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[._-]+/g," ");
+ const signals=(x:unknown)=>{
+  const t=normalize(x);
+  const pair=t.match(/\bs\s*(\d{1,2})\s*e(?:p)?\s*0*(\d{1,3})\b/);
+  const season=pair?.[1]??t.match(/\b(?:saison|season|s)\s*0*(\d{1,2})\b/)?.[1];
+  const ep=pair?.[2]??t.match(/\b(?:episodes?|ep|e)\s*0*(\d{1,3})\b/)?.[1];
+  const part=t.match(/\b(?:partie|part|pt|chapitre|chap|volume)\s*0*(\d{1,3})\b/)?.[1];
+  return {series:!!(season||ep)||/\b(?:saisons?|seasons?|episodes?)\b/.test(t),season:Number(season)||0,ep:Number(ep)||0,part:Number(part)||0};
+ };
+ const head=signals(p.caption), hints=vs.map(v=>{
+  const a=signals(v.caption),b=signals(v.name);
+  return {series:a.series||b.series,season:a.season||b.season,ep:a.ep||b.ep,part:a.part||b.part};
+ });
+ const series=head.series||hints.some(h=>h.series);
+ if(!series&&vs.length===1)return [{kind:"film",label:"Film"}];
+ const used=new Set<string>();let season=head.season||1,next=1;
+ return hints.map((h,i)=>{
+  if(series&&h.season&&h.season!==season){season=h.season;next=1;}
+  let n=series?(h.ep||(vs.length===1?head.ep:0)||next):(h.part||i+1);
+  const key=(number:number)=>series?"S"+String(season).padStart(2,"0")+"E"+String(number).padStart(2,"0"):"Partie "+number;
+  while(used.has(key(n)))n++;
+  const label=key(n);used.add(label);next=n+1;
+  return {kind:series?"episode":"part",label};
+ });
+}
 export function archivePermissions(member:Row){
  const admin=["administrator","creator"].includes(member?.status),creator=member?.status==="creator";
  return {admin,post:admin&&(creator||member.can_post_messages===true),edit:admin&&(creator||member.can_edit_messages===true),remove:admin&&(creator||member.can_delete_messages===true)};
@@ -157,6 +189,17 @@ function messageUrl(r:Row,mid:number){
 }
 function privateUrl(chat:any,mid:any){return "https://t.me/c/"+id(chat).slice(4)+"/"+mid;}
 function archiveLink(token:string){return "https://t.me/"+BOT_NAME+"?start=arc_"+token.replaceAll("-","");}
+export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean):Row[][]{
+ const result:Row[][]=[];
+ for(const r of records){
+  const label=String(r.label||"Vidéo"),part=label==="Film"?"LE FILM":label.toUpperCase();
+  if(publicPost)result.push([{text:"🎬 VOIR "+part,url:privateUrl(r.destination_chat,r.archive_video),style:"success"}]);
+  result.push([{text:label==="Film"?"⬇️ TÉLÉCHARGER LA VIDÉO":"⬇️ TÉLÉCHARGER "+label.toUpperCase(),url:archiveLink(r.token),style:"success"}]);
+ }
+ if(!publicPost)result.push([{text:"📢 Canal d’origine",url:messageUrl(source,poster),style:"primary"}]);
+ result.push([{text:"📁 Rejoindre le dossier",url:FOLDER,style:"primary"}]);
+ return result;
+}
 export function safeMarkup(old:Row,additional:Row[][]){
  const rows:Row[][]=[],seen=new Set<string>();
  for(const row of old?.inline_keyboard||[]){
@@ -234,14 +277,14 @@ function definite(e:unknown){
  return ["rate_limit","rejected","hold"].includes(classifyFailure(e));
 }
 async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:string,work:Row|undefined,save:(w:Row)=>Promise<void>):Promise<Row|null>{
- const p=group.poster,vs=group.videos,labels=labelsFor(group);
+ const p=group.poster,vs=group.videos,labels=sequentialArchiveLabels(group);
  if(!eq(source.chat_id,p.source_chat)||eq(source.chat_id,dest.chat_id))throw new Review("Source et destination doivent être différentes.");
  const sourceCheck=await verifyChannel(api,source,true);await verifyChannel(api,dest,false);
- const annotated=vs.map((v:Row,i:number)=>({...v,label:labels[i].label}));
+ const annotated=vs.map((v:Row,i:number)=>({...v,label:work?.labels?.[String(v.source_message)]||labels[i].label}));
  const records=()=>db("receipts",{source_chat:"eq."+source.chat_id,source_poster:"eq."+p.source_message});
  if(!work){
   const previous=await records(),plan=planArchiveAdditions(previous,annotated,dest.chat_id);
-  const pending=plan.pending.sort((a,b)=>String(a.label).localeCompare(String(b.label),"fr",{numeric:true}));
+  const pending=plan.pending;
   if(pending.length){
    const unique=pending.map(v=>String(v.unique||""));
    if(unique.some(x=>!/^[A-Za-z0-9_-]{3,128}$/.test(x)))throw new Review("Identifiant de fichier non vérifiable.");
@@ -252,7 +295,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const expected=Number(p.expected_count||0),allLabels=[...new Set([...previous.map(r=>r.label).filter(Boolean),...annotated.map((v:Row)=>v.label)])] as string[];
   const absent=missingArchiveLabels(allLabels,expected);
   const notes=absent.length?["Épisodes/parties non recensés : "+absent.slice(0,20).join(", ")]:[];
-  const w={phase:pending.length?"cover":"public",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes};
+  const w={phase:pending.length?"cover":"public",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,labels:Object.fromEntries(annotated.map((v:Row)=>[String(v.source_message),v.label])),pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes};
   await save(w);return null;
  }
  if(!eq(work.source,source.chat_id)||!eq(work.dest,dest.chat_id)||!eq(work.poster,p.source_message)||work.unique!==p.unique)throw new Review("La route d’archivage a changé ; aucun nouvel envoi.");
@@ -312,8 +355,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }
  selected.sort((a,b)=>String(a.label||"Vidéo").localeCompare(String(b.label||"Vidéo"),"fr",{numeric:true}));
  if(work.phase==="finish"){
-  const buttons:Row[][]=selected.map(r=>[{text:"⬇️ "+(r.label||"Vidéo"),url:archiveLink(r.token)}]);
-  buttons.push([{text:"📢 Canal d’origine",url:messageUrl(source,p.source_message)},{text:"📁 Dossier",url:FOLDER}]);
+  const buttons=archiveButtons(selected,source,p.source_message,false);
   const urls=buttons.flat().map(b=>b.url);
   await save({...work,phase:"finish_inflight"});
   let edit:Row;
@@ -339,8 +381,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }else if(!freshKeyboard(snapshot,p)){
   notes.push("Archive privée conservée ; affiche originale intacte (clavier récent non vérifié).");
  }else{
-  const publicButtons:Row[][]=selected.map(r=>[{text:"▶️ "+(r.label||"Vidéo"),url:privateUrl(dest.chat_id,r.archive_video)},{text:"⬇️ Télécharger",url:archiveLink(r.token)}]);
-  publicButtons.push([{text:"📁 Dossier",url:FOLDER}]);
+  const publicButtons=archiveButtons(selected,source,p.source_message,true);
   try{
    const markup=safeMarkup(snapshot.markup,publicButtons),urls=publicButtons.flat().map(b=>b.url);
    if(!hasUrls({reply_markup:snapshot.markup},urls)){
