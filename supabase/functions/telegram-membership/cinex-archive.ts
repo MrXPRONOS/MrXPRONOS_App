@@ -205,6 +205,9 @@ async function radarDb(sql:string,params:any[]=[]):Promise<Row[]>{
 }
 async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
  const items=bundleManifest(records);
+ const health=await fetch("https://cinecanaux-bot.cinecanaux-xpronos.workers.dev/health",{signal:AbortSignal.timeout(7000)});
+ const deployed=await health.json();
+ if(!health.ok||deployed?.archiveBundles!==true||deployed?.database!==true)throw new Review("La livraison groupée CinéRadar n’est pas encore active.");
  const config=(await radarDb("SELECT radar_bot_id FROM cine_private_stock_config WHERE singleton=1 AND ready=1"))[0];
  if(!Number.isSafeInteger(Number(config?.radar_bot_id))||Number(config.radar_bot_id)<=0)throw new Review("Identité CinéRadar non vérifiée.");
  const gate=(await radarDb("SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled'"))[0];
@@ -438,6 +441,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   selected.push(r);
  }
  selected.sort((a,b)=>String(a.label||"Vidéo").localeCompare(String(b.label||"Vidéo"),"fr",{numeric:true}));
+ if(work.phase==="confirm"&&!work.radar_url){await save({...work,phase:"finish",index:0});return null;}
  if(["finish","refresh_private","public"].includes(work.phase)&&!work.radar_url){
   const url=await registerBundle(api,source,p,selected);
   await save({...work,radar_url:url,radar_cover:work.cover||selected[0].archive_photo});return null;
@@ -470,7 +474,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const n=Number(work.index),mid=pending[n];
   if(mid===undefined){await save({...work,phase:"refresh_private",index:0});return null;}
   const r=selected.find(x=>eq(x.source_message,mid));
-  if(!r||!Array.isArray(work.private_urls)||!work.private_urls.includes(work.radar_url))throw new Review("Preuve privée incomplète.");
+  if(!r||!work.radar_url||!Array.isArray(work.private_urls)||!work.private_urls.includes(work.radar_url))throw new Review("Preuve privée incomplète.");
   if(r.proof?.private_ready!==true)await receiptPatch(source.chat_id,mid,"saved",{proof:{...r.proof,private_ready:true,photo_unique:p.unique,private_urls:work.private_urls,private_confirmed_at:now()}});
   await save({...work,index:n+1});return null;
  }
