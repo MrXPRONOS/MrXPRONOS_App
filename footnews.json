@@ -535,7 +535,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T03:10:13.569887+00:00"
+      "checked_at": "2026-12-01T03:40:20.604545+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1092,7 +1092,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T03:10:13.569887+00:00"
+      "checked_at": "2026-12-01T03:40:20.604545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1150,13 +1150,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T03:10:13.569887+00:00"
+      "checked_at": "2026-12-01T03:40:20.604545+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "e2e4c878cae840fd",
+    "title": "McDonald’s bientôt remplacé par Burger King pour le naming de la Ligue 1 ?",
+    "summary": "L’effet Didier Deschamps. Après avoir fait tourner «  DD» dans une publicité il y a…",
+    "summary_short": "L’effet Didier Deschamps. Après avoir fait tourner «  DD» dans une publicité il y a…",
+    "content": "L’effet Didier Deschamps. Après avoir fait tourner «  DD» dans une publicité il y a…",
+    "paragraphs": [
+      "L’effet Didier Deschamps. Après avoir fait tourner «  DD» dans une publicité il y a…"
+    ],
+    "key_points": [
+      "Après avoir fait tourner «  DD» dans une publicité il y a…"
+    ],
+    "telegram_summary": "L’effet Didier Deschamps. Après avoir fait tourner «  DD» dans une publicité il y a…",
+    "link": "https://www.sofoot.com/breves/mcdonalds-bientot-remplace-par-burger-king-pour-le-naming-de-la-ligue-1",
+    "source_url": "https://www.sofoot.com/breves/mcdonalds-bientot-remplace-par-burger-king-pour-le-naming-de-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e2e4c878cae840fd",
+    "published": "2026-11-30T21:58:28+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30225721/ICONSPORT_380050_0154-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30225721/ICONSPORT_380050_0154-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "588873e24e34937d",
@@ -1800,7 +1834,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T03:10:13.569887+00:00"
+      "checked_at": "2026-12-01T03:40:20.604545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1862,7 +1896,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T03:10:13.569887+00:00"
+      "checked_at": "2026-12-01T03:40:20.604545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2023,7 +2057,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T03:10:13.569887+00:00"
+      "checked_at": "2026-12-01T03:40:20.604545+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2198,40 +2232,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e579c79f6e6c754f",
-    "title": "Coupe de France : le PSG et l'OM affronteront une N2, Lyon et Lille pas garnis",
-    "summary": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "summary_short": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "content": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "paragraphs": [
-      "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer."
-    ],
-    "key_points": [
-      "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer."
-    ],
-    "telegram_summary": "La plus belle des compétitions a livré le verdict de son tirage des 32èmes de finale et verra de belles histoires se continuer.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-psg-et-lom-affronteront-une-n2-lyon-et-lille-pas-garnis-1012440",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-psg-et-lom-affronteront-une-n2-lyon-et-lille-pas-garnis-1012440",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e579c79f6e6c754f",
-    "published": "2026-11-30T19:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012440/411901/1200-L-coupe-de-france-le-psg-et-l-om-affronteront-une-n2-lyon-et-lille-pas-garnis.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012440/411901/1200-L-coupe-de-france-le-psg-et-l-om-affronteront-une-n2-lyon-et-lille-pas-garnis.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
