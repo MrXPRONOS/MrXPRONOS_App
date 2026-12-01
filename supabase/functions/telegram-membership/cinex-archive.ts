@@ -160,7 +160,7 @@ export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
  const used=new Set<string>();let season=head.season||1,next=1;
  return hints.map((h,i)=>{
   if(series&&h.season&&h.season!==season){season=h.season;next=1;}
-  let n=series?(h.ep||(vs.length===1?head.ep:0)||next):(h.part||i+1);
+  let n=series?(h.ep||(vs.length===1?head.ep:0)||next):i+1;
   const key=(number:number)=>series?"S"+String(season).padStart(2,"0")+"E"+String(number).padStart(2,"0"):"Partie "+number;
   while(used.has(key(n)))n++;
   const label=key(n);used.add(label);next=n+1;
@@ -189,7 +189,7 @@ function messageUrl(r:Row,mid:number){
 }
 function privateUrl(chat:any,mid:any){return "https://t.me/c/"+id(chat).slice(4)+"/"+mid;}
 function archiveLink(token:string){return "https://t.me/"+BOT_NAME+"?start=arc_"+token.replaceAll("-","");}
-export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean):Row[][]{
+export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean,rescue?:string):Row[][]{
  const result:Row[][]=[];
  for(const r of records){
   const label=String(r.label||"Vidéo"),part=label==="Film"?"LE FILM":label.toUpperCase();
@@ -197,6 +197,7 @@ export function archiveButtons(records:Row[],source:Row,poster:number,publicPost
   result.push([{text:label==="Film"?"⬇️ TÉLÉCHARGER LA VIDÉO":"⬇️ TÉLÉCHARGER "+label.toUpperCase(),url:archiveLink(r.token),style:"success"}]);
  }
  if(!publicPost)result.push([{text:"📢 Canal d’origine",url:messageUrl(source,poster),style:"primary"}]);
+ if(rescue)result.push([{text:"🛟 Rejoindre le canal secours",url:rescue,style:"danger"}]);
  result.push([{text:"📁 Rejoindre le dossier",url:FOLDER,style:"primary"}]);
  return result;
 }
@@ -211,6 +212,20 @@ export function safeMarkup(old:Row,additional:Row[][]){
  for(const row of additional){const keep=row.filter(b=>!seen.has(b.url)&&(seen.add(b.url),true));if(keep.length)rows.push(keep);}
  if(rows.reduce((n,r)=>n+r.length,0)>100)throw new Review("Trop de boutons pour une seule affiche.");
  return {inline_keyboard:rows};
+}
+async function verifiedRescue(api:Api,source:Row){
+ if(!source.username)return undefined;
+ try{
+  const map=JSON.parse(await setting("archive_rescue_routes")||"{}"),route=map["@"+String(source.username).replace(/^@/,"").toLowerCase()];
+  if(!route||!channel(route.chat_id)||eq(route.chat_id,source.chat_id))return undefined;
+  const c=await api("getChat",{chat_id:route.chat_id});
+  if(!eq(c.id,route.chat_id)||c.type!=="channel"||c.username||c.title!==route.title)return undefined;
+  const m=await api("getChatMember",{chat_id:route.chat_id,user_id:BOT_ID});
+  if(!["administrator","creator"].includes(m.status))return undefined;
+  const link=String(c.invite_link||"");
+  if(/^https:\/\/t\.me\/(?:\+|joinchat\/)[A-Za-z0-9_-]{12,}\/?$/.test(link))return link;
+ }catch(e){if(e instanceof Hold||classifyFailure(e)==="rate_limit")throw e;}
+ return undefined;
 }
 export function canonicalArchiveMarkup(old:Row,additional:Row[][]){
  const canonical=new Map(additional.flat().map(b=>[b.url,b]));
@@ -388,7 +403,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const covers=[...new Set(selected.map(x=>Number(x.archive_photo)))].filter(c=>!pending.length||!eq(c,work.cover)),index=Number(work.index||0),cover=covers[index];
   if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
   const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
-  const markup=canonicalArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false));
+  const markup=canonicalArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source)));
   if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
    await save({...work,phase:"refresh_private_inflight"});
    let edit:Row;
@@ -399,7 +414,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   await save({...work,phase:"refresh_private",index:index+1});return null;
  }
  if(work.phase==="finish"){
-  const buttons=archiveButtons(selected,source,p.source_message,false);
+  const buttons=archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source));
   const urls=buttons.flat().map(b=>b.url);
   await save({...work,phase:"finish_inflight"});
   let edit:Row;
@@ -466,7 +481,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   try{
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
    const old=freshKeyboard(snapshot,p)?snapshot.markup:live.reply_markup||{inline_keyboard:[]};
-   const publicButtons=archiveButtons(selected,source,p.source_message,true);
+   const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source));
    const markup=canonicalArchiveMarkup(old,publicButtons),urls=publicButtons.flat().map(b=>b.url);
    if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
     await save({...work,phase:"public_inflight"});
