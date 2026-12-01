@@ -1,5 +1,67 @@
 [
   {
+    "slug": "70ea99328585fd55",
+    "title": "Bayern : Neuer se blesse en coupant un gâteau",
+    "summary": "Décidément, les dernières semaines ne sont pas idéales pour Manuel Neuer. Blessé au pied, le gardien allemand ne devrait pas retrouver les terrains avant janvier 2027 et n’a pas disputé le moindre (…)",
+    "summary_short": "Décidément, les dernières semaines ne sont pas idéales pour Manuel Neuer. Blessé au pied, le gardien allemand ne devrait pas retrouver les terrains avant janvier 2027 et n’a pas disputé le moindre (…)",
+    "content": "Décidément, les dernières semaines ne sont pas idéales pour Manuel Neuer. Blessé au pied, le gardien allemand ne devrait pas retrouver les terrains avant janvier 2027 et n’a pas disputé le moindre (…)",
+    "paragraphs": [
+      "Décidément, les dernières semaines ne sont pas idéales pour Manuel Neuer. Blessé au pied, le gardien allemand ne devrait pas retrouver les terrains avant janvier 2027 et n’a pas disputé le moindre (…)"
+    ],
+    "key_points": [
+      "Décidément, les dernières semaines ne sont pas idéales pour Manuel Neuer.",
+      "Blessé au pied, le gardien allemand ne devrait pas retrouver les terrains avant janvier 2027 et n’a pas disputé le moindre (…)"
+    ],
+    "telegram_summary": "Décidément, les dernières semaines ne sont pas idéales pour Manuel Neuer. Blessé au pied, le gardien allemand ne devrait pas retrouver les terrains avant janvier 2027 et n’a pas disputé le moindre (…)",
+    "link": "https://www.footmercato.net/a7101992414876763547-bayern-neuer-se-blesse-en-coupant-un-gateau",
+    "source_url": "https://www.footmercato.net/a7101992414876763547-bayern-neuer-se-blesse-en-coupant-un-gateau",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70ea99328585fd55",
+    "published": "2026-12-01T06:31:15+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/manuel-neuer-2627-2-6af868eb461e9.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/manuel-neuer-2627-2-6af868eb461e9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50636837",
+      "url": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
+      "published": "2026-11-29T21:01:20Z",
+      "score": 0.2,
+      "matched_terms": [
+        "bayern",
+        "neuer"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich"
+      ],
+      "athletes": [
+        "Manuel Neuer"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T06:40:13.621762+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "2856559641d2a70e",
     "title": "Cesc Fàbregas se réjouit du résultat des élections en Espagne, remportées par la droite et l’extrême droite",
     "summary": "Ce dimanche 29 novembre a marqué en Espagne la victoire de la droite et la défaite du…",
@@ -363,8 +425,8 @@
     "published": "2026-11-30T17:08:32+00:00",
     "image": "https://www.franceinfo.fr/pictures/qr1fgsegY6QMbjsIJhD6Jfbt-vw/0x63:1200x738/432x243/filters:format(jpg)/2026/11/28/6b0a7951783d0490793662.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/qr1fgsegY6QMbjsIJhD6Jfbt-vw/0x63:1200x738/432x243/filters:format(jpg)/2026/11/28/6b0a7951783d0490793662.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "Franceinfo",
     "source_priority": 82,
     "source_region": "international",
@@ -465,7 +527,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:10:02.681594+00:00"
+      "checked_at": "2026-12-01T06:40:13.621762+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -729,6 +791,75 @@
     "quality_score": 86
   },
   {
+    "slug": "caade3e486a38950",
+    "title": "Mercato : l'OM aurait fixé son prix pour Gouiri, grosse décision du Bayern ?",
+    "summary": "Amine Gouiri a vu son nom être cité au Bayern Munich pour compenser l'absence d'Harry Kane. De nouvelles révélations ont été faites sur l'intérêt munichois à son égard.",
+    "summary_short": "Amine Gouiri a vu son nom être cité au Bayern Munich pour compenser l'absence d'Harry Kane. De nouvelles révélations ont été faites sur l'intérêt munichois à son égard.",
+    "content": "Amine Gouiri a vu son nom être cité au Bayern Munich pour compenser l'absence d'Harry Kane. De nouvelles révélations ont été faites sur l'intérêt munichois à son égard.",
+    "paragraphs": [
+      "Amine Gouiri a vu son nom être cité au Bayern Munich pour compenser l'absence d'Harry Kane. De nouvelles révélations ont été faites sur l'intérêt munichois à son égard."
+    ],
+    "key_points": [
+      "Amine Gouiri a vu son nom être cité au Bayern Munich pour compenser l'absence d'Harry Kane.",
+      "De nouvelles révélations ont été faites sur l'intérêt munichois à son égard."
+    ],
+    "telegram_summary": "Amine Gouiri a vu son nom être cité au Bayern Munich pour compenser l'absence d'Harry Kane. De nouvelles révélations ont été faites sur l'intérêt munichois à son égard.",
+    "link": "https://www.onzemondial.com/transferts/mercato-lom-aurait-fixe-son-prix-pour-gouiri-grosse-decision-du-bayern-1012411",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-lom-aurait-fixe-son-prix-pour-gouiri-grosse-decision-du-bayern-1012411",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=caade3e486a38950",
+    "published": "2026-12-01T06:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012411/411893/1200-L-mercato-l-om-aurait-fix-son-prix-pour-gouiri-grosse-dcision-du-bayern.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012411/411893/1200-L-mercato-l-om-aurait-fix-son-prix-pour-gouiri-grosse-dcision-du-bayern.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9db7e5fb7e189b48",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cke893pq901no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9db7e5fb7e189b48",
+    "published": "2026-12-01T06:15:39+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "fdff826d2fd62a33",
     "title": "Barça : Guardiola, Mourinho, Ancelotti et Zidane sur le carreau, l'exploit de Flick en Liga",
     "summary": "Hansi Flick est tout simplement inarrêtable en Liga depuis son arrivée au FC Barcelone à l'été 2024. Il met à la page des légendes du coaching dont Pep Guardiola.",
@@ -896,6 +1027,40 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "eca1f49372e7a6f7",
+    "title": "Can Wales shock Grainger in World Cup play-off?",
+    "summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+    "summary_short": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+    "content": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+    "paragraphs": [
+      "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway."
+    ],
+    "key_points": [
+      "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway."
+    ],
+    "telegram_summary": "A reunion with former boss Gemma Grainger is an interesting subplot in Wales' Women's World Cup play-off final against Norway.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/crz6qn97ydjdo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eca1f49372e7a6f7",
+    "published": "2026-12-01T04:29:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a5/live/371c7c20-ecb7-11f1-8c26-c73f200610dd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/51a5/live/371c7c20-ecb7-11f1-8c26-c73f200610dd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "2927122b2654666e",
@@ -1191,7 +1356,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:10:02.681594+00:00"
+      "checked_at": "2026-12-01T06:40:13.621762+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1249,7 +1414,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:10:02.681594+00:00"
+      "checked_at": "2026-12-01T06:40:13.621762+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1933,7 +2098,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:10:02.681594+00:00"
+      "checked_at": "2026-12-01T06:40:13.621762+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1995,7 +2160,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:10:02.681594+00:00"
+      "checked_at": "2026-12-01T06:40:13.621762+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2071,166 +2236,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "0148498b6328434c",
-    "title": "Coupe de France : le programme des 32es de finale est tombé !",
-    "summary": "Quelques heures après le tirage au sort organisé ce lundi soir au stade Bollaert-Delelis, beIN SPORTS a officialisé la programmation complète des 32es de finale de la Coupe de France, qui se dérouleront du 18 au 20 décembre 2026.",
-    "summary_short": "Quelques heures après le tirage au sort organisé ce lundi soir au stade Bollaert-Delelis, beIN SPORTS a officialisé la programmation complète des 32es de finale de la Coupe de France, qui se dérouleront du 18 au 20 décembre 2026.",
-    "content": "Quelques heures après le tirage au sort organisé ce lundi soir au stade Bollaert-Delelis, beIN SPORTS a officialisé la programmation complète des 32es de finale de la Coupe de France, qui se dérouleront du 18 au 20 décembre 2026.",
-    "paragraphs": [
-      "Quelques heures après le tirage au sort organisé ce lundi soir au stade Bollaert-Delelis, beIN SPORTS a officialisé la programmation complète des 32es de finale de la Coupe de France, qui se dérouleront du 18 au 20 décembre 2026."
-    ],
-    "key_points": [
-      "Quelques heures après le tirage au sort organisé ce lundi soir au stade Bollaert-Delelis, beIN SPORTS a officialisé la programmation complète des 32es de finale de la Coupe de France, qui se dérouleront du 18 au 20 décembre 2026."
-    ],
-    "telegram_summary": "Quelques heures après le tirage au sort organisé ce lundi soir au stade Bollaert-Delelis, beIN SPORTS a officialisé la programmation complète des 32es de finale de la Coupe de France, qui se dérouleront du 18 au 20 décembre 2026.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-programme-des-32es-de-finale-est-tombe-1012445",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-programme-des-32es-de-finale-est-tombe-1012445",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0148498b6328434c",
-    "published": "2026-11-30T19:21:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012445/411902/1200-L-coupe-de-france-le-programme-des-32es-de-finale-est-tomb.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012445/411902/1200-L-coupe-de-france-le-programme-des-32es-de-finale-est-tomb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d88deef64a1cf1ff",
-    "title": "Mauricio Pochettino sur Manchester United : « Une boule de neige dévalant une montagne »",
-    "summary": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
-    "summary_short": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
-    "content": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
-    "paragraphs": [
-      "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…"
-    ],
-    "key_points": [
-      "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve."
-    ],
-    "telegram_summary": "Le diable ne fait plus peur à personne, les Red Devils en sont la preuve. Avant-dernier de…",
-    "link": "https://www.sofoot.com/breves/premier-league-mauricio-pochettino-envoie-deja-un-signal-aux-dirigeants-de-manchester-united",
-    "source_url": "https://www.sofoot.com/breves/premier-league-mauricio-pochettino-envoie-deja-un-signal-aux-dirigeants-de-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d88deef64a1cf1ff",
-    "published": "2026-11-30T19:18:18+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30201125/ICONSPORT_380674_0146-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30201125/ICONSPORT_380674_0146-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "blur-contain",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50646579",
-      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
-      "published": "2026-11-30T18:43:33Z",
-      "score": 0.3,
-      "matched_terms": [
-        "manchester",
-        "pochettino",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T06:10:02.681594+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "f7315626152edd4c",
-    "title": "OM : la scandaleuse interview de la presse bulgare sur Marseille et la France",
-    "summary": "« Marseille la ville la plus dangereuse de France», «la structure mafieuse la plus puissante et la plus brutale du pays», «ils ont causé 49 morts rien qu’à Marseille», «la police n’y va pas», «à (…)",
-    "summary_short": "« Marseille la ville la plus dangereuse de France», «la structure mafieuse la plus puissante et la plus brutale du pays», «ils ont causé 49 morts rien qu’à Marseille», «la police n’y va pas», «à (…)",
-    "content": "« Marseille la ville la plus dangereuse de France», «la structure mafieuse la plus puissante et la plus brutale du pays», «ils ont causé 49 morts rien qu’à Marseille», «la police n’y va pas», «à (…)",
-    "paragraphs": [
-      "« Marseille la ville la plus dangereuse de France», «la structure mafieuse la plus puissante et la plus brutale du pays», «ils ont causé 49 morts rien qu’à Marseille», «la police n’y va pas», «à (…)"
-    ],
-    "key_points": [
-      "« Marseille la ville la plus dangereuse de France», «la structure mafieuse la plus puissante et la plus brutale du pays», «ils ont causé 49 morts rien qu’à Marseille», «la police n’y va pas», «à (…)"
-    ],
-    "telegram_summary": "« Marseille la ville la plus dangereuse de France», «la structure mafieuse la plus puissante et la plus brutale du pays», «ils ont causé 49 morts rien qu’à Marseille», «la police n’y va pas», «à (…)",
-    "link": "https://www.footmercato.net/a4066627468366035912-om-la-scandaleuse-interview-de-la-presse-bulgare-sur-marseille-et-la-france",
-    "source_url": "https://www.footmercato.net/a4066627468366035912-om-la-scandaleuse-interview-de-la-presse-bulgare-sur-marseille-et-la-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f7315626152edd4c",
-    "published": "2026-11-30T19:18:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d37a38a00e1a423b",
-    "title": "Le classement des top buteurs européens",
-    "summary": "Week-end prolifique en Europe puisque les meilleurs attaquants du continent ont crevé l’écran. Ce lundi, c’est le dixième bilan du classement des top buteurs européens pour la saison 2026/2027.",
-    "summary_short": "Week-end prolifique en Europe puisque les meilleurs attaquants du continent ont crevé l’écran. Ce lundi, c’est le dixième bilan du classement des top buteurs européens pour la saison 2026/2027.",
-    "content": "Week-end prolifique en Europe puisque les meilleurs attaquants du continent ont crevé l’écran. Ce lundi, c’est le dixième bilan du classement des top buteurs européens pour la saison 2026/2027. On (…)",
-    "paragraphs": [
-      "Week-end prolifique en Europe puisque les meilleurs attaquants du continent ont crevé l’écran. Ce lundi, c’est le dixième bilan du classement des top buteurs européens pour la saison 2026/2027. On (…)"
-    ],
-    "key_points": [
-      "Week-end prolifique en Europe puisque les meilleurs attaquants du continent ont crevé l’écran.",
-      "Ce lundi, c’est le dixième bilan du classement des top buteurs européens pour la saison 2026/2027."
-    ],
-    "telegram_summary": "Week-end prolifique en Europe puisque les meilleurs attaquants du continent ont crevé l’écran. Ce lundi, c’est le dixième bilan du classement des top buteurs européens pour la saison 2026/2027.",
-    "link": "https://www.footmercato.net/a1826653478648389273-le-classement-des-top-buteurs-europeens",
-    "source_url": "https://www.footmercato.net/a1826653478648389273-le-classement-des-top-buteurs-europeens",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d37a38a00e1a423b",
-    "published": "2026-11-30T19:17:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raphinha-6af6d43f1fcc4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raphinha-6af6d43f1fcc4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
