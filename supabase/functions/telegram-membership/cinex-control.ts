@@ -8,7 +8,11 @@ export class Hold extends Error{}
 export class TelegramFailure extends Error{
  constructor(public method:string,public code:number,public retryAfter:number=0){super("Telegram "+method+" ("+code+")");}
 }
+export class CooldownUnconfirmed extends TelegramFailure{
+ constructor(e:TelegramFailure){super(e.method,429,e.retryAfter);this.message="Quota Telegram reçu mais délai non enregistré. Reprise automatique arrêtée ; vérifie le contrôle.";}
+}
 export function classifyFailure(e:unknown){
+ if(e instanceof CooldownUnconfirmed)return "rejected";
  if(e instanceof TelegramFailure){
   if(e.code===429)return "rate_limit";
   if(e.code===400||e.code===403||e.code===401)return "rejected";
@@ -43,32 +47,41 @@ export async function releaseLease(token:string){await compareSetting("manager_l
 export async function state(){
  const rs=await request({key:"in.(manager_paused,deletion_paused,legacy_mutation_paused,telegram_cooldown_until)"});
  const m=Object.fromEntries(rs.map(r=>[r.key,r.value]));
- const until=Number(m.telegram_cooldown_until);
- return {paused:m.manager_paused!=="false",deleteHeld:m.deletion_paused!=="false",legacyHeld:m.legacy_mutation_paused!=="false",cooldown:Number.isFinite(until)&&until>=0?until:Number.MAX_SAFE_INTEGER};
+ const until=parseCooldown(m.telegram_cooldown_until);
+ return {paused:m.manager_paused!=="false",deleteHeld:m.deletion_paused!=="false",legacyHeld:m.legacy_mutation_paused!=="false",cooldown:until};
 }
 export async function ready(){const s=await state();return !s.paused&&s.cooldown<=Date.now();}
+const MAX_DATE=253402300799000;
+export function parseCooldown(raw:unknown){
+ if(typeof raw!=="string"||!/^\d{1,15}$/.test(raw))return MAX_DATE;
+ const n=Number(raw);return Number.isSafeInteger(n)&&n>=0&&n<=MAX_DATE?n:MAX_DATE;
+}
+export function cooldownUntil(seconds:number,clock=Date.now()){
+ const delay=Number.isFinite(seconds)&&seconds>0?Math.max(5,Math.ceil(seconds)):60;
+ return Math.min(MAX_DATE,clock+delay*1000);
+}
 export async function noteCooldown(seconds:number){
- const until=Date.now()+Math.max(5,Math.min(86400,Number(seconds)||30))*1000;
+ const until=cooldownUntil(seconds);
  for(let attempt=0;attempt<5;attempt++){
   const raw=await setting("telegram_cooldown_until");
   if(raw===undefined)throw new Hold("Paramètre de quota absent.");
-  if(Number(raw)>=until)return;
+  if(parseCooldown(raw)>=until)return;
   if(await compareSetting("telegram_cooldown_until",raw,String(until)))return;
  }
  throw new Hold("Conflit de quota ; opération arrêtée.");
 }
 export function isChannelWrite(method:string,chat:unknown){return /^(?:-100\d{5,}|@[A-Za-z0-9_]{5,})$/.test(String(chat))&&/^(?:send|copy|forward|edit|delete|pin|unpin|createChatInviteLink|revokeChatInviteLink)/.test(method);}
-export function guarded(api:Api):Api{
+export function guarded(api:Api,control={state,noteCooldown,pause:()=>setSetting("manager_paused","true")}):Api{
  return async(method,data)=>{
   // DMs and join processing are outside the channel-mutation pause.
   if(isChannelWrite(method,data.chat_id)){
-   const s=await state();
+   const s=await control.state();
    if(s.paused)throw new Hold("Opérations suspendues par le propriétaire.");
    if(s.cooldown>Date.now())throw new Hold("Telegram impose un délai ; aucune nouvelle mutation.");
    if(/^delete/.test(method)&&s.deleteHeld)throw new Hold("Suppression automatique sécurisée en attente de certification.");
   }
   try{return await api(method,data);}
-  catch(e){if(e instanceof TelegramFailure&&e.code===429){await noteCooldown(e.retryAfter).catch(()=>{});}throw e;}
+  catch(e){if(e instanceof TelegramFailure&&e.code===429){try{await control.noteCooldown(e.retryAfter);}catch{await control.pause().catch(()=>{});throw new CooldownUnconfirmed(e);}}throw e;}
  };
 }
 
