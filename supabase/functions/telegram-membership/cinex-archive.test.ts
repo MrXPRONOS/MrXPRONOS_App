@@ -122,17 +122,47 @@ Deno.test("native videos, MIME aliases and missing MIME are recognized",()=>{
  equal(media(fileDoc("movie.MKV",""))?.kind,"video");
  equal(media(fileDoc("movie.ogv","application/ogg"))?.kind,"video");
 });
-Deno.test("documents that are not videos are rejected with safe diagnostic",()=>{
- for(const [name,mime] of [["movie.zip","application/zip"],["movie.mp4.exe","video/mp4"],["movie.srt","application/octet-stream"],["movie.mp4","application/pdf"],["movie.m3u8","video/x-mpegurl"],["movie.pdf","application/pdf"],["movie.mp3","audio/mpeg"]]){
+Deno.test("owner-selected documents are accepted regardless of MIME or filename",()=>{
+ for(const [name,mime] of [["","application/zip"],["movie.zip","application/zip"],["movie.rar","application/vnd.rar"],["movie.7z","application/x-7z-compressed"],["movie.001","application/octet-stream"],["movie",""],["movie.mp4","application/zip"],["movie.srt","text/plain"],["movie.pdf","application/pdf"],["movie.mp3","audio/mpeg"],["unknown.custom","application/unknown"]]){
+  const m=fileDoc(name,mime);equal(media(m)?.kind,"video");equal(media(m)?.media_type,"document");equal(media(m)?.size,316987382);equal(unsupportedArchiveMedia(m),null);
+ }
+});
+Deno.test("executables and unsupported Telegram message types remain refused",()=>{
+ for(const [name,mime] of [["movie.mp4.exe","video/mp4"],["movie.apk","application/zip"],["movie.sh","application/octet-stream"],["","application/x-executable"],["movie.js","application/javascript"],["movie.msi","application/octet-stream"]]){
   const m=fileDoc(name,mime);equal(media(m),null);
   if(!unsupportedArchiveMedia(m))throw Error("missing diagnostic");
  }
- equal(unsupportedArchiveMedia(fileDoc("private-name.rar","application/octet-stream")),"document · .rar · application/octet-stream");
+ equal(unsupportedArchiveMedia(fileDoc("private-name.exe","application/octet-stream")),"document · .exe · application/octet-stream");
  equal(unsupportedArchiveMedia({text:"hello"}),null);
  equal(media({photo:[{file_id:"p",file_unique_id:"u"}]})?.kind,"poster");
+ equal(media({sticker:{file_id:"s",file_unique_id:"s"}}),null);
+ equal(media({voice:{file_id:"s",file_unique_id:"s"}}),null);
+});
+Deno.test("native animation, audio and video note preserve original media identity",()=>{
+ for(const kind of ["animation","audio","video_note"]){
+  const m={[kind]:{file_id:"x",file_unique_id:"u",file_size:123}};
+  equal(media(m)?.kind,"video");equal(media(m)?.media_type,kind);equal(media(m)?.unique,"u");
+ }
+});
+Deno.test("owner forwarding order groups mixed ZIP and generic documents under the last poster",()=>{
+ const p=item(1,"poster","Exemple"),p2=item(4,"poster","Deuxième");
+ const zip={...item(2,"video",""),...media(fileDoc("","application/zip")),unique:"zip1"};
+ const unknown={...item(3,"video",""),...media(fileDoc("movie.001")),unique:"doc2"};
+ const last={...item(5,"video",""),...media(fileDoc("other.rar","application/vnd.rar")),unique:"rar3"};
+ const plan=groupItems([last,p2,unknown,p,zip]);equal(plan.groups.map(g=>g.videos.map((v:Record<string,unknown>)=>v.unique)),[["zip1","doc2"],["rar3"]]);
+ equal(sequentialArchiveLabels(plan.groups[0]).map(v=>v.label),["Partie 1","Partie 2"]);
+ equal(sequentialArchiveLabels(plan.groups[1]).map(v=>v.label),["Film"]);
+ equal(groupItems([p,{...zip,source_chat:"-1001000000002"}]).orphans.length,1);
 });
 Deno.test("forwarded video document still requires exact source identity",()=>{
  const m={...fileDoc("movie.M2TS"),chat:{id:42,type:"private"},message_id:123,forward_origin:{type:"channel",chat:{id:-1001000000001},message_id:3,date:1234}};
  equal(exactProbe(m,42,-1001000000001,3,"unique1","video",true),true);
  equal(exactProbe(m,42,-1001000000001,4,"unique1","video",true),false);
+});
+
+Deno.test("ZIP without extension still requires exact verified forwarding origin",()=>{
+ const m={...fileDoc("","application/zip"),chat:{id:42,type:"private"},message_id:123,forward_origin:{type:"channel",chat:{id:-1001000000001},message_id:3,date:1234}};
+ equal(exactProbe(m,42,-1001000000001,3,"unique1","video",true),true);
+ equal(exactProbe(m,42,-1001000000001,4,"unique1","video",true),false);
+ equal(exactProbe(m,42,-1001000000001,3,"different","video",true),false);
 });
