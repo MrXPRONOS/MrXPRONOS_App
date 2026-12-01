@@ -1,10 +1,18 @@
-# Montante BSD V2 — 2026-11-30 (UTC)
+# Montante BSD V2 — 2026-12-01 (UTC)
 
-**Aucun pari retenu.** Les critères de qualité et de cotes réelles sont prioritaires.
+**Leyton Orient – Peterborough United** (English Football League One)
+
+- Début : 2026-12-01T19:00:00+00:00
+- Sélection : **1X** (`1X`)
+- Cote observée : **1.33** (bsd_consensus)
+- Probabilité conservatrice du modèle : 82.2 %
+- Écart sur probabilité implicite : 7.1 points
+
+**Vérifier la même sélection et sa cote chez le bookmaker avant de parier.** Une cote consensus n'est pas une offre garantie; aucun pari n'a été passé. Une perte reste possible.
 
 ## Audit NVIDIA NIM
 
 - Modèle : `nvidia/nemotron-3-ultra-550b-a55b`
-- État : `not_called_no_baseline_pick`
-- Candidats examinés : 0
+- État : `completed`
+- Candidats examinés : 1
 - L'IA ne fournit aucune probabilité garantie ni cote bookmaker.

@@ -111,6 +111,43 @@
         "reviewed_at_utc": "2026-11-25T01:00:40.112166+00:00",
         "not_a_calibrated_probability": true
       }
+    },
+    "2026-12-01": {
+      "id": "bsd:224256",
+      "source_event_id": 224256,
+      "date": "2026-12-01",
+      "kickoff_utc": "2026-12-01T19:00:00+00:00",
+      "league": "English Football League One",
+      "home_team": "Leyton Orient",
+      "away_team": "Peterborough United",
+      "selection_key": "1X",
+      "market_label": "1X",
+      "market": "double_chance",
+      "odds": 1.332,
+      "odds_source": "bsd_consensus",
+      "bookmaker": "consensus",
+      "quote_updated_at": "2026-12-01T00:05:07+00:00",
+      "model_probability_percent": 84.5,
+      "conservative_probability_percent": 82.2,
+      "implied_probability_percent": 75.08,
+      "conservative_edge_points": 7.12,
+      "history_lower_bound_percent": 73.26,
+      "score": 0.695799,
+      "requires_manual_bookmaker_verification": true,
+      "not_a_placed_bet": true,
+      "selected_at_utc": "2026-12-01T00:19:11.495016+00:00",
+      "nim_review": {
+        "policy": "bsd-v2-montante-nim-review-v1",
+        "model": "nvidia/nemotron-3-ultra-550b-a55b",
+        "verdict": "approve",
+        "relative_risk": "low",
+        "risk_flags": [
+          "unavailable_lineups",
+          "unavailable_team_news"
+        ],
+        "reviewed_at_utc": "2026-12-01T00:19:11.495016+00:00",
+        "not_a_calibrated_probability": true
+      }
     }
   }
 }
