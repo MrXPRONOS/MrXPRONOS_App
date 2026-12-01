@@ -39,7 +39,7 @@ export async function handleBundleStart(env,update){
   const stmts=[env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_jobs(token,telegram_chat_id,telegram_update_id,planned_items) SELECT ?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes')) AND (SELECT COUNT(*) FROM cine_bundle_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour'))<2").bind(token,chat,update.update_id,items.length,chat,token,chat),
    env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_job_items(job_id,ordinal,source_chat_id,source_message_id) SELECT j.id,CAST(x.key AS INTEGER)+1,json_extract(x.value,'$.chat'),json_extract(x.value,'$.message') FROM cine_bundle_jobs j,json_each(?) x WHERE j.telegram_update_id=? AND j.telegram_chat_id=? AND j.token=? AND j.status='queued' AND j.planned_items=? AND NOT EXISTS (SELECT 1 FROM cine_bundle_job_items i WHERE i.job_id=j.id)").bind(JSON.stringify(items),update.update_id,chat,token,items.length)];
   const out=await env.DB.batch(stmts);
-  if(Number(out[0]?.meta?.changes||0)!==1){await notify(env,chat,'Demande déjà enregistrée ou limite de téléchargements atteinte.');return {handled:true,accepted:false};}
+  if(Number(out[0]?.meta?.changes||0)!==1){const existing=await env.DB.prepare("SELECT id FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') LIMIT 1").bind(chat,token).first();if(!existing)await notify(env,chat,'Limite de téléchargements atteinte.');return {handled:true,accepted:false,duplicate:!!existing};}
   return {handled:true,accepted:true};
  }catch(e){console.warn('cine_bundle_start_failed',String(e?.name||'Error'));await notify(env,chat,'Service temporairement indisponible.');return {handled:true,accepted:false}}
 }
@@ -71,7 +71,7 @@ export async function processBundleQueue(env,{limit=8}={}){
     errors++;break;
    }
    const state=await env.DB.prepare("SELECT status FROM cine_bundle_jobs WHERE id=?").bind(j.id).first();
-   if(state?.status==='complete'){try{await queueExpiryNotice(env,'bundles',j.id);await processExpiryNotices(env,{family:'bundles',jobId:j.id,limit:1})}catch{}break;}
+   if(state?.status==='complete'){try{await queueExpiryNotice(env,'bundles',j.id);await new Promise(resolve=>setTimeout(resolve,1100));await processExpiryNotices(env,{family:'bundles',jobId:j.id,limit:1})}catch{}break;}
    await new Promise(resolve=>setTimeout(resolve,1100));
   }
  }
