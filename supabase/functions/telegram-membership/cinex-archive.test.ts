@@ -81,13 +81,13 @@ Deno.test("one public viewing link to cover, one CineRadar download, five privat
  const download="https://t.me/CineRadarFr_Bot?start=ab_abcdefghijklmnopqrstuvwx";
  const rows=archiveButtons(records,source,1,true,undefined,download,20);
  equal(rows.map(r=>r[0].style),["success","success","primary"]);
- equal(rows[0][0].url,"https://t.me/c/100000002/20");
+ equal(rows[0][0].url,"https://t.me/c/1000000002/20");
  equal(rows[0][0].text,"🎬 VOIR LES FILMS");
  equal(rows[1][0].url,download);
  const privateRows=archiveButtons(records,source,1,false,undefined,download);
  equal(privateRows.slice(0,5).map(r=>r[0].text),records.map(r=>"🎬 "+r.label));
  equal(privateRows[5][0].url,download);
- const old={inline_keyboard:[[{text:"Old video",url:"https://t.me/c/100000002/21"}],[{text:"Old download",url:"https://t.me/mrxpronos_canal_bot?start=arc_abcdefababcdabcdabcdabcdefabcdef"}],[{text:"Canal secours",url:"https://t.me/+Example123456"}],[{text:"Autre",callback_data:"abc"}]]};
+ const old={inline_keyboard:[[{text:"Old video",url:"https://t.me/c/1000000002/21"}],[{text:"Old download",url:"https://t.me/mrxpronos_canal_bot?start=arc_abcdefababcdabcdabcdabcdefabcdef"}],[{text:"Canal secours",url:"https://t.me/+Example123456"}],[{text:"Autre",callback_data:"abc"}]]};
  const merged=replaceArchiveMarkup(old,rows,records).inline_keyboard;
  equal(merged[0][0].style,"danger");equal(merged[1],old.inline_keyboard[3]);
  equal(merged.slice(2),rows);
