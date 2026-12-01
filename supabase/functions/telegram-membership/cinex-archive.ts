@@ -40,21 +40,19 @@ async function cas(s:Row,change:Row){
 }
 async function routes(){return await db("sources",{order:"code.asc"});}
 async function destinations(){return await db("destinations",{order:"code.asc"});}
-// Recognize actual Telegram video objects and common video document containers.
-const VIDEO_EXT=/\.(mp4|mkv|avi|mov|webm|m4v|mpg|mpeg|mpe|m1v|m2v|m2p|mpv|ts|mts|m2ts|vob|wmv|asf|flv|f4v|3gp|3g2|ogv|rm|rmvb|divx|xvid|mxf|qt|m4p)$/i;
-const VIDEO_MIME=new Set(["application/mp4","application/x-matroska","application/mxf","application/x-mpeg","application/x-ms-wmv","application/x-msvideo","application/avi","application/x-avi","application/x-mpeg2","application/x-flv","application/x-shockwave-flash-video","application/vnd.rn-realmedia","application/vnd.rn-realmedia-vbr"]);
-const GENERIC_MIME=new Set(["","application/octet-stream","binary/octet-stream","application/unknown","application/download","application/x-download","application/force-download","application/x-binary"]);
+// Owner-selected attachments are grouped by forwarding order, not by MIME.
+ // Keep kind="video" as the internal compatibility tag for downloadable items.
+ // A document is copied as its original Telegram media, never unpacked or executed.
+const BLOCKED_FILE_EXT=/\.(exe|msi|msp|apk|apks|xapk|bat|cmd|com|scr|dll|ps1|vbs|vbe|js|jse|wsf|wsh|hta|sh|bash|jar|appimage|deb|rpm|dmg|pkg|lnk|reg|pif|cpl|sys|iso)$/i;
+const BLOCKED_MIME=new Set(["application/x-msdownload","application/x-msdos-program","application/x-dosexec","application/x-executable","application/x-sharedlib","application/x-msi","application/vnd.android.package-archive","application/x-shellscript","application/javascript","text/javascript","application/java-archive","application/x-apple-diskimage"]);
 const normalizedMime=(v:Row)=>String(v.mime_type||"").split(";")[0].trim().toLowerCase();
 export function media(m:Row):Row|null{
  if(m.photo?.length){const p=m.photo[m.photo.length-1];return {kind:"poster",unique:p.file_unique_id,file:p.file_id};}
- const v=m.video||m.document;
- if(!v)return null;
- const mime=normalizedMime(v),name=String(v.file_name||"").trim();
- const declaredVideo=mime.startsWith("video/")&&!["video/x-mpegurl","video/mpegurl"].includes(mime);
- const nonVideoSuffix=/\.(exe|msi|apk|bat|cmd|sh|js|zip|rar|7z|tar|gz|pdf|srt|ass|vtt|m3u8?|torrent)$/i.test(name);
- if(m.video||(!nonVideoSuffix&&(declaredVideo||VIDEO_MIME.has(mime)||(VIDEO_EXT.test(name)&&GENERIC_MIME.has(mime))||(VIDEO_EXT.test(name)&&mime==="application/ogg"))))
-  return {kind:"video",unique:v.file_unique_id,file:v.file_id,name:v.file_name||"",size:v.file_size||0};
- return null;
+ const mediaType=["video","animation","document","audio","video_note"].find(k=>!!m[k]);
+ if(!mediaType)return null;
+ const v=m[mediaType],mime=normalizedMime(v),name=String(v.file_name||"").trim();
+ if(BLOCKED_FILE_EXT.test(name)||BLOCKED_MIME.has(mime))return null;
+ return {kind:"video",unique:v.file_unique_id,file:v.file_id,name:v.file_name||"",size:v.file_size||0,media_type:mediaType,mime_type:mime};
 }
 export function unsupportedArchiveMedia(m:Row):string|null{
  if(media(m))return null;
@@ -106,8 +104,8 @@ export function manualArchiveLabels(group:Row,raw:string):{kind:string,label:str
 export function labelsFor(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
  if(p.manual_labels&&Array.isArray(p.manual_labels)){if(p.manual_labels.length!==vs.length||p.manual_labels.some((x:Row,i:number)=>x.unique!==vs[i].unique||!eq(x.message,vs[i].source_message)))throw new Review("La composition du lot a changé ; nouvelle confirmation requise.");return manualArchiveLabels(group,p.manual_labels.map((x:Row)=>x.label).join(","));}
- if(!vs.length)throw new Review("Aucune vidéo reconnue pour cette affiche. Vérifie les fichiers transférés.");
- if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 vidéos.");
+ if(!vs.length)throw new Review("Aucun fichier associé à cette affiche. Vérifie les fichiers transférés.");
+ if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 fichiers.");
  const heading=clean(first(p.caption));
  if(heading.length<3)throw new Review("Titre de l’affiche non identifiable.");
  const range=heading.match(/\s+(?:(?:films|parties|volumes|chapitres?|chap)\s+)?1\s+(?:a|au|to)\s+(\d{1,3})$/)||heading.match(/\s+(?:films|parties|volumes|chapitres?|chap)\s+1\s+(\d{1,3})$/);
@@ -159,8 +157,8 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
 export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
  if(p.manual_labels&&Array.isArray(p.manual_labels))return labelsFor(group);
- if(!vs.length)throw new Review("Aucune vidéo reconnue pour cette affiche. Vérifie les fichiers transférés.");
- if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 vidéos.");
+ if(!vs.length)throw new Review("Aucun fichier associé à cette affiche. Vérifie les fichiers transférés.");
+ if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 fichiers.");
  if(new Set(vs.map(v=>v.unique)).size!==vs.length||vs.some(v=>!v.unique||!eq(v.source_chat,p.source_chat)))throw new Review("Fichier dupliqué ou canal d’origine différent.");
  const normalize=(x:unknown)=>String(x||"").normalize("NFD").replace(/\p{M}/gu,"").toLowerCase().replace(/[._-]+/g," ");
  const signals=(x:unknown)=>{
@@ -574,7 +572,7 @@ function active(s:Row){return s&&["collecting","choosing","running"].includes(s.
 function stateText(s:Row){
  if(!s)return "Aucun lot. Utilise /archivage.";
  const items=s.payload?.items||[],r=s.payload?.result||{},groups=groupItems(items).groups,w=s.payload?.work;
- return "📦 "+stateLabel(s.state)+(w?"\nÉtape : "+archivePhaseLabel(w.phase):"")+(s.state==="running"?"\nAffiche "+Math.min(groups.length,Number(s.payload.cursor||0)+1)+"/"+groups.length+(w?.phase==="video"?" · vidéo "+Math.min(w.pending?.length||0,Number(w.index||0)+1)+"/"+(w.pending?.length||0):""):"")+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nVidéos : "+items.filter((x:Row)=>x.kind==="video").length+
+ return "📦 "+stateLabel(s.state)+(w?"\nÉtape : "+archivePhaseLabel(w.phase):"")+(s.state==="running"?"\nAffiche "+Math.min(groups.length,Number(s.payload.cursor||0)+1)+"/"+groups.length+(w?.phase==="video"?" · vidéo "+Math.min(w.pending?.length||0,Number(w.index||0)+1)+"/"+(w.pending?.length||0):""):"")+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nFichiers associés : "+items.filter((x:Row)=>x.kind==="video").length+" (dont documents : "+items.filter((x:Row)=>x.media_type==="document").length+")"+
  "\nArchivées : "+(r.saved||0)+" · Retirées : "+(r.removed||0)+" · Conservées : "+(r.kept||0)+" · Déjà traitées : "+(r.already||0)+(r.notes?.length?"\n"+r.notes.slice(0,12).join("\n"):"");
 }
 async function nextChoice(api:Api,s:Row){
@@ -592,7 +590,7 @@ async function launch(api:Api,s:Row){
 }
 async function closeBatch(api:Api,s:Row){
  const plan=groupItems(s.payload.items||[]);
- if(!plan.groups.some(g=>g.videos.length)){await send(api,s.owner_id,"Aucune paire affiche/vidéo reçue.",MENU);return;}
+ if(!plan.groups.some(g=>g.videos.length)){await send(api,s.owner_id,"Aucune paire affiche/fichier reçue.",MENU);return;}
  const sourceList=await routes();
  const missing=[...new Set(plan.groups.filter(g=>g.videos.length).map(g=>g.poster.category))].filter(c=>!sourceList.find(r=>r.code===c)?.destination_code);
  const payload={...s.payload,rights_ack:true,work:null,missing,result:{saved:0,removed:0,kept:0,already:0,notes:plan.orphans.length?["Vidéos sans affiche : "+plan.orphans.length]:[]},cursor:0,continuation:missing.length?null:crypto.randomUUID()};
@@ -683,7 +681,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   if(s?.state!=="collecting"||m.message_id<=s.payload.opened)return false;
   // No file IDs, filenames, captions or chat identifiers in diagnostic logs.
   console.warn("cinex_archive_unsupported_media",unsupported);
-  await send(api,uid,"⚠️ Fichier non reconnu comme vidéo : "+unsupported+". Aucun archivage de ce fichier. Transfère la vidéo originale sous un format vidéo reconnu ; un fichier compressé, audio ou sous-titre ne constitue pas une vidéo.",MENU);
+  await send(api,uid,"⚠️ Pièce jointe non prise en charge ou potentiellement exécutable : "+unsupported+". Aucun archivage de ce fichier.",MENU);
   return true;
  }
  if(action==="/signatures_source"||action==="arc:sigmenu"){
@@ -729,11 +727,11 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   }
   await send(api,uid,"🔎 Droits d’archivage (lecture seule)\n"+lines.join("\n\n")+(relevant.length>3?"\nTrois sources affichées.":"")+"\nLe retrait des originaux reste suspendu.",MENU);return true;
  }
- if(["/start","/menu"].includes(action)){await send(api,uid,"🎬 CINÉX — MENU PRINCIPAL\n📦 Archivage : transfère une affiche puis la ou les vidéos.\nTermine le lot pour le traiter.",MENU);return true;}
+ if(["/start","/menu"].includes(action)){await send(api,uid,"🎬 CINÉX — MENU PRINCIPAL\n📦 Archivage : transfère une affiche puis le ou les fichiers associés.\nTermine le lot pour le traiter.",MENU);return true;}
  if(String(action).startsWith("arc:new:")){
   if(!s||!["partial","review"].includes(s.state)||String(action).split(":")[2]!==s.batch_id.slice(0,8)){await send(api,uid,"Menu expiré.",MENU);return true;}
   const n=await cas(s,{batch_id:crypto.randomUUID(),state:"collecting",payload:{items:[],opened:m.message_id,result:{},rights_ack:false}});
-  if(n)await send(api,uid,"Nouveau lot ouvert. Transfère les affiches et vidéos dont tu possèdes les droits.",MENU);return true;
+  if(n)await send(api,uid,"Nouveau lot ouvert. Transfère chaque affiche puis ses fichiers (vidéos ou documents) dont tu possèdes les droits. Les archives sont conservées telles quelles.",MENU);return true;
  }
  if(action==="/archivage"){
   if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
