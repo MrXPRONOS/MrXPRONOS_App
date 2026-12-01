@@ -49,3 +49,15 @@ Deno.test("existing duplicate URLs and all original labels are preserved",()=>{
  equal(preservesKeyboard(result,{inline_keyboard:[...old.inline_keyboard,[{url:"https://example.com",text:"New"}]]}),true);
  equal(preservesKeyboard(result,{inline_keyboard:[old.inline_keyboard[0]]}),false);
 });
+
+Deno.test("FR language tag and timestamp filename do not block an exact caption",()=>{
+ equal(labelsFor({poster:item(1,"poster","EXEMPLE"),videos:[item(2,"video","EXEMPLE FR","-1001000000001","video_2026-04-20_20-36-25_7630943496601337896.mp4")]}).map(x=>x.label),["Film"]);
+});
+Deno.test("explicit chapter range and corroborated release filenames",()=>{
+ const p=item(1,"poster","SAGA EXEMPLE : CHAPITRE 1- 5");
+ const vs=Array.from({length:5},(_,i)=>item(i+2,"video","","-1001000000001","Saga.Exemple.Chap."+(i+1)+" Release.Club.avi"));
+ equal(labelsFor({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4","Partie 5"]);
+ fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Other.Movie.Chap.5 Release.Club.avi"}]}));
+ fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.6 Release.Club.avi"}]}));
+ fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.5 Different.Club.avi"}]}));
+});

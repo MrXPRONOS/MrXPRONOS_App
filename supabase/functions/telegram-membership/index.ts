@@ -43,7 +43,11 @@ async function telegram(method: string, payload: Record<string, unknown>) {
   );
   const body = await response.json().catch(() => ({}));
   if (!response.ok || body?.ok !== true) {
-    throw new TelegramFailure(method, Number(body?.error_code || response.status), Number(body?.parameters?.retry_after || 0));
+    // Only an explicit Bot API rejection is definite. HTML, gateway errors or malformed JSON are uncertain.
+    if (body?.ok === false && Number.isInteger(body.error_code) && body.error_code >= 400) {
+      throw new TelegramFailure(method, body.error_code, Number(body?.parameters?.retry_after || 0));
+    }
+    throw new Error("Réponse Telegram non confirmée");
   }
   return body.result;
 }
