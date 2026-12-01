@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-506a835f04d5941a:1X",
+    "recorded_at_utc": "2026-12-01T00:18:18+00:00",
+    "kickoff_utc": "2026-12-02T19:45:00+00:00",
+    "fixture": {
+      "home_team": "St. Johnstone",
+      "away_team": "St. Mirren",
+      "league": "Scottish Premiership"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 84.1,
+      "odds": 1.323,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "24936a6fbe223b272934e8ae9e2ec9a2255bb7ccca99e16df46012485daa1afd"
+}
