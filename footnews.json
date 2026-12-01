@@ -500,7 +500,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T05:10:04.436801+00:00"
+      "checked_at": "2026-12-01T05:40:10.632310+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -762,6 +762,40 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "faf95456143753da",
+    "title": "Real Madrid : la presse madrilène pas tendre avec un joueur recruté à prix d'or",
+    "summary": "Le défenseur central du Real Madrid est pointé du doigt par la presse madrilène après la défaite de ce week-end face à Alavès (1-2).",
+    "summary_short": "Le défenseur central du Real Madrid est pointé du doigt par la presse madrilène après la défaite de ce week-end face à Alavès (1-2).",
+    "content": "Le défenseur central du Real Madrid est pointé du doigt par la presse madrilène après la défaite de ce week-end face à Alavès (1-2).",
+    "paragraphs": [
+      "Le défenseur central du Real Madrid est pointé du doigt par la presse madrilène après la défaite de ce week-end face à Alavès (1-2)."
+    ],
+    "key_points": [
+      "Le défenseur central du Real Madrid est pointé du doigt par la presse madrilène après la défaite de ce week-end face à Alavès (1-2)."
+    ],
+    "telegram_summary": "Le défenseur central du Real Madrid est pointé du doigt par la presse madrilène après la défaite de ce week-end face à Alavès (1-2).",
+    "link": "https://www.onzemondial.com/liga/real-madrid-la-presse-madrilene-pas-tendre-avec-un-joueur-recrute-a-prix-dor-1012402",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-la-presse-madrilene-pas-tendre-avec-un-joueur-recrute-a-prix-dor-1012402",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=faf95456143753da",
+    "published": "2026-12-01T05:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012402/411890/1200-L-real-madrid-la-presse-madrilne-pas-tendre-avec-un-joueur-recrut-prix-d-or.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012402/411890/1200-L-real-madrid-la-presse-madrilne-pas-tendre-avec-un-joueur-recrut-prix-d-or.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "d53b06af796af9b3",
@@ -1123,7 +1157,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T05:10:04.436801+00:00"
+      "checked_at": "2026-12-01T05:40:10.632310+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1181,7 +1215,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T05:10:04.436801+00:00"
+      "checked_at": "2026-12-01T05:40:10.632310+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1865,7 +1899,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T05:10:04.436801+00:00"
+      "checked_at": "2026-12-01T05:40:10.632310+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1927,7 +1961,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T05:10:04.436801+00:00"
+      "checked_at": "2026-12-01T05:40:10.632310+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2088,7 +2122,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T05:10:04.436801+00:00"
+      "checked_at": "2026-12-01T05:40:10.632310+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2199,39 +2233,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "c09250c05cf9663a",
-    "title": "OM : L'UEFA annonce une première grosse sanction pour l'OM !",
-    "summary": "Le match de Ligue Europa (J6) entre l'OM et le Celta Vigo aura lieu à huis clos.",
-    "summary_short": "Le match de Ligue Europa (J6) entre l'OM et le Celta Vigo aura lieu à huis clos.",
-    "content": "Le match de Ligue Europa (J6) entre l'OM et le Celta Vigo aura lieu à huis clos.",
-    "paragraphs": [
-      "Le match de Ligue Europa (J6) entre l'OM et le Celta Vigo aura lieu à huis clos."
-    ],
-    "key_points": [
-      "Le match de Ligue Europa (J6) entre l'OM et le Celta Vigo aura lieu à huis clos."
-    ],
-    "telegram_summary": "Le match de Ligue Europa (J6) entre l'OM et le Celta Vigo aura lieu à huis clos.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-l-uefa-annonce-une-premiere-grosse-sanction-pour-l-om-547578.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-uefa-annonce-une-premiere-grosse-sanction-pour-l-om-547578.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c09250c05cf9663a",
-    "published": "2026-11-30T19:14:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082211-1212.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082211-1212.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
