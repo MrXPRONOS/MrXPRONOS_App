@@ -22,6 +22,7 @@ import {ingestRadarPost,radarApi,runTrendRefresh,reconcileRadarPosts} from "./tr
 import {bindPrimaryRadarChannels,notifyOwnerMissingRadarTitles} from "./radar-owner-ops.mjs";
 import {auditCineRadarLibraryMembership} from "./delivery-catalog.mjs";
 import {handleDeliveryStart,handleSaveHelp,processDeliveryQueue} from "./cinex-delivery.mjs";
+import {handleBundleStart,processBundleQueue,cleanupBundleCopies} from "./archive-bundles.mjs";
 import {handleClassicDeliveryStart,processClassicDeliveryQueue} from "./cinex-classic.mjs";
 import {runDelivery44SmokeOnce} from "./delivery44-smoke.mjs";
 import {processExpiryNotices} from "./expiry-notice-outbox.mjs";
@@ -140,6 +141,8 @@ async function receiveTelegram(request,env,ctx){
     if(ctx?.waitUntil)ctx.waitUntil(pending);else await pending;
    }
   };
+  const bundle=await handleBundleStart(env,update);
+  if(bundle.handled){await startDelivery(bundle,processBundleQueue,"cinex_bundle_immediate_failed");return Response.json({ok:true});}
   const ffDownload=await handleFranchiseDownloadStart(env,update);
   if(ffDownload.handled){await startDelivery(ffDownload,processFranchiseQueue,"cinex_franchise_immediate_failed");return Response.json({ok:true});}
   const series=await handleSeriesStart(env,update);
@@ -505,7 +508,7 @@ export default {
   if(request.method==="GET"&&u.pathname==="/health"){
    // One D1 round trip for service health, instead of two sequential queries.
    const state=await env.DB.prepare("SELECT (SELECT status FROM bot_webhook_status WHERE id=1) AS webhook,(SELECT COUNT(*) FROM channels WHERE status='approved') AS n").first();
-   const status={service:"cine-radar",version:6,database:!!env.DB,webhook:state?.webhook||"waiting",publicChannels:Number(state?.n||0),miniApp:APP_URL};
+   const status={service:"cine-radar",version:6,archiveBundles:true,database:!!env.DB,webhook:state?.webhook||"waiting",publicChannels:Number(state?.n||0),miniApp:APP_URL};
    if(u.searchParams.get("telegram")==="1")status.botIdentity=await checkBotIdentity(env);
    return Response.json(status,{headers:{"cache-control":"no-store","access-control-allow-origin":"https://mrxpronos.github.io"}});
   }
@@ -536,6 +539,8 @@ export default {
    ctx.waitUntil(runDelivery44SmokeOnce(env).catch(e=>console.warn("cine_delivery44_smoke_failed",String(e?.name||"error"))));
    ctx.waitUntil(processDeliveryQueue(env).catch(e=>console.warn("cinex_delivery_queue_failed",String(e?.name||"error"))));
    ctx.waitUntil(processClassicDeliveryQueue(env).catch(e=>console.warn("cinex_classic_queue_failed",String(e?.name||"error"))));
+   ctx.waitUntil(processBundleQueue(env).catch(e=>console.warn("cinex_bundle_queue_failed",String(e?.name||"error"))));
+   ctx.waitUntil(cleanupBundleCopies(env).catch(e=>console.warn("cinex_bundle_cleanup_failed",String(e?.name||"error"))));
    ctx.waitUntil(processSeriesQueue(env).catch(e=>console.warn("cinex_series_queue_failed",String(e?.name||"error"))));
    ctx.waitUntil(processOwnerVaultQueue(env).catch(e=>console.warn("cinex_owner_vault_queue_failed",String(e?.name||"error"))));
    ctx.waitUntil(processFranchiseQueue(env).catch(e=>console.warn("cinex_franchise_queue_failed",String(e?.name||"error"))));

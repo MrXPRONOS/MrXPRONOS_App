@@ -135,6 +135,8 @@ jobs:
       - name: Verify videos come before the separate 12-hour notice
         run: node --test cinecanaux/tests/individual-series-download.test.mjs cinecanaux/tests/franchise-films.test.mjs
 
+      - name: Verify grouped archival downloads and 12-hour copies
+        run: node --test cinecanaux/tests/archive-bundles.test.mjs
       - name: Verify 12-hour CineX expiration and safety boundaries
         run: node --test cinecanaux/tests/private-copy-notice.test.mjs cinecanaux/tests/expiry-notice-outbox.test.mjs cinecanaux/tests/cinex-expiry.test.mjs cinecanaux/tests/cinex-classic.test.mjs cinecanaux/tests/cinex-operations-readonly.test.mjs
       - name: Verify T03 real private deletions and cleanup heartbeat

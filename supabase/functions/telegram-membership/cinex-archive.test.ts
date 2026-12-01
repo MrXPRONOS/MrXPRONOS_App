@@ -62,7 +62,7 @@ Deno.test("explicit chapter range and corroborated release filenames",()=>{
  fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.5 Different.Club.avi"}]}));
 });
 
-import {sequentialArchiveLabels,archiveButtons,canonicalArchiveMarkup,exactProbe} from "./cinex-archive.ts";
+import {sequentialArchiveLabels,archiveButtons,replaceArchiveMarkup,exactProbe} from "./cinex-archive.ts";
 Deno.test("manual archive follows verified owner's order, blank poster and unrelated filenames accepted",()=>{
  const p=item(1,"poster",""),vs=Array.from({length:4},(_,i)=>item(i+2,"video","","-1001000000001","arbitrary_file_"+i+".mp4"));
  equal(sequentialArchiveLabels({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4"]);
@@ -75,13 +75,27 @@ Deno.test("series hints are recognized even with inconsistent titles",()=>{
  equal(sequentialArchiveLabels({poster:p,videos:vs}).map(x=>x.label),["S02E01","S02E02","S02E04","S03E01"]);
  equal(sequentialArchiveLabels({poster:item(1,"poster","Série"),videos:[item(2,"video","EP2")]}).map(x=>x.label),["S01E02"]);
 });
-Deno.test("old archive actions recolored, verified rescue and unrelated buttons retained",()=>{
- const source={chat_id:"-1001000000001",username:"source_test"},records=[{label:"Partie 1",destination_chat:"-1001000000002",archive_video:21,token:"abcdefab-abcd-abcd-abcd-abcdefabcdef"}];
- const rows=archiveButtons(records,source,1,true);
+Deno.test("one public viewing link to cover, one CineRadar download, five private media links",()=>{
+ const source={chat_id:"-1001000000001",username:"source_test"};
+ const records=Array.from({length:5},(_,i)=>({label:"Partie "+(i+1),destination_chat:"-1001000000002",archive_photo:20,archive_video:21+i,token:"abcdefab-abcd-abcd-abcd-abcdefabcdef"}));
+ const download="https://t.me/CineRadarFr_Bot?start=ab_abcdefghijklmnopqrstuvwx";
+ const rows=archiveButtons(records,source,1,true,undefined,download,20);
  equal(rows.map(r=>r[0].style),["success","success","primary"]);
- const old={inline_keyboard:[[{text:"Old",url:rows[0][0].url}],[{text:"Canal secours",url:"https://t.me/+Example123456"}],[{text:"Autre",callback_data:"abc"}]]};
- const merged=canonicalArchiveMarkup(old,rows).inline_keyboard;
- equal(merged[0][0].style,"success");equal(merged[1][0].style,"danger");equal(merged[2],old.inline_keyboard[2]);
+ equal(rows[0][0].url,"https://t.me/c/1000000002/20");
+ equal(rows[0][0].text,"🎬 VOIR LES FILMS");
+ equal(rows[1][0].url,download);
+ const privateRows=archiveButtons(records,source,1,false,undefined,download);
+ equal(privateRows.slice(0,5).map(r=>r[0].text),records.map(r=>"🎬 "+r.label));
+ equal(privateRows[5][0].url,download);
+ const old={inline_keyboard:[[{text:"Old video",url:"https://t.me/c/1000000002/21"}],[{text:"Old download",url:"https://t.me/mrxpronos_canal_bot?start=arc_abcdefababcdabcdabcdabcdefabcdef"}],[{text:"Canal secours",url:"https://t.me/+Example123456"}],[{text:"Autre",callback_data:"abc"}]]};
+ const merged=replaceArchiveMarkup(old,rows,records).inline_keyboard;
+ equal(merged[0][0].style,"danger");equal(merged[1],old.inline_keyboard[3]);
+ equal(merged.slice(2),rows);
+ const film=archiveButtons([{...records[0],label:"Film"}],source,1,true,undefined,download);
+ equal(film[0][0].text,"🎬 VOIR LE FILM");equal(film[1][0].url,download);
+ const series=archiveButtons([{...records[0],label:"S01E01"},{...records[1],label:"S01E02"}],source,1,true,undefined,download);
+ equal(series[0][0].text,"🎬 VOIR LA SÉRIE");equal(series[1][0].text,"⬇️ TÉLÉCHARGER LA SÉRIE");
+ fails(()=>archiveButtons(records,source,1,true));
 });
 Deno.test("exact source probe requires correct message, recipient and media identity",()=>{
  const m={chat:{id:42,type:"private"},message_id:123,video:{file_unique_id:"fileA"},forward_origin:{type:"channel",chat:{id:-1001000000001},message_id:3,date:1234}};
