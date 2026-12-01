@@ -1,5 +1,74 @@
 [
   {
+    "slug": "8f511d2d704b3860",
+    "title": "OM : coup de balai au mercato, quatre joueurs poussés dehors en janvier !",
+    "summary": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
+    "summary_short": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
+    "content": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
+    "paragraphs": [
+      "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues."
+    ],
+    "key_points": [
+      "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues."
+    ],
+    "telegram_summary": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
+    "link": "https://www.onzemondial.com/ligue-1/om-coup-de-balai-au-mercato-quatre-joueurs-pousses-dehors-en-janvier-1012465",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-coup-de-balai-au-mercato-quatre-joueurs-pousses-dehors-en-janvier-1012465",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f511d2d704b3860",
+    "published": "2026-12-01T07:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012465/411908/1200-L-om-coup-de-balai-au-mercato-quatre-joueurs-pousss-dehors-en-janvier.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012465/411908/1200-L-om-coup-de-balai-au-mercato-quatre-joueurs-pousss-dehors-en-janvier.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "2f97ea05be6ff5b6",
+    "title": "Mercato : le PSG connaît le prix à payer pour arracher Nico Williams",
+    "summary": "Alors que le PSG cherche à renforcer son secteur offensif cet hiver, Nico Williams figure parmi les profils suivis par Luis Enrique. Mais l’Athletic Bilbao n’entend pas faciliter son départ.",
+    "summary_short": "Alors que le PSG cherche à renforcer son secteur offensif cet hiver, Nico Williams figure parmi les profils suivis par Luis Enrique. Mais l’Athletic Bilbao n’entend pas faciliter son départ.",
+    "content": "Alors que le PSG cherche à renforcer son secteur offensif cet hiver, Nico Williams figure parmi les profils suivis par Luis Enrique. Mais l’Athletic Bilbao n’entend pas faciliter son départ. Que fera (…)",
+    "paragraphs": [
+      "Alors que le PSG cherche à renforcer son secteur offensif cet hiver, Nico Williams figure parmi les profils suivis par Luis Enrique. Mais l’Athletic Bilbao n’entend pas faciliter son départ. Que fera (…)"
+    ],
+    "key_points": [
+      "Alors que le PSG cherche à renforcer son secteur offensif cet hiver, Nico Williams figure parmi les profils suivis par Luis Enrique.",
+      "Mais l’Athletic Bilbao n’entend pas faciliter son départ."
+    ],
+    "telegram_summary": "Alors que le PSG cherche à renforcer son secteur offensif cet hiver, Nico Williams figure parmi les profils suivis par Luis Enrique. Mais l’Athletic Bilbao n’entend pas faciliter son départ.",
+    "link": "https://www.footmercato.net/a3865464574631826825-mercato-le-psg-connait-le-prix-a-payer-pour-arracher-nico-williams",
+    "source_url": "https://www.footmercato.net/a3865464574631826825-mercato-le-psg-connait-le-prix-a-payer-pour-arracher-nico-williams",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f97ea05be6ff5b6",
+    "published": "2026-12-01T07:16:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-667c038595c4a.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-667c038595c4a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "d7220b249c72d3fb",
     "title": "OL : Matthieu Louis-Jean bientôt convoqué par la commission de discipline",
     "summary": "Le Conseil national de l’éthique et de la déontologie de la FFF a décidé de saisir la commission de discipline de la LFP après les déclarations de Matthieu Louis-Jean. Le directeur sportif de (…)",
@@ -87,7 +156,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T07:10:33.455713+00:00"
+      "checked_at": "2026-12-01T07:40:11.268307+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -561,7 +630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T07:10:33.455713+00:00"
+      "checked_at": "2026-12-01T07:40:11.268307+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -825,6 +894,74 @@
     "quality_score": 86
   },
   {
+    "slug": "16b9d0eaeac6347f",
+    "title": "'I have team-mates whose families are on the front line'",
+    "summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+    "summary_short": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+    "content": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+    "paragraphs": [
+      "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country."
+    ],
+    "key_points": [
+      "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country."
+    ],
+    "telegram_summary": "Injured Ukraine striker Nicola Kozlova tells BBC Sport what reaching the Women's World Cup for the first team would mean to her country.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq772z67r5kxo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16b9d0eaeac6347f",
+    "published": "2026-12-01T07:20:44+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c49/live/9b8199f0-ecaf-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "850882adffdd9cab",
+    "title": "Violences en tribune : l'OM sanctionné d'un match à huis clos par l'UEFA",
+    "summary": "L’Olympique de Marseille a été sanctionné d’un match à huis clos par l’UEFA, après les violences entre supporters avant le match face au Levski Sofia.",
+    "summary_short": "L’Olympique de Marseille a été sanctionné d’un match à huis clos par l’UEFA, après les violences entre supporters avant le match face au Levski Sofia.",
+    "content": "L’Olympique de Marseille a été sanctionné d’un match à huis clos par l’UEFA, après les violences entre supporters avant le match face au Levski Sofia.",
+    "paragraphs": [
+      "L’Olympique de Marseille a été sanctionné d’un match à huis clos par l’UEFA, après les violences entre supporters avant le match face au Levski Sofia."
+    ],
+    "key_points": [
+      "L’Olympique de Marseille a été sanctionné d’un match à huis clos par l’UEFA, après les violences entre supporters avant le match face au Levski Sofia."
+    ],
+    "telegram_summary": "L’Olympique de Marseille a été sanctionné d’un match à huis clos par l’UEFA, après les violences entre supporters avant le match face au Levski Sofia.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261201-violences-en-tribune-l-om-sanctionn%C3%A9-d-un-match-%C3%A0-huis-clos-par-l-uefa",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261201-violences-en-tribune-l-om-sanctionn%C3%A9-d-un-match-%C3%A0-huis-clos-par-l-uefa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=850882adffdd9cab",
+    "published": "2026-12-01T07:18:41+00:00",
+    "image": "https://s.france24.com/media/display/15f9480e-ed2d-11f1-8942-7f8fe5b7a3f8/w:1024/p:16x9/om-3.jpg",
+    "source_image": "https://s.france24.com/media/display/15f9480e-ed2d-11f1-8942-7f8fe5b7a3f8/w:1024/p:16x9/om-3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "3a4eb40851d1e488",
     "title": "PSG : le coup de poker génial de Luis Campos pour compenser les pertes de Kvaratskhelia et Doué",
     "summary": "Face aux deux longues absences de Doué et Kvaratskhelia, Luis Campos souhaite mettre en place une stratégie astucieuse pour recruter à bas prix.",
@@ -878,7 +1015,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T07:10:33.455713+00:00"
+      "checked_at": "2026-12-01T07:40:11.268307+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1486,7 +1623,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T07:10:33.455713+00:00"
+      "checked_at": "2026-12-01T07:40:11.268307+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1544,7 +1681,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T07:10:33.455713+00:00"
+      "checked_at": "2026-12-01T07:40:11.268307+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2068,172 +2205,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "3793ffa6623de69c",
-    "title": "Turquie : Galatasaray prend un point dans le derby face à Beşiktaş et reste leader devant Trabzonspor",
-    "summary": "Beşiktaş 1-1 Galatasaray",
-    "summary_short": "Beşiktaş 1-1 Galatasaray",
-    "content": "Beşiktaş 1-1 Galatasaray",
-    "paragraphs": [
-      "Beşiktaş 1-1 Galatasaray"
-    ],
-    "key_points": [],
-    "telegram_summary": "Beşiktaş 1-1 Galatasaray",
-    "link": "https://www.sofoot.com/breves/turquie-galatasaray-prend-un-point-dans-le-derby-face-a-besiktas-et-reste-leader-devant-trabzonspor",
-    "source_url": "https://www.sofoot.com/breves/turquie-galatasaray-prend-un-point-dans-le-derby-face-a-besiktas-et-reste-leader-devant-trabzonspor",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3793ffa6623de69c",
-    "published": "2026-11-30T20:09:40+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30210142/ICONSPORT_380350_0118-1-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/11/30210142/ICONSPORT_380350_0118-1-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "b6fc91bbda63f7db",
-    "title": "Nicholson denies Desmond has 'undue influence' at Celtic",
-    "summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".",
-    "summary_short": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".",
-    "content": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".",
-    "paragraphs": [
-      "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\"."
-    ],
-    "key_points": [
-      "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twi"
-    ],
-    "telegram_summary": "Celtic chief executive Michael Nicholson refutes claims that principal shareholder Dermot Desmond has \"undue influence\" on the day-to-day running of the club and claims comments by the principal shareholder's son at last year's annual general meeting were \"twisted\".",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckjwj9zwd4d5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6fc91bbda63f7db",
-    "published": "2026-11-30T20:06:34+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bcf3/live/b7a22490-ecf7-11f1-acab-11ae6ecdc5c2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "5fc5d5f543bbb4bd",
-    "title": "Algérie : \"Gagner des trophées dans les prochaines années\" ... Maza justifie sa prolongation à Leverkusen",
-    "summary": "Le milieu de terrain algérien âgé de 21 ans a prolongé au Bayer Leverkusen jusqu'en juin 2031.",
-    "summary_short": "Le milieu de terrain algérien âgé de 21 ans a prolongé au Bayer Leverkusen jusqu'en juin 2031.",
-    "content": "Le milieu de terrain algérien âgé de 21 ans a prolongé au Bayer Leverkusen jusqu'en juin 2031.",
-    "paragraphs": [
-      "Le milieu de terrain algérien âgé de 21 ans a prolongé au Bayer Leverkusen jusqu'en juin 2031."
-    ],
-    "key_points": [
-      "Le milieu de terrain algérien âgé de 21 ans a prolongé au Bayer Leverkusen jusqu'en juin 2031."
-    ],
-    "telegram_summary": "Le milieu de terrain algérien âgé de 21 ans a prolongé au Bayer Leverkusen jusqu'en juin 2031.",
-    "link": "https://www.onzemondial.com/bundesliga/algerie-gagner-des-trophees-dans-les-prochaines-annees-maza-justifie-sa-prolongation-a-leverkusen-1012372",
-    "source_url": "https://www.onzemondial.com/bundesliga/algerie-gagner-des-trophees-dans-les-prochaines-annees-maza-justifie-sa-prolongation-a-leverkusen-1012372",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fc5d5f543bbb4bd",
-    "published": "2026-11-30T20:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012372/411883/1200-L-algrie-gagner-des-trophes-dans-les-prochaines-annes-maza-justifie-sa-prolongation-leverkusen.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012372/411883/1200-L-algrie-gagner-des-trophes-dans-les-prochaines-annes-maza-justifie-sa-prolongation-leverkusen.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "208ea36f3721af02",
-    "title": "Bayern Munich : c’est encore plus grave que prévu pour Jamal Musiala !",
-    "summary": "Le cas Jamal Musiala n’en finit plus de se corser… Revenu prématurément à la compétition, il a aggravé sa blessure à la cuisse lors du match face au LOSC en Ligue des Champions. Et la durée (…)",
-    "summary_short": "Le cas Jamal Musiala n’en finit plus de se corser… Revenu prématurément à la compétition, il a aggravé sa blessure à la cuisse lors du match face au LOSC en Ligue des Champions. Et la durée (…)",
-    "content": "Le cas Jamal Musiala n’en finit plus de se corser… Revenu prématurément à la compétition, il a aggravé sa blessure à la cuisse lors du match face au LOSC en Ligue des Champions. Et la durée (…)",
-    "paragraphs": [
-      "Le cas Jamal Musiala n’en finit plus de se corser… Revenu prématurément à la compétition, il a aggravé sa blessure à la cuisse lors du match face au LOSC en Ligue des Champions. Et la durée (…)"
-    ],
-    "key_points": [
-      "Le cas Jamal Musiala n’en finit plus de se corser…",
-      "Revenu prématurément à la compétition, il a aggravé sa blessure à la cuisse lors du match face au LOSC en Ligue des Champions."
-    ],
-    "telegram_summary": "Le cas Jamal Musiala n’en finit plus de se corser… Revenu prématurément à la compétition, il a aggravé sa blessure à la cuisse lors du match face au LOSC en Ligue des Champions. Et la durée (…)",
-    "link": "https://www.footmercato.net/a8344598133811608075-bayern-munich-cest-encore-plus-grave-que-prevu-pour-jamal-musiala",
-    "source_url": "https://www.footmercato.net/a8344598133811608075-bayern-munich-cest-encore-plus-grave-que-prevu-pour-jamal-musiala",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=208ea36f3721af02",
-    "published": "2026-11-30T19:59:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7-6b0d6cc995867.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jamal-musiala-2627-7-6b0d6cc995867.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50602935",
-      "url": "https://www.espn.com/soccer/story/_/id/50602935/bayern-munich-jamal-musiala-health-issues-kimmich",
-      "published": "2026-11-26T16:21:13Z",
-      "score": 0.286,
-      "matched_terms": [
-        "bayern",
-        "jamal",
-        "munich",
-        "musiala"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Germany"
-      ],
-      "athletes": [
-        "Jamal Musiala",
-        "Joshua Kimmich"
-      ],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T07:10:33.455713+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
