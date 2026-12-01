@@ -42,7 +42,7 @@ async function routes(){return await db("sources",{order:"code.asc"});}
 async function destinations(){return await db("destinations",{order:"code.asc"});}
 // Recognize actual Telegram video objects and common video document containers.
 const VIDEO_EXT=/\.(mp4|mkv|avi|mov|webm|m4v|mpg|mpeg|mpe|m1v|m2v|m2p|mpv|ts|mts|m2ts|vob|wmv|asf|flv|f4v|3gp|3g2|ogv|rm|rmvb|divx|xvid|mxf|qt|m4p)$/i;
-const VIDEO_MIME=new Set(["application/mp4","application/x-matroska","application/mxf","application/x-mpeg","application/x-ms-wmv","application/x-shockwave-flash-video"]);
+const VIDEO_MIME=new Set(["application/mp4","application/x-matroska","application/mxf","application/x-mpeg","application/x-ms-wmv","application/x-msvideo","application/avi","application/x-avi","application/x-mpeg2","application/x-flv","application/x-shockwave-flash-video","application/vnd.rn-realmedia","application/vnd.rn-realmedia-vbr"]);
 const GENERIC_MIME=new Set(["","application/octet-stream","binary/octet-stream","application/unknown","application/download","application/x-download","application/force-download","application/x-binary"]);
 const normalizedMime=(v:Row)=>String(v.mime_type||"").split(";")[0].trim().toLowerCase();
 export function media(m:Row):Row|null{
