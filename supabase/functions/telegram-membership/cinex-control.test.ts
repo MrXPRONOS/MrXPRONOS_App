@@ -198,3 +198,18 @@ Deno.test("real wrapper does not convert uncertain writes into repeatable reject
   const api=guarded(async()=>{throw failure},control);let called=false;try{await api("sendVideo",{chat_id:"-1001234567890"});}catch(e){called=true;eq(classifyFailure(e),expected);}eq(called,true);
  }
 });
+
+import {manualDeleteProof} from "./cinex-control.ts";
+Deno.test("manual withdrawal only on current authorized session, recent exact proof and matched archive",()=>{
+ const now=Date.parse("2026-12-01T00:00:00Z"),batch="abcdefab-abcd-abcd-abcd-abcdefabcdef",d={owner_id:42,batch_id:batch,chat_id:"-1001000000001",message_id:4};
+ const s={owner_id:42,batch_id:batch,state:"running",payload:{rights_ack:true,work:{phase:"delete_inflight",source:d.chat_id,dest:"-1001000000002",poster:1,delete_mid:4}}};
+ const r={stage:"saved",source_chat:d.chat_id,source_message:4,source_poster:1,source_unique:"u1",destination_chat:"-1001000000002",archive_video:9,proof:{private_ready:true,manual_delete:{batch_id:batch,source_date:(now-3600000)/1000,source_unique:"u1",archive_unique:"u1",public_verified:true,verified_at:new Date(now-1000).toISOString()}}};
+ eq(manualDeleteProof(s,r,d,now),true);
+ eq(manualDeleteProof(s,r,{...d,message_id:5},now),false);
+ eq(manualDeleteProof(s,r,{...d,owner_id:43},now),false);
+ eq(manualDeleteProof({...s,payload:{...s.payload,rights_ack:false}},r,d,now),false);
+ eq(manualDeleteProof(s,{...r,proof:{...r.proof,private_ready:false}},d,now),false);
+ eq(manualDeleteProof(s,{...r,proof:{...r.proof,manual_delete:{...r.proof.manual_delete,public_verified:false}}},d,now),false);
+ eq(manualDeleteProof(s,{...r,proof:{...r.proof,manual_delete:{...r.proof.manual_delete,source_date:(now-49*3600000)/1000}}},d,now),false);
+ eq(manualDeleteProof(s,r,d,now+180000),false);
+});
