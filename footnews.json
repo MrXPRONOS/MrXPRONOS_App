@@ -90,7 +90,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -261,7 +261,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -390,7 +390,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -692,7 +692,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -876,6 +876,270 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "3e1e0642e67e3c55",
+    "title": "PSG : son départ du Barça, son lien avec Mbappé, sa fin... Toutes les vérités de Neymar",
+    "summary": "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain. Le Brésilien a dévoil&eacu...",
+    "summary_short": "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain. Le Brésilien a dévoil&eacu...",
+    "content": "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain. Le Brésilien a dévoil&eacu...",
+    "paragraphs": [
+      "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain. Le Brésilien a dévoil&eacu..."
+    ],
+    "key_points": [
+      "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain."
+    ],
+    "telegram_summary": "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain. Le Brésilien a dévoil&eacu...",
+    "link": "https://m.maxifoot.fr/football/article-66735.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66735.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e1e0642e67e3c55",
+    "published": "2026-12-01T18:33:53+00:00",
+    "image": "https://photo.maxifoot.fr/neymar-mbappe-paris-sg-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/neymar-mbappe-paris-sg-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "a0defc4c6275341a",
+    "title": "Juventus : après son coup de poing face à Côme, Kolo Muani va payer le prix fort",
+    "summary": "Après son expulsion express face à Côme, Randal Kolo Muani va devoir payer le prix fort, avec une lourde amende infligée par la Juventus et deux matches de suspension en Serie A.",
+    "summary_short": "Après son expulsion express face à Côme, Randal Kolo Muani va devoir payer le prix fort, avec une lourde amende infligée par la Juventus et deux matches de suspension en Serie A.",
+    "content": "Après son expulsion express face à Côme, Randal Kolo Muani va devoir payer le prix fort, avec une lourde amende infligée par la Juventus et deux matches de suspension en Serie A.",
+    "paragraphs": [
+      "Après son expulsion express face à Côme, Randal Kolo Muani va devoir payer le prix fort, avec une lourde amende infligée par la Juventus et deux matches de suspension en Serie A."
+    ],
+    "key_points": [
+      "Après son expulsion express face à Côme, Randal Kolo Muani va devoir payer le prix fort, avec une lourde amende infligée par la Juventus et deux matches de suspension en Serie A."
+    ],
+    "telegram_summary": "Après son expulsion express face à Côme, Randal Kolo Muani va devoir payer le prix fort, avec une lourde amende infligée par la Juventus et deux matches de suspension en Serie A.",
+    "link": "https://www.onzemondial.com/serie-a/juventus-apres-son-coup-de-poing-face-a-come-kolo-muani-va-payer-le-prix-fort-1012550",
+    "source_url": "https://www.onzemondial.com/serie-a/juventus-apres-son-coup-de-poing-face-a-come-kolo-muani-va-payer-le-prix-fort-1012550",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0defc4c6275341a",
+    "published": "2026-12-01T18:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012550/411928/1200-L-juventus-aprs-son-coup-de-poing-face-cme-kolo-muani-va-payer-le-prix-fort.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012550/411928/1200-L-juventus-aprs-son-coup-de-poing-face-cme-kolo-muani-va-payer-le-prix-fort.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3175e1a9028702ea",
+    "title": "Ligue Europa : beIN Sports récupère la Ligue Europa et la Ligue Europa Conférence dès janvier 2027",
+    "summary": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
+    "summary_short": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
+    "content": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
+    "paragraphs": [
+      "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…"
+    ],
+    "key_points": [
+      "On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…"
+    ],
+    "telegram_summary": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
+    "link": "https://www.sofoot.com/breves/ligue-europa-bein-sports-recupere-la-ligue-europa-et-la-ligue-europa-conference-des-janvier-2027",
+    "source_url": "https://www.sofoot.com/breves/ligue-europa-bein-sports-recupere-la-ligue-europa-et-la-ligue-europa-conference-des-janvier-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3175e1a9028702ea",
+    "published": "2026-12-01T18:24:15+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01190749/14553886.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01190749/14553886.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "93e671a1d838c9f9",
+    "title": "Neymar ne voulait pas quitter le FC Barcelone pour le PSG",
+    "summary": "Malgré ses 34 ans et la proximité de la fin de sa carrière, Neymar reste un personnage incontournable au Brésil. La star était l’invitée ce soir de l’émission Os Donos da Bola pour raconter certaines (…)",
+    "summary_short": "Malgré ses 34 ans et la proximité de la fin de sa carrière, Neymar reste un personnage incontournable au Brésil. La star était l’invitée ce soir de l’émission Os Donos da Bola pour raconter certaines (…)",
+    "content": "Malgré ses 34 ans et la proximité de la fin de sa carrière, Neymar reste un personnage incontournable au Brésil. La star était l’invitée ce soir de l’émission Os Donos da Bola pour raconter certaines (…)",
+    "paragraphs": [
+      "Malgré ses 34 ans et la proximité de la fin de sa carrière, Neymar reste un personnage incontournable au Brésil. La star était l’invitée ce soir de l’émission Os Donos da Bola pour raconter certaines (…)"
+    ],
+    "key_points": [
+      "Malgré ses 34 ans et la proximité de la fin de sa carrière, Neymar reste un personnage incontournable au Brésil.",
+      "La star était l’invitée ce soir de l’émission Os Donos da Bola pour raconter certaines (…)"
+    ],
+    "telegram_summary": "Malgré ses 34 ans et la proximité de la fin de sa carrière, Neymar reste un personnage incontournable au Brésil. La star était l’invitée ce soir de l’émission Os Donos da Bola pour raconter certaines (…)",
+    "link": "https://www.footmercato.net/a547731763392064185-neymar-ne-voulait-pas-quitter-le-fc-barcelone-pour-le-psg",
+    "source_url": "https://www.footmercato.net/a547731763392064185-neymar-ne-voulait-pas-quitter-le-fc-barcelone-pour-le-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=93e671a1d838c9f9",
+    "published": "2026-12-01T18:15:55+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-1718-psg.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-1718-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "92655e05bc89c19a",
+    "title": "Atlético Madrid : Diego Simeone ne veut pas comparer Lamine Yamal à Lionel Messi et Cristiano Ronaldo",
+    "summary": "Avant la rencontre entre le Barça et l'Atlético Madrid (mercredi, 21h30), Diego Simeone, interrogé sur le crack Lamine Yamal, n'a pas souhaité le comparer aux légendes que ce sont Lionel Messi et…",
+    "summary_short": "Avant la rencontre entre le Barça et l'Atlético Madrid (mercredi, 21h30), Diego Simeone, interrogé sur le crack Lamine Yamal, n'a pas souhaité le comparer aux légendes que ce sont Lionel Messi et…",
+    "content": "Avant la rencontre entre le Barça et l'Atlético Madrid (mercredi, 21h30), Diego Simeone, interrogé sur le crack Lamine Yamal, n'a pas souhaité le comparer aux légendes que ce sont Lionel Messi et…",
+    "paragraphs": [
+      "Avant la rencontre entre le Barça et l'Atlético Madrid (mercredi, 21h30), Diego Simeone, interrogé sur le crack Lamine Yamal, n'a pas souhaité le comparer aux légendes que ce sont Lionel Messi et…"
+    ],
+    "key_points": [
+      "Avant la rencontre entre le Barça et l'Atlético Madrid (mercredi, 21h30), Diego Simeone, interrogé sur le crack Lamine Yamal, n'a pas souhaité le comparer aux légendes que ce sont Lionel Messi et…"
+    ],
+    "telegram_summary": "Avant la rencontre entre le Barça et l'Atlético Madrid (mercredi, 21h30), Diego Simeone, interrogé sur le crack Lamine Yamal, n'a pas souhaité le comparer aux légendes que ce sont Lionel Messi et…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-atletico-madrid-diego-simeone-ne-veut-pas-comparer-lamine-yamal-a-lionel-messi-et-cristiano-ronaldo-547644.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-atletico-madrid-diego-simeone-ne-veut-pas-comparer-lamine-yamal-a-lionel-messi-et-cristiano-ronaldo-547644.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92655e05bc89c19a",
+    "published": "2026-12-01T18:15:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hPKSI1h3k2rSj9Fsi/x480",
+    "source_image": "https://s2.dmcdn.net/v/hPKSI1h3k2rSj9Fsi/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50574062",
+      "url": "https://www.espn.com/soccer/story/_/id/50574062/diego-simeone-atletico-madrid-laliga",
+      "published": "2026-11-23T17:18:23Z",
+      "score": 0.235,
+      "matched_terms": [
+        "atletico",
+        "diego",
+        "madrid",
+        "simeone"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "e25e387ac8da4763",
+    "title": "PSG : \"triste\" de la fin de son amitié avec Mbappé, Neymar avoue qu'il voulait rester en 2023",
+    "summary": "Parti du Paris Saint-Germain à l'été 2023 pour s'engager à Al-Hilal, Neymar a confié qu'il voulait rester au sein du club de la capitale. Mais on l'a poussé dehors.",
+    "summary_short": "Parti du Paris Saint-Germain à l'été 2023 pour s'engager à Al-Hilal, Neymar a confié qu'il voulait rester au sein du club de la capitale. Mais on l'a poussé dehors.",
+    "content": "Parti du Paris Saint-Germain à l'été 2023 pour s'engager à Al-Hilal, Neymar a confié qu'il voulait rester au sein du club de la capitale. Mais on l'a poussé dehors.",
+    "paragraphs": [
+      "Parti du Paris Saint-Germain à l'été 2023 pour s'engager à Al-Hilal, Neymar a confié qu'il voulait rester au sein du club de la capitale. Mais on l'a poussé dehors."
+    ],
+    "key_points": [
+      "Parti du Paris Saint-Germain à l'été 2023 pour s'engager à Al-Hilal, Neymar a confié qu'il voulait rester au sein du club de la capitale."
+    ],
+    "telegram_summary": "Parti du Paris Saint-Germain à l'été 2023 pour s'engager à Al-Hilal, Neymar a confié qu'il voulait rester au sein du club de la capitale. Mais on l'a poussé dehors.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-triste-de-la-fin-de-son-amitie-avec-mbappe-neymar-avoue-quil-voulait-rester-en-2023-1012611",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-triste-de-la-fin-de-son-amitie-avec-mbappe-neymar-avoue-quil-voulait-rester-en-2023-1012611",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e25e387ac8da4763",
+    "published": "2026-12-01T18:12:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012611/411943/1200-L-psg-triste-de-la-fin-de-son-amiti-avec-mbapp-neymar-avoue-qu-il-voulait-rester-en-2023.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012611/411943/1200-L-psg-triste-de-la-fin-de-son-amiti-avec-mbapp-neymar-avoue-qu-il-voulait-rester-en-2023.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "386ddb47fef9014b",
+    "title": "Former Man Utd coach Binnion named Blackpool boss",
+    "summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+    "summary_short": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+    "content": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+    "paragraphs": [
+      "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month."
+    ],
+    "key_points": [
+      "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month."
+    ],
+    "telegram_summary": "The 40-year-old, who also coached at Sheffield United's academy, replaces Ian Evatt who was sacked last month.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx2e73zd28po?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=386ddb47fef9014b",
+    "published": "2026-12-01T18:08:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb9/live/12900830-ed03-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5cb9/live/12900830-ed03-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "7e934a1acf10ec09",
@@ -1098,7 +1362,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1158,7 +1422,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1287,7 +1551,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1517,7 +1781,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1577,7 +1841,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1634,7 +1898,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2034,7 +2298,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2129,253 +2393,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:10:12.361989+00:00"
+      "checked_at": "2026-12-01T18:40:05.649752+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "0b1ff0729c673930",
-    "title": "Juve : le verdict tombe pour Kolo Muani",
-    "summary": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
-    "summary_short": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
-    "content": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
-    "paragraphs": [
-      "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club...."
-    ],
-    "key_points": [
-      "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction.",
-      "L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club...."
-    ],
-    "telegram_summary": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
-    "link": "https://m.maxifoot.fr/football/article-66734.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66734.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0b1ff0729c673930",
-    "published": "2026-12-01T15:15:12+00:00",
-    "image": "https://photo.maxifoot.fr/kolo-muani-juventus-turin-51.jpg",
-    "source_image": "https://photo.maxifoot.fr/kolo-muani-juventus-turin-51.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "0e7e9e2a400912a9",
-    "title": "Le FC Barcelone a contacté Rennes pour la sensation Yassir Zabiri",
-    "summary": "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander. Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)",
-    "summary_short": "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander. Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)",
-    "content": "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander. Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)",
-    "paragraphs": [
-      "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander. Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)"
-    ],
-    "key_points": [
-      "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander.",
-      "Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)"
-    ],
-    "telegram_summary": "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander. Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)",
-    "link": "https://www.footmercato.net/a907576714784233683-le-fc-barcelone-a-contacte-rennes-pour-la-sensation-yassir-zabiri",
-    "source_url": "https://www.footmercato.net/a907576714784233683-le-fc-barcelone-a-contacte-rennes-pour-la-sensation-yassir-zabiri",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e7e9e2a400912a9",
-    "published": "2026-12-01T15:05:06+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "ed743d683867ed2d",
-    "title": "Club América : une enquête en cours après un contrôle antidopage anormal pour Israël Reyes",
-    "summary": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
-    "summary_short": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
-    "content": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
-    "paragraphs": [
-      "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…"
-    ],
-    "key_points": [
-      "Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…"
-    ],
-    "telegram_summary": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
-    "link": "https://www.sofoot.com/breves/club-america-une-enquete-en-cours-apres-un-controle-antidopage-anormal-pour-israel-reyes",
-    "source_url": "https://www.sofoot.com/breves/club-america-une-enquete-en-cours-apres-un-controle-antidopage-anormal-pour-israel-reyes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed743d683867ed2d",
-    "published": "2026-12-01T15:02:19+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01161824/ICONSPORT_239408_0009.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01161824/ICONSPORT_239408_0009.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "439677b0d9784e1f",
-    "title": "Barça : Rodri de retour, De Jong blessé pour une durée indéterminée",
-    "summary": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
-    "summary_short": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
-    "content": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
-    "paragraphs": [
-      "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse."
-    ],
-    "key_points": [
-      "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse."
-    ],
-    "telegram_summary": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
-    "link": "https://www.onzemondial.com/liga/barca-rodri-de-retour-de-jong-blesse-pour-une-duree-indeterminee-1012535",
-    "source_url": "https://www.onzemondial.com/liga/barca-rodri-de-retour-de-jong-blesse-pour-une-duree-indeterminee-1012535",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=439677b0d9784e1f",
-    "published": "2026-12-01T15:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012535/411925/1200-L-bara-rodri-de-retour-de-jong-bless-pour-une-dure-indtermine.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012535/411925/1200-L-bara-rodri-de-retour-de-jong-bless-pour-une-dure-indtermine.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "f13a6a8a173d6931",
-    "title": "CAN : le palmarès complet des CAF Awards",
-    "summary": "Des meilleurs joueurs aux meilleurs gardiens, en passant par les meilleurs jeunes, retrouvez tous les lauréats des CAF Awards et le palmarès complet des distinctions décernées par la Confédération africaine de football.",
-    "summary_short": "Des meilleurs joueurs aux meilleurs gardiens, en passant par les meilleurs jeunes, retrouvez tous les lauréats des CAF Awards et le palmarès complet des distinctions décernées par la Confédération africaine de football.",
-    "content": "Des meilleurs joueurs aux meilleurs gardiens, en passant par les meilleurs jeunes, retrouvez tous les lauréats des CAF Awards et le palmarès complet des distinctions décernées par la Confédération africaine de football.",
-    "paragraphs": [
-      "Des meilleurs joueurs aux meilleurs gardiens, en passant par les meilleurs jeunes, retrouvez tous les lauréats des CAF Awards et le palmarès complet des distinctions décernées par la Confédération africaine de football."
-    ],
-    "key_points": [
-      "Des meilleurs joueurs aux meilleurs gardiens, en passant par les meilleurs jeunes, retrouvez tous les lauréats des CAF Awards et le palmarès complet des distinctions décernées par la Confédération africaine de football."
-    ],
-    "telegram_summary": "Des meilleurs joueurs aux meilleurs gardiens, en passant par les meilleurs jeunes, retrouvez tous les lauréats des CAF Awards et le palmarès complet des distinctions décernées par la Confédération africaine de football.",
-    "link": "https://www.onzemondial.com/can/can-le-palmares-complet-des-caf-awards-1012515",
-    "source_url": "https://www.onzemondial.com/can/can-le-palmares-complet-des-caf-awards-1012515",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f13a6a8a173d6931",
-    "published": "2026-12-01T14:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012515/411920/1200-L-can-le-palmars-complet-des-caf-awards.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012515/411920/1200-L-can-le-palmars-complet-des-caf-awards.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "eb1121df2a5bdd88",
-    "title": "Des places à 5 dollars pour la billetterie du Mondial féminin de football au Brésil",
-    "summary": "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi.",
-    "summary_short": "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi.",
-    "content": "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi. Pour certains matchs achetés en packs, on trouve des places à tout petit prix, car la FIFA veut absolument remplir les stades.",
-    "paragraphs": [
-      "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi. Pour certains matchs achetés en packs, on trouve des places à tout petit prix, car la FIFA veut absolument remplir les stades."
-    ],
-    "key_points": [
-      "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi.",
-      "Pour certains matchs achetés en packs, on trouve des places à tout petit prix, car la FIFA veut absolument remplir les stades."
-    ],
-    "telegram_summary": "Très loin des tarifs astronomiques du dernier mondial de foot masculin, en Amérique du Nord, la billetterie du Mondial féminin, qui se tiendra l’été prochain au Brésil, ouvre ce mardi.",
-    "link": "https://www.franceinfo.fr/sports/foot/des-places-a-5-dollars-pour-la-billetterie-du-mondial-feminin-de-football-au-bresil_8309565.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/des-places-a-5-dollars-pour-la-billetterie-du-mondial-feminin-de-football-au-bresil_8309565.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb1121df2a5bdd88",
-    "published": "2026-12-01T14:24:24+00:00",
-    "image": "https://www.franceinfo.fr/pictures/62sX5JDeyzCqbTpPkiXPyDR1EaU/0x0:4873x2741/432x243/filters:format(jpg)/2026/12/01/6b0ecdcb05e7b028812155.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/62sX5JDeyzCqbTpPkiXPyDR1EaU/0x0:4873x2741/432x243/filters:format(jpg)/2026/12/01/6b0ecdcb05e7b028812155.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "4ae5d682ecdaf671",
-    "title": "Mercato PSG : La direction parisienne a ciblé un profil bien précis pour le prochain mercato hivernal",
-    "summary": "Pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia, le PSG a ciblé un profil bien précis pour le prochain mercato hivernal.",
-    "summary_short": "Pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia, le PSG a ciblé un profil bien précis pour le prochain mercato hivernal.",
-    "content": "Pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia, le PSG a ciblé un profil bien précis pour le prochain mercato hivernal.",
-    "paragraphs": [
-      "Pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia, le PSG a ciblé un profil bien précis pour le prochain mercato hivernal."
-    ],
-    "key_points": [
-      "Pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia, le PSG a ciblé un profil bien précis pour le prochain mercato hivernal."
-    ],
-    "telegram_summary": "Pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia, le PSG a ciblé un profil bien précis pour le prochain mercato hivernal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-direction-parisienne-a-cible-un-profil-bien-precis-pour-le-prochain-mercato-hivernal-547639.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-direction-parisienne-a-cible-un-profil-bien-precis-pour-le-prochain-mercato-hivernal-547639.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ae5d682ecdaf671",
-    "published": "2026-12-01T14:19:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250209193943-5894.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250209193943-5894.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
