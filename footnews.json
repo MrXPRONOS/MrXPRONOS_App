@@ -1,5 +1,39 @@
 [
   {
+    "slug": "4a8f8fdb1895c9cd",
+    "title": "Mercato Tottenham : 2 portes de sortie pour Richarlison",
+    "summary": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
+    "summary_short": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
+    "content": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
+    "paragraphs": [
+      "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......"
+    ],
+    "key_points": [
+      "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......"
+    ],
+    "telegram_summary": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
+    "link": "https://www.maxifoot.fr/tottenham/2-portes-de-sortie-pour-richarlison-foot-468728.htm",
+    "source_url": "https://www.maxifoot.fr/tottenham/2-portes-de-sortie-pour-richarlison-foot-468728.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a8f8fdb1895c9cd",
+    "published": "2026-12-01T15:32:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/468728.webp",
+    "source_image": "https://news.maxifoot.fr/amp/468728.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "797a9edfecd2e0bf",
     "title": "Samir Nasri aurait mérité un Ballon d’Or selon un ancien coéquipier",
     "summary": "Avant d’être l’un des consultants phares de Canal+, Samir Nasri était avant tout l’un des grands espoirs de la génération 87 en France. Appelé à ramener l’Equipe de France au sommet aux côtés de Karim (…)",
@@ -84,7 +118,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -264,41 +298,6 @@
     "quality_score": 77
   },
   {
-    "slug": "a657a16376fc90e6",
-    "title": "PSG : un des secrets de la réussite de Matvey Safonov révélé",
-    "summary": "Titulaire dans les buts du Paris Saint-Germain, Matvey Safonov (27 ans) a totalement éclipsé son concurrent Lucas Chevalier. Le gardien russe a disputé les 19 matches possibles en ce début de saison (…)",
-    "summary_short": "Titulaire dans les buts du Paris Saint-Germain, Matvey Safonov (27 ans) a totalement éclipsé son concurrent Lucas Chevalier. Le gardien russe a disputé les 19 matches possibles en ce début de saison (…)",
-    "content": "Titulaire dans les buts du Paris Saint-Germain, Matvey Safonov (27 ans) a totalement éclipsé son concurrent Lucas Chevalier. Le gardien russe a disputé les 19 matches possibles en ce début de saison (…)",
-    "paragraphs": [
-      "Titulaire dans les buts du Paris Saint-Germain, Matvey Safonov (27 ans) a totalement éclipsé son concurrent Lucas Chevalier. Le gardien russe a disputé les 19 matches possibles en ce début de saison (…)"
-    ],
-    "key_points": [
-      "Titulaire dans les buts du Paris Saint-Germain, Matvey Safonov (27 ans) a totalement éclipsé son concurrent Lucas Chevalier.",
-      "Le gardien russe a disputé les 19 matches possibles en ce début de saison (…)"
-    ],
-    "telegram_summary": "Titulaire dans les buts du Paris Saint-Germain, Matvey Safonov (27 ans) a totalement éclipsé son concurrent Lucas Chevalier. Le gardien russe a disputé les 19 matches possibles en ce début de saison (…)",
-    "link": "https://www.footmercato.net/a1205565674253303083-psg-un-des-secrets-de-la-reussite-de-matvey-safonov-revele",
-    "source_url": "https://www.footmercato.net/a1205565674253303083-psg-un-des-secrets-de-la-reussite-de-matvey-safonov-revele",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a657a16376fc90e6",
-    "published": "2026-12-01T11:11:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine421982.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine421982.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "edc168092cdede70",
     "title": "Manchester City : « Pas de place pour la négociation », Maresca tranche le cas Cherki",
     "summary": "Alors que Rayan Cherki pourrait retrouver le groupe de Manchester City face à Leeds, son absence contre Arsenal a laissé planer le doute sur son statut auprès de l'entraîneur de Manchester City, Enzo Maresca.",
@@ -401,38 +400,39 @@
     "quality_score": 88
   },
   {
-    "slug": "8f511d2d704b3860",
-    "title": "OM : coup de balai au mercato, quatre joueurs poussés dehors en janvier !",
-    "summary": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
-    "summary_short": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
-    "content": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
+    "slug": "68e9862a724b5db5",
+    "title": "Ligue Europa : après les violences de jeudi, le prochain match de l'OM se jouera à huis clos",
+    "summary": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "summary_short": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "content": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
     "paragraphs": [
-      "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues."
+      "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier."
     ],
     "key_points": [
-      "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues."
+      "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi.",
+      "Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier."
     ],
-    "telegram_summary": "Alors que le mercato d'hiver approche à grands pas, l'Olympique de Marseille a ouvert la porte à au moins quatre départs pour financer de possibles recrues.",
-    "link": "https://www.onzemondial.com/ligue-1/om-coup-de-balai-au-mercato-quatre-joueurs-pousses-dehors-en-janvier-1012465",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-coup-de-balai-au-mercato-quatre-joueurs-pousses-dehors-en-janvier-1012465",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f511d2d704b3860",
-    "published": "2026-12-01T07:24:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012465/411908/1200-L-om-coup-de-balai-au-mercato-quatre-joueurs-pousss-dehors-en-janvier.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012465/411908/1200-L-om-coup-de-balai-au-mercato-quatre-joueurs-pousss-dehors-en-janvier.jpg",
+    "telegram_summary": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "link": "https://www.france24.com/fr/sports/20261130-ligue-europa-violences-jeudi-prochain-match-om-marseille-se-jouera-huis-clos-levski-sofia",
+    "source_url": "https://www.france24.com/fr/sports/20261130-ligue-europa-violences-jeudi-prochain-match-om-marseille-se-jouera-huis-clos-levski-sofia",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68e9862a724b5db5",
+    "published": "2026-11-30T18:50:58+00:00",
+    "image": "https://s.france24.com/media/display/16648298-ece9-11f1-a1c5-2196f73d5710/w:1024/p:16x9/AP26331587983050.jpg",
+    "source_image": "https://s.france24.com/media/display/16648298-ece9-11f1-a1c5-2196f73d5710/w:1024/p:16x9/AP26331587983050.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
+    "source": "France 24",
+    "source_priority": 83,
     "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
-      "Onze Mondial"
+      "France 24"
     ],
-    "quality_score": 80
+    "quality_score": 83
   },
   {
     "slug": "3c2080c128506e82",
@@ -522,13 +522,48 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "9a8c8b364bd1f695",
+    "title": "Ligue Europa : violences au Vélodrome",
+    "summary": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
+    "summary_short": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
+    "content": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés. L'OM risque-t-il gros ?",
+    "paragraphs": [
+      "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés. L'OM risque-t-il gros ?"
+    ],
+    "key_points": [
+      "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune.",
+      "Selon la police, onze supporters bulgares ont été blessés."
+    ],
+    "telegram_summary": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261130-ligue-europa-violences-au-v%C3%A9lodrome",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261130-ligue-europa-violences-au-v%C3%A9lodrome",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a8c8b364bd1f695",
+    "published": "2026-11-30T07:24:33+00:00",
+    "image": "https://s.france24.com/media/display/01982e46-ec8f-11f1-be2f-77d069279b82/w:1024/p:16x9/capture-75126e53.jpg",
+    "source_image": "https://s.france24.com/media/display/01982e46-ec8f-11f1-be2f-77d069279b82/w:1024/p:16x9/capture-75126e53.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "b35c1131f4ed80b2",
@@ -712,6 +747,263 @@
     "quality_score": 86
   },
   {
+    "slug": "0253d715d77eea18",
+    "title": "Liverpool : nouveau contretemps pour Hugo Ekitike",
+    "summary": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
+    "summary_short": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
+    "content": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
+    "paragraphs": [
+      "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)"
+    ],
+    "key_points": [
+      "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains.",
+      "L’attaquant international français, éloigné des pelouses depuis (…)"
+    ],
+    "telegram_summary": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
+    "link": "https://www.footmercato.net/a4298332440708418160-liverpool-nouveau-contretemps-pour-hugo-ekitike",
+    "source_url": "https://www.footmercato.net/a4298332440708418160-liverpool-nouveau-contretemps-pour-hugo-ekitike",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0253d715d77eea18",
+    "published": "2026-12-01T15:35:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ekitike-694e9aaf0bc69.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ekitike-694e9aaf0bc69.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c28c1a12b4198022",
+    "title": "JT Foot Mercato : nouveau rebondissement à Manchester United",
+    "summary": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
+    "summary_short": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
+    "content": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)"
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)"
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
+    "link": "https://www.footmercato.net/a7728652606650837496-jt-foot-mercato-nouveau-rebondissement-a-manchester-united",
+    "source_url": "https://www.footmercato.net/a7728652606650837496-jt-foot-mercato-nouveau-rebondissement-a-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c28c1a12b4198022",
+    "published": "2026-12-01T15:28:57+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-manchester-united-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-manchester-united-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50646579",
+      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
+      "published": "2026-11-30T18:43:33Z",
+      "score": 0.25,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "18e79d062ea5a1fc",
+    "title": "Real Madrid : \"il y a sûrement des arbitres corrompus, comme il y a des hommes politiques corrompus\" ... La nouvelle sortie tranchante de Mourinho sur l'arbitrage",
+    "summary": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
+    "summary_short": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
+    "content": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
+    "paragraphs": [
+      "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad."
+    ],
+    "key_points": [
+      "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad."
+    ],
+    "telegram_summary": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-il-y-a-surement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-larbitrage-1012565",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-il-y-a-surement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-larbitrage-1012565",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=18e79d062ea5a1fc",
+    "published": "2026-12-01T15:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012565/411933/1200-L-real-madrid-il-y-a-srement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-l-arbitrage.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012565/411933/1200-L-real-madrid-il-y-a-srement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-l-arbitrage.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "dd750507654ab145",
+    "title": "Real Madrid, José Mourinho : « le père de Bellingham a vu plus que ce que le VAR a montré à l’arbitre »",
+    "summary": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
+    "summary_short": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
+    "content": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
+    "paragraphs": [
+      "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)"
+    ],
+    "key_points": [
+      "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement.",
+      "Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)"
+    ],
+    "telegram_summary": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
+    "link": "https://www.footmercato.net/a5248614301689212134-real-madrid-jose-mourinho-le-pere-de-bellingham-a-vu-plus-que-ce-que-le-var-a-montre-a-larbitre",
+    "source_url": "https://www.footmercato.net/a5248614301689212134-real-madrid-jose-mourinho-le-pere-de-bellingham-a-vu-plus-que-ce-que-le-var-a-montre-a-larbitre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd750507654ab145",
+    "published": "2026-12-01T15:19:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-2627-6ad9c03fa892b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-2627-6ad9c03fa892b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50625823",
+      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
+      "published": "2026-11-28T22:33:37Z",
+      "score": 0.364,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Alavés",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "0b1ff0729c673930",
+    "title": "Juve : le verdict tombe pour Kolo Muani",
+    "summary": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
+    "summary_short": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
+    "content": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
+    "paragraphs": [
+      "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club...."
+    ],
+    "key_points": [
+      "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction.",
+      "L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club...."
+    ],
+    "telegram_summary": "Expulsé face à Côme après un coup de poing sur Alex Valle, Randal Kolo Muani connaît désormais sa sanction. L'attaquant de la Juventus a également écopé d'une lourde amende infligée par son club....",
+    "link": "https://m.maxifoot.fr/football/article-66734.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66734.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0b1ff0729c673930",
+    "published": "2026-12-01T15:15:12+00:00",
+    "image": "https://photo.maxifoot.fr/kolo-muani-juventus-turin-51.jpg",
+    "source_image": "https://photo.maxifoot.fr/kolo-muani-juventus-turin-51.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "91424c3fc65c298e",
+    "title": "Premier League : Hugo Ekitiké ne va pas refouler les pelouses avant mi-février 2027",
+    "summary": "La patience, mère de toutes les vertus. Hugo Ekitiké doit très certainement être animé par une seule envie ces derniers…",
+    "summary_short": "La patience, mère de toutes les vertus. Hugo Ekitiké doit très certainement être animé par une seule envie ces derniers…",
+    "content": "La patience, mère de toutes les vertus. Hugo Ekitiké doit très certainement être animé par une seule envie ces derniers…",
+    "paragraphs": [
+      "La patience, mère de toutes les vertus. Hugo Ekitiké doit très certainement être animé par une seule envie ces derniers…"
+    ],
+    "key_points": [
+      "La patience, mère de toutes les vertus.",
+      "Hugo Ekitiké doit très certainement être animé par une seule envie ces derniers…"
+    ],
+    "telegram_summary": "La patience, mère de toutes les vertus. Hugo Ekitiké doit très certainement être animé par une seule envie ces derniers…",
+    "link": "https://www.sofoot.com/breves/premier-league-hugo-ekitike-ne-va-pas-refouler-les-pelouses-avant-mi-fevrier-2027",
+    "source_url": "https://www.sofoot.com/breves/premier-league-hugo-ekitike-ne-va-pas-refouler-les-pelouses-avant-mi-fevrier-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=91424c3fc65c298e",
+    "published": "2026-12-01T15:09:23+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01161243/ICONSPORT_363982_0040.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01161243/ICONSPORT_363982_0040.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "0e7e9e2a400912a9",
     "title": "Le FC Barcelone a contacté Rennes pour la sensation Yassir Zabiri",
     "summary": "Révélation de la Liga cette saison, Yassir Zabiri crève l’écran avec le Racing Santander. Prêté par le Stade Rennais, l’attaquant marocain plaît au FC Barcelone.C’est une sacrée trajectoire que (…)",
@@ -745,6 +1037,74 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "ed743d683867ed2d",
+    "title": "Club América : une enquête en cours après un contrôle antidopage anormal pour Israël Reyes",
+    "summary": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
+    "summary_short": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
+    "content": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
+    "paragraphs": [
+      "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…"
+    ],
+    "key_points": [
+      "Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…"
+    ],
+    "telegram_summary": "Faites pipi dans le pot, Monsieur. Le défenseur international mexicain du Club América, Israël Reyes, fait l’objet d’une enquête après…",
+    "link": "https://www.sofoot.com/breves/club-america-une-enquete-en-cours-apres-un-controle-antidopage-anormal-pour-israel-reyes",
+    "source_url": "https://www.sofoot.com/breves/club-america-une-enquete-en-cours-apres-un-controle-antidopage-anormal-pour-israel-reyes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed743d683867ed2d",
+    "published": "2026-12-01T15:02:19+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01161824/ICONSPORT_239408_0009.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01161824/ICONSPORT_239408_0009.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "439677b0d9784e1f",
+    "title": "Barça : Rodri de retour, De Jong blessé pour une durée indéterminée",
+    "summary": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
+    "summary_short": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
+    "content": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
+    "paragraphs": [
+      "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse."
+    ],
+    "key_points": [
+      "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse."
+    ],
+    "telegram_summary": "À 24 heures du choc barcelonais face à l'Atlético Madrid, Hansi Flick s'est présenté en conférence de presse.",
+    "link": "https://www.onzemondial.com/liga/barca-rodri-de-retour-de-jong-blesse-pour-une-duree-indeterminee-1012535",
+    "source_url": "https://www.onzemondial.com/liga/barca-rodri-de-retour-de-jong-blesse-pour-une-duree-indeterminee-1012535",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=439677b0d9784e1f",
+    "published": "2026-12-01T15:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012535/411925/1200-L-bara-rodri-de-retour-de-jong-bless-pour-une-dure-indtermine.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012535/411925/1200-L-bara-rodri-de-retour-de-jong-bless-pour-une-dure-indtermine.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "44e94154a60bde2f",
@@ -802,7 +1162,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -877,7 +1237,7 @@
       "source": "ESPN News API",
       "article_id": "50653029",
       "url": "https://www.espn.com/soccer/story/_/id/50653029/jason-wilcox-man-united-director-football",
-      "published": "2026-12-01T14:35:17Z",
+      "published": "2026-12-01T15:22:07Z",
       "score": 0.25,
       "matched_terms": [
         "director",
@@ -895,7 +1255,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1113,16 +1473,16 @@
   {
     "slug": "62331e2158166ab5",
     "title": "Athletic Club : Edin Terzić condamne les insultes subies par les frères Williams",
-    "summary": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont pris un peu trop leurs aises.…",
-    "summary_short": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont pris un peu trop leurs aises.…",
-    "content": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont pris un peu trop leurs aises.…",
+    "summary": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont un peu trop pris leurs aises.…",
+    "summary_short": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont un peu trop pris leurs aises.…",
+    "content": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont un peu trop pris leurs aises.…",
     "paragraphs": [
-      "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont pris un peu trop leurs aises.…"
+      "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont un peu trop pris leurs aises.…"
     ],
     "key_points": [
-      "Ce dimanche en Espagne, certains individus ont pris un peu trop leurs aises.…"
+      "Ce dimanche en Espagne, certains individus ont un peu trop pris leurs aises.…"
     ],
-    "telegram_summary": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont pris un peu trop leurs aises.…",
+    "telegram_summary": "Ça va s’arrêter quand ? Ce dimanche en Espagne, certains individus ont un peu trop pris leurs aises.…",
     "link": "https://www.sofoot.com/breves/athletic-club-edin-terzic-condamne-les-insultes-subies-par-les-freres-williams",
     "source_url": "https://www.sofoot.com/breves/athletic-club-edin-terzic-condamne-les-insultes-subies-par-les-freres-williams",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=62331e2158166ab5",
@@ -1194,7 +1554,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1362,7 +1722,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1459,7 +1819,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1585,7 +1945,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1645,7 +2005,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1743,7 +2103,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1868,7 +2228,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2002,7 +2362,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
+      "checked_at": "2026-12-01T15:41:41.105292+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2045,41 +2405,6 @@
     "quality_score": 92
   },
   {
-    "slug": "e50401bdeff1bd9f",
-    "title": "Bertrand Latour annonce une vive inquiétude au sein du vestiaire du PSG",
-    "summary": "Fortement handicapé offensivement par les graves blessures de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain trouvera-t-il le moyen de se renforcer ? Ou privilégiera-t-il les solutions (…)",
-    "summary_short": "Fortement handicapé offensivement par les graves blessures de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain trouvera-t-il le moyen de se renforcer ? Ou privilégiera-t-il les solutions (…)",
-    "content": "Fortement handicapé offensivement par les graves blessures de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain trouvera-t-il le moyen de se renforcer ? Ou privilégiera-t-il les solutions (…)",
-    "paragraphs": [
-      "Fortement handicapé offensivement par les graves blessures de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain trouvera-t-il le moyen de se renforcer ? Ou privilégiera-t-il les solutions (…)"
-    ],
-    "key_points": [
-      "Fortement handicapé offensivement par les graves blessures de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain trouvera-t-il le moyen de se renforcer ?",
-      "Ou privilégiera-t-il les solutions (…)"
-    ],
-    "telegram_summary": "Fortement handicapé offensivement par les graves blessures de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain trouvera-t-il le moyen de se renforcer ? Ou privilégiera-t-il les solutions (…)",
-    "link": "https://www.footmercato.net/a8958817023930222747-mercato-bertrand-latour-annonce-une-vive-inquietude-au-sein-du-vestiaire-du-psg",
-    "source_url": "https://www.footmercato.net/a8958817023930222747-mercato-bertrand-latour-annonce-une-vive-inquietude-au-sein-du-vestiaire-du-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e50401bdeff1bd9f",
-    "published": "2026-12-01T11:42:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/doue-6b01da1a28003.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/doue-6b01da1a28003.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "77da48a2306efa00",
     "title": "Milan : Rabiot est en feu !",
     "summary": "Buteur contre Cagliari (1-0), Adrien Rabiot marche sur l'eau en Serie A. Le milieu français de l'AC Milan affiche des statistiques qui ...",
@@ -2113,340 +2438,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "8cf80d7e051dc774",
-    "title": "VIDÉO/OL-Monaco : mauvaise caméra et management, l'énorme galère de la VAR pour annuler le but des Gones",
-    "summary": "La FFF a dévoilé les échanges entre le camion VAR et l'arbitre du choc entre l'OL et Monaco sur le but refusé à Tagliafico pour une main.",
-    "summary_short": "La FFF a dévoilé les échanges entre le camion VAR et l'arbitre du choc entre l'OL et Monaco sur le but refusé à Tagliafico pour une main.",
-    "content": "La FFF a dévoilé les échanges entre le camion VAR et l'arbitre du choc entre l'OL et Monaco sur le but refusé à Tagliafico pour une main.",
-    "paragraphs": [
-      "La FFF a dévoilé les échanges entre le camion VAR et l'arbitre du choc entre l'OL et Monaco sur le but refusé à Tagliafico pour une main."
-    ],
-    "key_points": [
-      "La FFF a dévoilé les échanges entre le camion VAR et l'arbitre du choc entre l'OL et Monaco sur le but refusé à Tagliafico pour une main."
-    ],
-    "telegram_summary": "La FFF a dévoilé les échanges entre le camion VAR et l'arbitre du choc entre l'OL et Monaco sur le but refusé à Tagliafico pour une main.",
-    "link": "https://www.onzemondial.com/ligue-1/video-ol-monaco-mauvaise-camera-et-management-lenorme-galere-de-la-var-pour-annuler-le-but-des-gones-1012510",
-    "source_url": "https://www.onzemondial.com/ligue-1/video-ol-monaco-mauvaise-camera-et-management-lenorme-galere-de-la-var-pour-annuler-le-but-des-gones-1012510",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8cf80d7e051dc774",
-    "published": "2026-12-01T11:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012510/411919/1200-L-vido-ol-monaco-mauvaise-camra-et-management-l-norme-galre-de-la-var-pour-annuler-le-but-des-gones.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012510/411919/1200-L-vido-ol-monaco-mauvaise-camra-et-management-l-norme-galre-de-la-var-pour-annuler-le-but-des-gones.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "defbdf3f1a288b71",
-    "title": "Juventus : Grosse amende en vue pour Randal Kolo Muani après son expulsion contre Côme",
-    "summary": "Un coup de poing dans le porte-monnaie. Expulsé contre Côme dimanche soir pour une gifle, Randal",
-    "summary_short": "Un coup de poing dans le porte-monnaie. Expulsé contre Côme dimanche soir pour une gifle, Randal",
-    "content": "Un coup de poing dans le porte-monnaie. Expulsé contre Côme dimanche soir pour une gifle, Randal",
-    "paragraphs": [
-      "Un coup de poing dans le porte-monnaie. Expulsé contre Côme dimanche soir pour une gifle, Randal"
-    ],
-    "key_points": [
-      "Un coup de poing dans le porte-monnaie.",
-      "Expulsé contre Côme dimanche soir pour une gifle, Randal"
-    ],
-    "telegram_summary": "Un coup de poing dans le porte-monnaie. Expulsé contre Côme dimanche soir pour une gifle, Randal",
-    "link": "https://www.sofoot.com/breves/juventus-grosse-amende-en-vue-pour-randal-kolo-muani-apres-son-expulsion-contre-come",
-    "source_url": "https://www.sofoot.com/breves/juventus-grosse-amende-en-vue-pour-randal-kolo-muani-apres-son-expulsion-contre-come",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=defbdf3f1a288b71",
-    "published": "2026-12-01T11:25:21+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01121659/15454095.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01121659/15454095.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50638068",
-      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-      "published": "2026-11-29T22:42:25Z",
-      "score": 0.267,
-      "matched_terms": [
-        "juventus",
-        "kolo",
-        "muani",
-        "randal"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Como",
-        "Juventus"
-      ],
-      "athletes": [
-        "Randal Kolo Muani"
-      ],
-      "leagues": [
-        "Italian Serie A",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "53b971b831c29584",
-    "title": "Mercato PSG : Gavi a recalé le PSG pour rester au FC Barcelone",
-    "summary": "Le Paris Saint-Germain aurait bien tenté de récupérer un milieu de terrain du FC Barcelone ces dernères semaines.",
-    "summary_short": "Le Paris Saint-Germain aurait bien tenté de récupérer un milieu de terrain du FC Barcelone ces dernères semaines.",
-    "content": "Le Paris Saint-Germain aurait bien tenté de récupérer un milieu de terrain du FC Barcelone ces dernères semaines.",
-    "paragraphs": [
-      "Le Paris Saint-Germain aurait bien tenté de récupérer un milieu de terrain du FC Barcelone ces dernères semaines."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain aurait bien tenté de récupérer un milieu de terrain du FC Barcelone ces dernères semaines."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain aurait bien tenté de récupérer un milieu de terrain du FC Barcelone ces dernères semaines.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-gavi-a-recale-le-psg-pour-rester-au-fc-barcelone-547623.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-gavi-a-recale-le-psg-pour-rester-au-fc-barcelone-547623.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=53b971b831c29584",
-    "published": "2026-12-01T11:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2025/une/liga-20250604143534-9489.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2025/une/liga-20250604143534-9489.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1dd41a8e5a67d34c",
-    "title": "Millwall : le club résilie le contrat de Benicio Baker-Boaitey pour avoir critiqué le staff sur les réseaux sociaux",
-    "summary": "Serge Aurier 2.0. Le club de Championship Millwall a annoncé ce lundi la résiliation, avec effet immédiat, du…",
-    "summary_short": "Serge Aurier 2.0. Le club de Championship Millwall a annoncé ce lundi la résiliation, avec effet immédiat, du…",
-    "content": "Serge Aurier 2.0. Le club de Championship Millwall a annoncé ce lundi la résiliation, avec effet immédiat, du…",
-    "paragraphs": [
-      "Serge Aurier 2.0. Le club de Championship Millwall a annoncé ce lundi la résiliation, avec effet immédiat, du…"
-    ],
-    "key_points": [
-      "Le club de Championship Millwall a annoncé ce lundi la résiliation, avec effet immédiat, du…"
-    ],
-    "telegram_summary": "Serge Aurier 2.0. Le club de Championship Millwall a annoncé ce lundi la résiliation, avec effet immédiat, du…",
-    "link": "https://www.sofoot.com/breves/millwall-le-club-resilie-le-contrat-de-benicio-baker-boaitey-pour-avoir-critique-le-staff-sur-les-reseaux-sociaux",
-    "source_url": "https://www.sofoot.com/breves/millwall-le-club-resilie-le-contrat-de-benicio-baker-boaitey-pour-avoir-critique-le-staff-sur-les-reseaux-sociaux",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1dd41a8e5a67d34c",
-    "published": "2026-12-01T11:09:23+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01120856/15469820.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01120856/15469820.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "31571412535b0cab",
-    "title": "Coupe de France : La rencontre entre l'US Reipertswiller et le RC Lens pourrait se jouer à Bollaert",
-    "summary": "La rencontre entre l'US Reipertswiller et le RC Lens, comptant pour les 32e de finale de Coupe de France, pourrait se disputer à Bollaert.",
-    "summary_short": "La rencontre entre l'US Reipertswiller et le RC Lens, comptant pour les 32e de finale de Coupe de France, pourrait se disputer à Bollaert.",
-    "content": "La rencontre entre l'US Reipertswiller et le RC Lens, comptant pour les 32e de finale de Coupe de France, pourrait se disputer à Bollaert.",
-    "paragraphs": [
-      "La rencontre entre l'US Reipertswiller et le RC Lens, comptant pour les 32e de finale de Coupe de France, pourrait se disputer à Bollaert."
-    ],
-    "key_points": [
-      "La rencontre entre l'US Reipertswiller et le RC Lens, comptant pour les 32e de finale de Coupe de France, pourrait se disputer à Bollaert."
-    ],
-    "telegram_summary": "La rencontre entre l'US Reipertswiller et le RC Lens, comptant pour les 32e de finale de Coupe de France, pourrait se disputer à Bollaert.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-rencontre-entre-l-us-reipertswiller-et-le-rc-lens-pourrait-se-jouer-a-bollaert-547620.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-rencontre-entre-l-us-reipertswiller-et-le-rc-lens-pourrait-se-jouer-a-bollaert-547620.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31571412535b0cab",
-    "published": "2026-12-01T11:09:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731221725-2854.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731221725-2854.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2d8d08219a349cea",
-    "title": "Manchester City : Cherki, le rebond après la pique ?",
-    "summary": "Absent surprise du groupe de Manchester City pour le choc de Premier League contre Arsenal (2-2) dimanche, Rayan Cherki a payé ses entraî...",
-    "summary_short": "Absent surprise du groupe de Manchester City pour le choc de Premier League contre Arsenal (2-2) dimanche, Rayan Cherki a payé ses entraî...",
-    "content": "Absent surprise du groupe de Manchester City pour le choc de Premier League contre Arsenal (2-2) dimanche, Rayan Cherki a payé ses entraî...",
-    "paragraphs": [
-      "Absent surprise du groupe de Manchester City pour le choc de Premier League contre Arsenal (2-2) dimanche, Rayan Cherki a payé ses entraî..."
-    ],
-    "key_points": [
-      "Absent surprise du groupe de Manchester City pour le choc de Premier League contre Arsenal (2-2) dimanche, Rayan Cherki a payé ses entraî..."
-    ],
-    "telegram_summary": "Absent surprise du groupe de Manchester City pour le choc de Premier League contre Arsenal (2-2) dimanche, Rayan Cherki a payé ses entraî...",
-    "link": "https://m.maxifoot.fr/football/article-66730.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66730.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d8d08219a349cea",
-    "published": "2026-12-01T11:01:14+00:00",
-    "image": "https://photo.maxifoot.fr/cherki-manchester-city-101.jpg",
-    "source_image": "https://photo.maxifoot.fr/cherki-manchester-city-101.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "1274664a9b7bdab2",
-    "title": "Real Madrid : ça tourne au calvaire pour une recrue estivale",
-    "summary": "Recruté pour 20 millions d’euros l’été dernier afin de renforcer le couloir droit du Real Madrid, Denzel Dumfries traverse une période particulièrement compliquée. Peu utilisé ces dernières semaines, (…)",
-    "summary_short": "Recruté pour 20 millions d’euros l’été dernier afin de renforcer le couloir droit du Real Madrid, Denzel Dumfries traverse une période particulièrement compliquée. Peu utilisé ces dernières semaines, (…)",
-    "content": "Recruté pour 20 millions d’euros l’été dernier afin de renforcer le couloir droit du Real Madrid, Denzel Dumfries traverse une période particulièrement compliquée. Peu utilisé ces dernières semaines, (…)",
-    "paragraphs": [
-      "Recruté pour 20 millions d’euros l’été dernier afin de renforcer le couloir droit du Real Madrid, Denzel Dumfries traverse une période particulièrement compliquée. Peu utilisé ces dernières semaines, (…)"
-    ],
-    "key_points": [
-      "Recruté pour 20 millions d’euros l’été dernier afin de renforcer le couloir droit du Real Madrid, Denzel Dumfries traverse une période particulièrement compliquée.",
-      "Peu utilisé ces dernières semaines, (…)"
-    ],
-    "telegram_summary": "Recruté pour 20 millions d’euros l’été dernier afin de renforcer le couloir droit du Real Madrid, Denzel Dumfries traverse une période particulièrement compliquée. Peu utilisé ces dernières semaines, (…)",
-    "link": "https://www.footmercato.net/a1942693899906453609-real-madrid-ca-tourne-au-calvaire-pour-une-recrue-estivale",
-    "source_url": "https://www.footmercato.net/a1942693899906453609-real-madrid-ca-tourne-au-calvaire-pour-une-recrue-estivale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1274664a9b7bdab2",
-    "published": "2026-12-01T11:00:25+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/denzel-dumfries-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/denzel-dumfries-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50625519",
-      "url": "https://www.espn.com/video/clip/_/id/50625519/real-madrid-vs-alaves-game-highlights",
-      "published": "2026-11-28T22:06:16Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Alavés",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Carlos Espí",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Toni Martínez",
-        "Ángel Pérez"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T15:10:13.997398+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "0bb7ad42eae764f5",
-    "title": "\"Je suis un peu président du PSG\", quand Sarkozy invite son enquêteur au Parc des Princes en garde à vue",
-    "summary": "Condamné dans l’affaire du financement libyen, l’ancien chef de l’État a vu l’un des enquêteurs clés du dossier dévoiler les coulisses de leurs face-à-face. Où il est question d’une tasse des Girondins de Bordeaux et d’une tentative d’approche très footballistique.",
-    "summary_short": "Condamné dans l’affaire du financement libyen, l’ancien chef de l’État a vu l’un des enquêteurs clés du dossier dévoiler les coulisses de leurs face-à-face. Où il est question d’une tasse des Girondins de Bordeaux et d’une tentative d’approche très footballistique.",
-    "content": "Condamné dans l’affaire du financement libyen, l’ancien chef de l’État a vu l’un des enquêteurs clés du dossier dévoiler les coulisses de leurs face-à-face. Où il est question d’une tasse des Girondins de Bordeaux et d’une tentative d’approche très footballistique.",
-    "paragraphs": [
-      "Condamné dans l’affaire du financement libyen, l’ancien chef de l’État a vu l’un des enquêteurs clés du dossier dévoiler les coulisses de leurs face-à-face. Où il est question d’une tasse des Girondins de Bordeaux et d’une tentative d’approche très footballistique."
-    ],
-    "key_points": [
-      "Condamné dans l’affaire du financement libyen, l’ancien chef de l’État a vu l’un des enquêteurs clés du dossier dévoiler les coulisses de leurs face-à-face.",
-      "Où il est question d’une tasse des Girondins de Bordeaux et d’une tentative d’approche très footballistique."
-    ],
-    "telegram_summary": "Condamné dans l’affaire du financement libyen, l’ancien chef de l’État a vu l’un des enquêteurs clés du dossier dévoiler les coulisses de leurs face-à-face. Où il est question d’une tasse des Girondins de Bordeaux et d’une tentative d’approche très footballistique.",
-    "link": "https://www.onzemondial.com/ligue-1/je-suis-un-peu-president-du-psg-quand-sarkozy-invite-son-enqueteur-au-parc-des-princes-en-garde-a-vue-1012518",
-    "source_url": "https://www.onzemondial.com/ligue-1/je-suis-un-peu-president-du-psg-quand-sarkozy-invite-son-enqueteur-au-parc-des-princes-en-garde-a-vue-1012518",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0bb7ad42eae764f5",
-    "published": "2026-12-01T10:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012518/411921/1200-L-je-suis-un-peu-prsident-du-psg-quand-sarkozy-invite-son-enquteur-au-parc-des-princes-en-garde-vue.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012518/411921/1200-L-je-suis-un-peu-prsident-du-psg-quand-sarkozy-invite-son-enquteur-au-parc-des-princes-en-garde-vue.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
