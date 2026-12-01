@@ -172,3 +172,29 @@ Deno.test("source signatures supplement global rules without leaking to other so
 Deno.test("archive checkpoints and receipts have explicit French labels",()=>{
  eq(archivePhaseLabel("cover_inflight"),"Envoi de l’affiche à vérifier");eq(stateLabel("photo_saved"),"Affiche sauvegardée");eq(archivePhaseLabel("unrecognized"),"Étape à vérifier");
 });
+
+import {guarded,CooldownUnconfirmed,parseCooldown,cooldownUntil} from "./cinex-control.ts";
+Deno.test("guarded API blocks channel writes, leaves safe reads available, and persists 429",async()=>{
+ const calls:string[]=[];let paused=true,delay=0,cooldown=0;
+ const controls={state:async()=>({paused,deleteHeld:true,legacyHeld:true,cooldown}),noteCooldown:async(seconds:number)=>{delay=seconds;cooldown=Date.now()+seconds*1000},pause:async()=>{paused=true}};
+ const api=guarded(async(method)=>{calls.push(method);if(method==="sendPhoto")throw new TelegramFailure(method,429,120000);return true;},controls);
+ let hold=false;try{await api("sendPhoto",{chat_id:"-1001234567890"});}catch(e){hold=e instanceof Hold;}eq(hold,true);eq(calls,[]);
+ eq(await api("getChat",{chat_id:"-1001234567890"}),true);
+ paused=false;try{await api("sendPhoto",{chat_id:"-1001234567890"});}catch(e){eq(classifyFailure(e),"rate_limit");}
+ eq(delay,120000);
+ try{await api("sendPhoto",{chat_id:"-1001234567890"});}catch(e){eq(e instanceof Hold,true);}
+ eq(calls,["getChat","sendPhoto"]);
+ eq(cooldownUntil(120000,1000),120001000);
+ eq(parseCooldown(""),253402300799000);eq(parseCooldown("0"),0);
+});
+Deno.test("failed persistence of a 429 never requests automatic retry",async()=>{
+ let paused=false;
+ const api=guarded(async()=>{throw new TelegramFailure("sendVideo",429,300);},{state:async()=>({paused:false,deleteHeld:true,legacyHeld:true,cooldown:0}),noteCooldown:async()=>{throw Error("database offline")},pause:async()=>{paused=true}});
+ let caught=false;try{await api("sendVideo",{chat_id:"-1001234567890"});}catch(e){caught=e instanceof CooldownUnconfirmed;eq(classifyFailure(e),"rejected");}eq(caught,true);eq(paused,true);
+});
+Deno.test("real wrapper does not convert uncertain writes into repeatable rejections",async()=>{
+ const control={state:async()=>({paused:false,deleteHeld:true,legacyHeld:true,cooldown:0}),noteCooldown:async()=>{},pause:async()=>{}};
+ for(const [failure,expected] of [[new TelegramFailure("sendVideo",400),"rejected"],[new TelegramFailure("sendVideo",403),"rejected"],[new TelegramFailure("sendVideo",500),"uncertain"],[new Error("network timeout"),"uncertain"]] as const){
+  const api=guarded(async()=>{throw failure},control);let called=false;try{await api("sendVideo",{chat_id:"-1001234567890"});}catch(e){called=true;eq(classifyFailure(e),expected);}eq(called,true);
+ }
+});
