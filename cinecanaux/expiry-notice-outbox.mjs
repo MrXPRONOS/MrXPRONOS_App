@@ -6,6 +6,7 @@ import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota
 const FAMILIES=Object.freeze({
  classics:{jobs:'cine_classic_deliveries',items:null},
  libraries:{jobs:'cine_delivery_jobs',items:'cine_delivery_job_items',key:'ordinal'},
+ bundles:{jobs:'cine_bundle_jobs',items:'cine_bundle_job_items',key:'ordinal'},
  series:{jobs:'cine_series_jobs',items:'cine_series_job_items',key:'ordinal'},
  franchise:{jobs:'cine_franchise_jobs',items:'cine_franchise_job_items',key:'part'},
 });
