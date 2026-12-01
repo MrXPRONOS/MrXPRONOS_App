@@ -105,3 +105,34 @@ Deno.test("exact source probe requires correct message, recipient and media iden
  equal(exactProbe(m,42,-1001000000001,3,"fileB","video",true),false);
  equal(exactProbe(m,42,-1001000000002,8,"fileA","video",false),true);
 });
+
+import {media,unsupportedArchiveMedia} from "./cinex-archive.ts";
+const fileDoc=(name:string,mime="application/octet-stream")=>({document:{file_id:"file1",file_unique_id:"unique1",file_name:name,mime_type:mime,file_size:316987382}});
+Deno.test("video containers forwarded as generic Telegram documents",()=>{
+ for(const ext of ["mp4","mkv","avi","mov","webm","m4v","mpg","mpeg","mpe","m1v","m2v","m2p","mpv","ts","mts","m2ts","vob","wmv","asf","flv","f4v","3gp","3g2","ogv","rm","rmvb","divx","xvid","mxf","qt","m4p"]){
+  const m=fileDoc("Example."+ext.toUpperCase());
+  equal(media(m)?.kind,"video");equal(media(m)?.size,316987382);equal(unsupportedArchiveMedia(m),null);
+ }
+});
+Deno.test("native videos, MIME aliases and missing MIME are recognized",()=>{
+ equal(media({video:{file_id:"v",file_unique_id:"u"}})?.kind,"video");
+ for(const mime of ["video/mp4","VIDEO/X-MATROSKA; charset=UTF-8","application/x-msvideo","application/x-matroska","application/vnd.rn-realmedia","application/mp4"]){
+  equal(media(fileDoc("movie",mime))?.kind,"video");
+ }
+ equal(media(fileDoc("movie.MKV",""))?.kind,"video");
+ equal(media(fileDoc("movie.ogv","application/ogg"))?.kind,"video");
+});
+Deno.test("documents that are not videos are rejected with safe diagnostic",()=>{
+ for(const [name,mime] of [["movie.zip","application/zip"],["movie.mp4.exe","video/mp4"],["movie.srt","application/octet-stream"],["movie.mp4","application/pdf"],["movie.m3u8","video/x-mpegurl"],["movie.pdf","application/pdf"],["movie.mp3","audio/mpeg"]]){
+  const m=fileDoc(name,mime);equal(media(m),null);
+  if(!unsupportedArchiveMedia(m))throw Error("missing diagnostic");
+ }
+ equal(unsupportedArchiveMedia(fileDoc("private-name.rar","application/octet-stream")),"document · .rar · application/octet-stream");
+ equal(unsupportedArchiveMedia({text:"hello"}),null);
+ equal(media({photo:[{file_id:"p",file_unique_id:"u"}]})?.kind,"poster");
+});
+Deno.test("forwarded video document still requires exact source identity",()=>{
+ const m={...fileDoc("movie.M2TS"),chat:{id:42,type:"private"},message_id:123,forward_origin:{type:"channel",chat:{id:-1001000000001},message_id:3,date:1234}};
+ equal(exactProbe(m,42,-1001000000001,3,"unique1","video",true),true);
+ equal(exactProbe(m,42,-1001000000001,4,"unique1","video",true),false);
+});
