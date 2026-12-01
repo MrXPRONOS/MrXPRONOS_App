@@ -90,7 +90,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -261,7 +261,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -390,7 +390,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -536,40 +536,6 @@
     "quality_score": 88
   },
   {
-    "slug": "49cbc8fcf5a96c2f",
-    "title": "Stade Rennais : Arnaud Pouille en grand danger à Rennes, trois noms émergent pour lui succéder !",
-    "summary": "Après le départ de Franck Haise, le Stade Rennais pourrait poursuivre sa réorganisation en interne, avec l’avenir d’Arnaud Pouille de plus en plus incertain et plusieurs noms déjà évoqués pour lui…",
-    "summary_short": "Après le départ de Franck Haise, le Stade Rennais pourrait poursuivre sa réorganisation en interne, avec l’avenir d’Arnaud Pouille de plus en plus incertain et plusieurs noms déjà évoqués pour lui…",
-    "content": "Après le départ de Franck Haise, le Stade Rennais pourrait poursuivre sa réorganisation en interne, avec l’avenir d’Arnaud Pouille de plus en plus incertain et plusieurs noms déjà évoqués pour lui…",
-    "paragraphs": [
-      "Après le départ de Franck Haise, le Stade Rennais pourrait poursuivre sa réorganisation en interne, avec l’avenir d’Arnaud Pouille de plus en plus incertain et plusieurs noms déjà évoqués pour lui…"
-    ],
-    "key_points": [
-      "Après le départ de Franck Haise, le Stade Rennais pourrait poursuivre sa réorganisation en interne, avec l’avenir d’Arnaud Pouille de plus en plus incertain et plusieurs noms déjà évoqués pour lui…"
-    ],
-    "telegram_summary": "Après le départ de Franck Haise, le Stade Rennais pourrait poursuivre sa réorganisation en interne, avec l’avenir d’Arnaud Pouille de plus en plus incertain et plusieurs noms déjà évoqués pour lui…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-arnaud-pouille-en-grand-danger-a-rennes-trois-noms-emergent-pour-lui-succeder-547615.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-arnaud-pouille-en-grand-danger-a-rennes-trois-noms-emergent-pour-lui-succeder-547615.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49cbc8fcf5a96c2f",
-    "published": "2026-12-01T10:14:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250816095515-6594.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250816095515-6594.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "68e9862a724b5db5",
     "title": "Ligue Europa : après les violences de jeudi, le prochain match de l'OM se jouera à huis clos",
     "summary": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
@@ -692,7 +658,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -878,6 +844,179 @@
     "quality_score": 86
   },
   {
+    "slug": "68d8f1bebac5124f",
+    "title": "Ligue 1 : La DNCG rend son verdict pour le PSG, le RC Lens et le Stade Brestois",
+    "summary": "Le PSG, le RC Lens et le Stade Brestois 29 ont réussi leur passage devant la DNCG.",
+    "summary_short": "Le PSG, le RC Lens et le Stade Brestois 29 ont réussi leur passage devant la DNCG.",
+    "content": "Le PSG, le RC Lens et le Stade Brestois 29 ont réussi leur passage devant la DNCG.",
+    "paragraphs": [
+      "Le PSG, le RC Lens et le Stade Brestois 29 ont réussi leur passage devant la DNCG."
+    ],
+    "key_points": [
+      "Le PSG, le RC Lens et le Stade Brestois 29 ont réussi leur passage devant la DNCG."
+    ],
+    "telegram_summary": "Le PSG, le RC Lens et le Stade Brestois 29 ont réussi leur passage devant la DNCG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-la-dncg-rend-son-verdict-pour-le-psg-le-rc-lens-et-le-stade-brestois-547665.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-la-dncg-rend-son-verdict-pour-le-psg-le-rc-lens-et-le-stade-brestois-547665.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68d8f1bebac5124f",
+    "published": "2026-12-01T18:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150522-2784.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150522-2784.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "803b885a14a0a1c0",
+    "title": "DNCG : le verdict est tombé pour le PSG",
+    "summary": "C’était au tour du PSG, mais aussi du RC Lens et du Stade Brestois de passer leur examen devant la commission de la DNCG. L’instance de contrôle financier des clubs de football n’a rien trouvé à (…)",
+    "summary_short": "C’était au tour du PSG, mais aussi du RC Lens et du Stade Brestois de passer leur examen devant la commission de la DNCG. L’instance de contrôle financier des clubs de football n’a rien trouvé à (…)",
+    "content": "C’était au tour du PSG, mais aussi du RC Lens et du Stade Brestois de passer leur examen devant la commission de la DNCG. L’instance de contrôle financier des clubs de football n’a rien trouvé à (…)",
+    "paragraphs": [
+      "C’était au tour du PSG, mais aussi du RC Lens et du Stade Brestois de passer leur examen devant la commission de la DNCG. L’instance de contrôle financier des clubs de football n’a rien trouvé à (…)"
+    ],
+    "key_points": [
+      "C’était au tour du PSG, mais aussi du RC Lens et du Stade Brestois de passer leur examen devant la commission de la DNCG.",
+      "L’instance de contrôle financier des clubs de football n’a rien trouvé à (…)"
+    ],
+    "telegram_summary": "C’était au tour du PSG, mais aussi du RC Lens et du Stade Brestois de passer leur examen devant la commission de la DNCG. L’instance de contrôle financier des clubs de football n’a rien trouvé à (…)",
+    "link": "https://www.footmercato.net/a8784689244434862776-dncg-le-verdict-est-tombe-pour-le-psg",
+    "source_url": "https://www.footmercato.net/a8784689244434862776-dncg-le-verdict-est-tombe-pour-le-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=803b885a14a0a1c0",
+    "published": "2026-12-01T18:54:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight519728.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight519728.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "fbee654209476ee7",
+    "title": "Un club étonnant veut relancer Alejandro Garnacho",
+    "summary": "En signant à Aston Villa l’été dernier, sous forme de prêt, Alejandro Garnacho pensait sûrement se relancer… Mais l’aventure de l’ancien wonderkid argentin a vite tourné au fiasco.",
+    "summary_short": "En signant à Aston Villa l’été dernier, sous forme de prêt, Alejandro Garnacho pensait sûrement se relancer… Mais l’aventure de l’ancien wonderkid argentin a vite tourné au fiasco.",
+    "content": "En signant à Aston Villa l’été dernier, sous forme de prêt, Alejandro Garnacho pensait sûrement se relancer… Mais l’aventure de l’ancien wonderkid argentin a vite tourné au fiasco. Unai Emery ne l’a (…)",
+    "paragraphs": [
+      "En signant à Aston Villa l’été dernier, sous forme de prêt, Alejandro Garnacho pensait sûrement se relancer… Mais l’aventure de l’ancien wonderkid argentin a vite tourné au fiasco. Unai Emery ne l’a (…)"
+    ],
+    "key_points": [
+      "En signant à Aston Villa l’été dernier, sous forme de prêt, Alejandro Garnacho pensait sûrement se relancer…",
+      "Mais l’aventure de l’ancien wonderkid argentin a vite tourné au fiasco."
+    ],
+    "telegram_summary": "En signant à Aston Villa l’été dernier, sous forme de prêt, Alejandro Garnacho pensait sûrement se relancer… Mais l’aventure de l’ancien wonderkid argentin a vite tourné au fiasco.",
+    "link": "https://www.footmercato.net/a8907824026346849743-un-club-etonnant-veut-relancer-alejandro-garnacho",
+    "source_url": "https://www.footmercato.net/a8907824026346849743-un-club-etonnant-veut-relancer-alejandro-garnacho",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fbee654209476ee7",
+    "published": "2026-12-01T18:43:41+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/garnacho-6b07121ec98d1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/garnacho-6b07121ec98d1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5d0e6b9d6412525d",
+    "title": "Neymar règle ses comptes avec Kylian Mbappé",
+    "summary": "Invité dans une émission au Brésil, Neymar est revenu sur différents sujets, dont sa relation qui s’est étiolée au fur et à mesure des années avec Kylian Mbappé au PSG. Il n’est pas tendre avec le (…)",
+    "summary_short": "Invité dans une émission au Brésil, Neymar est revenu sur différents sujets, dont sa relation qui s’est étiolée au fur et à mesure des années avec Kylian Mbappé au PSG. Il n’est pas tendre avec le (…)",
+    "content": "Invité dans une émission au Brésil, Neymar est revenu sur différents sujets, dont sa relation qui s’est étiolée au fur et à mesure des années avec Kylian Mbappé au PSG. Il n’est pas tendre avec le (…)",
+    "paragraphs": [
+      "Invité dans une émission au Brésil, Neymar est revenu sur différents sujets, dont sa relation qui s’est étiolée au fur et à mesure des années avec Kylian Mbappé au PSG. Il n’est pas tendre avec le (…)"
+    ],
+    "key_points": [
+      "Invité dans une émission au Brésil, Neymar est revenu sur différents sujets, dont sa relation qui s’est étiolée au fur et à mesure des années avec Kylian Mbappé au PSG."
+    ],
+    "telegram_summary": "Invité dans une émission au Brésil, Neymar est revenu sur différents sujets, dont sa relation qui s’est étiolée au fur et à mesure des années avec Kylian Mbappé au PSG. Il n’est pas tendre avec le (…)",
+    "link": "https://www.footmercato.net/a2779984016254312778-neymar-regle-ses-comptes-avec-kylian-mbappe",
+    "source_url": "https://www.footmercato.net/a2779984016254312778-neymar-regle-ses-comptes-avec-kylian-mbappe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5d0e6b9d6412525d",
+    "published": "2026-12-01T18:43:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-mbappe2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-mbappe2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "636edbc2c6afb460",
+    "title": "Lens : le verdict tombe concernant le passage du club devant la DNCG",
+    "summary": "Le RC Lens passait devant la DNCG ce mardi. Le verdict du gendarme financier du football français concernant le club est désormais connu.",
+    "summary_short": "Le RC Lens passait devant la DNCG ce mardi. Le verdict du gendarme financier du football français concernant le club est désormais connu.",
+    "content": "Le RC Lens passait devant la DNCG ce mardi. Le verdict du gendarme financier du football français concernant le club est désormais connu.",
+    "paragraphs": [
+      "Le RC Lens passait devant la DNCG ce mardi. Le verdict du gendarme financier du football français concernant le club est désormais connu."
+    ],
+    "key_points": [
+      "Le RC Lens passait devant la DNCG ce mardi.",
+      "Le verdict du gendarme financier du football français concernant le club est désormais connu."
+    ],
+    "telegram_summary": "Le RC Lens passait devant la DNCG ce mardi. Le verdict du gendarme financier du football français concernant le club est désormais connu.",
+    "link": "https://www.onzemondial.com/ligue-1/lens-le-verdict-tombe-concernant-le-passage-du-club-devant-la-dncg-1012620",
+    "source_url": "https://www.onzemondial.com/ligue-1/lens-le-verdict-tombe-concernant-le-passage-du-club-devant-la-dncg-1012620",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=636edbc2c6afb460",
+    "published": "2026-12-01T18:38:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012620/411945/1200-L-lens-le-verdict-tombe-concernant-le-passage-du-club-devant-la-dncg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012620/411945/1200-L-lens-le-verdict-tombe-concernant-le-passage-du-club-devant-la-dncg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "3e1e0642e67e3c55",
     "title": "PSG : son départ du Barça, son lien avec Mbappé, sa fin... Toutes les vérités de Neymar",
     "summary": "L'attaquant de Santos Neymar a accepté de revenir ce mardi sur son passage au Paris Saint-Germain. Le Brésilien a dévoil&eacu...",
@@ -910,6 +1049,66 @@
       "Maxifoot"
     ],
     "quality_score": 78
+  },
+  {
+    "slug": "7e2d012e7a3ece16",
+    "title": "Real Madrid : José Mourinho s'en prend à la VAR : \"Le père de Jude Bellingham a vu plus que l'arbitre\"",
+    "summary": "José Mourinho est revenu sur l'expulsion de Jude Bellingham face à Alavés, samedi dernier.",
+    "summary_short": "José Mourinho est revenu sur l'expulsion de Jude Bellingham face à Alavés, samedi dernier.",
+    "content": "José Mourinho est revenu sur l'expulsion de Jude Bellingham face à Alavés, samedi dernier.",
+    "paragraphs": [
+      "José Mourinho est revenu sur l'expulsion de Jude Bellingham face à Alavés, samedi dernier."
+    ],
+    "key_points": [
+      "José Mourinho est revenu sur l'expulsion de Jude Bellingham face à Alavés, samedi dernier."
+    ],
+    "telegram_summary": "José Mourinho est revenu sur l'expulsion de Jude Bellingham face à Alavés, samedi dernier.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-jose-mourinho-s-en-prend-a-la-var-le-pere-de-jude-bellingham-a-vu-plus-que-l-arbitre-547664.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-jose-mourinho-s-en-prend-a-la-var-le-pere-de-jude-bellingham-a-vu-plus-que-l-arbitre-547664.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e2d012e7a3ece16",
+    "published": "2026-12-01T18:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/hPbDo1h3n5nYFdjsP/x480",
+    "source_image": "https://s1.dmcdn.net/v/hPbDo1h3n5nYFdjsP/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50625823",
+      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
+      "published": "2026-11-28T22:33:37Z",
+      "score": 0.333,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Alavés",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "a0defc4c6275341a",
@@ -1065,7 +1264,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1362,7 +1561,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1422,7 +1621,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1551,7 +1750,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1781,7 +1980,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1841,7 +2040,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1898,7 +2097,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
+      "checked_at": "2026-12-01T19:10:20.211331+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1978,16 +2177,16 @@
   {
     "slug": "07f1fc4ca616fdab",
     "title": "En Hongrie, l’arbitre de la rencontre siffle la fin de la rencontre en pleine contre-attaque",
-    "summary": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes mais qui a dû s’avérer…",
-    "summary_short": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes mais qui a dû s’avérer…",
-    "content": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes mais qui a dû s’avérer…",
+    "summary": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
+    "summary_short": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
+    "content": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
     "paragraphs": [
-      "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes mais qui a dû s’avérer…"
+      "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…"
     ],
     "key_points": [
-      "C’est une scène qui a eu le don d’amuser les observateurs et les internautes mais qui a dû s’avérer…"
+      "C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…"
     ],
-    "telegram_summary": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes mais qui a dû s’avérer…",
+    "telegram_summary": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
     "link": "https://www.sofoot.com/breves/en-hongrie-larbitre-de-la-rencontre-siffle-la-fin-de-la-rencontre-en-pleine-contre-attaque",
     "source_url": "https://www.sofoot.com/breves/en-hongrie-larbitre-de-la-rencontre-siffle-la-fin-de-la-rencontre-en-pleine-contre-attaque",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=07f1fc4ca616fdab",
@@ -2042,40 +2241,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "feb289ec449744da",
-    "title": "Kenya part company with McCarthy seven months before Afcon",
-    "summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-    "summary_short": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-    "content": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-    "paragraphs": [
-      "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host."
-    ],
-    "key_points": [
-      "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host."
-    ],
-    "telegram_summary": "Kenya part company with head coach Benni McCarthy just seven months before the start of the 2027 Africa Cup of Nations, which the East African nation will co-host.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmlydk9yq94wo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=feb289ec449744da",
-    "published": "2026-12-01T16:01:05+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cb4/live/bbe154a0-ed96-11f1-ab94-57f965707d21.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0cb4/live/bbe154a0-ed96-11f1-ab94-57f965707d21.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "8ec9d32ea6dc013c",
@@ -2181,41 +2346,6 @@
     "quality_score": 88
   },
   {
-    "slug": "0253d715d77eea18",
-    "title": "Liverpool : nouveau contretemps pour Hugo Ekitike",
-    "summary": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
-    "summary_short": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
-    "content": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
-    "paragraphs": [
-      "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)"
-    ],
-    "key_points": [
-      "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains.",
-      "L’attaquant international français, éloigné des pelouses depuis (…)"
-    ],
-    "telegram_summary": "Victime d’une rupture du tendon d’Achille droit en avril dernier, Hugo Ekitike va devoir patienter avant de retrouver les terrains. L’attaquant international français, éloigné des pelouses depuis (…)",
-    "link": "https://www.footmercato.net/a4298332440708418160-liverpool-nouveau-contretemps-pour-hugo-ekitike",
-    "source_url": "https://www.footmercato.net/a4298332440708418160-liverpool-nouveau-contretemps-pour-hugo-ekitike",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0253d715d77eea18",
-    "published": "2026-12-01T15:35:32+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ekitike-694e9aaf0bc69.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ekitike-694e9aaf0bc69.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "27098816372a4b8d",
     "title": "Ligue 1 : Christophe Dugarry est atterré par le niveau de la L1 !",
     "summary": "Christophe Dugarry, le célèbre consultant de RMC, s'est dit consterné par le niveau général de la Ligue 1.",
@@ -2248,157 +2378,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "c28c1a12b4198022",
-    "title": "JT Foot Mercato : nouveau rebondissement à Manchester United",
-    "summary": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
-    "summary_short": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
-    "content": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)"
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)"
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : le directeur sportif de Manchester United, Jason Wilcox, quitte le club, Enzo Maresca recadre Rayan Cherki et le résultat des élections en Espagne divise les (…)",
-    "link": "https://www.footmercato.net/a7728652606650837496-jt-foot-mercato-nouveau-rebondissement-a-manchester-united",
-    "source_url": "https://www.footmercato.net/a7728652606650837496-jt-foot-mercato-nouveau-rebondissement-a-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c28c1a12b4198022",
-    "published": "2026-12-01T15:28:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-manchester-united-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-manchester-united-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50646579",
-      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
-      "published": "2026-11-30T18:43:33Z",
-      "score": 0.25,
-      "matched_terms": [
-        "manchester",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "18e79d062ea5a1fc",
-    "title": "Real Madrid : \"il y a sûrement des arbitres corrompus, comme il y a des hommes politiques corrompus\" ... La nouvelle sortie tranchante de Mourinho sur l'arbitrage",
-    "summary": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
-    "summary_short": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
-    "content": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
-    "paragraphs": [
-      "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad."
-    ],
-    "key_points": [
-      "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad."
-    ],
-    "telegram_summary": "José Mourinho s'est une nouvelle fois expliqué sur l'arbitrage à la veille du déplacement du Real Madrid en match avancé de la 23e journée sur le terrain de la Real Sociedad.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-il-y-a-surement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-larbitrage-1012565",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-il-y-a-surement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-larbitrage-1012565",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=18e79d062ea5a1fc",
-    "published": "2026-12-01T15:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012565/411933/1200-L-real-madrid-il-y-a-srement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-l-arbitrage.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012565/411933/1200-L-real-madrid-il-y-a-srement-des-arbitres-corrompus-comme-il-y-a-des-hommes-politiques-corrompus-la-nouvelle-sortie-tranchante-de-mourinho-sur-l-arbitrage.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "dd750507654ab145",
-    "title": "Real Madrid, José Mourinho : « le père de Bellingham a vu plus que ce que le VAR a montré à l’arbitre »",
-    "summary": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
-    "summary_short": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
-    "content": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
-    "paragraphs": [
-      "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)"
-    ],
-    "key_points": [
-      "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement.",
-      "Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)"
-    ],
-    "telegram_summary": "Battu par Alavés le week-end dernier (1-2), le Real Madrid a laissé le FC Barcelone reprendre six points d’avance au classement. Et les ennuis de la Casa Blanca ne se sont pas arrêtés là puisque son (…)",
-    "link": "https://www.footmercato.net/a5248614301689212134-real-madrid-jose-mourinho-le-pere-de-bellingham-a-vu-plus-que-ce-que-le-var-a-montre-a-larbitre",
-    "source_url": "https://www.footmercato.net/a5248614301689212134-real-madrid-jose-mourinho-le-pere-de-bellingham-a-vu-plus-que-ce-que-le-var-a-montre-a-larbitre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd750507654ab145",
-    "published": "2026-12-01T15:19:32+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-2627-6ad9c03fa892b.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-2627-6ad9c03fa892b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50625823",
-      "url": "https://www.espn.com/video/clip/_/id/50625823/did-jose-mourinho-get-lineup-wrong-real-madrid",
-      "published": "2026-11-28T22:33:37Z",
-      "score": 0.364,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Alavés",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T18:40:05.649752+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
