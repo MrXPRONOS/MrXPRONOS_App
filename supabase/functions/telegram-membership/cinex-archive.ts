@@ -212,6 +212,15 @@ export function safeMarkup(old:Row,additional:Row[][]){
  if(rows.reduce((n,r)=>n+r.length,0)>100)throw new Review("Trop de boutons pour une seule affiche.");
  return {inline_keyboard:rows};
 }
+export function canonicalArchiveMarkup(old:Row,additional:Row[][]){
+ const canonical=new Map(additional.flat().map(b=>[b.url,b]));
+ const rows=(old?.inline_keyboard||[]).map((row:Row[])=>row.map(b=>{
+  if(canonical.has(b.url))return {...b,...canonical.get(b.url)};
+  if(typeof b.url==="string"&&/^https:\/\/t\.me\/(?:\+|joinchat\/)[A-Za-z0-9_-]+\/?$/.test(b.url)&&/secours/i.test(b.text||""))return {...b,style:"danger"};
+  return b;
+ }));
+ return safeMarkup({inline_keyboard:rows},additional);
+}
 export function preservesKeyboard(actual:Row,expected:Row){
  const canonical=(v:any):any=>Array.isArray(v)?v.map(canonical):v&&typeof v==="object"?Object.fromEntries(Object.keys(v).sort().map(k=>[k,canonical(v[k])])):v;
  return JSON.stringify(canonical(actual?.inline_keyboard))===JSON.stringify(canonical(expected?.inline_keyboard));
@@ -256,7 +265,7 @@ function privateCaption(raw:string,entities:Row[],signatures:string[]){
 }
 // A group is a durable state machine. Exactly one media copy per invocation.
 export function archivePhaseRetryable(work:Row|undefined){
- return !work||["cover","video","finish","confirm","public","delete"].includes(work.phase);
+ return !work||["cover","video","finish","confirm","refresh_private","public","delete"].includes(work.phase);
 }
 export function archiveVideoRetryable(r:Row,batch:string,v:Row,dest:any,cover:number){
  return r.stage==="photo_saved"&&r.proof?.batch_id===batch&&r.proof?.video_attempt==="not_sent"&&eq(r.destination_chat,dest)&&eq(r.archive_photo,cover)&&r.source_unique===v.unique;
@@ -308,7 +317,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const expected=Number(p.expected_count||0),allLabels=[...new Set([...previous.map(r=>r.label).filter(Boolean),...annotated.map((v:Row)=>v.label)])] as string[];
   const absent=missingArchiveLabels(allLabels,expected);
   const notes=absent.length?["Épisodes/parties non recensés : "+absent.slice(0,20).join(", ")]:[];
-  const w={phase:pending.length?"cover":"public",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,labels:Object.fromEntries(annotated.map((v:Row)=>[String(v.source_message),v.label])),pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes};
+  const w={phase:pending.length?"cover":"refresh_private",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,labels:Object.fromEntries(annotated.map((v:Row)=>[String(v.source_message),v.label])),pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes};
   await save(w);return null;
  }
  if(!eq(work.source,source.chat_id)||!eq(work.dest,dest.chat_id)||!eq(work.poster,p.source_message)||work.unique!==p.unique)throw new Review("La route d’archivage a changé ; aucun nouvel envoi.");
@@ -367,6 +376,20 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   selected.push(r);
  }
  selected.sort((a,b)=>String(a.label||"Vidéo").localeCompare(String(b.label||"Vidéo"),"fr",{numeric:true}));
+ if(work.phase==="refresh_private"){
+  const covers=[...new Set(selected.map(x=>Number(x.archive_photo)))],index=Number(work.index||0),cover=covers[index];
+  if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
+  const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
+  const markup=canonicalArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false));
+  if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
+   await save({...work,phase:"refresh_private_inflight"});
+   let edit:Row;
+   try{edit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover,reply_markup:markup});}
+   catch(e){if(definite(e))await save({...work,phase:"refresh_private"});throw e;}
+   if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,cover)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Actualisation de l’affiche privée non confirmée.");
+  }
+  await save({...work,phase:"refresh_private",index:index+1});return null;
+ }
  if(work.phase==="finish"){
   const buttons=archiveButtons(selected,source,p.source_message,false);
   const urls=buttons.flat().map(b=>b.url);
@@ -379,7 +402,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }
  if(work.phase==="confirm"){
   const n=Number(work.index),mid=pending[n];
-  if(mid===undefined){await save({...work,phase:"public",index:0});return null;}
+  if(mid===undefined){await save({...work,phase:"refresh_private",index:0});return null;}
   const r=selected.find(x=>eq(x.source_message,mid));
   if(!r||!Array.isArray(work.private_urls)||!work.private_urls.includes(archiveLink(r.token)))throw new Review("Preuve privée incomplète.");
   if(r.proof?.private_ready!==true)await receiptPatch(source.chat_id,mid,"saved",{proof:{...r.proof,private_ready:true,photo_unique:p.unique,private_urls:work.private_urls,private_confirmed_at:now()}});
@@ -406,7 +429,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    // Re-read the public poster and the live links before every deletion.
    const livePoster=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
    if(!hasUrls(livePoster,[privateUrl(dest.chat_id,rec.archive_video),archiveLink(rec.token)]))throw new Review("Boutons publics non visibles lors du contrôle final.");
-   await receiptPatch(source.chat_id,mid,"saved",{proof:{...rec.proof,manual_delete:{batch_id:batch,source_date:date,source_unique:v.unique,archive_unique:v.unique,public_verified:true,verified_at:now()}}});
+   Object.assign(rec,await receiptPatch(source.chat_id,mid,"saved",{proof:{...rec.proof,manual_delete:{batch_id:batch,source_date:date,source_unique:v.unique,archive_unique:v.unique,public_verified:true,verified_at:now()}}}));
   }catch(e){
    if(e instanceof Hold||classifyFailure(e)==="rate_limit")throw e;
    await advance(false,"Original conservé : vérification directe impossible ("+v.label+").");return null;
@@ -436,7 +459,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
    const old=freshKeyboard(snapshot,p)?snapshot.markup:live.reply_markup||{inline_keyboard:[]};
    const publicButtons=archiveButtons(selected,source,p.source_message,true);
-   const markup=safeMarkup(old,publicButtons),urls=publicButtons.flat().map(b=>b.url);
+   const markup=canonicalArchiveMarkup(old,publicButtons),urls=publicButtons.flat().map(b=>b.url);
    if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
     await save({...work,phase:"public_inflight"});
     let edit:Row;
