@@ -271,11 +271,11 @@
       "revalidated_at": "2026-11-18T00:08:31.111054+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-01T00:21:25.932781+00:00",
+      "settlement_checked_at": "2026-12-01T04:21:48.946401+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-01T04:21:25.932781+00:00"
+        "next_retry_after": "2026-12-01T08:21:48.946401+00:00"
       }
     },
     {
@@ -4708,11 +4708,11 @@
       "revalidated_at": "2026-11-27T00:06:27.207325+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-01T00:21:25.932781+00:00",
+      "settlement_checked_at": "2026-12-01T04:21:48.946401+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-01T04:21:25.932781+00:00"
+        "next_retry_after": "2026-12-01T08:21:48.946401+00:00"
       }
     },
     {
@@ -7374,11 +7374,11 @@
       "generated_at": "2026-11-30T00:06:32.801554+00:00",
       "combo_only": false,
       "settlement_pending": true,
-      "settlement_checked_at": "2026-11-30T20:21:25.949714+00:00",
+      "settlement_checked_at": "2026-12-01T04:21:48.946401+00:00",
       "settlement_watchdog": {
-        "stage": "h4",
+        "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-01T00:21:25.949714+00:00"
+        "next_retry_after": "2026-12-01T08:21:48.946401+00:00"
       }
     },
     {
@@ -9443,7 +9443,7 @@
       }
     },
     "last_added": 0,
-    "updated_at": "2026-12-01T00:21:25.932781+00:00",
+    "updated_at": "2026-12-01T04:21:48.946401+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -38065,14 +38065,14 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-01T00:21:25.932781+00:00",
-    "checked": 2,
+    "updated_at": "2026-12-01T04:21:48.946401+00:00",
+    "checked": 3,
     "settled": 0,
-    "pending": 2,
+    "pending": 3,
     "h4": 0,
     "h8": 0,
-    "fallback": 2,
-    "detail_hits": 2,
+    "fallback": 3,
+    "detail_hits": 3,
     "reconciled_finished": 0
   }
 }
