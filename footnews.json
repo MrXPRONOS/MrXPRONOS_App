@@ -363,8 +363,8 @@
     "published": "2026-11-30T17:08:32+00:00",
     "image": "https://www.franceinfo.fr/pictures/qr1fgsegY6QMbjsIJhD6Jfbt-vw/0x63:1200x738/432x243/filters:format(jpg)/2026/11/28/6b0a7951783d0490793662.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/qr1fgsegY6QMbjsIJhD6Jfbt-vw/0x63:1200x738/432x243/filters:format(jpg)/2026/11/28/6b0a7951783d0490793662.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "Franceinfo",
     "source_priority": 82,
     "source_region": "international",
@@ -465,7 +465,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:04:14.153081+00:00"
+      "checked_at": "2026-12-01T06:10:02.681594+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1191,7 +1191,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:04:14.153081+00:00"
+      "checked_at": "2026-12-01T06:10:02.681594+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1249,7 +1249,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:04:14.153081+00:00"
+      "checked_at": "2026-12-01T06:10:02.681594+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1933,7 +1933,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:04:14.153081+00:00"
+      "checked_at": "2026-12-01T06:10:02.681594+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1995,7 +1995,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:04:14.153081+00:00"
+      "checked_at": "2026-12-01T06:10:02.681594+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2156,7 +2156,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T06:04:14.153081+00:00"
+      "checked_at": "2026-12-01T06:10:02.681594+00:00"
     },
     "quality_sources": [
       "So Foot",
