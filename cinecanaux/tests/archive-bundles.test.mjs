@@ -32,7 +32,9 @@ test('five ordered files, one request, one 12h notice, only private copies remov
  globalThis.fetch=async(url,opt)=>{const method=String(url).split('/').at(-1),body=JSON.parse(opt.body);calls.push({method,body});return Response.json({ok:true,result:method==='deleteMessage'?true:{message_id:next++}})};
  try{
   assert.equal((await handleBundleStart(env,request())).accepted,true);
-  assert.equal((await handleBundleStart(env,request(78))).accepted,false);
+  assert.equal((await handleBundleStart(env,request(78))).duplicate,true);
+  assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_bundle_job_items').get().n,5);
+  assert.equal(calls.length,0);
   assert.equal(db.prepare('SELECT COUNT(*) n FROM cine_bundle_jobs').get().n,1);
   // Duplicate-request acknowledgement consumes the same recipient quota.
   await new Promise(resolve=>setTimeout(resolve,1100));calls.length=0;
@@ -65,5 +67,20 @@ test('one video is delivered by the same Radar route and expires after 12h',asyn
   assert.equal(calls.filter(x=>x.method==='copyMessage').length,1);
   assert.match(calls.find(x=>x.method==='sendMessage').body.text,/Cette vidéo.*12 heures/);
   assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().n,1);
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('one-file download uses the same queue and private expiry',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];
+ db.prepare('UPDATE cine_archive_bundles SET items_json=?').run(JSON.stringify([items[0]]));
+ globalThis.fetch=async(url,opt)=>{const method=String(url).split('/').at(-1);calls.push({method,body:JSON.parse(opt.body)});return Response.json({ok:true,result:method==='deleteMessage'?true:{message_id:901}})};
+ try{
+  assert.equal((await handleBundleStart(env,request())).accepted,true);
+  assert.equal((await processBundleQueue(env)).processed,1);
+  assert.equal(calls.filter(x=>x.method==='copyMessage').length,1);
+  assert.match(calls.find(x=>x.method==='sendMessage').body.text,/Cette vidéo sera supprimée automatiquement/);
+  db.exec("UPDATE cine_bundle_job_items SET sent_at=datetime('now','-13 hours'),delete_after=datetime('now','-1 hour'),delete_retry_at=datetime('now','-1 hour')");
+  assert.equal((await cleanupBundleCopies(env)).deleted,1);
+  assert.deepEqual(calls.find(x=>x.method==='deleteMessage').body,{chat_id:321,message_id:901});
  }finally{globalThis.fetch=old;db.close()}
 });
