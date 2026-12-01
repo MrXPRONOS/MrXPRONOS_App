@@ -1,13 +1,14 @@
 import {stateLabel,missingArchiveLabels,archivePhaseLabel} from "./cinex-manager-ui.ts";
 import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures,mergeSourceSignatures} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, TelegramFailure, classifyFailure } from "./cinex-control.ts";
-// CinéX owner archive: Bot API only. No MTProto, CineRadar, cron or mini-app.
+// CinéX owner archive: Bot API only; subscriber downloads are delegated to CineRadar.
 type Row = Record<string, any>;
 type Api = (method: string, data: Row) => Promise<any>;
 const BOT_ID=8586885516;
 const BOT_NAME="mrxpronos_canal_bot";
 const FOLDER="https://t.me/addlist/ZmW4vfwcrMAwNzJk";
 const MAIN="@CineXFilms_vf";
+const CF=Deno.env.get("CINEX_CF_API_TOKEN")||"";
 const DB_URL=Deno.env.get("SUPABASE_URL")||"";
 const DB_KEY=Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")||"";
 const MENU={...managerMenu,keyboard:[...managerMenu.keyboard,[{text:"✅ Terminer et archiver"},{text:"❌ Annuler"}]]};
@@ -189,17 +190,55 @@ function messageUrl(r:Row,mid:number){
 }
 function privateUrl(chat:any,mid:any){return "https://t.me/c/"+id(chat).slice(4)+"/"+mid;}
 function archiveLink(token:string){return "https://t.me/"+BOT_NAME+"?start=arc_"+token.replaceAll("-","");}
-export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean,rescue?:string):Row[][]{
- const result:Row[][]=[];
- for(const r of records){
-  const label=String(r.label||"Vidéo"),part=label==="Film"?"LE FILM":label.toUpperCase();
-  if(publicPost)result.push([{text:"🎬 VOIR "+part,url:privateUrl(r.destination_chat,r.archive_video),style:"success"}]);
-  result.push([{text:label==="Film"?"⬇️ TÉLÉCHARGER LA VIDÉO":"⬇️ TÉLÉCHARGER "+label.toUpperCase(),url:archiveLink(r.token),style:"success"}]);
+const RADAR="https://t.me/CineRadarFr_Bot?start=ab_";
+export function bundleManifest(records:Row[]){
+ if(!records.length||records.length>48)throw new Review("Ensemble vide ou trop volumineux.");
+ const items=records.map(r=>({chat:id(r.destination_chat),message:Number(r.archive_video),label:String(r.label||"Film")}));
+ if(items.some(x=>!channel(x.chat)||!Number.isSafeInteger(x.message)||x.message<=0)||new Set(items.map(x=>x.chat+":"+x.message)).size!==items.length)throw new Review("Références privées non valides.");
+ return items;
+}
+async function radarDb(sql:string,params:any[]=[]):Promise<Row[]>{
+ if(!CF)throw new Review("Registre CinéRadar non configuré.");
+ const r=await fetch("https://api.cloudflare.com/client/v4/accounts/9c86118191b804d91b5f5b2c89114999/d1/database/fa8b5009-bc1a-4a6e-b143-7a487c7297a5/query",{method:"POST",headers:{Authorization:"Bearer "+CF,"Content-Type":"application/json"},body:JSON.stringify({sql,params:params.map(String)}),signal:AbortSignal.timeout(12000)});
+ const p=await r.json();if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review("Registre CinéRadar indisponible.");
+ return p.result[0].results||[];
+}
+async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
+ const items=bundleManifest(records);
+ const config=(await radarDb("SELECT radar_bot_id FROM cine_private_stock_config WHERE singleton=1 AND ready=1"))[0];
+ if(!Number.isSafeInteger(Number(config?.radar_bot_id))||Number(config.radar_bot_id)<=0)throw new Review("Identité CinéRadar non vérifiée.");
+ const gate=(await radarDb("SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled'"))[0];
+ if(gate?.value!=="1")throw new Review("Téléchargements CinéRadar suspendus.");
+ for(const chat of new Set(items.map(x=>x.chat))){
+  const c=await api("getChat",{chat_id:chat}),m=await api("getChatMember",{chat_id:chat,user_id:Number(config.radar_bot_id)});
+  if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
  }
+ const key=id(source.chat_id)+":"+id(poster.source_message)+(single?":video:"+id(records[0].source_message):"");
+ const token=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
+ const manifest=JSON.stringify(items);
+ await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO UPDATE SET items_json=excluded.items_json,title=excluded.title,updated_at=CURRENT_TIMESTAMP WHERE cine_archive_bundles.status='published' AND cine_archive_bundles.rights_attested=1",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
+ const row=(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
+ if(!/^[A-Za-z0-9_-]{24}$/.test(row?.token||"")||row.status!=="published"||Number(row.rights_attested)!==1||row.items_json!==manifest)throw new Review("Ensemble CinéRadar non confirmé.");
+ return RADAR+row.token;
+}
+export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean,rescue?:string,download?:string,cover?:number):Row[][]{
+ if(!download||!/^https:\/\/t\.me\/CineRadarFr_Bot\?start=ab_[A-Za-z0-9_-]{24}$/.test(download))throw new Review("Lien CinéRadar non confirmé.");
+ const series=records.some(r=>/^S\d+E\d+$/i.test(String(r.label))),multiple=records.length>1;
+ const label=series?"LA SÉRIE":multiple?"LES FILMS":"LE FILM";
+ const result:Row[][]=[];
+ if(publicPost)result.push([{text:"🎬 VOIR "+label,url:privateUrl(records[0].destination_chat,cover||records[0].archive_photo),style:"success"}]);
+ else if(multiple)for(const r of records)result.push([{text:"🎬 "+String(r.label||"Vidéo"),url:privateUrl(r.destination_chat,r.archive_video),style:"success"}]);
+ result.push([{text:"⬇️ TÉLÉCHARGER "+label,url:download,style:"success"}]);
  if(!publicPost)result.push([{text:"📢 Canal d’origine",url:messageUrl(source,poster),style:"primary"}]);
  if(rescue)result.push([{text:"🛟 Rejoindre le canal secours",url:rescue,style:"danger"}]);
  result.push([{text:"📁 Rejoindre le dossier",url:FOLDER,style:"primary"}]);
  return result;
+}
+export function replaceArchiveMarkup(old:Row,additional:Row[][],records:Row[]){
+ const legacy=new Set(records.flatMap(r=>[archiveLink(r.token),privateUrl(r.destination_chat,r.archive_video),privateUrl(r.destination_chat,r.archive_photo)]));
+ const next=new Set(additional.flat().map(b=>b.url));
+ const rows=(old?.inline_keyboard||[]).map((row:Row[])=>row.filter(b=>!legacy.has(b.url)&&!next.has(b.url)));
+ return canonicalArchiveMarkup({inline_keyboard:rows},additional);
 }
 export function safeMarkup(old:Row,additional:Row[][]){
  const rows:Row[][]=[],seen=new Set<string>();
@@ -399,11 +438,15 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   selected.push(r);
  }
  selected.sort((a,b)=>String(a.label||"Vidéo").localeCompare(String(b.label||"Vidéo"),"fr",{numeric:true}));
+ if(["finish","refresh_private","public"].includes(work.phase)&&!work.radar_url){
+  const url=await registerBundle(api,source,p,selected);
+  await save({...work,radar_url:url,radar_cover:work.cover||selected[0].archive_photo});return null;
+ }
  if(work.phase==="refresh_private"){
   const covers=[...new Set(selected.map(x=>Number(x.archive_photo)))].filter(c=>!pending.length||!eq(c,work.cover)),index=Number(work.index||0),cover=covers[index];
   if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
   const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
-  const markup=canonicalArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source)));
+  const markup=replaceArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source),work.radar_url),selected);
   if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
    await save({...work,phase:"refresh_private_inflight"});
    let edit:Row;
@@ -414,7 +457,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   await save({...work,phase:"refresh_private",index:index+1});return null;
  }
  if(work.phase==="finish"){
-  const buttons=archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source));
+  const buttons=archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source),work.radar_url);
   const urls=buttons.flat().map(b=>b.url);
   await save({...work,phase:"finish_inflight"});
   let edit:Row;
@@ -427,7 +470,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const n=Number(work.index),mid=pending[n];
   if(mid===undefined){await save({...work,phase:"refresh_private",index:0});return null;}
   const r=selected.find(x=>eq(x.source_message,mid));
-  if(!r||!Array.isArray(work.private_urls)||!work.private_urls.includes(archiveLink(r.token)))throw new Review("Preuve privée incomplète.");
+  if(!r||!Array.isArray(work.private_urls)||!work.private_urls.includes(work.radar_url))throw new Review("Preuve privée incomplète.");
   if(r.proof?.private_ready!==true)await receiptPatch(source.chat_id,mid,"saved",{proof:{...r.proof,private_ready:true,photo_unique:p.unique,private_urls:work.private_urls,private_confirmed_at:now()}});
   await save({...work,index:n+1});return null;
  }
@@ -441,7 +484,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   if(!v||!rec||rec.stage!=="saved"||rec.proof?.private_ready!==true||rec.source_unique!==v.unique||!sourceCheck.rights.remove){await advance(false,"Original conservé : droit de retrait ou preuve privée insuffisante.");return null;}
   const age=Date.now()-Number(v.original_date)*1000;
   if(!Number.isFinite(age)||age<0||age>=47.95*3600000){await advance(false,"Original conservé : délai Telegram de 48 heures dépassé ou date inconnue.");return null;}
-  if(!Array.isArray(work.public_urls)||!work.public_urls.includes(privateUrl(dest.chat_id,rec.archive_video))||!work.public_urls.includes(archiveLink(rec.token))){await advance(false,"Original conservé : boutons publics non confirmés.");return null;}
+  if(!Array.isArray(work.public_urls)||!work.radar_url||!work.radar_cover||!work.public_urls.includes(privateUrl(dest.chat_id,work.radar_cover))||!work.public_urls.includes(work.radar_url)){await advance(false,"Original conservé : boutons publics non confirmés.");return null;}
   try{
    // Both exact messages must still exist at withdrawal time. A temporary,
    // silent forward to the already-authenticated owner is removed immediately.
@@ -451,7 +494,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    if(!date||date!==Number(v.original_date))throw new Review("Date de l’original différente.");
    // Re-read the public poster and the live links before every deletion.
    const livePoster=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
-   if(!hasUrls(livePoster,[privateUrl(dest.chat_id,rec.archive_video),archiveLink(rec.token)]))throw new Review("Boutons publics non visibles lors du contrôle final.");
+   if(!hasUrls(livePoster,[privateUrl(dest.chat_id,work.radar_cover),work.radar_url]))throw new Review("Boutons publics non visibles lors du contrôle final.");
    Object.assign(rec,await receiptPatch(source.chat_id,mid,"saved",{proof:{...rec.proof,manual_delete:{batch_id:batch,source_date:date,source_unique:v.unique,archive_unique:v.unique,public_verified:true,verified_at:now()}}}));
   }catch(e){
    if(e instanceof Hold||classifyFailure(e)==="rate_limit")throw e;
@@ -481,8 +524,8 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   try{
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
    const old=freshKeyboard(snapshot,p)?snapshot.markup:live.reply_markup||{inline_keyboard:[]};
-   const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source));
-   const markup=canonicalArchiveMarkup(old,publicButtons),urls=publicButtons.flat().map(b=>b.url);
+   const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source),work.radar_url,work.radar_cover);
+   const markup=replaceArchiveMarkup(old,publicButtons,selected),urls=publicButtons.flat().map(b=>b.url);
    if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
     await save({...work,phase:"public_inflight"});
     let edit:Row;
@@ -578,14 +621,15 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
 }
 
 async function serveDownload(api:Api,m:Row,key:string){
- // Links work only for members of the original channel. Nothing is fetched from CineRadar.
+ // Historical links are redirected; the main bot never delivers subscriber copies.
  const token=key.replace(/^(.{8})(.{4})(.{4})(.{4})(.{12})$/,"$1-$2-$3-$4-$5");
  const receipt=(await db("receipts",{token:"eq."+token,stage:"in.(saved,published,deleted)",limit:1}))[0];
  if(!receipt||!receipt.archive_video||(receipt.stage==="saved"&&receipt.proof?.private_ready!==true)){await send(api,m.chat.id,"Archive indisponible.");return true;}
  try{
   const member=await api("getChatMember",{chat_id:receipt.source_chat,user_id:m.from.id});
   if(!["member","administrator","creator"].includes(member?.status))throw new Review("not_member");
-  await api("copyMessage",{chat_id:m.chat.id,from_chat_id:receipt.destination_chat,message_id:receipt.archive_video});
+  const url=await registerBundle(api,{chat_id:receipt.source_chat},{source_message:receipt.source_poster},[receipt],true);
+  await send(api,m.chat.id,"Le téléchargement se fait désormais dans CinéRadar.",{inline_keyboard:[[{text:"⬇️ Télécharger dans CinéRadar",url,style:"success"}]]});
  }catch{await send(api,m.chat.id,"Accès indisponible. Rejoins le canal d’origine ou réessaie plus tard.");}
  return true;
 }
@@ -681,11 +725,11 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   await send(api,uid,n?"Total attendu enregistré pour la dernière affiche : "+(count||"non renseigné"):"Lot modifié, réessaie.",MENU);return true;
  }
  if(action==="/reprendre_archivage"||action==="arc:restart"){
-  if(!s||s.state!=="partial"||s.payload.work){await send(api,uid,"Aucun ancien lot partiel à reprendre. Consulte /statut_archivage.",MENU);return true;}
+  if(!s||!["partial","complete"].includes(s.state)||s.payload.work){await send(api,uid,"Aucun ancien lot terminé ou partiel à reprendre. Consulte /statut_archivage.",MENU);return true;}
   await send(api,uid,"Reprendre le lot conservé ("+s.payload.items.length+" messages) ? Les reçus existants seront contrôlés. Confirme que tu disposes des droits de republication ; les originaux admissibles seront retirés seulement après vérification.",{inline_keyboard:[[{text:"Confirmer la reprise",callback_data:"arc:restartok:"+s.batch_id.slice(0,8)}],[{text:"Retour",callback_data:"arc:status"}]]});return true;
  }
  if(String(action).startsWith("arc:restartok:")){
-  if(!s||s.state!=="partial"||s.payload.work||String(action).split(":")[2]!==s.batch_id.slice(0,8)){await send(api,uid,"Lot modifié ; reprise refusée.",MENU);return true;}
+  if(!s||!["partial","complete"].includes(s.state)||s.payload.work||String(action).split(":")[2]!==s.batch_id.slice(0,8)){await send(api,uid,"Lot modifié ; reprise refusée.",MENU);return true;}
   const plan=groupItems(s.payload.items||[]);
   for(const g of plan.groups){
    const records=await db("receipts",{source_chat:"eq."+g.poster.source_chat,source_poster:"eq."+g.poster.source_message});
@@ -719,7 +763,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  }
  if(action==="/statut_archivage"||action==="arc:status"){
   if(s?.state==="running"&&!s.payload?.continuation&&Date.now()-Date.parse(s.updated_at)>15*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
-  await send(api,uid,stateText(s),s?.state==="partial"?{inline_keyboard:[[{text:"Reprendre le lot conservé",callback_data:"arc:restart"}],[{text:"Droits",callback_data:"arc:rights"}]]}:s?.state==="review"&&await canRetryArchive(s).catch(()=>false)?{inline_keyboard:[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+s.batch_id.slice(0,8)}],...(!s.payload.work?[[{text:"Examiner l’association",callback_data:"arc:reviewgroup"}]]:[]),[{text:"Droits",callback_data:"arc:rights"}]]}:MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
+  await send(api,uid,stateText(s),s&&["partial","complete"].includes(s.state)?{inline_keyboard:[[{text:"Reprendre le lot conservé",callback_data:"arc:restart"}],[{text:"Droits",callback_data:"arc:rights"}]]}:s?.state==="review"&&await canRetryArchive(s).catch(()=>false)?{inline_keyboard:[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+s.batch_id.slice(0,8)}],...(!s.payload.work?[[{text:"Examiner l’association",callback_data:"arc:reviewgroup"}]]:[]),[{text:"Droits",callback_data:"arc:rights"}]]}:MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
   if(s&&["collecting","choosing"].includes(s.state)){
