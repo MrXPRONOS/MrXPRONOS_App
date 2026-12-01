@@ -195,7 +195,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -366,7 +366,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -445,65 +445,6 @@
     "quality_score": 83
   },
   {
-    "slug": "7da6507daf5ec3b0",
-    "title": "Manchester United confirme le départ de son directeur sportif",
-    "summary": "C’était dans l’air, c’est désormais officiel. Ce mardi, Manchester United a décidé de se séparer de son directeur sportif, Jason Wilcox. Un départ qui fait suite à la crise qui s’est installée chez (…)",
-    "summary_short": "C’était dans l’air, c’est désormais officiel. Ce mardi, Manchester United a décidé de se séparer de son directeur sportif, Jason Wilcox. Un départ qui fait suite à la crise qui s’est installée chez (…)",
-    "content": "C’était dans l’air, c’est désormais officiel. Ce mardi, Manchester United a décidé de se séparer de son directeur sportif, Jason Wilcox. Un départ qui fait suite à la crise qui s’est installée chez (…)",
-    "paragraphs": [
-      "C’était dans l’air, c’est désormais officiel. Ce mardi, Manchester United a décidé de se séparer de son directeur sportif, Jason Wilcox. Un départ qui fait suite à la crise qui s’est installée chez (…)"
-    ],
-    "key_points": [
-      "C’était dans l’air, c’est désormais officiel.",
-      "Ce mardi, Manchester United a décidé de se séparer de son directeur sportif, Jason Wilcox.",
-      "Un départ qui fait suite à la crise qui s’est installée chez (…)"
-    ],
-    "telegram_summary": "C’était dans l’air, c’est désormais officiel. Ce mardi, Manchester United a décidé de se séparer de son directeur sportif, Jason Wilcox. Un départ qui fait suite à la crise qui s’est installée chez (…)",
-    "link": "https://www.footmercato.net/a16249208788262783-manchester-united-confirme-le-depart-de-son-directeur-sportif",
-    "source_url": "https://www.footmercato.net/a16249208788262783-manchester-united-confirme-le-depart-de-son-directeur-sportif",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7da6507daf5ec3b0",
-    "published": "2026-12-01T16:33:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50646579",
-      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
-      "published": "2026-11-30T18:43:33Z",
-      "score": 0.222,
-      "matched_terms": [
-        "manchester",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "d0cd7bd90fcd0a9b",
     "title": "Mercato ESTAC : Florian Maurice justifie son arrivée à l'ESTAC Troyes",
     "summary": "Florian Maurice, le nouveau directeur sportif de l'ESTAC Troyes, a justifié son arrivée aux abords du Stade de l'Aube.",
@@ -536,40 +477,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4a8f8fdb1895c9cd",
-    "title": "Mercato Tottenham : 2 portes de sortie pour Richarlison",
-    "summary": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
-    "summary_short": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
-    "content": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
-    "paragraphs": [
-      "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......"
-    ],
-    "key_points": [
-      "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......"
-    ],
-    "telegram_summary": "Mis au placard par Tottenham, Richarlison (29 ans, 1 match en championnat cette saison) se dirige vers un départ en janvi......",
-    "link": "https://www.maxifoot.fr/tottenham/2-portes-de-sortie-pour-richarlison-foot-468728.htm",
-    "source_url": "https://www.maxifoot.fr/tottenham/2-portes-de-sortie-pour-richarlison-foot-468728.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a8f8fdb1895c9cd",
-    "published": "2026-12-01T15:32:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468728.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468728.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "d17406ec9c74c3fa",
@@ -728,7 +635,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -914,6 +821,209 @@
     "quality_score": 86
   },
   {
+    "slug": "286b8cdf303a5c29",
+    "title": "Bayern : Michael Olise buteur pour son retour après 1 minute de jeu",
+    "summary": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
+    "summary_short": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
+    "content": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
+    "paragraphs": [
+      "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)"
+    ],
+    "key_points": [
+      "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier.",
+      "Le Français est titulaire en Coupe d’Allemagne (…)"
+    ],
+    "telegram_summary": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
+    "link": "https://www.footmercato.net/a6669669518132909970-bayern-michael-olise-buteur-pour-son-retour-apres-1-minute-de-jeu",
+    "source_url": "https://www.footmercato.net/a6669669518132909970-bayern-michael-olise-buteur-pour-son-retour-apres-1-minute-de-jeu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=286b8cdf303a5c29",
+    "published": "2026-12-01T20:09:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-tom-bischof-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-tom-bischof-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.231,
+      "matched_terms": [
+        "bayern",
+        "michael",
+        "olise"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "b2f64e76604e86b7",
+    "title": "Le projet alléchant du Racing de Santander, promu en Liga et déjà candidat à une qualification en Europe",
+    "summary": "Sans faire de bruit, le Racing de Santander, de retour en Liga cette saison, se consolide dans le haut de tableau du championnat. Et c’est loin d’être un hasard ou de la chance… S’il y a des exemples (…)",
+    "summary_short": "Sans faire de bruit, le Racing de Santander, de retour en Liga cette saison, se consolide dans le haut de tableau du championnat. Et c’est loin d’être un hasard ou de la chance… S’il y a des exemples (…)",
+    "content": "Sans faire de bruit, le Racing de Santander, de retour en Liga cette saison, se consolide dans le haut de tableau du championnat. Et c’est loin d’être un hasard ou de la chance… S’il y a des exemples (…)",
+    "paragraphs": [
+      "Sans faire de bruit, le Racing de Santander, de retour en Liga cette saison, se consolide dans le haut de tableau du championnat. Et c’est loin d’être un hasard ou de la chance… S’il y a des exemples (…)"
+    ],
+    "key_points": [
+      "Sans faire de bruit, le Racing de Santander, de retour en Liga cette saison, se consolide dans le haut de tableau du championnat.",
+      "Et c’est loin d’être un hasard ou de la chance…"
+    ],
+    "telegram_summary": "Sans faire de bruit, le Racing de Santander, de retour en Liga cette saison, se consolide dans le haut de tableau du championnat. Et c’est loin d’être un hasard ou de la chance… S’il y a des exemples (…)",
+    "link": "https://www.footmercato.net/a5195870326589976302-le-projet-allechant-du-racing-de-santander-promu-en-liga-et-deja-candidat-a-une-qualification-en-europe",
+    "source_url": "https://www.footmercato.net/a5195870326589976302-le-projet-allechant-du-racing-de-santander-promu-en-liga-et-deja-candidat-a-une-qualification-en-europe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b2f64e76604e86b7",
+    "published": "2026-12-01T20:00:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/racingsantander.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/racingsantander.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "16e581d26eece305",
+    "title": "VIDEO : pour son retour avec le Bayern, Olise marque dès la 2e minute",
+    "summary": "Michael Olise, victime d'une contusion au pied le 20 novembre dernier contre Cologne, a fait son retour contre le Hertha Berlin ce mardi soir. Et il n'a pas mis longtemps à trouver le chemin des filets.",
+    "summary_short": "Michael Olise, victime d'une contusion au pied le 20 novembre dernier contre Cologne, a fait son retour contre le Hertha Berlin ce mardi soir. Et il n'a pas mis longtemps à trouver le chemin des filets.",
+    "content": "Michael Olise, victime d'une contusion au pied le 20 novembre dernier contre Cologne, a fait son retour contre le Hertha Berlin ce mardi soir. Et il n'a pas mis longtemps à trouver le chemin des filets.",
+    "paragraphs": [
+      "Michael Olise, victime d'une contusion au pied le 20 novembre dernier contre Cologne, a fait son retour contre le Hertha Berlin ce mardi soir. Et il n'a pas mis longtemps à trouver le chemin des filets."
+    ],
+    "key_points": [
+      "Michael Olise, victime d'une contusion au pied le 20 novembre dernier contre Cologne, a fait son retour contre le Hertha Berlin ce mardi soir.",
+      "Et il n'a pas mis longtemps à trouver le chemin des filets."
+    ],
+    "telegram_summary": "Michael Olise, victime d'une contusion au pied le 20 novembre dernier contre Cologne, a fait son retour contre le Hertha Berlin ce mardi soir. Et il n'a pas mis longtemps à trouver le chemin des filets.",
+    "link": "https://www.onzemondial.com/autres-championnats/video-pour-son-retour-avec-le-bayern-olise-marque-des-la-2e-minute-1012659",
+    "source_url": "https://www.onzemondial.com/autres-championnats/video-pour-son-retour-avec-le-bayern-olise-marque-des-la-2e-minute-1012659",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16e581d26eece305",
+    "published": "2026-12-01T19:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012659/411956/1200-L-video-pour-son-retour-avec-le-bayern-olise-marque-ds-la-2e-minute.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012659/411956/1200-L-video-pour-son-retour-avec-le-bayern-olise-marque-ds-la-2e-minute.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "86f62d7ab0ecc297",
+    "title": "Neymar dévoile comment le PSG l’a mis dehors",
+    "summary": "Après six saisons passées au Paris Saint-Germain (118 buts, 80 passes décisives en 173 matchs), dont la moitié à l’infirmerie, Neymar a été vendu à Al-Hilal en 2023 pour 90 M€. Un transfert que le (…)",
+    "summary_short": "Après six saisons passées au Paris Saint-Germain (118 buts, 80 passes décisives en 173 matchs), dont la moitié à l’infirmerie, Neymar a été vendu à Al-Hilal en 2023 pour 90 M€. Un transfert que le (…)",
+    "content": "Après six saisons passées au Paris Saint-Germain (118 buts, 80 passes décisives en 173 matchs), dont la moitié à l’infirmerie, Neymar a été vendu à Al-Hilal en 2023 pour 90 M€. Un transfert que le (…)",
+    "paragraphs": [
+      "Après six saisons passées au Paris Saint-Germain (118 buts, 80 passes décisives en 173 matchs), dont la moitié à l’infirmerie, Neymar a été vendu à Al-Hilal en 2023 pour 90 M€. Un transfert que le (…)"
+    ],
+    "key_points": [
+      "Après six saisons passées au Paris Saint-Germain (118 buts, 80 passes décisives en 173 matchs), dont la moitié à l’infirmerie, Neymar a été vendu à Al-Hilal en 2023 pour 90 M€."
+    ],
+    "telegram_summary": "Après six saisons passées au Paris Saint-Germain (118 buts, 80 passes décisives en 173 matchs), dont la moitié à l’infirmerie, Neymar a été vendu à Al-Hilal en 2023 pour 90 M€. Un transfert que le (…)",
+    "link": "https://www.footmercato.net/a392243379106451534-neymar-devoile-comment-le-psg-la-mis-dehors",
+    "source_url": "https://www.footmercato.net/a392243379106451534-neymar-devoile-comment-le-psg-la-mis-dehors",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=86f62d7ab0ecc297",
+    "published": "2026-12-01T19:53:51+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2324.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "d0c12df2e1d9d615",
+    "title": "PSG : Neymar lâche ses vérités sur sa relation avec Kylian Mbappé",
+    "summary": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
+    "summary_short": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
+    "content": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
+    "paragraphs": [
+      "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG."
+    ],
+    "key_points": [
+      "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG."
+    ],
+    "telegram_summary": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-neymar-lache-ses-verites-sur-sa-relation-avec-kylian-mbappe-547672.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-neymar-lache-ses-verites-sur-sa-relation-avec-kylian-mbappe-547672.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d0c12df2e1d9d615",
+    "published": "2026-12-01T19:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2023/une/ldc-20230216094116-3757.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2023/une/ldc-20230216094116-3757.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "42c012ee2b38af1a",
     "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
     "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
@@ -946,6 +1056,74 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "9996421cc51d4dc6",
+    "title": "Espagne : Pourquoi Dani Carvajal, Marcos Llorente, Pepe Reina affichent leur soutien aux partis de droite conservatrice et d’extrême droite ?",
+    "summary": "Nombreux sont les joueurs qui se sont réjouis de la victoire des conservateurs aux dernières élections espagnoles.",
+    "summary_short": "Nombreux sont les joueurs qui se sont réjouis de la victoire des conservateurs aux dernières élections espagnoles.",
+    "content": "Nombreux sont les joueurs qui se sont réjouis de la victoire des conservateurs aux dernières élections espagnoles.",
+    "paragraphs": [
+      "Nombreux sont les joueurs qui se sont réjouis de la victoire des conservateurs aux dernières élections espagnoles."
+    ],
+    "key_points": [
+      "Nombreux sont les joueurs qui se sont réjouis de la victoire des conservateurs aux dernières élections espagnoles."
+    ],
+    "telegram_summary": "Nombreux sont les joueurs qui se sont réjouis de la victoire des conservateurs aux dernières élections espagnoles.",
+    "link": "https://www.sofoot.com/articles/espagne-pourquoi-dani-carvajal-marcos-llorente-pepe-reina-affichent-leur-soutien-aux-partis-de-droite-conservatrice-et-dextreme-droite",
+    "source_url": "https://www.sofoot.com/articles/espagne-pourquoi-dani-carvajal-marcos-llorente-pepe-reina-affichent-leur-soutien-aux-partis-de-droite-conservatrice-et-dextreme-droite",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9996421cc51d4dc6",
+    "published": "2026-12-01T19:30:50+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01172230/4042280.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01172230/4042280.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "710751a0d1bb69c5",
+    "title": "Stade Rennais : Un nouveau coup dur frappe le Stade Rennais !",
+    "summary": "Brice Samba, le gardien de but du Stade Rennais FC, devrait passer sur le billard dans les prochains jours.",
+    "summary_short": "Brice Samba, le gardien de but du Stade Rennais FC, devrait passer sur le billard dans les prochains jours.",
+    "content": "Brice Samba, le gardien de but du Stade Rennais FC, devrait passer sur le billard dans les prochains jours.",
+    "paragraphs": [
+      "Brice Samba, le gardien de but du Stade Rennais FC, devrait passer sur le billard dans les prochains jours."
+    ],
+    "key_points": [
+      "Brice Samba, le gardien de but du Stade Rennais FC, devrait passer sur le billard dans les prochains jours."
+    ],
+    "telegram_summary": "Brice Samba, le gardien de but du Stade Rennais FC, devrait passer sur le billard dans les prochains jours.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-un-nouveau-coup-dur-frappe-le-stade-rennais-547668.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-un-nouveau-coup-dur-frappe-le-stade-rennais-547668.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=710751a0d1bb69c5",
+    "published": "2026-12-01T19:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230724164355-5156.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230724164355-5156.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "33a6ebb774cf36a8",
@@ -1311,7 +1489,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1355,7 +1533,7 @@
   },
   {
     "slug": "3175e1a9028702ea",
-    "title": "Ligue Europa : beIN Sports récupère la Ligue Europa et la Ligue Europa Conférence dès janvier 2027",
+    "title": "Ligue Europa : beIN Sports récupère la Ligue Europa et la Ligue Conférence dès janvier 2027",
     "summary": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
     "summary_short": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
     "content": "Le retour du roi. On pouvait exprimer quelques inquiétudes vis-à-vis de beIN Sports après avoir perdu de nombreux…",
@@ -1473,7 +1651,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1736,7 +1914,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1796,7 +1974,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1925,7 +2103,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2071,40 +2249,6 @@
     "quality_score": 77
   },
   {
-    "slug": "1a4fc11479fb72b9",
-    "title": "Équipe de France : l’avertissement de Dugarry à Cherki sur sa place avec Zidane",
-    "summary": "En difficulté à Manchester City, où Enzo Maresca a choisi de ne pas le retenir dans le groupe pour le choc de la 12e journée de Premier League face à Arsenal dimanche (2-2), Rayan Cherki traverse une (…)",
-    "summary_short": "En difficulté à Manchester City, où Enzo Maresca a choisi de ne pas le retenir dans le groupe pour le choc de la 12e journée de Premier League face à Arsenal dimanche (2-2), Rayan Cherki traverse une (…)",
-    "content": "En difficulté à Manchester City, où Enzo Maresca a choisi de ne pas le retenir dans le groupe pour le choc de la 12e journée de Premier League face à Arsenal dimanche (2-2), Rayan Cherki traverse une (…)",
-    "paragraphs": [
-      "En difficulté à Manchester City, où Enzo Maresca a choisi de ne pas le retenir dans le groupe pour le choc de la 12e journée de Premier League face à Arsenal dimanche (2-2), Rayan Cherki traverse une (…)"
-    ],
-    "key_points": [
-      "En difficulté à Manchester City, où Enzo Maresca a choisi de ne pas le retenir dans le groupe pour le choc de la 12e journée de Premier League face à Arsenal dimanche (2-2), Rayan Cherki traverse une (…)"
-    ],
-    "telegram_summary": "En difficulté à Manchester City, où Enzo Maresca a choisi de ne pas le retenir dans le groupe pour le choc de la 12e journée de Premier League face à Arsenal dimanche (2-2), Rayan Cherki traverse une (…)",
-    "link": "https://www.footmercato.net/a5962751603254853206-equipe-de-france-lavertissement-de-dugarry-a-cherki-sur-sa-place-avec-zidane",
-    "source_url": "https://www.footmercato.net/a5962751603254853206-equipe-de-france-lavertissement-de-dugarry-a-cherki-sur-sa-place-avec-zidane",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a4fc11479fb72b9",
-    "published": "2026-12-01T16:51:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cherkivssuede.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cherkivssuede.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "8d658d826cea3f23",
     "title": "Real Madrid : la décision forte de Mourinho malgré la suspension de Bellingham",
     "summary": "José Mourinho, l'entraîneur du Real Madrid, a pris une très grosse décision concernant Jude Bellingham, suspendu pour le match de mercredi (19h) contre la Real Sociedad.",
@@ -2155,7 +2299,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2215,172 +2359,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
+      "checked_at": "2026-12-01T20:11:13.880242+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "a84955eb868a1d96",
-    "title": "Arsenal 'owed a lot' by VAR - Arteta",
-    "summary": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
-    "summary_short": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
-    "content": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
-    "paragraphs": [
-      "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident."
-    ],
-    "key_points": [
-      "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident."
-    ],
-    "telegram_summary": "Mikel Arteta has said that Arsenal are \"still owed a lot\" of decisions in their favour after backlash against the Viktor Gyokeres handball incident.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj1dvzpd63zlo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a84955eb868a1d96",
-    "published": "2026-12-01T16:26:36+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a18/live/cce248b0-eda3-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a18/live/cce248b0-eda3-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50654526",
-      "url": "https://www.espn.com/video/clip/_/id/50654526/suggesting-referees-favour-arsenal-simply-not-true",
-      "published": "2026-12-01T15:55:25Z",
-      "score": 0.25,
-      "matched_terms": [
-        "arsenal",
-        "arteta"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-01T19:40:05.196320+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "3f83fa33a99af378",
-    "title": "Franck Ribéry, Robert Pirès, Ciryl Gane et Paul de Saint-Sernin s’amusent avec des jeunes Sénégalais avant un match caritatif",
-    "summary": "Belle journée de beach soccer. Ce mardi à Dakar, c’était aprem’ foot pour Franck Ribéry, Robert Pirès, Ciryl Gane et…",
-    "summary_short": "Belle journée de beach soccer. Ce mardi à Dakar, c’était aprem’ foot pour Franck Ribéry, Robert Pirès, Ciryl Gane et…",
-    "content": "Belle journée de beach soccer. Ce mardi à Dakar, c’était aprem’ foot pour Franck Ribéry, Robert Pirès, Ciryl Gane et…",
-    "paragraphs": [
-      "Belle journée de beach soccer. Ce mardi à Dakar, c’était aprem’ foot pour Franck Ribéry, Robert Pirès, Ciryl Gane et…"
-    ],
-    "key_points": [
-      "Ce mardi à Dakar, c’était aprem’ foot pour Franck Ribéry, Robert Pirès, Ciryl Gane et…"
-    ],
-    "telegram_summary": "Belle journée de beach soccer. Ce mardi à Dakar, c’était aprem’ foot pour Franck Ribéry, Robert Pirès, Ciryl Gane et…",
-    "link": "https://www.sofoot.com/breves/franck-ribery-robert-pires-ciryl-gane-et-paul-de-saint-sernin-samusent-avec-des-jeunes-senegalais-avant-un-match-caritatif",
-    "source_url": "https://www.sofoot.com/breves/franck-ribery-robert-pires-ciryl-gane-et-paul-de-saint-sernin-samusent-avec-des-jeunes-senegalais-avant-un-match-caritatif",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f83fa33a99af378",
-    "published": "2026-12-01T16:25:56+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01173511/ICONSPORT_375917_0094.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01173511/ICONSPORT_375917_0094.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "e74ed92c7016f450",
-    "title": "Bayern : Kimmich suspendu 3 matchs par la fédération allemande",
-    "summary": "Joshua Kimmich connaît sa sanction. Exclu à la 44e minute face à Hambourg (0-0) samedi dernier après avoir tiré les cheveux du jeune Norvégien Alexander Rössing-Lelesiit, le milieu de terrain du (…)",
-    "summary_short": "Joshua Kimmich connaît sa sanction. Exclu à la 44e minute face à Hambourg (0-0) samedi dernier après avoir tiré les cheveux du jeune Norvégien Alexander Rössing-Lelesiit, le milieu de terrain du (…)",
-    "content": "Joshua Kimmich connaît sa sanction. Exclu à la 44e minute face à Hambourg (0-0) samedi dernier après avoir tiré les cheveux du jeune Norvégien Alexander Rössing-Lelesiit, le milieu de terrain du (…)",
-    "paragraphs": [
-      "Joshua Kimmich connaît sa sanction. Exclu à la 44e minute face à Hambourg (0-0) samedi dernier après avoir tiré les cheveux du jeune Norvégien Alexander Rössing-Lelesiit, le milieu de terrain du (…)"
-    ],
-    "key_points": [
-      "Joshua Kimmich connaît sa sanction.",
-      "Exclu à la 44e minute face à Hambourg (0-0) samedi dernier après avoir tiré les cheveux du jeune Norvégien Alexander Rössing-Lelesiit, le milieu de terrain du (…)"
-    ],
-    "telegram_summary": "Joshua Kimmich connaît sa sanction. Exclu à la 44e minute face à Hambourg (0-0) samedi dernier après avoir tiré les cheveux du jeune Norvégien Alexander Rössing-Lelesiit, le milieu de terrain du (…)",
-    "link": "https://www.footmercato.net/a7459399473154010180-bayern-kimmich-suspendu-3-matchs-par-la-federation-allemande",
-    "source_url": "https://www.footmercato.net/a7459399473154010180-bayern-kimmich-suspendu-3-matchs-par-la-federation-allemande",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e74ed92c7016f450",
-    "published": "2026-12-01T16:20:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-2627-g.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-2627-g.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "07f1fc4ca616fdab",
-    "title": "En Hongrie, l’arbitre de la rencontre siffle la fin de la rencontre en pleine contre-attaque",
-    "summary": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
-    "summary_short": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
-    "content": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
-    "paragraphs": [
-      "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…"
-    ],
-    "key_points": [
-      "C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…"
-    ],
-    "telegram_summary": "Surréaliste. C’est une scène qui a eu le don d’amuser les observateurs et les internautes, mais qui a dû s’avérer…",
-    "link": "https://www.sofoot.com/breves/en-hongrie-larbitre-de-la-rencontre-siffle-la-fin-de-la-rencontre-en-pleine-contre-attaque",
-    "source_url": "https://www.sofoot.com/breves/en-hongrie-larbitre-de-la-rencontre-siffle-la-fin-de-la-rencontre-en-pleine-contre-attaque",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=07f1fc4ca616fdab",
-    "published": "2026-12-01T16:17:02+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01172600/ICONSPORTxALAMY_3CY0X57-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01172600/ICONSPORTxALAMY_3CY0X57-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
