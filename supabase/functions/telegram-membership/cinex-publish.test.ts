@@ -72,3 +72,48 @@ Deno.test("membership update accepts only the principal bot in a real channel",(
  eq(validChannelMembershipUpdate({my_chat_member:{...e,chat:{type:"private",id:123}}}),false);
  eq(validChannelMembershipUpdate({chat_member:e}),false);
 });
+
+import {matchingDistributionChannels,mergeDistributionTargets,suggestedListName,parseFutureUtc,canRescheduleJob,reschedulePatch,jobChannelSummary,compactJobDashboard} from "./cinex-manager-ui.ts";
+const inventory=[
+ {chat_id:"-1001000000001",title:"Ciné Films",role:"distribution",is_private:false},
+ {chat_id:"-1001000000002",title:"Films premium",role:"distribution",is_private:true},
+ {chat_id:"-1001000000003",title:"Séries",role:"distribution",is_private:false},
+ {chat_id:"-1001000000004",title:"Films archives",role:"archive",is_private:true},
+ {chat_id:"-1001000000005",title:"Films secours",role:"protected",is_private:false},
+];
+Deno.test("bulk channel filtering intersects theme visibility and search",()=>{
+ eq(matchingDistributionChannels(inventory,{channel_theme:"films"}).map(c=>c.chat_id),inventory.slice(0,2).map(c=>c.chat_id));
+ eq(matchingDistributionChannels(inventory,{channel_theme:"films",channel_visibility:"private",search:"premium"}).map(c=>c.chat_id),[inventory[1].chat_id]);
+ eq(matchingDistributionChannels(inventory,{search:"series"}).map(c=>c.chat_id),[inventory[2].chat_id]);
+});
+Deno.test("merge lists removes duplicates and refuses protected or archive targets",()=>{
+ const ids=inventory.map(c=>c.chat_id);
+ eq(mergeDistributionTargets([ids[0]],[ids[0],ids[1]],inventory),ids.slice(0,2));
+ fails(()=>mergeDistributionTargets([ids[0]],[ids[3]],inventory));
+ fails(()=>mergeDistributionTargets([],[ids[4]],inventory));
+ fails(()=>mergeDistributionTargets([],["missing"],inventory));
+ const large=Array.from({length:101},(_,i)=>({chat_id:String(i),role:"distribution"}));
+ fails(()=>mergeDistributionTargets([],large.map(c=>c.chat_id),large));
+});
+Deno.test("quick list names are unique accent-insensitively and category aware",()=>{
+ const ids=inventory.map(c=>c.chat_id);
+ eq(suggestedListName(ids.slice(0,2),inventory,[{name:"Films"},{name:"films 2"}]),"Films 3");
+ eq(suggestedListName([ids[2]],inventory,[{name:"Series"}]),"Séries 2");
+ eq(suggestedListName([ids[0],ids[2]],inventory,[]),"Multicanal");
+});
+Deno.test("strict future UTC parser rejects rollover and invalid minutes",()=>{
+ const clock=Date.parse("2026-12-02T00:00:00Z");
+ eq(parseFutureUtc("2026-12-03 08:00",clock),"2026-12-03T08:00:00.000Z");
+ for(const bad of ["2026-12-32 08:00","2026-12-03 24:00","2026-12-03 08:60","2026-12-02 00:00","2027-02-01 08:00","2026-12-03 8:00"])eq(parseFutureUtc(bad,clock),null);
+});
+Deno.test("rescheduling only permits future confirmed jobs without completed tasks",()=>{
+ const clock=Date.parse("2026-12-02T00:00:00Z"),run_at="2026-12-03T08:00:00Z",j={state:"queued",cursor:0,run_at,stats:{phase:"publish",scheduled_at:run_at}};
+ eq(canRescheduleJob(j,clock),true);
+ eq(reschedulePatch(j,"2026-12-04 12:00",clock)?.run_at,"2026-12-04T12:00:00.000Z");
+ for(const bad of [{...j,state:"running"},{...j,cursor:1},{...j,stats:{...j.stats,completed:[0]}},{...j,stats:{...j.stats,phase:"preflight_ready"}}])eq(reschedulePatch(bad,"2026-12-04 12:00",clock),null);
+});
+Deno.test("reports count confirmed receipts separately from uncertain and exclude private stock",()=>{
+ const ids=inventory.map(c=>c.chat_id),rows=jobChannelSummary(ids.slice(0,2),[{chat_id:ids[0],stage:"confirmed"},{chat_id:ids[0],stage:"reserved"},{chat_id:ids[3],stage:"confirmed"}],inventory);
+ eq(rows.map(r=>[r.confirmed,r.unconfirmed]),[[1,1],[0,0]]);
+ eq(compactJobDashboard([{state:"queued",paused:true},{state:"complete"},{state:"partial"},{state:"review"}]),{queued:1,running:0,complete:1,partial:1,review:1,cancelled:0,paused:1});
+});
