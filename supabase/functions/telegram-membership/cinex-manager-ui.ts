@@ -124,7 +124,7 @@ export function compactJobDashboard(jobs:R[]){
 
 // Combine selected list destinations without changing any stored list.
 // The first list supplies the publishing profile; incompatible modes/archives are rejected.
-export function combinePublicationLists(selected:R[],inventory:R[],owner:unknown){
+export function combinePublicationLists(selected:R[],inventory:R[],owner:unknown):R&{targets:string[];source_list_ids:string[];name:string}{
  if(!selected.length||selected.length>20)throw Error("Sélectionne de 1 à 20 listes.");
  const base=selected[0],ids=selected.map(l=>String(l.id));
  if(new Set(ids).size!==ids.length||selected.some(l=>!l.active||String(l.owner_id)!==String(owner)||!["simple","smart"].includes(l.mode)||l.mode!==base.mode||!Array.isArray(l.targets)))throw Error("Listes incompatibles ou non autorisées.");
