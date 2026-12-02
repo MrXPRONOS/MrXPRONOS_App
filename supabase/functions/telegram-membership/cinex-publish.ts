@@ -46,6 +46,92 @@ async function change(s:R,state:string,payload:R,renew=false){
  return r[0];
 }
 async function channels(){return db("channels",{order:"title.asc"});}
+
+const CHANNEL_HEALTH_PREFIX="channel_health:";
+const validChannelId=(id:unknown)=>/^-100\d{10,}$/.test(String(id))&&Number.isSafeInteger(Number(id));
+export function channelPermissionSnapshot(member:R,info:R,role:string){
+ const admin=member?.status==="creator"||member?.status==="administrator",creator=member?.status==="creator";
+ const post=admin&&(creator||member.can_post_messages===true),edit=admin&&(creator||member.can_edit_messages===true),remove=admin&&(creator||member.can_delete_messages===true),invite=admin&&(creator||member.can_invite_users===true);
+ const eligible=info?.type==="channel"&&!info.has_protected_content&&(role!=="archive"||!info.username);
+ return {status:!admin?"inaccessible":!post||!eligible?"limited":"ok",admin,post,edit,remove,invite,eligible};
+}
+export function nextChannelHealthCheck(cs:R[],health:Map<string,R>,clock=Date.now()){
+ return cs.map(c=>({c,at:Date.parse(health.get(String(c.chat_id))?.checked_at||"")||0})).filter(x=>x.at<=clock-24*3600000).sort((a,b)=>a.at-b.at||String(a.c.chat_id).localeCompare(String(b.c.chat_id)))[0]?.c;
+}
+async function channelHealthRows(){
+ const rows=await db("settings",{key:"like."+CHANNEL_HEALTH_PREFIX+"*",limit:1000});
+ const map=new Map<string,R>();for(const row of rows){try{const id=String(row.key).slice(CHANNEL_HEALTH_PREFIX.length);if(validChannelId(id)){const v=JSON.parse(row.value);if(v&&typeof v==="object")map.set(id,v);}}catch{/* malformed cache is not evidence */}}
+ return map;
+}
+async function storeChannelHealth(chat:unknown,value:R){
+ if(!validChannelId(chat))throw new Review("Identifiant de canal invalide.");
+ const r=await db("settings",{on_conflict:"key"},"POST",{key:CHANNEL_HEALTH_PREFIX+String(chat),value:JSON.stringify(value)},"resolution=merge-duplicates,return=representation");
+ if(r.length!==1)throw Error("channel_health_not_saved");
+}
+async function inspectChannel(api:Api,chat:unknown,role:string){
+ if(!validChannelId(chat))throw new Review("Canal invalide.");
+ const info=await api("getChat",{chat_id:chat});
+ if(!eq(info.id,chat)||info.type!=="channel")throw new Review("Identité du canal non confirmée.");
+ const m=await api("getChatMember",{chat_id:chat,user_id:BOT});
+ if(!eq(m?.user?.id,BOT))throw new Review("Identité du bot non confirmée.");
+ return {...channelPermissionSnapshot(m,info,role),checked_at:now(),title:String(info.title||"Canal").slice(0,150),username:info.username||null,is_private:!info.username};
+}
+async function refreshKnownChannel(api:Api,c:R){
+ let h:R;
+ try{h=await inspectChannel(api,c.chat_id,c.role);}
+ catch(e){
+  if(e instanceof Hold||classifyFailure(e)==="rate_limit"||e instanceof TelegramFailure&&e.code===401)throw e;
+  h={status:e instanceof TelegramFailure&&[400,403].includes(e.code)?"inaccessible":"unknown",checked_at:now(),title:c.title};
+ }
+ // Never alter the inventory role, list targets, or category on permission failure.
+ await storeChannelHealth(c.chat_id,h);
+ if(h.status==="ok")await db("channels",{chat_id:"eq."+c.chat_id,role:"eq."+c.role},"PATCH",{title:h.title,username:h.username,is_private:h.is_private,verified_at:h.checked_at});
+ return h;
+}
+async function inspectCandidate(api:Api,chat:unknown,uid:number){
+ const h=await inspectChannel(api,chat,"distribution");
+ if(h.status!=="ok")return null;
+ const m=await api("getChatMember",{chat_id:chat,user_id:uid});
+ if(!eq(m?.user?.id,uid)||!(m.status==="creator"||m.status==="administrator"&&m.can_post_messages===true))return null;
+ return {...h,candidate:true};
+}
+export function validChannelMembershipUpdate(update:R){
+ const e=update.my_chat_member;
+ return !!e&&e.chat?.type==="channel"&&validChannelId(e.chat.id)&&eq(e.new_chat_member?.user?.id,BOT);
+}
+export async function trackChannelMembership(update:R,api:Api){
+ if(!validChannelMembershipUpdate(update))return false;
+ const e=update.my_chat_member,id=e.chat.id,known=(await db("channels",{chat_id:"eq."+id,limit:1}))[0];
+ if(known){await refreshKnownChannel(api,known);return true;}
+ const uid=Number(await setting("manager_owner_id"));
+ // Discover only owner-authorized channels. Never auto-enrol an unknown private channel as a distribution target.
+ if(!Number.isSafeInteger(uid)||uid<=0)return true;
+ const previous=(await channelHealthRows()).get(String(id));
+ const member=e.new_chat_member;
+ if(!(member.status==="creator"||member.status==="administrator"&&member.can_post_messages===true)){
+  if(previous?.candidate)await storeChannelHealth(id,{...previous,status:"inaccessible",checked_at:now()});
+  return true;
+ }
+ let h:R|null;
+ try{h=await inspectCandidate(api,id,uid);}
+ catch(e){if(e instanceof Hold||classifyFailure(e)==="rate_limit")throw e;return true;}
+ if(h)await storeChannelHealth(id,h);
+ return true;
+}
+async function scheduledChannelHealth(api:Api){
+ if(!await ready())return;
+ const c=nextChannelHealthCheck(await channels(),await channelHealthRows());
+ if(c)await refreshKnownChannel(api,c);
+}
+const healthLabel=(h:R|undefined)=>h?.status==="ok"?"✅":h?.status==="limited"?"⚠️":h?.status==="inaccessible"?"⛔":"❔";
+async function showInventory(api:Api,uid:number,page=0){
+ const cs=await channels(),health=await channelHealthRows(),ids=new Set(cs.map(c=>String(c.chat_id)));
+ const pending=[...health.entries()].filter(([id,h])=>!ids.has(id)&&h.candidate&&h.status==="ok").map(([id,h])=>({chat_id:id,title:h.title,role:"candidate"}));
+ const all=[...pending,...cs],p=paginate(all,page,10);
+ const ok=cs.filter(c=>health.get(String(c.chat_id))?.status==="ok").length,limited=cs.filter(c=>["limited","inaccessible"].includes(health.get(String(c.chat_id))?.status)).length;
+ await say(api,uid,"📡 Inventaire des canaux\n"+cs.length+" enregistrés · "+pending.length+" à confirmer\n✅ "+ok+" · ⚠️/⛔ "+limited+" · ❔ "+(cs.length-ok-limited)+"\nContrôle progressif quotidien, sans suppression des listes.\nPage "+(p.page+1)+"/"+p.pages,kb([...p.rows.map(c=>[btn((c.role==="candidate"?"🆕":healthLabel(health.get(String(c.chat_id))))+" "+shorten(String(c.title),36)+(c.role==="archive"?" · archive":c.role==="protected"?" · protégé":""),"pub:channelinfo:"+c.chat_id)]),[...(p.page>0?[btn("◀","pub:inventory:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:inventory:"+(p.page+1))]:[]),btn("Retour","pub:lists")]]));
+}
+
 async function lists(uid:number){return db("lists",{owner_id:"eq."+uid,active:"eq.true",order:"name.asc"});}
 async function listBy(uid:number,key:string){
  if(!/^[0-9a-f-]{36}$/.test(key))return undefined;
@@ -56,7 +142,7 @@ const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
 async function showLists(api:Api,uid:number,page=0,query=""){
  const all=sortFavorites(await lists(uid)),ls=searchLists(all,query),p=paginate(ls,page);
- await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("➕ Créer une liste","pub:new"),btn("Brouillons","pub:drafts:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("🏠 Menu","pub:menu")]]));
+ await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("➕ Créer une liste","pub:new"),btn("Brouillons","pub:drafts:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
 }
 async function showDrafts(api:Api,uid:number,page=0){
  page=Math.min(10000,Math.max(0,Math.floor(page)||0));const size=10;
@@ -422,7 +508,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{next=await tickInner(api,exact);}finally{await releaseLease(lock);}
+ try{next=await tickInner(api,exact);if(!exact&&!next)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
@@ -452,11 +538,12 @@ async function preview(api:Api,s:R){
  await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+targets.slice(0,20).join(", ")+(targets.length>20?" …":"")+warnings+"\n"+notes.slice(0,12).join("\n")+"\n"+(l.mode==="smart"?"Archives permanentes. Suppression actuellement suspendue jusqu’à certification.":"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("👁 Examiner tous les contenus",action(s,"inspect","0"))],[btn("Modifier les destinataires du lot",action(s,"draftdest")),btn("Sauver le brouillon",action(s,"savedraft"))],[btn("⚙ Nettoyage : "+(l.clean?"oui":"non"),action(s,"draftclean")),btn("Style : "+(l.style?"oui":"non"),action(s,"draftstyle"))],[btn("✅ Vérifier avant publication",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("↩ Revenir au lot",action(s,"resume"))],[btn("❌ Annuler","pub:cancel")]]));
 }
 export async function handlePublish(update:R,api:Api):Promise<boolean>{
+ if(update.my_chat_member)return trackChannelMembership(update,api);
  const cb=update.callback_query,m=update.message||cb?.message;
  if(m?.chat?.type!=="private")return false;
  const uid=cb?.from?.id||m.from?.id;if(uid!==m.chat.id||!Number.isSafeInteger(uid))return false;
  const txt=String(m.text||"").trim(),cmd=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
+ const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
  if(!relevant&&(!current||!["name","collect","schedule","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m))))return false;
@@ -472,6 +559,27 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
  if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal"+(s&&s.state!=="idle"?"\nUn brouillon est conservé.":""),menu);return true;}
+ if(/^pub:inventory:\d+$/.test(String(raw))){await showInventory(api,uid,Number(String(raw).split(":").at(-1)));return true;}
+ const channelAction=String(raw).match(/^pub:(channelinfo|channelcheck|channeladd):(-100\d{10,})$/);
+ if(channelAction&&validChannelId(channelAction[2])){
+  const [,op,chat]=channelAction;
+  const known=(await db("channels",{chat_id:"eq."+chat,limit:1}))[0];
+  const cached=(await channelHealthRows()).get(chat);
+  if(known){
+   const h=op==="channelcheck"?await refreshKnownChannel(api,known):cached;
+   const flags=h?["Publication : "+(h.post?"oui":"non confirmé"),"Modification : "+(h.edit?"oui":"non confirmé"),"Suppression : "+(h.remove?"oui":"non confirmé"),"Invitations : "+(h.invite?"oui":"non confirmé"),"Contrôlé : "+(h.checked_at||"inconnu")].join("\n"):"Contrôle en attente.";
+   await say(api,uid,healthLabel(h)+" "+known.title+"\nRôle : "+known.role+"\n"+flags,kb([[btn("🔄 Vérifier maintenant","pub:channelcheck:"+chat)],[btn("Retour","pub:inventory:0")]]));return true;
+  }
+  if(!cached?.candidate){await say(api,uid,"Canal non découvert ou non autorisé.",kb([[btn("Retour","pub:inventory:0")]]));return true;}
+  if(op==="channeladd"){
+   const h=await inspectCandidate(api,chat,uid);
+   if(!h){await say(api,uid,"Permissions insuffisantes. Aucun ajout.",kb([[btn("Retour","pub:inventory:0")]]));return true;}
+   const rows=await db("channels",{on_conflict:"chat_id"},"POST",{chat_id:chat,title:h.title,username:h.username,is_private:h.is_private,role:"distribution",verified_at:h.checked_at},"resolution=ignore-duplicates,return=representation");
+   if(rows.length)await storeChannelHealth(chat,{...h,candidate:false});
+   await say(api,uid,rows.length?"✅ Canal de diffusion ajouté. Il est disponible dans tes listes.":"Canal déjà enregistré ; aucun rôle modifié.",kb([[btn("Retour","pub:inventory:0")]]));return true;
+  }
+  await say(api,uid,"🆕 Canal détecté : "+String(cached.title||"Canal")+"\nConfirme uniquement s’il s’agit d’un canal de diffusion, jamais d’une vidéothèque privée ou d’un canal protégé. Aucun envoi automatique.",kb([[btn("✅ Ajouter comme canal de diffusion","pub:channeladd:"+chat)],[btn("Retour","pub:inventory:0")]]));return true;
+ }
  if(raw==="pub:backupnew"){
   const created=await workspaceRpc("cinex_backup_lists_v18",{p_owner:uid,p_reason:"manual"});
   await say(api,uid,created?"✅ Sauvegarde créée dans la base privée.":"Aucune liste active à sauvegarder.",kb([[btn("Voir les sauvegardes","pub:backups:0")]]));return true;
