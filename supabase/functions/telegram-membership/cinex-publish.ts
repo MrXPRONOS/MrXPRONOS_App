@@ -1135,7 +1135,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
   if(s.state==="mutation_choose"&&op==="mutpage"){
-   const pg=paginate(p.keys,Number(v)||0,10);
+   const pg=paginate<string>(p.keys.map(String),Number(v)||0,10);
    await say(api,uid,"Choisis le contenu à modifier.",kb([...pg.rows.map((key:string,i:number)=>[btn("Contenu "+key,action(s,"mutselect",String(pg.page*10+i)))]),[...(pg.page>0?[btn("◀",action(s,"mutpage",String(pg.page-1)))]:[]),...(pg.page+1<pg.pages?[btn("▶",action(s,"mutpage",String(pg.page+1)))]:[])],[btn("Annuler","pub:cancel")]]));return true;
   }
   if(s.state==="mutation_choose"&&op==="mutselect"){
