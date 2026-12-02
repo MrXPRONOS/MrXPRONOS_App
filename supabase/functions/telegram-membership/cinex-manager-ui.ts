@@ -102,7 +102,7 @@ export function parseFutureUtc(raw:string,clock=Date.now()){
  return iso;
 }
 export function canRescheduleJob(j:R,clock=Date.now()){
- return j.state==="queued"&&j.cursor===0&&j.stats?.phase==="publish"&&!!j.stats?.scheduled_at&&Date.parse(j.run_at)>clock&&!(j.stats?.completed||[]).length&&!(j.stats?.failed_tasks||[]).length;
+ return !j.stats?.campaign_id&&j.state==="queued"&&j.cursor===0&&j.stats?.phase==="publish"&&!!j.stats?.scheduled_at&&Date.parse(j.run_at)>clock&&!(j.stats?.completed||[]).length&&!(j.stats?.failed_tasks||[]).length;
 }
 export function reschedulePatch(j:R,raw:string,clock=Date.now()){
  const at=parseFutureUtc(raw,clock);if(!at||!canRescheduleJob(j,clock))return null;
