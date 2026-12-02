@@ -224,7 +224,7 @@ async function categoryListMenu(api:Api,uid:number){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-const campaignEngine=createCampaignEngine({db,channels,listBy,lists,wake:(id:string)=>background(kick(id)),totals:campaignTotals,profileSnapshot:snapshotProfiles,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
+const campaignEngine=createCampaignEngine({db,channels,listBy,lists,expiryEnabled:campaignExpiryEnabled,wake:(id:string)=>background(kick(id)),totals:campaignTotals,profileSnapshot:snapshotProfiles,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function selectedSourceLists(uid:number,config:R){
  const ids=publicationListIds(config),all=await lists(uid);
  return ids.map(id=>all.find(l=>l.id===id)).filter((l):l is R=>!!l);
@@ -425,6 +425,58 @@ export function publicCopyProof(j:R,chat:unknown,key:string,i:R,m:R,markup?:R){
  if(!Array.isArray(buttons)||buttons.some((row:R[])=>!Array.isArray(row)||row.some(b=>typeof b.url!=="string")))return null;
  return {version:1,kind:i.kind,method:i.method||null,unique:i.unique||null,size:i.size||0,buttons,created_at:m.date};
 }
+async function campaignExpiryEnabled(){
+ return !(await safetyState()).deleteHeld&&await setting("campaign_expiry_v2_ready")==="true";
+}
+export function campaignCopyExpiryProof(j:R,chat:unknown,key:string,m:R,copy:R|null){
+ const hours=j.config?.campaign_expiry_hours;
+ if(!hours)return {};
+ if(j.config?.mode!=="simple"||!j.stats?.campaign_id||!/^[a-f0-9-]{36}$/.test(String(j.stats.campaign_id))||!Number.isInteger(hours)||hours<1||hours>47||!copy||copy.version!==1||m.chat?.type!=="channel"||!eq(m.chat?.id,chat)||!validChannelId(chat)||!/^item:\d+$/.test(key)||!Number.isSafeInteger(copy.created_at)||copy.created_at<=0)throw new Review("Preuve d’échéance publicitaire non confirmée.");
+ const due=new Date(copy.created_at*1000+hours*3600000).toISOString();
+ return {campaign_expiry_state:"pending",campaign_expiry_due_at:due,campaign_expiry_hours:hours,campaign_expiry_id:j.stats.campaign_id};
+}
+export function campaignExpiryDecision(j:R|undefined,r:R,inventory:R[],clock=Date.now()){
+ const p=r.proof,copy=p?.public_copy,h=p?.campaign_expiry_hours;
+ if(!j||j.config?.mode!=="simple"||!j.stats?.campaign_id||!eq(j.id,r.job_id)||!eq(j.stats.campaign_id,p?.campaign_expiry_id)||j.config.campaign_expiry_hours!==h||!Number.isInteger(h)||h<1||h>47||r.stage!=="confirmed"||copy?.version!==1||!Number.isSafeInteger(r.message_id)||r.message_id<=0||!validChannelId(r.chat_id)||!Array.isArray(j.config.targets)||!j.config.targets.some((id:unknown)=>eq(id,r.chat_id))||eq(j.config.archive_chat,r.chat_id)||!inventory.some(c=>eq(c.chat_id,r.chat_id)&&c.role==="distribution")||!/^item:\d+$/.test(r.item_key)||!Array.isArray(j.items)||!j.items.some((i:R)=>r.item_key==="item:"+i.id&&i.kind===copy.kind&&(i.unique||null)===(copy.unique||null)))return "review";
+ if(p.withdrawn_at)return "deleted";
+ const sent=Number(copy.created_at)*1000,due=Date.parse(p.campaign_expiry_due_at||"");
+ if(!Number.isFinite(sent)||sent<=0||!Number.isFinite(due)||due!==sent+h*3600000||clock<sent)return "review";
+ if(clock>=sent+47.9*3600000)return "expired";
+ return clock<due?"pending":"eligible";
+}
+async function expireCampaignCopies(api:Api){
+ if(!await campaignExpiryEnabled())return;
+ const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0)return;
+ const patch=async(r:R,from:string,to:string,extra:R={})=>{
+  const result=await db("receipts",{job_id:"eq."+r.job_id,chat_id:"eq."+r.chat_id,item_key:"eq."+r.item_key,stage:"eq.confirmed",message_id:"eq."+r.message_id,"proof->>campaign_expiry_state":"eq."+from},"PATCH",{proof:{...r.proof,campaign_expiry_state:to,...extra}});
+  return result[0];
+ };
+ const stale=await db("receipts",{stage:"eq.confirmed","proof->>campaign_expiry_state":"eq.running","proof->>campaign_expiry_started_at":"lt."+new Date(Date.now()-15*60000).toISOString(),limit:10});
+ for(const r of stale)await patch(r,"running","review",{campaign_expiry_note:"Réponse de retrait incertaine ; pas de renvoi."});
+ const rows=await db("receipts",{stage:"eq.confirmed","proof->>campaign_expiry_state":"eq.pending","proof->>campaign_expiry_due_at":"lte."+now(),order:"created_at.asc",limit:5});
+ if(!rows.length)return;
+ const inventory=await channels();if(!await owner(api,uid))return;
+ for(const r of rows){
+  const j=(await db("jobs",{id:"eq."+r.job_id,owner_id:"eq."+uid,limit:1}))[0];
+  const decision=campaignExpiryDecision(j,r,inventory);
+  if(decision==="pending")continue;
+  if(decision!=="eligible"){await patch(r,"pending",decision,{campaign_expiry_note:decision==="expired"?"Délai Telegram dépassé.":decision==="review"?"Preuve de retrait insuffisante.":null});continue;}
+  const channel=inventory.find(c=>eq(c.chat_id,r.chat_id));
+  try{await checkChannel(api,channel!,"distribution",true);}
+  catch(e){if(e instanceof Hold||e instanceof RetryRead||classifyFailure(e)==="rate_limit")return;await patch(r,"pending","review",{campaign_expiry_note:"Permissions non confirmées."});continue;}
+  const locked=await patch(r,"pending","running",{campaign_expiry_started_at:now()});
+  if(!locked)continue;
+  try{
+   if(campaignExpiryDecision(j,locked,inventory)!=="eligible"){await patch(locked,"running","review",{campaign_expiry_note:"Délai dépassé avant retrait."});continue;}
+   if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})!==true)throw new Review("Retrait non confirmé.");
+   if(!await patch(locked,"running","deleted",{withdrawn_at:now(),campaign_expiry_note:null}))throw new Review("Reçu de retrait non confirmé.");
+  }catch(e){
+   const safe=e instanceof Hold||classifyFailure(e)==="rate_limit";
+   await patch(locked,"running",safe?"pending":"review",{campaign_expiry_note:safe?"Délai de sécurité ; reprise contrôlée.":"Résultat incertain ; aucun retrait automatique répété."}).catch(()=>{});
+   if(safe)return;
+  }
+ }
+}
 export function mutationCandidates(job:R,receipts:R[],inventory:R[],kind:string,key?:string,clock=Date.now()){
  if(!["complete","partial","review","cancelled"].includes(job.state)||!["edit","remove"].includes(kind))return [];
  return receipts.filter(r=>{
@@ -545,8 +597,8 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
   throw e;
  }
  verifyMessage(m,i,chat,markup,profile||j.config);
- const copy=publicCopyProof(j,chat,key,i,m,markup);
- const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{})}});
+ const copy=publicCopyProof(j,chat,key,i,m,markup),campaignExpiry=campaignCopyExpiryProof(j,chat,key,m,copy);
+ const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{}),...campaignExpiry}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
  await new Promise(resolve=>setTimeout(resolve,1100));
  return r[0];
@@ -680,7 +732,8 @@ async function processTask(api:Api,j:R,t:R){
  if(!c)throw new Review("Canal absent de l’inventaire.");
  const key=(i:any)=>"g"+t.i+":"+i;
  if(t.kind==="simple"){
-  await checkChannel(api,c,"distribution");
+  if(l.campaign_expiry_hours&&!await campaignExpiryEnabled())throw new Review("Retraits suspendus ; aucun envoi temporaire.");
+  await checkChannel(api,c,"distribution",!!l.campaign_expiry_hours);
   for(const i of t.items){
    const profile=channelProfileConfig(l,t.chat),markup=simpleMarkup(i,profile);
    await receipt(j,t.chat,"item:"+i.id,()=>sendItem(api,t.chat,i,profile,markup),i,markup,undefined,profile);
@@ -805,7 +858,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     if(idx<plan.length){
      const entry=plan[idx],c=(await channels()).find(x=>eq(x.chat_id,entry.chat));
      if(!c)throw new Review("Canal absent de l’inventaire.");
-     await checkChannel(api,c,entry.role,entry.role==="distribution"&&!!j.config.hours);
+     await checkChannel(api,c,entry.role,entry.role==="distribution"&&!!(j.config.hours||j.config.campaign_expiry_hours));
      stats.preflight_cursor=idx+1;
      await updateJob(j,{state:"queued",stats});return j.id;
     }
@@ -849,7 +902,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{if(!exact)try{await campaignEngine.tick(api);}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
+ try{if(!exact)try{await expireCampaignCopies(api);}catch{console.warn("cinex_campaign_expiry_deferred");}if(!exact)try{await campaignEngine.tick(api);}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
