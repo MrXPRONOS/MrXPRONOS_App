@@ -73,3 +73,50 @@ export function missingArchiveLabels(labels:string[],expected=0){
 }
 
 export function archivePhaseLabel(phase:string){const phases:Record<string,string>={cover:"Préparation de l’affiche",cover_inflight:"Envoi de l’affiche à vérifier",video:"Sauvegarde d’une vidéo",finish:"Création des boutons privés",finish_inflight:"Boutons privés à vérifier",confirm:"Validation des reçus",public:"Contrôle de l’affiche originale",public_inflight:"Modification originale à vérifier",refresh_private:"Actualisation des boutons privés",refresh_private_inflight:"Actualisation privée à vérifier",delete:"Vérification et retrait des vidéos",delete_inflight:"Retrait original à vérifier"};return phases[phase]||"Étape à vérifier";}
+
+
+// Explicit selection only; never convert archives or protected channels into targets.
+export function matchingDistributionChannels(inventory:R[],filter:R={}){
+ return inventory.filter(c=>c.role==="distribution"&&(!filter.channel_theme||channelTheme(c)===filter.channel_theme)&&(!filter.channel_visibility||(filter.channel_visibility==="private")===c.is_private)&&(!filter.search||fold(c.title).includes(fold(filter.search))||fold(c.username).includes(fold(filter.search))));
+}
+export function mergeDistributionTargets(existing:unknown,selected:unknown,inventory:R[],replace=false){
+ if(!Array.isArray(existing)||!Array.isArray(selected))throw Error("Sélection invalide.");
+ const ids=[...new Set((replace?selected:[...existing,...selected]).map(String))];
+ if(ids.length>100||ids.some(id=>!inventory.some(c=>String(c.chat_id)===id&&c.role==="distribution")))throw Error("Maximum 100 canaux de diffusion autorisés.");
+ return ids;
+}
+export function suggestedListName(targets:unknown,inventory:R[],existing:R[]){
+ const cs=Array.isArray(targets)?inventory.filter(c=>targets.some(id=>String(id)===String(c.chat_id))&&c.role==="distribution"):[];
+ const tags=[...new Set(cs.map(channelTheme))];
+ const names:Record<string,string>={films:"Films",series:"Séries",anime:"Animés",sport:"Sport",crypto:"Crypto",autre:"Diffusion"};
+ const base=cs.length===1?String(cs[0].title||"Diffusion").slice(0,48):tags.length===1?names[tags[0]]||"Diffusion":"Multicanal";
+ let name=base,n=2;const taken=new Set(existing.map(l=>fold(l.name)));
+ while(taken.has(fold(name)))name=base+" "+n++;
+ return name;
+}
+export function parseFutureUtc(raw:string,clock=Date.now()){
+ const m=raw.trim().match(/^(\d{4}-\d{2}-\d{2})[ T](\d{2}:\d{2})$/);
+ if(!m)return null;
+ const iso=m[1]+"T"+m[2]+":00.000Z",time=Date.parse(iso);
+ if(!Number.isFinite(time)||new Date(time).toISOString()!==iso||time<clock+60000||time>clock+30*86400000)return null;
+ return iso;
+}
+export function canRescheduleJob(j:R,clock=Date.now()){
+ return j.state==="queued"&&j.cursor===0&&j.stats?.phase==="publish"&&!!j.stats?.scheduled_at&&Date.parse(j.run_at)>clock&&!(j.stats?.completed||[]).length&&!(j.stats?.failed_tasks||[]).length;
+}
+export function reschedulePatch(j:R,raw:string,clock=Date.now()){
+ const at=parseFutureUtc(raw,clock);if(!at||!canRescheduleJob(j,clock))return null;
+ return {run_at:at,stats:{...j.stats,scheduled_at:at}};
+}
+export function jobChannelSummary(targets:unknown,receipts:R[],inventory:R[]){
+ if(!Array.isArray(targets))return [];
+ return [...new Set(targets.map(String))].map(id=>{
+  const rows=receipts.filter(r=>String(r.chat_id)===id);
+  return {id,title:String(inventory.find(c=>String(c.chat_id)===id)?.title||"Canal"),confirmed:rows.filter(r=>r.stage==="confirmed").length,unconfirmed:rows.filter(r=>r.stage!=="confirmed").length};
+ });
+}
+export function compactJobDashboard(jobs:R[]){
+ const counts:Record<string,number>={queued:0,running:0,complete:0,partial:0,review:0,cancelled:0,paused:0};
+ for(const j of jobs){if(Object.hasOwn(counts,j.state)&&j.state!=="paused")counts[j.state]++;if(j.paused===true&&["queued","running"].includes(j.state))counts.paused++;}
+ return counts;
+}
