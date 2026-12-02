@@ -282,3 +282,27 @@ export function archiveMediaDiagnostic(m:R,recognized:boolean){
  const mime=String(item?.mime_type||"").split(";")[0].replace(/[^a-zA-Z0-9/+.-]/g,"").slice(0,100);
  return "Type refusé : "+kind+(ext?" · ."+ext:"")+(mime?" · "+mime:"")+". "+(["document","video","audio","animation","video_note"].includes(kind)?"Fichier non admissible ou potentiellement exécutable ; utilise un format multimédia autorisé.":"Envoie le contenu comme fichier ou image autorisée.");
 }
+
+
+export function webhookHealth(info:R|undefined,expectedUrl:string,clock=Date.now()){
+ if(!info||!expectedUrl||String(info.url||"").replace(/\/$/,"")!==expectedUrl.replace(/\/$/,""))return "invalid";
+ if(!Array.isArray(info.allowed_updates)||!["message","callback_query","channel_post","my_chat_member","chat_join_request"].every(x=>info.allowed_updates.includes(x)))return "limited";
+ const errorAt=Number(info.last_error_date||0)*1000;
+ if(Number(info.pending_update_count||0)>50||errorAt>clock-24*3600000)return "degraded";
+ return "ok";
+}
+export function schedulerHealth(heartbeat:unknown,clock=Date.now()){
+ const time=Date.parse(String(heartbeat||""));
+ if(!Number.isFinite(time)||time>clock+60000)return "unknown";
+ return clock-time<=12*60000?"ok":"stale";
+}
+export function bundleRegistryHealth(sample:R|undefined){
+ if(!sample)return "unknown";
+ if(sample.delivery!=="1")return "suspended";
+ if(sample.sample_count===null||sample.sample_count===undefined)return "no_sample";
+ return sample.rights===1&&Number.isInteger(sample.sample_count)&&sample.sample_count>=1&&sample.sample_count<=48?"ok":"invalid";
+}
+export function shouldRunDailyHealth(last:unknown,clock=Date.now()){
+ const current=new Date(clock);
+ return current.getUTCHours()===8&&String(last||"").slice(0,10)!==current.toISOString().slice(0,10);
+}
