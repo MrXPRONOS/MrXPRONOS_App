@@ -335,3 +335,19 @@ Deno.test("authorized Telegram animation, audio and video notes retain correct m
  eq(normalizedItem({message_id:3,video_note:media})?.method,"sendVideoNote");
  eq(normalizedItem({message_id:4,audio:{...media,file_name:"unsafe.exe"}}),null);
 });
+
+import {campaignReportPeriod,reportCountsText} from "./cinex-campaign.ts";
+Deno.test("campaign statistics period uses UTC calendar boundaries",()=>{
+ const clock=Date.parse("2026-12-02T10:15:00Z");
+ eq(campaignReportPeriod(1,clock).from,"2026-12-02T00:00:00.000Z");
+ eq(campaignReportPeriod(7,clock).from,"2026-11-26T00:00:00.000Z");
+ eq(campaignReportPeriod(0,clock).from,null);
+ eq(campaignReportPeriod(30,clock).to,"2026-12-02T10:15:00.000Z");
+ fails(()=>campaignReportPeriod(2,clock));
+});
+Deno.test("global campaign reports reject missing or inconsistent delivery totals",()=>{
+ const n={jobs:2,completed_jobs:1,partial_jobs:1,review_jobs:0,planned:12,confirmed:8,uncertain:1,pending:0,not_sent:3,failed_steps:2};
+ if(!reportCountsText(n).includes("8/12 envois confirmés"))throw Error("Missing totals");
+ fails(()=>reportCountsText({...n,confirmed:12}));fails(()=>reportCountsText({...n,uncertain:-1}));
+ fails(()=>reportCountsText({...n,planned:"12"}));
+});
