@@ -177,3 +177,39 @@ Deno.test("campaign engine enqueues one durable occurrence and recovers metadata
  settings.set("campaign_meta:"+id,JSON.stringify({...saved,status:"paused"}));eq(await engine.allowed(job),false);
  settings.set("campaign_meta:"+id,JSON.stringify({...saved,status:"active",activated_at:new Date(now).toISOString()}));eq(await engine.allowed(job),false);
 });
+
+import {appendCampaignAudit,campaignConflict} from "./cinex-campaign.ts";
+import {verifiedUrlButtons} from "./cinex-publish.ts";
+Deno.test("custom day interval preserves its start-date anchor across month boundaries",()=>{
+ const clock=Date.parse("2026-12-29T00:00:00Z");
+ const s=parseCampaignSchedule("intervalle 3 08:00 debut=2026-12-30 fin=2027-01-07",clock)!;
+ eq(nextCampaignOccurrence(s,clock),"2026-12-30T08:00:00.000Z");
+ eq(nextCampaignOccurrence(s,Date.parse("2026-12-30T08:00:00Z")),"2027-01-02T08:00:00.000Z");
+ eq(nextCampaignOccurrence(s,Date.parse("2027-01-05T08:00:00Z")),null);
+ eq(parseCampaignSchedule("intervalle 91 08:00",clock),null);
+});
+Deno.test("campaign conflict detects shared channels and overlapping future slots",()=>{
+ const clock=Date.parse("2026-12-02T01:00:00Z");
+ const a={id:"a",status:"active",target_ids:["-1001"],schedule:parseCampaignSchedule("quotidien 08:00,18:00",clock)!};
+ const b={id:"b",status:"active",target_ids:["-1001"],schedule:parseCampaignSchedule("hebdo ven 18:00",clock)!};
+ eq(campaignConflict(a,b,clock),true);
+ eq(campaignConflict(a,{...b,target_ids:["-1002"]},clock),false);
+ eq(campaignConflict(a,{...b,status:"paused"},clock),false);
+ eq(campaignConflict(a,{...b,schedule:parseCampaignSchedule("hebdo ven 12:00",clock)!},clock),false);
+});
+Deno.test("campaign audit records actual configuration changes without duplicating schedule ticks",()=>{
+ const at="2026-12-02T08:00:00Z",c={name:"Pub",status:"active",target_ids:["a"]};
+ const audit=appendCampaignAudit(c,undefined,at);
+ eq(audit,[{at,changes:["creation"]}]);
+ eq(appendCampaignAudit({...c,runs:2},{...c,audit},at),audit);
+ eq(appendCampaignAudit({...c,status:"paused",target_ids:["b"]},{...c,audit},at).at(-1),{at,changes:["status","target_ids"]});
+});
+Deno.test("publication receipt verifies exact button order, titles, colors and custom icons",()=>{
+ const a={text:"Voir",url:"https://t.me/example",style:"success"},b={text:"Dossier",url:"https://t.me/example2",style:"primary"};
+ const m={inline_keyboard:[[a],[b]]};
+ eq(verifiedUrlButtons(m,structuredClone(m)),true);
+ eq(verifiedUrlButtons(m,{inline_keyboard:[[b],[a]]}),false);
+ eq(verifiedUrlButtons(m,{inline_keyboard:[[{...a,style:"danger"}],[b]]}),false);
+ eq(verifiedUrlButtons(m,{inline_keyboard:[[{...a,text:"Autre"}],[b]]}),false);
+ eq(verifiedUrlButtons(m,{inline_keyboard:[[{...a,icon_custom_emoji_id:"123"}],[b]]}),false);
+});
