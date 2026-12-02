@@ -97,7 +97,7 @@ type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise
 type Dependencies={
  db:DB; channels:()=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
  setting:(key:string)=>Promise<string|undefined>;
- lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string,from:string|null,to:string|null)=>Promise<R>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
+ lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string|null,from:string|null,to:string|null)=>Promise<R>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
  assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R;
@@ -161,6 +161,23 @@ export function reportCountsText(n:R){
  if(fields.some(k=>!Number.isSafeInteger(n[k])||n[k]<0)||n.confirmed+n.uncertain+n.pending+n.not_sent!==n.planned)throw Error("Rapport incohérent.");
  return n.jobs+" occurrences · "+n.completed_jobs+" terminées · "+n.partial_jobs+" partielles · "+n.review_jobs+" à vérifier\n"+n.confirmed+"/"+n.planned+" envois confirmés\n"+n.uncertain+" incertains · "+n.pending+" en attente · "+n.not_sent+" non envoyés\nÉtapes signalées en échec : "+n.failed_steps;
 }
+export function closedReportPeriod(kind:"daily"|"weekly",clock=Date.now()){
+ const midnight=Math.floor(clock/DAY)*DAY;
+ const monday=midnight-((new Date(midnight).getUTCDay()+6)%7)*DAY;
+ const end=kind==="weekly"?monday:midnight,start=end-(kind==="weekly"?7:1)*DAY;
+ return {from:new Date(start).toISOString(),to:new Date(end).toISOString(),slot:new Date(end).toISOString().slice(0,10)};
+}
+export function dueReportKinds(clock:number,config:R,seen:R){
+ const d=new Date(clock);
+ if(d.getUTCHours()!==8)return [];
+ return (["daily","weekly"] as const).filter(kind=>config[kind]===true&&(kind==="daily"||d.getUTCDay()===1)&&seen[kind]!==closedReportPeriod(kind,clock).slot);
+}
+export function reportCsv(n:R,from:string|null,to:string|null){
+ reportCountsText(n);
+ const fields=["jobs","completed_jobs","partial_jobs","review_jobs","planned","confirmed","uncertain","pending","not_sent","failed_steps"];
+ const range=(x:string|null)=>x===null?"":new Date(x).toISOString();
+ return "\uFEFFdebut_utc;fin_utc;"+fields.join(";")+"\r\n"+[range(from),range(to),...fields.map(k=>n[k])].join(";")+"\r\n";
+}
 export function createCampaignEngine(d:Dependencies){
  const {db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review}=d;
  async function sourceLists(uid:number,config:R){
@@ -172,6 +189,36 @@ export function createCampaignEngine(d:Dependencies){
   const current=await sourceLists(uid,config);
   if(!current)throw new Review("Liste ou listes indisponibles.");
   return combinePublicationLists(Array.isArray(current)?current:[current],await channels(),uid);
+ }
+ const REPORT="campaign_reports:";
+ async function readReport(uid:number){
+  const r=(await db("settings",{key:"eq."+REPORT+uid,limit:1}))[0];
+  if(!r)return {daily:false,weekly:false,seen:{},enabled:false};
+  const p=JSON.parse(r.value);if(!eq(p.owner_id,uid))throw new Review("Rapports non autorisés.");
+  return p;
+ }
+ async function saveReport(uid:number,p:R){
+  const row={...p,owner_id:uid,enabled:p.daily===true||p.weekly===true};
+  const rs=await db("settings",{on_conflict:"key"},"POST",{key:REPORT+uid,value:JSON.stringify(row)},"resolution=merge-duplicates,return=representation");
+  if(rs.length!==1)throw new Review("Réglage des rapports non confirmé.");
+ }
+ async function reportMenu(api:Api,uid:number){
+  const p=await readReport(uid);
+  await say(api,uid,"📊 Rapports automatiques privés\nQuotidien : "+(p.daily?"activé":"désactivé")+"\nHebdomadaire : "+(p.weekly?"activé":"désactivé")+"\nÀ 08 h UTC, le bilan porte sur la journée précédente ou la semaine lundi–dimanche précédente. Aucun envoi dans les canaux."+ (p.last_error?"\nDernière anomalie : "+p.last_error:""),kb([[btn("Quotidien : "+(p.daily?"désactiver":"activer"),"pub:reportdaily:"+(p.daily?"0":"1"))],[btn("Hebdomadaire : "+(p.weekly?"désactiver":"activer"),"pub:reportweekly:"+(p.weekly?"0":"1"))],[btn("Bilan global","pub:reportglobal:0"),btn("Exporter CSV","pub:reportexport:0")],[btn("Retour","pub:campaigns:0")]]));
+ }
+ async function reportTick(api:Api){
+  if(!d.totals)return false;
+  const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0)return false;
+  const p=await readReport(uid),clock=Date.now(),kind=dueReportKinds(clock,p,p.seen||{})[0];
+  if(!kind)return false;
+  const period=closedReportPeriod(kind,clock);
+  const n=await d.totals(uid,null,period.from,period.to),msg="📊 Rapport "+(kind==="daily"?"quotidien":"hebdomadaire")+" — campagnes\n"+period.from.slice(0,10)+" → "+period.to.slice(0,10)+" (fin exclue)\n"+reportCountsText(n);
+  // Reserve before Telegram write. An ambiguous response never causes automatic duplicate.
+  const reserved={...p,seen:{...p.seen,[kind]:period.slot},last_error:"Envoi non confirmé"};
+  await saveReport(uid,reserved);
+  try{const sent=await api("sendMessage",{chat_id:uid,text:msg,disable_web_page_preview:true});if(!eq(sent?.chat?.id,uid)||!Number.isSafeInteger(sent?.message_id))throw Error("Reçu absent");await saveReport(uid,{...reserved,last_error:null});}
+  catch{console.warn("cinex_private_report_uncertain");}
+  return true;
  }
  async function rows(uid?:number){
   const records=await db("settings",{key:"like."+META+"*",limit:100});
@@ -208,7 +255,7 @@ export function createCampaignEngine(d:Dependencies){
  const status=(c:R)=>({active:"🟢 Active",paused:"⏸ Suspendue",finished:"✅ Terminée",stopped:"⏹ Arrêtée",review:"⚠️ À vérifier"} as R)[c.status]||"À vérifier";
  async function show(api:Api,uid:number,page=0){
   const cs=(await rows(uid)).sort((a,b)=>Number(b.status==="active")-Number(a.status==="active")||String(a.name).localeCompare(String(b.name),"fr")),p=paginate(cs,page,8);
-  await say(api,uid,"📢 Campagnes automatiques — "+cs.length+"\nPour créer : choisis une liste SIMPLE, puis « Créer une campagne ». Les contenus doivent être autorisés pour les publications récurrentes.",kb([...p.rows.map(c=>[btn(status(c)+" · "+cut(c.name,35),"pub:campinfo:"+c.id)]),[...(p.page>0?[btn("◀","pub:campaigns:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:campaigns:"+(p.page+1))]:[]),btn("Mes listes","pub:lists")],[btn("➕ Nouvelle campagne","pub:campnew:0"),btn("📚 Bibliothèque","pub:camplibrary:0")],[btn("⏸ Suspendre toutes","pub:campall"),btn("Menu","pub:menu")]]));
+  await say(api,uid,"📢 Campagnes automatiques — "+cs.length+"\nPour créer : choisis une liste SIMPLE, puis « Créer une campagne ». Les contenus doivent être autorisés pour les publications récurrentes.",kb([...p.rows.map(c=>[btn(status(c)+" · "+cut(c.name,35),"pub:campinfo:"+c.id)]),[...(p.page>0?[btn("◀","pub:campaigns:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:campaigns:"+(p.page+1))]:[]),btn("Mes listes","pub:lists")],[btn("➕ Nouvelle campagne","pub:campnew:0"),btn("📚 Bibliothèque","pub:camplibrary:0")],[btn("📊 Rapports automatiques","pub:reportmenu")],[btn("⏸ Suspendre toutes","pub:campall"),btn("Menu","pub:menu")]]));
  }
  async function detail(api:Api,uid:number,c:R){
   const p=await payload(c),label=c.status==="active"?"Suspendre":"Reprendre";
@@ -340,6 +387,17 @@ export function createCampaignEngine(d:Dependencies){
   const n=await change(s,"campaign_dest",{...p,list:{...l,targets:selected}});await destinations(api,uid,n,page);return true;
  }
  async function handle(api:Api,uid:number,s:R|undefined,raw:string){
+  if(raw==="pub:reportmenu"){await reportMenu(api,uid);return true;}
+  const toggle=raw.match(/^pub:report(daily|weekly):([01])$/);
+  if(toggle){await locked(async()=>{const p=await readReport(uid);await saveReport(uid,{...p,[toggle[1]]:toggle[2]==="1"});});await reportMenu(api,uid);return true;}
+  const global=raw.match(/^pub:report(global|export):(\d+)$/);
+  if(global){
+   if(!d.totals)throw new Review("Rapport indisponible.");
+   const period=campaignReportPeriod(Number(global[2])),n=await d.totals(uid,null,period.from,period.to);
+   if(global[1]==="export"){await api("cinexReportDocument",{chat_id:uid,csv:reportCsv(n,period.from,period.to)});return true;}
+   const days=Number(global[2]);
+   await say(api,uid,"📊 Toutes les campagnes — "+period.label+"\n"+reportCountsText(n),kb([[btn("Aujourd’hui","pub:reportglobal:1"),btn("7 jours","pub:reportglobal:7")],[btn("30 jours","pub:reportglobal:30"),btn("Tout","pub:reportglobal:0")],[btn("Exporter CSV","pub:reportexport:"+days)],[btn("Retour","pub:reportmenu")]]));return true;
+  }
   const chooser=raw.match(/^pub:(campnew|camplibrary):(\d+)$/);
   if(chooser){
    const page=Number(chooser[2]),kind=chooser[1];
@@ -442,5 +500,5 @@ export function createCampaignEngine(d:Dependencies){
   }
   return false;
  }
- return {tick,allowed,start,textInput,confirm,handle,destinationAction};
+ return {tick,allowed,start,textInput,confirm,handle,destinationAction,reportTick};
 }

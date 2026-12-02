@@ -30,7 +30,7 @@ async function workspaceRpc(name:"cinex_save_draft_v16"|"cinex_restore_draft_v16
  if(!res.ok)throw new Review("Opération de sauvegarde ou de restauration refusée ; vérifie les destinations et l’état du brouillon.");
  return await res.json();
 }
-async function campaignTotals(uid:number,id:string,from:string|null,to:string|null){
+async function campaignTotals(uid:number,id:string|null,from:string|null,to:string|null){
  const res=await fetch(URL+"/rest/v1/rpc/cinex_campaign_totals_v134",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify({p_owner:uid,p_campaign:id,p_from:from,p_to:to}),signal:AbortSignal.timeout(10000)});
  if(!res.ok)throw new Review("Statistiques globales indisponibles.");
  return await res.json();
@@ -725,7 +725,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
+ try{if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}

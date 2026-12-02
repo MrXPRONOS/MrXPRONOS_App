@@ -381,3 +381,20 @@ Deno.test("simple public copies retain media and keyboard metadata, but video no
  eq(mutationCandidates(j,[r],inventory,"edit","item:7").length,0);
  eq(mutationCandidates(j,[r],inventory,"remove").length,1);
 });
+
+import {closedReportPeriod,dueReportKinds,reportCsv} from "./cinex-campaign.ts";
+Deno.test("automatic reports cover completed UTC periods and never repeat a reserved slot",()=>{
+ const clock=Date.parse("2026-12-07T08:00:00Z");
+ eq(closedReportPeriod("daily",clock),{from:"2026-12-06T00:00:00.000Z",to:"2026-12-07T00:00:00.000Z",slot:"2026-12-07"});
+ eq(closedReportPeriod("weekly",clock),{from:"2026-11-30T00:00:00.000Z",to:"2026-12-07T00:00:00.000Z",slot:"2026-12-07"});
+ eq(dueReportKinds(clock,{daily:true,weekly:true},{}),["daily","weekly"]);
+ eq(dueReportKinds(clock,{daily:true,weekly:true},{daily:"2026-12-07"}),["weekly"]);
+ eq(dueReportKinds(clock,{daily:false,weekly:false},{}),[]);
+ eq(dueReportKinds(clock+3600000,{daily:true,weekly:true},{}),[]);
+});
+Deno.test("private CSV reports contain only validated aggregate numeric counts",()=>{
+ const n={jobs:2,completed_jobs:1,partial_jobs:1,review_jobs:0,planned:12,confirmed:8,uncertain:1,pending:0,not_sent:3,failed_steps:2};
+ const csv=reportCsv(n,null,"2026-12-07T08:00:00Z");
+ eq(csv.split("\r\n")[1],";2026-12-07T08:00:00.000Z;2;1;1;0;12;8;1;0;3;2");
+ fails(()=>reportCsv({...n,confirmed:999},null,null));
+});
