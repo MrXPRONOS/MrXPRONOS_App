@@ -315,8 +315,8 @@ export function recoverableArchiveCopy(r:Row,poster:Row,videos:Row[],destination
  const positive=(x:unknown)=>Number.isSafeInteger(x)&&Number(x)>0;
  return r.stage==="saved"&&r.proof?.private_ready!==true&&r.proof?.video_attempt==="confirmed"&&r.proof?.media_unique===r.source_unique&&!!r.proof?.batch_id&&!!r.source_unique&&!!r.token&&eq(r.source_chat,poster.source_chat)&&eq(r.source_poster,poster.source_message)&&eq(r.destination_chat,destination)&&positive(r.archive_photo)&&positive(r.archive_video)&&r.archive_video>r.archive_photo&&videos.some(v=>eq(v.source_message,r.source_message)&&eq(v.source_chat,r.source_chat)&&v.unique===r.source_unique);
 }
-export function planArchiveAdditions(previous:Row[],videos:Row[],destination:any,verifiedRecovery:Row[]=[]){
- const reusable=previous.filter(r=>["published","deleted"].includes(r.stage)||(r.stage==="saved"&&r.proof?.private_ready===true)||verifiedRecovery.some(v=>eq(v.source_message,r.source_message)&&v.source_unique===r.source_unique&&eq(v.archive_video,r.archive_video)&&eq(v.archive_photo,r.archive_photo)&&eq(v.destination_chat,r.destination_chat)));
+export function planArchiveAdditions(previous:Row[],videos:Row[],destination:any){
+ const reusable=previous.filter(r=>["published","deleted"].includes(r.stage)||(r.stage==="saved"&&r.proof?.private_ready===true));
  if(reusable.length!==previous.length||reusable.some(r=>!eq(r.destination_chat,destination)||!r.archive_photo||!r.archive_video||!r.token))throw new Review("Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
  const already:Row[]=[],pending:Row[]=[];
  for(const v of videos){
@@ -602,8 +602,9 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
     if(!eq(edit?.chat?.id,source.chat_id)||!eq(edit?.message_id,p.source_message)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edit.caption||"")!==String(live.caption||"")||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Affiche originale ou boutons non confirmés.");
     await rememberKeyboard(edit);
    }
+   const recoveredCount=(work.recovered||[]).length;
    const currentIds=annotated.map((v:Row)=>v.source_message).filter((mid:any)=>selected.some(r=>eq(r.source_message,mid))&&!(work.recovered||[]).some((r:Row)=>eq(r.source_message,mid)));
-   await save({...work,phase:"delete",index:0,delete_ids:currentIds,public_urls:urls,removed:0,kept:0,notes});return null;
+   await save({...work,phase:"delete",index:0,delete_ids:currentIds,public_urls:urls,removed:0,kept:recoveredCount,notes:recoveredCount?[...notes,"Copies anciennes réconciliées ; originaux conservés."]:notes});return null;
   }catch(e){
    if(e instanceof Hold||classifyFailure(e)==="rate_limit")throw e;
    // Do not move past an uncertain mutation; no original is removed.
