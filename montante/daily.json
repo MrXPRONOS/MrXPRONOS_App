@@ -3,20 +3,15 @@
   "status": "no_pick",
   "selection": null,
   "frozen": false,
-  "reason": "nim_no_approved_candidate",
+  "reason": "nim_review_failed_HTTPError",
   "policy": "bsd-v2-montante-daily-1",
   "nim": {
     "model": "nvidia/nemotron-3-ultra-550b-a55b",
     "policy": "bsd-v2-montante-nim-review-v1",
     "checked": 1,
     "shortlisted": 1,
-    "reviewed": 1,
-    "approved": 0,
-    "status": "completed",
-    "limited_to_top_n_candidates": false,
-    "verdict_counts": {
-      "approve": 1
-    }
+    "reviewed": 0,
+    "status": "nim_review_failed_HTTPError"
   },
   "eligible_count": 0,
   "rejections": {}
