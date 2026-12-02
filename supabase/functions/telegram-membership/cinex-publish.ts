@@ -3,6 +3,7 @@ import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normaliz
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
 import { labelsFor, manualArchiveLabels, drainArchive } from "./cinex-archive.ts";
+import { createCampaignEngine } from "./cinex-campaign.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -140,9 +141,10 @@ async function listBy(uid:number,key:string){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
+const campaignEngine=createCampaignEngine({db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function showLists(api:Api,uid:number,page=0,query=""){
  const all=sortFavorites(await lists(uid)),ls=searchLists(all,query),p=paginate(ls,page);
- await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
+ await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish"),btn("📢 Campagnes","pub:campaigns:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
 }
 async function showDrafts(api:Api,uid:number,page=0){
  page=Math.min(10000,Math.max(0,Math.floor(page)||0));const size=10;
@@ -159,7 +161,7 @@ async function showCategories(api:Api,uid:number,page=0){
 }
 async function listMenu(api:Api,uid:number,l:R){
  await say(api,uid,l.name+"\n"+(l.mode==="smart"?"Intelligente":"Simple")+" · "+l.targets.length+" canaux\nNettoyage : "+(l.clean?"oui":"non")+" · Style : "+(l.style?"oui":"non")+(l.mode==="smart"?"\nVidéos : "+(l.hours?l.hours+" h":"permanentes"):""),kb([
- [btn("📤 Publier","pub:send:"+l.id),btn("✏️ Modifier","pub:edit:"+l.id)],
+ [btn("📤 Publier","pub:send:"+l.id),btn("✏️ Modifier","pub:edit:"+l.id)],...(l.mode==="simple"?[[btn("📢 Créer une campagne","pub:campsend:"+l.id)]]:[]),
  [btn(l.favorite?"Retirer des favoris":"⭐ Ajouter aux favoris","pub:fav:"+l.id+":"+(l.favorite?"0":"1")),btn(l.protected?"🔒 Déverrouiller":"🔒 Protéger","pub:lock:"+l.id+":"+(l.protected?"0":"1"))],[btn("📑 Dupliquer","pub:duplicate:"+l.id),btn("🗑 Supprimer la liste","pub:remove:"+l.id)],[btn("⬅️ Mes listes","pub:lists")]]));
 }
 async function editPanel(api:Api,s:R){
@@ -466,6 +468,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  let stats={...j.stats,notes:[...(j.stats?.notes||[])],completed:[...(j.stats?.completed||[])],failed_tasks:[...(j.stats?.failed_tasks||[])]};
  try{
   if(!await owner(api,j.owner_id))throw new Review("Propriétaire non confirmé.");
+  if(!await campaignEngine.allowed(j)){await updateJob(j,{state:j.cursor?"partial":"cancelled",stats:{...stats,notes:[...stats.notes,"Campagne suspendue, arrêtée ou destinations modifiées ; aucun nouvel envoi."]}});return;}
   if(stats.phase==="preflight"){
    const plan=preflightTargets(j.config),idx=Number(stats.preflight_cursor||0);
    try{
@@ -483,6 +486,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     await updateJob(j,{state:"review",stats});
     await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
    }
+   if(stats.campaign_id){stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,stats});return j.id;}
    stats.phase="preflight_ready";stats.preflight_at=now();
    await updateJob(j,{state:"queued",paused:true,stats});
    await say(api,j.owner_id,"✅ Prévol réussi : "+plan.length+" destinations vérifiées"+(j.config.mode==="smart"?", connexion CineRadar confirmée":"")+". Aucune diffusion n’a encore eu lieu.",kb([[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)],[btn("Annuler","pub:canceljob:"+j.id)]]));
@@ -508,7 +512,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{next=await tickInner(api,exact);if(!exact&&!next)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}finally{await releaseLease(lock);}
+ try{if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
@@ -535,7 +539,7 @@ async function preview(api:Api,s:R){
  const all=await channels(),selectedChannels=all.filter(c=>l.targets.some((id:any)=>eq(id,c.chat_id))),targets=selectedChannels.map(c=>c.title);
  const themes=[...new Set(selectedChannels.map(c=>channelTheme(c)))];
  const warnings=l.mode==="smart"&&themes.some(t=>["crypto","sport","autre"].includes(t))?"\n⚠️ Certains canaux ne sont pas classés cinéma : vérifie les destinataires.":"";
- await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+targets.slice(0,20).join(", ")+(targets.length>20?" …":"")+warnings+"\n"+notes.slice(0,12).join("\n")+"\n"+(l.mode==="smart"?"Archives permanentes. Suppression actuellement suspendue jusqu’à certification.":"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("👁 Examiner tous les contenus",action(s,"inspect","0"))],[btn("Modifier les destinataires du lot",action(s,"draftdest")),btn("Sauver le brouillon",action(s,"savedraft"))],[btn("⚙ Nettoyage : "+(l.clean?"oui":"non"),action(s,"draftclean")),btn("Style : "+(l.style?"oui":"non"),action(s,"draftstyle"))],[btn("✅ Vérifier avant publication",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],[btn("↩ Revenir au lot",action(s,"resume"))],[btn("❌ Annuler","pub:cancel")]]));
+ await say(api,s.owner_id,"Aperçu : "+l.name+"\n"+items.length+" messages · "+l.targets.length+" canaux\n"+targets.slice(0,20).join(", ")+(targets.length>20?" …":"")+warnings+"\n"+notes.slice(0,12).join("\n")+"\n"+(l.mode==="smart"?"Archives permanentes. Suppression actuellement suspendue jusqu’à certification.":"Copie sans mention Transféré")+"\nConfirmer implique que tu détiens les droits de republication.",kb([[btn("👁 Examiner tous les contenus",action(s,"inspect","0"))],[btn("Modifier les destinataires du lot",action(s,"draftdest")),btn("Sauver le brouillon",action(s,"savedraft"))],[btn("⚙ Nettoyage : "+(l.clean?"oui":"non"),action(s,"draftclean")),btn("Style : "+(l.style?"oui":"non"),action(s,"draftstyle"))],[btn("✅ Vérifier avant publication",action(s,"confirm"))],[btn("🗓 Programmer (UTC)",action(s,"schedule"))],...(l.mode==="simple"?[[btn("📢 Créer une campagne récurrente",action(s,"campaignstart"))]]:[]),[btn("↩ Revenir au lot",action(s,"resume"))],[btn("❌ Annuler","pub:cancel")]]));
 }
 export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(update.my_chat_member)return trackChannelMembership(update,api);
@@ -543,10 +547,10 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(m?.chat?.type!=="private")return false;
  const uid=cb?.from?.id||m.from?.id;if(uid!==m.chat.id||!Number.isSafeInteger(uid))return false;
  const txt=String(m.text||"").trim(),cmd=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
+ const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
- if(!relevant&&(!current||!["name","collect","schedule","reschedule","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m))))return false;
+ if(!relevant&&(!current||!["name","collect","schedule","reschedule","campaign_schedule","campaign_name","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
  if(!await owner(api,uid))return false;
  if(["pub:control","pub:pause","pub:resume"].includes(String(raw))){
@@ -599,6 +603,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const ordered=recent?[recent,...available.filter(l=>l.id!==last)]:available;
   await say(api,uid,"⚡ Publication rapide\nChoisis une liste enregistrée. Les réglages sont réutilisés.",kb([...ordered.slice(0,12).map(l=>[btn((l.id===last?"🕘 ":l.favorite?"⭐ ":"")+shorten(l.name,38)+" · "+l.targets.length,"pub:send:"+l.id)]),[btn("Toutes les listes","pub:lists"),btn("Créer une liste","pub:quicknew")]]));return true;
  }
+ if(await campaignEngine.handle(api,uid,s,String(raw)))return true;
  if(raw==="pub:backupnew"){
   const created=await workspaceRpc("cinex_backup_lists_v18",{p_owner:uid,p_reason:"manual"});
   await say(api,uid,created?"✅ Sauvegarde créée dans la base privée.":"Aucune liste active à sauvegarder.",kb([[btn("Voir les sauvegardes","pub:backups:0")]]));return true;
@@ -796,7 +801,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    ...(["review","partial"].includes(j.state)?[[btn("Relancer les échecs sûrs","pub:retryjob:"+j.id)],...(j.stats?.phase==="publish"?[[btn("Choisir un canal à relancer","pub:retrychoose:"+j.id+":0")]]:[])]:[]),
    ...(canRescheduleJob(j)?[[btn("🗓 Modifier la date","pub:resched:"+j.id)]]:[]),[btn("📊 Rapport par canal","pub:report:"+j.id+":0")],[btn("Voir les échéances","pub:expiry:"+j.id+":0"),btn("Journal","pub:journal:"+j.id+":0")],[btn("Dupliquer le contenu","pub:clonejob:"+j.id)],[btn("Actualiser","pub:job:"+j.id),btn("Retour","pub:history")]]));return true;
  }
- const top=String(raw).match(/^pub:(list|send|edit|duplicate|remove|delete):([a-f0-9-]{36})$/);
+ const top=String(raw).match(/^pub:(list|send|campsend|edit|duplicate|remove|delete):([a-f0-9-]{36})$/);
  if(top){
   const l=await listBy(uid,top[2]);if(!l){await say(api,uid,"Liste introuvable.");return true;}
   if(top[1]==="list"){await listMenu(api,uid,l);return true;}
@@ -804,7 +809,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(top[1]==="remove"){await say(api,uid,"Supprimer la liste "+l.name+" ? Les publications existantes restent intactes.",kb([[btn("Confirmer","pub:delete:"+l.id),btn("Annuler","pub:list:"+l.id)]]));return true;}
   if(top[1]==="delete"){const rows=await db("lists",{id:"eq."+l.id,owner_id:"eq."+uid,protected:"eq.false",active:"eq.true"},"PATCH",{active:false,updated_at:now()});if(rows.length!==1)throw new Review("Liste protégée ou modifiée.");await showLists(api,uid);return true;}
   if(["edit","duplicate"].includes(top[1])&&s&&s.state!=="idle"){await say(api,uid,"Un brouillon est actif. Termine-le ou annule-le.");return true;}
-  if(top[1]==="send"){if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon existe. Annule-le explicitement avant un nouveau lot.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"collect",{list:l,items:[]});try{await db("settings",{on_conflict:"key"},"POST",{key:"last_publication_list:"+uid,value:l.id},"resolution=merge-duplicates,return=minimal");}catch{console.warn("cinex_last_list_not_saved");}await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document. /bouton Nom | https://adresse pour ajouter un bouton au dernier message.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("❌ Annuler","pub:cancel")]]));return true;}
+  if(top[1]==="send"||top[1]==="campsend"){if(top[1]==="campsend"&&l.mode!=="simple")throw new Review("Choisis une liste simple pour la campagne.");if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon existe. Annule-le explicitement avant un nouveau lot.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"collect",{list:l,items:[],...(top[1]==="campsend"?{campaign_intent:true}:{})});try{await db("settings",{on_conflict:"key"},"POST",{key:"last_publication_list:"+uid,value:l.id},"resolution=merge-duplicates,return=minimal");}catch{console.warn("cinex_last_list_not_saved");}await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document. /bouton Nom | https://adresse pour ajouter un bouton au dernier message.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("❌ Annuler","pub:cancel")]]));return true;}
   const p={...l};delete p.owner_id;delete p.updated_at;delete p.active;
   if(top[1]==="duplicate"){delete p.id;p.favorite=false;p.protected=false;p.name=shorten(l.name,52)+" copie";}s=await begin(uid,"edit",p);await editPanel(api,s);return true;
  }
@@ -841,6 +846,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  }
  if(s.state==="list_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"idle",{list_query:txt.slice(0,80)});await showLists(api,uid,0,s.payload.list_query);return true;}
  if(s.state==="channel_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"edit",{...s.payload,search:txt.slice(0,80)});await selectChannels(api,s,0);return true;}
+ if(!relevant&&m.text&&await campaignEngine.textInput(api,uid,s,txt))return true;
  if(s.state==="reschedule"&&!relevant&&m.text){
   if(cmd==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Programmation conservée.",kb([[btn("Retour","pub:job:"+s.payload.job_id)]]));return true;}
   const j=(await db("jobs",{id:"eq."+s.payload.job_id,owner_id:"eq."+uid,limit:1}))[0];
@@ -875,7 +881,9 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    }
   }
   if(op==="discard"&&s.state!=="idle"){await change(s,"idle",{},true);await say(api,uid,"Brouillon abandonné.");await showLists(api,uid);return true;}
-  if(op==="finish"&&s.state==="collect"){s=await change(s,"preview",p);await preview(api,s);return true;}
+  if(op==="finish"&&s.state==="collect"){if(p.campaign_intent){await campaignEngine.start(api,s);return true;}s=await change(s,"preview",p);await preview(api,s);return true;}
+  if(op==="campaignstart"&&["preview","campaign_review"].includes(s.state)){await campaignEngine.start(api,s);return true;}
+  if(op==="campaignok"&&s.state==="campaign_review"){await campaignEngine.confirm(api,uid,s);return true;}
   if(op==="resume"&&s.state==="preview"){s=await change(s,"collect",p);await say(api,uid,"Tu peux ajouter du contenu.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
   if(["draftclean","draftstyle"].includes(op)&&s.state==="preview"){const k=op==="draftclean"?"clean":"style";s=await change(s,"preview",{...p,list:{...p.list,[k]:!p.list[k]},mass_confirmed:false});await preview(api,s);return true;}
   if(op==="inspect"&&s.state==="preview"){const ix=Math.max(0,Math.min(p.items.length-1,Number(v)||0)),item=p.items[ix];await say(api,uid,"Contenu "+(ix+1)+"/"+p.items.length,kb([[btn("◀",action(s,"inspect",String(Math.max(0,ix-1)))),btn("▶",action(s,"inspect",String(Math.min(p.items.length-1,ix+1))))],[btn("Retirer ce contenu",action(s,"removeitem",String(item.id))),btn("Modifier son texte",action(s,"edittext",String(item.id)))],...(p.list.mode==="smart"&&item.kind==="poster"?[[btn("Nombre attendu d’épisodes/parties",action(s,"expected",String(item.id)))],[btn("Associer manuellement",action(s,"manualgroup",String(item.id)))]]:[]),[btn("Retour à l’aperçu",action(s,"preview"))]]));await sendItem(api,uid,item,p.list,item.custom_buttons?.length?kb(item.custom_buttons.map((b:R)=>[b])):undefined);return true;}
@@ -964,7 +972,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(s.state==="collect"&&!cb){
   if(cmd==="/annuler"||cmd==="/annuler_archivage"){await say(api,uid,"Abandonner le brouillon ?",kb([[btn("Confirmer",action(s,"discard")),btn("Conserver","pub:keepdraft")]]));return true;}
   if(cmd.startsWith("/bouton ")){const parts=cmd.slice(8).split("|").map(x=>x.trim());if(parts.length!==2||!parts[0]||parts[0].length>60||!/^https:\/\/[^\s]+$/.test(parts[1]))throw new Review("Format : /bouton Nom | https://adresse");const items=s.payload.items||[];if(s.payload.list.mode!=="simple"||!items.length)throw new Review("Ajoute un contenu dans une liste simple avant le bouton.");const i=items[items.length-1],buttons=i.custom_buttons||[];if(buttons.length>=8)throw new Review("Maximum 8 boutons personnalisés.");await change(s,"collect",{...s.payload,items:[...items.slice(0,-1),{...i,custom_buttons:[...buttons,{text:parts[0],url:parts[1]}]}]});await say(api,uid,"Bouton ajouté au dernier message.");return true;}
-  if(cmd==="/terminer"||txt==="✅ Terminer et archiver"){s=await change(s,"preview",s.payload);await preview(api,s);return true;}
+  if(cmd==="/terminer"||txt==="✅ Terminer et archiver"){if(s.payload.campaign_intent){await campaignEngine.start(api,s);return true;}s=await change(s,"preview",s.payload);await preview(api,s);return true;}
   if(cmd.startsWith("/"))return false;
   const i=normalizedItem(m);if(!i){await say(api,uid,"Message non pris en charge ou protégé.");return true;}
   const items=s.payload.items||[];if(items.some((x:R)=>x.id===i.id))return true;
