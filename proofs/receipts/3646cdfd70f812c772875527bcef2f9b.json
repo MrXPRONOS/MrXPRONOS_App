@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-ef5cbf5ffcab0d14:1X",
+    "recorded_at_utc": "2026-12-02T09:12:49+00:00",
+    "kickoff_utc": "2026-12-02T20:15:00+00:00",
+    "fixture": {
+      "home_team": "Newcastle United",
+      "away_team": "Manchester United",
+      "league": "English Premier League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 79.1,
+      "odds": 1.41,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "c9398a7cb19552ebf6fed26d085e6f38a7c061f1deb08a394926a1746415f7a8"
+}
