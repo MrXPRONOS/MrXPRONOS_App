@@ -812,7 +812,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     if((e instanceof RetryRead||!(e instanceof Review)&&classifyFailure(e)==="uncertain")&&await deferRead(j,stats,"preflight:"+idx))return;
     stats.notes.push(e instanceof Review?e.message:"Prévol indisponible.");
     await updateJob(j,{state:"review",stats});
-    await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
+    if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats});else await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
    }
    if(stats.auto_confirm){if(stats.scheduled_at&&Date.parse(stats.scheduled_at)<=Date.now())throw new Review("Horaire déjà passé ; aucune diffusion.");stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,run_at:stats.scheduled_at||now(),stats});if(!stats.scheduled_at)return j.id;return;}
    if(stats.campaign_id){stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,stats});return j.id;}
@@ -834,15 +834,18 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   const done=j.cursor+1>=ts.length;
   if(done)delete stats.retry_chat;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed||stats.completed.length<ts.length?"partial":"complete"):"queued",stats});
-  if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
+   if(done&&stats.campaign_id)await campaignEngine.notice(api,{...j,state:stats.failed||stats.completed.length<ts.length?"partial":"complete",stats});
+   else if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
   else return j.id;
- }catch(e){await updateJob(j,{state:"review",stats:{...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]}}).catch(()=>{});}
+ }catch(e){const failure={...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]};
+  try{await updateJob(j,{state:"review",stats:failure});if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats:failure});}catch{console.warn("cinex_job_review_not_confirmed");}
+ }
 }
 async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
+ try{if(!exact)try{await campaignEngine.tick(api);}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
