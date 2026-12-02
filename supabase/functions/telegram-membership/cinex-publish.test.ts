@@ -469,3 +469,16 @@ Deno.test("category suggestions rank relevant lists first, then recent, favorite
  eq(listUsage({count:4},0),{count:5,last_at:"1970-01-01T00:00:00.000Z"});
  eq(listUsage({count:-5},0).count,1);
 });
+
+
+import {campaignNoticeText} from "./cinex-campaign.ts";
+Deno.test("campaign notifications suppress successful occurrences by default and group distinct anomalies",()=>{
+ const job={state:"complete",config:{name:"Test"},stats:{completed:[0,1],failed_tasks:[],notes:[]}};
+ eq(campaignNoticeText(job),null);
+ if(!campaignNoticeText(job,true)?.includes("Étapes confirmées : 2"))throw Error("success count");
+ const partial={...job,state:"partial",stats:{completed:[0,0],failed_tasks:[1,1,2],notes:["Erreur A","Erreur A","Erreur B"]}};
+ const text=campaignNoticeText(partial)!;
+ if(!text.includes("Étapes confirmées : 1")||!text.includes("échec : 2")||text.split("Erreur A").length!==2||!text.includes("Erreur B"))throw Error("aggregate anomaly");
+ eq(campaignNoticeText({...job,state:"cancelled"}),null);
+ eq(campaignNoticeText({...job,state:"running"}),null);
+});
