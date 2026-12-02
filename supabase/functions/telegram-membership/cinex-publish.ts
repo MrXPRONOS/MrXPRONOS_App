@@ -179,7 +179,8 @@ async function showDrafts(api:Api,uid:number,page=0){
  await say(api,uid,"📁 Brouillons — page "+(page+1)+(rows.length?"":"\nAucun brouillon sauvegardé."),kb([...rows.slice(0,size).map(d=>[btn(shorten(String(d.payload?.list?.name||"Brouillon"),30)+" · "+(d.payload?.items?.length||0)+" messages","pub:draft:"+d.id)]),[...(page>0?[btn("◀","pub:drafts:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:drafts:"+(page+1))]:[]),btn("Retour","pub:lists")]]));
 }
 async function draftTargets(api:Api,s:R,page=0){
- const allowed=s.payload.list.source_list_ids?new Set(combinePublicationLists(await selectedSourceLists(s.owner_id,s.payload.list),await channels(),s.owner_id).targets):null;
+ const base=s.payload.list.film_entry?await listBy(s.owner_id,s.payload.list.id):undefined;
+ const allowed=s.payload.list.film_entry?new Set((base?.targets||[]).map(String)):s.payload.list.source_list_ids?new Set(combinePublicationLists(await selectedSourceLists(s.owner_id,s.payload.list),await channels(),s.owner_id).targets):null;
  const rows=(await channels()).filter(c=>c.role==="distribution"&&(!allowed||allowed.has(String(c.chat_id)))),p=paginate(rows,page,10),selected=new Set((s.payload.target_edit||[]).map(String));
  await say(api,s.owner_id,"Destinataires de CE lot : "+selected.size+" · page "+(p.page+1)+"/"+p.pages+"\nLa liste enregistrée ne sera pas modifiée.",kb([...p.rows.map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"drafttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"draftpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"draftpage",String(p.page+1)))]:[])],[btn("Valider",action(s,"draftdestok")),btn("Annuler",action(s,"draftdestcancel"))]].filter(row=>row.length)));
 }
@@ -214,6 +215,8 @@ function classify(m:R){
  if(m.photo?.length){const f=m.photo.at(-1);return {kind:"poster",file:f.file_id,unique:f.file_unique_id};}
  if(m.video||m.document){if(!media(m))return null;const f=m.video||m.document;const video=!!m.video||String(f.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(f.file_name||"");
  return {kind:video?"video":"document",media_type:m.video?"video":"document",method:m.video?"sendVideo":"sendDocument",file:f.file_id,unique:f.file_unique_id,name:f.file_name||"",size:f.file_size||0};}
+ const other=["animation","audio","video_note"].find(k=>!!m[k]);
+ if(other){const f=media(m);if(!f)return null;return {...f,kind:"video",method:other==="animation"?"sendAnimation":other==="audio"?"sendAudio":"sendVideoNote"};}
  if(m.text)return {kind:"text"};
  return null;
 }
@@ -294,8 +297,10 @@ async function sendItem(api:Api,chat:any,i:R,l:R,markup?:R){
   if(!c.text)throw new Review("Texte vide après nettoyage.");
   return api("sendMessage",{chat_id:chat,text:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{entities:c.entities}),disable_web_page_preview:true,disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
  }
- const method=i.kind==="poster"?"sendPhoto":i.method||"sendDocument",param=method==="sendPhoto"?"photo":method==="sendVideo"?"video":"document";
- return api(method,{chat_id:chat,[param]:i.file,caption:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{caption_entities:c.entities}),disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
+ const method=i.kind==="poster"?"sendPhoto":i.method||"sendDocument",params:Record<string,string>={sendPhoto:"photo",sendVideo:"video",sendDocument:"document",sendAnimation:"animation",sendAudio:"audio",sendVideoNote:"video_note"};
+ const param=params[method];if(!param||!i.file)throw new Review("Type de fichier non autorisé.");
+ if(method==="sendVideoNote"&&c.text)throw new Review("Une note vidéo ne peut pas contenir de description.");
+ return api(method,{chat_id:chat,[param]:i.file,...(method==="sendVideoNote"?{}:{caption:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{caption_entities:c.entities})}),disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
 }
 
 export function verifiedUrlButtons(expected:R,actual:R|undefined){
@@ -311,7 +316,7 @@ function verifyMessage(m:R,i:R,chat:any,markup?:R,l?:R){
  const actual=String(i.kind==="text"?m?.text??"":m?.caption??"");if(actual.replace(/\s+/g," ").trim()!==visible.replace(/\s+/g," ").trim())throw new Review("Texte Telegram différent du contenu validé.");}
  if(!m?.message_id||!eq(m.chat?.id,chat))throw new Review("Reçu Telegram non confirmé.");
  if(i.kind==="poster"&&!m.photo?.some((p:R)=>p.file_unique_id===i.unique))throw new Review("Affiche copiée non identique.");
- if(["video","document"].includes(i.kind)){const f=m.video||m.document;if(f?.file_unique_id!==i.unique||(i.size&&f.file_size!==i.size))throw new Review("Fichier copié non identique.");}
+ if(["video","document"].includes(i.kind)){const f=i.method==="sendAnimation"?m.animation:i.method==="sendAudio"?m.audio:i.method==="sendVideoNote"?m.video_note:i.method==="sendVideo"?m.video:i.method==="sendDocument"?m.document:m.video||m.document;if(f?.file_unique_id!==i.unique||(i.size&&f.file_size!==i.size))throw new Review("Fichier copié non identique.");}
  if(markup){if(!verifiedUrlButtons(markup,m.reply_markup))throw new Review("Boutons, ordre ou couleurs non confirmés.");}
 }
 function privateLink(chat:any,mid:any){return "https://t.me/c/"+String(chat).slice(4)+"/"+mid;}
@@ -1016,7 +1021,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(op==="draftdestok"||op==="draftdestcancel"){
     const targets=op==="draftdestok"?p.target_edit:p.list.targets;
     if(!targets?.length)throw new Review("Sélectionne au moins un canal.");
-    const list={...p.list,targets};if(list.source_list_ids&&!snapshotTargetsAllowed(list,await selectedSourceLists(uid,list),await channels(),uid))throw new Review("Destination hors des listes sélectionnées.");preflightTargets(list);const next:R={...p,list,mass_confirmed:false};delete next.target_edit;
+    const list={...p.list,targets};if(list.film_entry&&!filmConfigAllowed(list,await listBy(uid,list.id),await channels(),uid))throw new Review("Destinations hors du profil cinéma.");if(list.source_list_ids&&!snapshotTargetsAllowed(list,await selectedSourceLists(uid,list),await channels(),uid))throw new Review("Destination hors des listes sélectionnées.");preflightTargets(list);const next:R={...p,list,mass_confirmed:false};delete next.target_edit;
     s=await change(s,"preview",next,true);await preview(api,s);return true;
    }
   }
