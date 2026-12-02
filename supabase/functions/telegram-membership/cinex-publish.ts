@@ -1,4 +1,4 @@
-import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists, inferContentCategory, suggestedDraftTargets, nextUtcTime, schedulingChoices, archiveMediaDiagnostic } from "./cinex-manager-ui.ts";
+import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists, inferContentCategory, suggestedDraftTargets, nextUtcTime, schedulingChoices, archiveMediaDiagnostic, webhookHealth, schedulerHealth, bundleRegistryHealth, shouldRunDailyHealth } from "./cinex-manager-ui.ts";
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
@@ -611,6 +611,35 @@ async function d1(sql:string,params:any[]=[]){
  const p=await r.json();if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review("Registre CineRadar indisponible (quota ou connexion).");
  return p.result[0].results||[];
 }
+const HEALTH_KEY="cinex_system_health_v2";
+async function systemHealthSnapshot(api:Api){
+ const clock=Date.now(),ctl=await safetyState(),inventory=await channels(),cached=await channelHealthRows();
+ let webhook="unknown",radar="unknown",registry="unknown";
+ try{webhook=webhookHealth(await api("getWebhookInfo",{}),URL.replace(/\/$/,"")+"/functions/v1/telegram-membership",clock);}catch{}
+ try{
+  const res=await fetch("https://cinecanaux-bot.cinecanaux-xpronos.workers.dev/health",{signal:AbortSignal.timeout(7000)});
+  const h=await res.json();radar=res.ok&&h?.archiveBundles===true&&h?.database===true?"ok":"degraded";
+  if(radar==="ok"){
+   const sample=(await d1("SELECT (SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled') AS delivery, (SELECT rights_attested FROM cine_archive_bundles WHERE status='published' ORDER BY updated_at DESC LIMIT 1) AS rights, (SELECT CASE WHEN json_valid(items_json) THEN json_array_length(items_json) ELSE -1 END FROM cine_archive_bundles WHERE status='published' ORDER BY updated_at DESC LIMIT 1) AS sample_count"))[0];
+   registry=bundleRegistryHealth(sample);
+  }
+ }catch{}
+ const fresh=inventory.filter(c=>{const h=cached.get(String(c.chat_id)),t=Date.parse(h?.checked_at||"");return Number.isFinite(t)&&t<=clock&&clock-t<=24*3600000;});
+ const insufficient=fresh.filter(c=>["limited","inaccessible"].includes(cached.get(String(c.chat_id))?.status)).length;
+ return {checked_at:now(),webhook,radar,registry,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
+}
+function systemHealthText(h:R){
+ const label=(x:unknown)=>({ok:"OK",unknown:"Non confirmé",invalid:"Incohérent",limited:"Limité",degraded:"Dégradé",stale:"Inactif ou en retard",suspended:"Suspendu",no_sample:"Aucun ensemble à examiner"} as R)[String(x)]||"Non confirmé";
+ return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur : "+label(h.cron)+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
+}
+async function systemHealthTick(api:Api){
+ const last=await setting(HEALTH_KEY);let previous:R|undefined;try{previous=last?JSON.parse(last):undefined;}catch{}
+ if(!shouldRunDailyHealth(previous?.checked_at))return;
+ const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0)return;
+ const h=await systemHealthSnapshot(api);
+ await setSetting(HEALTH_KEY,JSON.stringify(h));
+ if(await setting("cinex_system_health_report")==="true")await say(api,uid,systemHealthText(h),kb([[btn("État technique","pub:systemhealth")]])).catch(()=>console.warn("cinex_health_report_uncertain"));
+}
 async function radarStock(api:Api){
  const rs=await d1("SELECT stock_chat_id,radar_bot_id FROM cine_private_stock_config WHERE singleton=1 AND ready=1 LIMIT 1");
  if(rs.length!==1)throw new Review("Stock CineRadar non validé.");
@@ -903,7 +932,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{if(!exact)try{await expireCampaignCopies(api);}catch{console.warn("cinex_campaign_expiry_deferred");}if(!exact)try{await campaignEngine.tick(api);}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
+ try{if(!exact)try{await expireCampaignCopies(api);}catch{console.warn("cinex_campaign_expiry_deferred");}if(!exact)try{await campaignEngine.tick(api);}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);await systemHealthTick(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
@@ -969,11 +998,21 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
   if(raw==="pub:pause")await setSetting("manager_paused","true");
   if(raw==="pub:resume")await setSetting("manager_paused","false");
-  const ctl=await safetyState();await say(api,uid,"⚙️ Contrôle\nPublications : "+(ctl.paused?"suspendues":"autorisées")+"\nSuppression automatique : "+(ctl.deleteHeld?"suspendue (preuve directe à certifier)":"sous contrôle")+"\nAnciennes rotations : "+(ctl.legacyHeld?"suspendues":"actives")+"\nQuota Telegram : "+(ctl.cooldown>Date.now()?new Date(ctl.cooldown).toISOString():"normal"),kb([[btn("⏸ Suspendre","pub:pause"),btn("▶ Reprendre les publications","pub:resume")],[btn("Signatures d’archive","pub:arcsign")],[btn("🏠 Menu","pub:menu")]]));return true;
+  const ctl=await safetyState();await say(api,uid,"⚙️ Contrôle\nPublications : "+(ctl.paused?"suspendues":"autorisées")+"\nSuppression automatique : "+(ctl.deleteHeld?"suspendue (preuve directe à certifier)":"sous contrôle")+"\nAnciennes rotations : "+(ctl.legacyHeld?"suspendues":"actives")+"\nQuota Telegram : "+(ctl.cooldown>Date.now()?new Date(ctl.cooldown).toISOString():"normal"),kb([[btn("⏸ Suspendre","pub:pause"),btn("▶ Reprendre les publications","pub:resume")],[btn("Signatures d’archive","pub:arcsign"),btn("🩺 État technique","pub:systemhealth")],[btn("🏠 Menu","pub:menu")]]));return true;
  }
  if(relevant){const ar=await fetch(URL+"/rest/v1/cinex_archive_sessions?owner_id=eq."+uid+"&state=in.(collecting,choosing,running)&select=state",{headers:{apikey:KEY,Authorization:"Bearer "+KEY}});if(!ar.ok)throw Error("archive_session_check_failed");if((await ar.json()).length){await say(api,uid,"Un archivage est actif. Termine-le ou utilise /annuler_archivage avant de publier.");return true;}}
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
+ if(raw==="pub:systemhealth"||raw==="pub:systemrefresh"||raw==="pub:systemreporton"||raw==="pub:systemreportoff"){
+  if(raw==="pub:systemreporton"||raw==="pub:systemreportoff")await setSetting("cinex_system_health_report",raw==="pub:systemreporton"?"true":"false");
+  let h:R|undefined;try{const v=await setting(HEALTH_KEY);h=v?JSON.parse(v):undefined;}catch{}
+  // Use the persisted daily snapshot by default; manual refresh is rate bounded.
+  if(!h||raw==="pub:systemrefresh"&&Date.now()-Date.parse(h.checked_at)>5*60000){
+   h=await systemHealthSnapshot(api);await setSetting(HEALTH_KEY,JSON.stringify(h));
+  }
+  const enabled=await setting("cinex_system_health_report")==="true";
+  await say(api,uid,systemHealthText(h)+"\nRapport privé quotidien à 08 h : "+(enabled?"activé":"désactivé"),kb([[btn("Actualiser (5 min min.)","pub:systemrefresh")],[btn(enabled?"Désactiver le rapport":"Activer le rapport",enabled?"pub:systemreportoff":"pub:systemreporton")],[btn("Retour","pub:control")]]));return true;
+ }
  if(raw==="pub:menu"){await say(api,uid,"🎬 MR XPRONOS — Menu principal"+(s&&s.state!=="idle"?"\nUn brouillon est conservé.":""),menu);return true;}
  if(/^pub:inventory:\d+$/.test(String(raw))){await showInventory(api,uid,Number(String(raw).split(":").at(-1)));return true;}
  const profileAction=String(raw).match(/^pub:channelprofile:(-100\d{10,})$/);
