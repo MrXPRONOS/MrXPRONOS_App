@@ -231,7 +231,7 @@ export async function checkBundleAccess(api:Api,chats:string[]){
  if(gate?.value!=="1")throw new Review("Téléchargements CinéRadar suspendus.");
  for(const chat of new Set(chats)){
   const c=await api("getChat",{chat_id:chat}),m=await api("getChatMember",{chat_id:chat,user_id:Number(config.radar_bot_id)});
-  if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
+  if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||m?.user?.id!==Number(config.radar_bot_id)||m.user.is_bot!==true||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
  }
 }
 export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
