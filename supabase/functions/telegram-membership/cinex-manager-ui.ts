@@ -152,7 +152,7 @@ export function snapshotTargetsAllowed(config:R,current:R[],inventory:R[],owner:
 
 // One-time film publication uses the authorized smart list's library/profile,
 // but never changes the saved list's temporary/permanent setting.
-export function filmPublicationConfig(list:R,inventory:R[],owner:unknown,target?:string){
+export function filmPublicationConfig(list:R,inventory:R[],owner:unknown,target?:string):R&{targets:string[];hours:null;film_entry:true}{
  if(!list.active||String(list.owner_id)!==String(owner)||list.mode!=="smart"||!Array.isArray(list.targets)||!inventory.some(c=>c.role==="archive"&&String(c.chat_id)===String(list.archive_chat)))throw Error("Vidéothèque ou profil non autorisé.");
  const targets=target===undefined?list.targets.map(String):[String(target)];
  if(targets.some((id:string)=>!list.targets.some((x:unknown)=>String(x)===id)))throw Error("Canal absent du profil.");
