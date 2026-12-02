@@ -351,3 +351,33 @@ Deno.test("global campaign reports reject missing or inconsistent delivery total
  fails(()=>reportCountsText({...n,confirmed:12}));fails(()=>reportCountsText({...n,uncertain:-1}));
  fails(()=>reportCountsText({...n,planned:"12"}));
 });
+
+import {publicCopyProof,mutationCandidates} from "./cinex-publish.ts";
+Deno.test("public mutation proofs never authorize archive, stock or legacy temporary originals",()=>{
+ const chat=inventory[0].chat_id,archive=inventory[3].chat_id,poster={id:1,kind:"poster",unique:"poster",method:"sendPhoto"},m={message_id:23,date:Math.floor(Date.now()/1000)};
+ const j={id:"job",state:"complete",config:{mode:"smart",bundle_v2:true,archive_chat:archive,targets:[chat]}};
+ const keyboard={inline_keyboard:[[{text:"Voir",url:"https://t.me/test/1",style:"success"}]]};
+ const proof=publicCopyProof(j,chat,"g0:poster",poster,m,keyboard);
+ eq(proof?.buttons,keyboard.inline_keyboard);
+ eq(publicCopyProof(j,archive,"g0:poster",poster,m,keyboard),null);
+ eq(publicCopyProof(j,chat,"g0:v0",{...poster,kind:"video"},m),null);
+ eq(publicCopyProof({...j,config:{...j.config,bundle_v2:false}},chat,"g0:poster",poster,m,keyboard),null);
+ const receipt={job_id:"job",chat_id:chat,item_key:"g0:poster",stage:"confirmed",message_id:23,proof:{public_copy:proof}};
+ eq(mutationCandidates(j,[receipt],inventory,"edit","g0:poster").length,1);
+ eq(mutationCandidates(j,[receipt],inventory,"edit","g1:poster").length,0);
+ eq(mutationCandidates(j,[{...receipt,chat_id:archive}],inventory,"remove").length,0);
+ eq(mutationCandidates(j,[{...receipt,stage:"reserved"}],inventory,"edit","g0:poster").length,0);
+ eq(mutationCandidates(j,[{...receipt,proof:{}}],inventory,"edit","g0:poster").length,0);
+ eq(mutationCandidates(j,[{...receipt,proof:{public_copy:proof,withdrawn_at:"done"}}],inventory,"remove").length,0);
+ eq(mutationCandidates(j,[receipt],inventory,"remove",undefined,Date.now()+49*3600000).length,0);
+ eq(mutationCandidates({...j,state:"running"},[receipt],inventory,"edit","g0:poster").length,0);
+});
+Deno.test("simple public copies retain media and keyboard metadata, but video notes cannot be text-edited",()=>{
+ const chat=inventory[0].chat_id,j={id:"job",state:"complete",config:{mode:"simple",targets:[chat]}};
+ const m={message_id:22,date:Math.floor(Date.now()/1000)},i={id:7,kind:"video",unique:"u1",method:"sendVideoNote"};
+ const proof=publicCopyProof(j,chat,"item:7",i,m);
+ eq(proof?.method,"sendVideoNote");
+ const r={job_id:j.id,chat_id:chat,item_key:"item:7",stage:"confirmed",message_id:m.message_id,proof:{public_copy:proof}};
+ eq(mutationCandidates(j,[r],inventory,"edit","item:7").length,0);
+ eq(mutationCandidates(j,[r],inventory,"remove").length,1);
+});
