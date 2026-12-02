@@ -31,7 +31,7 @@ async function workspaceRpc(name:"cinex_save_draft_v16"|"cinex_restore_draft_v16
  return await res.json();
 }
 const btn=(text:string,callback_data:string)=>({text,callback_data});
-const kb=(inline_keyboard:R[][])=>({inline_keyboard});
+const kb=(inline_keyboard:R[][])=>({inline_keyboard:inline_keyboard.filter(row=>row.length>0)});
 async function say(api:Api,uid:number,text:string,markup:R=menu){return api("sendMessage",{chat_id:uid,text:text.slice(0,3900),reply_markup:markup,disable_web_page_preview:true});}
 async function owner(api:Api,uid:number){return isOwner(api,uid);}
 
@@ -268,13 +268,22 @@ async function sendItem(api:Api,chat:any,i:R,l:R,markup?:R){
  const method=i.kind==="poster"?"sendPhoto":i.method||"sendDocument",param=method==="sendPhoto"?"photo":method==="sendVideo"?"video":"document";
  return api(method,{chat_id:chat,[param]:i.file,caption:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{caption_entities:c.entities}),disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
 }
+
+export function verifiedUrlButtons(expected:R,actual:R|undefined){
+ const wanted=expected?.inline_keyboard,got=actual?.inline_keyboard;
+ if(!Array.isArray(wanted)||!Array.isArray(got)||wanted.length!==got.length)return false;
+ return wanted.every((row:R[],i:number)=>Array.isArray(got[i])&&row.length===got[i].length&&row.every((b:R,k:number)=>{
+  const a=got[i][k];return !!a&&a.url===b.url&&a.text===b.text&&(a.style||"")===(b.style||"")&&(a.icon_custom_emoji_id||"")===(b.icon_custom_emoji_id||"");
+ }));
+}
+
 function verifyMessage(m:R,i:R,chat:any,markup?:R,l?:R){
  if(l){const expected=content(i,l,i.kind==="text"?4096:1024);const visible=expected.parse_mode?expected.text.replace(/<\/?(?:b|i|blockquote)>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&"):expected.text;
  const actual=String(i.kind==="text"?m?.text??"":m?.caption??"");if(actual.replace(/\s+/g," ").trim()!==visible.replace(/\s+/g," ").trim())throw new Review("Texte Telegram différent du contenu validé.");}
  if(!m?.message_id||!eq(m.chat?.id,chat))throw new Review("Reçu Telegram non confirmé.");
  if(i.kind==="poster"&&!m.photo?.some((p:R)=>p.file_unique_id===i.unique))throw new Review("Affiche copiée non identique.");
  if(["video","document"].includes(i.kind)){const f=m.video||m.document;if(f?.file_unique_id!==i.unique||(i.size&&f.file_size!==i.size))throw new Review("Fichier copié non identique.");}
- if(markup){const urls=new Set((m.reply_markup?.inline_keyboard||[]).flat().map((b:R)=>b.url));if(!markup.inline_keyboard.flat().every((b:R)=>urls.has(b.url)))throw new Review("Boutons non confirmés.");}
+ if(markup){if(!verifiedUrlButtons(markup,m.reply_markup))throw new Review("Boutons, ordre ou couleurs non confirmés.");}
 }
 function privateLink(chat:any,mid:any){return "https://t.me/c/"+String(chat).slice(4)+"/"+mid;}
 async function rescueButton(api:Api,all:R[],source:R){
@@ -283,7 +292,7 @@ async function rescueButton(api:Api,all:R[],source:R){
  if(candidates.length!==1)return null;
  try{const c=await api("getChat",{chat_id:candidates[0].chat_id});
   if(!eq(c.id,candidates[0].chat_id)||c.type!=="channel"||c.username||!/^https:\/\/t\.me\/(?:\+|joinchat\/)[A-Za-z0-9_-]{12,}$/.test(String(c.invite_link||"")))return null;
-  return {text:"📢 Canal de secours",url:c.invite_link};
+  return {text:"🛟 Rejoindre le canal secours",url:c.invite_link,style:"danger"};
  }catch{return null;}
 }
 
@@ -358,7 +367,7 @@ async function processTask(api:Api,j:R,t:R){
  if(t.kind==="simple"){
   await checkChannel(api,c,"distribution");
   for(const i of t.items){
-   const existing=!l.clean&&i.markup?.inline_keyboard?.every((r:R[])=>r.every(b=>b.url))?i.markup.inline_keyboard:[];
+   const existing=!l.clean&&i.markup?.inline_keyboard?.every((r:R[])=>r.every(b=>typeof b.url==="string"&&/^https:\/\/[^\s]+$/.test(b.url)))?i.markup.inline_keyboard.map((r:R[])=>r.map(b=>({text:b.text,url:b.url,...(["primary","success","danger"].includes(b.style)?{style:b.style}:{}),...(b.icon_custom_emoji_id?{icon_custom_emoji_id:b.icon_custom_emoji_id}:{})}))):[];
    const buttons=[...existing,...(i.custom_buttons||[]).map((b:R)=>[b])];const markup=buttons.length?kb(buttons):undefined;
    await receipt(j,t.chat,"item:"+i.id,()=>sendItem(api,t.chat,i,l,markup),i,markup);
   }
@@ -391,9 +400,9 @@ async function processTask(api:Api,j:R,t:R){
   for(let n=0;n<vs.length;n++){
    const a=proofs.find(x=>x.item_key===key("v"+n));
    if(!a?.proof?.download)throw new Review("Archive incomplète : un téléchargement manque.");
-   links.push([{text:"⬇️ "+label(vs[n],n,vs.length),url:a.proof.download}]);
+   links.push([{text:"⬇️ "+label(vs[n],n,vs.length),url:a.proof.download,style:"success"}]);
   }
-  links.push([{text:"📢 Canal principal",url:"https://t.me/"+handle.slice(1)},{text:"📁 Dossier",url:FOLDER}]);
+  links.push([{text:"📢 Canal principal",url:"https://t.me/"+handle.slice(1),style:"primary"},{text:"📁 Dossier",url:FOLDER,style:"primary"}]);
   if(ap.proof?.buttons)return;
   const edited=await api("editMessageReplyMarkup",{chat_id:l.archive_chat,message_id:ap.message_id,reply_markup:kb(links)});
   verifyMessage(edited,poster,l.archive_chat,kb(links));
@@ -408,11 +417,11 @@ async function processTask(api:Api,j:R,t:R){
  for(let n=0;n<vs.length;n++){
   const a=proofs.find(x=>x.item_key===key("v"+n));
   if(!a||!/^https:\/\/t\.me\/CineRadarFr_Bot\?start=d_[A-Za-z0-9_-]{24}$/.test(a.proof?.download||""))throw new Review("Archive ou téléchargement manquant.");
-  markup.push([{text:"▶️ "+label(vs[n],n,vs.length),url:privateLink(l.archive_chat,a.message_id)},{text:"⬇️ Télécharger",url:a.proof.download}]);videos.push(a);
+  markup.push([{text:"▶️ "+label(vs[n],n,vs.length),url:privateLink(l.archive_chat,a.message_id),style:"success"},{text:"⬇️ Télécharger",url:a.proof.download,style:"success"}]);videos.push(a);
  }
  if(t.kind==="smart_poster"){
   const rescue=await rescueButton(api,all,c);if(rescue)markup.push([rescue]);
-  markup.push([{text:"📁 Rejoindre le dossier",url:FOLDER}]);
+  markup.push([{text:"📁 Rejoindre le dossier",url:FOLDER,style:"primary"}]);
   await receipt(j,t.chat,key("poster"),()=>sendItem(api,t.chat,poster,l,kb(markup)),poster,kb(markup));
   return;
  }
@@ -865,6 +874,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a&&a[1]!==nonce(s)){await say(api,uid,"Ce menu a expiré. Ouvre /listes.");return true;}
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
+  if(await campaignEngine.destinationAction(api,uid,s,op,v))return true;
   if(op==="savedraft"&&["collect","preview","schedule"].includes(s.state)){
    if(!(p.items||[]).length)throw new Review("Ajoute au moins un contenu.");
    await workspaceRpc("cinex_save_draft_v16",{p_owner:uid,p_nonce:s.nonce,p_revision:s.revision});await say(api,uid,"✅ Brouillon sauvegardé. Tu peux en commencer un autre.");await showDrafts(api,uid);return true;
