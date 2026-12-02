@@ -141,7 +141,7 @@ async function listBy(uid:number,key:string){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-const campaignEngine=createCampaignEngine({db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
+const campaignEngine=createCampaignEngine({db,channels,listBy,lists,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function showLists(api:Api,uid:number,page=0,query=""){
  const all=sortFavorites(await lists(uid)),ls=searchLists(all,query),p=paginate(ls,page);
  await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish"),btn("📢 Campagnes","pub:campaigns:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
@@ -360,6 +360,10 @@ function tasks(j:R){
   ...l.targets.flatMap((chat:any)=>[{kind:"smart_poster",g,i,chat},...g.videos.map((_:R,n:number)=>({kind:"smart_video",g,i,n,chat}))])
  ]);
 }
+function simpleMarkup(i:R,l:R){
+const existing=!l.clean&&i.markup?.inline_keyboard?.every((r:R[])=>r.every(b=>typeof b.url==="string"&&/^https:\/\/[^\s]+$/.test(b.url)))?i.markup.inline_keyboard.map((r:R[])=>r.map(b=>({text:b.text,url:b.url,...(["primary","success","danger"].includes(b.style)?{style:b.style}:{}),...(b.icon_custom_emoji_id?{icon_custom_emoji_id:b.icon_custom_emoji_id}:{})}))):[];
+   const buttons=[...existing,...(i.custom_buttons||[]).map((b:R)=>[b])];return buttons.length?kb(buttons):undefined;
+}
 async function processTask(api:Api,j:R,t:R){
  const l=j.config,all=await channels(),c=all.find(x=>eq(x.chat_id,t.chat));
  if(!c)throw new Review("Canal absent de l’inventaire.");
@@ -367,8 +371,7 @@ async function processTask(api:Api,j:R,t:R){
  if(t.kind==="simple"){
   await checkChannel(api,c,"distribution");
   for(const i of t.items){
-   const existing=!l.clean&&i.markup?.inline_keyboard?.every((r:R[])=>r.every(b=>typeof b.url==="string"&&/^https:\/\/[^\s]+$/.test(b.url)))?i.markup.inline_keyboard.map((r:R[])=>r.map(b=>({text:b.text,url:b.url,...(["primary","success","danger"].includes(b.style)?{style:b.style}:{}),...(b.icon_custom_emoji_id?{icon_custom_emoji_id:b.icon_custom_emoji_id}:{})}))):[];
-   const buttons=[...existing,...(i.custom_buttons||[]).map((b:R)=>[b])];const markup=buttons.length?kb(buttons):undefined;
+   const markup=simpleMarkup(i,l);
    await receipt(j,t.chat,"item:"+i.id,()=>sendItem(api,t.chat,i,l,markup),i,markup);
   }
   return;
@@ -600,9 +603,9 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const pending=rows.filter(j=>j.state==="queued"&&!j.paused&&Date.parse(j.run_at)>Date.now()).sort((a,b)=>Date.parse(a.run_at)-Date.parse(b.run_at));
   await say(api,uid,"📊 Tableau de bord — 200 derniers lots maximum\nListes actives : "+ls.length+" · favorites : "+ls.filter(l=>l.favorite).length+"\nCanaux de diffusion vérifiés OK : "+accessible+"/"+cs.filter(c=>c.role==="distribution").length+"\nEn attente : "+count.queued+" · en cours : "+count.running+"\nTerminés : "+count.complete+" · partiels : "+count.partial+"\nÀ vérifier : "+count.review+" · suspendus : "+count.paused+"\nAnnulés : "+count.cancelled+"\nProchaine programmation connue : "+(pending[0]?.run_at||"aucune"),kb([[btn("Actives","pub:active:0"),btn("Historique","pub:history")],[btn("Permissions","pub:inventory:0"),btn("Mes listes","pub:lists")],[btn("Actualiser","pub:dashboard"),btn("Menu","pub:menu")]]));return true;
  }
- if(raw==="pub:quicknew"){
+ if(raw==="pub:quicknew"||raw==="pub:campquick"){
   if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon est ouvert. Termine-le ou annule-le.");return true;}
-  s=await begin(uid,"edit",{name:"",mode:"simple",targets:[],clean:false,style:false,silent:false,quick_create:true});
+  s=await begin(uid,"edit",{name:"",mode:"simple",targets:[],clean:false,style:false,silent:false,quick_create:true,...(raw==="pub:campquick"?{campaign_create:true}:{})});
   await selectChannels(api,s,0);return true;
  }
  if(raw==="pub:quickpublish"){
@@ -932,7 +935,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="signatures"){await change(s,"signatures",p);await say(api,uid,"Signatures actuelles : "+(normalizeSignatures(p.cleanup_signatures).join("\n")||"aucune")+"\nEnvoie une signature exacte par ligne ; - pour vider ; /annuler pour conserver. Les crédits restent protégés.");return true;}
   if(op==="name"){await change(s,"name",p);await say(api,uid,"Envoie le nouveau nom.");return true;}
   if(op==="type"){await say(api,uid,"Choisis le type de liste",kb([[btn("Simple",action(s,"mode","simple"))],[btn("Intelligente",action(s,"mode","smart"))]]));return true;}
-  if(op==="mode"&&["simple","smart"].includes(v)){s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.hours||24):null});await editPanel(api,s);return true;}
+  if(op==="mode"&&["simple","smart"].includes(v)){if(p.campaign_create&&v!=="simple")throw new Review("Les campagnes utilisent une liste simple.");s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.hours||24):null});await editPanel(api,s);return true;}
   if(op==="autoname"){
    const name=suggestedListName(p.targets,await channels(),await lists(uid));s=await change(s,"edit",{...p,name});await editPanel(api,s);return true;
   }
@@ -974,7 +977,15 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    const all=await channels();if(!p.targets.every((id:any)=>all.some(c=>eq(c.chat_id,id)&&c.role==="distribution")))throw new Review("Canal invalide.");
    if(p.mode==="smart"&&!all.some(c=>eq(c.chat_id,p.archive_chat)&&c.role==="archive"))throw new Review("Vidéothèque invalide.");
    const data={owner_id:uid,name:p.name,mode:p.mode,targets:p.targets,archive_chat:p.mode==="smart"?p.archive_chat:null,hours:p.mode==="smart"?p.hours:null,clean:!!p.clean,style:!!p.style,silent:!!p.silent,cleanup_signatures:normalizeSignatures(p.cleanup_signatures),...(!p.id?{favorite:false,protected:false}:{}),updated_at:now()};
-   if(p.id)await db("lists",{id:"eq."+p.id,owner_id:"eq."+uid},"PATCH",data);else await db("lists",{},"POST",data);
+   if(p.campaign_create){
+     if(p.id||p.mode!=="simple")throw new Review("Une campagne nécessite une nouvelle liste simple.");
+     const result=await db("lists",{on_conflict:"id"},"POST",{...data,id:s.nonce},"resolution=ignore-duplicates,return=representation");
+     const l=result[0]||await listBy(uid,s.nonce);
+     if(!l||l.mode!=="simple"||!eq(l.owner_id,uid)||JSON.stringify(l.targets.map(String).sort())!==JSON.stringify(p.targets.map(String).sort()))throw new Review("Liste non confirmée.");
+     s=await change(s,"collect",{list:l,items:[],campaign_intent:true},true);
+     await say(api,uid,"✅ Liste créée : "+l.name+"\nEnvoie maintenant les publicités à programmer.",kb([[btn("✅ Terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));return true;
+    }
+    if(p.id)await db("lists",{id:"eq."+p.id,owner_id:"eq."+uid},"PATCH",data);else await db("lists",{},"POST",data);
    await change(s,"idle",{});await say(api,uid,"✅ Liste enregistrée.");await showLists(api,uid);return true;
   }
   return true;
