@@ -1,4 +1,4 @@
-import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists, inferContentCategory, suggestedDraftTargets, nextUtcTime, schedulingChoices, archiveMediaDiagnostic, webhookHealth, schedulerHealth, bundleRegistryHealth, shouldRunDailyHealth } from "./cinex-manager-ui.ts";
+import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists, inferContentCategory, suggestedDraftTargets, nextUtcTime, schedulingChoices, archiveMediaDiagnostic, webhookHealth, schedulerHealth, bundleRegistryHealth, shouldRunDailyHealth, validDraftSchedule, verifiedPostingMember } from "./cinex-manager-ui.ts";
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
@@ -374,7 +374,7 @@ async function checkChannel(api:Api,c:R,role:string,deleteNeeded=false){
  const info=await readTelegram(api,"getChat",{chat_id:c.chat_id});
  if(!eq(info.id,c.chat_id)||info.type!=="channel"||info.has_protected_content||c.role!==role||(role==="archive"&&info.username))throw new Review("Canal invalide ou protégé.");
  const m=await readTelegram(api,"getChatMember",{chat_id:c.chat_id,user_id:BOT});
- if(m.status!=="creator"&&(m.status!=="administrator"||!m.can_post_messages||(deleteNeeded&&!m.can_delete_messages)))throw new Review("Permissions insuffisantes : "+c.title);
+ if(!verifiedPostingMember(m,BOT,deleteNeeded))throw new Review("Identité du bot ou permissions insuffisantes : "+c.title);
  return info;
 }
 async function sendItem(api:Api,chat:any,i:R,l:R,markup?:R){
@@ -433,12 +433,12 @@ export function campaignCopyExpiryProof(j:R,chat:unknown,key:string,m:R,copy:R|n
  if(!hours)return {};
  if(j.config?.mode!=="simple"||!j.stats?.campaign_id||!/^[a-f0-9-]{36}$/.test(String(j.stats.campaign_id))||!Number.isInteger(hours)||hours<1||hours>47||!copy||copy.version!==1||!Array.isArray(j.config.targets)||!j.config.targets.some((id:unknown)=>eq(id,chat))||eq(j.config.archive_chat,chat)||!Number.isSafeInteger(m.message_id)||m.message_id<=0||copy.created_at!==m.date||m.chat?.type!=="channel"||!eq(m.chat?.id,chat)||!validChannelId(chat)||!/^item:\d+$/.test(key)||!Number.isSafeInteger(copy.created_at)||copy.created_at<=0)throw new Review("Preuve d’échéance publicitaire non confirmée.");
  const due=new Date(copy.created_at*1000+hours*3600000).toISOString();
- return {campaign_expiry_state:"pending",campaign_expiry_due_at:due,campaign_expiry_hours:hours,campaign_expiry_id:j.stats.campaign_id};
+ return {campaign_expiry_state:"pending",campaign_expiry_due_at:due,campaign_expiry_hours:hours,campaign_expiry_id:j.stats.campaign_id,campaign_expiry_chat_id:String(chat),campaign_expiry_message_id:m.message_id};
 }
 export function campaignExpiryDecision(j:R|undefined,r:R,inventory:R[],clock=Date.now()){
  const p=r.proof,copy=p?.public_copy,h=p?.campaign_expiry_hours;
  if(!j||j.config?.mode!=="simple"||!j.stats?.campaign_id||!eq(j.id,r.job_id)||!eq(j.stats.campaign_id,p?.campaign_expiry_id)||j.config.campaign_expiry_hours!==h||!Number.isInteger(h)||h<1||h>47||r.stage!=="confirmed"||copy?.version!==1||!Number.isSafeInteger(r.message_id)||r.message_id<=0||!validChannelId(r.chat_id)||!Array.isArray(j.config.targets)||!j.config.targets.some((id:unknown)=>eq(id,r.chat_id))||eq(j.config.archive_chat,r.chat_id)||!inventory.some(c=>eq(c.chat_id,r.chat_id)&&c.role==="distribution")||!/^item:\d+$/.test(r.item_key)||!Array.isArray(j.items)||!j.items.some((i:R)=>r.item_key==="item:"+i.id&&i.kind===copy.kind&&(i.unique||null)===(copy.unique||null)))return "review";
- if(!Number.isSafeInteger(copy.created_at)||copy.created_at!==p.date||(copy.unique||null)!==(p.unique||null))return "review";
+ if(p.campaign_expiry_chat_id!==String(r.chat_id)||p.campaign_expiry_message_id!==r.message_id||!Number.isSafeInteger(copy.created_at)||copy.created_at!==p.date||(copy.unique||null)!==(p.unique||null))return "review";
  if(p.withdrawn_at)return "deleted";
  const sent=Number(copy.created_at)*1000,due=Date.parse(p.campaign_expiry_due_at||"");
  if(!Number.isFinite(sent)||sent<=0||!Number.isFinite(due)||due!==sent+h*3600000||clock<sent)return "review";
@@ -468,7 +468,7 @@ async function expireCampaignCopies(api:Api){
   const locked=await patch(r,"pending","running",{campaign_expiry_started_at:now()});
   if(!locked)continue;
   try{
-   if(campaignExpiryDecision(j,locked,inventory)!=="eligible"){await patch(locked,"running","review",{campaign_expiry_note:"Délai dépassé avant retrait."});continue;}
+   if(!await campaignExpiryEnabled()||campaignExpiryDecision(j,locked,inventory)!=="eligible"){await patch(locked,"running","review",{campaign_expiry_note:"Délai dépassé avant retrait."});continue;}
    if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})!==true)throw new Review("Retrait non confirmé.");
    if(!await patch(locked,"running","deleted",{withdrawn_at:now(),campaign_expiry_note:null}))throw new Review("Reçu de retrait non confirmé.");
   }catch(e){
@@ -950,6 +950,7 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  background((async()=>{if(!data.job&&await drainArchive(api))return;await tick(api,data.job);})());return response(200);}catch{return response(503);}
 }
 async function queueDraft(api:Api,uid:number,s:R,auto:boolean){const p=s.payload;
+   if(!validDraftSchedule(p.run_at)){await say(api,uid,"La date du brouillon a expiré ou est invalide. Choisis un nouvel horaire ou explicitement la publication immédiate.",kb([[btn("Reprogrammer",action(s,"schedule"))],[btn("Annuler","pub:cancel")]]));return true;}
    const base=await listBy(uid,p.list.id);if(!base)throw new Review("Liste supprimée ou indisponible ; aucune diffusion.");
     if(p.list.category_rule&&!p.list.source_list_ids&&(base.category_rule!==p.list.category_rule||!Array.isArray(p.list.targets)||p.list.targets.some((id:unknown)=>!base.targets.some((x:unknown)=>eq(x,id)))))throw new Review("Destinations dynamiques modifiées ; recrée le brouillon.");
    if(p.list.film_entry&&!filmConfigAllowed(p.list,base,await channels(),uid))throw new Review("Profil cinéma modifié ou non autorisé.");
