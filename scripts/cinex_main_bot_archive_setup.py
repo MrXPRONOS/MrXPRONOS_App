@@ -32,6 +32,7 @@ COMMANDS = [
     {"command":"statut_archivage","description":"Voir le résultat de l’archivage"},
     {"command":"droits_archivage","description":"Vérifier les droits du bot"},
     {"command":"journal_archivage","description":"Historique des opérations d’archivage"},
+    {"command":"actualiser_archives","description":"Vérifier et actualiser les anciennes affiches"},
     {"command":"signatures_source","description":"Signatures promotionnelles par canal"},
     {"command":"reprendre_archivage","description":"Reprendre un ancien lot partiel"},
     {"command":"associer","description":"Confirmer manuellement les titres ambigus"},
