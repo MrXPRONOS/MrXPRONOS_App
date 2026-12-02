@@ -199,6 +199,8 @@ export function createCampaignEngine(d:Dependencies){
   if(!campaignTargetsValid(p.config,l,await channels())){
    await save({...c,status:"review",next_at:null,last_error:"Liste ou destinations modifiées."});return;
   }
+  const overlapping=await db("jobs",{owner_id:"eq."+uid,"stats->>campaign_slot":"eq."+slot,id:"neq."+id,limit:100});
+  if(overlapping.some(j=>j.state!=="cancelled"&&Array.isArray(j.config?.targets)&&p.config.targets.some((x:unknown)=>j.config.targets.some((y:unknown)=>eq(x,y))))){await save({...c,status:"review",next_at:null,last_error:"Conflit réel avec une autre campagne sur le même créneau."});return;}
   const items=campaignItems(p.items,c.schedule.rotation,c.runs||0,slot);assertContent(items,p.config);preflightTargets(p.config);
   const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:p.config.id,config:p.config,items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot}},"resolution=ignore-duplicates,return=representation");
   if(!result.length){const j=(await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];if(!j||j.stats?.campaign_id!==c.id||j.stats?.campaign_slot!==slot)throw new Review("Occurrence non confirmée.");}
