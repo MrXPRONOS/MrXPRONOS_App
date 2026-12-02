@@ -296,3 +296,20 @@ Deno.test("multi-list publication deduplicates destinations and preserves primar
  const smart={...a,mode:"smart",archive_chat:inventory[3].chat_id,hours:null};
  fails(()=>combinePublicationLists([smart,{...smart,id:b.id,hours:24}],inventory,42));
 });
+
+import {effectiveCampaignConfig} from "./cinex-campaign.ts";
+Deno.test("dynamic campaigns expand only opted-in owner lists and preserve fixed snapshots",()=>{
+ const a={id:"11111111-1111-4111-a111-111111111111",owner_id:42,active:true,name:"A",mode:"simple",targets:[inventory[0].chat_id]};
+ const b={...a,id:"22222222-2222-4222-a222-222222222222",name:"B",targets:[inventory[1].chat_id]};
+ const config=combinePublicationLists([a,b],inventory,42);
+ const expanded=[a,{...b,targets:[inventory[1].chat_id,inventory[2].chat_id]}];
+ eq(effectiveCampaignConfig(config,expanded,inventory,false)?.targets,config.targets);
+ eq(effectiveCampaignConfig(config,expanded,inventory,true)?.targets,inventory.slice(0,3).map(c=>c.chat_id));
+ eq(effectiveCampaignConfig(config,[a,{...b,active:false}],inventory,true),null);
+ eq(effectiveCampaignConfig(config,[a,{...b,targets:[inventory[4].chat_id]}],inventory,true),null);
+ eq(effectiveCampaignConfig(config,[a],inventory,true),null);
+ const clock=Date.parse("2026-12-02T01:00:00Z");
+ eq(parseCampaignSchedule("quotidien 08:00 destinations=dynamiques",clock)?.dynamicTargets,true);
+ eq(parseCampaignSchedule("quotidien 08:00 destinations=fixes",clock)?.dynamicTargets,undefined);
+ eq(parseCampaignSchedule("quotidien 08:00 destinations=all",clock),null);
+});
