@@ -738,6 +738,20 @@ async function closeBatch(api:Api,s:Row){
  if(!n){await send(api,s.owner_id,"Le lot a changé. Réessaie /terminer.",MENU);return;}
  if(missing.length)await nextChoice(api,n);else await launch(api,n);
 }
+// One bounded reconciliation pass, only for groups skipped for the exact
+// confirmed-copy condition. Never restart a completed group or replay inflight writes.
+export function archiveReconciliationTargets(notes:unknown,groupCount:number):number[]{
+ if(!Array.isArray(notes)||!Number.isSafeInteger(groupCount)||groupCount<1)return [];
+ return [...new Set(notes.flatMap((n:unknown)=>{
+  const m=typeof n==="string"?/^Affiche (\d+) : Archive antérieure incertaine ou destination différente : réconciliation nécessaire\.$/.exec(n):null;
+  const i=m?Number(m[1])-1:-1;
+  return Number.isSafeInteger(i)&&i>=0&&i<groupCount?[i]:[];
+ }))].sort((a,b)=>a-b);
+}
+function nextArchiveCursor(payload:Row,i:number,total:number){
+ const targets=payload.reconciliation_targets;
+ return Array.isArray(targets)?targets.find((n:number)=>n>i)??total:i+1;
+}
 async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
  const plan=groupItems(s.payload.items||[]);
  let current=s,result={...s.payload.result,notes:[...(s.payload.result?.notes||[])]};
@@ -755,6 +769,12 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
   if(current.payload.rights_ack!==true)throw new Review("Confirme les droits de republication avant archivage.");
   const i=Number(current.payload.cursor||0);
   if(i>=plan.groups.length){
+   const targets=current.payload.reconciliation_targets===undefined?archiveReconciliationTargets(result.notes,plan.groups.length):[];
+   if(targets.length){
+    const n=await cas(current,{payload:{...current.payload,reconciliation_targets:targets,cursor:targets[0],work:null,result,continuation:crypto.randomUUID()}});
+    if(!n)throw new Review("Relais de réconciliation impossible.");
+    return n;
+   }
    const final=await cas(current,{state:result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,continuation:null}});
    if(final)await send(api,s.owner_id,"✅ Traitement terminé.\n"+stateText(final),MENU);return;
   }
@@ -763,8 +783,9 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
   const r=await archiveGroupStep(api,source,d,g,s.batch_id,s.owner_id,current.payload.work,save);
   if(r){
    for(const k of ["saved","removed","kept","already"])result[k]=(result[k]||0)+r[k];
+   if(Array.isArray(current.payload.reconciliation_targets))result.notes=result.notes.filter((x:string)=>x!=="Affiche "+(i+1)+" : Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
    if(Array.isArray(r.notes))result.notes.push(...r.notes);
-   const n=await cas(current,{payload:{...current.payload,result,cursor:i+1,work:null}});
+   const n=await cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null}});
    if(!n)throw new Review("Session modifiée pendant traitement.");current=n;
   }
   return await handoff();
@@ -774,7 +795,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
   }
   if(e instanceof Review&&!current.payload.work&&current.payload.rights_ack===true){
    const i=Number(current.payload.cursor||0),g=plan.groups[i];
-   if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await cas(current,{payload:{...current.payload,result,cursor:i+1,work:null}});if(n){current=n;return await handoff();}}
+   if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null}});if(n){current=n;return await handoff();}}
   }
   const message=e instanceof Review?e.message:e instanceof TelegramFailure?"Telegram a refusé "+e.method+" (code "+e.code+"). Aucun renvoi incertain.":"Interruption : aucun renvoi automatique ni suppression non vérifiée.";
   const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes.filter((x:string)=>!archiveRadarUnavailable(x)),message]},continuation:null}});
