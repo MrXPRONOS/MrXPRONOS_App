@@ -1,5 +1,39 @@
 [
   {
+    "slug": "5782a24bdd10fe01",
+    "title": "Mercato L2 : Clinton Njie de retour en France ?",
+    "summary": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
+    "summary_short": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
+    "content": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
+    "paragraphs": [
+      "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......"
+    ],
+    "key_points": [
+      "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......"
+    ],
+    "telegram_summary": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
+    "link": "https://www.maxifoot.fr/ligue-2/clinton-njie-de-retour-en-france-foot-468809.htm",
+    "source_url": "https://www.maxifoot.fr/ligue-2/clinton-njie-de-retour-en-france-foot-468809.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5782a24bdd10fe01",
+    "published": "2026-12-02T18:50:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/468809.webp",
+    "source_image": "https://news.maxifoot.fr/amp/468809.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "ff833e25a210d883",
     "title": "Arsenal : Ezri Konsa prévient William Saliba",
     "summary": "Le retour de William Saliba pourrait redistribuer les cartes au sein de la défense d’Arsenal. Recruté cet été en provenance d’Aston Villa pour 64 millions d’euros afin de pallier la longue absence de (…)",
@@ -198,13 +232,49 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
+  },
+  {
+    "slug": "bbd249393b58a74b",
+    "title": "CAF Awards 2026 : découvrez le palmarès complet de cette nouvelle édition",
+    "summary": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+    "summary_short": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+    "content": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent. Retrouvez ici tous les lauréats et les nommés de la cuvée 2026.",
+    "paragraphs": [
+      "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent. Retrouvez ici tous les lauréats et les nommés de la cuvée 2026."
+    ],
+    "key_points": [
+      "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria.",
+      "Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+      "Retrouvez ici tous les lauréats et les nommés de la cuvée 2026."
+    ],
+    "telegram_summary": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+    "link": "https://www.france24.com/fr/sports/20261202-caf-awards-2026-palmares-complet",
+    "source_url": "https://www.france24.com/fr/sports/20261202-caf-awards-2026-palmares-complet",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbd249393b58a74b",
+    "published": "2026-12-02T17:00:43+00:00",
+    "image": "https://s.france24.com/media/display/98aaa568-ee63-11f1-967f-f9cf020caef6/w:1024/p:16x9/AFP-20251120-84JW6ZP-v1-HighRes-FblMarAfrCafAwards.jpg",
+    "source_image": "https://s.france24.com/media/display/98aaa568-ee63-11f1-967f-f9cf020caef6/w:1024/p:16x9/AFP-20251120-84JW6ZP-v1-HighRes-FblMarAfrCafAwards.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "74f745c2b901ff99",
@@ -300,7 +370,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -364,7 +434,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -406,6 +476,42 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "7916d78ef8ed22c3",
+    "title": "Ballon d'Or africain en direct : le Maroc déjà récompense... Qui sera sacré meilleur joueur ?",
+    "summary": "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, se tient mercredi au Théâtre national de Lagos au Nigéria. Qui de Achraf Hakimi, Brahim Diaz, Ismael Saibari, Pape Gueye ou Sadio Mané sera sacré Ballon d'Or africain ?",
+    "summary_short": "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, se tient mercredi au Théâtre national de Lagos au Nigéria. Qui de Achraf Hakimi, Brahim Diaz, Ismael Saibari, Pape Gueye ou Sadio Mané sera sacré Ballon d'Or africain ?",
+    "content": "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, se tient mercredi au Théâtre national de Lagos au Nigéria. Qui de Achraf Hakimi, Brahim Diaz, Ismael Saibari, Pape Gueye ou Sadio Mané sera sacré Ballon d'Or africain ? Suivez la cérémonie en direct à partir de 19 h (heure de Paris).",
+    "paragraphs": [
+      "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, se tient mercredi au Théâtre national de Lagos au Nigéria. Qui de Achraf Hakimi, Brahim Diaz, Ismael Saibari, Pape Gueye ou Sadio Mané sera sacré Ballon d'Or africain ? Suivez la cérémonie en direct à partir de 19 h (heure de Paris)."
+    ],
+    "key_points": [
+      "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, se tient mercredi au Théâtre national de Lagos au Nigéria.",
+      "Qui de Achraf Hakimi, Brahim Diaz, Ismael Saibari, Pape Gueye ou Sadio Mané sera sacré Ballon d'Or africain ?",
+      "Suivez la cérémonie en direct à partir de 19 h (heure de Paris)."
+    ],
+    "telegram_summary": "La cérémonie des CAF Awards, qui décerne le titre de meilleur joueur africain, se tient mercredi au Théâtre national de Lagos au Nigéria. Qui de Achraf Hakimi, Brahim Diaz, Ismael Saibari, Pape Gueye ou Sadio Mané sera sacré Ballon d'Or africain ?",
+    "link": "https://www.france24.com/fr/sports/20261202-caf-awards-enirect-ballon-or-africain-mane-hakimi",
+    "source_url": "https://www.france24.com/fr/sports/20261202-caf-awards-enirect-ballon-or-africain-mane-hakimi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7916d78ef8ed22c3",
+    "published": "2026-12-02T16:00:25+00:00",
+    "image": "https://s.france24.com/media/display/46807766-ee5b-11f1-b659-f9cf020caef6/w:1024/p:16x9/AFP-20220721-32F643P-v1-HighRes-FblAfr2022Award.jpg",
+    "source_image": "https://s.france24.com/media/display/46807766-ee5b-11f1-b659-f9cf020caef6/w:1024/p:16x9/AFP-20220721-32F643P-v1-HighRes-FblAfr2022Award.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "c59d31d4118b3d66",
@@ -510,40 +616,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "139194a5db375422",
-    "title": "Mercato : Clinton Njie prêt à de gros sacrifices financiers pour faire son retour en France",
-    "summary": "Clinton Njie est libre depuis son départ du Rapid Bucarest en 2025.",
-    "summary_short": "Clinton Njie est libre depuis son départ du Rapid Bucarest en 2025.",
-    "content": "Clinton Njie est libre depuis son départ du Rapid Bucarest en 2025.",
-    "paragraphs": [
-      "Clinton Njie est libre depuis son départ du Rapid Bucarest en 2025."
-    ],
-    "key_points": [
-      "Clinton Njie est libre depuis son départ du Rapid Bucarest en 2025."
-    ],
-    "telegram_summary": "Clinton Njie est libre depuis son départ du Rapid Bucarest en 2025.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-clinton-njie-pret-a-de-gros-sacrifices-financiers-pour-faire-son-retour-en-france-547722.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-clinton-njie-pret-a-de-gros-sacrifices-financiers-pour-faire-son-retour-en-france-547722.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=139194a5db375422",
-    "published": "2026-12-02T14:36:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180416102729-3757.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180416102729-3757.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "bdf3713156b4ce4e",
@@ -674,13 +746,84 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "8a6e910032c27212",
+    "title": "Un remake de la finale de la CAN : le Ballon d'Or africain 2026 sera-t-il marocain ou sénégalais ?",
+    "summary": "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année. Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or.",
+    "summary_short": "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année. Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or.",
+    "content": "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année. Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or. Un nouveau duel entre les pays finalistes de la dernière CAN.",
+    "paragraphs": [
+      "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année. Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or. Un nouveau duel entre les pays finalistes de la dernière CAN."
+    ],
+    "key_points": [
+      "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année.",
+      "Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or.",
+      "Un nouveau duel entre les pays finalistes de la dernière CAN."
+    ],
+    "telegram_summary": "Cinq joueurs se disputent le titre de meilleur joueur africain de l'année. Les Marocains Achraf Hakimi, Brahim Diaz et Ismael Saibiri, ainsi que les Sénégalais Pape Gueye et Sadio Mané sont encore dans la course pour décrocher le Ballon d'Or.",
+    "link": "https://www.france24.com/fr/sports/20261201-afrique-ballon-or-hakimi-diaz-saibiri-gueye-mane-meilleur-joueur",
+    "source_url": "https://www.france24.com/fr/sports/20261201-afrique-ballon-or-hakimi-diaz-saibiri-gueye-mane-meilleur-joueur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a6e910032c27212",
+    "published": "2026-12-01T16:45:42+00:00",
+    "image": "https://s.france24.com/media/display/8e89300e-ecce-11f1-bd44-1991d4929b54/w:1024/p:16x9/main-ballon-or-afrique.png",
+    "source_image": "https://s.france24.com/media/display/8e89300e-ecce-11f1-bd44-1991d4929b54/w:1024/p:16x9/main-ballon-or-afrique.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "68e9862a724b5db5",
+    "title": "Ligue Europa : après les violences de jeudi, le prochain match de l'OM se jouera à huis clos",
+    "summary": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "summary_short": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "content": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "paragraphs": [
+      "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier."
+    ],
+    "key_points": [
+      "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi.",
+      "Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier."
+    ],
+    "telegram_summary": "L'Olympique de Marseille jouera son prochain match de Ligue Europa face au Celta Vigo à huis clos, a annoncé l'UEFA lundi. Cette décision fait suite aux violences entre supporters ayant marqué la rencontre contre le Levski Sofia au stade Vélodrome jeudi dernier.",
+    "link": "https://www.france24.com/fr/sports/20261130-ligue-europa-violences-jeudi-prochain-match-om-marseille-se-jouera-huis-clos-levski-sofia",
+    "source_url": "https://www.france24.com/fr/sports/20261130-ligue-europa-violences-jeudi-prochain-match-om-marseille-se-jouera-huis-clos-levski-sofia",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68e9862a724b5db5",
+    "published": "2026-11-30T18:50:58+00:00",
+    "image": "https://s.france24.com/media/display/16648298-ece9-11f1-a1c5-2196f73d5710/w:1024/p:16x9/AP26331587983050.jpg",
+    "source_image": "https://s.france24.com/media/display/16648298-ece9-11f1-a1c5-2196f73d5710/w:1024/p:16x9/AP26331587983050.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "3c2080c128506e82",
@@ -770,13 +913,48 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "9a8c8b364bd1f695",
+    "title": "Ligue Europa : violences au Vélodrome",
+    "summary": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
+    "summary_short": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
+    "content": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés. L'OM risque-t-il gros ?",
+    "paragraphs": [
+      "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés. L'OM risque-t-il gros ?"
+    ],
+    "key_points": [
+      "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune.",
+      "Selon la police, onze supporters bulgares ont été blessés."
+    ],
+    "telegram_summary": "Avant le coup d'envoi du match entre l'Olympique de Marseille et le Levski Sofia, des affrontements ont éclaté en tribune. Selon la police, onze supporters bulgares ont été blessés.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261130-ligue-europa-violences-au-v%C3%A9lodrome",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261130-ligue-europa-violences-au-v%C3%A9lodrome",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a8c8b364bd1f695",
+    "published": "2026-11-30T07:24:33+00:00",
+    "image": "https://s.france24.com/media/display/01982e46-ec8f-11f1-be2f-77d069279b82/w:1024/p:16x9/capture-75126e53.jpg",
+    "source_image": "https://s.france24.com/media/display/01982e46-ec8f-11f1-be2f-77d069279b82/w:1024/p:16x9/capture-75126e53.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "b35c1131f4ed80b2",
@@ -811,6 +989,208 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "88a922ffd06bd7f0",
+    "title": "Ligue 1 : Les décisions de la commission de discipline après la 12ème journée de Ligue 1",
+    "summary": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 2 décembre.",
+    "summary_short": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 2 décembre.",
+    "content": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 2 décembre.",
+    "paragraphs": [
+      "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 2 décembre."
+    ],
+    "key_points": [
+      "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 2 décembre."
+    ],
+    "telegram_summary": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 2 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-decisions-de-la-commission-de-discipline-apres-la-12eme-journee-de-ligue-1-547746.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-decisions-de-la-commission-de-discipline-apres-la-12eme-journee-de-ligue-1-547746.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88a922ffd06bd7f0",
+    "published": "2026-12-02T19:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150520-5233.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150520-5233.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9bfb097ce1e7fe2d",
+    "title": "OM : \"Tu es 3e d'un championnat nul à chier\", Jérôme Rothen relativise sèchement le bon classement des Marseillais",
+    "summary": "Jérôme Rothen a tenu à relativiser le bon classement actuel de l'OM.",
+    "summary_short": "Jérôme Rothen a tenu à relativiser le bon classement actuel de l'OM.",
+    "content": "Jérôme Rothen a tenu à relativiser le bon classement actuel de l'OM.",
+    "paragraphs": [
+      "Jérôme Rothen a tenu à relativiser le bon classement actuel de l'OM."
+    ],
+    "key_points": [
+      "Jérôme Rothen a tenu à relativiser le bon classement actuel de l'OM."
+    ],
+    "telegram_summary": "Jérôme Rothen a tenu à relativiser le bon classement actuel de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-tu-es-3e-d-un-championnat-nul-a-chier-jerome-rothen-relativise-sechement-le-bon-classement-des-marseillais-547745.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-tu-es-3e-d-un-championnat-nul-a-chier-jerome-rothen-relativise-sechement-le-bon-classement-des-marseillais-547745.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9bfb097ce1e7fe2d",
+    "published": "2026-12-02T18:58:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164229-8308.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164229-8308.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "075bd7ad80be754e",
+    "title": "L1 : les décisions de la commission de discipline",
+    "summary": "Comme chaque mercredi, la Commission de Discipline de la LFP a rendu les sanctions du week-end. Expulsé face à l’OM dimanche pour une faute sur Igor Paixao (l’OM s’est imposé 2-0), Axel Tuanzebe a (…)",
+    "summary_short": "Comme chaque mercredi, la Commission de Discipline de la LFP a rendu les sanctions du week-end. Expulsé face à l’OM dimanche pour une faute sur Igor Paixao (l’OM s’est imposé 2-0), Axel Tuanzebe a (…)",
+    "content": "Comme chaque mercredi, la Commission de Discipline de la LFP a rendu les sanctions du week-end. Expulsé face à l’OM dimanche pour une faute sur Igor Paixao (l’OM s’est imposé 2-0), Axel Tuanzebe a (…)",
+    "paragraphs": [
+      "Comme chaque mercredi, la Commission de Discipline de la LFP a rendu les sanctions du week-end. Expulsé face à l’OM dimanche pour une faute sur Igor Paixao (l’OM s’est imposé 2-0), Axel Tuanzebe a (…)"
+    ],
+    "key_points": [
+      "Comme chaque mercredi, la Commission de Discipline de la LFP a rendu les sanctions du week-end.",
+      "Expulsé face à l’OM dimanche pour une faute sur Igor Paixao (l’OM s’est imposé 2-0), Axel Tuanzebe a (…)"
+    ],
+    "telegram_summary": "Comme chaque mercredi, la Commission de Discipline de la LFP a rendu les sanctions du week-end. Expulsé face à l’OM dimanche pour une faute sur Igor Paixao (l’OM s’est imposé 2-0), Axel Tuanzebe a (…)",
+    "link": "https://www.footmercato.net/a3949361687814257163-l1-les-decisions-de-la-commission-de-discipline",
+    "source_url": "https://www.footmercato.net/a3949361687814257163-l1-les-decisions-de-la-commission-de-discipline",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=075bd7ad80be754e",
+    "published": "2026-12-02T18:57:49+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo376717-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo376717-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "fabba09e476b0972",
+    "title": "Boy, 10, removed from stadium over alleged racial abuse",
+    "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
+    "summary_short": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
+    "content": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
+    "paragraphs": [
+      "Police are investigating the allegation during Grimsby Town's match against Colchester United."
+    ],
+    "key_points": [
+      "Police are investigating the allegation during Grimsby Town's match against Colchester United."
+    ],
+    "telegram_summary": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
+    "link": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fabba09e476b0972",
+    "published": "2026-12-02T18:53:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "01c58f674b6675c2",
+    "title": "Manchester City : Fin de sanction pour Rayan Cherki, réintégré au groupe par Enzo Maresca pour la réception de Leeds",
+    "summary": "Après avoir été écarté du groupe de Manchester City par Enzo Maresca pour le déplacement à Arsenal (2-2), le week-end dernier, Rayan Cherki, dont l'investissement à l'entraînement avait été pointé du…",
+    "summary_short": "Après avoir été écarté du groupe de Manchester City par Enzo Maresca pour le déplacement à Arsenal (2-2), le week-end dernier, Rayan Cherki, dont l'investissement à l'entraînement avait été pointé du…",
+    "content": "Après avoir été écarté du groupe de Manchester City par Enzo Maresca pour le déplacement à Arsenal (2-2), le week-end dernier, Rayan Cherki, dont l'investissement à l'entraînement avait été pointé du…",
+    "paragraphs": [
+      "Après avoir été écarté du groupe de Manchester City par Enzo Maresca pour le déplacement à Arsenal (2-2), le week-end dernier, Rayan Cherki, dont l'investissement à l'entraînement avait été pointé du…"
+    ],
+    "key_points": [
+      "Après avoir été écarté du groupe de Manchester City par Enzo Maresca pour le déplacement à Arsenal (2-2), le week-end dernier, Rayan Cherki, dont l'investissement à l'entraînement avait été pointé du…"
+    ],
+    "telegram_summary": "Après avoir été écarté du groupe de Manchester City par Enzo Maresca pour le déplacement à Arsenal (2-2), le week-end dernier, Rayan Cherki, dont l'investissement à l'entraînement avait été pointé du…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-fin-de-sanction-pour-rayan-cherki-reintegre-au-groupe-par-enzo-maresca-pour-la-reception-de-leeds-547744.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-fin-de-sanction-pour-rayan-cherki-reintegre-au-groupe-par-enzo-maresca-pour-la-reception-de-leeds-547744.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=01c58f674b6675c2",
+    "published": "2026-12-02T18:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202193630-9168.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50643201",
+      "url": "https://www.espn.com/soccer/story/_/id/50643201/enzo-maresca-rayan-cherki-man-city",
+      "published": "2026-11-30T10:01:05Z",
+      "score": 0.286,
+      "matched_terms": [
+        "cherki",
+        "enzo",
+        "maresca",
+        "rayan"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Leeds United",
+        "Manchester City"
+      ],
+      "athletes": [
+        "Rayan Cherki"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "382991146862e6b2",
@@ -902,7 +1282,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1140,7 +1520,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1204,7 +1584,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1332,7 +1712,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1373,40 +1753,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "fabba09e476b0972",
-    "title": "Boy, 10, removed from stadium over alleged racial abuse",
-    "summary": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
-    "summary_short": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
-    "content": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
-    "paragraphs": [
-      "Police are investigating the allegation during Grimsby Town's match against Colchester United."
-    ],
-    "key_points": [
-      "Police are investigating the allegation during Grimsby Town's match against Colchester United."
-    ],
-    "telegram_summary": "Police are investigating the allegation during Grimsby Town's match against Colchester United.",
-    "link": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cm1dvzz7pxw6o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fabba09e476b0972",
-    "published": "2026-12-02T17:16:36+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1830/live/73ca6280-ee25-11f1-91b4-2768c76e3792.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "aa5d1d2bcdad231a",
@@ -1534,7 +1880,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1592,7 +1938,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1824,7 +2170,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
+      "checked_at": "2026-12-02T19:10:25.173660+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2104,340 +2450,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "46da9b37eff79c03",
-    "title": "Europe : L'EFC règle ses comptes avec Javier Tebas et dénonce ses agissements",
-    "summary": "Javier Tebas s'attire les foudres de l'EFC, l'European Football Clubs.",
-    "summary_short": "Javier Tebas s'attire les foudres de l'EFC, l'European Football Clubs.",
-    "content": "Javier Tebas s'attire les foudres de l'EFC, l'European Football Clubs.",
-    "paragraphs": [
-      "Javier Tebas s'attire les foudres de l'EFC, l'European Football Clubs."
-    ],
-    "key_points": [
-      "Javier Tebas s'attire les foudres de l'EFC, l'European Football Clubs."
-    ],
-    "telegram_summary": "Javier Tebas s'attire les foudres de l'EFC, l'European Football Clubs.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-europe-l-efc-regle-ses-comptes-avec-javier-tebas-et-denonce-ses-agissements-547728.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-europe-l-efc-regle-ses-comptes-avec-javier-tebas-et-denonce-ses-agissements-547728.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46da9b37eff79c03",
-    "published": "2026-12-02T15:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261202114553-8859.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261202114553-8859.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "559f75d1f6bb2ed3",
-    "title": "OM : Le stade qui accueillera le match de Coupe de France face à l'US Castanet aurait été choisi",
-    "summary": "D'après les informations de La Dépêche du Midi, l'US Castanet recevra l'OM le dimanche 20 décembre à 14h45.",
-    "summary_short": "D'après les informations de La Dépêche du Midi, l'US Castanet recevra l'OM le dimanche 20 décembre à 14h45.",
-    "content": "D'après les informations de La Dépêche du Midi, l'US Castanet recevra l'OM le dimanche 20 décembre à 14h45.",
-    "paragraphs": [
-      "D'après les informations de La Dépêche du Midi, l'US Castanet recevra l'OM le dimanche 20 décembre à 14h45."
-    ],
-    "key_points": [
-      "D'après les informations de La Dépêche du Midi, l'US Castanet recevra l'OM le dimanche 20 décembre à 14h45."
-    ],
-    "telegram_summary": "D'après les informations de La Dépêche du Midi, l'US Castanet recevra l'OM le dimanche 20 décembre à 14h45.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-stade-qui-accueillera-le-match-de-coupe-de-france-face-a-l-us-castanet-aurait-ete-choisi-547727.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-stade-qui-accueillera-le-match-de-coupe-de-france-face-a-l-us-castanet-aurait-ete-choisi-547727.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=559f75d1f6bb2ed3",
-    "published": "2026-12-02T15:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "cb0571299959a12a",
-    "title": "Ligue des champions : Lille et Lens pas diffusés sur Canal+, la décision polémique",
-    "summary": "Les clubs français jouent gros lors de cette sixième journée de Ligue des champions, mais Canal+ a choisi de privilégier le choc entre Arsenal et le Real Madrid.",
-    "summary_short": "Les clubs français jouent gros lors de cette sixième journée de Ligue des champions, mais Canal+ a choisi de privilégier le choc entre Arsenal et le Real Madrid.",
-    "content": "Les clubs français jouent gros lors de cette sixième journée de Ligue des champions, mais Canal+ a choisi de privilégier le choc entre Arsenal et le Real Madrid.",
-    "paragraphs": [
-      "Les clubs français jouent gros lors de cette sixième journée de Ligue des champions, mais Canal+ a choisi de privilégier le choc entre Arsenal et le Real Madrid."
-    ],
-    "key_points": [
-      "Les clubs français jouent gros lors de cette sixième journée de Ligue des champions, mais Canal+ a choisi de privilégier le choc entre Arsenal et le Real Madrid."
-    ],
-    "telegram_summary": "Les clubs français jouent gros lors de cette sixième journée de Ligue des champions, mais Canal+ a choisi de privilégier le choc entre Arsenal et le Real Madrid.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-lille-et-lens-pas-diffuses-sur-canal-la-decision-polemique-1012794",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-lille-et-lens-pas-diffuses-sur-canal-la-decision-polemique-1012794",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb0571299959a12a",
-    "published": "2026-12-02T15:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012794/411989/1200-L-ligue-des-champions-lille-et-lens-pas-diffuss-sur-canalplus-la-dcision-polmique.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012794/411989/1200-L-ligue-des-champions-lille-et-lens-pas-diffuss-sur-canalplus-la-dcision-polmique.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "2351bb30c3266547",
-    "title": "Grimsby Town-Colchester : un joueur victime d’insultes racistes de la part d’un supporter local de 10 ans",
-    "summary": "La bêtise n’a pas d’âge. Ce mardi soir, Grimsby affrontait Colchester en League Two, la quatrième division anglaise, et la…",
-    "summary_short": "La bêtise n’a pas d’âge. Ce mardi soir, Grimsby affrontait Colchester en League Two, la quatrième division anglaise, et la…",
-    "content": "La bêtise n’a pas d’âge. Ce mardi soir, Grimsby affrontait Colchester en League Two, la quatrième division anglaise, et la…",
-    "paragraphs": [
-      "La bêtise n’a pas d’âge. Ce mardi soir, Grimsby affrontait Colchester en League Two, la quatrième division anglaise, et la…"
-    ],
-    "key_points": [
-      "Ce mardi soir, Grimsby affrontait Colchester en League Two, la quatrième division anglaise, et la…"
-    ],
-    "telegram_summary": "La bêtise n’a pas d’âge. Ce mardi soir, Grimsby affrontait Colchester en League Two, la quatrième division anglaise, et la…",
-    "link": "https://www.sofoot.com/breves/grimsby-town-colchester-un-joueur-victime-dinsultes-racistes-de-la-part-dun-supporter-local-de-10-ans",
-    "source_url": "https://www.sofoot.com/breves/grimsby-town-colchester-un-joueur-victime-dinsultes-racistes-de-la-part-dun-supporter-local-de-10-ans",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2351bb30c3266547",
-    "published": "2026-12-02T15:29:55+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/10/15122720/7313723.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/10/15122720/7313723.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "fd3320d1cc33bdef",
-    "title": "Alex Witsel évoque l’évolution de sa vision de l’après carrière",
-    "summary": "Après tout, il n’y a que les cons qui ne changent pas d’avis ! Alors qu’il va taper la barre…",
-    "summary_short": "Après tout, il n’y a que les cons qui ne changent pas d’avis ! Alors qu’il va taper la barre…",
-    "content": "Après tout, il n’y a que les cons qui ne changent pas d’avis ! Alors qu’il va taper la barre…",
-    "paragraphs": [
-      "Après tout, il n’y a que les cons qui ne changent pas d’avis ! Alors qu’il va taper la barre…"
-    ],
-    "key_points": [
-      "Après tout, il n’y a que les cons qui ne changent pas d’avis !"
-    ],
-    "telegram_summary": "Après tout, il n’y a que les cons qui ne changent pas d’avis ! Alors qu’il va taper la barre…",
-    "link": "https://www.sofoot.com/breves/alex-witsel-evoque-levolution-de-sa-vision-de-lapres-carriere",
-    "source_url": "https://www.sofoot.com/breves/alex-witsel-evoque-levolution-de-sa-vision-de-lapres-carriere",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd3320d1cc33bdef",
-    "published": "2026-12-02T15:27:53+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02161005/15466111.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02161005/15466111.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "5812b15a15ee6eac",
-    "title": "Liverpool : Barcola, le même refrain",
-    "summary": "Recruté pour 145 M€ l'été dernier, Bradley Barcola attend toujours son premier but en Premier League avec Liverpool. L&#...",
-    "summary_short": "Recruté pour 145 M€ l'été dernier, Bradley Barcola attend toujours son premier but en Premier League avec Liverpool. L&#...",
-    "content": "Recruté pour 145 M€ l'été dernier, Bradley Barcola attend toujours son premier but en Premier League avec Liverpool. L&#...",
-    "paragraphs": [
-      "Recruté pour 145 M€ l'été dernier, Bradley Barcola attend toujours son premier but en Premier League avec Liverpool. L&#..."
-    ],
-    "key_points": [
-      "Recruté pour 145 M€ l'été dernier, Bradley Barcola attend toujours son premier but en Premier League avec Liverpool."
-    ],
-    "telegram_summary": "Recruté pour 145 M€ l'été dernier, Bradley Barcola attend toujours son premier but en Premier League avec Liverpool. L&#...",
-    "link": "https://m.maxifoot.fr/football/article-66743.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66743.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5812b15a15ee6eac",
-    "published": "2026-12-02T15:17:14+00:00",
-    "image": "https://photo.maxifoot.fr/liverpool-barcola-11.jpg",
-    "source_image": "https://photo.maxifoot.fr/liverpool-barcola-11.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "d800e8d5b435e1a2",
-    "title": "Real Madrid : Jude Bellingham a fait le voyage à la Real Sociedad pour rien",
-    "summary": "Le Real Madrid a pris un risque pour rien.",
-    "summary_short": "Le Real Madrid a pris un risque pour rien.",
-    "content": "Le Real Madrid a pris un risque pour rien.",
-    "paragraphs": [
-      "Le Real Madrid a pris un risque pour rien."
-    ],
-    "key_points": [
-      "Le Real Madrid a pris un risque pour rien."
-    ],
-    "telegram_summary": "Le Real Madrid a pris un risque pour rien.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-jude-bellingham-a-fait-le-voyage-a-la-real-sociedad-pour-rien-547726.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-jude-bellingham-a-fait-le-voyage-a-la-real-sociedad-pour-rien-547726.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d800e8d5b435e1a2",
-    "published": "2026-12-02T15:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251022225133-2833.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251022225133-2833.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50664658",
-      "url": "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves",
-      "published": "2026-12-02T15:54:25Z",
-      "score": 0.333,
-      "matched_terms": [
-        "bellingham",
-        "jude",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Jude Bellingham"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-02T18:45:03.635428+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "f3f1c9ad326bc335",
-    "title": "Mercato Rennes : Le Stade Rennais sécurise l'avenir de l'un de ses jeunes talents ! (officiel)",
-    "summary": "Kilian Belazzoug a prolongé avec le Stade Rennais.",
-    "summary_short": "Kilian Belazzoug a prolongé avec le Stade Rennais.",
-    "content": "Kilian Belazzoug a prolongé avec le Stade Rennais.",
-    "paragraphs": [
-      "Kilian Belazzoug a prolongé avec le Stade Rennais."
-    ],
-    "key_points": [
-      "Kilian Belazzoug a prolongé avec le Stade Rennais."
-    ],
-    "telegram_summary": "Kilian Belazzoug a prolongé avec le Stade Rennais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-securise-l-avenir-de-l-un-de-ses-jeunes-talents-officiel-547725.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-securise-l-avenir-de-l-un-de-ses-jeunes-talents-officiel-547725.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3f1c9ad326bc335",
-    "published": "2026-12-02T15:11:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230724164355-5156.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230724164355-5156.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e952bfebc6900f04",
-    "title": "Les Anglais ne sont pas du tout d’accord sur le rouge de Leny Yoro contre Liverpool avant Manchester United",
-    "summary": "Il y a de quoi voir rouge. Contre Liverpool, Leny Yoro avait foulé le pré d’Anfield plus longtemps à l’échauffement…",
-    "summary_short": "Il y a de quoi voir rouge. Contre Liverpool, Leny Yoro avait foulé le pré d’Anfield plus longtemps à l’échauffement…",
-    "content": "Il y a de quoi voir rouge. Contre Liverpool, Leny Yoro avait foulé le pré d’Anfield plus longtemps à l’échauffement…",
-    "paragraphs": [
-      "Il y a de quoi voir rouge. Contre Liverpool, Leny Yoro avait foulé le pré d’Anfield plus longtemps à l’échauffement…"
-    ],
-    "key_points": [
-      "Contre Liverpool, Leny Yoro avait foulé le pré d’Anfield plus longtemps à l’échauffement…"
-    ],
-    "telegram_summary": "Il y a de quoi voir rouge. Contre Liverpool, Leny Yoro avait foulé le pré d’Anfield plus longtemps à l’échauffement…",
-    "link": "https://www.sofoot.com/breves/les-anglais-ne-sont-pas-du-tout-daccord-sur-le-rouge-de-leny-yoro-contre-liverpool-avant-manchester-united",
-    "source_url": "https://www.sofoot.com/breves/les-anglais-ne-sont-pas-du-tout-daccord-sur-le-rouge-de-leny-yoro-contre-liverpool-avant-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e952bfebc6900f04",
-    "published": "2026-12-02T15:08:30+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02163403/15405296.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02163403/15405296.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
