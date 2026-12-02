@@ -235,3 +235,86 @@ export function rankPublicationLists<T extends R>(ls:T[],usage:Map<string,R>,las
  const count=(l:R)=>{const v=Number(usage.get(String(l.id))?.count);return Number.isSafeInteger(v)&&v>=0?v:0;};
  return [...ls].sort((a,b)=>score(b)-score(a)||Number(String(b.id)===last)-Number(String(a.id)===last)||Number(!!b.favorite)-Number(!!a.favorite)||count(b)-count(a)||String(a.name).localeCompare(String(b.name),"fr",{sensitivity:"base"}));
 }
+
+
+// Infer only from explicit text/metadata; ambiguous or unlabelled media stays unknown.
+// A suggestion never modifies a selected destination or supplies a rights attestation.
+export function inferContentCategory(items:R[]){
+ const scores:Record<string,number>={films:0,series:0,anime:0,sport:0,crypto:0};
+ const rules:Record<string,RegExp>={
+  films:/\b(?:films?|cinema|movies?|long.metrage|saga)\b/,
+  series:/\b(?:series?|saison\s*\d+|episodes?|s\d{1,2}e\d{1,3}|k.drama)\b/,
+  anime:/\b(?:animes?|mangas?|animation|shonen|seinen)\b/,
+  sport:/\b(?:football|matchs?|ligue\s+1|champions league|basketball|scores?|sport|pronos?)\b/,
+  crypto:/\b(?:crypto(?:monnaies?)?|bitcoin|ethereum|usdt|blockchain|btc)\b/
+ };
+ for(const item of items.slice(0,160)){
+  const text=fold(String(item.raw||"").slice(0,4096)+" "+String(item.name||"").slice(0,250)).replace(/[_]/g," ");
+  for(const [key,re] of Object.entries(rules))if(re.test(text))scores[key]++;
+ }
+ const ranked=Object.entries(scores).sort((a,b)=>b[1]-a[1]);
+ return ranked[0][1]>0&&ranked[0][1]>ranked[1][1]?ranked[0][0]:null;
+}
+export function suggestedDraftTargets(config:R,inventory:R[],health:Map<string,R>,category:string){
+ // A suggestion within the already authorized scope. Never add destinations or
+ // replace the archive route. An empty result cannot be selected.
+ if(!Array.isArray(config.targets)||!themes.includes(category))return [];
+ const allowed=new Set(categoryTargets(inventory,category,health));
+ return [...new Set(config.targets.map(String))].filter(id=>allowed.has(id));
+}
+export function nextUtcTime(time:string,clock=Date.now()){
+ if(!/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(time)||!Number.isFinite(clock))return null;
+ const today=new Date(clock).toISOString().slice(0,10);
+ let at=Date.parse(today+"T"+time+":00.000Z");
+ if(at<clock+60000)at+=86400000;
+ return new Date(at).toISOString();
+}
+export function schedulingChoices(last:string|undefined,clock=Date.now()){
+ const times=[...new Set([...(last&&/^(?:[01]\d|2[0-3]):[0-5]\d$/.test(last)?[last]:[]),"08:00","12:00","18:00","20:00"])];
+ return times.map(time=>({time,at:nextUtcTime(time,clock)!}));
+}
+export function archiveMediaDiagnostic(m:R,recognized:boolean){
+ if(m.has_protected_content||m.forward_origin?.chat?.has_protected_content)return "Contenu protégé : demande une copie autorisée au titulaire des droits. Aucun contournement.";
+ if(recognized)return null;
+ const kind=["document","video","audio","animation","video_note","voice","sticker","contact","location","poll","story"].find(k=>!!m[k]);
+ if(!kind)return "Type de message non pris en charge. Envoie un texte, une photo ou un fichier autorisé.";
+ const item=m[kind],ext=String(item?.file_name||"").match(/\.([a-z0-9]{1,12})$/i)?.[1]?.toLowerCase();
+ const mime=String(item?.mime_type||"").split(";")[0].replace(/[^a-zA-Z0-9/+.-]/g,"").slice(0,100);
+ return "Type refusé : "+kind+(ext?" · ."+ext:"")+(mime?" · "+mime:"")+". "+(["document","video","audio","animation","video_note"].includes(kind)?"Fichier non admissible ou potentiellement exécutable ; utilise un format multimédia autorisé.":"Envoie le contenu comme fichier ou image autorisée.");
+}
+
+
+export function webhookHealth(info:R|undefined,expectedUrl:string,clock=Date.now()){
+ if(!info||!expectedUrl||String(info.url||"").replace(/\/$/,"")!==expectedUrl.replace(/\/$/,""))return "invalid";
+ if(!Array.isArray(info.allowed_updates)||!["message","callback_query","channel_post","my_chat_member","chat_join_request"].every(x=>info.allowed_updates.includes(x)))return "limited";
+ const errorAt=Number(info.last_error_date||0)*1000;
+ if(Number(info.pending_update_count||0)>50||errorAt>clock-24*3600000)return "degraded";
+ return "ok";
+}
+export function schedulerHealth(heartbeat:unknown,clock=Date.now()){
+ const time=Date.parse(String(heartbeat||""));
+ if(!Number.isFinite(time)||time>clock+60000)return "unknown";
+ return clock-time<=12*60000?"ok":"stale";
+}
+export function bundleRegistryHealth(sample:R|undefined){
+ if(!sample)return "unknown";
+ if(sample.delivery!=="1")return "suspended";
+ if(sample.sample_count===null||sample.sample_count===undefined)return "no_sample";
+ return sample.rights===1&&Number.isInteger(sample.sample_count)&&sample.sample_count>=1&&sample.sample_count<=48?"ok":"invalid";
+}
+export function shouldRunDailyHealth(last:unknown,clock=Date.now()){
+ const current=new Date(clock);
+ return current.getUTCHours()===8&&String(last||"").slice(0,10)!==current.toISOString().slice(0,10);
+}
+
+
+// A saved draft must not silently turn a stale or malformed schedule into an
+// immediate publication. The final confirmation uses the same UTC constraints.
+export function validDraftSchedule(value:unknown,clock=Date.now()){
+ if(value===null||value===undefined)return true;
+ if(typeof value!=="string"||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00\.000Z$/.test(value))return false;
+ return parseFutureUtc(value.slice(0,16).replace("T"," "),clock)===value;
+}
+export function verifiedPostingMember(member:R|undefined,botId:number,deleteNeeded=false){
+ return !!member&&Number.isSafeInteger(botId)&&botId>0&&member.user?.id===botId&&member.user?.is_bot===true&&(member.status==="creator"||member.status==="administrator"&&member.can_post_messages===true&&(!deleteNeeded||member.can_delete_messages===true));
+}
