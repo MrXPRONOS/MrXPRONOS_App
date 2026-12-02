@@ -432,3 +432,12 @@ Deno.test("exceptional campaign runs require active authorized schedule and safe
  eq(extraRunAllowed({...c,rights_ack:false},clock),false);
  eq(extraRunAllowed({...c,next_at:null},clock),false);
 });
+
+import {privateReuseCandidates} from "./cinex-publish.ts";
+Deno.test("reuse candidates are exact private media receipts, never posters or uncertain writes",()=>{
+ const chat=inventory[3].chat_id,other=inventory[0].chat_id;
+ const r={chat_id:chat,item_key:"g0:v0",stage:"confirmed",message_id:12,proof:{unique:"u1"}};
+ const a={destination_chat:chat,source_unique:"u1",archive_video:9,stage:"saved",proof:{private_ready:true}};
+ eq(privateReuseCandidates(chat,"u1",[r,{...r,message_id:13,item_key:"g0:poster"},{...r,message_id:14,stage:"reserved"},{...r,message_id:15,chat_id:other},{...r,message_id:16,proof:{unique:"other"}}],[a,{...a,archive_video:12},{...a,archive_video:7,proof:{}},{...a,archive_video:8,destination_chat:other}]),[9,12]);
+ eq(privateReuseCandidates(chat,"u2",[r],[a]),[]);
+});
