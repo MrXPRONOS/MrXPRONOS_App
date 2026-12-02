@@ -1,5 +1,209 @@
 [
   {
+    "slug": "b8e4d99788878882",
+    "title": "Liga : Real Sociedad - Real Madrid : les compos officielles",
+    "summary": "Découvrez les compositions officielles du match entre la Real Sociedad et le Real Madrid (J23 Liga), qui a lieu ce mercredi 2 décembre.",
+    "summary_short": "Découvrez les compositions officielles du match entre la Real Sociedad et le Real Madrid (J23 Liga), qui a lieu ce mercredi 2 décembre.",
+    "content": "Découvrez les compositions officielles du match entre la Real Sociedad et le Real Madrid (J23 Liga), qui a lieu ce mercredi 2 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions officielles du match entre la Real Sociedad et le Real Madrid (J23 Liga), qui a lieu ce mercredi 2 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions officielles du match entre la Real Sociedad et le Real Madrid (J23 Liga), qui a lieu ce mercredi 2 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions officielles du match entre la Real Sociedad et le Real Madrid (J23 Liga), qui a lieu ce mercredi 2 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-real-sociedad-real-madrid-les-compos-officielles-547733.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-real-sociedad-real-madrid-les-compos-officielles-547733.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8e4d99788878882",
+    "published": "2026-12-02T17:08:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261101181915-9169.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261101181915-9169.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50637860",
+      "url": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
+      "published": "2026-11-29T22:08:32Z",
+      "score": 0.222,
+      "matched_terms": [
+        "real",
+        "sociedad"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Sociedad",
+        "Sevilla"
+      ],
+      "athletes": [
+        "Daniel Díaz",
+        "Felix Correia",
+        "Isaac Romero",
+        "Juan Iglesias",
+        "Luka Sucic",
+        "Rubén Vargas",
+        "Youssouf Fofana"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "bbd249393b58a74b",
+    "title": "CAF Awards 2026 : découvrez le palmarès complet de cette nouvelle édition",
+    "summary": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+    "summary_short": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+    "content": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent. Retrouvez ici tous les lauréats et les nommés de la cuvée 2026.",
+    "paragraphs": [
+      "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent. Retrouvez ici tous les lauréats et les nommés de la cuvée 2026."
+    ],
+    "key_points": [
+      "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria.",
+      "Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+      "Retrouvez ici tous les lauréats et les nommés de la cuvée 2026."
+    ],
+    "telegram_summary": "La cérémonie des CAF Awards 2026 bat son plein à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
+    "link": "https://www.france24.com/fr/sports/20261202-caf-awards-2026-palmares-complet",
+    "source_url": "https://www.france24.com/fr/sports/20261202-caf-awards-2026-palmares-complet",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbd249393b58a74b",
+    "published": "2026-12-02T17:00:43+00:00",
+    "image": "https://s.france24.com/media/display/98aaa568-ee63-11f1-967f-f9cf020caef6/w:1024/p:16x9/AFP-20251120-84JW6ZP-v1-HighRes-FblMarAfrCafAwards.jpg",
+    "source_image": "https://s.france24.com/media/display/98aaa568-ee63-11f1-967f-f9cf020caef6/w:1024/p:16x9/AFP-20251120-84JW6ZP-v1-HighRes-FblMarAfrCafAwards.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "74f745c2b901ff99",
+    "title": "Hull City : Robinio Vaz sur le départ, des clubs français et européens déjà à l’affût !",
+    "summary": "Prêté par l’AS Roma à Hull City le 1er septembre dernier, Robinio Vaz voit déjà son aventure anglaise toucher à sa fin. En manque criant de temps de jeu, l’ancien attaquant de l’OM négocie (…)",
+    "summary_short": "Prêté par l’AS Roma à Hull City le 1er septembre dernier, Robinio Vaz voit déjà son aventure anglaise toucher à sa fin. En manque criant de temps de jeu, l’ancien attaquant de l’OM négocie (…)",
+    "content": "Prêté par l’AS Roma à Hull City le 1er septembre dernier, Robinio Vaz voit déjà son aventure anglaise toucher à sa fin. En manque criant de temps de jeu, l’ancien attaquant de l’OM négocie (…)",
+    "paragraphs": [
+      "Prêté par l’AS Roma à Hull City le 1er septembre dernier, Robinio Vaz voit déjà son aventure anglaise toucher à sa fin. En manque criant de temps de jeu, l’ancien attaquant de l’OM négocie (…)"
+    ],
+    "key_points": [
+      "Prêté par l’AS Roma à Hull City le 1er septembre dernier, Robinio Vaz voit déjà son aventure anglaise toucher à sa fin.",
+      "En manque criant de temps de jeu, l’ancien attaquant de l’OM négocie (…)"
+    ],
+    "telegram_summary": "Prêté par l’AS Roma à Hull City le 1er septembre dernier, Robinio Vaz voit déjà son aventure anglaise toucher à sa fin. En manque criant de temps de jeu, l’ancien attaquant de l’OM négocie (…)",
+    "link": "https://www.footmercato.net/a1624552560656751705-hull-city-robinio-vaz-sur-le-depart-des-clubs-francais-et-europeens-deja-a-laffut",
+    "source_url": "https://www.footmercato.net/a1624552560656751705-hull-city-robinio-vaz-sur-le-depart-des-clubs-francais-et-europeens-deja-a-laffut",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74f745c2b901ff99",
+    "published": "2026-12-02T16:59:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour726675-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour726675-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e1673fc5faa66260",
+    "title": "Real Sociedad - Real Madrid : les compositions officielles",
+    "summary": "Ce mercredi, on dispute la 23e journée de la Liga 2026/2027 avec un duel entre la Real Sociedad et le Real Madrid. À domicile, les Basques s’organisent dans un 4-2-3-1 avec Alex Remiro qui officie (…)",
+    "summary_short": "Ce mercredi, on dispute la 23e journée de la Liga 2026/2027 avec un duel entre la Real Sociedad et le Real Madrid. À domicile, les Basques s’organisent dans un 4-2-3-1 avec Alex Remiro qui officie (…)",
+    "content": "Ce mercredi, on dispute la 23e journée de la Liga 2026/2027 avec un duel entre la Real Sociedad et le Real Madrid. À domicile, les Basques s’organisent dans un 4-2-3-1 avec Alex Remiro qui officie (…)",
+    "paragraphs": [
+      "Ce mercredi, on dispute la 23e journée de la Liga 2026/2027 avec un duel entre la Real Sociedad et le Real Madrid. À domicile, les Basques s’organisent dans un 4-2-3-1 avec Alex Remiro qui officie (…)"
+    ],
+    "key_points": [
+      "Ce mercredi, on dispute la 23e journée de la Liga 2026/2027 avec un duel entre la Real Sociedad et le Real Madrid.",
+      "À domicile, les Basques s’organisent dans un 4-2-3-1 avec Alex Remiro qui officie (…)"
+    ],
+    "telegram_summary": "Ce mercredi, on dispute la 23e journée de la Liga 2026/2027 avec un duel entre la Real Sociedad et le Real Madrid. À domicile, les Basques s’organisent dans un 4-2-3-1 avec Alex Remiro qui officie (…)",
+    "link": "https://www.footmercato.net/a6903573817804069379-real-sociedad-real-madrid-les-compositions-officielles",
+    "source_url": "https://www.footmercato.net/a6903573817804069379-real-sociedad-real-madrid-les-compositions-officielles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1673fc5faa66260",
+    "published": "2026-12-02T16:54:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50637860",
+      "url": "https://www.espn.com/video/clip/_/id/50637860/real-sociedad-vs-sevilla-game-highlights",
+      "published": "2026-11-29T22:08:32Z",
+      "score": 0.25,
+      "matched_terms": [
+        "real",
+        "sociedad"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Sociedad",
+        "Sevilla"
+      ],
+      "athletes": [
+        "Daniel Díaz",
+        "Felix Correia",
+        "Isaac Romero",
+        "Juan Iglesias",
+        "Luka Sucic",
+        "Rubén Vargas",
+        "Youssouf Fofana"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "3a440006c2875629",
     "title": "Rennes : la carrière du fantomatique Mikayil Faye vire au fiasco total",
     "summary": "Prêté au FC Nuremberg (D2 allemande) par le Stade Rennais, le jeune défenseur sénégalais de 22 ans continue de sombrer. Toujours aussi fantomatique, il pourrait même revenir en Bretagne dès cet hiver. (…)",
@@ -93,7 +297,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -379,41 +583,6 @@
     "quality_score": 77
   },
   {
-    "slug": "9d27d8a24ecb1f09",
-    "title": "MU : les cinq candidats pour le poste de directeur sportif",
-    "summary": "En pleine crise sportive, Manchester United s’active pour restructurer son organigramme. Après le départ de Jason Wilcox en début de semaine, les Red Devils ont entamé leurs recherches pour trouver un (…)",
-    "summary_short": "En pleine crise sportive, Manchester United s’active pour restructurer son organigramme. Après le départ de Jason Wilcox en début de semaine, les Red Devils ont entamé leurs recherches pour trouver un (…)",
-    "content": "En pleine crise sportive, Manchester United s’active pour restructurer son organigramme. Après le départ de Jason Wilcox en début de semaine, les Red Devils ont entamé leurs recherches pour trouver un (…)",
-    "paragraphs": [
-      "En pleine crise sportive, Manchester United s’active pour restructurer son organigramme. Après le départ de Jason Wilcox en début de semaine, les Red Devils ont entamé leurs recherches pour trouver un (…)"
-    ],
-    "key_points": [
-      "En pleine crise sportive, Manchester United s’active pour restructurer son organigramme.",
-      "Après le départ de Jason Wilcox en début de semaine, les Red Devils ont entamé leurs recherches pour trouver un (…)"
-    ],
-    "telegram_summary": "En pleine crise sportive, Manchester United s’active pour restructurer son organigramme. Après le départ de Jason Wilcox en début de semaine, les Red Devils ont entamé leurs recherches pour trouver un (…)",
-    "link": "https://www.footmercato.net/a2727258589629454454-mu-les-cinq-candidats-pour-le-poste-de-directeur-sportif",
-    "source_url": "https://www.footmercato.net/a2727258589629454454-mu-les-cinq-candidats-pour-le-poste-de-directeur-sportif",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d27d8a24ecb1f09",
-    "published": "2026-12-02T12:04:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ecusson-mu.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ecusson-mu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "0905e34a86a80d98",
     "title": "Monaco : terrible verdict pour Brunner, opéré et absent de longues semaines",
     "summary": "Un vrai gros coup dur s'est abattu sur Paris Brunner, l'attaquant de l'AS Monaco, qui avait déjà raté les deux derniers matchs de son équipe contre Hearts et l'OL.",
@@ -579,7 +748,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -746,7 +915,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -822,6 +991,235 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "50bb0053e1b4059d",
+    "title": "Eric Cantona a tourné un film de propagande en Chine à quelques kilomètres de centres de détention de Ouïghours",
+    "summary": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "summary_short": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "content": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "paragraphs": [
+      "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…"
+    ],
+    "key_points": [
+      "Quand le King se met au service de Xi Jinping.",
+      "En 2017, Éric Cantona s’est rendu en Chine.…"
+    ],
+    "telegram_summary": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "link": "https://www.sofoot.com/breves/eric-cantona-a-tourne-un-film-de-propagande-en-chine-a-quelques-kilometres-de-centres-de-detention-de-ouighours",
+    "source_url": "https://www.sofoot.com/breves/eric-cantona-a-tourne-un-film-de-propagande-en-chine-a-quelques-kilometres-de-centres-de-detention-de-ouighours",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=50bb0053e1b4059d",
+    "published": "2026-12-02T17:03:27+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02113133/ICONSPORT_366423_0003-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02113133/ICONSPORT_366423_0003-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "ec8490db04e64375",
+    "title": "Manchester United, la descente aux enfers",
+    "summary": "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons.",
+    "summary_short": "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons.",
+    "content": "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons.",
+    "paragraphs": [
+      "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons."
+    ],
+    "key_points": [
+      "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI).",
+      "Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons."
+    ],
+    "telegram_summary": "Radio Foot mercredi 2 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : Manchester United au plus bas, Luis Enrique épargné par la valse des entraineurs de L1, une affaire qui embarrasse les Étalons.",
+    "link": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261202-manchester-united-la-descente-aux-enfers",
+    "source_url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261202-manchester-united-la-descente-aux-enfers",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec8490db04e64375",
+    "published": "2026-12-02T17:00:00+00:00",
+    "image": "https://s.rfi.fr/media/display/95a38390-ee71-11f1-b945-39135063a4e7/w:1024/p:16x9/AP25342798942745.jpg",
+    "source_image": "https://s.rfi.fr/media/display/95a38390-ee71-11f1-b945-39135063a4e7/w:1024/p:16x9/AP25342798942745.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50646579",
+      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
+      "published": "2026-11-30T18:43:33Z",
+      "score": 0.286,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
+    },
+    "quality_sources": [
+      "RFI",
+      "ESPN"
+    ],
+    "quality_score": 94
+  },
+  {
+    "slug": "61fc5450a365f978",
+    "title": "Le père d’Antoine Griezmann se retire de Mâcon",
+    "summary": "Pendant que le fils coule des jours heureux en Floride, le papa a eu des déboires dans ses…",
+    "summary_short": "Pendant que le fils coule des jours heureux en Floride, le papa a eu des déboires dans ses…",
+    "content": "Pendant que le fils coule des jours heureux en Floride, le papa a eu des déboires dans ses…",
+    "paragraphs": [
+      "Pendant que le fils coule des jours heureux en Floride, le papa a eu des déboires dans ses…"
+    ],
+    "key_points": [
+      "Pendant que le fils coule des jours heureux en Floride, le papa a eu des déboires dans ses…"
+    ],
+    "telegram_summary": "Pendant que le fils coule des jours heureux en Floride, le papa a eu des déboires dans ses…",
+    "link": "https://www.sofoot.com/breves/le-pere-dantoine-griezmann-se-retire-de-macon",
+    "source_url": "https://www.sofoot.com/breves/le-pere-dantoine-griezmann-se-retire-de-macon",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=61fc5450a365f978",
+    "published": "2026-12-02T16:58:24+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01210510/8292304.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01210510/8292304.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "bb5885a4fe1a8fe7",
+    "title": "Ligue 2 : La DNCG rend son verdict pour le MHSC",
+    "summary": "Le MHSC a réussi son passage devant la DNCG.",
+    "summary_short": "Le MHSC a réussi son passage devant la DNCG.",
+    "content": "Le MHSC a réussi son passage devant la DNCG.",
+    "paragraphs": [
+      "Le MHSC a réussi son passage devant la DNCG."
+    ],
+    "key_points": [
+      "Le MHSC a réussi son passage devant la DNCG."
+    ],
+    "telegram_summary": "Le MHSC a réussi son passage devant la DNCG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-la-dncg-rend-son-verdict-pour-le-mhsc-547732.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-la-dncg-rend-son-verdict-pour-le-mhsc-547732.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bb5885a4fe1a8fe7",
+    "published": "2026-12-02T16:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261026223925-3753.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261026223925-3753.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5d2cea96f862e9ae",
+    "title": "Stade Rennais : Arnaud Pouille a poussé un énorme coup de gueule auprès des joueurs",
+    "summary": "Arnaud Pouille a expliqué qu'il avait déjà dit ce qu'il pensait au joueurs de Rennes sur la situation actuelle.",
+    "summary_short": "Arnaud Pouille a expliqué qu'il avait déjà dit ce qu'il pensait au joueurs de Rennes sur la situation actuelle.",
+    "content": "Arnaud Pouille a expliqué qu'il avait déjà dit ce qu'il pensait au joueurs de Rennes sur la situation actuelle.",
+    "paragraphs": [
+      "Arnaud Pouille a expliqué qu'il avait déjà dit ce qu'il pensait au joueurs de Rennes sur la situation actuelle."
+    ],
+    "key_points": [
+      "Arnaud Pouille a expliqué qu'il avait déjà dit ce qu'il pensait au joueurs de Rennes sur la situation actuelle."
+    ],
+    "telegram_summary": "Arnaud Pouille a expliqué qu'il avait déjà dit ce qu'il pensait au joueurs de Rennes sur la situation actuelle.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-arnaud-pouille-a-pousse-un-enorme-coup-de-gueule-aupres-des-joueurs-547731.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-arnaud-pouille-a-pousse-un-enorme-coup-de-gueule-aupres-des-joueurs-547731.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5d2cea96f862e9ae",
+    "published": "2026-12-02T16:38:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261108160755-8522.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261108160755-8522.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "f946e3178b9353a8",
+    "title": "Arsenal : Chloé Kelly interrompue en plein tapis rouge par une militante de l’association PETA",
+    "summary": "La lionne et le mouton. Non, il ne s’agit pas d’une fable oubliée de Jean de La Fontaine, mais d’un…",
+    "summary_short": "La lionne et le mouton. Non, il ne s’agit pas d’une fable oubliée de Jean de La Fontaine, mais d’un…",
+    "content": "La lionne et le mouton. Non, il ne s’agit pas d’une fable oubliée de Jean de La Fontaine, mais d’un…",
+    "paragraphs": [
+      "La lionne et le mouton. Non, il ne s’agit pas d’une fable oubliée de Jean de La Fontaine, mais d’un…"
+    ],
+    "key_points": [
+      "Non, il ne s’agit pas d’une fable oubliée de Jean de La Fontaine, mais d’un…"
+    ],
+    "telegram_summary": "La lionne et le mouton. Non, il ne s’agit pas d’une fable oubliée de Jean de La Fontaine, mais d’un…",
+    "link": "https://www.sofoot.com/breves/arsenal-chloe-kelly-interrompue-en-plein-tapis-rouge-par-une-militante-de-lassociation-peta",
+    "source_url": "https://www.sofoot.com/breves/arsenal-chloe-kelly-interrompue-en-plein-tapis-rouge-par-une-militante-de-lassociation-peta",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f946e3178b9353a8",
+    "published": "2026-12-02T16:32:16+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02175313/14801249.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02175313/14801249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "22ca48532bb8de5b",
@@ -911,7 +1309,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1157,6 +1555,40 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "e380ca9f3cc8ec01",
+    "title": "Caf shifting focus from 'extraordinary situation' in Afcon final",
+    "summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
+    "summary_short": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
+    "content": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
+    "paragraphs": [
+      "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\"."
+    ],
+    "key_points": [
+      "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\"."
+    ],
+    "telegram_summary": "After months of controversy following the 2025 Afcon final, one of the continent's top football officials says it is time to move on from an \"extraordinary situation\".",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cxj051nm788qo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e380ca9f3cc8ec01",
+    "published": "2026-12-02T15:54:46+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6145/live/a576f0f0-ee61-11f1-b48a-a788ca38e8ae.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6145/live/a576f0f0-ee61-11f1-b48a-a788ca38e8ae.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "46da9b37eff79c03",
@@ -1417,7 +1849,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
+      "checked_at": "2026-12-02T17:10:06.731181+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1866,408 +2298,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1896ff76d9ee35ab",
-    "title": "Liverpool a un plan précis pour relancer Giovanni Leoni après son interminable attente",
-    "summary": "Après plus d’un an d’absence, Giovanni Leoni approche enfin du retour. Liverpool compte sur son jeune défenseur et prépare un plan précis pour relancer sa carrière, malgré l’intérêt de plusieurs clubs (…)",
-    "summary_short": "Après plus d’un an d’absence, Giovanni Leoni approche enfin du retour. Liverpool compte sur son jeune défenseur et prépare un plan précis pour relancer sa carrière, malgré l’intérêt de plusieurs clubs (…)",
-    "content": "Après plus d’un an d’absence, Giovanni Leoni approche enfin du retour. Liverpool compte sur son jeune défenseur et prépare un plan précis pour relancer sa carrière, malgré l’intérêt de plusieurs clubs (…)",
-    "paragraphs": [
-      "Après plus d’un an d’absence, Giovanni Leoni approche enfin du retour. Liverpool compte sur son jeune défenseur et prépare un plan précis pour relancer sa carrière, malgré l’intérêt de plusieurs clubs (…)"
-    ],
-    "key_points": [
-      "Après plus d’un an d’absence, Giovanni Leoni approche enfin du retour.",
-      "Liverpool compte sur son jeune défenseur et prépare un plan précis pour relancer sa carrière, malgré l’intérêt de plusieurs clubs (…)"
-    ],
-    "telegram_summary": "Après plus d’un an d’absence, Giovanni Leoni approche enfin du retour. Liverpool compte sur son jeune défenseur et prépare un plan précis pour relancer sa carrière, malgré l’intérêt de plusieurs clubs (…)",
-    "link": "https://www.footmercato.net/a2781273921770071769-liverpool-a-un-plan-precis-pour-relancer-giovanni-leoni-apres-son-interminable-attente",
-    "source_url": "https://www.footmercato.net/a2781273921770071769-liverpool-a-un-plan-precis-pour-relancer-giovanni-leoni-apres-son-interminable-attente",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1896ff76d9ee35ab",
-    "published": "2026-12-02T14:00:47+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/giovanni-leoni-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/giovanni-leoni-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "51212e784ff0af59",
-    "title": "Julián Álvarez avant Barça-Atlético : son flirt de l’été est derrière lui",
-    "summary": "L'attaquant de l'Atlético retrouve (encore) le Barça ce mercredi et il est passé à autre chose.",
-    "summary_short": "L'attaquant de l'Atlético retrouve (encore) le Barça ce mercredi et il est passé à autre chose.",
-    "content": "L'attaquant de l'Atlético retrouve (encore) le Barça ce mercredi et il est passé à autre chose.",
-    "paragraphs": [
-      "L'attaquant de l'Atlético retrouve (encore) le Barça ce mercredi et il est passé à autre chose."
-    ],
-    "key_points": [
-      "L'attaquant de l'Atlético retrouve (encore) le Barça ce mercredi et il est passé à autre chose."
-    ],
-    "telegram_summary": "L'attaquant de l'Atlético retrouve (encore) le Barça ce mercredi et il est passé à autre chose.",
-    "link": "https://www.sofoot.com/articles/julian-alvarez-avant-barca-atletico-son-flirt-de-lete-est-derriere-lui",
-    "source_url": "https://www.sofoot.com/articles/julian-alvarez-avant-barca-atletico-son-flirt-de-lete-est-derriere-lui",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51212e784ff0af59",
-    "published": "2026-12-02T14:00:30+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02150801/ICONSPORT_378844_0084-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02150801/ICONSPORT_378844_0084-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50661968",
-      "url": "https://www.espn.com/soccer/story/_/id/50661968/barcelona-atletico-madrid-raphinha-julian-alvarez",
-      "published": "2026-12-02T15:21:32Z",
-      "score": 0.2,
-      "matched_terms": [
-        "alvarez",
-        "atletico",
-        "julian"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Atlético Madrid",
-        "Barcelona"
-      ],
-      "athletes": [
-        "Julián Álvarez"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "aa9ab876637107bf",
-    "title": "Des sangliers détruisent le terrain de foot d’un club amateur en Loire-Atlantique",
-    "summary": "Le club a fait groin-groin. La première case du calendrier de l’Avent n’a pas été très drôle pour le club…",
-    "summary_short": "Le club a fait groin-groin. La première case du calendrier de l’Avent n’a pas été très drôle pour le club…",
-    "content": "Le club a fait groin-groin. La première case du calendrier de l’Avent n’a pas été très drôle pour le club…",
-    "paragraphs": [
-      "Le club a fait groin-groin. La première case du calendrier de l’Avent n’a pas été très drôle pour le club…"
-    ],
-    "key_points": [
-      "La première case du calendrier de l’Avent n’a pas été très drôle pour le club…"
-    ],
-    "telegram_summary": "Le club a fait groin-groin. La première case du calendrier de l’Avent n’a pas été très drôle pour le club…",
-    "link": "https://www.sofoot.com/breves/des-sangliers-detruisent-le-terrain-de-foot-dun-club-amateur-en-loire-atlantique",
-    "source_url": "https://www.sofoot.com/breves/des-sangliers-detruisent-le-terrain-de-foot-dun-club-amateur-en-loire-atlantique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa9ab876637107bf",
-    "published": "2026-12-02T13:57:28+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02151328/ICONSPORTxALAMY_3D8B36R-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02151328/ICONSPORTxALAMY_3D8B36R-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "e152f9d82391fd5c",
-    "title": "OM : dépenser moins, investir mieux",
-    "summary": "Incapable de recruter le moindre joueur l'été dernier, l'Olympique de Marseille envisage de consacrer 70 M€ à la construction d'un nouveau centre d'entraînement et de formation. Un investissement qui pourrait faire beaucoup de bien aux finances d'un club structurellement déficitaire depuis le rachat par Frank McCourt....",
-    "summary_short": "Incapable de recruter le moindre joueur l'été dernier, l'Olympique de Marseille envisage de consacrer 70 M€ à la construction d'un nouveau centre d'entraînement et de formation. Un investissement qui pourrait faire beaucoup de bien aux finances d'un club structurellement déficitaire depuis le rachat par Frank McCourt....",
-    "content": "Incapable de recruter le moindre joueur l'été dernier, l'Olympique de Marseille envisage de consacrer 70 M€ à la construction d'un nouveau centre d'entraînement et de formation. Un investissement qui pourrait faire beaucoup de bien aux finances d'un club structurellement déficitaire depuis le rachat par Frank McCourt....",
-    "paragraphs": [
-      "Incapable de recruter le moindre joueur l'été dernier, l'Olympique de Marseille envisage de consacrer 70 M€ à la construction d'un nouveau centre d'entraînement et de formation. Un investissement qui pourrait faire beaucoup de bien aux finances d'un club structurellement déficitaire depuis le rachat par Frank McCourt...."
-    ],
-    "key_points": [
-      "Incapable de recruter le moindre joueur l'été dernier, l'Olympique de Marseille envisage de consacrer 70 M€ à la construction d'un nouveau centre d'entraînement et de formation.",
-      "Un investissement qui pourrait faire beaucoup de bien aux finances d'un club structurellement déficitaire depuis le rachat par Frank McCourt...."
-    ],
-    "telegram_summary": "Incapable de recruter le moindre joueur l'été dernier, l'Olympique de Marseille envisage de consacrer 70 M€ à la construction d'un nouveau centre d'entraînement et de formation. Un investissement qui pourrait faire beaucoup de bien aux finances d'un club structurellement déficitaire depuis le rachat par Frank McCourt....",
-    "link": "https://m.maxifoot.fr/football/article-66742.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66742.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e152f9d82391fd5c",
-    "published": "2026-12-02T13:56:05+00:00",
-    "image": "https://photo.maxifoot.fr/logo-stade-marseille-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/logo-stade-marseille-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "3925873d59defb97",
-    "title": "Pologne : un jeune supporter prêt à tout pour un maillot ou des gants de gardien",
-    "summary": "Il n’y a pas d’âge pour être un footix. En Pologne, un certain Marcel, jeune fan de football de 11…",
-    "summary_short": "Il n’y a pas d’âge pour être un footix. En Pologne, un certain Marcel, jeune fan de football de 11…",
-    "content": "Il n’y a pas d’âge pour être un footix. En Pologne, un certain Marcel, jeune fan de football de 11…",
-    "paragraphs": [
-      "Il n’y a pas d’âge pour être un footix. En Pologne, un certain Marcel, jeune fan de football de 11…"
-    ],
-    "key_points": [
-      "Il n’y a pas d’âge pour être un footix.",
-      "En Pologne, un certain Marcel, jeune fan de football de 11…"
-    ],
-    "telegram_summary": "Il n’y a pas d’âge pour être un footix. En Pologne, un certain Marcel, jeune fan de football de 11…",
-    "link": "https://www.sofoot.com/breves/pologne-un-jeune-supporter-pret-a-tout-pour-un-maillot-ou-des-gants-de-gardien",
-    "source_url": "https://www.sofoot.com/breves/pologne-un-jeune-supporter-pret-a-tout-pour-un-maillot-ou-des-gants-de-gardien",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3925873d59defb97",
-    "published": "2026-12-02T13:40:06+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02150818/ICONSPORTxALAMY_3FY2MED-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02150818/ICONSPORTxALAMY_3FY2MED-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "d5f880b0993b607e",
-    "title": "Coupe de France : Le calendrier complet des 32es de finale de la Coupe de France",
-    "summary": "La programmation des 32es de finale de la Coupe de France, édition 2026-2027, a été dévoilée.",
-    "summary_short": "La programmation des 32es de finale de la Coupe de France, édition 2026-2027, a été dévoilée.",
-    "content": "La programmation des 32es de finale de la Coupe de France, édition 2026-2027, a été dévoilée.",
-    "paragraphs": [
-      "La programmation des 32es de finale de la Coupe de France, édition 2026-2027, a été dévoilée."
-    ],
-    "key_points": [
-      "La programmation des 32es de finale de la Coupe de France, édition 2026-2027, a été dévoilée."
-    ],
-    "telegram_summary": "La programmation des 32es de finale de la Coupe de France, édition 2026-2027, a été dévoilée.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-calendrier-complet-des-32es-de-finale-de-la-coupe-de-france-547716.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-calendrier-complet-des-32es-de-finale-de-la-coupe-de-france-547716.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5f880b0993b607e",
-    "published": "2026-12-02T13:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2021/une/cdf-20211218001414-7026.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2021/une/cdf-20211218001414-7026.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e2fa8fe55a293e3f",
-    "title": "Real Madrid : La Liga maintient la suspension de Jude Bellingham après son carton rouge face à Alaves",
-    "summary": "Il va pouvoir refaire un petit shooting pour le métro parisien. La commission de discipline du championnat espagnol…",
-    "summary_short": "Il va pouvoir refaire un petit shooting pour le métro parisien. La commission de discipline du championnat espagnol…",
-    "content": "Il va pouvoir refaire un petit shooting pour le métro parisien. La commission de discipline du championnat espagnol…",
-    "paragraphs": [
-      "Il va pouvoir refaire un petit shooting pour le métro parisien. La commission de discipline du championnat espagnol…"
-    ],
-    "key_points": [
-      "Il va pouvoir refaire un petit shooting pour le métro parisien.",
-      "La commission de discipline du championnat espagnol…"
-    ],
-    "telegram_summary": "Il va pouvoir refaire un petit shooting pour le métro parisien. La commission de discipline du championnat espagnol…",
-    "link": "https://www.sofoot.com/breves/real-madrid-la-liga-maintient-la-suspension-de-jude-bellingham-apres-son-carton-rouge-face-a-alaves",
-    "source_url": "https://www.sofoot.com/breves/real-madrid-la-liga-maintient-la-suspension-de-jude-bellingham-apres-son-carton-rouge-face-a-alaves",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e2fa8fe55a293e3f",
-    "published": "2026-12-02T13:36:50+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02144355/ICONSPORT_380774_0293-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02144355/ICONSPORT_380774_0293-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50664658",
-      "url": "https://www.espn.com/soccer/story/_/id/50664658/jude-bellingham-real-madrid-red-card-ban-diving-alaves",
-      "published": "2026-12-02T15:54:25Z",
-      "score": 0.25,
-      "matched_terms": [
-        "bellingham",
-        "jude",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Jude Bellingham"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-02T16:40:20.369850+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "0065af8986c9a9e2",
-    "title": "Ligue 1 : Les supporters marseillais interdits de déplacement à Lyon le 13 décembre",
-    "summary": "Cap ou pas parcage ? Pour la cinquième fois d’affilée, les supporters phocéens peuvent oublier leur week-end à Lyon. Comme…",
-    "summary_short": "Cap ou pas parcage ? Pour la cinquième fois d’affilée, les supporters phocéens peuvent oublier leur week-end à Lyon. Comme…",
-    "content": "Cap ou pas parcage ? Pour la cinquième fois d’affilée, les supporters phocéens peuvent oublier leur week-end à Lyon. Comme…",
-    "paragraphs": [
-      "Cap ou pas parcage ? Pour la cinquième fois d’affilée, les supporters phocéens peuvent oublier leur week-end à Lyon. Comme…"
-    ],
-    "key_points": [
-      "Pour la cinquième fois d’affilée, les supporters phocéens peuvent oublier leur week-end à Lyon."
-    ],
-    "telegram_summary": "Cap ou pas parcage ? Pour la cinquième fois d’affilée, les supporters phocéens peuvent oublier leur week-end à Lyon. Comme…",
-    "link": "https://www.sofoot.com/breves/ligue-1-les-supporters-marseillais-interdits-de-deplacement-a-lyon-le-13-decembre",
-    "source_url": "https://www.sofoot.com/breves/ligue-1-les-supporters-marseillais-interdits-de-deplacement-a-lyon-le-13-decembre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0065af8986c9a9e2",
-    "published": "2026-12-02T13:32:21+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02145634/ICONSPORT_380785_0295-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02145634/ICONSPORT_380785_0295-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "36d4271f50171f7c",
-    "title": "Après les déclarations du Brésilien, réconcilions Kylian Mbappé et Neymar",
-    "summary": "Rien de plus beau qu'une amitié qui repart de l'avant.",
-    "summary_short": "Rien de plus beau qu'une amitié qui repart de l'avant.",
-    "content": "Rien de plus beau qu'une amitié qui repart de l'avant.",
-    "paragraphs": [
-      "Rien de plus beau qu'une amitié qui repart de l'avant."
-    ],
-    "key_points": [
-      "Rien de plus beau qu'une amitié qui repart de l'avant."
-    ],
-    "telegram_summary": "Rien de plus beau qu'une amitié qui repart de l'avant.",
-    "link": "https://www.sofoot.com/articles/apres-les-declarations-du-bresilien-reconcilions-kylian-mbappe-et-neymar",
-    "source_url": "https://www.sofoot.com/articles/apres-les-declarations-du-bresilien-reconcilions-kylian-mbappe-et-neymar",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36d4271f50171f7c",
-    "published": "2026-12-02T13:30:50+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02144326/ICONSPORT_170410_0169.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02144326/ICONSPORT_170410_0169.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "7fbe7481b7b71a82",
-    "title": "AS Monaco : Paris Brunner va se faire opérer et manquer plusieurs mois de compétition",
-    "summary": "Coup dur pour l'AS Monaco et Paris Brunner.",
-    "summary_short": "Coup dur pour l'AS Monaco et Paris Brunner.",
-    "content": "Coup dur pour l'AS Monaco et Paris Brunner.",
-    "paragraphs": [
-      "Coup dur pour l'AS Monaco et Paris Brunner."
-    ],
-    "key_points": [
-      "Coup dur pour l'AS Monaco et Paris Brunner."
-    ],
-    "telegram_summary": "Coup dur pour l'AS Monaco et Paris Brunner.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-paris-brunner-va-se-faire-operer-et-manquer-plusieurs-mois-de-competition-547718.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-paris-brunner-va-se-faire-operer-et-manquer-plusieurs-mois-de-competition-547718.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7fbe7481b7b71a82",
-    "published": "2026-12-02T13:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260918223504-9242.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260918223504-9242.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
