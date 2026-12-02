@@ -8,6 +8,9 @@ on:
       - '!supabase/functions/live/**'
       - 'supabase/migrations/**'
       - 'supabase/config.toml'
+      - 'scripts/reconcile_supabase_migrations.py'
+      - 'scripts/restore_supabase_history_ci.sh'
+      - '.github/workflows/deploy-supabase-functions.yml'
   workflow_dispatch:
 
 concurrency:
@@ -23,6 +26,9 @@ jobs:
         with:
           ref: main  # Always deploy the latest published code, even from an older queued run
 
+      - name: Validate migration reconciliation
+        run: python3 scripts/test_reconcile_supabase_migrations.py
+
       - name: Setup Supabase CLI
         uses: supabase/setup-cli@v3
         with:
@@ -33,6 +39,11 @@ jobs:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
         run: |
           supabase link --project-ref nhwafcpndlufzzxexikh
+
+      - name: Restore reviewed remote migration history privately
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+        run: bash scripts/restore_supabase_history_ci.sh
 
       - name: Dry-run pending migrations
         env:
@@ -117,3 +128,11 @@ jobs:
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
         run: supabase functions deploy admin-incident-watch --project-ref nhwafcpndlufzzxexikh --no-verify-jwt
+
+      - name: Remove ephemeral historical SQL
+        if: always()
+        shell: bash
+        run: |
+          git ls-files --others --exclude-standard -- supabase/migrations | while IFS= read -r file; do
+            rm -f -- "$file"
+          done
