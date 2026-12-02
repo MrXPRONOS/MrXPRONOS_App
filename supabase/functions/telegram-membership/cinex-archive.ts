@@ -342,6 +342,22 @@ function privateCaption(raw:string,entities:Row[],signatures:string[]){
  return {caption:m.text||undefined,caption_entities:styledEntities(m.text,remapFormatting(original,m.text,entities||[],m.offsets))};
 }
 // A group is a durable state machine. Exactly one media copy per invocation.
+// Only an already-authorized, pre-button archive with a known Radar outage
+// is eligible for scheduled resumption. Never replay inflight Telegram writes.
+const RADAR_OUTAGE="La livraison groupée CinéRadar n’est pas encore active.";
+export function obsoleteArchiveKeyboard(markup:Row|undefined):boolean{
+ const rows=markup?.inline_keyboard;
+ if(!Array.isArray(rows)||!rows.length||!rows.every(Array.isArray))return false;
+ const buttons=rows.flat();
+ return buttons.length>0&&buttons.every((b:Row)=>typeof b?.callback_data==="string"&&/^(?:arc:retry:[a-f0-9]{8}|arc:status|arc:rights|arc:reviewgroup|arc:restart)$/.test(b.callback_data));
+}
+export function archiveAutomaticRetryAt(s:Row,clock=Date.now()):number|null{
+ const p=s.payload,w=p?.work,n=Number(p?.radar_retry_count||0);
+ if(s.state!=="review"||p?.rights_ack!==true||!w||!["finish","refresh_private","public"].includes(w.phase)||w.radar_url||!Number.isInteger(n)||n<0||n>=16||p.result?.notes?.at(-1)!==RADAR_OUTAGE)return null;
+ const since=Date.parse(s.updated_at||"");
+ if(!Number.isFinite(since)||since>clock+5000)return null;
+ return since+30*60000;
+}
 export function archivePhaseRetryable(work:Row|undefined){
  return !work||["cover","video","finish","confirm","refresh_private","public","delete"].includes(work.phase);
 }
@@ -682,7 +698,7 @@ async function nextChoice(api:Api,s:Row){
 function wait(p:Promise<any>){const runtime=(globalThis as any).EdgeRuntime;if(runtime?.waitUntil)runtime.waitUntil(p);else p.catch(()=>{});}
 async function launch(api:Api,s:Row){
  wait(drainArchive(api,s.owner_id).catch(()=>console.error("cinex_archive_processing_interrupted")));
- await send(api,s.owner_id,"▶️ Archivage déclenché maintenant. Le bot traite les fichiers sélectionnés, sans compte personnel. /statut_archivage",MENU);
+ await send(api,s.owner_id,"▶️ Archivage lancé. Vérifications, copies et boutons automatiques ; retrait uniquement si toutes les preuves sont validées. Tu recevras le bilan.",MENU);
 }
 async function closeBatch(api:Api,s:Row){
  const plan=groupItems(s.payload.items||[]);
@@ -732,8 +748,14 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
    const i=Number(current.payload.cursor||0),g=plan.groups[i];
    if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await cas(current,{payload:{...current.payload,result,cursor:i+1,work:null}});if(n){current=n;return await handoff();}}
   }
-  const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes,e instanceof Review?e.message:e instanceof TelegramFailure?"Telegram a refusé "+e.method+" (code "+e.code+"). Vérifie /droits_archivage ; aucun renvoi incertain.":"Interruption : aucun renvoi automatique ni suppression non vérifiée."]},continuation:null}});
-  if(final)await send(api,s.owner_id,stateText(final),{inline_keyboard:[...(await canRetryArchive(final).catch(()=>false)?[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+final.batch_id.slice(0,8)}]]:[]),...(!final.payload.work?[[{text:"Examiner l’association",callback_data:"arc:reviewgroup"}]]:[]),[{text:"Statut",callback_data:"arc:status"},{text:"Droits",callback_data:"arc:rights"}]]}).catch(()=>{});
+  const message=e instanceof Review?e.message:e instanceof TelegramFailure?"Telegram a refusé "+e.method+" (code "+e.code+"). Aucun renvoi incertain.":"Interruption : aucun renvoi automatique ni suppression non vérifiée.";
+  const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes.filter((x:string)=>x!==RADAR_OUTAGE),message]},continuation:null}});
+  if(final){
+   const auto=archiveAutomaticRetryAt(final);
+   if(auto!==null){
+    if(!Number(final.payload.radar_retry_count||0))await send(api,s.owner_id,"⏳ CinéRadar indisponible. Copies et originaux conservés ; reprise automatique toutes les 30 minutes lorsque le service revient. Aucun nouveau transfert nécessaire.",MENU).catch(()=>{});
+   }else await send(api,s.owner_id,stateText(final)+"\nLes copies confirmées sont conservées. Aucun renvoi incertain.",MENU).catch(()=>{});
+  }
  }
 }
 
@@ -772,6 +794,10 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  if(!known&&!f&&!unsupported)return false;
  if(!await owner(api,uid)){if(cb)await answer(api,cb);return false;}
  await answer(api,cb);
+ // Remove obsolete diagnostic keyboards only on the bot's own private messages.
+ if(cb&&Number.isSafeInteger(m.message_id)&&m.from?.id===BOT_ID&&m.from?.is_bot===true&&obsoleteArchiveKeyboard(m.reply_markup)){
+  try{await api("editMessageReplyMarkup",{chat_id:uid,message_id:m.message_id,reply_markup:{inline_keyboard:[]}});}catch{/* old message may already be cleared */}
+ }
  let s=await session(uid);
  if(action==="/actualiser_archives"||/^arc:oldpage:\d+$/.test(String(action))||/^arc:old(?:apply)?:-100\d+:\d+$/.test(String(action))){
   try{
@@ -839,7 +865,8 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  }
  if(action==="/archivage"){
   if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
-  if(s?.state==="partial"||s?.state==="review"){await send(api,uid,"Ton ancien lot est conservé. Consulte son statut, ou confirme l’ouverture d’un nouveau lot (le suivi précédent reste dans les reçus).",{inline_keyboard:[[{text:"Ancien lot",callback_data:"arc:status"},{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
+  if(s?.state==="review"&&archiveAutomaticRetryAt(s)!==null){await send(api,uid,"⏳ Le lot attend CinéRadar et reprendra automatiquement. Aucun nouveau transfert nécessaire.",MENU);return true;}
+  if(s?.state==="partial"||s?.state==="review"){await send(api,uid,"Ton ancien lot est conservé. Termine et archive pour reprendre une étape sûre, ou ouvre un nouveau lot.",{inline_keyboard:[[{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
   const payload={items:[],opened:m.message_id,result:{},rights_ack:false};
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
@@ -886,16 +913,17 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   const manual_labels=labels.map((l,i)=>({label:l.label,unique:g.videos[i].unique,message:g.videos[i].source_message}));
   const items=s.payload.items.map((x:Row)=>eq(x.owner_message,g.poster.owner_message)?{...x,manual_labels}:x);
   const n=await cas(s,{payload:{...s.payload,items}});
-  if(n)await send(api,uid,"Association enregistrée : "+labels.map(l=>l.label).join(", ")+"\nVérifie et confirme la reprise.",{inline_keyboard:[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+n.batch_id.slice(0,8)}],[{text:"Retour",callback_data:"arc:status"}]]});return true;
+  if(n)await send(api,uid,"Association enregistrée : "+labels.map(l=>l.label).join(", ")+". Clique sur Terminer et archiver.",MENU);return true;
  }
  if(String(action).startsWith("arc:retry:")){
   if(!s||s.state!=="review"||s.payload.rights_ack!==true||String(action).split(":")[2]!==s.batch_id.slice(0,8)||!await canRetryArchive(s)){await send(api,uid,"Reprise refusée : écriture incertaine ou lot modifié.",MENU);return true;}
-  const n=await cas(s,{state:"running",payload:{...s.payload,continuation:crypto.randomUUID()}});
+  const n=await cas(s,{state:"running",payload:{...s.payload,result:{...s.payload.result,notes:(s.payload.result?.notes||[]).filter((x:string)=>x!==RADAR_OUTAGE)},continuation:crypto.randomUUID()}});
   if(n)await launch(api,n);return true;
  }
  if(action==="/statut_archivage"||action==="arc:status"){
   if(s?.state==="running"&&!s.payload?.continuation&&Date.now()-Date.parse(s.updated_at)>15*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
-  await send(api,uid,stateText(s),s&&["partial","complete"].includes(s.state)?{inline_keyboard:[[{text:"Reprendre le lot conservé",callback_data:"arc:restart"}],[{text:"Droits",callback_data:"arc:rights"}]]}:s?.state==="review"&&await canRetryArchive(s).catch(()=>false)?{inline_keyboard:[[{text:"Reprendre les étapes sûres",callback_data:"arc:retry:"+s.batch_id.slice(0,8)}],...(!s.payload.work?[[{text:"Examiner l’association",callback_data:"arc:reviewgroup"}]]:[]),[{text:"Droits",callback_data:"arc:rights"}]]}:MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
+  const waiting=s&&archiveAutomaticRetryAt(s)!==null;
+  await send(api,uid,stateText(s)+(waiting?"\nReprise automatique en attente de CinéRadar.":""),MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
   if(s&&["collecting","choosing"].includes(s.state)){
@@ -911,6 +939,11 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   return true;
  }
  if(action==="/terminer"){
+  if(s?.state==="review"&&s.payload.rights_ack===true&&await canRetryArchive(s)){
+   if(archiveAutomaticRetryAt(s)!==null){await send(api,uid,"⏳ CinéRadar indisponible ; reprise automatique, sans retransfert.",MENU);return true;}
+   const n=await cas(s,{state:"running",payload:{...s.payload,continuation:crypto.randomUUID()}});
+   if(n)await launch(api,n);return true;
+  }
   if(s?.state!=="collecting"){await send(api,uid,stateText(s),MENU);return true;}
   await closeBatch(api,s);return true;
  }
@@ -957,7 +990,15 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
  try{
   const q:Row={state:"eq.running","payload->>continuation":"not.is.null",order:"updated_at.asc",limit:1};
   if(uid!==undefined)q.owner_id="eq."+uid;
-  const s=(await db("sessions",q))[0];
+  let s:Row|null|undefined=(await db("sessions",q))[0];
+  if(!s&&uid===undefined){
+   const waiting=await db("sessions",{state:"eq.review","payload->>rights_ack":"eq.true","payload->work->>phase":"in.(finish,refresh_private,public)",order:"updated_at.asc",limit:20});
+   const candidate=waiting.find(x=>{const at=archiveAutomaticRetryAt(x);return at!==null&&at<=Date.now();});
+   if(candidate&&await owner(api,candidate.owner_id)&&await canRetryArchive(candidate)){
+    const payload=candidate.payload;
+    s=await cas(candidate,{state:"running",payload:{...payload,radar_retry_count:Number(payload.radar_retry_count||0)+1,result:{...payload.result,notes:payload.result.notes.filter((x:string)=>x!==RADAR_OUTAGE)},continuation:crypto.randomUUID()}});
+   }
+  }
   if(!s||typeof s.payload?.continuation!=="string")return false;
   const n=await cas(s,{payload:{...s.payload,continuation:null}});
   if(!n)return false;

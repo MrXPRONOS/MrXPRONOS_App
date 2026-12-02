@@ -187,3 +187,29 @@ Deno.test("historical poster refresh never assumes a missing forwarded keyboard 
  equal(legacyPosterKeyboard({},{photo_unique:"p",markup:k,observed_at:"2000-01-01T00:00:00Z"},"p"),null);
  equal(legacyPosterKeyboard({},{photo_unique:"p",markup:k,observed_at:new Date().toISOString()},"p"),k);
 });
+
+
+import {archiveAutomaticRetryAt} from "./cinex-archive.ts";
+Deno.test("automatic archive retry only resumes authorized pre-link Radar outages",()=>{
+ const clock=Date.parse("2026-12-02T20:00:00Z");
+ const base={state:"review",updated_at:new Date(clock).toISOString(),payload:{rights_ack:true,work:{phase:"finish"},result:{notes:["La livraison groupée CinéRadar n’est pas encore active."]}}};
+ equal(archiveAutomaticRetryAt(base,clock),clock+30*60000);
+ for(const phase of ["cover","video","finish_inflight","public_inflight","delete","delete_inflight"])equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,work:{phase}}},clock),null);
+ equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,rights_ack:false}},clock),null);
+ equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,work:{phase:"finish",radar_url:"https://example.com"}}},clock),null);
+ equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,radar_retry_count:16}},clock),null);
+ equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,result:{notes:["Erreur inconnue"]}}},clock),null);
+ equal(archiveAutomaticRetryAt({...base,state:"running"},clock),null);
+ equal(archiveAutomaticRetryAt({...base,updated_at:"invalid"},clock),null);
+});
+
+
+import {obsoleteArchiveKeyboard} from "./cinex-archive.ts";
+Deno.test("only obsolete private diagnostic keyboards may be removed",()=>{
+ const b=(callback_data:string)=>({text:"Diagnostic",callback_data});
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[[b("arc:retry:01234567")],[b("arc:status"),b("arc:rights")]]}),true);
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[[b("arc:status"),{text:"Télécharger",url:"https://example.org"}]]}),false);
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[[b("arc:status"),b("arc:cancel:01234567")]]}),false);
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[]}),false);
+ equal(obsoleteArchiveKeyboard(undefined),false);
+});
