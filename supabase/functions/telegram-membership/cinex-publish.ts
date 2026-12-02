@@ -431,13 +431,14 @@ async function campaignExpiryEnabled(){
 export function campaignCopyExpiryProof(j:R,chat:unknown,key:string,m:R,copy:R|null){
  const hours=j.config?.campaign_expiry_hours;
  if(!hours)return {};
- if(j.config?.mode!=="simple"||!j.stats?.campaign_id||!/^[a-f0-9-]{36}$/.test(String(j.stats.campaign_id))||!Number.isInteger(hours)||hours<1||hours>47||!copy||copy.version!==1||m.chat?.type!=="channel"||!eq(m.chat?.id,chat)||!validChannelId(chat)||!/^item:\d+$/.test(key)||!Number.isSafeInteger(copy.created_at)||copy.created_at<=0)throw new Review("Preuve d’échéance publicitaire non confirmée.");
+ if(j.config?.mode!=="simple"||!j.stats?.campaign_id||!/^[a-f0-9-]{36}$/.test(String(j.stats.campaign_id))||!Number.isInteger(hours)||hours<1||hours>47||!copy||copy.version!==1||!Array.isArray(j.config.targets)||!j.config.targets.some((id:unknown)=>eq(id,chat))||eq(j.config.archive_chat,chat)||!Number.isSafeInteger(m.message_id)||m.message_id<=0||copy.created_at!==m.date||m.chat?.type!=="channel"||!eq(m.chat?.id,chat)||!validChannelId(chat)||!/^item:\d+$/.test(key)||!Number.isSafeInteger(copy.created_at)||copy.created_at<=0)throw new Review("Preuve d’échéance publicitaire non confirmée.");
  const due=new Date(copy.created_at*1000+hours*3600000).toISOString();
  return {campaign_expiry_state:"pending",campaign_expiry_due_at:due,campaign_expiry_hours:hours,campaign_expiry_id:j.stats.campaign_id};
 }
 export function campaignExpiryDecision(j:R|undefined,r:R,inventory:R[],clock=Date.now()){
  const p=r.proof,copy=p?.public_copy,h=p?.campaign_expiry_hours;
  if(!j||j.config?.mode!=="simple"||!j.stats?.campaign_id||!eq(j.id,r.job_id)||!eq(j.stats.campaign_id,p?.campaign_expiry_id)||j.config.campaign_expiry_hours!==h||!Number.isInteger(h)||h<1||h>47||r.stage!=="confirmed"||copy?.version!==1||!Number.isSafeInteger(r.message_id)||r.message_id<=0||!validChannelId(r.chat_id)||!Array.isArray(j.config.targets)||!j.config.targets.some((id:unknown)=>eq(id,r.chat_id))||eq(j.config.archive_chat,r.chat_id)||!inventory.some(c=>eq(c.chat_id,r.chat_id)&&c.role==="distribution")||!/^item:\d+$/.test(r.item_key)||!Array.isArray(j.items)||!j.items.some((i:R)=>r.item_key==="item:"+i.id&&i.kind===copy.kind&&(i.unique||null)===(copy.unique||null)))return "review";
+ if(!Number.isSafeInteger(copy.created_at)||copy.created_at!==p.date||(copy.unique||null)!==(p.unique||null))return "review";
  if(p.withdrawn_at)return "deleted";
  const sent=Number(copy.created_at)*1000,due=Date.parse(p.campaign_expiry_due_at||"");
  if(!Number.isFinite(sent)||sent<=0||!Number.isFinite(due)||due!==sent+h*3600000||clock<sent)return "review";
@@ -1189,9 +1190,21 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    await say(api,uid,"Nouvelle date UTC (Togo) : AAAA-MM-JJ HH:MM, dans les 30 prochains jours. /annuler pour revenir.",kb([[btn("Annuler","pub:cancel")]]));return true;
   }
   if(jobAction[1]==="report"){
-   const receipts=await db("receipts",{job_id:"eq."+j.id,order:"chat_id.asc,item_key.asc",limit:1000});
-   const rows=jobChannelSummary(j.config.targets,receipts,await channels()),p=paginate(rows,Number(jobAction[3])||0,10);
-   await say(api,uid,"📊 Rapport par canal — "+j.config.name+"\nReçus examinés : "+receipts.length+(receipts.length===1000?" (limite atteinte)":"")+"\n"+p.rows.map(c=>shorten(c.title,45)+" : "+c.confirmed+" confirmé(s), "+c.unconfirmed+" à vérifier").join("\n"),kb([[...(p.page>0?[btn("◀","pub:report:"+j.id+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:report:"+j.id+":"+(p.page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
+   const inventory=await channels(),targets=[...new Set<string>(j.config.targets.map(String))],p=paginate(targets,Number(jobAction[3])||0,5);
+   const lines=[];
+   for(const chat of p.rows){
+    const receipts:R[]=[];
+    for(let offset=0;;offset+=500){
+     const page=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+chat,order:"item_key.asc",offset,limit:500});
+     receipts.push(...page);if(page.length<500)break;
+     if(offset>=4500)throw new Review("Rapport trop volumineux : aucune statistique tronquée affichée.");
+    }
+    const confirmed=receipts.filter(r=>r.stage==="confirmed"&&Number.isSafeInteger(r.message_id)&&r.message_id>0).length,uncertain=receipts.length-confirmed;
+    const expiry=receipts.filter(r=>r.proof?.campaign_expiry_state);
+    const deleted=expiry.filter(r=>r.proof.campaign_expiry_state==="deleted").length,failed=expiry.filter(r=>["expired","review"].includes(r.proof.campaign_expiry_state)).length;
+    lines.push(shorten(inventory.find(c=>eq(c.chat_id,chat))?.title||"Canal",45)+" : "+confirmed+" confirmé(s), "+uncertain+" à vérifier"+(expiry.length?" · retraits "+deleted+"/"+expiry.length+" confirmés, "+failed+" à vérifier":""));
+   }
+   await say(api,uid,"📊 Rapport par canal — "+j.config.name+"\nPage "+(p.page+1)+"/"+p.pages+"\n"+lines.join("\n")+"\nLes reçus incertains ne sont jamais comptés comme réussites.",kb([[...(p.page>0?[btn("◀","pub:report:"+j.id+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:report:"+j.id+":"+(p.page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
   }
   if(jobAction[1]==="clonejob"){
    if(s&&s.state!=="idle"){await say(api,uid,"Sauvegarde ou termine ton brouillon actif avant de dupliquer.",kb([[btn("Brouillon actif","pub:keepdraft")]]));return true;}
@@ -1238,11 +1251,15 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    await say(api,uid,"📒 Journal — "+j.config.name+"\n"+(lines.join("\n")||"Aucun événement sur cette page."),kb([[...(page>0?[btn("◀","pub:journal:"+j.id+":"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:journal:"+j.id+":"+(page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
   }
   if(jobAction[1]==="expiry"){
-   const page=Math.max(0,Number(jobAction[3])||0),size=8;
-   const rows=await db("expiry",{job_id:"eq."+j.id,order:"due_at.asc,chat_id.asc,message_id.asc",offset:page*size,limit:size+1});
-   const all=await channels(),visible=rows.slice(0,size);
-   const lines=visible.map(x=>(all.find(c=>eq(c.chat_id,x.chat_id))?.title||"Canal archivé")+" · "+new Date(x.due_at).toISOString().slice(0,16).replace("T"," ")+" UTC · "+stateLabel(x.state));
-   await say(api,uid,"Échéances — page "+(page+1)+"\n"+(lines.join("\n")||"Aucune échéance sur cette page.")+"\nRetraits automatiques suspendus.",kb([[...(page>0?[btn("◀","pub:expiry:"+j.id+":"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:expiry:"+j.id+":"+(page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
+   const page=Math.max(0,Math.min(10000,Number(jobAction[3])||0)),size=8,all=await channels();
+   const temporary=!!j.config.campaign_expiry_hours;
+   const rows=temporary?await db("receipts",{job_id:"eq."+j.id,stage:"eq.confirmed","proof->>campaign_expiry_state":"not.is.null",order:"created_at.asc,chat_id.asc,item_key.asc",offset:page*size,limit:size+1}):await db("expiry",{job_id:"eq."+j.id,order:"due_at.asc,chat_id.asc,message_id.asc",offset:page*size,limit:size+1});
+   const lines=rows.slice(0,size).map(x=>{
+    const due=temporary?x.proof.campaign_expiry_due_at:x.due_at,st=temporary?x.proof.campaign_expiry_state:x.state;
+    return (all.find(c=>eq(c.chat_id,x.chat_id))?.title||"Canal")+" · "+String(due||"").slice(0,16).replace("T"," ")+" UTC · "+stateLabel(st)+(temporary&&x.proof.campaign_expiry_note?" — "+shorten(x.proof.campaign_expiry_note,100):"");
+   });
+   const hold=temporary?!await campaignExpiryEnabled():true;
+   await say(api,uid,"Échéances — page "+(page+1)+"\n"+(lines.join("\n")||"Aucune échéance sur cette page.")+"\n"+(hold?"Retraits automatiques suspendus.":"Retraits des seules copies publicitaires avec reçus vérifiés."),kb([[...(page>0?[btn("◀","pub:expiry:"+j.id+":"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:expiry:"+j.id+":"+(page+1))]:[]),btn("Retour","pub:job:"+j.id)]]));return true;
   }
   if(jobAction[1]==="retrychoose"){
    if(!["partial","review"].includes(j.state)||j.stats?.phase!=="publish"){await say(api,uid,"Aucune reprise par canal disponible.");return true;}
