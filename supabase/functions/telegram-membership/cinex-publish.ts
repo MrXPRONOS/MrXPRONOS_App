@@ -667,8 +667,8 @@ async function radarStock(api:Api){
  if(!eq(c.id,s.stock_chat_id)||c.type!=="channel"||c.username||c.has_protected_content)throw new Review("Stock CineRadar non privé ou protégé.");
  const m=await api("getChatMember",{chat_id:s.stock_chat_id,user_id:BOT});
  const radar=await api("getChatMember",{chat_id:s.stock_chat_id,user_id:Number(s.radar_bot_id)});
- if(m.status!=="creator"&&(m.status!=="administrator"||!m.can_post_messages))throw new Review("Bot principal non autorisé dans le stock CineRadar.");
- if(!["member","administrator","creator"].includes(radar.status))throw new Review("CineRadar ne peut pas lire le stock.");
+ if(!verifiedPostingMember(m,BOT))throw new Review("Bot principal non autorisé dans le stock CineRadar.");
+ if(radar?.user?.id!==Number(s.radar_bot_id)||radar.user.is_bot!==true||!["member","administrator","creator"].includes(radar.status))throw new Review("CineRadar ne peut pas lire le stock.");
  return s.stock_chat_id;
 }
 async function radarRegister(chat:any,mid:number,title:string,handle:string){
