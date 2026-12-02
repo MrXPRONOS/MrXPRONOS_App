@@ -49,7 +49,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -359,7 +359,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -560,7 +560,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -636,6 +636,74 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "fd0929d194deb8ce",
+    "title": "Neymar 'never wanted to leave' PSG after Mbappe fallout",
+    "summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+    "summary_short": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+    "content": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+    "paragraphs": [
+      "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023."
+    ],
+    "key_points": [
+      "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023."
+    ],
+    "telegram_summary": "Neymar says he never wanted to leave Paris St-Germain and that his deteriorating relationship with Kylian Mbappe contributed to his exit in 2023.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c8g46nvdd15go?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd0929d194deb8ce",
+    "published": "2026-12-02T00:07:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73b2/live/5b2dbfc0-ede3-11f1-8049-f549515279cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73b2/live/5b2dbfc0-ede3-11f1-8049-f549515279cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "818e1e66a21da347",
+    "title": "From non-league to Premier League - Thomas-Asante relishes fairytale rise",
+    "summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+    "summary_short": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+    "content": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+    "paragraphs": [
+      "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league."
+    ],
+    "key_points": [
+      "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league."
+    ],
+    "telegram_summary": "Coventry City striker Brandon Thomas-Asante scores his first Premier League goals against Ipswich to complete fairytale rise from non-league.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqe8762x3w35o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=818e1e66a21da347",
+    "published": "2026-12-01T23:44:40+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6db3/live/7e4f8f40-eddb-11f1-88eb-472c1e180078.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6db3/live/7e4f8f40-eddb-11f1-88eb-472c1e180078.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "4770f8005979f8d2",
@@ -866,7 +934,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1233,7 +1301,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1503,7 +1571,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1699,7 +1767,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2071,7 +2139,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-01T23:40:21.401135+00:00"
+      "checked_at": "2026-12-02T00:10:17.684162+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2216,73 +2284,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "d0c12df2e1d9d615",
-    "title": "PSG : Neymar lâche ses vérités sur sa relation avec Kylian Mbappé",
-    "summary": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
-    "summary_short": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
-    "content": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
-    "paragraphs": [
-      "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG."
-    ],
-    "key_points": [
-      "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG."
-    ],
-    "telegram_summary": "Neymar, l'attaquant du Santos FC, s'est exprimé sur sa relation avec Kylian Mbappé, son ancien coéquipier au PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-neymar-lache-ses-verites-sur-sa-relation-avec-kylian-mbappe-547672.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-neymar-lache-ses-verites-sur-sa-relation-avec-kylian-mbappe-547672.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d0c12df2e1d9d615",
-    "published": "2026-12-01T19:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2023/une/ldc-20230216094116-3757.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2023/une/ldc-20230216094116-3757.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "42c012ee2b38af1a",
-    "title": "Wilcox out, anyone else? What does it mean for Pochettino and Man Utd?",
-    "summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-    "summary_short": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-    "content": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-    "paragraphs": [
-      "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?"
-    ],
-    "key_points": [
-      "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club."
-    ],
-    "telegram_summary": "Manchester United director of football Jason Wilcox has followed head coach Michael Carrick out of the club. What is going on at Old Trafford?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c539gp1vjgk0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42c012ee2b38af1a",
-    "published": "2026-12-01T19:34:05+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb83/live/d7d23a00-edad-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
