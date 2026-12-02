@@ -585,3 +585,30 @@ Deno.test("preflight checks the exact bot user and explicit posting and deletion
  eq(verifiedPostingMember({...member,status:"member"},bot),false);
  eq(verifiedPostingMember(undefined,bot),false);
 });
+
+
+import {legacyExpiryPlan} from "./cinex-publish.ts";
+Deno.test("legacy expiry requires an exact archive, public poster, public file and registered stock receipt",()=>{
+ const chat="-1001000000001",archive="-1001000000002",stock="-1001000000003",date=Date.parse("2026-12-02T00:00:00Z")/1000,token="a".repeat(24);
+ const job={id:"j",state:"complete",config:{mode:"smart",hours:24,targets:[chat],archive_chat:archive}};
+ const r={job_id:"j",chat_id:chat,archive_chat:archive,message_id:3,archive_message:11,poster_message:2,sent_at:new Date(date*1000).toISOString(),due_at:new Date(date*1000+86400000).toISOString()};
+ const receipt=(chat_id:string,message_id:number,item_key:string,proof:Record<string,any>)=>({job_id:"j",chat_id,message_id,item_key,stage:"confirmed",proof});
+ const dl="https://t.me/CineRadarFr_Bot?start=d_"+token;
+ const proofs=[
+  receipt(chat,3,"g0:v0",{unique:"v",date}),
+  receipt(archive,11,"g0:v0",{unique:"v",download:dl,stock_chat:stock,stock_message:21}),
+  receipt(chat,2,"g0:poster",{unique:"p",urls:["https://t.me/c/"+archive.slice(4)+"/11",dl]}),
+  receipt(archive,10,"g0:poster",{unique:"p",buttons:true}),
+  receipt(stock,21,"g0:stock-v0",{unique:"v"})
+ ];
+ const inventory=[{chat_id:chat,role:"distribution"},{chat_id:archive,role:"archive",is_private:true}];
+ const now=Date.parse(r.due_at);
+ eq(legacyExpiryPlan(job,r,proofs,inventory,now)?.token,token);
+ for(let i=0;i<proofs.length;i++)eq(legacyExpiryPlan(job,r,proofs.filter((_,n)=>n!==i),inventory,now),null);
+ eq(legacyExpiryPlan(job,r,proofs,inventory,now-1),null);
+ eq(legacyExpiryPlan(job,r,proofs,inventory,date*1000+48*3600000),null);
+ eq(legacyExpiryPlan(job,{...r,message_id:99},proofs,inventory,now),null);
+ eq(legacyExpiryPlan(job,r,proofs,[{chat_id:chat,role:"protected"},inventory[1]],now),null);
+ eq(legacyExpiryPlan(job,r,proofs.map(x=>x.chat_id===stock?{...x,proof:{unique:"wrong"}}:x),inventory,now),null);
+ eq(legacyExpiryPlan({...job,config:{...job.config,hours:72}},r,proofs,inventory,now),null);
+});

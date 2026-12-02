@@ -667,8 +667,8 @@ async function radarStock(api:Api){
  if(!eq(c.id,s.stock_chat_id)||c.type!=="channel"||c.username||c.has_protected_content)throw new Review("Stock CineRadar non privé ou protégé.");
  const m=await api("getChatMember",{chat_id:s.stock_chat_id,user_id:BOT});
  const radar=await api("getChatMember",{chat_id:s.stock_chat_id,user_id:Number(s.radar_bot_id)});
- if(m.status!=="creator"&&(m.status!=="administrator"||!m.can_post_messages))throw new Review("Bot principal non autorisé dans le stock CineRadar.");
- if(!["member","administrator","creator"].includes(radar.status))throw new Review("CineRadar ne peut pas lire le stock.");
+ if(!verifiedPostingMember(m,BOT))throw new Review("Bot principal non autorisé dans le stock CineRadar.");
+ if(radar?.user?.id!==Number(s.radar_bot_id)||radar.user.is_bot!==true||!["member","administrator","creator"].includes(radar.status))throw new Review("CineRadar ne peut pas lire le stock.");
  return s.stock_chat_id;
 }
 async function radarRegister(chat:any,mid:number,title:string,handle:string){
@@ -851,31 +851,63 @@ async function processTask(api:Api,j:R,t:R){
  }
 }
 async function updateJob(j:R,data:R){const r=await db("jobs",{id:"eq."+j.id,state:"eq.running",cursor:"eq."+j.cursor},"PATCH",{...data,updated_at:now()});if(r.length!==1)throw new Review("Lot modifié pendant traitement.");return r[0];}
+// Historical temporary publications may be withdrawn only after direct readback
+// of the public video, poster, private archive and registered delivery stock.
+export function legacyExpiryPlan(job:R|undefined,r:R,proofs:R[],inventory:R[],clock=Date.now()){
+ const positive=(n:unknown)=>Number.isSafeInteger(n)&&Number(n)>0;
+ const safeChannel=(x:unknown)=>validChannelId(x);
+ if(!job||!eq(job.id,r.job_id)||job.config?.mode!=="smart"||job.config.bundle_v2||!["complete","partial"].includes(job.state)||!Array.isArray(job.config.targets)||!job.config.targets.some((x:unknown)=>eq(x,r.chat_id))||!eq(job.config.archive_chat,r.archive_chat)||!safeChannel(r.chat_id)||!safeChannel(r.archive_chat)||eq(r.chat_id,r.archive_chat)||![r.message_id,r.archive_message,r.poster_message].every(positive)||!inventory.some(c=>eq(c.chat_id,r.chat_id)&&c.role==="distribution")||!inventory.some(c=>eq(c.chat_id,r.archive_chat)&&c.role==="archive"&&c.is_private===true))return null;
+ const sent=Date.parse(r.sent_at),due=Date.parse(r.due_at),hours=job.config.hours;
+ if(!Number.isInteger(hours)||hours<1||hours>47||!Number.isFinite(sent)||due!==sent+hours*3600000||clock<due||clock>=sent+47.9*3600000)return null;
+ const confirmed=proofs.filter(x=>eq(x.job_id,job.id)&&x.stage==="confirmed"&&!x.proof?.withdrawn_at);
+ const v=confirmed.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.message_id)&&/^g\d+:v\d+$/.test(x.item_key));
+ if(!v||!v.proof?.unique||Number(v.proof.date)*1000!==sent)return null;
+ const prefix=String(v.item_key).split(":")[0],a=confirmed.find(x=>eq(x.chat_id,r.archive_chat)&&eq(x.message_id,r.archive_message)&&x.item_key===v.item_key&&x.proof?.unique===v.proof.unique);
+ const p=confirmed.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.poster_message)&&x.item_key===prefix+":poster");
+ const ap=confirmed.find(x=>eq(x.chat_id,r.archive_chat)&&x.item_key===prefix+":poster"&&x.proof?.unique===p?.proof?.unique);
+ if(!a||!p?.proof?.unique||!ap||!positive(ap.message_id)||ap.proof?.buttons!==true||!safeChannel(a.proof.stock_chat)||!positive(a.proof.stock_message)||!/^https:\/\/t\.me\/CineRadarFr_Bot\?start=d_[A-Za-z0-9_-]{24}$/.test(a.proof.download||""))return null;
+ const stock=confirmed.find(x=>eq(x.chat_id,a.proof.stock_chat)&&eq(x.message_id,a.proof.stock_message)&&x.item_key===prefix+":stock-"+String(v.item_key).split(":")[1]&&x.proof?.unique===v.proof.unique);
+ if(!stock||eq(stock.chat_id,r.chat_id)||!Array.isArray(p.proof.urls)||!p.proof.urls.includes(privateLink(r.archive_chat,r.archive_message))||!p.proof.urls.includes(a.proof.download))return null;
+ return {v,a,p,ap,stock,token:String(a.proof.download).split("start=d_")[1],urls:[privateLink(r.archive_chat,r.archive_message),a.proof.download]};
+}
 async function expire(api:Api){
- // A stored receipt alone cannot prove that a Telegram message still exists.
- // Until a private readback route is certified, keep ALL originals intact.
  if((await safetyState()).deleteHeld)return;
- const rows=await db("expiry",{state:"eq.pending",due_at:"lte."+now(),order:"due_at.asc",limit:10});
+ const rows=await db("expiry",{state:"eq.pending",due_at:"lte."+now(),order:"due_at.asc",limit:1});
  for(const r of rows){
   const q={chat_id:"eq."+r.chat_id,message_id:"eq."+r.message_id};
-  if(Date.now()-Date.parse(r.sent_at)>=47.9*3600000){await db("expiry",{...q,state:"eq.pending"},"PATCH",{state:"expired",updated_at:now()});continue;}
+  const age=Date.now()-Date.parse(r.sent_at);
+  if(Number.isFinite(age)&&age>=47.9*3600000){await db("expiry",{...q,state:"eq.pending"},"PATCH",{state:"expired",updated_at:now()});continue;}
   const lock=await db("expiry",{...q,state:"eq.pending"},"PATCH",{state:"running",updated_at:now()});if(!lock.length)continue;
   let state="review";
   try{
-   const job=(await db("jobs",{id:"eq."+r.job_id,limit:1}))[0];
-   if(!job||job.config.mode!=="smart"||!eq(job.config.archive_chat,r.archive_chat)||!job.config.targets.some((x:any)=>eq(x,r.chat_id)))throw new Review("Échéance non autorisée.");
-   const proofs=await db("receipts",{job_id:"eq."+r.job_id,stage:"eq.confirmed",or:"(chat_id.eq."+r.chat_id+",chat_id.eq."+r.archive_chat+")"});
-   const a=proofs.find(x=>eq(x.chat_id,r.archive_chat)&&eq(x.message_id,r.archive_message)&&x.proof?.download);
-   const p=proofs.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.poster_message)&&x.proof?.urls?.includes(privateLink(r.archive_chat,r.archive_message))&&x.proof.urls.includes(a?.proof?.download));
-   const v=proofs.find(x=>eq(x.chat_id,r.chat_id)&&eq(x.message_id,r.message_id)&&x.proof?.unique===a?.proof?.unique);
-   if(!a||!p||!v||eq(r.chat_id,r.archive_chat))throw new Review("Preuves d’archive absentes.");
-   const registered=await d1("SELECT status FROM cine_classic_links WHERE token=? LIMIT 1",[String(a.proof.download).replace(/^https:\/\/t\.me\/CineRadarFr_Bot\?start=d_/,"")]);
-   if(registered.length!==1||registered[0].status!=="published")throw new Review("Téléchargement non confirmé.");
-   const archive=await api("getChat",{chat_id:r.archive_chat});
-   if(!eq(archive.id,r.archive_chat)||archive.username||archive.type!=="channel")throw new Review("Vidéothèque non confirmée.");
-   // No Bot API getMessage readback exists here: historical receipts cannot authorize deletion.
-   throw new Review("Vérification directe du média et de l’affiche non disponible ; conserver la vidéo.");
-  }catch{/* preserve original on all unverified outcomes */}
+   const uid=Number(await setting("manager_owner_id"));
+   if(!Number.isSafeInteger(uid)||uid<=0||!await owner(api,uid))throw new Review("Propriétaire non confirmé.");
+   const job=(await db("jobs",{id:"eq."+r.job_id,owner_id:"eq."+uid,limit:1}))[0];
+   const inventory=await channels(),proofs=job?await db("receipts",{job_id:"eq."+r.job_id,stage:"eq.confirmed"}):[];
+   const plan=legacyExpiryPlan(job,r,proofs,inventory);
+   if(!plan)throw new Review("Preuves historiques insuffisantes.");
+   await checkChannel(api,inventory.find(c=>eq(c.chat_id,r.chat_id))!,"distribution",true);
+   await checkChannel(api,inventory.find(c=>eq(c.chat_id,r.archive_chat))!,"archive");
+   const stock=await radarStock(api);
+   if(!eq(stock,plan.stock.chat_id))throw new Review("Stock différent.");
+   const registered=await d1("SELECT status,source_chat_id,source_message_id FROM cine_classic_links WHERE token=? LIMIT 1",[plan.token]);
+   if(registered.length!==1||registered[0].status!=="published"||!eq(registered[0].source_chat_id,stock)||!eq(registered[0].source_message_id,plan.stock.message_id))throw new Review("Téléchargement non confirmé.");
+   await probeMedia(api,uid,r.archive_chat,r.archive_message,plan.a.proof.unique,"video",true);
+   await probeMedia(api,uid,stock,plan.stock.message_id,plan.a.proof.unique,"video",true);
+   const live=await probeMedia(api,uid,r.chat_id,r.message_id,plan.v.proof.unique,"video",true);
+   if(Number(live.forward_origin?.date)*1000!==Date.parse(r.sent_at))throw new Review("Date du fichier public différente.");
+   await probeMedia(api,uid,r.archive_chat,plan.ap.message_id,plan.ap.proof.unique,"poster",true);
+   const poster=await probeMedia(api,uid,r.chat_id,r.poster_message,plan.p.proof.unique,"poster",true);
+   // Telegram may omit a forwarded keyboard. Absence is not evidence.
+   const urls=new Set((poster.reply_markup?.inline_keyboard||[]).flat().map((b:R)=>b.url));
+   if(!plan.urls.every(u=>urls.has(u)))throw new Review("Boutons publics non relus ; vidéo conservée.");
+   if((await safetyState()).deleteHeld||!legacyExpiryPlan(job,r,proofs,await channels()))throw new Review("Retrait devenu non autorisé.");
+   if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})!==true)throw new Review("Retrait non confirmé.");
+   state="deleted";
+  }catch(e){
+   if(e instanceof Hold||classifyFailure(e)==="rate_limit"||e instanceof RetryRead)state="pending";
+   // An uncertain mutation is never retried automatically.
+  }
   await db("expiry",{...q,state:"eq.running"},"PATCH",{state,updated_at:now()});
  }
 }
