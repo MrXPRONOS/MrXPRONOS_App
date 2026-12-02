@@ -3,6 +3,12 @@
 do $patch$
 declare j record; patched text;
  extra text := $extra$
+ -- cinex_system_health_due_v2
+ or (
+   extract(hour from now() at time zone 'UTC')=8
+   and not exists(select 1 from public.cinex_publish_settings h
+     where h.key='cinex_system_health_daily' and left(h.value,10)=to_char(now() at time zone 'UTC','YYYY-MM-DD'))
+ )
  -- cinex_campaign_copy_expiry_v2
  or (
    exists(select 1 from public.cinex_publish_settings where key='deletion_paused' and value='false')
@@ -29,11 +35,25 @@ begin
     or j.command !~ '\)[[:space:]]*;[[:space:]]*$' then
    raise exception 'Unexpected scheduler shape; no change applied';
  end if;
- if position('cinex_campaign_copy_expiry_v2' in j.command)=0 then
-  patched:=regexp_replace(j.command,'\)[[:space:]]*;[[:space:]]*$',extra||');');
-  if patched=j.command or position('cinex_campaign_copy_expiry_v2' in patched)=0 then raise exception 'Expiry scheduler patch not confirmed'; end if;
-  perform cron.alter_job(j.jobid,command:=patched);
+ patched:=j.command;
+ if position('cinex_campaign_copy_expiry_v2' in patched)=0 then
+  patched:=regexp_replace(patched,'\)[[:space:]]*;[[:space:]]*$',extra||');');
+  if patched=j.command or position('cinex_campaign_copy_expiry_v2' in patched)=0 or position('cinex_system_health_due_v2' in patched)=0 then raise exception 'V2 scheduler patch not confirmed'; end if;
  end if;
+ -- A data-modifying CTE executes even when no HTTP request is necessary.
+ -- Keep the existing HTTP selection and all of its security gates unchanged.
+ if position('cinex_scheduler_heartbeat_v2' in patched)=0 then
+  if patched !~ '^[[:space:]]*select[[:space:]]+net[.]http_post' then raise exception 'Unexpected scheduler prefix'; end if;
+  patched:=$heartbeat$with heartbeat as (
+   insert into public.cinex_publish_settings(key,value)
+   select 'cinex_scheduler_heartbeat_v2',to_char(now() at time zone 'UTC','YYYY-MM-DD"T"HH24:MI:SS.MS"Z"')
+   where extract(minute from now() at time zone 'UTC')::integer % 5=0
+   on conflict(key) do update set value=excluded.value
+   returning key
+  )
+  $heartbeat$||patched;
+ end if;
+ if patched<>j.command then perform cron.alter_job(j.jobid,command:=patched); end if;
 end
 $patch$;
 -- This is only an infrastructure readiness marker. The existing deletion pause
