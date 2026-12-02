@@ -261,10 +261,22 @@ async function showDrafts(api:Api,uid:number,page=0){
  const rows=await db("drafts",{owner_id:"eq."+uid,order:"created_at.desc,id.desc",offset:page*size,limit:size+1});
  await say(api,uid,"📁 Brouillons — page "+(page+1)+(rows.length?"":"\nAucun brouillon sauvegardé."),kb([...rows.slice(0,size).map(d=>[btn(shorten(String(d.payload?.list?.name||"Brouillon"),30)+" · "+(d.payload?.items?.length||0)+" messages","pub:draft:"+d.id)]),[...(page>0?[btn("◀","pub:drafts:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:drafts:"+(page+1))]:[]),btn("Retour","pub:lists")]]));
 }
+async function draftDestinationInventory(s:R){
+ const list=s.payload.list,all=await channels();
+ let allowed:Set<string>|null=null;
+ if(list.source_list_ids){
+  const selected=await selectedSourceLists(s.owner_id,list);
+  if(selected.length!==publicationListIds(list).length)throw new Review("Une liste sélectionnée est indisponible.");
+  allowed=new Set(combinePublicationLists(selected,all,s.owner_id).targets);
+ }else if(list.film_entry||list.category_rule){
+  const base=await listBy(s.owner_id,list.id);
+  if(!base||list.category_rule&&base.category_rule!==list.category_rule)throw new Review("Profil ou règle de catégorie indisponible.");
+  allowed=new Set((base.targets||[]).map(String));
+ }
+ return all.filter(c=>c.role==="distribution"&&(!allowed||allowed.has(String(c.chat_id))));
+}
 async function draftTargets(api:Api,s:R,page=0){
- const base=s.payload.list.film_entry?await listBy(s.owner_id,s.payload.list.id):undefined;
- const allowed=s.payload.list.film_entry?new Set((base?.targets||[]).map(String)):s.payload.list.source_list_ids?new Set(combinePublicationLists(await selectedSourceLists(s.owner_id,s.payload.list),await channels(),s.owner_id).targets):null;
- const rows=(await channels()).filter(c=>c.role==="distribution"&&(!allowed||allowed.has(String(c.chat_id)))),p=paginate(rows,page,10),selected=new Set((s.payload.target_edit||[]).map(String));
+ const rows=await draftDestinationInventory(s),p=paginate(rows,page,10),selected=new Set((s.payload.target_edit||[]).map(String));
  await say(api,s.owner_id,"Destinataires de CE lot : "+selected.size+" · page "+(p.page+1)+"/"+p.pages+"\nLa liste enregistrée ne sera pas modifiée.",kb([...p.rows.map(c=>[btn((selected.has(String(c.chat_id))?"✅ ":"▫️ ")+shorten(c.title,40),action(s,"drafttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"draftpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"draftpage",String(p.page+1)))]:[])],[btn("Valider",action(s,"draftdestok")),btn("Annuler",action(s,"draftdestcancel"))]].filter(row=>row.length)));
 }
 async function showCategories(api:Api,uid:number,page=0){
@@ -1479,10 +1491,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="draftdest"&&s.state==="preview"){s=await change(s,"draft_targets",{...p,target_edit:[...p.list.targets]},true);await draftTargets(api,s);return true;}
   if(s.state==="draft_targets"){
    if(op==="draftpage"){await draftTargets(api,s,Number(v)||0);return true;}
-   if(op==="drafttoggle"){const [chat,page]=v.split(",");s=await change(s,"draft_targets",{...p,target_edit:changeTargets(p.target_edit,chat,await channels())});await draftTargets(api,s,Number(page)||0);return true;}
+   if(op==="drafttoggle"){const [chat,page]=v.split(",");s=await change(s,"draft_targets",{...p,target_edit:changeTargets(p.target_edit,chat,await draftDestinationInventory(s))});await draftTargets(api,s,Number(page)||0);return true;}
    if(op==="draftdestok"||op==="draftdestcancel"){
     const targets=op==="draftdestok"?p.target_edit:p.list.targets;
     if(!targets?.length)throw new Review("Sélectionne au moins un canal.");
+    const permitted=new Set((await draftDestinationInventory(s)).map(c=>String(c.chat_id)));if(targets.some((id:unknown)=>!permitted.has(String(id))))throw new Review("Destinations devenues indisponibles ; corrige la sélection.");
     const list={...p.list,targets};if(list.film_entry&&!filmConfigAllowed(list,await listBy(uid,list.id),await channels(),uid))throw new Review("Destinations hors du profil cinéma.");if(list.source_list_ids&&!snapshotTargetsAllowed(list,await selectedSourceLists(uid,list),await channels(),uid))throw new Review("Destination hors des listes sélectionnées.");preflightTargets(list);const next:R={...p,list,mass_confirmed:false};delete next.target_edit;
     s=await change(s,"preview",next,true);await preview(api,s);return true;
    }
