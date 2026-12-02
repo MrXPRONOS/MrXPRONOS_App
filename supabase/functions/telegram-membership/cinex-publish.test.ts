@@ -441,3 +441,31 @@ Deno.test("reuse candidates are exact private media receipts, never posters or u
  eq(privateReuseCandidates(chat,"u1",[r,{...r,message_id:13,item_key:"g0:poster"},{...r,message_id:14,stage:"reserved"},{...r,message_id:15,chat_id:other},{...r,message_id:16,proof:{unique:"other"}}],[a,{...a,archive_video:12},{...a,archive_video:7,proof:{}},{...a,archive_video:8,destination_chat:other}]),[9,12]);
  eq(privateReuseCandidates(chat,"u2",[r],[a]),[]);
 });
+
+
+import {categoryTargets,listUsage,rankPublicationLists} from "./cinex-manager-ui.ts";
+Deno.test("category lists exclude protected, private archive and confirmed inaccessible destinations",()=>{
+ const cs=[
+  {chat_id:"a",title:"Ciné Films",role:"distribution"},
+  {chat_id:"b",title:"Films VF",role:"archive"},
+  {chat_id:"c",title:"Films secours",role:"protected"},
+  {chat_id:"d",title:"Films HD",role:"distribution"},
+  {chat_id:"e",title:"Films",role:"distribution",category_override:"series"},
+  {chat_id:"f",title:"Films",role:"distribution"}
+ ];
+ const h=new Map([["d",{status:"inaccessible"}],["f",{status:"limited"}]]);
+ eq(categoryTargets(cs,"films",h),["a"]);
+ eq(categoryTargets(cs,"series",h),["e"]);
+ eq(categoryTargets([...cs,{chat_id:"g",title:"Film",role:"distribution"}],"films",h),["a","g"]);
+ eq(categoryTargets(cs,"crypto",h),[]);
+ fails(()=>categoryTargets(cs,"unknown",h));
+});
+Deno.test("category suggestions rank relevant lists first, then recent, favorite and usage",()=>{
+ const cs=[{chat_id:"a",role:"distribution",title:"Films"},{chat_id:"b",role:"distribution",title:"Crypto"}];
+ const ls=[{id:"one",name:"Film",targets:["a"]},{id:"two",name:"Crypto",targets:["b"],favorite:true},{id:"three",name:"Films 2",targets:["a"]}];
+ const usage=new Map([["one",{count:2}],["three",{count:8}]]);
+ eq(rankPublicationLists(ls,usage,"two","films",cs).map(x=>x.id),["three","one","two"]);
+ eq(rankPublicationLists(ls,usage,"two").map(x=>x.id),["two","three","one"]);
+ eq(listUsage({count:4},0),{count:5,last_at:"1970-01-01T00:00:00.000Z"});
+ eq(listUsage({count:-5},0).count,1);
+});
