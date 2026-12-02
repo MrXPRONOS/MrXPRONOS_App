@@ -366,7 +366,7 @@ export function exactProbe(m:Row,uid:number,chat:any,mid:number,unique:string,ki
  const f=media(m),o=m?.forward_origin;
  return eq(m?.chat?.id,uid)&&m?.chat?.type==="private"&&Number.isSafeInteger(m?.message_id)&&f?.kind===kind&&f?.unique===unique&&(!strictOrigin||(o?.type==="channel"&&eq(o.chat?.id,chat)&&eq(o.message_id,mid)));
 }
-async function probeMedia(api:Api,uid:number,chat:any,mid:number,unique:string,kind:string,strictOrigin:boolean){
+export async function probeMedia(api:Api,uid:number,chat:any,mid:number,unique:string,kind:string,strictOrigin:boolean){
  const m=await api("forwardMessage",{chat_id:uid,from_chat_id:chat,message_id:mid,disable_notification:true});
  const ok=exactProbe(m,uid,chat,mid,unique,kind,strictOrigin);
  if(eq(m?.chat?.id,uid)&&m?.chat?.type==="private"&&Number.isSafeInteger(m?.message_id)){
