@@ -85,7 +85,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -395,7 +395,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -596,7 +596,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -672,6 +672,107 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "4eda82d8a6b983cf",
+    "title": "Mercato - Real Madrid : un appel décisif d'une ancienne star du club pour Endrick ?",
+    "summary": "Courtisé par l'AC Milan, qui a même sollicité Kaká pour le convaincre, Endrick se retrouve au cœur d'un bras de fer entre les ambitions italiennes et la volonté de José Mourinho de le conserver.",
+    "summary_short": "Courtisé par l'AC Milan, qui a même sollicité Kaká pour le convaincre, Endrick se retrouve au cœur d'un bras de fer entre les ambitions italiennes et la volonté de José Mourinho de le conserver.",
+    "content": "Courtisé par l'AC Milan, qui a même sollicité Kaká pour le convaincre, Endrick se retrouve au cœur d'un bras de fer entre les ambitions italiennes et la volonté de José Mourinho de le conserver.",
+    "paragraphs": [
+      "Courtisé par l'AC Milan, qui a même sollicité Kaká pour le convaincre, Endrick se retrouve au cœur d'un bras de fer entre les ambitions italiennes et la volonté de José Mourinho de le conserver."
+    ],
+    "key_points": [
+      "Courtisé par l'AC Milan, qui a même sollicité Kaká pour le convaincre, Endrick se retrouve au cœur d'un bras de fer entre les ambitions italiennes et la volonté de José Mourinho de le conserver."
+    ],
+    "telegram_summary": "Courtisé par l'AC Milan, qui a même sollicité Kaká pour le convaincre, Endrick se retrouve au cœur d'un bras de fer entre les ambitions italiennes et la volonté de José Mourinho de le conserver.",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-un-appel-decisif-dune-ancienne-star-du-club-pour-endrick-1012582",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-un-appel-decisif-dune-ancienne-star-du-club-pour-endrick-1012582",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4eda82d8a6b983cf",
+    "published": "2026-12-02T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012582/411936/1200-L-mercato-real-madrid-un-appel-dcisif-d-une-ancienne-star-du-club-pour-endrick.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012582/411936/1200-L-mercato-real-madrid-un-appel-dcisif-d-une-ancienne-star-du-club-pour-endrick.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50630837",
+      "url": "https://www.espn.com/soccer/story/_/id/50630837/transfer-rumors-news-manchester-united-bassey",
+      "published": "2026-11-29T20:35:14Z",
+      "score": 0.3,
+      "matched_terms": [
+        "endrick",
+        "madrid",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AC Milan",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Endrick"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4e35986048f47b3a",
+    "title": "FC Barcelone-Atlético Madrid : chaîne TV, streaming… À quelle heure et où suivre le choc entre le leader et son dauphin en Liga ?",
+    "summary": "La 23ème journée avancée de Liga nous offre une affiche particulièrement attendue ce mercredi soir. Le FC Barcelone reçoit l'Atlético Madrid à 21h30, au Spotify Camp Nou, pour un choc au sommet entre les deux premiers du championnat espagnol.",
+    "summary_short": "La 23ème journée avancée de Liga nous offre une affiche particulièrement attendue ce mercredi soir. Le FC Barcelone reçoit l'Atlético Madrid à 21h30, au Spotify Camp Nou, pour un choc au sommet entre les deux premiers du championnat espagnol.",
+    "content": "La 23ème journée avancée de Liga nous offre une affiche particulièrement attendue ce mercredi soir. Le FC Barcelone reçoit l'Atlético Madrid à 21h30, au Spotify Camp Nou, pour un choc au sommet entre les deux premiers du championnat espagnol. Leaders avec 39 points, les Blaugrana comptent bien faire le break. Mais les Colchoneros, 2èmes, se déplacent en Catalogne avec l'ambition de frapper un grand coup et de revenir à seulement deux longueurs de leur adversaire du soir.",
+    "paragraphs": [
+      "La 23ème journée avancée de Liga nous offre une affiche particulièrement attendue ce mercredi soir. Le FC Barcelone reçoit l'Atlético Madrid à 21h30, au Spotify Camp Nou, pour un choc au sommet entre les deux premiers du championnat espagnol. Leaders avec 39 points, les Blaugrana comptent bien faire le break.",
+      "Mais les Colchoneros, 2èmes, se déplacent en Catalogne avec l'ambition de frapper un grand coup et de revenir à seulement deux longueurs de leur adversaire du soir."
+    ],
+    "key_points": [
+      "La 23ème journée avancée de Liga nous offre une affiche particulièrement attendue ce mercredi soir.",
+      "Le FC Barcelone reçoit l'Atlético Madrid à 21h30, au Spotify Camp Nou, pour un choc au sommet entre les deux premiers du championnat espagnol.",
+      "Leaders avec 39 points, les Blaugrana comptent bien faire le break.",
+      "Mais les Colchoneros, 2èmes, se déplacent en Catalogne avec l'ambition de frapper un grand coup et de revenir à seulement deux longueurs de leur adversaire du soir."
+    ],
+    "telegram_summary": "La 23ème journée avancée de Liga nous offre une affiche particulièrement attendue ce mercredi soir. Le FC Barcelone reçoit l'Atlético Madrid à 21h30, au Spotify Camp Nou, pour un choc au sommet entre les deux premiers du championnat espagnol.",
+    "link": "https://www.onzemondial.com/liga/fc-barcelone-atletico-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-entre-le-leader-et-son-dauphin-en-liga-1012303",
+    "source_url": "https://www.onzemondial.com/liga/fc-barcelone-atletico-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-entre-le-leader-et-son-dauphin-en-liga-1012303",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e35986048f47b3a",
+    "published": "2026-12-02T05:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012303/411865/1200-L-fc-barcelone-atltico-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-le-choc-entre-le-leader-et-son-dauphin-en-liga.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012303/411865/1200-L-fc-barcelone-atltico-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-le-choc-entre-le-leader-et-son-dauphin-en-liga.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "5383e36b8670d002",
@@ -759,7 +860,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1064,7 +1165,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1431,7 +1532,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1701,7 +1802,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1897,7 +1998,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
+      "checked_at": "2026-12-02T05:40:08.981976+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2211,104 +2312,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "286b8cdf303a5c29",
-    "title": "Bayern : Michael Olise buteur pour son retour après 1 minute de jeu",
-    "summary": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
-    "summary_short": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
-    "content": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
-    "paragraphs": [
-      "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)"
-    ],
-    "key_points": [
-      "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier.",
-      "Le Français est titulaire en Coupe d’Allemagne (…)"
-    ],
-    "telegram_summary": "Michael Olise est de retour sur les terrains après avoir soigné sa contusion au pied, contractée lors de la réception de Cologne le 20 novembre dernier. Le Français est titulaire en Coupe d’Allemagne (…)",
-    "link": "https://www.footmercato.net/a6669669518132909970-bayern-michael-olise-buteur-pour-son-retour-apres-1-minute-de-jeu",
-    "source_url": "https://www.footmercato.net/a6669669518132909970-bayern-michael-olise-buteur-pour-son-retour-apres-1-minute-de-jeu",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=286b8cdf303a5c29",
-    "published": "2026-12-01T20:09:59+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-tom-bischof-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-tom-bischof-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50469742",
-      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
-      "published": "2026-11-20T15:52:40Z",
-      "score": 0.231,
-      "matched_terms": [
-        "bayern",
-        "michael",
-        "olise"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Michael Olise"
-      ],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-02T05:10:18.458064+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "154e1db3efc66043",
-    "title": "CAF Awards : Yan Diomandé, Ayyoub Bouaddi, Ibrahim Mbaye… trois cracks pour un seul trône",
-    "summary": "On connaît les trois finalistes pour le trophée de meilleur jeune joueur du continent africain !",
-    "summary_short": "On connaît les trois finalistes pour le trophée de meilleur jeune joueur du continent africain !",
-    "content": "On connaît les trois finalistes pour le trophée de meilleur jeune joueur du continent africain !",
-    "paragraphs": [
-      "On connaît les trois finalistes pour le trophée de meilleur jeune joueur du continent africain !"
-    ],
-    "key_points": [
-      "On connaît les trois finalistes pour le trophée de meilleur jeune joueur du continent africain !"
-    ],
-    "telegram_summary": "On connaît les trois finalistes pour le trophée de meilleur jeune joueur du continent africain !",
-    "link": "https://www.onzemondial.com/can/caf-awards-yan-diomande-ayyoub-bouaddi-ibrahim-mbaye-trois-cracks-pour-un-seul-trone-1012496",
-    "source_url": "https://www.onzemondial.com/can/caf-awards-yan-diomande-ayyoub-bouaddi-ibrahim-mbaye-trois-cracks-pour-un-seul-trone-1012496",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=154e1db3efc66043",
-    "published": "2026-12-01T20:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012496/411915/1200-L-caf-awards-yan-diomand-ayyoub-bouaddi-ibrahim-mbaye-trois-cracks-pour-un-seul-trne.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012496/411915/1200-L-caf-awards-yan-diomand-ayyoub-bouaddi-ibrahim-mbaye-trois-cracks-pour-un-seul-trne.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
