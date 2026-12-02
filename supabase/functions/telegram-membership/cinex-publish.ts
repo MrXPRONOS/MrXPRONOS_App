@@ -30,6 +30,11 @@ async function workspaceRpc(name:"cinex_save_draft_v16"|"cinex_restore_draft_v16
  if(!res.ok)throw new Review("Opération de sauvegarde ou de restauration refusée ; vérifie les destinations et l’état du brouillon.");
  return await res.json();
 }
+async function campaignTotals(uid:number,id:string,from:string|null,to:string|null){
+ const res=await fetch(URL+"/rest/v1/rpc/cinex_campaign_totals_v134",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify({p_owner:uid,p_campaign:id,p_from:from,p_to:to}),signal:AbortSignal.timeout(10000)});
+ if(!res.ok)throw new Review("Statistiques globales indisponibles.");
+ return await res.json();
+}
 const btn=(text:string,callback_data:string)=>({text,callback_data});
 const kb=(inline_keyboard:R[][])=>({inline_keyboard:inline_keyboard.filter(row=>row.length>0)});
 async function say(api:Api,uid:number,text:string,markup:R=menu){return api("sendMessage",{chat_id:uid,text:text.slice(0,3900),reply_markup:markup,disable_web_page_preview:true});}
@@ -141,7 +146,7 @@ async function listBy(uid:number,key:string){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-const campaignEngine=createCampaignEngine({db,channels,listBy,lists,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
+const campaignEngine=createCampaignEngine({db,channels,listBy,lists,totals:campaignTotals,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function selectedSourceLists(uid:number,config:R){
  const ids=publicationListIds(config),all=await lists(uid);
  return ids.map(id=>all.find(l=>l.id===id)).filter((l):l is R=>!!l);

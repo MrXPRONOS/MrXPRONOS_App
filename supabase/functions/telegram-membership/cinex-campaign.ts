@@ -97,7 +97,7 @@ type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise
 type Dependencies={
  db:DB; channels:()=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
  setting:(key:string)=>Promise<string|undefined>;
- lists?:(uid:number)=>Promise<R[]>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
+ lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string,from:string|null,to:string|null)=>Promise<R>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
  assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R;
@@ -150,6 +150,16 @@ export function campaignDeliveryCounts(job:R,receipts:R[]){
  const remaining=Math.max(0,planned-confirmed-uncertain);
  const terminal=["complete","partial","review","cancelled"].includes(job.state);
  return {planned,confirmed,uncertain,pending:terminal?0:remaining,not_sent:terminal?remaining:0,failed_steps:new Set(Array.isArray(job.stats?.failed_tasks)?job.stats.failed_tasks:[]).size};
+}
+export function campaignReportPeriod(days:number,clock=Date.now()){
+ if(![0,1,7,30].includes(days)||!Number.isFinite(clock))throw Error("Période invalide.");
+ const midnight=Math.floor(clock/DAY)*DAY;
+ return {from:days?new Date(midnight-(days-1)*DAY).toISOString():null,to:new Date(clock).toISOString(),label:days===0?"Toutes les occurrences":days===1?"Aujourd’hui (UTC)":days+" jours calendaires UTC"};
+}
+export function reportCountsText(n:R){
+ const fields=["jobs","completed_jobs","partial_jobs","review_jobs","planned","confirmed","uncertain","pending","not_sent","failed_steps"];
+ if(fields.some(k=>!Number.isSafeInteger(n[k])||n[k]<0)||n.confirmed+n.uncertain+n.pending+n.not_sent!==n.planned)throw Error("Rapport incohérent.");
+ return n.jobs+" occurrences · "+n.completed_jobs+" terminées · "+n.partial_jobs+" partielles · "+n.review_jobs+" à vérifier\n"+n.confirmed+"/"+n.planned+" envois confirmés\n"+n.uncertain+" incertains · "+n.pending+" en attente · "+n.not_sent+" non envoyés\nÉtapes signalées en échec : "+n.failed_steps;
 }
 export function createCampaignEngine(d:Dependencies){
  const {db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review}=d;
@@ -209,7 +219,7 @@ export function createCampaignEngine(d:Dependencies){
    [btn("🗓 Horaires","pub:campedit:"+c.id),btn("✏️ Nom","pub:camprename:"+c.id)],
    [btn("Remplacer le contenu","pub:campreplace:"+c.id),btn("Dupliquer","pub:campduplicate:"+c.id)],
    [btn("Destinations","pub:campdest:"+c.id),btn("Journal","pub:campaudit:"+c.id)],
-   [btn("📊 Bilan des envois","pub:campcounts:"+c.id+":0"),btn("Aperçu du contenu","pub:camppreview:"+c.id+":0")],
+   [btn("📊 Bilan global","pub:campstat:"+c.id+":0"),btn("Aperçu du contenu","pub:camppreview:"+c.id+":0")],[btn("Bilan par occurrence","pub:campcounts:"+c.id+":0")],
    [btn("Rapports","pub:campreport:"+c.id+":0"),...(c.last_job?[btn("Dernier lot","pub:job:"+c.last_job)]:[])],
    ...(c.status!=="stopped"?[[btn("⏹ Arrêter","pub:campstop:"+c.id)]]:[]),
    [btn("Actualiser","pub:campinfo:"+c.id),btn("Retour","pub:campaigns:0")]
@@ -349,7 +359,7 @@ export function createCampaignEngine(d:Dependencies){
    let count=0;await locked(async()=>{for(const c of await rows(uid)){if(c.status==="active"){await save({...c,status:"paused",next_at:null});count++;}}});
    await say(api,uid,count+" campagne(s) suspendue(s).",kb([[btn("Mes campagnes","pub:campaigns:0")]]));return true;
   }
-  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit|campcounts|camppreview):([a-f0-9-]{36})(?::(\d+))?$/);
+  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit|campcounts|camppreview|campstat):([a-f0-9-]{36})(?::(\d+))?$/);
   if(!m)return false;
   const [,op,id]=m,c=await read(id,uid);if(!c){await say(api,uid,"Campagne introuvable.");return true;}
   if(op==="campinfo"){await detail(api,uid,c);return true;}
@@ -361,6 +371,16 @@ export function createCampaignEngine(d:Dependencies){
     [btn("Dupliquer","pub:campduplicate:"+id),btn("Campagne","pub:campinfo:"+id)],[btn("Bibliothèque","pub:camplibrary:0")]
    ].filter(row=>row.length)));
    await d.previewItem(api,uid,p.items[n],p.config);return true;
+  }
+  if(op==="campstat"){
+   if(!d.totals)throw new Review("Statistiques globales indisponibles.");
+   const period=campaignReportPeriod(Number(m[3])||0);
+   const n=await d.totals(uid,id,period.from,period.to);
+   await say(api,uid,"📊 "+c.name+"\n"+period.label+" (lots créés pendant la période)\n"+reportCountsText(n)+"\nAucun échantillonnage ; les envois incertains restent séparés.",kb([
+    [btn("Aujourd’hui","pub:campstat:"+id+":1"),btn("7 jours","pub:campstat:"+id+":7")],
+    [btn("30 jours","pub:campstat:"+id+":30"),btn("Tout","pub:campstat:"+id+":0")],
+    [btn("Par occurrence","pub:campcounts:"+id+":0"),btn("Retour","pub:campinfo:"+id)]
+   ]));return true;
   }
   if(op==="campcounts"){
    // Read a stable page of five occurrences; page-by-page receipts, never a truncated global total.
