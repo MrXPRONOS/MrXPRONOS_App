@@ -9,6 +9,7 @@ on:
       - 'supabase/migrations/**'
       - 'supabase/config.toml'
       - 'scripts/reconcile_supabase_migrations.py'
+      - 'scripts/restore_supabase_history_ci.sh'
       - '.github/workflows/deploy-supabase-functions.yml'
   workflow_dispatch:
 
@@ -42,20 +43,7 @@ jobs:
       - name: Restore reviewed remote migration history privately
         env:
           SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
-        shell: bash
-        run: |
-          set -euo pipefail
-          umask 077
-          work="$(mktemp -d)"
-          trap 'rm -rf "$work"' EXIT
-          mkdir -p "$work/supabase/migrations"
-          cp supabase/config.toml "$work/supabase/config.toml"
-          cp -a supabase/.temp "$work/supabase/.temp"
-          if ! supabase --workdir "$work" migration fetch --linked >"$work/fetch.log" 2>&1; then
-            echo "Remote migration fetch failed (private output suppressed)." >&2
-            exit 1
-          fi
-          python3 scripts/reconcile_supabase_migrations.py supabase/migrations "$work/supabase/migrations"
+        run: bash scripts/restore_supabase_history_ci.sh
 
       - name: Dry-run pending migrations
         env:
