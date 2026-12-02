@@ -190,7 +190,9 @@ async function resolveCategoryLists(uid:number,ls:R[],key?:string){
   const category=rules.get(String(l.id));
   if(!category)return l;
   if(l.mode!=="simple"||!eq(l.owner_id,uid))throw new Review("Liste dynamique incompatible.");
-  return {...l,targets:categoryTargets(inventory,category,health),category_rule:category};
+  const targets=categoryTargets(inventory,category,health);
+  if(targets.length>100)throw new Review("Liste dynamique : plus de 100 destinations.");
+  return {...l,targets,category_rule:category};
  });
 }
 async function lists(uid:number){return resolveCategoryLists(uid,await db("lists",{owner_id:"eq."+uid,active:"eq.true",order:"name.asc"}));}
@@ -855,6 +857,7 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
 }
 async function queueDraft(api:Api,uid:number,s:R,auto:boolean){const p=s.payload;
    const base=await listBy(uid,p.list.id);if(!base)throw new Review("Liste supprimée ou indisponible ; aucune diffusion.");
+    if(p.list.category_rule&&!p.list.source_list_ids&&(base.category_rule!==p.list.category_rule||!Array.isArray(p.list.targets)||p.list.targets.some((id:unknown)=>!base.targets.some((x:unknown)=>eq(x,id)))))throw new Review("Destinations dynamiques modifiées ; recrée le brouillon.");
    if(p.list.film_entry&&!filmConfigAllowed(p.list,base,await channels(),uid))throw new Review("Profil cinéma modifié ou non autorisé.");
    if(p.list.source_list_ids&&!snapshotTargetsAllowed(p.list,await selectedSourceLists(uid,p.list),await channels(),uid))throw new Review("Les listes ou leurs destinataires ont changé. Recrée la sélection.");
    assertContent(p.items,p.list);
