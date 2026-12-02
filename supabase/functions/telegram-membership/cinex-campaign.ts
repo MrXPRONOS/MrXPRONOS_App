@@ -1,6 +1,6 @@
 // Pure campaign scheduling primitives. UTC matches Togo; no implicit local-time shifts.
 type R=Record<string,any>;
-export type Schedule={frequency:"daily"|"weekly"|"monthly";days:number[];times:string[];start:string;end:string|null;rotation:"fixed"|"sequence"|"random"};
+export type Schedule={frequency:"daily"|"weekly"|"monthly"|"interval";days:number[];interval?:number;times:string[];start:string;end:string|null;rotation:"fixed"|"sequence"|"random"};
 const DAY=86400000,DAY_NAMES=["dim","lun","mar","mer","jeu","ven","sam"];
 const DATE=/^\d{4}-\d{2}-\d{2}$/;
 const TIME=/^(?:[01]\d|2[0-3]):[0-5]\d$/;
@@ -18,6 +18,8 @@ export function parseCampaignSchedule(raw:string,clock=Date.now()):Schedule|null
   f="monthly";const tokens=(parts.shift()||"").split(",");
   if(tokens.some(x=>!/^(?:[1-9]|[12]\d|3[01])$/.test(x)))return null;
   days=[...new Set(tokens.map(Number))].sort((a,b)=>a-b);
+ }else if(frequency==="intervalle"){
+  f="interval";const n=parts.shift()||"";if(!/^(?:[2-9]|[1-8]\d|90)$/.test(n))return null;days=[Number(n)];
  }else return null;
  const rawTimes=(parts.shift()||"").split(",");
  if(rawTimes.length>4||rawTimes.some(x=>!TIME.test(x)))return null;
@@ -35,15 +37,16 @@ export function parseCampaignSchedule(raw:string,clock=Date.now()):Schedule|null
   else return null;
  }
  if(start<today||start>dateOnly(clock+365*DAY)||end!==null&&(end<start||end>dateOnly(clock+366*DAY)))return null;
- const s:Schedule={frequency:f,days,times,start,end,rotation};
+ const s:Schedule={frequency:f,days,times,start,end,rotation,...(f==="interval"?{interval:days[0]}:{})};
  return nextCampaignOccurrence(s,clock+60000)!==null?s:null;
 }
 export function nextCampaignOccurrence(s:Schedule,after:number):string|null{
- if(!["daily","weekly","monthly"].includes(s.frequency)||!Array.isArray(s.days)||s.frequency==="weekly"&&!s.days.some(d=>Number.isInteger(d)&&d>=0&&d<=6)||s.frequency==="monthly"&&!s.days.some(d=>Number.isInteger(d)&&d>=1&&d<=31)||!Number.isFinite(after)||!validDate(s.start)||s.end!==null&&!validDate(s.end)||!s.times.length||s.times.some(t=>!TIME.test(t)))return null;
+ if(!["daily","weekly","monthly","interval"].includes(s.frequency)||s.frequency==="interval"&&(!Number.isInteger(s.interval)||Number(s.interval)<2||Number(s.interval)>90)||!Array.isArray(s.days)||s.frequency==="weekly"&&!s.days.some(d=>Number.isInteger(d)&&d>=0&&d<=6)||s.frequency==="monthly"&&!s.days.some(d=>Number.isInteger(d)&&d>=1&&d<=31)||!Number.isFinite(after)||!validDate(s.start)||s.end!==null&&!validDate(s.end)||!s.times.length||s.times.some(t=>!TIME.test(t)))return null;
  const first=Math.max(Date.parse(s.start+"T00:00:00Z"),Math.floor(after/DAY)*DAY);
  for(let i=0;i<=367;i++){
   const day=first+i*DAY,date=dateOnly(day),d=new Date(day);
   if(s.end!==null&&date>s.end)return null;
+  if(s.frequency==="interval"&&Math.round((day-Date.parse(s.start+"T00:00:00Z"))/DAY)%s.interval! !==0)continue;
   if(s.frequency==="weekly"&&!s.days.includes(d.getUTCDay()))continue;
   if(s.frequency==="monthly"&&!s.days.includes(d.getUTCDate()))continue;
   for(const t of [...s.times].sort()){
@@ -54,7 +57,7 @@ export function nextCampaignOccurrence(s:Schedule,after:number):string|null{
  return null;
 }
 export function scheduleText(s:Schedule){
- const label=s.frequency==="daily"?"Tous les jours":s.frequency==="weekly"?"Chaque "+s.days.map(x=>DAY_NAMES[x]).join(", "):"Les "+s.days.join(", ")+" du mois";
+ const label=s.frequency==="daily"?"Tous les jours":s.frequency==="weekly"?"Chaque "+s.days.map(x=>DAY_NAMES[x]).join(", "):s.frequency==="interval"?"Tous les "+s.interval+" jours":"Les "+s.days.join(", ")+" du mois";
  return label+" · "+s.times.join(", ")+" UTC\nDébut : "+s.start+" · Fin : "+(s.end||"manuelle")+"\nContenu : "+(s.rotation==="fixed"?"identique à chaque fois":s.rotation==="sequence"?"rotation séquentielle":"rotation aléatoire déterministe");
 }
 export function campaignSlot(c:R,clock=Date.now()){
@@ -97,7 +100,23 @@ type Dependencies={
 const META="campaign_meta:",PAYLOAD="campaign_payload:",uuid=(x:unknown)=>/^[a-f0-9-]{36}$/.test(String(x));
 const now=()=>new Date().toISOString(),eq=(a:unknown,b:unknown)=>String(a)===String(b);
 const cut=(x:unknown,n=40)=>[...String(x||"")].slice(0,n).join("");
-const HELP="Indique la fréquence et les heures UTC (Togo).\nquotidien 08:00,18:00\nhebdo lun,mer,ven 12:00\nmensuel 1,15 09:00\nOptions : debut=AAAA-MM-JJ fin=AAAA-MM-JJ rotation=fixe|sequence|aleatoire\n4 horaires maximum par jour, espacés d’au moins 1 h. En rotation, chaque message doit être une publicité autonome. /annuler pour quitter.";
+const HELP="Indique la fréquence et les heures UTC (Togo).\nquotidien 08:00,18:00\nhebdo lun,mer,ven 12:00\nmensuel 1,15 09:00\nintervalle 3 09:00 (tous les 3 jours)\nOptions : debut=AAAA-MM-JJ fin=AAAA-MM-JJ rotation=fixe|sequence|aleatoire\n4 horaires maximum par jour, espacés d’au moins 1 h. En rotation, chaque message doit être une publicité autonome. /annuler pour quitter.";
+export function appendCampaignAudit(c:R,previous:R|undefined,at:string){
+ const fields=["name","status","schedule","activated_at","target_ids","content_revision"];
+ const changes=previous?fields.filter(k=>JSON.stringify(c[k])!==JSON.stringify(previous[k])):["creation"];
+ return [...(Array.isArray(previous?.audit)?previous.audit:[]),...(changes.length?[{at,changes}]:[])].slice(-100);
+}
+export function campaignConflict(a:R,b:R,clock=Date.now()){
+ if(b.status!=="active"||a.id===b.id||!Array.isArray(a.target_ids)||!Array.isArray(b.target_ids)||!a.target_ids.some((id:unknown)=>b.target_ids.some((x:unknown)=>eq(x,id))))return false;
+ // Compare the next 31 days, not just the first occurrence.
+ const horizon=clock+31*DAY;let x=nextCampaignOccurrence(a.schedule,clock),y=nextCampaignOccurrence(b.schedule,clock);
+ for(let i=0;i<260&&x&&y;i++){
+  const n=Date.parse(x),m=Date.parse(y);if(Math.min(n,m)>horizon)return false;
+  if(n===m)return true;
+  if(n<m)x=nextCampaignOccurrence(a.schedule,n);else y=nextCampaignOccurrence(b.schedule,m);
+ }
+ return false;
+}
 export function createCampaignEngine(d:Dependencies){
  const {db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review}=d;
  async function rows(uid?:number){
@@ -118,11 +137,14 @@ export function createCampaignEngine(d:Dependencies){
   return p;
  }
  async function save(c:R){
-  const rs=await db("settings",{key:"eq."+META+c.id},"PATCH",{value:JSON.stringify({...c,updated_at:now()})});
+  const previous=await read(c.id,Number(c.owner_id)),at=now();
+  const rs=await db("settings",{key:"eq."+META+c.id},"PATCH",{value:JSON.stringify({...c,audit:appendCampaignAudit(c,previous,at),updated_at:at})});
   if(rs.length!==1)throw new Review("Campagne modifiée ou indisponible.");
  }
  async function saveWithContent(c:R,p:R,create:boolean){
-  const rs=await db("settings",{on_conflict:"key"},"POST",[{key:META+c.id,value:JSON.stringify(c)},{key:PAYLOAD+c.id,value:JSON.stringify({id:c.id,owner_id:c.owner_id,config:p.list,items:p.items})}],(create?"resolution=ignore-duplicates":"resolution=merge-duplicates")+",return=representation");
+  const previous=create?undefined:await read(c.id,Number(c.owner_id));
+  const next={...c,audit:appendCampaignAudit(c,previous,now())};
+  const rs=await db("settings",{on_conflict:"key"},"POST",[{key:META+c.id,value:JSON.stringify(next)},{key:PAYLOAD+c.id,value:JSON.stringify({id:c.id,owner_id:c.owner_id,config:p.list,items:p.items})}],(create?"resolution=ignore-duplicates":"resolution=merge-duplicates")+",return=representation");
   if(rs.length!==2)throw new Review("Campagne déjà enregistrée ou écriture non confirmée.");
  }
  async function locked<T>(f:()=>Promise<T>){
@@ -142,6 +164,7 @@ export function createCampaignEngine(d:Dependencies){
    ...(["active","paused","review"].includes(c.status)?[[btn(label,"pub:camptoggle:"+c.id)]]:[]),
    [btn("🗓 Horaires","pub:campedit:"+c.id),btn("✏️ Nom","pub:camprename:"+c.id)],
    [btn("Remplacer le contenu","pub:campreplace:"+c.id),btn("Dupliquer","pub:campduplicate:"+c.id)],
+   [btn("Destinations","pub:campdest:"+c.id),btn("Journal","pub:campaudit:"+c.id)],
    [btn("Rapports","pub:campreport:"+c.id+":0"),...(c.last_job?[btn("Dernier lot","pub:job:"+c.last_job)]:[])],
    ...(c.status!=="stopped"?[[btn("⏹ Arrêter","pub:campstop:"+c.id)]]:[]),
    [btn("Actualiser","pub:campinfo:"+c.id),btn("Retour","pub:campaigns:0")]
@@ -219,10 +242,33 @@ export function createCampaignEngine(d:Dependencies){
    const old=p.campaign_edit?await read(id,uid):undefined;if(p.campaign_edit&&!old)throw new Review("Campagne introuvable.");
    if(!old&&(await rows(uid)).length>=50)throw new Review("Maximum 50 campagnes enregistrées.");
    if(old?.last_job){const last=(await db("jobs",{id:"eq."+old.last_job,owner_id:"eq."+uid,limit:1}))[0];if(last&&["queued","running"].includes(last.state))throw new Review("Un lot de cette campagne est encore actif.");}
-   const c={id,owner_id:uid,name:cut(p.campaign_name||p.list.name,60),schedule:p.schedule,status:"active",next_at:next,rights_ack:true,activated_at:now(),review_ack_job:old?.last_job||null,runs:old?.runs||0,skipped:old?.skipped||0,last_job:old?.last_job||null,created_at:old?.created_at||now(),updated_at:now()};
+   const c={id,owner_id:uid,name:cut(p.campaign_name||p.list.name,60),schedule:p.schedule,target_ids:p.list.targets.map(String),content_revision:s.nonce,status:"active",next_at:next,rights_ack:true,activated_at:now(),review_ack_job:old?.last_job||null,runs:old?.runs||0,skipped:old?.skipped||0,last_job:old?.last_job||null,created_at:old?.created_at||now(),updated_at:now()};
+   for(const other of await rows(uid)){if(other.id===c.id||other.status!=="active")continue;const enriched=other.target_ids?other:{...other,target_ids:(await payload(other)).config.targets.map(String)};if(campaignConflict(c,enriched))throw new Review("Horaire en conflit avec une autre campagne sur les mêmes canaux. Modifie les horaires.");}
    await saveWithContent(c,p,!old);
   });
   await change(s,"idle",{},true);await say(api,uid,"✅ Campagne activée. Prochaine occurrence : "+next,kb([[btn("Voir la campagne","pub:campinfo:"+id)]]));return true;
+ }
+ async function destinations(api:Api,uid:number,s:R,page:number){
+  const l=await listBy(uid,s.payload.list.id);if(!l||l.mode!=="simple")throw new Review("Liste indisponible.");
+  const available=(await channels()).filter(c=>c.role==="distribution"&&l.targets.some((id:unknown)=>eq(id,c.chat_id)));
+  const p=paginate(available,page,10),selected=s.payload.list.targets.map(String);
+  await say(api,uid,"Destinations de la campagne · "+selected.length+" sélectionnées\nSeuls les canaux autorisés de la liste sont proposés.",kb([...p.rows.map(c=>[btn((selected.includes(String(c.chat_id))?"✅ ":"▫️ ")+cut(c.title,38),action(s,"campdesttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"campdestpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"campdestpage",String(p.page+1)))]:[])],[btn("Tout sélectionner",action(s,"campdestall")),btn("Vider",action(s,"campdestnone"))],[btn("✅ Valider les destinations",action(s,"campdestdone"))],[btn("Annuler","pub:cancel")]]));
+ }
+ async function destinationAction(api:Api,uid:number,s:R,op:string,v:string){
+  if(s.state!=="campaign_dest"||!["campdestpage","campdesttoggle","campdestall","campdestnone","campdestdone"].includes(op))return false;
+  const p=s.payload,l=await listBy(uid,p.list.id),inventory=await channels();
+  if(!l||l.mode!=="simple"||!l.active)throw new Review("Liste indisponible.");
+  const allowed=inventory.filter(c=>c.role==="distribution"&&l.targets.some((id:unknown)=>eq(id,c.chat_id))).map(c=>String(c.chat_id));
+  let selected=p.list.targets.map(String).filter((id:string)=>allowed.includes(id)),page=0;
+  if(op==="campdestpage"){await destinations(api,uid,s,Number(v)||0);return true;}
+  if(op==="campdesttoggle"){const [id,pg]=v.split(",");if(!allowed.includes(id))throw new Review("Canal non autorisé.");selected=selected.includes(id)?selected.filter((x:string)=>x!==id):[...selected,id];page=Number(pg)||0;}
+  if(op==="campdestall")selected=allowed;if(op==="campdestnone")selected=[];
+  if(op==="campdestdone"){
+   if(!selected.length)throw new Review("Sélectionne au moins un canal.");
+   const n=await change(s,"campaign_schedule",{...p,list:{...l,targets:selected}},true);
+   await say(api,uid,"Destinations sélectionnées. Confirme les horaires avant l’activation.\n"+scheduleText(p.schedule)+"\n"+HELP);return true;
+  }
+  const n=await change(s,"campaign_dest",{...p,list:{...l,targets:selected}});await destinations(api,uid,n,page);return true;
  }
  async function handle(api:Api,uid:number,s:R|undefined,raw:string){
   const page=raw.match(/^pub:campaigns:(\d+)$/);
@@ -232,7 +278,7 @@ export function createCampaignEngine(d:Dependencies){
    let count=0;await locked(async()=>{for(const c of await rows(uid)){if(c.status==="active"){await save({...c,status:"paused",next_at:null});count++;}}});
    await say(api,uid,count+" campagne(s) suspendue(s).",kb([[btn("Mes campagnes","pub:campaigns:0")]]));return true;
   }
-  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport):([a-f0-9-]{36})(?::(\d+))?$/);
+  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit):([a-f0-9-]{36})(?::(\d+))?$/);
   if(!m)return false;
   const [,op,id]=m,c=await read(id,uid);if(!c){await say(api,uid,"Campagne introuvable.");return true;}
   if(op==="campinfo"){await detail(api,uid,c);return true;}
@@ -245,9 +291,15 @@ export function createCampaignEngine(d:Dependencies){
     if(!["paused","review"].includes(fresh.status))throw new Review("Campagne terminée ou arrêtée.");
     const p=await payload(fresh);if(!campaignTargetsValid(p.config,await listBy(uid,p.config.id),await channels()))throw new Review("Vérifie les destinations avant la reprise.");
     const next=nextCampaignOccurrence(fresh.schedule,Date.now()+60000);if(!next)throw new Review("Aucune occurrence future ; modifie les horaires.");
-    await save({...fresh,status:"active",next_at:next,activated_at:now(),review_ack_job:fresh.last_job||null,last_error:null});
+    const candidate={...fresh,target_ids:p.config.targets.map(String)};for(const other of await rows(uid)){if(other.id===id||other.status!=="active")continue;const enriched=other.target_ids?other:{...other,target_ids:(await payload(other)).config.targets.map(String)};if(campaignConflict(candidate,enriched))throw new Review("Conflit d’horaires avec une autre campagne.");}
+    await save({...candidate,status:"active",next_at:next,activated_at:now(),review_ack_job:fresh.last_job||null,last_error:null});
    });
    const fresh=await read(id,uid);if(fresh)await detail(api,uid,fresh);return true;
+  }
+  if(op==="campaudit"){
+   const p=paginate([...(c.audit||[])].reverse(),Number(m[3])||0,10);
+   const labels:Record<string,string>={creation:"Création",name:"Nom",status:"État",schedule:"Horaires",activated_at:"Activation",target_ids:"Destinations",content_revision:"Contenu"};
+   await say(api,uid,"📒 Journal des modifications (100 dernières)\n"+(p.rows.map((a:R)=>String(a.at).slice(0,16).replace("T"," ")+" UTC · "+a.changes.map((k:string)=>labels[k]||k).join(", ")).join("\n")||"Aucune modification enregistrée."),kb([[...(p.page>0?[btn("◀","pub:campaudit:"+id+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:campaudit:"+id+":"+(p.page+1))]:[]),btn("Retour","pub:campinfo:"+id)]]));return true;
   }
   if(op==="campreport"){
    const at=Math.min(10000,Number(m[3])||0),size=10;
@@ -257,6 +309,11 @@ export function createCampaignEngine(d:Dependencies){
   if(s&&s.state!=="idle"){await say(api,uid,"Termine ou annule ton brouillon actif avant de modifier une campagne.");return true;}
   if(op==="camprename"){await begin(uid,"campaign_name",{campaign_id:id});await say(api,uid,"Envoie le nouveau nom (1 à 60 caractères). /annuler pour conserver.");return true;}
   const p=await payload(c),l=await listBy(uid,p.config.id);
+  if(op==="campdest"){
+   if(!l||l.mode!=="simple"||!l.active)throw new Review("Liste indisponible.");
+   const n=await begin(uid,"campaign_dest",{campaign_edit:id,campaign_name:c.name,list:{...l,targets:p.config.targets.filter((id:unknown)=>l.targets.some((x:unknown)=>eq(x,id)))},items:p.items,schedule:c.schedule});
+   await destinations(api,uid,n,0);return true;
+  }
   if(!campaignTargetsValid(p.config,l,await channels()))throw new Review("Liste ou destinations indisponibles ; aucune modification.");
   if(op==="campedit"){await begin(uid,"campaign_schedule",{list:p.config,items:p.items,campaign_edit:id,campaign_name:c.name});await say(api,uid,scheduleText(c.schedule)+"\n\n"+HELP);return true;}
   if(op==="campreplace"||op==="campduplicate"){
@@ -265,5 +322,5 @@ export function createCampaignEngine(d:Dependencies){
   }
   return false;
  }
- return {tick,allowed,start,textInput,confirm,handle};
+ return {tick,allowed,start,textInput,confirm,handle,destinationAction};
 }
