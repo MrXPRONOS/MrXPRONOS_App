@@ -317,7 +317,7 @@ export function verifiedUrlButtons(expected:R,actual:R|undefined){
  }));
 }
 
-function verifyMessage(m:R,i:R,chat:any,markup?:R,l?:R){
+export function verifyMessage(m:R,i:R,chat:any,markup?:R,l?:R){
  if(l){const expected=content(i,l,i.kind==="text"?4096:1024);const visible=expected.parse_mode?expected.text.replace(/<\/?(?:b|i|blockquote)>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&"):expected.text;
  const actual=String(i.kind==="text"?m?.text??"":m?.caption??"");if(actual.replace(/\s+/g," ").trim()!==visible.replace(/\s+/g," ").trim())throw new Review("Texte Telegram différent du contenu validé.");}
  if(!m?.message_id||!eq(m.chat?.id,chat))throw new Review("Reçu Telegram non confirmé.");
@@ -336,6 +336,112 @@ async function rescueButton(api:Api,all:R[],source:R){
  }catch{return null;}
 }
 
+// Only messages created by this publication engine, never private stock or
+// legacy temporary-video originals, are eligible for the new mutation queue.
+export function publicCopyProof(j:R,chat:unknown,key:string,i:R,m:R,markup?:R){
+ if(!Array.isArray(j.config?.targets)||!j.config.targets.some((id:unknown)=>eq(id,chat))||eq(chat,j.config.archive_chat)||!Number.isSafeInteger(m.message_id)||m.message_id<=0||!Number.isSafeInteger(m.date)||m.date<=0)return null;
+ if(!(j.config.mode==="simple"&&key==="item:"+i.id||j.config.bundle_v2===true&&i.kind==="poster"&&/^g\d+:poster$/.test(key)))return null;
+ const buttons=markup?.inline_keyboard||[];
+ if(!Array.isArray(buttons)||buttons.some((row:R[])=>!Array.isArray(row)||row.some(b=>typeof b.url!=="string")))return null;
+ return {version:1,kind:i.kind,method:i.method||null,unique:i.unique||null,size:i.size||0,buttons,created_at:m.date};
+}
+export function mutationCandidates(job:R,receipts:R[],inventory:R[],kind:string,key?:string,clock=Date.now()){
+ if(!["complete","partial","review","cancelled"].includes(job.state)||!["edit","remove"].includes(kind))return [];
+ return receipts.filter(r=>{
+  const p=r.proof?.public_copy,chat=String(r.chat_id);
+  if(r.stage!=="confirmed"||!eq(r.job_id,job.id)||p?.version!==1||r.proof?.withdrawn_at||!validChannelId(chat)||!Number.isSafeInteger(r.message_id)||r.message_id<=0||!job.config.targets.some((id:unknown)=>eq(id,chat))||eq(chat,job.config.archive_chat)||!inventory.some(c=>eq(c.chat_id,chat)&&c.role==="distribution"))return false;
+  if(!(job.config.mode==="simple"&&/^item:\d+$/.test(r.item_key)||job.config.bundle_v2===true&&p.kind==="poster"&&/^g\d+:poster$/.test(r.item_key)))return false;
+  if(!Array.isArray(p.buttons)||p.buttons.some((row:R[])=>!Array.isArray(row)||row.some(b=>typeof b.url!=="string"||typeof b.text!=="string")))return false;
+  if(kind==="edit")return r.item_key===key&&["text","poster","video","document"].includes(p.kind)&&p.method!=="sendVideoNote";
+  const age=clock-Number(p.created_at)*1000;
+  return Number.isFinite(age)&&age>=0&&age<47.9*3600000;
+ });
+}
+const MUTATION_PREFIX="publication_mutation:";
+async function mutationList(uid:number){
+ const rs=await db("settings",{key:"like."+MUTATION_PREFIX+"*",limit:100});
+ return rs.flatMap(r=>{try{const x=JSON.parse(r.value);return eq(x.owner_id,uid)&&r.key===MUTATION_PREFIX+x.id?[x]:[];}catch{return [];}});
+}
+async function mutationRead(uid:number,id:string){
+ if(!/^[a-f0-9-]{36}$/.test(id))return undefined;
+ const r=(await db("settings",{key:"eq."+MUTATION_PREFIX+id,limit:1}))[0];
+ if(!r)return undefined;
+ try{const x=JSON.parse(r.value);return eq(x.owner_id,uid)&&x.id===id?x:undefined;}catch{return undefined;}
+}
+async function mutationSave(x:R){
+ const r=await db("settings",{key:"eq."+MUTATION_PREFIX+x.id},"PATCH",{value:JSON.stringify({...x,updated_at:now()})});
+ if(r.length!==1)throw new Review("Journal de modification non confirmé.");
+}
+async function mutationJob(uid:number,id:string){
+ return (await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];
+}
+async function mutationReceipts(j:R){
+ const rs:R[]=[];for(let offset=0;offset<5000;offset+=500){
+  const page=await db("receipts",{job_id:"eq."+j.id,stage:"eq.confirmed",order:"chat_id.asc,item_key.asc",offset,limit:500});
+  rs.push(...page);if(page.length<500)return rs;
+ }
+ throw new Review("Lot trop volumineux pour une modification groupée.");
+}
+async function mutationStatus(api:Api,uid:number,x:R){
+ await say(api,uid,"Opération "+(x.kind==="edit"?"Modification":"Retrait")+" — "+x.state+"\nConfirmés : "+(x.ok||0)+"/"+x.entries.length+"\nRestants : "+Math.max(0,x.entries.length-x.cursor)+(x.error?"\n"+x.error:""),kb([[btn("Actualiser","pub:mutstatus:"+x.id),btn("Lot initial","pub:job:"+x.job_id)]]));
+}
+async function mutationQueue(api:Api,uid:number,s:R){
+ const p=s.payload,j=await mutationJob(uid,p.job_id);
+ if(!j)throw new Review("Lot indisponible.");
+ if(p.kind==="remove"&&(await safetyState()).deleteHeld)throw new Review("Retraits suspendus par le contrôle de sécurité.");
+ const rs=mutationCandidates(j,await mutationReceipts(j),await channels(),p.kind,p.item_key);
+ if(!rs.length||rs.length>100)throw new Review("Aucune copie éligible ou limite de 100 messages atteinte.");
+ const entries=rs.map(r=>({chat_id:String(r.chat_id),message_id:r.message_id,item_key:r.item_key}));
+ if(JSON.stringify(entries)!==JSON.stringify(p.entries))throw new Review("Les copies ont changé ; recommence la confirmation.");
+ const lease=await takeLease();if(!lease)throw new Review("Gestionnaire occupé, réessaie.");
+ try{
+  if((await mutationList(uid)).some(x=>["queued","running","review"].includes(x.state)&&x.job_id===j.id))throw new Review("Une opération de ce lot est déjà active ou à vérifier.");
+  const x={id:s.nonce,owner_id:uid,job_id:j.id,kind:p.kind,item_key:p.item_key||null,entries,raw:p.raw||"",entities:p.entities||[],state:"queued",cursor:0,ok:0,created_at:now(),updated_at:now()};
+  const result=await db("settings",{on_conflict:"key"},"POST",{key:MUTATION_PREFIX+x.id,value:JSON.stringify(x)},"resolution=ignore-duplicates,return=representation");
+  if(result.length!==1)throw new Review("Opération non confirmée ou déjà enregistrée.");
+ }finally{await releaseLease(lease);}
+ await change(s,"idle",{},true);
+ await say(api,uid,"Opération enregistrée. Les copies seront traitées une par une, sans toucher aux fichiers privés.",kb([[btn("Suivre l’opération","pub:mutstatus:"+s.nonce)]]));
+ background(kick());
+}
+async function mutationTick(api:Api){
+ const uid=Number(await setting("manager_owner_id"));
+ if(!Number.isSafeInteger(uid)||uid<=0)return false;
+ const all=await mutationList(uid);
+ const stale=all.find(x=>x.state==="running"&&Date.now()-Date.parse(x.updated_at)>15*60000);
+ if(stale){await mutationSave({...stale,state:"review",error:"Réponse précédente incertaine ; aucun nouvel envoi."});return true;}
+ const x=all.filter(x=>x.state==="queued").sort((a,b)=>String(a.created_at).localeCompare(String(b.created_at)))[0];
+ if(!x)return false;
+ if(!await owner(api,uid))return false;
+ if(x.kind==="remove"&&(await safetyState()).deleteHeld){await mutationSave({...x,state:"review",error:"Retraits suspendus par le contrôle de sécurité."});return true;}
+ const j=await mutationJob(uid,x.job_id),entry=x.entries[x.cursor];
+ if(!j||!entry){await mutationSave({...x,state:"review",error:"Lot ou copie non confirmé."});return true;}
+ const inventory=await channels(),rs=await mutationReceipts(j);
+ const r=mutationCandidates(j,rs,inventory,x.kind,x.item_key).find(r=>eq(r.chat_id,entry.chat_id)&&eq(r.message_id,entry.message_id)&&r.item_key===entry.item_key);
+ if(!r){await mutationSave({...x,state:"review",error:"Copie non éligible ; aucun changement."});return true;}
+ const c=inventory.find(c=>eq(c.chat_id,r.chat_id));
+ try{await checkChannel(api,c!,"distribution",x.kind==="remove");}
+ catch(e){if(e instanceof Hold||classifyFailure(e)==="rate_limit")return true;await mutationSave({...x,state:"review",error:"Permissions de la destination non confirmées."});return true;}
+ await mutationSave({...x,state:"running"});
+ try{
+  if(x.kind==="edit"){
+   const p=r.proof.public_copy,markup=kb(p.buttons),item={kind:p.kind,method:p.method,unique:p.unique,size:p.size,raw:x.raw,entities:x.entities};
+   const body={chat_id:r.chat_id,message_id:r.message_id,reply_markup:markup};
+   const m=await api(p.kind==="text"?"editMessageText":"editMessageCaption",{...body,...(p.kind==="text"?{text:x.raw,entities:x.entities,disable_web_page_preview:true}:{caption:x.raw,caption_entities:x.entities})});
+   verifyMessage(m,item,r.chat_id,markup,{clean:false,style:false});if(!eq(m.message_id,r.message_id))throw new Review("Message différent.");
+  }else if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})!==true)throw new Review("Retrait non confirmé.");
+  const patch=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+r.chat_id,item_key:"eq."+r.item_key,stage:"eq.confirmed",message_id:"eq."+r.message_id},"PATCH",{proof:{...r.proof,...(x.kind==="edit"?{last_edit_at:now()}:{withdrawn_at:now()})}});
+  if(patch.length!==1)throw new Review("Reçu de mutation non confirmé.");
+  const cursor=x.cursor+1,done=cursor===x.entries.length;
+  const next={...x,cursor,ok:x.ok+1,state:done?"complete":"queued"};
+  await mutationSave(next);if(done)await mutationStatus(api,uid,next);
+ }catch(e){
+  // A rate limit or a pre-write safety hold is known not to have applied.
+  const safe=e instanceof Hold||classifyFailure(e)==="rate_limit";
+  await mutationSave({...x,state:safe?"queued":"review",error:safe?"Délai Telegram ; reprise contrôlée.":"Résultat incertain ou refusé ; aucun renvoi automatique."});
+ }
+ return true;
+}
 async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:R,expiry?:R){
  const q={job_id:"eq."+j.id,chat_id:"eq."+chat,item_key:"eq."+key};
  const old=(await db("receipts",{...q,limit:1}))[0];
@@ -355,7 +461,8 @@ async function receipt(j:R,chat:any,key:string,write:()=>Promise<R>,i:R,markup?:
   throw e;
  }
  verifyMessage(m,i,chat,markup,j.config);
- const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url),...(expiry?{expiry}:{})}});
+ const copy=publicCopyProof(j,chat,key,i,m,markup);
+ const r=await db("receipts",{...q,stage:"eq.reserved"},"PATCH",{stage:"confirmed",message_id:m.message_id,proof:{unique:i.unique||null,date:m.date,urls:(markup?.inline_keyboard||[]).flat().map((b:R)=>b.url),...(copy?{public_copy:copy}:{}),...(expiry?{expiry}:{})}});
  if(r.length!==1)throw new Review("Reçu non enregistré.");
  await new Promise(resolve=>setTimeout(resolve,1100));
  return r[0];
@@ -614,7 +721,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}finally{await releaseLease(lock);}
+ try{if(!exact)try{if(await mutationTick(api))return;}catch{console.warn("cinex_mutation_tick_deferred");}if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
@@ -667,7 +774,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","/films":"pub:filmchoose:0","🎬 Publier des films":"pub:filmchoose:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
- if(!relevant&&(!current||!["name","collect","schedule","reschedule","campaign_schedule","campaign_name","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m))))return false;
+ if(!relevant&&(!current||!["name","collect","schedule","reschedule","campaign_schedule","campaign_name","mutation_text","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
  if(!await owner(api,uid))return false;
  if(["pub:control","pub:pause","pub:resume"].includes(String(raw))){
@@ -835,6 +942,25 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const jobs=await db("jobs",q);
   await say(api,uid,(mode==="active"?"📅 Publications actives et programmées":"🕘 Historique complet")+" — page "+(page+1)+(jobs.length?"":"\nAucun résultat."),kb([...jobs.slice(0,size).map(j=>[btn(shorten(j.config.name,30)+" · "+(j.stats?.phase==="preflight_ready"?"À confirmer":stateLabel(j.state,j.paused)),"pub:job:"+j.id)]),[...(page>0?[btn("◀","pub:"+mode+":"+(page-1))]:[]),...(jobs.length>size?[btn("▶","pub:"+mode+":"+(page+1))]:[]),btn("🏠 Menu","pub:menu")],[btn("Actives","pub:active:0"),btn("Calendrier","pub:calendar:0"),btn("Tout","pub:history:0")]]));return true;
  }
+ const mutStatus=String(raw).match(/^pub:mutstatus:([a-f0-9-]{36})$/);
+ if(mutStatus){const x=await mutationRead(uid,mutStatus[1]);if(!x)throw new Review("Opération introuvable.");await mutationStatus(api,uid,x);return true;}
+ const mutation=String(raw).match(/^pub:(mutedit|mutremove):([a-f0-9-]{36})$/);
+ if(mutation){
+  if(s&&s.state!=="idle")throw new Review("Termine ou annule le brouillon actif.");
+  const j=await mutationJob(uid,mutation[2]);if(!j)throw new Review("Publication introuvable.");
+  const kind=mutation[1]==="mutedit"?"edit":"remove",rs=await mutationReceipts(j),inventory=await channels();
+  if(kind==="remove"){
+   if((await safetyState()).deleteHeld)throw new Review("Retraits suspendus par le contrôle de sécurité.");
+   const entries=mutationCandidates(j,rs,inventory,kind).map(r=>({chat_id:String(r.chat_id),message_id:r.message_id,item_key:r.item_key}));
+   if(!entries.length||entries.length>100)throw new Review("Aucune copie retirable ou lot supérieur à 100 messages.");
+   s=await begin(uid,"mutation_review",{kind,job_id:j.id,entries});
+   await say(api,uid,"Retirer "+entries.length+" copies de diffusion confirmées ? Les archives privées restent intactes.",kb([[btn("Confirmer le retrait",action(s,"mutok")),btn("Annuler","pub:cancel")]]));return true;
+  }
+  const keys=[...new Set<string>(rs.map(r=>String(r.item_key)))].filter(key=>mutationCandidates(j,rs,inventory,kind,key).length);
+  if(!keys.length)throw new Review("Aucune publication avec preuve complète ; les anciens boutons ne seront pas remplacés à l’aveugle.");
+  s=await begin(uid,"mutation_choose",{kind,job_id:j.id,keys});
+  await say(api,uid,"Choisis le contenu à modifier dans toutes ses destinations confirmées.",kb([...keys.slice(0,40).map((key,i)=>[btn("Contenu "+key,action(s,"mutselect",String(i)))]),[btn("Annuler","pub:cancel")]]));return true;
+ }
  const jobAction=String(raw).match(/^pub:(job|canceljob|retryjob|pausejob|resumejob|confirmjob|expiry|retrychoose|retrych|journal|clonejob|resched|report):([a-f0-9-]{36})(?::(-?\d+))?$/);
  if(jobAction){
   const j=(await db("jobs",{id:"eq."+jobAction[2],owner_id:"eq."+uid,limit:1}))[0];
@@ -931,7 +1057,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    ...(["queued","running"].includes(j.state)&&j.stats?.phase!=="preflight_ready"?[[btn(j.paused?"Reprendre ce lot":"Suspendre ce lot","pub:"+(j.paused?"resumejob:":"pausejob:")+j.id)]]:[]),
    ...(j.state==="queued"&&j.cursor===0?[[btn("Annuler le lot non démarré","pub:canceljob:"+j.id)]]:[]),
    ...(["review","partial"].includes(j.state)?[[btn("Relancer les échecs sûrs","pub:retryjob:"+j.id)],...(j.stats?.phase==="publish"?[[btn("Choisir un canal à relancer","pub:retrychoose:"+j.id+":0")]]:[])]:[]),
-   ...(canRescheduleJob(j)?[[btn("🗓 Modifier la date","pub:resched:"+j.id)]]:[]),[btn("📊 Rapport par canal","pub:report:"+j.id+":0")],[btn("Voir les échéances","pub:expiry:"+j.id+":0"),btn("Journal","pub:journal:"+j.id+":0")],[btn("Dupliquer le contenu","pub:clonejob:"+j.id)],[btn("Actualiser","pub:job:"+j.id),btn("Retour","pub:history")]]));return true;
+   ...(canRescheduleJob(j)?[[btn("🗓 Modifier la date","pub:resched:"+j.id)]]:[]),[btn("📊 Rapport par canal","pub:report:"+j.id+":0")],[btn("Voir les échéances","pub:expiry:"+j.id+":0"),btn("Journal","pub:journal:"+j.id+":0")],[btn("Modifier les copies publiques","pub:mutedit:"+j.id),btn("Retirer les copies publiques","pub:mutremove:"+j.id)],[btn("Dupliquer le contenu","pub:clonejob:"+j.id)],[btn("Actualiser","pub:job:"+j.id),btn("Retour","pub:history")]]));return true;
  }
  const top=String(raw).match(/^pub:(list|send|campsend|edit|duplicate|remove|delete):([a-f0-9-]{36})$/);
  if(top){
@@ -978,6 +1104,13 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  }
  if(s.state==="list_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"idle",{list_query:txt.slice(0,80)});await showLists(api,uid,0,s.payload.list_query);return true;}
  if(s.state==="channel_search"&&!relevant&&m.text&&!cmd.startsWith("/")){s=await change(s,"edit",{...s.payload,search:txt.slice(0,80)});await selectChannels(api,s,0);return true;}
+ if(s.state==="mutation_text"&&!relevant&&m.text){
+  if(cmd==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Modification annulée.");return true;}
+  const p=s.payload,max=p.media_kind==="text"?4096:1024;
+  if(!txt||txt.length>max)throw new Review("Texte vide ou trop long (maximum "+max+").");
+  s=await change(s,"mutation_review",{...p,raw:m.text,entities:m.entities||[]},true);
+  await say(api,uid,"Appliquer ce texte à "+p.entries.length+" copies confirmées ? Les boutons et fichiers restent inchangés.",kb([[btn("Confirmer la modification",action(s,"mutok")),btn("Annuler","pub:cancel")]]));return true;
+ }
  if(!relevant&&m.text&&await campaignEngine.textInput(api,uid,s,txt))return true;
  if(s.state==="reschedule"&&!relevant&&m.text){
   if(cmd==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Programmation conservée.",kb([[btn("Retour","pub:job:"+s.payload.job_id)]]));return true;}
@@ -997,6 +1130,15 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a&&a[1]!==nonce(s)){await say(api,uid,"Ce menu a expiré. Ouvre /listes.");return true;}
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
+  if(s.state==="mutation_choose"&&op==="mutselect"){
+   const key=p.keys[Number(v)],j=await mutationJob(uid,p.job_id);if(!key||!j)throw new Review("Contenu indisponible.");
+   const rs=mutationCandidates(j,await mutationReceipts(j),await channels(),"edit",key);
+   if(!rs.length||rs.length>100)throw new Review("Aucune copie éligible ou lot trop volumineux.");
+   const entries=rs.map(r=>({chat_id:String(r.chat_id),message_id:r.message_id,item_key:r.item_key}));
+   await change(s,"mutation_text",{...p,item_key:key,entries,media_kind:rs[0].proof.public_copy.kind},true);
+   await say(api,uid,"Envoie le nouveau texte pour "+entries.length+" copies. /annuler pour conserver.");return true;
+  }
+  if(s.state==="mutation_review"&&op==="mutok"){await mutationQueue(api,uid,s);return true;}
   if(await campaignEngine.destinationAction(api,uid,s,op,v))return true;
   if(s.state==="multi_lists"&&["mlt","mlp","mld"].includes(op)){
    if(op==="mlp"){await multiListMenu(api,s,Number(v)||0);return true;}
