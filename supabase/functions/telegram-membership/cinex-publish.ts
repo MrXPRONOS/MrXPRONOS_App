@@ -615,7 +615,7 @@ const HEALTH_KEY="cinex_system_health_v2",HEALTH_DAILY="cinex_system_health_dail
 async function saveHealthSetting(key:string,value:string){const r=await db("settings",{on_conflict:"key"},"POST",{key,value},"resolution=merge-duplicates,return=representation");if(r.length!==1)throw new Review("État technique non enregistré.");}
 async function systemHealthSnapshot(api:Api){
  const clock=Date.now(),ctl=await safetyState(),inventory=await channels(),cached=await channelHealthRows();
- let webhook="unknown",radar="unknown",registry="unknown";
+ let webhook="unknown",radar="unknown",registry="unknown",downloads:R|null=null;
  try{webhook=webhookHealth(await api("getWebhookInfo",{}),URL.replace(/\/$/,"")+"/functions/v1/telegram-membership",clock);}catch{}
  try{
   const res=await fetch("https://cinecanaux-bot.cinecanaux-xpronos.workers.dev/health",{signal:AbortSignal.timeout(7000)});
@@ -623,15 +623,18 @@ async function systemHealthSnapshot(api:Api){
   if(radar==="ok"){
    const sample=(await d1("SELECT (SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled') AS delivery, (SELECT rights_attested FROM cine_archive_bundles WHERE status='published' ORDER BY updated_at DESC LIMIT 1) AS rights, (SELECT CASE WHEN json_valid(items_json) THEN json_array_length(items_json) ELSE -1 END FROM cine_archive_bundles WHERE status='published' ORDER BY updated_at DESC LIMIT 1) AS sample_count"))[0];
    registry=bundleRegistryHealth(sample);
+   // Accepted /start requests are measurable, raw Telegram URL clicks are not.
+   const totals=(await d1("SELECT COUNT(*) AS requests, COALESCE(SUM(CASE WHEN status='complete' THEN 1 ELSE 0 END),0) AS complete, COALESCE(SUM(delivered_items),0) AS delivered FROM cine_bundle_jobs WHERE created_at>=datetime('now','-1 day')"))[0];
+   if(totals&&["requests","complete","delivered"].every(k=>Number.isSafeInteger(Number(totals[k]))&&Number(totals[k])>=0))downloads={requests:Number(totals.requests),complete:Number(totals.complete),delivered:Number(totals.delivered)};
   }
  }catch{}
  const fresh=inventory.filter(c=>{const h=cached.get(String(c.chat_id)),t=Date.parse(h?.checked_at||"");return Number.isFinite(t)&&t<=clock&&clock-t<=24*3600000;});
  const insufficient=fresh.filter(c=>["limited","inaccessible"].includes(cached.get(String(c.chat_id))?.status)).length;
- return {checked_at:now(),webhook,radar,registry,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
+ return {checked_at:now(),webhook,radar,registry,downloads,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
 }
 function systemHealthText(h:R){
  const label=(x:unknown)=>({ok:"OK",unknown:"Non confirmé",invalid:"Incohérent",limited:"Limité",degraded:"Dégradé",stale:"Inactif ou en retard",suspended:"Suspendu",no_sample:"Aucun ensemble à examiner"} as R)[String(x)]||"Non confirmé";
- return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur : "+label(h.cron)+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
+ return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur : "+label(h.cron)+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
 }
 async function systemHealthTick(api:Api){
  if(!shouldRunDailyHealth(await setting(HEALTH_DAILY)))return;
