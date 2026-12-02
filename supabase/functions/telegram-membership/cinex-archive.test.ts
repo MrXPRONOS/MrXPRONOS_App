@@ -202,3 +202,14 @@ Deno.test("automatic archive retry only resumes authorized pre-link Radar outage
  equal(archiveAutomaticRetryAt({...base,state:"running"},clock),null);
  equal(archiveAutomaticRetryAt({...base,updated_at:"invalid"},clock),null);
 });
+
+
+import {obsoleteArchiveKeyboard} from "./cinex-archive.ts";
+Deno.test("only obsolete private diagnostic keyboards may be removed",()=>{
+ const b=(callback_data:string)=>({text:"Diagnostic",callback_data});
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[[b("arc:retry:01234567")],[b("arc:status"),b("arc:rights")]]}),true);
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[[b("arc:status"),{text:"Télécharger",url:"https://example.org"}]]}),false);
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[[b("arc:status"),b("arc:cancel:01234567")]]}),false);
+ equal(obsoleteArchiveKeyboard({inline_keyboard:[]}),false);
+ equal(obsoleteArchiveKeyboard(undefined),false);
+});
