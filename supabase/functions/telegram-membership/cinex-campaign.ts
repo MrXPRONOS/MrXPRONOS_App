@@ -39,7 +39,7 @@ export function parseCampaignSchedule(raw:string,clock=Date.now()):Schedule|null
  return nextCampaignOccurrence(s,clock+60000)!==null?s:null;
 }
 export function nextCampaignOccurrence(s:Schedule,after:number):string|null{
- if(!Number.isFinite(after)||!validDate(s.start)||s.end!==null&&!validDate(s.end)||!s.times.length||s.times.some(t=>!TIME.test(t)))return null;
+ if(!["daily","weekly","monthly"].includes(s.frequency)||!Array.isArray(s.days)||s.frequency==="weekly"&&!s.days.some(d=>Number.isInteger(d)&&d>=0&&d<=6)||s.frequency==="monthly"&&!s.days.some(d=>Number.isInteger(d)&&d>=1&&d<=31)||!Number.isFinite(after)||!validDate(s.start)||s.end!==null&&!validDate(s.end)||!s.times.length||s.times.some(t=>!TIME.test(t)))return null;
  const first=Math.max(Date.parse(s.start+"T00:00:00Z"),Math.floor(after/DAY)*DAY);
  for(let i=0;i<=367;i++){
   const day=first+i*DAY,date=dateOnly(day),d=new Date(day);
@@ -170,7 +170,7 @@ export function createCampaignEngine(d:Dependencies){
   if(c.last_job){
    const prev=(await db("jobs",{id:"eq."+c.last_job,owner_id:"eq."+uid,limit:1}))[0];
    if(prev&&["queued","running"].includes(prev.state)){await advance(c,slot,clock,undefined,"Lot précédent encore actif.");return;}
-   if(prev&&["partial","review"].includes(prev.state)){await save({...c,status:"review",next_at:null,last_error:"Lot précédent à vérifier."});return;}
+   if(prev&&["partial","review"].includes(prev.state)&&c.review_ack_job!==prev.id){await save({...c,status:"review",next_at:null,last_error:"Lot précédent à vérifier."});return;}
   }
   const p=await payload(c),l=await listBy(uid,p.config.id);
   if(!campaignTargetsValid(p.config,l,await channels())){
@@ -184,7 +184,7 @@ export function createCampaignEngine(d:Dependencies){
  async function allowed(j:R){
   if(!j.stats?.campaign_id)return true;
   const c=await read(j.stats.campaign_id,j.owner_id);
-  if(!c||c.rights_ack!==true||!(c.status==="active"||c.status==="finished"&&c.last_job===j.id))return false;
+  if(!c||c.rights_ack!==true||!(c.status==="active"||c.status==="finished"&&c.last_job===j.id)||!Number.isFinite(Date.parse(j.stats.campaign_slot))||Date.parse(j.stats.campaign_slot)<Date.parse(c.activated_at||c.created_at))return false;
   return campaignTargetsValid(j.config,await listBy(j.owner_id,j.config.id),await channels());
  }
  async function start(api:Api,s:R){
@@ -219,7 +219,7 @@ export function createCampaignEngine(d:Dependencies){
    const old=p.campaign_edit?await read(id,uid):undefined;if(p.campaign_edit&&!old)throw new Review("Campagne introuvable.");
    if(!old&&(await rows(uid)).length>=50)throw new Review("Maximum 50 campagnes enregistrées.");
    if(old?.last_job){const last=(await db("jobs",{id:"eq."+old.last_job,owner_id:"eq."+uid,limit:1}))[0];if(last&&["queued","running"].includes(last.state))throw new Review("Un lot de cette campagne est encore actif.");}
-   const c={id,owner_id:uid,name:cut(p.campaign_name||p.list.name,60),schedule:p.schedule,status:"active",next_at:next,rights_ack:true,runs:old?.runs||0,skipped:old?.skipped||0,last_job:old?.last_job||null,created_at:old?.created_at||now(),updated_at:now()};
+   const c={id,owner_id:uid,name:cut(p.campaign_name||p.list.name,60),schedule:p.schedule,status:"active",next_at:next,rights_ack:true,activated_at:now(),review_ack_job:old?.last_job||null,runs:old?.runs||0,skipped:old?.skipped||0,last_job:old?.last_job||null,created_at:old?.created_at||now(),updated_at:now()};
    await saveWithContent(c,p,!old);
   });
   await change(s,"idle",{},true);await say(api,uid,"✅ Campagne activée. Prochaine occurrence : "+next,kb([[btn("Voir la campagne","pub:campinfo:"+id)]]));return true;
@@ -245,7 +245,7 @@ export function createCampaignEngine(d:Dependencies){
     if(!["paused","review"].includes(fresh.status))throw new Review("Campagne terminée ou arrêtée.");
     const p=await payload(fresh);if(!campaignTargetsValid(p.config,await listBy(uid,p.config.id),await channels()))throw new Review("Vérifie les destinations avant la reprise.");
     const next=nextCampaignOccurrence(fresh.schedule,Date.now()+60000);if(!next)throw new Review("Aucune occurrence future ; modifie les horaires.");
-    await save({...fresh,status:"active",next_at:next,last_error:null});
+    await save({...fresh,status:"active",next_at:next,activated_at:now(),review_ack_job:fresh.last_job||null,last_error:null});
    });
    const fresh=await read(id,uid);if(fresh)await detail(api,uid,fresh);return true;
   }
