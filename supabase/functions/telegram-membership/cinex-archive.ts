@@ -591,6 +591,18 @@ export function matchLegacyManifest(plan:Row,registered:Row|undefined){
  if(ordered.some(r=>!r)||new Set(ordered.map(r=>r.archive_video)).size!==ordered.length)return null;
  return ordered;
 }
+// Verify every archived file before exposing a historical download link.
+export async function verifyLegacyFiles(api:Api,uid:number,plan:Row){
+ for(const r of plan.records){
+  if(!eq(r.destination_chat,plan.destination)||!r.source_unique||!Number.isSafeInteger(r.archive_video)||r.archive_video<=0)throw new Review("Référence de vidéo privée invalide.");
+  await probeMedia(api,uid,plan.destination,r.archive_video,r.source_unique,"video",false);
+ }
+}
+export function sameLegacyManifest(plan:Row,expected:Row,actual:Row|undefined){
+ if(!actual||actual.token!==expected.token)return false;
+ const before=matchLegacyManifest(plan,expected),after=matchLegacyManifest(plan,actual);
+ return !!before&&!!after&&JSON.stringify(before.map(r=>r.archive_video))===JSON.stringify(after.map(r=>r.archive_video));
+}
 export function legacyPosterKeyboard(live:Row,snapshot:Row|undefined,unique:string){
  // A forward can omit the original keyboard. No empty fallback for history.
  if(Array.isArray(live.reply_markup?.inline_keyboard))return live.reply_markup;
@@ -629,15 +641,19 @@ async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:b
   const sourceRights=await verifyChannel(api,source,true);await verifyChannel(api,dest,false);
   if(!sourceRights.rights.edit)throw new Review("Droit de modification absent.");
   await checkBundleAccess(api,[plan.destination]);
+  const cover=Number(ordered[0].archive_photo);
+  const privateCover=await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true);
+  const url=RADAR+registered.token;
+  if(!hasUrls(privateCover,[url]))throw new Review("Lien de téléchargement privé non relu ; affiche conservée.");
+  const buttons=archiveButtons(ordered,source,poster,true,await verifiedRescue(api,source),url,cover);
+  await verifyLegacyFiles(api,uid,plan);
+  const currentManifest=(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=? LIMIT 1",[chat+":"+poster]))[0];
+  if(!sameLegacyManifest(plan,registered,currentManifest))throw new Review("Le registre a changé ; aucune modification.");
+  // Read the public caption and keyboard last, after the private media checks.
   const live=await probeMedia(api,uid,chat,poster,plan.unique,"poster",true);
   const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+chat,message_id:"eq."+poster,limit:1}))[0];
   const old=legacyPosterKeyboard(live,snapshot,plan.unique);
   if(!old)throw new Review("Ancien clavier non relu ; aucune modification pour éviter une perte de boutons.");
-  const cover=Number(ordered[0].archive_photo);
-  const privateCover=(await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true));
-  const url=RADAR+registered.token;
-  if(!hasUrls(privateCover,[url]))throw new Review("Lien de téléchargement privé non relu ; affiche conservée.");
-  const buttons=archiveButtons(ordered,source,poster,true,await verifiedRescue(api,source),url,cover);
   const markup=replaceArchiveMarkup(old,buttons,ordered);
   if(preservesKeyboard(old,markup)){await send(api,uid,"✅ Affiche déjà conforme.");return;}
   // The expected old keyboard was read immediately above. No destructive or
