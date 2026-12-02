@@ -313,3 +313,25 @@ Deno.test("dynamic campaigns expand only opted-in owner lists and preserve fixed
  eq(parseCampaignSchedule("quotidien 08:00 destinations=fixes",clock)?.dynamicTargets,undefined);
  eq(parseCampaignSchedule("quotidien 08:00 destinations=all",clock),null);
 });
+
+import {filmPublicationConfig,filmRouteCandidates,filmConfigAllowed} from "./cinex-manager-ui.ts";
+Deno.test("film entry uses authorized library without changing the stored list duration",()=>{
+ const cs=inventory.map((c,i)=>({...c,username:i===0?"films":i===2?"series":null}));
+ const a={id:"11111111-1111-4111-a111-111111111111",owner_id:42,active:true,name:"Films",mode:"smart",hours:24,archive_chat:cs[3].chat_id,targets:[cs[0].chat_id,cs[2].chat_id]};
+ const config=filmPublicationConfig(a,cs,42,cs[0].chat_id);
+ eq(config.hours,null);eq(a.hours,24);eq(config.targets,[cs[0].chat_id]);eq(filmConfigAllowed(config,a,cs,42),true);
+ eq(filmConfigAllowed(config,{...a,targets:[cs[2].chat_id]},cs,42),false);
+ eq(filmRouteCandidates([a],cs,42).map(x=>x.channel.chat_id),[cs[0].chat_id,cs[2].chat_id]);
+ fails(()=>filmPublicationConfig(a,cs,42,cs[4].chat_id));
+ fails(()=>filmPublicationConfig(a,cs,99));
+ const archive2={...cs[3],chat_id:"-1001000000010"};
+ const b={...a,id:"22222222-2222-4222-a222-222222222222",archive_chat:archive2.chat_id,targets:[cs[0].chat_id]};
+ eq(filmRouteCandidates([a,b],[...cs,archive2],42).map(x=>x.channel.chat_id),[cs[2].chat_id]);
+});
+Deno.test("authorized Telegram animation, audio and video notes retain correct media method",()=>{
+ const media={file_id:"file",file_unique_id:"unique",file_size:100};
+ eq(normalizedItem({message_id:1,animation:media,document:media})?.method,"sendAnimation");
+ eq(normalizedItem({message_id:2,audio:media})?.method,"sendAudio");
+ eq(normalizedItem({message_id:3,video_note:media})?.method,"sendVideoNote");
+ eq(normalizedItem({message_id:4,audio:{...media,file_name:"unsafe.exe"}}),null);
+});
