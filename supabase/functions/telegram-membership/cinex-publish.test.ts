@@ -249,3 +249,34 @@ Deno.test("campaign library and preview never bypass the owner session",async()=
  eq(await engine.destinationAction(api,uid,{state:"campaign_review",payload:{list:config,items:p.items}},"camppreview","0"),true);
  eq(sends,[uid,uid]);
 });
+
+import {normalizedItem,bundleDraft,tasks,verifiedBundleRecords} from "./cinex-publish.ts";
+Deno.test("permanent publication recognizes generic archives, rejects executables, preserves explicit transfer order",()=>{
+ const p=normalizedItem({message_id:1,photo:[{file_id:"p",file_unique_id:"poster"}],caption:"Saga"});
+ const a=normalizedItem({message_id:2,document:{file_id:"f1",file_unique_id:"u1",file_name:"film.zip",mime_type:"application/zip",file_size:123}});
+ const b=normalizedItem({message_id:3,document:{file_id:"f2",file_unique_id:"u2",file_name:"film.rar",mime_type:"application/octet-stream",file_size:234}});
+ eq(a?.kind,"document");eq(b?.media_type,"document");
+ eq(normalizedItem({message_id:4,document:{file_id:"x",file_unique_id:"x",file_name:"bad.exe",mime_type:"application/octet-stream"}}),null);
+ eq(normalizedItem({message_id:5,has_protected_content:true,document:{file_id:"f",file_unique_id:"u"}}),null);
+ const groups=smartGroups([b!,p!,a!],true);
+ eq(groups[0].videos.map((v:Record<string,any>)=>[v.unique,v.verified_label]),[["u1","Partie 1"],["u2","Partie 2"]]);
+});
+Deno.test("permanent bundles archive once and send only posters to selected destinations",()=>{
+ const items=[{id:1,kind:"poster",unique:"p",raw:"Saga"},{id:2,kind:"video",unique:"u1",raw:"Saga Partie 1"},{id:3,kind:"video",unique:"u2",raw:"Saga Partie 2"}];
+ const config={mode:"smart",bundle_v2:true,archive_chat:"-1001000000001",targets:["-1001000000002","-1001000000003"],hours:null};
+ eq(bundleDraft(config),true);eq(bundleDraft({...config,hours:24}),false);
+ const ts=tasks({config,items});
+ eq(ts.map((t:Record<string,any>)=>t.kind),["archive_cover","archive_video","archive_video","archive_finish","smart_poster","smart_poster"]);
+ eq(ts.map((t:Record<string,any>)=>String(t.chat)),[config.archive_chat,config.archive_chat,config.archive_chat,config.archive_chat,...config.targets]);
+ const legacy=tasks({config:{...config,bundle_v2:false},items});
+ eq(legacy.filter((t:Record<string,any>)=>t.kind==="smart_video").length,4);
+});
+Deno.test("bundle manifest requires exact confirmed private receipts, with original order",()=>{
+ const chat="-1001000000001",g={poster:{unique:"p"},videos:[{unique:"u1",verified_label:"Partie 1"},{unique:"u2",verified_label:"Partie 2"}]};
+ const proofs=[{chat_id:chat,item_key:"g0:poster",stage:"confirmed",message_id:10,proof:{unique:"p"}},{chat_id:chat,item_key:"g0:v0",stage:"confirmed",message_id:11,proof:{unique:"u1"}},{chat_id:chat,item_key:"g0:v1",stage:"confirmed",message_id:12,proof:{unique:"u2"}}];
+ eq(verifiedBundleRecords(g,proofs,"g0:",chat).records.map((r:Record<string,any>)=>[r.archive_video,r.label]),[[11,"Partie 1"],[12,"Partie 2"]]);
+ fails(()=>verifiedBundleRecords(g,proofs.slice(0,2),"g0:",chat));
+ fails(()=>verifiedBundleRecords(g,[proofs[0],proofs[1],{...proofs[2],stage:"reserved"}],"g0:",chat));
+ fails(()=>verifiedBundleRecords(g,[proofs[0],proofs[1],{...proofs[2],chat_id:"-1001000000002"}],"g0:",chat));
+ fails(()=>verifiedBundleRecords(g,[proofs[0],proofs[1],{...proofs[2],proof:{unique:"wrong"}}],"g0:",chat));
+});
