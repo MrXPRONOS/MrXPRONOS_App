@@ -91,7 +91,8 @@ type Api=(method:string,data:R)=>Promise<any>;
 type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise<R[]>;
 type Dependencies={
  db:DB; channels:()=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
- setting:(key:string)=>Promise<string|undefined>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
+ setting:(key:string)=>Promise<string|undefined>;
+ lists?:(uid:number)=>Promise<R[]>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
  assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R;
@@ -116,6 +117,24 @@ export function campaignConflict(a:R,b:R,clock=Date.now()){
   if(n<m)x=nextCampaignOccurrence(a.schedule,n);else y=nextCampaignOccurrence(b.schedule,m);
  }
  return false;
+}
+// Count intended deliveries, confirmed receipts and uncertainty separately.
+export function campaignDeliveryCounts(job:R,receipts:R[]){
+ const targets=Array.isArray(job.config?.targets)?[...new Set(job.config.targets.map(String))]:[];
+ const items=Array.isArray(job.items)?job.items:[];
+ const keys=new Set(items.map((i:R)=>"item:"+i.id));
+ const relevant=new Map<string,R>();
+ for(const r of receipts){
+  if(!eq(r.job_id,job.id)||!targets.includes(String(r.chat_id))||!keys.has(String(r.item_key)))continue;
+  const k=String(r.chat_id)+":"+r.item_key,old=relevant.get(k);
+  if(!old||r.stage==="confirmed"&&Number(r.message_id)>0)relevant.set(k,r);
+ }
+ let confirmed=0,uncertain=0;
+ for(const r of relevant.values()){if(r.stage==="confirmed"&&Number(r.message_id)>0)confirmed++;else uncertain++;}
+ const planned=targets.length*keys.size;
+ const remaining=Math.max(0,planned-confirmed-uncertain);
+ const terminal=["complete","partial","review","cancelled"].includes(job.state);
+ return {planned,confirmed,uncertain,pending:terminal?0:remaining,not_sent:terminal?remaining:0,failed_steps:new Set(Array.isArray(job.stats?.failed_tasks)?job.stats.failed_tasks:[]).size};
 }
 export function createCampaignEngine(d:Dependencies){
  const {db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review}=d;
@@ -154,7 +173,7 @@ export function createCampaignEngine(d:Dependencies){
  const status=(c:R)=>({active:"🟢 Active",paused:"⏸ Suspendue",finished:"✅ Terminée",stopped:"⏹ Arrêtée",review:"⚠️ À vérifier"} as R)[c.status]||"À vérifier";
  async function show(api:Api,uid:number,page=0){
   const cs=(await rows(uid)).sort((a,b)=>Number(b.status==="active")-Number(a.status==="active")||String(a.name).localeCompare(String(b.name),"fr")),p=paginate(cs,page,8);
-  await say(api,uid,"📢 Campagnes automatiques — "+cs.length+"\nPour créer : choisis une liste SIMPLE, puis « Créer une campagne ». Les contenus doivent être autorisés pour les publications récurrentes.",kb([...p.rows.map(c=>[btn(status(c)+" · "+cut(c.name,35),"pub:campinfo:"+c.id)]),[...(p.page>0?[btn("◀","pub:campaigns:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:campaigns:"+(p.page+1))]:[]),btn("Mes listes","pub:lists")],[btn("⏸ Suspendre toutes","pub:campall"),btn("Menu","pub:menu")]]));
+  await say(api,uid,"📢 Campagnes automatiques — "+cs.length+"\nPour créer : choisis une liste SIMPLE, puis « Créer une campagne ». Les contenus doivent être autorisés pour les publications récurrentes.",kb([...p.rows.map(c=>[btn(status(c)+" · "+cut(c.name,35),"pub:campinfo:"+c.id)]),[...(p.page>0?[btn("◀","pub:campaigns:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:campaigns:"+(p.page+1))]:[]),btn("Mes listes","pub:lists")],[btn("➕ Nouvelle campagne","pub:campnew:0"),btn("📚 Bibliothèque","pub:camplibrary:0")],[btn("⏸ Suspendre toutes","pub:campall"),btn("Menu","pub:menu")]]));
  }
  async function detail(api:Api,uid:number,c:R){
   const p=await payload(c),label=c.status==="active"?"Suspendre":"Reprendre";
@@ -165,6 +184,7 @@ export function createCampaignEngine(d:Dependencies){
    [btn("🗓 Horaires","pub:campedit:"+c.id),btn("✏️ Nom","pub:camprename:"+c.id)],
    [btn("Remplacer le contenu","pub:campreplace:"+c.id),btn("Dupliquer","pub:campduplicate:"+c.id)],
    [btn("Destinations","pub:campdest:"+c.id),btn("Journal","pub:campaudit:"+c.id)],
+   [btn("📊 Bilan des envois","pub:campcounts:"+c.id+":0"),btn("Aperçu du contenu","pub:camppreview:"+c.id+":0")],
    [btn("Rapports","pub:campreport:"+c.id+":0"),...(c.last_job?[btn("Dernier lot","pub:job:"+c.last_job)]:[])],
    ...(c.status!=="stopped"?[[btn("⏹ Arrêter","pub:campstop:"+c.id)]]:[]),
    [btn("Actualiser","pub:campinfo:"+c.id),btn("Retour","pub:campaigns:0")]
@@ -233,7 +253,7 @@ export function createCampaignEngine(d:Dependencies){
   if(schedule.rotation!=="fixed"&&s.payload.items.length<2)throw new Review("Rotation : ajoute au moins deux messages publicitaires autonomes.");
   const p={...s.payload,schedule};s=await change(s,"campaign_review",p,true);
   const cs=await channels(),names=p.list.targets.map((id:unknown)=>cs.find(c=>eq(c.chat_id,id))?.title||"Canal");
-  await say(api,uid,"📢 Confirmation de campagne\n"+(p.campaign_name||p.list.name)+"\n"+p.list.targets.length+" canaux (liste fixe) · "+p.items.length+" messages\n"+names.slice(0,20).join(", ")+(names.length>20?" …":"")+"\n"+scheduleText(schedule)+"\nPremière occurrence : "+nextCampaignOccurrence(schedule,Date.now()+60000)+"\nEn confirmant, tu attestes les droits de republication et autorises les envois récurrents dans ces destinations. Aucune suppression automatique.",kb([[btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]]));return true;
+  await say(api,uid,"📢 Confirmation de campagne\n"+(p.campaign_name||p.list.name)+"\n"+p.list.targets.length+" canaux (liste fixe) · "+p.items.length+" messages\n"+names.slice(0,20).join(", ")+(names.length>20?" …":"")+"\n"+scheduleText(schedule)+"\nPremière occurrence : "+nextCampaignOccurrence(schedule,Date.now()+60000)+"\nEn confirmant, tu attestes les droits de republication et autorises les envois récurrents dans ces destinations. Aucune suppression automatique.",kb([[btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("👁 Aperçu facultatif",action(s,"camppreview","0"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]]));return true;
  }
  async function confirm(api:Api,uid:number,s:R){
   const p=s.payload;assertContent(p.items,p.list);if(p.items.length>20||p.list.mode!=="simple"||!p.schedule)throw new Review("Campagne invalide.");
@@ -257,6 +277,15 @@ export function createCampaignEngine(d:Dependencies){
   await say(api,uid,"Destinations de la campagne · "+selected.length+" sélectionnées\nSeuls les canaux autorisés de la liste sont proposés.",kb([...p.rows.map(c=>[btn((selected.includes(String(c.chat_id))?"✅ ":"▫️ ")+cut(c.title,38),action(s,"campdesttoggle",String(c.chat_id)+","+p.page))]),[...(p.page>0?[btn("◀",action(s,"campdestpage",String(p.page-1)))]:[]),...(p.page+1<p.pages?[btn("▶",action(s,"campdestpage",String(p.page+1)))]:[])],[btn("Tout sélectionner",action(s,"campdestall")),btn("Vider",action(s,"campdestnone"))],[btn("✅ Valider les destinations",action(s,"campdestdone"))],[btn("Annuler","pub:cancel")]]));
  }
  async function destinationAction(api:Api,uid:number,s:R,op:string,v:string){
+  if(s.state==="campaign_review"&&op==="camppreview"){
+   const p=s.payload,n=Math.max(0,Math.min(p.items.length-1,Number(v)||0));
+   if(!d.previewItem||!p.items[n])throw new Review("Aperçu indisponible.");
+   await say(api,uid,"Aperçu privé "+(n+1)+"/"+p.items.length,kb([
+    [...(n>0?[btn("◀",action(s,"camppreview",String(n-1)))]:[]),...(n+1<p.items.length?[btn("▶",action(s,"camppreview",String(n+1)))]:[])],
+    [btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]
+   ].filter(row=>row.length)));
+   await d.previewItem(api,uid,p.items[n],p.list);return true;
+  }
   if(s.state!=="campaign_dest"||!["campdestpage","campdesttoggle","campdestall","campdestnone","campdestdone"].includes(op))return false;
   const p=s.payload,l=await listBy(uid,p.list.id),inventory=await channels();
   if(!l||l.mode!=="simple"||!l.active)throw new Review("Liste indisponible.");
@@ -273,6 +302,18 @@ export function createCampaignEngine(d:Dependencies){
   const n=await change(s,"campaign_dest",{...p,list:{...l,targets:selected}});await destinations(api,uid,n,page);return true;
  }
  async function handle(api:Api,uid:number,s:R|undefined,raw:string){
+  const chooser=raw.match(/^pub:(campnew|camplibrary):(\d+)$/);
+  if(chooser){
+   const page=Number(chooser[2]),kind=chooser[1];
+   const entries=kind==="campnew"?(await (d.lists?.(uid)||Promise.resolve([]))).filter(l=>l.active&&l.mode==="simple"):await rows(uid);
+   const p=paginate(entries,page,8);
+   await say(api,uid,kind==="campnew"?"📢 Choisis une liste de diffusion simple.":"📚 Bibliothèque des contenus de campagnes — "+entries.length,kb([
+    ...p.rows.map(l=>[btn(cut(l.name,42),kind==="campnew"?"pub:campsend:"+l.id:"pub:camppreview:"+l.id+":0")]),
+    [...(p.page>0?[btn("◀","pub:"+kind+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:"+kind+":"+(p.page+1))]:[])],
+    ...(kind==="campnew"?[[btn("➕ Créer une liste","pub:campquick")]]:[]),
+    [btn("Retour","pub:campaigns:0")]
+   ].filter(row=>row.length)));return true;
+  }
   const page=raw.match(/^pub:campaigns:(\d+)$/);
   if(page){await show(api,uid,Number(page[1]));return true;}
   if(raw==="pub:campall"){await say(api,uid,"Suspendre toutes les campagnes actives ? Aucun message publié ne sera supprimé.",kb([[btn("Confirmer","pub:campallok"),btn("Retour","pub:campaigns:0")]]));return true;}
@@ -280,10 +321,39 @@ export function createCampaignEngine(d:Dependencies){
    let count=0;await locked(async()=>{for(const c of await rows(uid)){if(c.status==="active"){await save({...c,status:"paused",next_at:null});count++;}}});
    await say(api,uid,count+" campagne(s) suspendue(s).",kb([[btn("Mes campagnes","pub:campaigns:0")]]));return true;
   }
-  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit):([a-f0-9-]{36})(?::(\d+))?$/);
+  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit|campcounts|camppreview):([a-f0-9-]{36})(?::(\d+))?$/);
   if(!m)return false;
   const [,op,id]=m,c=await read(id,uid);if(!c){await say(api,uid,"Campagne introuvable.");return true;}
   if(op==="campinfo"){await detail(api,uid,c);return true;}
+  if(op==="camppreview"){
+   const p=await payload(c),n=Math.max(0,Math.min(p.items.length-1,Number(m[3])||0));
+   if(!d.previewItem)throw new Review("Aperçu indisponible.");
+   await say(api,uid,"📚 "+c.name+" — contenu "+(n+1)+"/"+p.items.length+" (aperçu privé)",kb([
+    [...(n>0?[btn("◀","pub:camppreview:"+id+":"+(n-1))]:[]),...(n+1<p.items.length?[btn("▶","pub:camppreview:"+id+":"+(n+1))]:[])],
+    [btn("Dupliquer","pub:campduplicate:"+id),btn("Campagne","pub:campinfo:"+id)],[btn("Bibliothèque","pub:camplibrary:0")]
+   ].filter(row=>row.length)));
+   await d.previewItem(api,uid,p.items[n],p.config);return true;
+  }
+  if(op==="campcounts"){
+   // Read a stable page of five occurrences; page-by-page receipts, never a truncated global total.
+   const page=Math.min(10000,Number(m[3])||0),size=5;
+   const jobs=await db("jobs",{owner_id:"eq."+uid,"stats->>campaign_id":"eq."+id,order:"created_at.desc,id.desc",offset:page*size,limit:size+1});
+   const lines:string[]=[];
+   for(const j of jobs.slice(0,size)){
+    const receipts:R[]=[];
+    for(let offset=0;;offset+=500){
+     const batch=await db("receipts",{job_id:"eq."+j.id,order:"chat_id.asc,item_key.asc",offset,limit:500});
+     receipts.push(...batch);if(batch.length<500)break;
+     if(offset>=2000)throw new Review("Trop de reçus pour ce lot : consulter le journal.");
+    }
+    const n=campaignDeliveryCounts(j,receipts);
+    lines.push(String(j.stats?.campaign_slot||j.created_at).slice(0,16).replace("T"," ")+" UTC — "+stateLabel(j.state,j.paused)+"\n"+n.confirmed+"/"+n.planned+" confirmés · "+n.uncertain+" incertains · "+n.pending+" en attente · "+n.not_sent+" non envoyés\nÉtapes signalées en échec : "+n.failed_steps);
+   }
+   await say(api,uid,"📊 Bilan par occurrence — "+c.name+"\n"+(lines.join("\n\n")||"Aucun envoi enregistré.")+"\nUn envoi incertain n’est jamais compté comme réussi.",kb([
+    ...jobs.slice(0,size).map(j=>[btn("Détail "+String(j.stats?.campaign_slot||j.created_at).slice(0,16),"pub:report:"+j.id+":0")]),
+    [...(page>0?[btn("◀","pub:campcounts:"+id+":"+(page-1))]:[]),...(jobs.length>size?[btn("▶","pub:campcounts:"+id+":"+(page+1))]:[]),btn("Retour","pub:campinfo:"+id)]
+   ]));return true;
+  }
   if(op==="campstop"){await say(api,uid,"Arrêter cette campagne ? Les publications existantes restent intactes.",kb([[btn("Confirmer l’arrêt","pub:campstopok:"+id),btn("Retour","pub:campinfo:"+id)]]));return true;}
   if(op==="camptoggle"||op==="campstopok"){
    await locked(async()=>{
