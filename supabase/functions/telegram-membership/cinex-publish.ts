@@ -359,7 +359,11 @@ export function mutationCandidates(job:R,receipts:R[],inventory:R[],kind:string,
 }
 const MUTATION_PREFIX="publication_mutation:";
 async function mutationList(uid:number){
- const rs=await db("settings",{key:"like."+MUTATION_PREFIX+"*",limit:100});
+ const rs:R[]=[];
+ for(let offset=0;offset<5000;offset+=500){
+  const page=await db("settings",{key:"like."+MUTATION_PREFIX+"*",order:"key.asc",offset,limit:500});rs.push(...page);
+  if(page.length<500)break;if(offset===4500)throw new Review("Journal trop volumineux ; aucune opération ignorée silencieusement.");
+ }
  return rs.flatMap(r=>{try{const x=JSON.parse(r.value);return eq(x.owner_id,uid)&&r.key===MUTATION_PREFIX+x.id?[x]:[];}catch{return [];}});
 }
 async function mutationRead(uid:number,id:string){
@@ -428,13 +432,13 @@ async function mutationTick(api:Api){
    const p=r.proof.public_copy,markup=kb(p.buttons),item={kind:p.kind,method:p.method,unique:p.unique,size:p.size,raw:x.raw,entities:x.entities};
    const body={chat_id:r.chat_id,message_id:r.message_id,reply_markup:markup};
    const m=await api(p.kind==="text"?"editMessageText":"editMessageCaption",{...body,...(p.kind==="text"?{text:x.raw,entities:x.entities,disable_web_page_preview:true}:{caption:x.raw,caption_entities:x.entities})});
-   verifyMessage(m,item,r.chat_id,markup,{clean:false,style:false});if(!eq(m.message_id,r.message_id))throw new Review("Message différent.");
+   verifyMessage(m,item,r.chat_id,p.buttons.length?markup:undefined,{clean:false,style:false});if(!p.buttons.length&&m.reply_markup?.inline_keyboard?.length)throw new Review("Clavier inattendu.");if(!eq(m.message_id,r.message_id))throw new Review("Message différent.");
   }else if(await api("deleteMessage",{chat_id:r.chat_id,message_id:r.message_id})!==true)throw new Review("Retrait non confirmé.");
   const patch=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+r.chat_id,item_key:"eq."+r.item_key,stage:"eq.confirmed",message_id:"eq."+r.message_id},"PATCH",{proof:{...r.proof,...(x.kind==="edit"?{last_edit_at:now()}:{withdrawn_at:now()})}});
   if(patch.length!==1)throw new Review("Reçu de mutation non confirmé.");
   const cursor=x.cursor+1,done=cursor===x.entries.length;
   const next={...x,cursor,ok:x.ok+1,state:done?"complete":"queued"};
-  await mutationSave(next);if(done)await mutationStatus(api,uid,next);
+  await mutationSave(next);if(done)await mutationStatus(api,uid,next).catch(()=>console.warn("cinex_mutation_notice_deferred"));
  }catch(e){
   // A rate limit or a pre-write safety hold is known not to have applied.
   const safe=e instanceof Hold||classifyFailure(e)==="rate_limit";
@@ -721,7 +725,7 @@ async function tick(api:Api,exact?:string){
  if(!await ready())return;
  const lock=await takeLease();if(!lock)return;
  let next:string|undefined;
- try{if(!exact)try{if(await mutationTick(api))return;}catch{console.warn("cinex_mutation_tick_deferred");}if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}finally{await releaseLease(lock);}
+ try{if(!exact)try{await campaignEngine.tick();}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await scheduledChannelHealth(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
  if(next)await kick(next);
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
@@ -959,7 +963,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const keys=[...new Set<string>(rs.map(r=>String(r.item_key)))].filter(key=>mutationCandidates(j,rs,inventory,kind,key).length);
   if(!keys.length)throw new Review("Aucune publication avec preuve complète ; les anciens boutons ne seront pas remplacés à l’aveugle.");
   s=await begin(uid,"mutation_choose",{kind,job_id:j.id,keys});
-  await say(api,uid,"Choisis le contenu à modifier dans toutes ses destinations confirmées.",kb([...keys.slice(0,40).map((key,i)=>[btn("Contenu "+key,action(s,"mutselect",String(i)))]),[btn("Annuler","pub:cancel")]]));return true;
+  await say(api,uid,"Choisis le contenu à modifier dans toutes ses destinations confirmées.",kb([...keys.slice(0,10).map((key,i)=>[btn("Contenu "+key,action(s,"mutselect",String(i)))]),...(keys.length>10?[[btn("Suivants",action(s,"mutpage","1"))]]:[]),[btn("Annuler","pub:cancel")]]));return true;
  }
  const jobAction=String(raw).match(/^pub:(job|canceljob|retryjob|pausejob|resumejob|confirmjob|expiry|retrychoose|retrych|journal|clonejob|resched|report):([a-f0-9-]{36})(?::(-?\d+))?$/);
  if(jobAction){
@@ -1107,7 +1111,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(s.state==="mutation_text"&&!relevant&&m.text){
   if(cmd==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Modification annulée.");return true;}
   const p=s.payload,max=p.media_kind==="text"?4096:1024;
-  if(!txt||txt.length>max)throw new Review("Texte vide ou trop long (maximum "+max+").");
+  if(!txt||String(m.text).length>max)throw new Review("Texte vide ou trop long (maximum "+max+").");
   s=await change(s,"mutation_review",{...p,raw:m.text,entities:m.entities||[]},true);
   await say(api,uid,"Appliquer ce texte à "+p.entries.length+" copies confirmées ? Les boutons et fichiers restent inchangés.",kb([[btn("Confirmer la modification",action(s,"mutok")),btn("Annuler","pub:cancel")]]));return true;
  }
@@ -1130,6 +1134,10 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a&&a[1]!==nonce(s)){await say(api,uid,"Ce menu a expiré. Ouvre /listes.");return true;}
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
+  if(s.state==="mutation_choose"&&op==="mutpage"){
+   const pg=paginate(p.keys,Number(v)||0,10);
+   await say(api,uid,"Choisis le contenu à modifier.",kb([...pg.rows.map((key:string,i:number)=>[btn("Contenu "+key,action(s,"mutselect",String(pg.page*10+i)))]),[...(pg.page>0?[btn("◀",action(s,"mutpage",String(pg.page-1)))]:[]),...(pg.page+1<pg.pages?[btn("▶",action(s,"mutpage",String(pg.page+1)))]:[])],[btn("Annuler","pub:cancel")]]));return true;
+  }
   if(s.state==="mutation_choose"&&op==="mutselect"){
    const key=p.keys[Number(v)],j=await mutationJob(uid,p.job_id);if(!key||!j)throw new Review("Contenu indisponible.");
    const rs=mutationCandidates(j,await mutationReceipts(j),await channels(),"edit",key);
