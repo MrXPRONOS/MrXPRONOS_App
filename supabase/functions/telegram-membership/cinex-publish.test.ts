@@ -213,3 +213,39 @@ Deno.test("publication receipt verifies exact button order, titles, colors and c
  eq(verifiedUrlButtons(m,{inline_keyboard:[[{...a,text:"Autre"}],[b]]}),false);
  eq(verifiedUrlButtons(m,{inline_keyboard:[[{...a,icon_custom_emoji_id:"123"}],[b]]}),false);
 });
+
+import {campaignDeliveryCounts} from "./cinex-campaign.ts";
+Deno.test("campaign reports count only matching verified receipts and separate uncertainty",()=>{
+ const job={id:"one",state:"partial",config:{targets:["a","b","a"]},items:[{id:1},{id:2}],stats:{failed_tasks:[1,1,3]}};
+ const receipts=[
+  {job_id:"one",chat_id:"a",item_key:"item:1",stage:"confirmed",message_id:123},
+  {job_id:"one",chat_id:"a",item_key:"item:1",stage:"reserved"},
+  {job_id:"one",chat_id:"b",item_key:"item:2",stage:"reserved"},
+  {job_id:"other",chat_id:"a",item_key:"item:2",stage:"confirmed",message_id:9},
+  {job_id:"one",chat_id:"protected",item_key:"item:1",stage:"confirmed",message_id:9},
+  {job_id:"one",chat_id:"b",item_key:"archive:1",stage:"confirmed",message_id:9}
+ ];
+ eq(campaignDeliveryCounts(job,receipts),{planned:4,confirmed:1,uncertain:1,pending:0,not_sent:2,failed_steps:2});
+ eq(campaignDeliveryCounts({...job,state:"running"},receipts),{planned:4,confirmed:1,uncertain:1,pending:2,not_sent:0,failed_steps:2});
+ eq(campaignDeliveryCounts({...job,state:"complete"},[{job_id:"one",chat_id:"a",item_key:"item:1",stage:"confirmed",message_id:0}]).confirmed,0);
+});
+Deno.test("campaign library and preview never bypass the owner session",async()=>{
+ const uid=42,id="01234567-1234-4123-a123-012345678901",config={id:"list",owner_id:uid,active:true,mode:"simple",name:"Test",targets:[inventory[0].chat_id]};
+ const c={id,owner_id:uid,name:"Test",status:"paused"},p={id,owner_id:uid,config,items:[{id:1,kind:"text",raw:"Contenu autorisé"}]};
+ const settings=new Map([["campaign_meta:"+id,JSON.stringify(c)],["campaign_payload:"+id,JSON.stringify(p)]]);
+ const sends:number[]=[];
+ const db=async(table:string,q:Record<string,any>={})=>{
+  if(table!=="settings")throw Error("Unexpected DB operation");
+  const key=String(q.key||"");return [...settings].filter(([k])=>key.startsWith("eq.")?k===key.slice(3):k.startsWith("campaign_meta:")).map(([key,value])=>({key,value}));
+ };
+ const engine=createCampaignEngine({db,channels:async()=>inventory,listBy:async()=>config,lists:async()=>[config],previewItem:async(_api,owner)=>{sends.push(owner);},setting:async()=>String(uid),takeLease:async()=>"lease",releaseLease:async()=>{},assertContent:()=>{},preflightTargets:()=>[],begin:async()=>({}),change:async()=>({}),say:async()=>{},btn:(text,callback_data)=>({text,callback_data}),kb:(inline_keyboard)=>({inline_keyboard}),action:()=>"",Review:Error});
+ const api=async()=>{throw Error("No channel call expected");};
+ eq(await engine.handle(api,uid,undefined,"pub:camplibrary:0"),true);
+ eq(await engine.handle(api,99,undefined,"pub:camppreview:"+id+":0"),true);
+ eq(sends,[]);
+ eq(await engine.handle(api,uid,undefined,"pub:camppreview:"+id+":0"),true);
+ eq(sends,[uid]);
+ eq(await engine.destinationAction(api,uid,{state:"idle",payload:{}},"camppreview","0"),false);
+ eq(await engine.destinationAction(api,uid,{state:"campaign_review",payload:{list:config,items:p.items}},"camppreview","0"),true);
+ eq(sends,[uid,uid]);
+});
