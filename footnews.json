@@ -87,7 +87,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -476,39 +476,68 @@
     "quality_score": 80
   },
   {
-    "slug": "0046ab3cf8ad66b6",
-    "title": "L’EFC envoie une pique à Javier Tebas",
-    "summary": "L’EFC a décidé de hausser le ton contre Javier Tebas et la Liga. Dans un communiqué publié à l’issue de son conseil d’administration organisé ce mardi à Milan, l’association des clubs européens a (…)",
-    "summary_short": "L’EFC a décidé de hausser le ton contre Javier Tebas et la Liga. Dans un communiqué publié à l’issue de son conseil d’administration organisé ce mardi à Milan, l’association des clubs européens a (…)",
-    "content": "L’EFC a décidé de hausser le ton contre Javier Tebas et la Liga. Dans un communiqué publié à l’issue de son conseil d’administration organisé ce mardi à Milan, l’association des clubs européens a (…)",
+    "slug": "ad90db9a19df36a8",
+    "title": "Esp. : le Real réagit contre la Real Sociedad",
+    "summary": "Cinq jours après sa défaite à domicile contre Alavés (1-2), le Real Madrid devait réagir sur la pelouse de la Real Sociedad ce mercredi dans un match ......",
+    "summary_short": "Cinq jours après sa défaite à domicile contre Alavés (1-2), le Real Madrid devait réagir sur la pelouse de la Real Sociedad ce mercredi dans un match ......",
+    "content": "Cinq jours après sa défaite à domicile contre Alavés (1-2), le Real Madrid devait réagir sur la pelouse de la Real Sociedad ce mercredi dans un match ......",
     "paragraphs": [
-      "L’EFC a décidé de hausser le ton contre Javier Tebas et la Liga. Dans un communiqué publié à l’issue de son conseil d’administration organisé ce mardi à Milan, l’association des clubs européens a (…)"
+      "Cinq jours après sa défaite à domicile contre Alavés (1-2), le Real Madrid devait réagir sur la pelouse de la Real Sociedad ce mercredi dans un match ......"
     ],
     "key_points": [
-      "L’EFC a décidé de hausser le ton contre Javier Tebas et la Liga.",
-      "Dans un communiqué publié à l’issue de son conseil d’administration organisé ce mardi à Milan, l’association des clubs européens a (…)"
+      "Cinq jours après sa défaite à domicile contre Alavés (1-2), le Real Madrid devait réagir sur la pelouse de la Real Sociedad ce mercredi dans un match ......"
     ],
-    "telegram_summary": "L’EFC a décidé de hausser le ton contre Javier Tebas et la Liga. Dans un communiqué publié à l’issue de son conseil d’administration organisé ce mardi à Milan, l’association des clubs européens a (…)",
-    "link": "https://www.footmercato.net/a6017368524882260727-lefc-envoie-une-pique-a-javier-tebas",
-    "source_url": "https://www.footmercato.net/a6017368524882260727-lefc-envoie-une-pique-a-javier-tebas",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0046ab3cf8ad66b6",
-    "published": "2026-12-02T20:22:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosseven883080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosseven883080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
+    "telegram_summary": "Cinq jours après sa défaite à domicile contre Alavés (1-2), le Real Madrid devait réagir sur la pelouse de la Real Sociedad ce mercredi dans un match ......",
+    "link": "https://www.maxifoot.fr/espagne/le-real-reagit-contre-la-real-sociedad-foot-468802.htm",
+    "source_url": "https://www.maxifoot.fr/espagne/le-real-reagit-contre-la-real-sociedad-foot-468802.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ad90db9a19df36a8",
+    "published": "2026-12-02T19:56:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/468802.webp",
+    "source_image": "https://news.maxifoot.fr/amp/468802.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
     "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.286,
+      "matched_terms": [
+        "real",
+        "sociedad"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Maxifoot",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 86
   },
   {
     "slug": "486340754dbd1979",
@@ -545,110 +574,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "affb9bf6b746966e",
-    "title": "Équipe de France : Koné disponible cet hiver pour 50M€, où pourrait-il rebondir ?",
-    "summary": "Alors qu'un départ de l'AS Roma pourrait se dessiner cet hiver, plusieurs cadors européens seraient susceptibles d'accueillir Manu Koné. Tour d'horizon de cinq destinations possibles pour l'international français.",
-    "summary_short": "Alors qu'un départ de l'AS Roma pourrait se dessiner cet hiver, plusieurs cadors européens seraient susceptibles d'accueillir Manu Koné. Tour d'horizon de cinq destinations possibles pour l'international français.",
-    "content": "Alors qu'un départ de l'AS Roma pourrait se dessiner cet hiver, plusieurs cadors européens seraient susceptibles d'accueillir Manu Koné. Tour d'horizon de cinq destinations possibles pour l'international français.",
-    "paragraphs": [
-      "Alors qu'un départ de l'AS Roma pourrait se dessiner cet hiver, plusieurs cadors européens seraient susceptibles d'accueillir Manu Koné. Tour d'horizon de cinq destinations possibles pour l'international français."
-    ],
-    "key_points": [
-      "Alors qu'un départ de l'AS Roma pourrait se dessiner cet hiver, plusieurs cadors européens seraient susceptibles d'accueillir Manu Koné.",
-      "Tour d'horizon de cinq destinations possibles pour l'international français."
-    ],
-    "telegram_summary": "Alors qu'un départ de l'AS Roma pourrait se dessiner cet hiver, plusieurs cadors européens seraient susceptibles d'accueillir Manu Koné. Tour d'horizon de cinq destinations possibles pour l'international français.",
-    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-kone-disponible-cet-hiver-pour-50me-ou-pourrait-il-rebondir-1012815",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-kone-disponible-cet-hiver-pour-50me-ou-pourrait-il-rebondir-1012815",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=affb9bf6b746966e",
-    "published": "2026-12-02T19:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012815/411995/1200-L-quipe-de-france-kon-disponible-cet-hiver-pour-50m-o-pourrait-il-rebondir.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012815/411995/1200-L-quipe-de-france-kon-disponible-cet-hiver-pour-50m-o-pourrait-il-rebondir.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "61c2ecb3ffbf981c",
-    "title": "Barça - Atlético Madrid : Rodri de retour dans le onze barcelonais, les compositions officielles",
-    "summary": "Le FC Barcelone reçoit l'Atlético Madrid en match avancé de la 23e journée de Liga. Découvrez les compositions officielles des deux équipes !",
-    "summary_short": "Le FC Barcelone reçoit l'Atlético Madrid en match avancé de la 23e journée de Liga. Découvrez les compositions officielles des deux équipes !",
-    "content": "Le FC Barcelone reçoit l'Atlético Madrid en match avancé de la 23e journée de Liga. Découvrez les compositions officielles des deux équipes !",
-    "paragraphs": [
-      "Le FC Barcelone reçoit l'Atlético Madrid en match avancé de la 23e journée de Liga. Découvrez les compositions officielles des deux équipes !"
-    ],
-    "key_points": [
-      "Le FC Barcelone reçoit l'Atlético Madrid en match avancé de la 23e journée de Liga.",
-      "Découvrez les compositions officielles des deux équipes !"
-    ],
-    "telegram_summary": "Le FC Barcelone reçoit l'Atlético Madrid en match avancé de la 23e journée de Liga. Découvrez les compositions officielles des deux équipes !",
-    "link": "https://www.onzemondial.com/liga/barca-atletico-madrid-les-compositions-officielles-2-1012681",
-    "source_url": "https://www.onzemondial.com/liga/barca-atletico-madrid-les-compositions-officielles-2-1012681",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=61c2ecb3ffbf981c",
-    "published": "2026-12-02T19:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012681/411961/1200-L-bara-atltico-madrid-les-compositions-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012681/411961/1200-L-bara-atltico-madrid-les-compositions-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5782a24bdd10fe01",
-    "title": "Mercato L2 : Clinton Njie de retour en France ?",
-    "summary": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
-    "summary_short": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
-    "content": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
-    "paragraphs": [
-      "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......"
-    ],
-    "key_points": [
-      "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......"
-    ],
-    "telegram_summary": "Sans club depuis son départ du Rapid Bucarest en juillet 2025 et toujours désireux de poursuivre sa carrière, Clinton N'Jie (33 ans) souhaite revenir ......",
-    "link": "https://www.maxifoot.fr/ligue-2/clinton-njie-de-retour-en-france-foot-468809.htm",
-    "source_url": "https://www.maxifoot.fr/ligue-2/clinton-njie-de-retour-en-france-foot-468809.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5782a24bdd10fe01",
-    "published": "2026-12-02T18:50:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468809.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468809.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "bbd249393b58a74b",
@@ -816,7 +741,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -983,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1025,6 +950,369 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "d3b12523f2d77ecf",
+    "title": "Bournemouth's 11-game winning streak ends with Brighton",
+    "summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
+    "summary_short": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
+    "content": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
+    "paragraphs": [
+      "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton."
+    ],
+    "key_points": [
+      "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton."
+    ],
+    "telegram_summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3b12523f2d77ecf",
+    "published": "2026-12-02T23:09:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e5b/live/638a7970-eea5-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e5b/live/638a7970-eea5-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4e7b599d85c03ef1",
+    "title": "Fernandez 'sacrifice' unlocks qualities for Maresca & Man City",
+    "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
+    "summary_short": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
+    "content": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
+    "paragraphs": [
+      "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore."
+    ],
+    "key_points": [
+      "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents ha"
+    ],
+    "telegram_summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e7b599d85c03ef1",
+    "published": "2026-12-02T23:05:43+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "50bb0053e1b4059d",
+    "title": "Éric Cantona a tourné un film de propagande en Chine à quelques kilomètres de centres de détention de Ouïghours",
+    "summary": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "summary_short": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "content": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "paragraphs": [
+      "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…"
+    ],
+    "key_points": [
+      "Quand le King se met au service de Xi Jinping.",
+      "En 2017, Éric Cantona s’est rendu en Chine.…"
+    ],
+    "telegram_summary": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
+    "link": "https://www.sofoot.com/breves/eric-cantona-a-tourne-un-film-de-propagande-en-chine-a-quelques-kilometres-de-centres-de-detention-de-ouighours",
+    "source_url": "https://www.sofoot.com/breves/eric-cantona-a-tourne-un-film-de-propagande-en-chine-a-quelques-kilometres-de-centres-de-detention-de-ouighours",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=50bb0053e1b4059d",
+    "published": "2026-12-02T23:03:27+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02113133/ICONSPORT_366423_0003-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02113133/ICONSPORT_366423_0003-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "bd80299b652b7df9",
+    "title": "Coupe du monde 2027 : vers un succès totalement inédit pour la FIFA ?",
+    "summary": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
+    "summary_short": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
+    "content": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
+    "paragraphs": [
+      "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil."
+    ],
+    "key_points": [
+      "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil."
+    ],
+    "telegram_summary": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2027-vers-un-succes-totalement-inedit-pour-la-fifa-1012870",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2027-vers-un-succes-totalement-inedit-pour-la-fifa-1012870",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd80299b652b7df9",
+    "published": "2026-12-02T23:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012870/412008/1200-L-coupe-du-monde-2027-vers-un-succs-totalement-indit-pour-la-fifa.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012870/412008/1200-L-coupe-du-monde-2027-vers-un-succs-totalement-indit-pour-la-fifa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "2ae491067242f508",
+    "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
+    "summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+    "summary_short": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+    "content": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+    "paragraphs": [
+      "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton."
+    ],
+    "key_points": [
+      "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton."
+    ],
+    "telegram_summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ae491067242f508",
+    "published": "2026-12-02T23:00:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad1f/live/6b4bd300-eea2-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad1f/live/6b4bd300-eea2-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "c658696df956a22f",
+    "title": "Jeux vidéos : L’ancien joueur de Liverpool et du Portugal Diogo Jota aura une carte spécial dans le jeu FC, anciennement FIFA",
+    "summary": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
+    "summary_short": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
+    "content": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
+    "paragraphs": [
+      "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…"
+    ],
+    "key_points": [
+      "Il continuera de vivre dans le Playstore.",
+      "Depuis sa mort dans un accident de voiture en juillet 2025,…"
+    ],
+    "telegram_summary": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
+    "link": "https://www.sofoot.com/breves/jeux-videos-lancien-joueur-de-liverpool-et-du-portugal-diogo-jota-aura-une-carte-special-dans-le-jeu-fc-anciennement-fifa",
+    "source_url": "https://www.sofoot.com/breves/jeux-videos-lancien-joueur-de-liverpool-et-du-portugal-diogo-jota-aura-une-carte-special-dans-le-jeu-fc-anciennement-fifa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c658696df956a22f",
+    "published": "2026-12-02T22:57:15+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02235250/11910212.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02235250/11910212.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "7a6b50fc955af3bc",
+    "title": "Real Madrid : José Mourinho a encore clashé les arbitres",
+    "summary": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
+    "summary_short": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
+    "content": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
+    "paragraphs": [
+      "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol."
+    ],
+    "telegram_summary": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
+    "link": "https://www.footmercato.net/a3680050810641869107-real-madrid-jose-mourinho-a-encore-clashe-les-arbitres",
+    "source_url": "https://www.footmercato.net/a3680050810641869107-real-madrid-jose-mourinho-a-encore-clashe-les-arbitres",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a6b50fc955af3bc",
+    "published": "2026-12-02T22:54:51+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhovinicius.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhovinicius.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50626435",
+      "url": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
+      "published": "2026-11-29T02:13:22Z",
+      "score": 0.308,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "ae7ebc4f0d8691ab",
+    "title": "Man Utd woes continue with defeat at Newcastle",
+    "summary": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
+    "summary_short": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
+    "content": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
+    "paragraphs": [
+      "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety."
+    ],
+    "key_points": [
+      "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety."
+    ],
+    "telegram_summary": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ae7ebc4f0d8691ab",
+    "published": "2026-12-02T22:43:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a20c/live/736a07b0-eea1-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a20c/live/736a07b0-eea1-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "b6ee21d3b6b6fd70",
+    "title": "Arsenal drop points at Brentford after late Ouattara strike",
+    "summary": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
+    "summary_short": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
+    "content": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
+    "paragraphs": [
+      "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford."
+    ],
+    "key_points": [
+      "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford."
+    ],
+    "telegram_summary": "Arsenal dropped points for the third Premier League match in a row as Dango Ouattara struck an 88th-minute equaliser to rescue a late point for Brentford.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cwzd9g4017n7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6ee21d3b6b6fd70",
+    "published": "2026-12-02T22:38:37+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e8/live/2ac7a0e0-eea0-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/72e8/live/2ac7a0e0-eea0-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50586841",
+      "url": "https://www.espn.com/video/clip/_/id/50586841/does-arsenal-lack-intensity-cause-drop-points",
+      "published": "2026-11-24T23:17:35Z",
+      "score": 0.25,
+      "matched_terms": [
+        "arsenal",
+        "drop",
+        "points"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Borussia Dortmund"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "637f87dd77e0a066",
@@ -1083,7 +1371,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1125,6 +1413,64 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "d6d3b4926a97cd7e",
+    "title": "Mercato/Manchester United : la décision qui pourrait coûter gros à Pochettino",
+    "summary": "Le club mancunien et Bruno Fernandes pourraient mettre fin à leur collaboration dès la fin de saison.",
+    "summary_short": "Le club mancunien et Bruno Fernandes pourraient mettre fin à leur collaboration dès la fin de saison.",
+    "content": "Le club mancunien et Bruno Fernandes pourraient mettre fin à leur collaboration dès la fin de saison.",
+    "paragraphs": [
+      "Le club mancunien et Bruno Fernandes pourraient mettre fin à leur collaboration dès la fin de saison."
+    ],
+    "key_points": [
+      "Le club mancunien et Bruno Fernandes pourraient mettre fin à leur collaboration dès la fin de saison."
+    ],
+    "telegram_summary": "Le club mancunien et Bruno Fernandes pourraient mettre fin à leur collaboration dès la fin de saison.",
+    "link": "https://www.onzemondial.com/premier-league/mercato-manchester-united-la-decision-qui-pourrait-couter-gros-a-pochettino-1012874",
+    "source_url": "https://www.onzemondial.com/premier-league/mercato-manchester-united-la-decision-qui-pourrait-couter-gros-a-pochettino-1012874",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6d3b4926a97cd7e",
+    "published": "2026-12-02T22:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012874/412009/1200-L-mercato-manchester-united-la-dcision-qui-pourrait-coter-gros-pochettino.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012874/412009/1200-L-mercato-manchester-united-la-dcision-qui-pourrait-coter-gros-pochettino.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50646579",
+      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
+      "published": "2026-11-30T18:43:33Z",
+      "score": 0.333,
+      "matched_terms": [
+        "manchester",
+        "pochettino",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "fc5b63af7099688e",
@@ -1349,7 +1695,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1460,7 +1806,7 @@
       "source": "ESPN News API",
       "article_id": "50614643",
       "url": "https://www.espn.com/soccer/story/_/id/50614643/premier-league-live-updates-newcastle-united-manchester-united",
-      "published": "2026-12-02T22:07:45Z",
+      "published": "2026-12-02T23:02:17Z",
       "score": 0.308,
       "matched_terms": [
         "league",
@@ -1481,7 +1827,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1522,7 +1868,7 @@
       "source": "ESPN News API",
       "article_id": "50614643",
       "url": "https://www.espn.com/soccer/story/_/id/50614643/premier-league-live-updates-newcastle-united-manchester-united",
-      "published": "2026-12-02T22:07:45Z",
+      "published": "2026-12-02T23:02:17Z",
       "score": 0.235,
       "matched_terms": [
         "league",
@@ -1543,7 +1889,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1579,11 +1925,36 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50668306",
+      "url": "https://www.espn.com/video/clip/_/id/50668306/has-yamal-become-inevitable-barcelona-win-vs-atletico-madrid",
+      "published": "2026-12-02T23:08:45Z",
+      "score": 0.25,
+      "matched_terms": [
+        "atletico",
+        "madrid",
+        "yamal"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Barcelona"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+    },
     "quality_sources": [
-      "MadeInFoot"
+      "MadeInFoot",
+      "ESPN"
     ],
-    "quality_score": 88
+    "quality_score": 96
   },
   {
     "slug": "fe0bd0d34b683edc",
@@ -1860,68 +2231,6 @@
     "quality_score": 77
   },
   {
-    "slug": "ab3f929bb3c52380",
-    "title": "Hakimi and Temwa Chawinga named African players of the year",
-    "summary": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
-    "summary_short": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
-    "content": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
-    "paragraphs": [
-      "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos."
-    ],
-    "key_points": [
-      "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos."
-    ],
-    "telegram_summary": "Achraf Hakimi and Temwa Chawinga are respectively named as men's and women's African footballer of the year at an awards ceremony in Lagos.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmzx9gk5991ko?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ab3f929bb3c52380",
-    "published": "2026-12-02T21:26:40+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62f7/live/31157170-ee96-11f1-a094-5fdc692f3e33.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62f7/live/31157170-ee96-11f1-a094-5fdc692f3e33.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50366716",
-      "url": "https://www.espn.com/espn/story/_/id/50366716/achraf-hakimi-historic-hat-trick-all-secures-another-african-player-year-gong",
-      "published": "2026-11-03T07:44:35Z",
-      "score": 0.214,
-      "matched_terms": [
-        "african",
-        "hakimi",
-        "year"
-      ],
-      "topics": [],
-      "teams": [
-        "Le Havre AC",
-        "Morocco",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Achraf Hakimi"
-      ],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-02T22:40:03.981579+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "2a620330482bff6c",
     "title": "Real Madrid : Eduardo Camavinga fait enfin taire tout le monde !",
     "summary": "Titularisé face à la Real Sociedad lors de la grosse victoire madrilène (4-0), Eduardo Camavinga a marqué des points en terres basques.Le Real Madrid jouait gros ce soir. Après avoir trébuché sur (…)",
@@ -2091,213 +2400,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "5a2820adb0d49f69",
-    "title": "CAF : Achraf Hakimi remporte son deuxième Ballon d'or africain !",
-    "summary": "La cérémonie du Ballon d'Or africain 2026, organisée par la Confédération africaine de football, se tient ce mercredi 2 décembre, au Nigeria.",
-    "summary_short": "La cérémonie du Ballon d'Or africain 2026, organisée par la Confédération africaine de football, se tient ce mercredi 2 décembre, au Nigeria.",
-    "content": "La cérémonie du Ballon d'Or africain 2026, organisée par la Confédération africaine de football, se tient ce mercredi 2 décembre, au Nigeria.",
-    "paragraphs": [
-      "La cérémonie du Ballon d'Or africain 2026, organisée par la Confédération africaine de football, se tient ce mercredi 2 décembre, au Nigeria."
-    ],
-    "key_points": [
-      "La cérémonie du Ballon d'Or africain 2026, organisée par la Confédération africaine de football, se tient ce mercredi 2 décembre, au Nigeria."
-    ],
-    "telegram_summary": "La cérémonie du Ballon d'Or africain 2026, organisée par la Confédération africaine de football, se tient ce mercredi 2 décembre, au Nigeria.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-caf-achraf-hakimi-remporte-son-deuxieme-ballon-d-or-africain-547750.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-caf-achraf-hakimi-remporte-son-deuxieme-ballon-d-or-africain-547750.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a2820adb0d49f69",
-    "published": "2026-12-02T21:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260630045215-6000.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260630045215-6000.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "cbe235d2e7a335d9",
-    "title": "CAF Awards 2026 : le meilleur joueur africain de l'année est connu",
-    "summary": "On connait désormais l'identité du meilleur joueur africain de l'année. Cinq joueurs étaient nominés : Achraf Hakimi, Brahim Diaz, Ismaël Saibari, Pape Gueye et Sadio Mané.",
-    "summary_short": "On connait désormais l'identité du meilleur joueur africain de l'année. Cinq joueurs étaient nominés : Achraf Hakimi, Brahim Diaz, Ismaël Saibari, Pape Gueye et Sadio Mané.",
-    "content": "On connait désormais l'identité du meilleur joueur africain de l'année. Cinq joueurs étaient nominés : Achraf Hakimi, Brahim Diaz, Ismaël Saibari, Pape Gueye et Sadio Mané.",
-    "paragraphs": [
-      "On connait désormais l'identité du meilleur joueur africain de l'année. Cinq joueurs étaient nominés : Achraf Hakimi, Brahim Diaz, Ismaël Saibari, Pape Gueye et Sadio Mané."
-    ],
-    "key_points": [
-      "On connait désormais l'identité du meilleur joueur africain de l'année.",
-      "Cinq joueurs étaient nominés : Achraf Hakimi, Brahim Diaz, Ismaël Saibari, Pape Gueye et Sadio Mané."
-    ],
-    "telegram_summary": "On connait désormais l'identité du meilleur joueur africain de l'année. Cinq joueurs étaient nominés : Achraf Hakimi, Brahim Diaz, Ismaël Saibari, Pape Gueye et Sadio Mané.",
-    "link": "https://www.onzemondial.com/can/caf-awards-2026-le-meilleur-joueur-africain-de-lannee-est-connu-1012733",
-    "source_url": "https://www.onzemondial.com/can/caf-awards-2026-le-meilleur-joueur-africain-de-lannee-est-connu-1012733",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cbe235d2e7a335d9",
-    "published": "2026-12-02T21:08:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012733/411973/1200-L-caf-awards-2026-le-meilleur-joueur-africain-de-l-anne-est-connu.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012733/411973/1200-L-caf-awards-2026-le-meilleur-joueur-africain-de-l-anne-est-connu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "fd06f6653a70066a",
-    "title": "Mercato : L'ancien Marseillais Robinio Vaz a des touches pour un retour en Ligue 1, son aventure anglaise se complique",
-    "summary": "Prêté à Hull City par l'AS Roma cette saison, Robinio Vaz, l'attaquant passé par l'OM, peine à grapiller du temps de jeu et à s'adapter à la Premier League.",
-    "summary_short": "Prêté à Hull City par l'AS Roma cette saison, Robinio Vaz, l'attaquant passé par l'OM, peine à grapiller du temps de jeu et à s'adapter à la Premier League.",
-    "content": "Prêté à Hull City par l'AS Roma cette saison, Robinio Vaz, l'attaquant passé par l'OM, peine à grapiller du temps de jeu et à s'adapter à la Premier League.",
-    "paragraphs": [
-      "Prêté à Hull City par l'AS Roma cette saison, Robinio Vaz, l'attaquant passé par l'OM, peine à grapiller du temps de jeu et à s'adapter à la Premier League."
-    ],
-    "key_points": [
-      "Prêté à Hull City par l'AS Roma cette saison, Robinio Vaz, l'attaquant passé par l'OM, peine à grapiller du temps de jeu et à s'adapter à la Premier League."
-    ],
-    "telegram_summary": "Prêté à Hull City par l'AS Roma cette saison, Robinio Vaz, l'attaquant passé par l'OM, peine à grapiller du temps de jeu et à s'adapter à la Premier League.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-l-ancien-marseillais-robinio-vaz-a-des-touches-pour-un-retour-en-ligue-1-son-aventure-anglaise-se-complique-547759.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-l-ancien-marseillais-robinio-vaz-a-des-touches-pour-un-retour-en-ligue-1-son-aventure-anglaise-se-complique-547759.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd06f6653a70066a",
-    "published": "2026-12-02T21:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202220409-1029.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261202220409-1029.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2e400277858d958d",
-    "title": "Buzz : \"Il nous a fait un enfant dans le dos\", Booba règle ses comptes avec Karim Benzema et dévoile les raisons de leur brouille",
-    "summary": "Booba a taclé Karim Benzema sur les ondes de RMC et il est revenu sur les raisons pour lesquelles l'ex-attaquant madrilène et lui ne sont plus amis.",
-    "summary_short": "Booba a taclé Karim Benzema sur les ondes de RMC et il est revenu sur les raisons pour lesquelles l'ex-attaquant madrilène et lui ne sont plus amis.",
-    "content": "Booba a taclé Karim Benzema sur les ondes de RMC et il est revenu sur les raisons pour lesquelles l'ex-attaquant madrilène et lui ne sont plus amis.",
-    "paragraphs": [
-      "Booba a taclé Karim Benzema sur les ondes de RMC et il est revenu sur les raisons pour lesquelles l'ex-attaquant madrilène et lui ne sont plus amis."
-    ],
-    "key_points": [
-      "Booba a taclé Karim Benzema sur les ondes de RMC et il est revenu sur les raisons pour lesquelles l'ex-attaquant madrilène et lui ne sont plus amis."
-    ],
-    "telegram_summary": "Booba a taclé Karim Benzema sur les ondes de RMC et il est revenu sur les raisons pour lesquelles l'ex-attaquant madrilène et lui ne sont plus amis.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-buzz-il-nous-a-fait-un-enfant-dans-le-dos-booba-regle-ses-comptes-avec-karim-benzema-et-devoile-les-raisons-de-leur-brouille-547757.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-buzz-il-nous-a-fait-un-enfant-dans-le-dos-booba-regle-ses-comptes-avec-karim-benzema-et-devoile-les-raisons-de-leur-brouille-547757.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e400277858d958d",
-    "published": "2026-12-02T20:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260902135444-2876.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260902135444-2876.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "46c6d5493068a496",
-    "title": "Yanis Begraoui attire les convoitises en Europe",
-    "summary": "Yanis Begraoui pourrait bien être l’un des dossiers à suivre lors du prochain mercato hivernal. Après avoir réalisé une saison particulièrement prolifique au Portugal, l’attaquant marocain d’Estoril (…)",
-    "summary_short": "Yanis Begraoui pourrait bien être l’un des dossiers à suivre lors du prochain mercato hivernal. Après avoir réalisé une saison particulièrement prolifique au Portugal, l’attaquant marocain d’Estoril (…)",
-    "content": "Yanis Begraoui pourrait bien être l’un des dossiers à suivre lors du prochain mercato hivernal. Après avoir réalisé une saison particulièrement prolifique au Portugal, l’attaquant marocain d’Estoril (…)",
-    "paragraphs": [
-      "Yanis Begraoui pourrait bien être l’un des dossiers à suivre lors du prochain mercato hivernal. Après avoir réalisé une saison particulièrement prolifique au Portugal, l’attaquant marocain d’Estoril (…)"
-    ],
-    "key_points": [
-      "Yanis Begraoui pourrait bien être l’un des dossiers à suivre lors du prochain mercato hivernal.",
-      "Après avoir réalisé une saison particulièrement prolifique au Portugal, l’attaquant marocain d’Estoril (…)"
-    ],
-    "telegram_summary": "Yanis Begraoui pourrait bien être l’un des dossiers à suivre lors du prochain mercato hivernal. Après avoir réalisé une saison particulièrement prolifique au Portugal, l’attaquant marocain d’Estoril (…)",
-    "link": "https://www.footmercato.net/a6826087034319883192-yanis-begraoui-attire-les-convoitises-en-europe",
-    "source_url": "https://www.footmercato.net/a6826087034319883192-yanis-begraoui-attire-les-convoitises-en-europe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46c6d5493068a496",
-    "published": "2026-12-02T20:49:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-06-16t162855-071.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-06-16t162855-071.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3135bc8ee5c55a5f",
-    "title": "CAF Awards 2026 : l’équipe type de l’année avec deux joueurs de Ligue 1",
-    "summary": "La cérémonie des CAF Awards 2026 se poursuit. Le onze des meilleurs joueurs africains de l’année vient d’être dévoilé. On y retrouve quelques têtes bien connues de notre Ligue 1 avec les présences (…)",
-    "summary_short": "La cérémonie des CAF Awards 2026 se poursuit. Le onze des meilleurs joueurs africains de l’année vient d’être dévoilé. On y retrouve quelques têtes bien connues de notre Ligue 1 avec les présences (…)",
-    "content": "La cérémonie des CAF Awards 2026 se poursuit. Le onze des meilleurs joueurs africains de l’année vient d’être dévoilé. On y retrouve quelques têtes bien connues de notre Ligue 1 avec les présences (…)",
-    "paragraphs": [
-      "La cérémonie des CAF Awards 2026 se poursuit. Le onze des meilleurs joueurs africains de l’année vient d’être dévoilé. On y retrouve quelques têtes bien connues de notre Ligue 1 avec les présences (…)"
-    ],
-    "key_points": [
-      "La cérémonie des CAF Awards 2026 se poursuit.",
-      "Le onze des meilleurs joueurs africains de l’année vient d’être dévoilé.",
-      "On y retrouve quelques têtes bien connues de notre Ligue 1 avec les présences (…)"
-    ],
-    "telegram_summary": "La cérémonie des CAF Awards 2026 se poursuit. Le onze des meilleurs joueurs africains de l’année vient d’être dévoilé. On y retrouve quelques têtes bien connues de notre Ligue 1 avec les présences (…)",
-    "link": "https://www.footmercato.net/a7332159751682539701-caf-awards-lequipe-type-de-lannee-2026-avec-deux-joueurs-de-ligue-1",
-    "source_url": "https://www.footmercato.net/a7332159751682539701-caf-awards-lequipe-type-de-lannee-2026-avec-deux-joueurs-de-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3135bc8ee5c55a5f",
-    "published": "2026-12-02T20:31:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hakimi-6ae5b279834e4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hakimi-6ae5b279834e4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
