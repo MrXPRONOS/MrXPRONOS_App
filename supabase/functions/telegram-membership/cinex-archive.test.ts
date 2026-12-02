@@ -37,10 +37,10 @@ import {verifyChannel,safeMarkup,preservesKeyboard} from "./cinex-archive.ts";
 Deno.test("permission verification separates original and destination operations",async()=>{
  const source={chat_id:"-1001234567890",username:"sample",title:"Source",is_private:false};
  const dest={chat_id:"-1001234567891",title:"Private",is_private:true};
- const api=async(method:string,data:Record<string,any>)=>method==="getChat"?{id:data.chat_id,type:"channel",...(data.chat_id===source.chat_id?{username:"sample"}:{})}:{status:"administrator",can_post_messages:data.chat_id===dest.chat_id,can_edit_messages:false};
+ const api=async(method:string,data:Record<string,any>)=>method==="getChat"?{id:data.chat_id,type:"channel",...(data.chat_id===source.chat_id?{username:"sample"}:{})}:{user:{id:8586885516,is_bot:true},status:"administrator",can_post_messages:data.chat_id===dest.chat_id,can_edit_messages:false};
  equal((await verifyChannel(api,source,true)).rights.post,false);
  equal((await verifyChannel(api,dest,false)).rights.post,true);
- let refused=false;try{await verifyChannel(async(method,data)=>method==="getChat"?{id:data.chat_id,type:"channel"}:{status:"administrator"},dest,false);}catch(e){refused=String(e).includes("Publier des messages");}equal(refused,true);
+ let refused=false;try{await verifyChannel(async(method,data)=>method==="getChat"?{id:data.chat_id,type:"channel"}:{user:{id:8586885516,is_bot:true},status:"administrator"},dest,false);}catch(e){refused=String(e).includes("Publier des messages");}equal(refused,true);
 });
 Deno.test("existing duplicate URLs and all original labels are preserved",()=>{
  const old={inline_keyboard:[[{text:"A",url:"https://example.org"},{text:"B",url:"https://example.org"}],[{text:"C",callback_data:"abc"}]]};
@@ -165,4 +165,25 @@ Deno.test("ZIP without extension still requires exact verified forwarding origin
  equal(exactProbe(m,42,-1001000000001,3,"unique1","video",true),true);
  equal(exactProbe(m,42,-1001000000001,4,"unique1","video",true),false);
  equal(exactProbe(m,42,-1001000000001,3,"different","video",true),false);
+});
+
+
+import {legacyPosterPlan,matchLegacyManifest,legacyPosterKeyboard} from "./cinex-archive.ts";
+Deno.test("legacy poster plan rejects uncertain, duplicate and cross-library historical receipts",()=>{
+ const chat="-1001000000001",dest="-1001000000002";
+ const r={source_chat:chat,source_poster:1,destination_chat:dest,source_message:2,source_unique:"v1",archive_video:10,archive_photo:9,stage:"saved",token:"old",label:"Partie 1",proof:{private_ready:true,photo_unique:"poster"}};
+ const r2={...r,source_message:3,source_unique:"v2",archive_video:11,label:"Partie 2"};
+ const plan=legacyPosterPlan([r2,r],chat,1)!;equal(plan.records.map(x=>x.source_message),[2,3]);equal(plan.covers,[9]);
+ for(const bad of [{...r2,stage:"photo_saved"},{...r2,destination_chat:chat},{...r2,archive_video:10},{...r2,proof:{private_ready:false,photo_unique:"poster"}},{...r2,source_unique:"v1"}])equal(legacyPosterPlan([r,bad],chat,1),null);
+ const registered={status:"published",rights_attested:1,token:"a".repeat(24),items_json:JSON.stringify([{chat:dest,message:11,label:"Partie 2"},{chat:dest,message:10,label:"Partie 1"}])};
+ equal(matchLegacyManifest(plan,registered)?.map(x=>x.source_message),[3,2]);
+ equal(matchLegacyManifest(plan,{...registered,rights_attested:0}),null);
+ equal(matchLegacyManifest(plan,{...registered,items_json:JSON.stringify([{chat:dest,message:11,label:"Partie 2"},{chat:dest,message:11,label:"Partie 2"}])}),null);
+});
+Deno.test("historical poster refresh never assumes a missing forwarded keyboard is empty",()=>{
+ const k={inline_keyboard:[[{text:"Original",url:"https://example.org"}]]};
+ equal(legacyPosterKeyboard({reply_markup:k},undefined,"p"),k);
+ equal(legacyPosterKeyboard({},undefined,"p"),null);
+ equal(legacyPosterKeyboard({},{photo_unique:"p",markup:k,observed_at:"2000-01-01T00:00:00Z"},"p"),null);
+ equal(legacyPosterKeyboard({},{photo_unique:"p",markup:k,observed_at:new Date().toISOString()},"p"),k);
 });
