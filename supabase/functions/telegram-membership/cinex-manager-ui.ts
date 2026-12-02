@@ -148,3 +148,33 @@ export function snapshotTargetsAllowed(config:R,current:R[],inventory:R[],owner:
   return targets.length>0&&targets.length<=100&&new Set(targets).size===targets.length&&targets.every((id:string)=>union.targets.includes(id));
  }catch{return false;}
 }
+
+
+// One-time film publication uses the authorized smart list's library/profile,
+// but never changes the saved list's temporary/permanent setting.
+export function filmPublicationConfig(list:R,inventory:R[],owner:unknown,target?:string):R&{targets:string[];hours:null;film_entry:true}{
+ if(!list.active||String(list.owner_id)!==String(owner)||list.mode!=="smart"||!Array.isArray(list.targets)||!inventory.some(c=>c.role==="archive"&&String(c.chat_id)===String(list.archive_chat)))throw Error("Vidéothèque ou profil non autorisé.");
+ const targets=target===undefined?list.targets.map(String):[String(target)];
+ if(targets.some((id:string)=>!list.targets.some((x:unknown)=>String(x)===id)))throw Error("Canal absent du profil.");
+ const unique=mergeDistributionTargets([],targets,inventory);
+ if(!unique.length||!unique.some((id:string)=>inventory.some(c=>String(c.chat_id)===id&&c.username)))throw Error("Choisis un canal public de diffusion.");
+ return {...list,targets:unique,hours:null,film_entry:true};
+}
+export function filmRouteCandidates(lists:R[],inventory:R[],owner:unknown){
+ const profiles=sortFavorites(lists).filter(l=>l.active&&l.mode==="smart"&&String(l.owner_id)===String(owner));
+ const out:R[]=[];
+ for(const c of inventory.filter(c=>c.role==="distribution"&&c.username)){
+  const matching:R[]=[];
+  for(const l of profiles){try{matching.push(filmPublicationConfig(l,inventory,owner,String(c.chat_id)));}catch{/* not an authorized route */}}
+  const archives=new Set(matching.map(l=>String(l.archive_chat)));
+  if(archives.size===1)out.push({channel:c,config:matching[0]});
+ }
+ return out;
+}
+export function filmConfigAllowed(config:R,current:R|undefined,inventory:R[],owner:unknown){
+ if(!current||config.film_entry!==true||config.hours||config.mode!=="smart"||String(current.id)!==String(config.id)||String(config.archive_chat)!==String(current.archive_chat))return false;
+ try{
+  const expected=filmPublicationConfig(current,inventory,owner);
+  return Array.isArray(config.targets)&&config.targets.length>0&&new Set(config.targets.map(String)).size===config.targets.length&&config.targets.every((id:unknown)=>expected.targets.includes(String(id)))&&config.targets.some((id:unknown)=>inventory.some(c=>String(c.chat_id)===String(id)&&c.username));
+ }catch{return false;}
+}
