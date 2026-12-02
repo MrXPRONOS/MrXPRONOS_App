@@ -87,7 +87,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -531,7 +531,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -741,7 +741,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -952,8 +952,113 @@
     "quality_score": 83
   },
   {
+    "slug": "05b8b81c0d2622ee",
+    "title": "Le PSG fait le point sur le Parc des Princes et le nouveau stade",
+    "summary": "Le PSG restera-t-il à l’avenir au Parc des Princes ? La question mérite d’être posée puisque le débat agite la direction du club depuis plusieurs années maintenant. Victoriano Melero, le directeur (…)",
+    "summary_short": "Le PSG restera-t-il à l’avenir au Parc des Princes ? La question mérite d’être posée puisque le débat agite la direction du club depuis plusieurs années maintenant. Victoriano Melero, le directeur (…)",
+    "content": "Le PSG restera-t-il à l’avenir au Parc des Princes ? La question mérite d’être posée puisque le débat agite la direction du club depuis plusieurs années maintenant. Victoriano Melero, le directeur (…)",
+    "paragraphs": [
+      "Le PSG restera-t-il à l’avenir au Parc des Princes ? La question mérite d’être posée puisque le débat agite la direction du club depuis plusieurs années maintenant. Victoriano Melero, le directeur (…)"
+    ],
+    "key_points": [
+      "Le PSG restera-t-il à l’avenir au Parc des Princes ?",
+      "La question mérite d’être posée puisque le débat agite la direction du club depuis plusieurs années maintenant.",
+      "Victoriano Melero, le directeur (…)"
+    ],
+    "telegram_summary": "Le PSG restera-t-il à l’avenir au Parc des Princes ? La question mérite d’être posée puisque le débat agite la direction du club depuis plusieurs années maintenant. Victoriano Melero, le directeur (…)",
+    "link": "https://www.footmercato.net/a5691426975891024179-le-psg-fait-le-point-sur-le-parc-des-princes-et-le-nouveau-stade",
+    "source_url": "https://www.footmercato.net/a5691426975891024179-le-psg-fait-le-point-sur-le-parc-des-princes-et-le-nouveau-stade",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=05b8b81c0d2622ee",
+    "published": "2026-12-02T23:29:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo617674-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo617674-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "8cb260b9efb6e6d8",
+    "title": "FC Barcelone : c’est la panique totale avec Lamine Yamal !",
+    "summary": "La possible blessure du numéro 10 barcelonais est venue gâcher une victoire très importante face à l’Atlético (2-1). Et tout Barcelone retient son souffle, même si Flick a voulu se montrer (…)",
+    "summary_short": "La possible blessure du numéro 10 barcelonais est venue gâcher une victoire très importante face à l’Atlético (2-1). Et tout Barcelone retient son souffle, même si Flick a voulu se montrer (…)",
+    "content": "La possible blessure du numéro 10 barcelonais est venue gâcher une victoire très importante face à l’Atlético (2-1). Et tout Barcelone retient son souffle, même si Flick a voulu se montrer (…)",
+    "paragraphs": [
+      "La possible blessure du numéro 10 barcelonais est venue gâcher une victoire très importante face à l’Atlético (2-1). Et tout Barcelone retient son souffle, même si Flick a voulu se montrer (…)"
+    ],
+    "key_points": [
+      "La possible blessure du numéro 10 barcelonais est venue gâcher une victoire très importante face à l’Atlético (2-1).",
+      "Et tout Barcelone retient son souffle, même si Flick a voulu se montrer (…)"
+    ],
+    "telegram_summary": "La possible blessure du numéro 10 barcelonais est venue gâcher une victoire très importante face à l’Atlético (2-1). Et tout Barcelone retient son souffle, même si Flick a voulu se montrer (…)",
+    "link": "https://www.footmercato.net/a8933822878559530489-fc-barcelone-cest-la-panique-totale-avec-lamine-yamal",
+    "source_url": "https://www.footmercato.net/a8933822878559530489-fc-barcelone-cest-la-panique-totale-avec-lamine-yamal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8cb260b9efb6e6d8",
+    "published": "2026-12-02T23:27:54+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e452c9b36e3f6dbd",
+    "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+    "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+    "summary_short": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+    "content": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+    "paragraphs": [
+      "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty."
+    ],
+    "key_points": [
+      "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty."
+    ],
+    "telegram_summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e452c9b36e3f6dbd",
+    "published": "2026-12-02T23:13:46+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "d3b12523f2d77ecf",
-    "title": "Bournemouth's 11-game winning streak ends with Brighton",
+    "title": "Bournemouth's 11-game winning streak ends against Brighton",
     "summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
     "summary_short": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
     "content": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
@@ -1213,7 +1318,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1249,11 +1354,35 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50668402",
+      "url": "https://www.espn.com/video/clip/_/id/50668402/man-united-relegation-battle-defeat-vs-newcastle",
+      "published": "2026-12-02T23:13:54Z",
+      "score": 0.25,
+      "matched_terms": [
+        "defeat",
+        "newcastle"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United",
+        "Newcastle United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "b6ee21d3b6b6fd70",
@@ -1286,27 +1415,29 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50586841",
-      "url": "https://www.espn.com/video/clip/_/id/50586841/does-arsenal-lack-intensity-cause-drop-points",
-      "published": "2026-11-24T23:17:35Z",
+      "article_id": "50668399",
+      "url": "https://www.espn.com/soccer/story/_/id/50668399/mikel-arteta-arsenal-brentford-premier-league",
+      "published": "2026-12-02T23:24:42Z",
       "score": 0.25,
       "matched_terms": [
         "arsenal",
-        "drop",
-        "points"
+        "brentford",
+        "late"
       ],
-      "topics": [],
+      "topics": [
+        "news"
+      ],
       "teams": [
         "Arsenal",
-        "Borussia Dortmund"
+        "Brentford"
       ],
       "athletes": [],
       "leagues": [
-        "Soccer",
-        "UEFA Champions League"
+        "English Premier League",
+        "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1346,8 +1477,8 @@
       "provider": "ESPN",
       "source": "ESPN News API",
       "article_id": "50668115",
-      "url": "https://www.espn.com/video/clip/_/id/50668115/barcelona-vs-atletico-madrid-game-highlights",
-      "published": "2026-12-02T22:36:57Z",
+      "url": "https://www.espn.com/video/clip/_/id/50668115/barcelona-downs-atletico-madrid-2-1-home",
+      "published": "2026-12-02T23:28:29Z",
       "score": 0.25,
       "matched_terms": [
         "atletico",
@@ -1371,7 +1502,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1464,7 +1595,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1695,7 +1826,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1827,7 +1958,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1889,7 +2020,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1948,7 +2079,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T23:10:40.620550+00:00"
+      "checked_at": "2026-12-02T23:40:26.129110+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2297,108 +2428,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "f9e186c53a3af2fd",
-    "title": "L’action extraordinaire de Lamine Yamal face à l’Atlético",
-    "summary": "Le FC Barcelone accueille l’Atlético de Madrid pour un superbe match avancé de la 23e journée de Liga. Si l’entame de la rencontre était assez disputée, Lamine Yamal a fait la différence et a permis (…)",
-    "summary_short": "Le FC Barcelone accueille l’Atlético de Madrid pour un superbe match avancé de la 23e journée de Liga. Si l’entame de la rencontre était assez disputée, Lamine Yamal a fait la différence et a permis (…)",
-    "content": "Le FC Barcelone accueille l’Atlético de Madrid pour un superbe match avancé de la 23e journée de Liga. Si l’entame de la rencontre était assez disputée, Lamine Yamal a fait la différence et a permis (…)",
-    "paragraphs": [
-      "Le FC Barcelone accueille l’Atlético de Madrid pour un superbe match avancé de la 23e journée de Liga. Si l’entame de la rencontre était assez disputée, Lamine Yamal a fait la différence et a permis (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone accueille l’Atlético de Madrid pour un superbe match avancé de la 23e journée de Liga.",
-      "Si l’entame de la rencontre était assez disputée, Lamine Yamal a fait la différence et a permis (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone accueille l’Atlético de Madrid pour un superbe match avancé de la 23e journée de Liga. Si l’entame de la rencontre était assez disputée, Lamine Yamal a fait la différence et a permis (…)",
-    "link": "https://www.footmercato.net/a3225168337161323798-laction-extraordinaire-de-lamine-yamal-face-a-latletico",
-    "source_url": "https://www.footmercato.net/a3225168337161323798-laction-extraordinaire-de-lamine-yamal-face-a-latletico",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9e186c53a3af2fd",
-    "published": "2026-12-02T21:12:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamalclasico.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamalclasico.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "55db9daa698bc3a1",
-    "title": "CAF Awards 2026 : le palmarès complet",
-    "summary": "Ce soir, du côté de Lagos, la CAF organisait ces CAF Awards 2026 pour récompenser les principaux acteurs du foot africain qui ont brillé au cours de l’année écoulée. Achraf Hakimi a été élu Ballon (…)",
-    "summary_short": "Ce soir, du côté de Lagos, la CAF organisait ces CAF Awards 2026 pour récompenser les principaux acteurs du foot africain qui ont brillé au cours de l’année écoulée. Achraf Hakimi a été élu Ballon (…)",
-    "content": "Ce soir, du côté de Lagos, la CAF organisait ces CAF Awards 2026 pour récompenser les principaux acteurs du foot africain qui ont brillé au cours de l’année écoulée. Achraf Hakimi a été élu Ballon (…)",
-    "paragraphs": [
-      "Ce soir, du côté de Lagos, la CAF organisait ces CAF Awards 2026 pour récompenser les principaux acteurs du foot africain qui ont brillé au cours de l’année écoulée. Achraf Hakimi a été élu Ballon (…)"
-    ],
-    "key_points": [
-      "Ce soir, du côté de Lagos, la CAF organisait ces CAF Awards 2026 pour récompenser les principaux acteurs du foot africain qui ont brillé au cours de l’année écoulée."
-    ],
-    "telegram_summary": "Ce soir, du côté de Lagos, la CAF organisait ces CAF Awards 2026 pour récompenser les principaux acteurs du foot africain qui ont brillé au cours de l’année écoulée. Achraf Hakimi a été élu Ballon (…)",
-    "link": "https://www.footmercato.net/a8586782822487260975-caf-awards-2026-le-palmares-complet",
-    "source_url": "https://www.footmercato.net/a8586782822487260975-caf-awards-2026-le-palmares-complet",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=55db9daa698bc3a1",
-    "published": "2026-12-02T21:12:28+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/achra-hakimi-2526afcon.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/achra-hakimi-2526afcon.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e99e3d6704c26c49",
-    "title": "Actor Jackman 'on verge of Norwich investment'",
-    "summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-    "summary_short": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-    "content": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-    "paragraphs": [
-      "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy."
-    ],
-    "key_points": [
-      "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy."
-    ],
-    "telegram_summary": "The Greatest Showman star has been a keen supporter of the Championship side since he was a boy.",
-    "link": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cr3wg72nzjq7o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e99e3d6704c26c49",
-    "published": "2026-12-02T21:12:25+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02f7/live/747fb620-3fd7-11ef-a353-59fe49dd12b2.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/02f7/live/747fb620-3fd7-11ef-a353-59fe49dd12b2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
