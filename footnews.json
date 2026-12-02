@@ -292,7 +292,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -573,7 +573,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -740,7 +740,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -816,6 +816,41 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "b2b191077667d667",
+    "title": "Bilbao-PSG : finalement une ouverture pour Nico Williams ?",
+    "summary": "Alors que le PSG semblait avoir refroidi son intérêt pour Nico Williams, la presse espagnole relance le dossier. Serein quant aux intentions de son joueur, l’Athletic Bilbao n’exclurait toutefois pas (…)",
+    "summary_short": "Alors que le PSG semblait avoir refroidi son intérêt pour Nico Williams, la presse espagnole relance le dossier. Serein quant aux intentions de son joueur, l’Athletic Bilbao n’exclurait toutefois pas (…)",
+    "content": "Alors que le PSG semblait avoir refroidi son intérêt pour Nico Williams, la presse espagnole relance le dossier. Serein quant aux intentions de son joueur, l’Athletic Bilbao n’exclurait toutefois pas (…)",
+    "paragraphs": [
+      "Alors que le PSG semblait avoir refroidi son intérêt pour Nico Williams, la presse espagnole relance le dossier. Serein quant aux intentions de son joueur, l’Athletic Bilbao n’exclurait toutefois pas (…)"
+    ],
+    "key_points": [
+      "Alors que le PSG semblait avoir refroidi son intérêt pour Nico Williams, la presse espagnole relance le dossier.",
+      "Serein quant aux intentions de son joueur, l’Athletic Bilbao n’exclurait toutefois pas (…)"
+    ],
+    "telegram_summary": "Alors que le PSG semblait avoir refroidi son intérêt pour Nico Williams, la presse espagnole relance le dossier. Serein quant aux intentions de son joueur, l’Athletic Bilbao n’exclurait toutefois pas (…)",
+    "link": "https://www.footmercato.net/a3758368327054508961-bilbao-psg-finalement-une-ouverture-pour-nico-williams",
+    "source_url": "https://www.footmercato.net/a3758368327054508961-bilbao-psg-finalement-une-ouverture-pour-nico-williams",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b2b191077667d667",
+    "published": "2026-12-02T15:07:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-williams-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-williams-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "6a908d5215912e0b",
@@ -1025,40 +1060,6 @@
     "quality_score": 92
   },
   {
-    "slug": "84fecbe314792cc7",
-    "title": "Barça : \"Prends un jaune\" … L'incroyable demande de Luis Enrique à Neymar",
-    "summary": "Neymar n'a pas manqué de faire une révélation géniale sur une demande de Luis Enrique en 2016, alors que le deuxième nommé était l'entraîneur du premier au FC Barcelone.",
-    "summary_short": "Neymar n'a pas manqué de faire une révélation géniale sur une demande de Luis Enrique en 2016, alors que le deuxième nommé était l'entraîneur du premier au FC Barcelone.",
-    "content": "Neymar n'a pas manqué de faire une révélation géniale sur une demande de Luis Enrique en 2016, alors que le deuxième nommé était l'entraîneur du premier au FC Barcelone.",
-    "paragraphs": [
-      "Neymar n'a pas manqué de faire une révélation géniale sur une demande de Luis Enrique en 2016, alors que le deuxième nommé était l'entraîneur du premier au FC Barcelone."
-    ],
-    "key_points": [
-      "Neymar n'a pas manqué de faire une révélation géniale sur une demande de Luis Enrique en 2016, alors que le deuxième nommé était l'entraîneur du premier au FC Barcelone."
-    ],
-    "telegram_summary": "Neymar n'a pas manqué de faire une révélation géniale sur une demande de Luis Enrique en 2016, alors que le deuxième nommé était l'entraîneur du premier au FC Barcelone.",
-    "link": "https://www.onzemondial.com/liga/barca-prends-un-jaune-lincroyable-demande-de-luis-enrique-a-neymar-1012780",
-    "source_url": "https://www.onzemondial.com/liga/barca-prends-un-jaune-lincroyable-demande-de-luis-enrique-a-neymar-1012780",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84fecbe314792cc7",
-    "published": "2026-12-02T14:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012780/411985/1200-L-bara-prends-un-jaune-l-incroyable-demande-de-luis-enrique-neymar.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012780/411985/1200-L-bara-prends-un-jaune-l-incroyable-demande-de-luis-enrique-neymar.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "ea86dc612043a363",
     "title": "OM : Les dirigeants marseillais disposent de deux arguments de poids pour rassurer la DNCG",
     "summary": "D'après les informations de RMC Sport, l'OM travaille sur plusieurs moyens pour assainir sa situation financière.",
@@ -1182,7 +1183,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1386,7 +1387,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1551,7 +1552,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1645,7 +1646,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T14:40:31.921469+00:00"
+      "checked_at": "2026-12-02T15:10:28.810441+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
