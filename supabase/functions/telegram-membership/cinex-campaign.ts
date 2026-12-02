@@ -182,6 +182,12 @@ export function extraRunAllowed(c:R,clock=Date.now()){
  const next=Date.parse(c.next_at||"");
  return c.status==="active"&&c.rights_ack===true&&Number.isFinite(next)&&next-clock>=3600000;
 }
+export function campaignNoticeText(job:R,successNotices=false){
+ if(job.state==="complete"&&!successNotices||!["complete","partial","review"].includes(job.state))return null;
+ const stats=job.stats||{},notes=[...new Set((Array.isArray(stats.notes)?stats.notes:[]).filter((x:unknown)=>typeof x==="string").map((x:string)=>cut(x,240)))];
+ const confirmed=new Set(Array.isArray(stats.completed)?stats.completed:[]).size,failed=new Set(Array.isArray(stats.failed_tasks)?stats.failed_tasks:[]).size;
+ return (job.state==="complete"?"✅ Campagne terminée":"⚠️ Campagne à vérifier")+"\n"+cut(job.config?.name||"Campagne",60)+"\nÉtapes confirmées : "+confirmed+" · étapes signalées en échec : "+failed+(notes.length?"\n"+notes.slice(0,8).join("\n")+(notes.length>8?"\nAutres anomalies : "+(notes.length-8):""):"")+(job.state!=="complete"?"\nAucun renvoi incertain n’est automatique. Consulte le lot.":"");
+}
 export function createCampaignEngine(d:Dependencies){
  const {db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review}=d;
  async function sourceLists(uid:number,config:R){
@@ -197,7 +203,7 @@ export function createCampaignEngine(d:Dependencies){
  const REPORT="campaign_reports:";
  async function readReport(uid:number){
   const r=(await db("settings",{key:"eq."+REPORT+uid,limit:1}))[0];
-  if(!r)return {daily:false,weekly:false,seen:{},enabled:false};
+  if(!r)return {daily:false,weekly:false,success:false,seen:{},enabled:false};
   const p=JSON.parse(r.value);if(!eq(p.owner_id,uid))throw new Review("Rapports non autorisés.");
   return p;
  }
@@ -208,7 +214,7 @@ export function createCampaignEngine(d:Dependencies){
  }
  async function reportMenu(api:Api,uid:number){
   const p=await readReport(uid);
-  await say(api,uid,"📊 Rapports automatiques privés\nQuotidien : "+(p.daily?"activé":"désactivé")+"\nHebdomadaire : "+(p.weekly?"activé":"désactivé")+"\nÀ 08 h UTC, le bilan porte sur la journée précédente ou la semaine lundi–dimanche précédente. Aucun envoi dans les canaux."+ (p.last_error?"\nDernière anomalie : "+p.last_error:""),kb([[btn("Quotidien : "+(p.daily?"désactiver":"activer"),"pub:reportdaily:"+(p.daily?"0":"1"))],[btn("Hebdomadaire : "+(p.weekly?"désactiver":"activer"),"pub:reportweekly:"+(p.weekly?"0":"1"))],[btn("Bilan global","pub:reportglobal:0"),btn("Exporter CSV","pub:reportexport:0")],[btn("Retour","pub:campaigns:0")]]));
+  await say(api,uid,"📊 Rapports automatiques privés\nQuotidien : "+(p.daily?"activé":"désactivé")+"\nHebdomadaire : "+(p.weekly?"activé":"désactivé")+"\nNotifications de réussite : "+(p.success===true?"activées":"désactivées (anomalies uniquement)")+"\nÀ 08 h UTC, le bilan porte sur la journée précédente ou la semaine lundi–dimanche précédente. Aucun envoi dans les canaux."+ (p.last_error?"\nDernière anomalie : "+p.last_error:""),kb([[btn("Quotidien : "+(p.daily?"désactiver":"activer"),"pub:reportdaily:"+(p.daily?"0":"1"))],[btn("Hebdomadaire : "+(p.weekly?"désactiver":"activer"),"pub:reportweekly:"+(p.weekly?"0":"1"))],[btn("Réussites : "+(p.success===true?"désactiver":"activer"),"pub:reportsuccess:"+(p.success===true?"0":"1"))],[btn("Bilan global","pub:reportglobal:0"),btn("Exporter CSV","pub:reportexport:0")],[btn("Retour","pub:campaigns:0")]]));
  }
  async function reportTick(api:Api){
   if(!d.totals)return false;
@@ -282,14 +288,33 @@ export function createCampaignEngine(d:Dependencies){
   await save({...c,next_at:next,status:next?"active":"finished",last_slot:slot,...(job?{last_job:job,runs:(c.runs||0)+1,last_error:null}:{skipped:(c.skipped||0)+1,last_skip:reason||"Créneau dépassé"})});
  }
  // Called under the existing manager lease: never creates a second sending engine.
- async function tick(){
+ // A terminal job is persisted before notification. A failed Telegram response is
+ // never replayed blindly: receipts and the dashboard remain authoritative.
+ async function notice(api:Api,j:R){
+  if(!j.stats?.campaign_id)return;
+  try{
+   const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,j.owner_id))return;
+   const success=j.state==="complete"&&(await readReport(uid)).success===true;
+   const msg=campaignNoticeText(j,success);if(!msg)return;
+   await say(api,uid,msg,kb([[btn("Voir le lot","pub:job:"+j.id)],[btn("Campagne","pub:campinfo:"+j.stats.campaign_id)]]));
+  }catch{console.warn("cinex_campaign_notice_uncertain");}
+ }
+ async function markReview(c:R,reason:string,api?:Api){
+  await save({...c,status:"review",next_at:null,last_error:reason});
+  if(!api)return;
+  try{
+   const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,c.owner_id))return;
+   await say(api,uid,"⚠️ Campagne suspendue pour vérification\n"+cut(c.name,60)+"\n"+reason+"\nAucune nouvelle occurrence avant validation.",kb([[btn("Voir la campagne","pub:campinfo:"+c.id)]]));
+  }catch{console.warn("cinex_campaign_review_notice_uncertain");}
+ }
+ async function tick(api?:Api){
   const clock=Date.now(),cs=await rows();
   const c=cs.filter(c=>["due","missed","invalid"].includes(campaignSlot(c,clock))).sort((a,b)=>String(a.next_at).localeCompare(String(b.next_at)))[0];
   if(!c)return;
   const uid=Number(await setting("manager_owner_id"));
-  if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,c.owner_id)||c.rights_ack!==true){await save({...c,status:"review",next_at:null,last_error:"Propriétaire ou droits non confirmés."});return;}
+  if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,c.owner_id)||c.rights_ack!==true){await markReview(c,"Propriétaire ou droits non confirmés.",api);return;}
   const slot=String(c.next_at),state=campaignSlot(c,clock);
-  if(state==="invalid"){await save({...c,status:"review",next_at:null,last_error:"Horaire invalide."});return;}
+  if(state==="invalid"){await markReview(c,"Horaire invalide.",api);return;}
   const id=await campaignJobId(c.id,slot);
   const existing=(await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];
   if(existing){
@@ -302,14 +327,14 @@ export function createCampaignEngine(d:Dependencies){
   if(c.last_job){
    const prev=(await db("jobs",{id:"eq."+c.last_job,owner_id:"eq."+uid,limit:1}))[0];
    if(prev&&["queued","running"].includes(prev.state)){await advance(c,slot,clock,undefined,"Lot précédent encore actif.");return;}
-   if(prev&&["partial","review"].includes(prev.state)&&c.review_ack_job!==prev.id){await save({...c,status:"review",next_at:null,last_error:"Lot précédent à vérifier."});return;}
+   if(prev&&["partial","review"].includes(prev.state)&&c.review_ack_job!==prev.id){await markReview(c,"Lot précédent à vérifier.",api);return;}
   }
   const p=await payload(c),l=await sourceLists(uid,p.config),config=effectiveCampaignConfig(p.config,l,await channels(),c.schedule.dynamicTargets===true);
   if(!config){
-   await save({...c,status:"review",next_at:null,last_error:"Liste ou destinations modifiées."});return;
+   await markReview(c,"Liste ou destinations modifiées.",api);return;
   }
   const overlapping=await db("jobs",{owner_id:"eq."+uid,"stats->>campaign_slot":"eq."+slot,id:"neq."+id,limit:100});
-  if(overlapping.some(j=>j.state!=="cancelled"&&Array.isArray(j.config?.targets)&&config.targets.some((x:unknown)=>j.config.targets.some((y:unknown)=>eq(x,y))))){await save({...c,status:"review",next_at:null,last_error:"Conflit réel avec une autre campagne sur le même créneau."});return;}
+  if(overlapping.some(j=>j.state!=="cancelled"&&Array.isArray(j.config?.targets)&&config.targets.some((x:unknown)=>j.config.targets.some((y:unknown)=>eq(x,y))))){await markReview(c,"Conflit réel avec une autre campagne sur le même créneau.",api);return;}
   const items=campaignItems(p.items,c.schedule.rotation,c.runs||0,slot);assertContent(items,config);preflightTargets(config);
   const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:config.id,config,items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot}},"resolution=ignore-duplicates,return=representation");
   if(!result.length){const j=(await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];if(!j||j.stats?.campaign_id!==c.id||j.stats?.campaign_slot!==slot)throw new Review("Occurrence non confirmée.");}
@@ -418,7 +443,7 @@ export function createCampaignEngine(d:Dependencies){
  }
  async function handle(api:Api,uid:number,s:R|undefined,raw:string){
   if(raw==="pub:reportmenu"){await reportMenu(api,uid);return true;}
-  const toggle=raw.match(/^pub:report(daily|weekly):([01])$/);
+  const toggle=raw.match(/^pub:report(daily|weekly|success):([01])$/);
   if(toggle){await locked(async()=>{const p=await readReport(uid);await saveReport(uid,{...p,[toggle[1]]:toggle[2]==="1"});});await reportMenu(api,uid);return true;}
   const global=raw.match(/^pub:report(global|export):(\d+)$/);
   if(global){
@@ -538,5 +563,5 @@ export function createCampaignEngine(d:Dependencies){
   }
   return false;
  }
- return {tick,allowed,start,textInput,confirm,handle,destinationAction,reportTick};
+ return {tick,allowed,start,textInput,confirm,handle,destinationAction,reportTick,notice};
 }
