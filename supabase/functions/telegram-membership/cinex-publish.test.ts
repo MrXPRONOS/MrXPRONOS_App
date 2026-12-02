@@ -266,10 +266,10 @@ Deno.test("permanent bundles archive once and send only posters to selected dest
  const config={mode:"smart",bundle_v2:true,archive_chat:"-1001000000001",targets:["-1001000000002","-1001000000003"],hours:null};
  eq(bundleDraft(config),true);eq(bundleDraft({...config,hours:24}),false);
  const ts=tasks({config,items});
- eq(ts.map(t=>t.kind),["archive_cover","archive_video","archive_video","archive_finish","smart_poster","smart_poster"]);
- eq(ts.map(t=>String(t.chat)),[config.archive_chat,config.archive_chat,config.archive_chat,config.archive_chat,...config.targets]);
+ eq(ts.map((t:Record<string,any>)=>t.kind),["archive_cover","archive_video","archive_video","archive_finish","smart_poster","smart_poster"]);
+ eq(ts.map((t:Record<string,any>)=>String(t.chat)),[config.archive_chat,config.archive_chat,config.archive_chat,config.archive_chat,...config.targets]);
  const legacy=tasks({config:{...config,bundle_v2:false},items});
- eq(legacy.filter(t=>t.kind==="smart_video").length,4);
+ eq(legacy.filter((t:Record<string,any>)=>t.kind==="smart_video").length,4);
 });
 Deno.test("bundle manifest requires exact confirmed private receipts, with original order",()=>{
  const chat="-1001000000001",g={poster:{unique:"p"},videos:[{unique:"u1",verified_label:"Partie 1"},{unique:"u2",verified_label:"Partie 2"}]};
