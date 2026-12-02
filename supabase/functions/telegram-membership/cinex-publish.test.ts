@@ -540,3 +540,24 @@ Deno.test("campaign expiry is restricted to exact confirmed bot copies, never st
  fails(()=>campaignCopyExpiryProof({...j,config:{...j.config,campaign_expiry_hours:72}},chat,"item:7",m,copy));
  eq(campaignCopyExpiryProof({...j,config:{...j.config,campaign_expiry_hours:0}},chat,"item:7",m,copy),{});
 });
+
+
+import {webhookHealth,schedulerHealth,bundleRegistryHealth,shouldRunDailyHealth} from "./cinex-manager-ui.ts";
+Deno.test("system health distinguishes absent and stale heartbeat, wrong webhook and registry sample",()=>{
+ const clock=Date.parse("2026-12-02T08:05:00Z"),url="https://example.invalid/functions/v1/telegram-membership";
+ const info={url,allowed_updates:["message","callback_query","channel_post","my_chat_member","chat_join_request"],pending_update_count:0};
+ eq(webhookHealth(info,url,clock),"ok");
+ eq(webhookHealth({...info,url:"https://other.invalid"},url,clock),"invalid");
+ eq(webhookHealth({...info,allowed_updates:["message"]},url,clock),"limited");
+ eq(webhookHealth({...info,pending_update_count:100},url,clock),"degraded");
+ eq(schedulerHealth(new Date(clock-300000).toISOString(),clock),"ok");
+ eq(schedulerHealth(new Date(clock-800000).toISOString(),clock),"stale");
+ eq(schedulerHealth("",clock),"unknown");
+ eq(bundleRegistryHealth({delivery:"1",rights:1,sample_count:5}),"ok");
+ eq(bundleRegistryHealth({delivery:"0",rights:1,sample_count:5}),"suspended");
+ eq(bundleRegistryHealth({delivery:"1",rights:1,sample_count:null}),"no_sample");
+ eq(bundleRegistryHealth({delivery:"1",rights:0,sample_count:5}),"invalid");
+ eq(shouldRunDailyHealth("2026-12-01T08:00:00Z",clock),true);
+ eq(shouldRunDailyHealth("2026-12-02T08:00:00Z",clock),false);
+ eq(shouldRunDailyHealth("",Date.parse("2026-12-02T09:00:00Z")),false);
+});
