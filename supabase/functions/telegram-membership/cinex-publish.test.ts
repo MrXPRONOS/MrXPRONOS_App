@@ -526,7 +526,7 @@ Deno.test("campaign expiry is restricted to exact confirmed bot copies, never st
  const expiry=campaignCopyExpiryProof(j,chat,"item:7",m,copy);
  eq(expiry.campaign_expiry_due_at,"2026-12-03T08:00:00.000Z");
  const r={job_id:"job",chat_id:chat,item_key:"item:7",message_id:22,stage:"confirmed",proof:{...expiry,public_copy:copy,date,unique:"unique"}};
- const cs=[{chat_id:chat,role:"distribution"},{chat_id:archive,role:"archive"}],due=Date.parse(expiry.campaign_expiry_due_at);
+ const cs=[{chat_id:chat,role:"distribution"},{chat_id:archive,role:"archive"}],due=Date.parse(expiry.campaign_expiry_due_at!);
  eq(campaignExpiryDecision(j,r,cs,due-1),"pending");
  eq(campaignExpiryDecision(j,r,cs,due),"eligible");
  eq(campaignExpiryDecision(j,r,cs,date*1000+48*3600000),"expired");
