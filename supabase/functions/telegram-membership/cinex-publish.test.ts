@@ -43,3 +43,32 @@ Deno.test("ambiguous intelligent draft is reviewable, not automatically publishe
  fails(()=>assignDraftLabels(items,"1","Film"));
  eq(p.raw,"Saga");
 });
+
+import {channelPermissionSnapshot,nextChannelHealthCheck,validChannelMembershipUpdate} from "./cinex-publish.ts";
+Deno.test("channel permission inventory distinguishes administration, posting, editing, deletion and invites",()=>{
+ const chat={type:"channel",username:"example"};
+ eq(channelPermissionSnapshot({status:"administrator",can_post_messages:true,can_edit_messages:false,can_delete_messages:true},chat,"distribution"),{status:"ok",admin:true,post:true,edit:false,remove:true,invite:false,eligible:true});
+ eq(channelPermissionSnapshot({status:"administrator",can_post_messages:false},chat,"distribution").status,"limited");
+ eq(channelPermissionSnapshot({status:"left"},chat,"distribution").status,"inaccessible");
+ eq(channelPermissionSnapshot({status:"creator"},chat,"archive").status,"limited");
+ eq(channelPermissionSnapshot({status:"creator"},{type:"channel",has_protected_content:true},"distribution").status,"limited");
+ eq(channelPermissionSnapshot({status:"creator"},{type:"channel"},"archive"),{status:"ok",admin:true,post:true,edit:true,remove:true,invite:true,eligible:true});
+});
+Deno.test("permission scheduler chooses one oldest unchecked channel without changing inventory",()=>{
+ const cs=[{chat_id:"-1001000000001",role:"distribution"},{chat_id:"-1001000000002",role:"archive"},{chat_id:"-1001000000003",role:"protected"}];
+ const clock=Date.parse("2026-12-02T12:00:00Z");
+ const health=new Map<string,Record<string,unknown>>([[cs[0].chat_id,{checked_at:new Date(clock-1000).toISOString()}],[cs[1].chat_id,{checked_at:new Date(clock-25*3600000).toISOString()}]]);
+ eq(nextChannelHealthCheck(cs,health,clock)?.chat_id,cs[2].chat_id);
+ health.set(cs[2].chat_id,{checked_at:new Date(clock).toISOString()});
+ eq(nextChannelHealthCheck(cs,health,clock)?.chat_id,cs[1].chat_id);
+ health.set(cs[1].chat_id,{checked_at:new Date(clock).toISOString()});
+ eq(nextChannelHealthCheck(cs,health,clock),undefined);
+ eq(cs.map(c=>c.role),["distribution","archive","protected"]);
+});
+Deno.test("membership update accepts only the principal bot in a real channel",()=>{
+ const e={chat:{type:"channel",id:-1001000000001},new_chat_member:{user:{id:8586885516},status:"administrator"}};
+ eq(validChannelMembershipUpdate({my_chat_member:e}),true);
+ eq(validChannelMembershipUpdate({my_chat_member:{...e,new_chat_member:{user:{id:123},status:"administrator"}}}),false);
+ eq(validChannelMembershipUpdate({my_chat_member:{...e,chat:{type:"private",id:123}}}),false);
+ eq(validChannelMembershipUpdate({chat_member:e}),false);
+});

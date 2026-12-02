@@ -11,6 +11,7 @@ URL = "https://nhwafcpndlufzzxexikh.supabase.co/functions/v1/telegram-membership
 COMMANDS = [
     {"command":"menu","description":"Menu principal Mr XPRONOS"},
     {"command":"listes","description":"Mes listes de diffusion"},
+    {"command":"canaux","description":"Inventaire et permissions des canaux"},
     {"command":"creer_liste","description":"Créer une liste de diffusion"},
     {"command":"publier","description":"Publier dans une liste"},
     {"command":"historique","description":"Historique des publications"},
@@ -83,7 +84,7 @@ def main():
     call(token,"setMyCommands",{"scope":scope,"commands":list(replacement.values())})
     call(token,"setChatMenuButton",{"chat_id":user,"menu_button":{"type":"commands"}})
     allowed=set(current.get("allowed_updates") or [])
-    allowed.update(("chat_join_request","message","callback_query","channel_post","edited_channel_post"))
+    allowed.update(("chat_join_request","message","callback_query","channel_post","edited_channel_post","my_chat_member"))
     call(token,"setWebhook",{"url":URL,"secret_token":secret,
         "allowed_updates":sorted(allowed),"drop_pending_updates":False,"max_connections":1})
     verified=call(token,"getWebhookInfo")
