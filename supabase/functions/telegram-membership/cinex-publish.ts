@@ -18,6 +18,20 @@ const eq=(a:any,b:any)=>String(a)===String(b);
 const esc=(s:string)=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
 const menu=managerMenu;
 export class Review extends Error{}
+export class RetryRead extends Review{}
+export function safeReadDelay(attempt:unknown){
+ const n=Number(attempt||0);return Number.isInteger(n)&&n>=0&&n<3?[60,180,600][n]:null;
+}
+async function readTelegram(api:Api,method:"getChat"|"getChatMember",payload:R){
+ try{return await api(method,payload);}
+ catch(e){if(classifyFailure(e)==="uncertain")throw new RetryRead("Lecture Telegram temporairement indisponible.");throw e;}
+}
+async function deferRead(j:R,stats:R,key:string){
+ const retries={...(stats.read_retries||{})},n=Number(retries[key]||0),delay=safeReadDelay(n);
+ if(delay===null)return false;
+ retries[key]=n+1;stats.read_retries=retries;
+ await updateJob(j,{state:"queued",run_at:new Date(Date.now()+delay*1000).toISOString(),stats});return true;
+}
 async function db(t:string,q:R={},method="GET",data?:any,prefer="return=representation"):Promise<R[]>{
  if(!TABLES.has(t)||!URL||!KEY)throw Error("publish_db_unavailable");
  const u=new URLSearchParams();for(const [k,v] of Object.entries(q))u.set(k,String(v));
@@ -167,7 +181,7 @@ async function listBy(uid:number,key:string){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-const campaignEngine=createCampaignEngine({db,channels,listBy,lists,totals:campaignTotals,profileSnapshot:snapshotProfiles,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
+const campaignEngine=createCampaignEngine({db,channels,listBy,lists,wake:(id:string)=>background(kick(id)),totals:campaignTotals,profileSnapshot:snapshotProfiles,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function selectedSourceLists(uid:number,config:R){
  const ids=publicationListIds(config),all=await lists(uid);
  return ids.map(id=>all.find(l=>l.id===id)).filter((l):l is R=>!!l);
@@ -314,9 +328,9 @@ function label(v:R,n:number,count:number){
  return ep?"S"+ep[1].padStart(2,"0")+"E"+ep[2].padStart(2,"0"):part?"Partie "+part[1]:count===1?"Vidéo":"Vidéo "+(n+1);
 }
 async function checkChannel(api:Api,c:R,role:string,deleteNeeded=false){
- const info=await api("getChat",{chat_id:c.chat_id});
+ const info=await readTelegram(api,"getChat",{chat_id:c.chat_id});
  if(!eq(info.id,c.chat_id)||info.type!=="channel"||info.has_protected_content||c.role!==role||(role==="archive"&&info.username))throw new Review("Canal invalide ou protégé.");
- const m=await api("getChatMember",{chat_id:c.chat_id,user_id:BOT});
+ const m=await readTelegram(api,"getChatMember",{chat_id:c.chat_id,user_id:BOT});
  if(m.status!=="creator"&&(m.status!=="administrator"||!m.can_post_messages||(deleteNeeded&&!m.can_delete_messages)))throw new Review("Permissions insuffisantes : "+c.title);
  return info;
 }
@@ -718,6 +732,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     else if(j.config.mode==="smart")await radarStock(api);
    }catch(e){
     if(e instanceof Hold||classifyFailure(e)==="rate_limit"){const pause=await safetyState();await updateJob(j,{state:"queued",run_at:new Date(Math.max(Date.now()+60000,pause.cooldown)).toISOString(),stats});return;}
+    if((e instanceof RetryRead||!(e instanceof Review)&&classifyFailure(e)==="uncertain")&&await deferRead(j,stats,"preflight:"+idx))return;
     stats.notes.push(e instanceof Review?e.message:"Prévol indisponible.");
     await updateJob(j,{state:"review",stats});
     await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
@@ -733,6 +748,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   const ts=tasks(j);const t=ts[j.cursor];
   if(t&&shouldRunTask(stats,j.cursor,t.chat))try{await processTask(api,j,t);stats.completed.push(j.cursor);stats.failed_tasks=stats.failed_tasks.filter((n:number)=>n!==j.cursor);}catch(e){
    if(e instanceof Hold||classifyFailure(e)==="rate_limit"){const pause=await safetyState();await updateJob(j,{state:"queued",run_at:new Date(Math.max(Date.now()+60000,pause.cooldown)).toISOString(),stats});return;}
+   if(e instanceof RetryRead&&await deferRead(j,stats,"task:"+j.cursor))return;
    stats.notes.push(e instanceof Review?e.message:"Envoi incertain ; aucun renvoi automatique.");
    if(!stats.failed_tasks.includes(j.cursor))stats.failed_tasks.push(j.cursor);
    if(!(e instanceof Review))throw e;
@@ -741,7 +757,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   const done=j.cursor+1>=ts.length;
   if(done)delete stats.retry_chat;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed||stats.completed.length<ts.length?"partial":"complete"):"queued",stats});
-  if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):""));
+  if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
   else return j.id;
  }catch(e){await updateJob(j,{state:"review",stats:{...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]}}).catch(()=>{});}
 }

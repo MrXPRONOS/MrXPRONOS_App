@@ -417,3 +417,18 @@ Deno.test("channel profiles cannot change targets, archive presentation or legac
  eq(channelProfileConfig({...cfg,hours:24},chat).style,false);
  eq(channelProfileConfig(cfg,chat).archive_chat,archive);
 });
+
+import {safeReadDelay} from "./cinex-publish.ts";
+import {extraRunAllowed} from "./cinex-campaign.ts";
+Deno.test("read-only retry is bounded and never schedules an unlimited loop",()=>{
+ eq([0,1,2,3,4,-1,1.5].map(safeReadDelay),[60,180,600,null,null,null,null]);
+});
+Deno.test("exceptional campaign runs require active authorized schedule and safe spacing",()=>{
+ const clock=Date.parse("2026-12-02T08:00:00Z");
+ const c={status:"active",rights_ack:true,next_at:"2026-12-02T09:00:00Z"};
+ eq(extraRunAllowed(c,clock),true);
+ eq(extraRunAllowed(c,clock+1),false);
+ eq(extraRunAllowed({...c,status:"paused"},clock),false);
+ eq(extraRunAllowed({...c,rights_ack:false},clock),false);
+ eq(extraRunAllowed({...c,next_at:null},clock),false);
+});
