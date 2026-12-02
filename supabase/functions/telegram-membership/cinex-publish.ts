@@ -611,7 +611,8 @@ async function d1(sql:string,params:any[]=[]){
  const p=await r.json();if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review("Registre CineRadar indisponible (quota ou connexion).");
  return p.result[0].results||[];
 }
-const HEALTH_KEY="cinex_system_health_v2";
+const HEALTH_KEY="cinex_system_health_v2",HEALTH_DAILY="cinex_system_health_daily";
+async function saveHealthSetting(key:string,value:string){const r=await db("settings",{on_conflict:"key"},"POST",{key,value},"resolution=merge-duplicates,return=representation");if(r.length!==1)throw new Review("État technique non enregistré.");}
 async function systemHealthSnapshot(api:Api){
  const clock=Date.now(),ctl=await safetyState(),inventory=await channels(),cached=await channelHealthRows();
  let webhook="unknown",radar="unknown",registry="unknown";
@@ -633,11 +634,11 @@ function systemHealthText(h:R){
  return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur : "+label(h.cron)+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
 }
 async function systemHealthTick(api:Api){
- const last=await setting(HEALTH_KEY);let previous:R|undefined;try{previous=last?JSON.parse(last):undefined;}catch{}
- if(!shouldRunDailyHealth(previous?.checked_at))return;
+ if(!shouldRunDailyHealth(await setting(HEALTH_DAILY)))return;
  const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0)return;
  const h=await systemHealthSnapshot(api);
- await setSetting(HEALTH_KEY,JSON.stringify(h));
+ await saveHealthSetting(HEALTH_KEY,JSON.stringify(h));
+ await saveHealthSetting(HEALTH_DAILY,now());
  if(await setting("cinex_system_health_report")==="true")await say(api,uid,systemHealthText(h),kb([[btn("État technique","pub:systemhealth")]])).catch(()=>console.warn("cinex_health_report_uncertain"));
 }
 async function radarStock(api:Api){
@@ -1004,11 +1005,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}
  let s=current;
  if(raw==="pub:systemhealth"||raw==="pub:systemrefresh"||raw==="pub:systemreporton"||raw==="pub:systemreportoff"){
-  if(raw==="pub:systemreporton"||raw==="pub:systemreportoff")await setSetting("cinex_system_health_report",raw==="pub:systemreporton"?"true":"false");
+  if(raw==="pub:systemreporton"||raw==="pub:systemreportoff")await saveHealthSetting("cinex_system_health_report",raw==="pub:systemreporton"?"true":"false");
   let h:R|undefined;try{const v=await setting(HEALTH_KEY);h=v?JSON.parse(v):undefined;}catch{}
   // Use the persisted daily snapshot by default; manual refresh is rate bounded.
-  if(!h||raw==="pub:systemrefresh"&&Date.now()-Date.parse(h.checked_at)>5*60000){
-   h=await systemHealthSnapshot(api);await setSetting(HEALTH_KEY,JSON.stringify(h));
+  if(!h||!Number.isFinite(Date.parse(h.checked_at))||raw==="pub:systemrefresh"&&Date.now()-Date.parse(h.checked_at)>5*60000){
+   h=await systemHealthSnapshot(api);await saveHealthSetting(HEALTH_KEY,JSON.stringify(h));
   }
   const enabled=await setting("cinex_system_health_report")==="true";
   await say(api,uid,systemHealthText(h)+"\nRapport privé quotidien à 08 h : "+(enabled?"activé":"désactivé"),kb([[btn("Actualiser (5 min min.)","pub:systemrefresh")],[btn(enabled?"Désactiver le rapport":"Activer le rapport",enabled?"pub:systemreportoff":"pub:systemreporton")],[btn("Retour","pub:control")]]));return true;
