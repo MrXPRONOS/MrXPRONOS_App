@@ -398,3 +398,22 @@ Deno.test("private CSV reports contain only validated aggregate numeric counts",
  eq(csv.split("\r\n")[1],";2026-12-07T08:00:00.000Z;2;1;1;0;12;8;1;0;3;2");
  fails(()=>reportCsv({...n,confirmed:999},null,null));
 });
+
+import {parseChannelProfile,cleanChannelProfile,channelProfileConfig} from "./cinex-manager-ui.ts";
+Deno.test("channel presentation profile supports inheritance and bounded footer",()=>{
+ eq(parseChannelProfile("style=oui silence=liste\nPied de texte"),{style:true,footer:"Pied de texte"});
+ eq(parseChannelProfile("style=liste silence=non\n-"),{silent:false});
+ eq(parseChannelProfile("style=liste silence=liste"),{});
+ eq(parseChannelProfile("style=oui style=non"),null);
+ eq(parseChannelProfile("style=oui silence=non\n"+"x".repeat(161)),null);
+ fails(()=>cleanChannelProfile({archive_chat:"malicious"}));
+ fails(()=>cleanChannelProfile({style:"true"}));
+});
+Deno.test("channel profiles cannot change targets, archive presentation or legacy temporary mode",()=>{
+ const chat=inventory[0].chat_id,archive=inventory[3].chat_id;
+ const cfg={mode:"smart",hours:null,targets:[chat],archive_chat:archive,style:false,channel_profiles:{[chat]:{style:true,footer:"Info"},[archive]:{style:true,footer:"Forbidden"}}};
+ eq(channelProfileConfig(cfg,chat).style,true);eq(channelProfileConfig(cfg,chat).footer,"Info");
+ eq(channelProfileConfig(cfg,archive),cfg);eq(channelProfileConfig(cfg,inventory[1].chat_id),cfg);
+ eq(channelProfileConfig({...cfg,hours:24},chat).style,false);
+ eq(channelProfileConfig(cfg,chat).archive_chat,archive);
+});

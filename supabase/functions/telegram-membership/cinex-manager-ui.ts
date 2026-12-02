@@ -178,3 +178,41 @@ export function filmConfigAllowed(config:R,current:R|undefined,inventory:R[],own
   return Array.isArray(config.targets)&&config.targets.length>0&&new Set(config.targets.map(String)).size===config.targets.length&&config.targets.every((id:unknown)=>expected.targets.includes(String(id)))&&config.targets.some((id:unknown)=>inventory.some(c=>String(c.chat_id)===String(id)&&c.username));
  }catch{return false;}
 }
+
+
+// Optional channel-specific presentation: only style, notification and a short
+// plain-text footer. Never override destinations, rights, buttons or archive.
+export function parseChannelProfile(raw:string):R|null{
+ const [line,...tail]=raw.trim().split(/\r?\n/),profile:R={};
+ const entries=line.trim().split(/\s+/);
+ if(entries.length!==2)return null;
+ const seen=new Set<string>();
+ for(const entry of entries){
+  const m=entry.match(/^(style|silence)=(oui|non|liste)$/i);if(!m)return null;
+  const name=m[1].toLowerCase(),value=m[2].toLowerCase();
+  if(seen.has(name))return null;seen.add(name);
+  if(value!=="liste")profile[name==="style"?"style":"silent"]=value==="oui";
+ }
+ const footer=tail.join("\n").trim();
+ if(footer.length>160||/[\u0000-\u0008\u000b-\u001f\u007f]/.test(footer))return null;
+ if(footer&&footer!=="-")profile.footer=footer;
+ return profile;
+}
+export function cleanChannelProfile(p:unknown):R{
+ if(!p||typeof p!=="object"||Array.isArray(p))throw Error("Profil invalide.");
+ const x=p as R,out:R={};
+ if(Object.keys(x).some(k=>!["style","silent","footer"].includes(k)))throw Error("Réglage de profil non autorisé.");
+ for(const key of ["style","silent"]){if(x[key]!==undefined){if(typeof x[key]!=="boolean")throw Error("Réglage invalide.");out[key]=x[key];}}
+ if(x.footer!==undefined){
+  if(typeof x.footer!=="string"||x.footer.length>160||/[\u0000-\u0008\u000b-\u001f\u007f]/.test(x.footer))throw Error("Pied de texte invalide.");
+  out.footer=x.footer;
+ }
+ return out;
+}
+export function channelProfileConfig(config:R,chat:unknown):R{
+ const id=String(chat);
+ if(!Array.isArray(config.targets)||!config.targets.some((x:unknown)=>String(x)===id)||String(config.archive_chat)===id||config.mode!=="simple"&&(config.mode!=="smart"||config.hours))return config;
+ const p=config.channel_profiles?.[id];
+ if(p===undefined)return config;
+ return {...config,...cleanChannelProfile(p)};
+}
