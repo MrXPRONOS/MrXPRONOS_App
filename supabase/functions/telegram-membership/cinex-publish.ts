@@ -2,7 +2,7 @@ import { fold, searchLists, paginate, stateLabel, theme, expectedRange, prefligh
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
-import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons } from "./cinex-archive.ts";
+import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
@@ -563,6 +563,39 @@ export function verifiedBundleRecords(g:R,proofs:R[],prefix:string,chat:unknown)
  });
  return {cover,records};
 }
+export function privateReuseCandidates(chat:unknown,unique:string,published:R[],archived:R[]){
+ const out=new Set<number>();
+ for(const r of published){
+  if(eq(r.chat_id,chat)&&r.stage==="confirmed"&&/^g\d+:v\d+$/.test(r.item_key||"")&&r.proof?.unique===unique&&Number.isSafeInteger(r.message_id)&&r.message_id>0)out.add(r.message_id);
+ }
+ for(const r of archived){
+  if(eq(r.destination_chat,chat)&&r.source_unique===unique&&(["published","deleted"].includes(r.stage)||r.stage==="saved"&&r.proof?.private_ready===true)&&Number.isSafeInteger(Number(r.archive_video))&&Number(r.archive_video)>0)out.add(Number(r.archive_video));
+ }
+ return [...out].sort((a,b)=>a-b);
+}
+async function reusePrivateMedia(api:Api,j:R,chat:string,key:string,v:R){
+ if(!j.config.bundle_v2||!eq(chat,j.config.archive_chat)||!/^g\d+:v\d+$/.test(key)||!v.unique)return false;
+ const q={job_id:"eq."+j.id,chat_id:"eq."+chat,item_key:"eq."+key};
+ const existing=(await db("receipts",{...q,limit:1}))[0];
+ if(existing){
+  if(existing.stage==="confirmed"&&existing.proof?.unique===v.unique&&Number(existing.message_id)>0)return true;
+  throw new Review("Reçu antérieur incertain.");
+ }
+ const published=await db("receipts",{chat_id:"eq."+chat,job_id:"neq."+j.id,stage:"eq.confirmed","proof->>unique":"eq."+v.unique,order:"message_id.asc",limit:100});
+ const params=new URLSearchParams({destination_chat:"eq."+chat,source_unique:"eq."+v.unique,select:"destination_chat,source_unique,archive_video,stage,proof",order:"archive_video.asc",limit:"100"});
+ const res=await fetch(URL+"/rest/v1/cinex_archive_receipts?"+params,{headers:{apikey:KEY,Authorization:"Bearer "+KEY},signal:AbortSignal.timeout(10000)});
+ if(!res.ok)throw new RetryRead("Inventaire privé momentanément indisponible.");
+ const candidates=privateReuseCandidates(chat,v.unique,published,await res.json());
+ if(!candidates.length)return false;
+ // Never trust a historical row alone: verify exact media and forward origin.
+ // The probe is only sent to the owner, and its temporary copy is removed.
+ const mid=candidates[0],m=await probeMedia(api,j.owner_id,chat,mid,v.unique,"video",true),f=media(m);
+ if(!f||f.unique!==v.unique||v.size&&Number(f.size)!==Number(v.size)||v.media_type&&f.media_type!==v.media_type)throw new Review("Archive existante différente ; aucun nouveau fichier ni retrait.");
+ const rows=await db("receipts",{on_conflict:"job_id,chat_id,item_key"},"POST",{job_id:j.id,chat_id:chat,item_key:key,stage:"confirmed",message_id:mid,proof:{unique:v.unique,date:m.forward_origin?.date||null,reused:true,verified_at:now(),urls:[]}},"resolution=ignore-duplicates,return=representation");
+ const saved=rows[0]||(await db("receipts",{...q,limit:1}))[0];
+ if(saved?.stage!=="confirmed"||!eq(saved.message_id,mid)||saved.proof?.unique!==v.unique)throw new Review("Réutilisation non confirmée.");
+ return true;
+}
 async function processBundleTask(api:Api,j:R,t:R,all:R[],c:R){
  const l=j.config,g=t.g,poster=g.poster,prefix="g"+t.i+":";
  const archive=all.find(x=>eq(x.chat_id,l.archive_chat)&&x.role==="archive");
@@ -575,6 +608,7 @@ async function processBundleTask(api:Api,j:R,t:R,all:R[],c:R){
   if(t.kind==="archive_video"){
    const v=g.videos[t.n];const cover=(await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+prefix+"poster",stage:"eq.confirmed",limit:1}))[0];
    if(!cover)throw new Review("Affiche privée non confirmée.");
+   if(await reusePrivateMedia(api,j,String(l.archive_chat),prefix+"v"+t.n,v))return;
    await receipt(j,l.archive_chat,prefix+"v"+t.n,()=>sendItem(api,l.archive_chat,v,l),v);return;
   }
  }
