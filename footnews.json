@@ -122,7 +122,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -305,41 +305,6 @@
     "quality_score": 92
   },
   {
-    "slug": "de791810faad8eec",
-    "title": "PSG : Neymar n’a aucune aigreur contre Luis Enrique",
-    "summary": "Neymar n’éprouve aucune rancœur envers Luis Enrique après son départ du Paris Saint-Germain. Invité de l’émission Os Donos da Bola, l’attaquant brésilien est revenu sur sa relation avec le technicien (…)",
-    "summary_short": "Neymar n’éprouve aucune rancœur envers Luis Enrique après son départ du Paris Saint-Germain. Invité de l’émission Os Donos da Bola, l’attaquant brésilien est revenu sur sa relation avec le technicien (…)",
-    "content": "Neymar n’éprouve aucune rancœur envers Luis Enrique après son départ du Paris Saint-Germain. Invité de l’émission Os Donos da Bola, l’attaquant brésilien est revenu sur sa relation avec le technicien (…)",
-    "paragraphs": [
-      "Neymar n’éprouve aucune rancœur envers Luis Enrique après son départ du Paris Saint-Germain. Invité de l’émission Os Donos da Bola, l’attaquant brésilien est revenu sur sa relation avec le technicien (…)"
-    ],
-    "key_points": [
-      "Neymar n’éprouve aucune rancœur envers Luis Enrique après son départ du Paris Saint-Germain.",
-      "Invité de l’émission Os Donos da Bola, l’attaquant brésilien est revenu sur sa relation avec le technicien (…)"
-    ],
-    "telegram_summary": "Neymar n’éprouve aucune rancœur envers Luis Enrique après son départ du Paris Saint-Germain. Invité de l’émission Os Donos da Bola, l’attaquant brésilien est revenu sur sa relation avec le technicien (…)",
-    "link": "https://www.footmercato.net/a8879660081435340544-psg-neymar-na-aucune-aigreur-contre-luis-enrique",
-    "source_url": "https://www.footmercato.net/a8879660081435340544-psg-neymar-na-aucune-aigreur-contre-luis-enrique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=de791810faad8eec",
-    "published": "2026-12-01T19:18:47+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-63ace8346ac98.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-63ace8346ac98.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "cb81eb45cfd0616c",
     "title": "Liga : Alavés met fin à la série d'invincibilité du Real Madrid",
     "summary": "Radio Foot mardi 1er décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U. Au sommaire : la Ligue 1, tous derrière et le PSG devant, la Liga et le Real Madrid qui perd du terrain, turbulences autour du banc des Fennecs.",
@@ -397,7 +362,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -598,7 +563,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -674,6 +639,177 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "ed28ee865088b0d0",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5vg2vz178n8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5vg2vz178n8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed28ee865088b0d0",
+    "published": "2026-12-02T06:31:34+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "e92c6c91820a9152",
+    "title": "OM : un premier petit couac pour un joli coup à zéro euro ?",
+    "summary": "À l'approche du coup d'envoi du mercato, l'Olympique de Marseille prépare des opérations à bas prix avec un oeil du côté du Danemark. Mais un petit couac se dessine déjà...",
+    "summary_short": "À l'approche du coup d'envoi du mercato, l'Olympique de Marseille prépare des opérations à bas prix avec un oeil du côté du Danemark. Mais un petit couac se dessine déjà...",
+    "content": "À l'approche du coup d'envoi du mercato, l'Olympique de Marseille prépare des opérations à bas prix avec un oeil du côté du Danemark. Mais un petit couac se dessine déjà...",
+    "paragraphs": [
+      "À l'approche du coup d'envoi du mercato, l'Olympique de Marseille prépare des opérations à bas prix avec un oeil du côté du Danemark. Mais un petit couac se dessine déjà..."
+    ],
+    "key_points": [
+      "À l'approche du coup d'envoi du mercato, l'Olympique de Marseille prépare des opérations à bas prix avec un oeil du côté du Danemark.",
+      "Mais un petit couac se dessine déjà..."
+    ],
+    "telegram_summary": "À l'approche du coup d'envoi du mercato, l'Olympique de Marseille prépare des opérations à bas prix avec un oeil du côté du Danemark. Mais un petit couac se dessine déjà...",
+    "link": "https://www.onzemondial.com/ligue-1/om-un-premier-petit-couac-pour-un-joli-coup-a-zero-euro-1012541",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-un-premier-petit-couac-pour-un-joli-coup-a-zero-euro-1012541",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e92c6c91820a9152",
+    "published": "2026-12-02T06:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012541/411926/1200-L-om-un-premier-petit-couac-pour-un-joli-coup-zro-euro.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012541/411926/1200-L-om-un-premier-petit-couac-pour-un-joli-coup-zro-euro.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9b17b04f14ad2115",
+    "title": "Le Barça et Rennes climatisés pour Yassir Zabiri",
+    "summary": "C’est une des sensations du moment en Liga : Yassir Zabiri est déjà le troisième meilleur buteur du championnat espagnol, avec 12 réalisations inscrites après 14 journées. Ces dernières heures, on a (…)",
+    "summary_short": "C’est une des sensations du moment en Liga : Yassir Zabiri est déjà le troisième meilleur buteur du championnat espagnol, avec 12 réalisations inscrites après 14 journées. Ces dernières heures, on a (…)",
+    "content": "C’est une des sensations du moment en Liga : Yassir Zabiri est déjà le troisième meilleur buteur du championnat espagnol, avec 12 réalisations inscrites après 14 journées. Ces dernières heures, on a (…)",
+    "paragraphs": [
+      "C’est une des sensations du moment en Liga : Yassir Zabiri est déjà le troisième meilleur buteur du championnat espagnol, avec 12 réalisations inscrites après 14 journées. Ces dernières heures, on a (…)"
+    ],
+    "key_points": [
+      "C’est une des sensations du moment en Liga : Yassir Zabiri est déjà le troisième meilleur buteur du championnat espagnol, avec 12 réalisations inscrites après 14 journées."
+    ],
+    "telegram_summary": "C’est une des sensations du moment en Liga : Yassir Zabiri est déjà le troisième meilleur buteur du championnat espagnol, avec 12 réalisations inscrites après 14 journées. Ces dernières heures, on a (…)",
+    "link": "https://www.footmercato.net/a4389014871515807865-le-barca-et-rennes-climatises-pour-yassir-zabiri",
+    "source_url": "https://www.footmercato.net/a4389014871515807865-le-barca-et-rennes-climatises-pour-yassir-zabiri",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b17b04f14ad2115",
+    "published": "2026-12-02T06:20:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "cffce6ba34d6cd6e",
+    "title": "Staying in London for 53 days - how Arsenal schedule compares to rivals",
+    "summary": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+    "summary_short": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+    "content": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+    "paragraphs": [
+      "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January."
+    ],
+    "key_points": [
+      "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January."
+    ],
+    "telegram_summary": "The festive fixture schedule is one of the most chaotic periods in football, but Arsenal will not travel outside of London again until 16 January.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq0mdx42exzgo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cffce6ba34d6cd6e",
+    "published": "2026-12-02T06:15:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25c8/live/ab927d20-ecc6-11f1-b324-798a232d0975.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/25c8/live/ab927d20-ecc6-11f1-b324-798a232d0975.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "6450a94ee072b1d8",
+    "title": "Did Man City make a mistake in selling Trafford to Leeds?",
+    "summary": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+    "summary_short": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+    "content": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+    "paragraphs": [
+      "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League."
+    ],
+    "key_points": [
+      "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League."
+    ],
+    "telegram_summary": "James Trafford will renew a frosty goalkeeping rivalry with Gianluigi Donnarumma on Wednesday when in-form Leeds United travel to Manchester City in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm3vgnznd6zqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6450a94ee072b1d8",
+    "published": "2026-12-02T06:10:11+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/5eea2e30-ecb4-11f1-8c26-c73f200610dd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5338/live/5eea2e30-ecb4-11f1-8c26-c73f200610dd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "0f6414f921185582",
@@ -833,7 +969,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -965,7 +1101,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1035,40 +1171,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4770f8005979f8d2",
-    "title": "Lampard praises 'invaluable' match-winner Thomas-Asante",
-    "summary": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
-    "summary_short": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
-    "content": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
-    "paragraphs": [
-      "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town."
-    ],
-    "key_points": [
-      "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town."
-    ],
-    "telegram_summary": "Coventry City manager Frank Lampard praises Brandon Thomas-Asante's \"invaluable\" contribution after his two goals secure a \"big three points\" for the Sky Blues against Ipswich Town.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cq8e09wkre1yo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4770f8005979f8d2",
-    "published": "2026-12-01T23:08:31+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b970/live/00eafe50-edda-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b970/live/00eafe50-edda-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -1270,7 +1372,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1637,7 +1739,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1784,40 +1886,6 @@
     "quality_score": 80
   },
   {
-    "slug": "6622325ff0fd1f20",
-    "title": "Norway comeback sinks Wales in World Cup play-off",
-    "summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
-    "summary_short": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
-    "content": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
-    "paragraphs": [
-      "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff."
-    ],
-    "key_points": [
-      "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff."
-    ],
-    "telegram_summary": "Watch highlights as Norway hit back to beat Wales in World Cup qualification in Cardiff.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c51k9p48l1zko?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6622325ff0fd1f20",
-    "published": "2026-12-01T21:39:47+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c37/live/2b6d8640-edce-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6c37/live/2b6d8640-edce-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "c145aa7947b4a713",
     "title": "Have England made most of lengthy World Cup qualification?",
     "summary": "England have one foot in the 2027 Women's World Cup finals having beaten Ukraine 4-0 in the first leg of their play-off final.",
@@ -1907,7 +1975,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2103,7 +2171,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T06:10:10.838143+00:00"
+      "checked_at": "2026-12-02T06:40:22.953548+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2247,73 +2315,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "30658f3320abfc16",
-    "title": "Freedman in talks over Forest sporting director job",
-    "summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
-    "summary_short": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
-    "content": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
-    "paragraphs": [
-      "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director."
-    ],
-    "key_points": [
-      "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director."
-    ],
-    "telegram_summary": "Nottingham Forest are in talks with Dougie Freedman over becoming the club's new sporting director.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65y190e0rnmo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=30658f3320abfc16",
-    "published": "2026-12-01T20:55:47+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b4c/live/90b51c30-edc3-11f1-b7a3-452f692948d0.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b4c/live/90b51c30-edc3-11f1-b7a3-452f692948d0.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "9be05c33e51c5963",
-    "title": "OM : Cette décision prise par Frank McCourt se confirme !",
-    "summary": "Frank McCourt, le propriétaire de l'OM, ne remettra pas la main à la poche pour renforcer le club phocéen.",
-    "summary_short": "Frank McCourt, le propriétaire de l'OM, ne remettra pas la main à la poche pour renforcer le club phocéen.",
-    "content": "Frank McCourt, le propriétaire de l'OM, ne remettra pas la main à la poche pour renforcer le club phocéen.",
-    "paragraphs": [
-      "Frank McCourt, le propriétaire de l'OM, ne remettra pas la main à la poche pour renforcer le club phocéen."
-    ],
-    "key_points": [
-      "Frank McCourt, le propriétaire de l'OM, ne remettra pas la main à la poche pour renforcer le club phocéen."
-    ],
-    "telegram_summary": "Frank McCourt, le propriétaire de l'OM, ne remettra pas la main à la poche pour renforcer le club phocéen.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-cette-decision-prise-par-frank-mccourt-se-confirme-547675.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-cette-decision-prise-par-frank-mccourt-se-confirme-547675.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9be05c33e51c5963",
-    "published": "2026-12-01T20:48:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
