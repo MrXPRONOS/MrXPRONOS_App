@@ -975,7 +975,7 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
  try{
   const q:Row={state:"eq.running","payload->>continuation":"not.is.null",order:"updated_at.asc",limit:1};
   if(uid!==undefined)q.owner_id="eq."+uid;
-  let s=(await db("sessions",q))[0];
+  let s:Row|null|undefined=(await db("sessions",q))[0];
   if(!s&&uid===undefined){
    const waiting=await db("sessions",{state:"eq.review","payload->>rights_ack":"eq.true","payload->work->>phase":"in.(finish,refresh_private,public)",order:"updated_at.asc",limit:20});
    const candidate=waiting.find(x=>{const at=archiveAutomaticRetryAt(x);return at!==null&&at<=Date.now();});
