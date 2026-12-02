@@ -5,6 +5,6 @@
 ## Audit NVIDIA NIM
 
 - Modèle : `nvidia/nemotron-3-ultra-550b-a55b`
-- État : `nim_review_failed_HTTPError`
-- Candidats examinés : 0
+- État : `completed`
+- Candidats examinés : 1
 - L'IA ne fournit aucune probabilité garantie ni cote bookmaker.
