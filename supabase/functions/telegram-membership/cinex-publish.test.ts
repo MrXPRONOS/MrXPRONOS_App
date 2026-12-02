@@ -531,6 +531,9 @@ Deno.test("campaign expiry is restricted to exact confirmed bot copies, never st
  eq(campaignExpiryDecision(j,r,cs,due),"eligible");
  eq(campaignExpiryDecision(j,r,cs,date*1000+48*3600000),"expired");
  eq(campaignExpiryDecision(j,{...r,stage:"reserved"},cs,due),"review");
+ eq(campaignExpiryDecision(j,{...r,message_id:23},cs,due),"review");
+ eq(campaignExpiryDecision(j,{...r,proof:{...r.proof,campaign_expiry_message_id:23}},cs,due),"review");
+ eq(campaignExpiryDecision(j,{...r,proof:{...r.proof,campaign_expiry_chat_id:archive}},cs,due),"review");
  eq(campaignExpiryDecision(j,{...r,chat_id:archive},cs,due),"review");
  eq(campaignExpiryDecision(j,r,[{chat_id:chat,role:"protected"}],due),"review");
  eq(campaignExpiryDecision({...j,stats:{}},r,cs,due),"review");
@@ -560,4 +563,25 @@ Deno.test("system health distinguishes absent and stale heartbeat, wrong webhook
  eq(shouldRunDailyHealth("2026-12-01T08:00:00Z",clock),true);
  eq(shouldRunDailyHealth("2026-12-02T08:00:00Z",clock),false);
  eq(shouldRunDailyHealth("",Date.parse("2026-12-02T09:00:00Z")),false);
+});
+
+
+import {validDraftSchedule,verifiedPostingMember} from "./cinex-manager-ui.ts";
+Deno.test("saved draft scheduling cannot silently accept past, invalid or noncanonical dates",()=>{
+ const clock=Date.parse("2026-12-02T08:00:00Z");
+ eq(validDraftSchedule(null,clock),true);
+ eq(validDraftSchedule(undefined,clock),true);
+ eq(validDraftSchedule("2026-12-02T09:00:00.000Z",clock),true);
+ for(const bad of ["","2026-12-02T07:00:00.000Z","2026-12-02T08:00:00.000Z","2026-12-02T08:00:59.000Z","2026-12-02T09:00:30.000Z","2026-12-02T09:00:00Z","2026-12-32T09:00:00.000Z","2027-02-01T09:00:00.000Z",0,false])eq(validDraftSchedule(bad,clock),false);
+});
+Deno.test("preflight checks the exact bot user and explicit posting and deletion permissions",()=>{
+ const bot=8586885516,member={user:{id:bot,is_bot:true},status:"administrator",can_post_messages:true,can_delete_messages:false};
+ eq(verifiedPostingMember(member,bot),true);
+ eq(verifiedPostingMember(member,bot,true),false);
+ eq(verifiedPostingMember({...member,can_delete_messages:true},bot,true),true);
+ eq(verifiedPostingMember({...member,user:{id:123,is_bot:true}},bot),false);
+ eq(verifiedPostingMember({...member,user:{id:bot,is_bot:false}},bot),false);
+ eq(verifiedPostingMember({...member,can_post_messages:1},bot),false);
+ eq(verifiedPostingMember({...member,status:"member"},bot),false);
+ eq(verifiedPostingMember(undefined,bot),false);
 });
