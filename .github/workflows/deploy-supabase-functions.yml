@@ -25,6 +25,9 @@ jobs:
         with:
           ref: main  # Always deploy the latest published code, even from an older queued run
 
+      - name: Validate migration reconciliation
+        run: python3 scripts/test_reconcile_supabase_migrations.py
+
       - name: Setup Supabase CLI
         uses: supabase/setup-cli@v3
         with:
