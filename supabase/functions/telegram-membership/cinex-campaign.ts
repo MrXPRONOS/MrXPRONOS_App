@@ -97,7 +97,7 @@ type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise
 type Dependencies={
  db:DB; channels:()=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
  setting:(key:string)=>Promise<string|undefined>;
- lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string|null,from:string|null,to:string|null)=>Promise<R>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
+ lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string|null,from:string|null,to:string|null)=>Promise<R>; profileSnapshot?:(uid:number,config:R)=>Promise<R>; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
  assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R;
@@ -335,9 +335,10 @@ export function createCampaignEngine(d:Dependencies){
   if(schedule.rotation!=="fixed"&&s.payload.items.length<2)throw new Review("Rotation : ajoute au moins deux messages publicitaires autonomes.");
   const config=effectiveCampaignConfig(s.payload.list,await sourceLists(uid,s.payload.list),await channels(),schedule.dynamicTargets===true);
   if(!config)throw new Review("Liste ou destinations indisponibles.");
-  const p={...s.payload,list:config,schedule};s=await change(s,"campaign_review",p,true);
+  const snapshot=d.profileSnapshot?await d.profileSnapshot(uid,config):config;assertContent(s.payload.items,snapshot);
+  const p={...s.payload,list:snapshot,schedule};s=await change(s,"campaign_review",p,true);
   const cs=await channels(),names=p.list.targets.map((id:unknown)=>cs.find(c=>eq(c.chat_id,id))?.title||"Canal");
-  await say(api,uid,"📢 Confirmation de campagne\n"+(p.campaign_name||p.list.name)+"\n"+p.list.targets.length+" canaux ("+(schedule.dynamicTargets?"listes dynamiques":"liste fixe")+") · "+p.items.length+" messages\n"+names.slice(0,20).join(", ")+(names.length>20?" …":"")+"\n"+scheduleText(schedule)+"\nPremière occurrence : "+nextCampaignOccurrence(schedule,Date.now()+60000)+"\nEn confirmant, tu attestes les droits de republication et autorises les envois récurrents dans ces destinations."+(schedule.dynamicTargets?" Les canaux de diffusion ajoutés à ces listes seront également inclus lors des prochaines occurrences.":"")+" Aucune suppression automatique.",kb([[btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("👁 Aperçu facultatif",action(s,"camppreview","0"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]]));return true;
+  await say(api,uid,"📢 Confirmation de campagne\n"+(p.campaign_name||p.list.name)+"\n"+p.list.targets.length+" canaux ("+(schedule.dynamicTargets?"listes dynamiques":"liste fixe")+") · "+Object.keys(p.list.channel_profiles||{}).length+" profils personnalisés · "+p.items.length+" messages\n"+names.slice(0,20).join(", ")+(names.length>20?" …":"")+"\n"+scheduleText(schedule)+"\nPremière occurrence : "+nextCampaignOccurrence(schedule,Date.now()+60000)+"\nEn confirmant, tu attestes les droits de republication et autorises les envois récurrents dans ces destinations."+(schedule.dynamicTargets?" Les canaux de diffusion ajoutés à ces listes seront également inclus lors des prochaines occurrences.":"")+" Aucune suppression automatique.",kb([[btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("👁 Aperçu facultatif",action(s,"camppreview","0"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]]));return true;
  }
  async function confirm(api:Api,uid:number,s:R){
   const p=s.payload;assertContent(p.items,p.list);if(p.items.length>20||p.list.mode!=="simple"||!p.schedule)throw new Review("Campagne invalide.");
@@ -346,6 +347,7 @@ export function createCampaignEngine(d:Dependencies){
   await locked(async()=>{
    const l=await sourceLists(uid,p.list),current=effectiveCampaignConfig(p.list,l,await channels(),p.schedule.dynamicTargets===true);
    if(!current||JSON.stringify(current.targets.map(String).sort())!==JSON.stringify(p.list.targets.map(String).sort()))throw new Review("Destinations modifiées, recommence la confirmation.");
+   if(d.profileSnapshot){const fresh=await d.profileSnapshot(uid,current);if(JSON.stringify(fresh.channel_profiles||{})!==JSON.stringify(p.list.channel_profiles||{}))throw new Review("Profils modifiés, recommence la confirmation.");}
    const old=p.campaign_edit?await read(id,uid):undefined;if(p.campaign_edit&&!old)throw new Review("Campagne introuvable.");
    if(!old&&(await rows(uid)).length>=50)throw new Review("Maximum 50 campagnes enregistrées.");
    if(old?.last_job){const last=(await db("jobs",{id:"eq."+old.last_job,owner_id:"eq."+uid,limit:1}))[0];if(last&&["queued","running"].includes(last.state))throw new Review("Un lot de cette campagne est encore actif.");}
