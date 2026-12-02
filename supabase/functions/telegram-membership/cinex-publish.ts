@@ -1,4 +1,4 @@
-import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed } from "./cinex-manager-ui.ts";
+import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed } from "./cinex-manager-ui.ts";
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
@@ -155,9 +155,23 @@ async function multiListMenu(api:Api,s:R,page=0){
  [btn("✅ Valider les listes",action(s,"mld")),btn("Annuler","pub:cancel")]
  ]));
 }
+async function filmMenu(api:Api,uid:number,page=0,byChannel=false){
+ const ls=sortFavorites(await lists(uid)),inventory=await channels();
+ const choices:R[]=byChannel?filmRouteCandidates(ls,inventory,uid):ls.flatMap(l=>{try{return [{config:filmPublicationConfig(l,inventory,uid)}];}catch{return [];}});
+ const p=paginate(choices,page,9),kind=byChannel?"filmroutes":"filmchoose";
+ await say(api,uid,"🎬 Publier des films — "+(byChannel?"canaux avec vidéothèque connue":"profils existants")+"\nLes fichiers resteront dans la vidéothèque privée, seules les affiches seront diffusées.\n"+(choices.length?"Choisis la destination.":"Aucune destination éligible. Configure une liste intelligente avec vidéothèque."),kb([
+ ...p.rows.map(x=>[btn(shorten(byChannel?x.channel.title:x.config.name,40),byChannel?"pub:filmchannel:"+x.channel.chat_id:"pub:filmlist:"+x.config.id)]),
+ [...(p.page>0?[btn("◀","pub:"+kind+":"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:"+kind+":"+(p.page+1))]:[])],
+ [btn(byChannel?"Par listes":"Par canal","pub:"+(byChannel?"filmchoose":"filmroutes")+":0"),btn("Mes listes","pub:lists")],[btn("Menu","pub:menu")]
+ ]));
+}
+async function startFilmDraft(api:Api,uid:number,config:R){
+ const s=await begin(uid,"collect",{list:config,items:[],fast_film:true});
+ await say(api,uid,"🎬 "+config.name+" · "+config.targets.length+" canal(aux)\nTransfère les affiches suivies de leurs fichiers, uniquement si tu as les droits de republication.\n« Terminer et publier » autorise explicitement l’archivage permanent et la diffusion après contrôle des destinations. La liste enregistrée reste inchangée.",kb([[btn("✅ Terminer et publier (droits confirmés)",action(s,"fastdone"))],[btn("Aperçu facultatif",action(s,"finish")),btn("Annuler","pub:cancel")]]));
+}
 async function showLists(api:Api,uid:number,page=0,query=""){
  const all=sortFavorites(await lists(uid)),ls=searchLists(all,query),p=paginate(ls,page);
- await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish"),btn("📢 Campagnes","pub:campaigns:0")],[btn("Publier dans plusieurs listes","pub:multisend")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
+ await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish"),btn("📢 Campagnes","pub:campaigns:0")],[btn("Publier dans plusieurs listes","pub:multisend"),btn("🎬 Publier des films","pub:filmchoose:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
 }
 async function showDrafts(api:Api,uid:number,page=0){
  page=Math.min(10000,Math.max(0,Math.floor(page)||0));const size=10;
@@ -541,6 +555,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  let stats={...j.stats,notes:[...(j.stats?.notes||[])],completed:[...(j.stats?.completed||[])],failed_tasks:[...(j.stats?.failed_tasks||[])]};
  try{
   if(!await owner(api,j.owner_id))throw new Review("Propriétaire non confirmé.");
+  if(j.config.film_entry&&!filmConfigAllowed(j.config,await listBy(j.owner_id,j.config.id),await channels(),j.owner_id))throw new Review("Profil cinéma modifié ; aucun nouvel envoi.");
   if(j.config.source_list_ids&&!snapshotTargetsAllowed(j.config,await selectedSourceLists(j.owner_id,j.config),await channels(),j.owner_id))throw new Review("Destinations ou listes modifiées ; aucun nouvel envoi.");
   if(!await campaignEngine.allowed(j)){await updateJob(j,{state:j.cursor?"partial":"cancelled",stats:{...stats,notes:[...stats.notes,"Campagne suspendue, arrêtée ou destinations modifiées ; aucun nouvel envoi."]}});return;}
   if(stats.phase==="preflight"){
@@ -601,6 +616,21 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  const data=await req.json();if(data.job&&!/^[a-f0-9-]{36}$/.test(data.job))return response(400);
  background((async()=>{if(!data.job&&await drainArchive(api))return;await tick(api,data.job);})());return response(200);}catch{return response(503);}
 }
+async function queueDraft(api:Api,uid:number,s:R,auto:boolean){const p=s.payload;
+   const base=await listBy(uid,p.list.id);if(!base)throw new Review("Liste supprimée ou indisponible ; aucune diffusion.");
+   if(p.list.film_entry&&!filmConfigAllowed(p.list,base,await channels(),uid))throw new Review("Profil cinéma modifié ou non autorisé.");
+   if(p.list.source_list_ids&&!snapshotTargetsAllowed(p.list,await selectedSourceLists(uid,p.list),await channels(),uid))throw new Review("Les listes ou leurs destinataires ont changé. Recrée la sélection.");
+   assertContent(p.items,p.list);
+   const inventory=await channels(),mixed=p.list.mode==="smart"&&inventory.some(c=>p.list.targets.some((id:any)=>eq(id,c.chat_id))&&["crypto","sport","autre"].includes(channelTheme(c)));
+   if((p.list.targets.length>=15||mixed)&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires."+ (mixed?" Certains ne sont pas classés cinéma.":"")+" Confirme expressément ces destinations.",kb([[btn("Confirmer tous ces canaux",action(s,auto?"quickconfirm":"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
+   const all=await channels();for(const id of p.list.targets){const c=all.find(x=>eq(x.chat_id,id));if(!c||c.role!=="distribution")throw new Review("Destination non autorisée.");}
+   if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
+   preflightTargets(p.list);
+   // Session nonce doubles as job UUID: duplicate callback cannot create another job.
+   await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...p.list,...(bundleDraft(p.list)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
+   await change(s,"idle",{},true);await say(api,uid,auto?"Vérification lancée. La diffusion autorisée démarrera automatiquement si tous les contrôles réussissent.":"Vérification de toutes les destinations lancée. Tu recevras la confirmation finale avant toute diffusion.",kb([[btn("Voir la progression","pub:job:"+s.nonce)]]));
+   background(kick(s.nonce));return true;
+}
 async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];
  try{assertContent(items,l);}catch(e){
@@ -623,7 +653,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(m?.chat?.type!=="private")return false;
  const uid=cb?.from?.id||m.from?.id;if(uid!==m.chat.id||!Number.isSafeInteger(uid))return false;
  const txt=String(m.text||"").trim(),cmd=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
+ const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","/films":"pub:filmchoose:0","🎬 Publier des films":"pub:filmchoose:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
  if(!relevant&&(!current||!["name","collect","schedule","reschedule","campaign_schedule","campaign_name","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m))))return false;
@@ -671,6 +701,17 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon est ouvert. Termine-le ou annule-le.");return true;}
   s=await begin(uid,"edit",{name:"",mode:"simple",targets:[],clean:false,style:false,silent:false,quick_create:true,...(raw==="pub:campquick"?{campaign_create:true}:{})});
   await selectChannels(api,s,0);return true;
+ }
+ const fm=String(raw).match(/^pub:(filmchoose|filmroutes):(\d+)$/);
+ if(fm){await filmMenu(api,uid,Number(fm[2]),fm[1]==="filmroutes");return true;}
+ const fl=String(raw).match(/^pub:filmlist:([a-f0-9-]{36})$/),fc=String(raw).match(/^pub:filmchannel:(-100\d{6,})$/);
+ if(fl||fc){
+  if(s&&s.state!=="idle")throw new Review("Termine ou annule ton brouillon actif.");
+  const inventory=await channels();let config:R|undefined;
+  if(fl){const l=await listBy(uid,fl[1]);if(l)config=filmPublicationConfig(l,inventory,uid);}
+  else if(fc){config=filmRouteCandidates(await lists(uid),inventory,uid).find(x=>eq(x.channel.chat_id,fc[1]))?.config;}
+  if(!config)throw new Review("Destination ou vidéothèque non confirmée.");
+  await startFilmDraft(api,uid,config);return true;
  }
  if(raw==="pub:multisend"||raw==="pub:campmulti"){
   if(s&&s.state!=="idle")throw new Review("Termine ou annule ton brouillon actif.");
@@ -980,6 +1021,10 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    }
   }
   if(op==="discard"&&s.state!=="idle"){await change(s,"idle",{},true);await say(api,uid,"Brouillon abandonné.");await showLists(api,uid);return true;}
+  if(op==="fastdone"&&s.state==="collect"&&p.fast_film===true&&p.list.film_entry===true){
+   try{assertContent(p.items||[],p.list);}catch{ s=await change(s,"preview",p);await preview(api,s);return true; }
+   return queueDraft(api,uid,s,true);
+  }
   if(op==="finish"&&s.state==="collect"){if(p.campaign_intent){await campaignEngine.start(api,s);return true;}s=await change(s,"preview",p);await preview(api,s);return true;}
   if(op==="campaignstart"&&["preview","campaign_review"].includes(s.state)){await campaignEngine.start(api,s);return true;}
   if(op==="campaignok"&&s.state==="campaign_review"){await campaignEngine.confirm(api,uid,s);return true;}
@@ -1004,20 +1049,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="backpreview"&&s.state==="expected_count"){s=await change(s,"preview",p);await preview(api,s);return true;}
   if(op==="edittext"&&s.state==="preview"){if(!p.items.some((i:R)=>String(i.id)===v))throw new Review("Contenu introuvable.");await change(s,"edit_text",{...p,edit_id:v});await say(api,uid,"Envoie le nouveau texte (ou /annuler pour revenir).");return true;}
   if(op==="schedule"&&s.state==="preview"){s=await change(s,"schedule",p);await say(api,uid,"Date et heure UTC (Togo) : AAAA-MM-JJ HH:MM");return true;}
-  if(["confirm","quickconfirm"].includes(op)&&s.state==="preview"){const auto=op==="quickconfirm"&&bundleDraft(p.list);
-   if(!await listBy(uid,p.list.id))throw new Review("Liste supprimée ou indisponible ; aucune diffusion.");
-   if(p.list.source_list_ids&&!snapshotTargetsAllowed(p.list,await selectedSourceLists(uid,p.list),await channels(),uid))throw new Review("Les listes ou leurs destinataires ont changé. Recrée la sélection.");
-   assertContent(p.items,p.list);
-   const inventory=await channels(),mixed=p.list.mode==="smart"&&inventory.some(c=>p.list.targets.some((id:any)=>eq(id,c.chat_id))&&["crypto","sport","autre"].includes(channelTheme(c)));
-   if((p.list.targets.length>=15||mixed)&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires."+ (mixed?" Certains ne sont pas classés cinéma.":"")+" Confirme expressément ces destinations.",kb([[btn("Confirmer tous ces canaux",action(s,auto?"quickconfirm":"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
-   const all=await channels();for(const id of p.list.targets){const c=all.find(x=>eq(x.chat_id,id));if(!c||c.role!=="distribution")throw new Review("Destination non autorisée.");}
-   if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
-   preflightTargets(p.list);
-   // Session nonce doubles as job UUID: duplicate callback cannot create another job.
-   await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...p.list,...(bundleDraft(p.list)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
-   await change(s,"idle",{},true);await say(api,uid,auto?"Vérification lancée. La diffusion autorisée démarrera automatiquement si tous les contrôles réussissent.":"Vérification de toutes les destinations lancée. Tu recevras la confirmation finale avant toute diffusion.",kb([[btn("Voir la progression","pub:job:"+s.nonce)]]));
-   background(kick(s.nonce));return true;
-  }
+  if(["confirm","quickconfirm"].includes(op)&&s.state==="preview")return queueDraft(api,uid,s,op==="quickconfirm"&&bundleDraft(p.list));
   if(!["edit","name"].includes(s.state)){await say(api,uid,"Action indisponible.");return true;}
   if(op==="signatures"){await change(s,"signatures",p);await say(api,uid,"Signatures actuelles : "+(normalizeSignatures(p.cleanup_signatures).join("\n")||"aucune")+"\nEnvoie une signature exacte par ligne ; - pour vider ; /annuler pour conserver. Les crédits restent protégés.");return true;}
   if(op==="name"){await change(s,"name",p);await say(api,uid,"Envoie le nouveau nom.");return true;}
@@ -1086,7 +1118,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const items=s.payload.items||[];if(items.some((x:R)=>x.id===i.id))return true;
   if(items.length>=160){await say(api,uid,"160 messages maximum par lot. Termine ou annule.");return true;}
   s=await change(s,"collect",{...s.payload,items:[...items,i]});
-  if(items.length===0)await say(api,uid,"Contenu reçu. Continue ou termine.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));
+  if(items.length===0)await say(api,uid,"Contenu reçu. Continue ou termine.",kb(s.payload.fast_film?[[btn("✅ Terminer et publier (droits confirmés)",action(s,"fastdone"))],[btn("Aperçu facultatif",action(s,"finish")),btn("Annuler","pub:cancel")]]:[[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));
   return true;
  }
  return false;
