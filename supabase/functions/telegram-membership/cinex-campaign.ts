@@ -81,3 +81,189 @@ export function campaignTargetsValid(config:R,list:R|undefined,inventory:R[]){
  const targets=config.targets.map(String),current=new Set(list.targets.map(String));
  return new Set(targets).size===targets.length&&targets.every((id:string)=>current.has(id)&&inventory.some(c=>String(c.chat_id)===id&&c.role==="distribution"));
 }
+
+
+import {paginate,compactJobDashboard,stateLabel} from "./cinex-manager-ui.ts";
+type Api=(method:string,data:R)=>Promise<any>;
+type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise<R[]>;
+type Dependencies={
+ db:DB; channels:()=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
+ setting:(key:string)=>Promise<string|undefined>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
+ assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
+ begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
+ say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R;
+ kb:(rows:R[][])=>R; action:(s:R,op:string,v?:string)=>string; Review:new(message:string)=>Error;
+};
+const META="campaign_meta:",PAYLOAD="campaign_payload:",uuid=(x:unknown)=>/^[a-f0-9-]{36}$/.test(String(x));
+const now=()=>new Date().toISOString(),eq=(a:unknown,b:unknown)=>String(a)===String(b);
+const cut=(x:unknown,n=40)=>[...String(x||"")].slice(0,n).join("");
+const HELP="Indique la fréquence et les heures UTC (Togo).\nquotidien 08:00,18:00\nhebdo lun,mer,ven 12:00\nmensuel 1,15 09:00\nOptions : debut=AAAA-MM-JJ fin=AAAA-MM-JJ rotation=fixe|sequence|aleatoire\n4 horaires maximum par jour, espacés d’au moins 1 h. En rotation, chaque message doit être une publicité autonome. /annuler pour quitter.";
+export function createCampaignEngine(d:Dependencies){
+ const {db,channels,listBy,setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review}=d;
+ async function rows(uid?:number){
+  const records=await db("settings",{key:"like."+META+"*",limit:100});
+  const out:R[]=[];for(const row of records){try{const c=JSON.parse(row.value);if(uuid(c.id)&&row.key===META+c.id&&(uid===undefined||eq(c.owner_id,uid)))out.push(c);}catch{/* invalid record is not scheduled */}}
+  return out;
+ }
+ async function read(id:string,uid?:number){
+  if(!uuid(id))return undefined;
+  const row=(await db("settings",{key:"eq."+META+id,limit:1}))[0];if(!row)return undefined;
+  try{const c=JSON.parse(row.value);return c.id===id&&(uid===undefined||eq(c.owner_id,uid))?c:undefined;}catch{return undefined;}
+ }
+ async function payload(c:R){
+  const row=(await db("settings",{key:"eq."+PAYLOAD+c.id,limit:1}))[0];
+  if(!row)throw new Review("Contenu de campagne indisponible.");
+  const p=JSON.parse(row.value);
+  if(p.id!==c.id||!eq(p.owner_id,c.owner_id)||!Array.isArray(p.items)||!p.items.length||p.items.length>20||p.config?.mode!=="simple")throw new Review("Contenu de campagne invalide.");
+  return p;
+ }
+ async function save(c:R){
+  const rs=await db("settings",{key:"eq."+META+c.id},"PATCH",{value:JSON.stringify({...c,updated_at:now()})});
+  if(rs.length!==1)throw new Review("Campagne modifiée ou indisponible.");
+ }
+ async function saveWithContent(c:R,p:R,create:boolean){
+  const rs=await db("settings",{on_conflict:"key"},"POST",[{key:META+c.id,value:JSON.stringify(c)},{key:PAYLOAD+c.id,value:JSON.stringify({id:c.id,owner_id:c.owner_id,config:p.list,items:p.items})}],(create?"resolution=ignore-duplicates":"resolution=merge-duplicates")+",return=representation");
+  if(rs.length!==2)throw new Review("Campagne déjà enregistrée ou écriture non confirmée.");
+ }
+ async function locked<T>(f:()=>Promise<T>){
+  const lease=await takeLease();if(!lease)throw new Review("Le gestionnaire traite déjà une opération ; réessaie depuis le menu.");
+  try{return await f();}finally{await releaseLease(lease);}
+ }
+ const status=(c:R)=>({active:"🟢 Active",paused:"⏸ Suspendue",finished:"✅ Terminée",stopped:"⏹ Arrêtée",review:"⚠️ À vérifier"} as R)[c.status]||"À vérifier";
+ async function show(api:Api,uid:number,page=0){
+  const cs=(await rows(uid)).sort((a,b)=>Number(b.status==="active")-Number(a.status==="active")||String(a.name).localeCompare(String(b.name),"fr")),p=paginate(cs,page,8);
+  await say(api,uid,"📢 Campagnes automatiques — "+cs.length+"\nPour créer : choisis une liste SIMPLE, puis « Créer une campagne ». Les contenus doivent être autorisés pour les publications récurrentes.",kb([...p.rows.map(c=>[btn(status(c)+" · "+cut(c.name,35),"pub:campinfo:"+c.id)]),[...(p.page>0?[btn("◀","pub:campaigns:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:campaigns:"+(p.page+1))]:[]),btn("Mes listes","pub:lists")],[btn("⏸ Suspendre toutes","pub:campall"),btn("Menu","pub:menu")]]));
+ }
+ async function detail(api:Api,uid:number,c:R){
+  const p=await payload(c),label=c.status==="active"?"Suspendre":"Reprendre";
+  const jobs=await db("jobs",{owner_id:"eq."+uid,"stats->>campaign_id":"eq."+c.id,select:"id,state,paused,run_at,stats",order:"created_at.desc",limit:200});
+  const totals=compactJobDashboard(jobs);
+  await say(api,uid,"📢 "+c.name+"\n"+status(c)+" · "+p.config.targets.length+" canaux · "+p.items.length+" messages\n"+scheduleText(c.schedule)+"\nProchain envoi : "+(c.next_at||"aucun")+"\nOccurrences créées : "+(c.runs||0)+" · créneaux ignorés : "+(c.skipped||0)+"\nLots récents (200 max) : "+totals.complete+" terminés, "+totals.partial+" partiels, "+totals.review+" à vérifier."+(c.last_error?"\n⚠️ "+cut(c.last_error,180):"")+"\nLes messages déjà publiés ne sont pas retirés automatiquement.",kb([
+   ...(["active","paused","review"].includes(c.status)?[[btn(label,"pub:camptoggle:"+c.id)]]:[]),
+   [btn("🗓 Horaires","pub:campedit:"+c.id),btn("✏️ Nom","pub:camprename:"+c.id)],
+   [btn("Remplacer le contenu","pub:campreplace:"+c.id),btn("Dupliquer","pub:campduplicate:"+c.id)],
+   [btn("Rapports","pub:campreport:"+c.id+":0"),...(c.last_job?[btn("Dernier lot","pub:job:"+c.last_job)]:[])],
+   ...(c.status!=="stopped"?[[btn("⏹ Arrêter","pub:campstop:"+c.id)]]:[]),
+   [btn("Actualiser","pub:campinfo:"+c.id),btn("Retour","pub:campaigns:0")]
+  ]));
+ }
+ async function advance(c:R,slot:string,clock:number,job?:string,reason?:string){
+  const next=nextCampaignOccurrence(c.schedule,Math.max(clock,Date.parse(slot)));
+  await save({...c,next_at:next,status:next?"active":"finished",last_slot:slot,...(job?{last_job:job,runs:(c.runs||0)+1,last_error:null}:{skipped:(c.skipped||0)+1,last_skip:reason||"Créneau dépassé"})});
+ }
+ // Called under the existing manager lease: never creates a second sending engine.
+ async function tick(){
+  const clock=Date.now(),cs=await rows();
+  const c=cs.filter(c=>["due","missed","invalid"].includes(campaignSlot(c,clock))).sort((a,b)=>String(a.next_at).localeCompare(String(b.next_at)))[0];
+  if(!c)return;
+  const uid=Number(await setting("manager_owner_id"));
+  if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,c.owner_id)||c.rights_ack!==true){await save({...c,status:"review",next_at:null,last_error:"Propriétaire ou droits non confirmés."});return;}
+  const slot=String(c.next_at),state=campaignSlot(c,clock);
+  if(state==="invalid"){await save({...c,status:"review",next_at:null,last_error:"Horaire invalide."});return;}
+  const id=await campaignJobId(c.id,slot);
+  const existing=(await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];
+  if(existing){
+   if(existing.stats?.campaign_id!==c.id||existing.stats?.campaign_slot!==slot)throw new Review("Identité d’occurrence incohérente.");
+   await advance(c,slot,clock,id);return;
+  }
+  if(state==="missed"){await advance(c,slot,clock,undefined,"Créneau dépassé : aucun rattrapage en rafale.");return;}
+  if(c.last_job){
+   const prev=(await db("jobs",{id:"eq."+c.last_job,owner_id:"eq."+uid,limit:1}))[0];
+   if(prev&&["queued","running"].includes(prev.state)){await advance(c,slot,clock,undefined,"Lot précédent encore actif.");return;}
+   if(prev&&["partial","review"].includes(prev.state)){await save({...c,status:"review",next_at:null,last_error:"Lot précédent à vérifier."});return;}
+  }
+  const p=await payload(c),l=await listBy(uid,p.config.id);
+  if(!campaignTargetsValid(p.config,l,await channels())){
+   await save({...c,status:"review",next_at:null,last_error:"Liste ou destinations modifiées."});return;
+  }
+  const items=campaignItems(p.items,c.schedule.rotation,c.runs||0,slot);assertContent(items,p.config);preflightTargets(p.config);
+  const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:p.config.id,config:p.config,items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot}},"resolution=ignore-duplicates,return=representation");
+  if(!result.length){const j=(await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];if(!j||j.stats?.campaign_id!==c.id||j.stats?.campaign_slot!==slot)throw new Review("Occurrence non confirmée.");}
+  await advance(c,slot,clock,id);
+ }
+ async function allowed(j:R){
+  if(!j.stats?.campaign_id)return true;
+  const c=await read(j.stats.campaign_id,j.owner_id);
+  if(!c||c.rights_ack!==true||!(c.status==="active"||c.status==="finished"&&c.last_job===j.id))return false;
+  return campaignTargetsValid(j.config,await listBy(j.owner_id,j.config.id),await channels());
+ }
+ async function start(api:Api,s:R){
+  if(s.payload.list?.mode!=="simple")throw new Review("Les campagnes récurrentes V1 sont réservées aux listes simples.");
+  assertContent(s.payload.items||[],s.payload.list);
+  if(s.payload.items.length>20)throw new Review("20 messages maximum par campagne.");
+  const n=await change(s,"campaign_schedule",s.payload,true);await say(api,n.owner_id,HELP,kb([[btn("Annuler","pub:cancel")]]));
+ }
+ async function textInput(api:Api,uid:number,s:R,txt:string){
+  if(s.state==="campaign_name"){
+   if(txt==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Nom conservé.");return true;}
+   if(!txt||txt.length>60||txt.startsWith("/"))throw new Review("Nom de 1 à 60 caractères.");
+   const id=s.payload.campaign_id;
+   await locked(async()=>{const c=await read(id,uid);if(!c)throw new Review("Campagne indisponible.");await save({...c,name:txt});});
+   await change(s,"idle",{},true);const c=await read(id,uid);if(c)await detail(api,uid,c);return true;
+  }
+  if(s.state!=="campaign_schedule")return false;
+  if(txt==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Campagne non modifiée.");return true;}
+  const schedule=parseCampaignSchedule(txt);
+  if(!schedule){await say(api,uid,"Horaire invalide.\n"+HELP);return true;}
+  if(schedule.rotation!=="fixed"&&s.payload.items.length<2)throw new Review("Rotation : ajoute au moins deux messages publicitaires autonomes.");
+  const p={...s.payload,schedule};s=await change(s,"campaign_review",p,true);
+  const cs=await channels(),names=p.list.targets.map((id:unknown)=>cs.find(c=>eq(c.chat_id,id))?.title||"Canal");
+  await say(api,uid,"📢 Confirmation de campagne\n"+(p.campaign_name||p.list.name)+"\n"+p.list.targets.length+" canaux (liste fixe) · "+p.items.length+" messages\n"+names.slice(0,20).join(", ")+(names.length>20?" …":"")+"\n"+scheduleText(schedule)+"\nPremière occurrence : "+nextCampaignOccurrence(schedule,Date.now()+60000)+"\nEn confirmant, tu attestes les droits de republication et autorises les envois récurrents dans ces destinations. Aucune suppression automatique.",kb([[btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]]));return true;
+ }
+ async function confirm(api:Api,uid:number,s:R){
+  const p=s.payload;assertContent(p.items,p.list);if(p.items.length>20||p.list.mode!=="simple"||!p.schedule)throw new Review("Campagne invalide.");
+  const next=nextCampaignOccurrence(p.schedule,Date.now()+60000);if(!next)throw new Review("Aucune occurrence future.");
+  const id=p.campaign_edit||s.nonce;
+  await locked(async()=>{
+   const l=await listBy(uid,p.list.id);if(!campaignTargetsValid(p.list,l,await channels()))throw new Review("Destinations modifiées, aucune activation.");
+   const old=p.campaign_edit?await read(id,uid):undefined;if(p.campaign_edit&&!old)throw new Review("Campagne introuvable.");
+   if(!old&&(await rows(uid)).length>=50)throw new Review("Maximum 50 campagnes enregistrées.");
+   if(old?.last_job){const last=(await db("jobs",{id:"eq."+old.last_job,owner_id:"eq."+uid,limit:1}))[0];if(last&&["queued","running"].includes(last.state))throw new Review("Un lot de cette campagne est encore actif.");}
+   const c={id,owner_id:uid,name:cut(p.campaign_name||p.list.name,60),schedule:p.schedule,status:"active",next_at:next,rights_ack:true,runs:old?.runs||0,skipped:old?.skipped||0,last_job:old?.last_job||null,created_at:old?.created_at||now(),updated_at:now()};
+   await saveWithContent(c,p,!old);
+  });
+  await change(s,"idle",{},true);await say(api,uid,"✅ Campagne activée. Prochaine occurrence : "+next,kb([[btn("Voir la campagne","pub:campinfo:"+id)]]));return true;
+ }
+ async function handle(api:Api,uid:number,s:R|undefined,raw:string){
+  const page=raw.match(/^pub:campaigns:(\d+)$/);
+  if(page){await show(api,uid,Number(page[1]));return true;}
+  if(raw==="pub:campall"){await say(api,uid,"Suspendre toutes les campagnes actives ? Aucun message publié ne sera supprimé.",kb([[btn("Confirmer","pub:campallok"),btn("Retour","pub:campaigns:0")]]));return true;}
+  if(raw==="pub:campallok"){
+   let count=0;await locked(async()=>{for(const c of await rows(uid)){if(c.status==="active"){await save({...c,status:"paused",next_at:null});count++;}}});
+   await say(api,uid,count+" campagne(s) suspendue(s).",kb([[btn("Mes campagnes","pub:campaigns:0")]]));return true;
+  }
+  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport):([a-f0-9-]{36})(?::(\d+))?$/);
+  if(!m)return false;
+  const [,op,id]=m,c=await read(id,uid);if(!c){await say(api,uid,"Campagne introuvable.");return true;}
+  if(op==="campinfo"){await detail(api,uid,c);return true;}
+  if(op==="campstop"){await say(api,uid,"Arrêter cette campagne ? Les publications existantes restent intactes.",kb([[btn("Confirmer l’arrêt","pub:campstopok:"+id),btn("Retour","pub:campinfo:"+id)]]));return true;}
+  if(op==="camptoggle"||op==="campstopok"){
+   await locked(async()=>{
+    const fresh=await read(id,uid);if(!fresh)throw new Review("Campagne indisponible.");
+    if(op==="campstopok"){await save({...fresh,status:"stopped",next_at:null});return;}
+    if(fresh.status==="active"){await save({...fresh,status:"paused",next_at:null});return;}
+    if(!["paused","review"].includes(fresh.status))throw new Review("Campagne terminée ou arrêtée.");
+    const p=await payload(fresh);if(!campaignTargetsValid(p.config,await listBy(uid,p.config.id),await channels()))throw new Review("Vérifie les destinations avant la reprise.");
+    const next=nextCampaignOccurrence(fresh.schedule,Date.now()+60000);if(!next)throw new Review("Aucune occurrence future ; modifie les horaires.");
+    await save({...fresh,status:"active",next_at:next,last_error:null});
+   });
+   const fresh=await read(id,uid);if(fresh)await detail(api,uid,fresh);return true;
+  }
+  if(op==="campreport"){
+   const at=Math.min(10000,Number(m[3])||0),size=10;
+   const jobs=await db("jobs",{owner_id:"eq."+uid,"stats->>campaign_id":"eq."+id,order:"created_at.desc,id.desc",offset:at*size,limit:size+1});
+   await say(api,uid,"📊 Occurrences — "+c.name+"\n"+(jobs.length?"Sélectionne un lot pour voir les reçus par canal.":"Aucune occurrence."),kb([...jobs.slice(0,size).map(j=>[btn(String(j.stats?.campaign_slot||j.created_at).slice(0,16).replace("T"," ")+" · "+stateLabel(j.state,j.paused),"pub:job:"+j.id)]),[...(at>0?[btn("◀","pub:campreport:"+id+":"+(at-1))]:[]),...(jobs.length>size?[btn("▶","pub:campreport:"+id+":"+(at+1))]:[]),btn("Retour","pub:campinfo:"+id)]]));return true;
+  }
+  if(s&&s.state!=="idle"){await say(api,uid,"Termine ou annule ton brouillon actif avant de modifier une campagne.");return true;}
+  if(op==="camprename"){await begin(uid,"campaign_name",{campaign_id:id});await say(api,uid,"Envoie le nouveau nom (1 à 60 caractères). /annuler pour conserver.");return true;}
+  const p=await payload(c),l=await listBy(uid,p.config.id);
+  if(!campaignTargetsValid(p.config,l,await channels()))throw new Review("Liste ou destinations indisponibles ; aucune modification.");
+  if(op==="campedit"){await begin(uid,"campaign_schedule",{list:p.config,items:p.items,campaign_edit:id,campaign_name:c.name});await say(api,uid,scheduleText(c.schedule)+"\n\n"+HELP);return true;}
+  if(op==="campreplace"||op==="campduplicate"){
+   const n=await begin(uid,"collect",{list:p.config,items:op==="campduplicate"?p.items:[],campaign_intent:true,...(op==="campreplace"?{campaign_edit:id,campaign_name:c.name}:{campaign_name:cut(c.name,50)+" copie"})});
+   await say(api,uid,op==="campreplace"?"Envoie le nouveau contenu. L’ancienne campagne reste inchangée jusqu’à confirmation.":"Contenu dupliqué dans un brouillon. Termine pour choisir les horaires.",kb([[btn("✅ Terminer",action(n,"finish")),btn("Annuler","pub:cancel")]]));return true;
+  }
+  return false;
+ }
+ return {tick,allowed,start,textInput,confirm,handle};
+}
