@@ -482,3 +482,61 @@ Deno.test("campaign notifications suppress successful occurrences by default and
  eq(campaignNoticeText({...job,state:"cancelled"}),null);
  eq(campaignNoticeText({...job,state:"running"}),null);
 });
+
+
+import {inferContentCategory,suggestedDraftTargets,nextUtcTime,schedulingChoices,archiveMediaDiagnostic} from "./cinex-manager-ui.ts";
+import {campaignVisibilityHours} from "./cinex-campaign.ts";
+import {campaignCopyExpiryProof,campaignExpiryDecision} from "./cinex-publish.ts";
+Deno.test("content classification is advisory and does not assume category from an unlabelled attachment",()=>{
+ eq(inferContentCategory([{kind:"poster",raw:"Film VF"},{kind:"video",name:"film.mp4"}]),"films");
+ eq(inferContentCategory([{raw:"Saison 2 Episode 3"},{name:"S02E04.mp4"}]),"series");
+ eq(inferContentCategory([{raw:"Football match"},{raw:"Bitcoin USDT"}]),null);
+ eq(inferContentCategory([{kind:"document",name:"untitled.zip"}]),null);
+ const all=[{chat_id:"a",title:"Films",role:"distribution"},{chat_id:"b",title:"Films",role:"distribution"},{chat_id:"c",title:"Films",role:"archive"},{chat_id:"d",title:"Films",role:"protected"},{chat_id:"e",title:"Films",role:"distribution"}];
+ eq(suggestedDraftTargets({targets:["a","c","d","e","a"]},all,new Map([["e",{status:"inaccessible"}]]),"films"),["a"]);
+});
+Deno.test("quick scheduling is UTC, strictly future and preserves a preferred time",()=>{
+ const clock=Date.parse("2026-12-02T08:00:01Z");
+ eq(nextUtcTime("08:00",clock),"2026-12-03T08:00:00.000Z");
+ eq(nextUtcTime("12:00",clock),"2026-12-02T12:00:00.000Z");
+ eq(nextUtcTime("25:00",clock),null);
+ eq(schedulingChoices("09:30",clock)[0],{time:"09:30",at:"2026-12-02T09:30:00.000Z"});
+ eq(schedulingChoices("08:00",clock).filter(x=>x.time==="08:00").length,1);
+});
+Deno.test("media diagnostics do not echo full private filenames or suggest bypassing protected content",()=>{
+ const blocked=archiveMediaDiagnostic({document:{file_name:"private-project.exe",mime_type:"application/x-msdownload"}},false)!;
+ if(blocked.includes("private-project")||!blocked.includes(".exe"))throw Error("diagnostic scope");
+ if(!archiveMediaDiagnostic({has_protected_content:true,document:{file_name:"file.mp4"}},false)?.includes("Aucun contournement"))throw Error("protection");
+ eq(archiveMediaDiagnostic({video:{file_name:"ok.mp4"}},true),null);
+});
+Deno.test("campaign visibility permits only explicitly authorized durations below Telegram deadline",()=>{
+ const clock=Date.parse("2026-12-02T01:00:00Z");
+ eq(campaignVisibilityHours(parseCampaignSchedule("quotidien 08:00 duree=24",clock)),24);
+ eq(campaignVisibilityHours(parseCampaignSchedule("quotidien 08:00 duree=permanente",clock)),0);
+ eq(campaignVisibilityHours(parseCampaignSchedule("quotidien 08:00",clock)),0);
+ for(const h of ["0","48","72","1.5","-1","01","999"])eq(parseCampaignSchedule("quotidien 08:00 duree="+h,clock),null);
+ eq(campaignVisibilityHours({visibilityHours:"24"}),null);
+ eq(campaignVisibilityHours({visibilityHours:48}),null);
+});
+Deno.test("campaign expiry is restricted to exact confirmed bot copies, never stock or originals",()=>{
+ const chat="-1001000000001",archive="-1001000000002",id="01234567-1234-4123-a123-012345678901";
+ const date=Date.parse("2026-12-02T08:00:00Z")/1000,item={id:7,kind:"poster",unique:"unique"},m={chat:{id:Number(chat),type:"channel"},message_id:22,date};
+ const j={id:"job",config:{mode:"simple",targets:[chat],archive_chat:null,campaign_expiry_hours:24},items:[item],stats:{campaign_id:id}};
+ const copy=publicCopyProof(j,chat,"item:7",item,m)!;
+ const expiry=campaignCopyExpiryProof(j,chat,"item:7",m,copy);
+ eq(expiry.campaign_expiry_due_at,"2026-12-03T08:00:00.000Z");
+ const r={job_id:"job",chat_id:chat,item_key:"item:7",message_id:22,stage:"confirmed",proof:{...expiry,public_copy:copy,date,unique:"unique"}};
+ const cs=[{chat_id:chat,role:"distribution"},{chat_id:archive,role:"archive"}],due=Date.parse(expiry.campaign_expiry_due_at);
+ eq(campaignExpiryDecision(j,r,cs,due-1),"pending");
+ eq(campaignExpiryDecision(j,r,cs,due),"eligible");
+ eq(campaignExpiryDecision(j,r,cs,date*1000+48*3600000),"expired");
+ eq(campaignExpiryDecision(j,{...r,stage:"reserved"},cs,due),"review");
+ eq(campaignExpiryDecision(j,{...r,chat_id:archive},cs,due),"review");
+ eq(campaignExpiryDecision(j,r,[{chat_id:chat,role:"protected"}],due),"review");
+ eq(campaignExpiryDecision({...j,stats:{}},r,cs,due),"review");
+ eq(campaignExpiryDecision(j,{...r,proof:{...r.proof,campaign_expiry_due_at:new Date(due-3600000).toISOString()}},cs,due),"review");
+ eq(campaignExpiryDecision(j,{...r,proof:{...r.proof,withdrawn_at:new Date(due).toISOString()}},cs,due),"deleted");
+ fails(()=>campaignCopyExpiryProof(j,archive,"item:7",m,copy));
+ fails(()=>campaignCopyExpiryProof({...j,config:{...j.config,campaign_expiry_hours:72}},chat,"item:7",m,copy));
+ eq(campaignCopyExpiryProof({...j,config:{...j.config,campaign_expiry_hours:0}},chat,"item:7",m,copy),{});
+});
