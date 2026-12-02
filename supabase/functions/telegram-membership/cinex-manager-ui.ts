@@ -306,3 +306,15 @@ export function shouldRunDailyHealth(last:unknown,clock=Date.now()){
  const current=new Date(clock);
  return current.getUTCHours()===8&&String(last||"").slice(0,10)!==current.toISOString().slice(0,10);
 }
+
+
+// A saved draft must not silently turn a stale or malformed schedule into an
+// immediate publication. The final confirmation uses the same UTC constraints.
+export function validDraftSchedule(value:unknown,clock=Date.now()){
+ if(value===null||value===undefined)return true;
+ if(typeof value!=="string"||!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00\.000Z$/.test(value))return false;
+ return parseFutureUtc(value.slice(0,16).replace("T"," "),clock)===value;
+}
+export function verifiedPostingMember(member:R|undefined,botId:number,deleteNeeded=false){
+ return !!member&&Number.isSafeInteger(botId)&&botId>0&&member.user?.id===botId&&member.user?.is_bot===true&&(member.status==="creator"||member.status==="administrator"&&member.can_post_messages===true&&(!deleteNeeded||member.can_delete_messages===true));
+}
