@@ -234,3 +234,12 @@ Deno.test("both Radar outage messages allow bounded automatic recovery only befo
  equal(archiveAutomaticRetryAt(base,clock),clock+30*60000);
  equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,work:{phase:"finish_inflight"}}},clock),null);
 });
+
+
+import {archiveReconciliationTargets} from "./cinex-archive.ts";
+Deno.test("only exact skipped groups are revisited once, not unrelated errors",()=>{
+ const msg=(i:number)=>"Affiche "+i+" : Archive antérieure incertaine ou destination différente : réconciliation nécessaire.";
+ equal(archiveReconciliationTargets([msg(2),msg(1),msg(2),msg(0),msg(9),"Affiche 3 : autre erreur"],4),[0,1]);
+ equal(archiveReconciliationTargets([],4),[]);
+ equal(archiveReconciliationTargets(null,4),[]);
+});
