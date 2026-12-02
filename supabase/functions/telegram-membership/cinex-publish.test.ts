@@ -280,3 +280,36 @@ Deno.test("bundle manifest requires exact confirmed private receipts, with origi
  fails(()=>verifiedBundleRecords(g,[proofs[0],proofs[1],{...proofs[2],chat_id:"-1001000000002"}],"g0:",chat));
  fails(()=>verifiedBundleRecords(g,[proofs[0],proofs[1],{...proofs[2],proof:{unique:"wrong"}}],"g0:",chat));
 });
+
+import {combinePublicationLists,publicationListIds,snapshotTargetsAllowed} from "./cinex-manager-ui.ts";
+Deno.test("multi-list publication deduplicates destinations and preserves primary profile",()=>{
+ const a={id:"11111111-1111-4111-a111-111111111111",owner_id:42,active:true,name:"A",mode:"simple",style:true,targets:inventory.slice(0,2).map(c=>c.chat_id)};
+ const b={...a,id:"22222222-2222-4222-a222-222222222222",name:"B",style:false,targets:inventory.slice(1,3).map(c=>c.chat_id)};
+ const config=combinePublicationLists([a,b],inventory,42);
+ eq(config.targets,inventory.slice(0,3).map(c=>c.chat_id));eq(config.style,true);eq(publicationListIds(config),[a.id,b.id]);
+ eq(snapshotTargetsAllowed(config,[a,b],inventory,42),true);eq(campaignTargetsValid(config,[a,b],inventory),true);
+ eq(snapshotTargetsAllowed(config,[a],inventory,42),false);eq(snapshotTargetsAllowed(config,[a,{...b,targets:[inventory[1].chat_id]}],inventory,42),false);
+ eq(snapshotTargetsAllowed(config,[a,{...b,owner_id:99}],inventory,42),false);
+ fails(()=>combinePublicationLists([a,{...b,targets:[inventory[3].chat_id]}],inventory,42));
+ fails(()=>combinePublicationLists([a,{...b,mode:"smart"}],inventory,42));
+ fails(()=>combinePublicationLists([a,a],inventory,42));
+ const smart={...a,mode:"smart",archive_chat:inventory[3].chat_id,hours:null};
+ fails(()=>combinePublicationLists([smart,{...smart,id:b.id,hours:24}],inventory,42));
+});
+
+import {effectiveCampaignConfig} from "./cinex-campaign.ts";
+Deno.test("dynamic campaigns expand only opted-in owner lists and preserve fixed snapshots",()=>{
+ const a={id:"11111111-1111-4111-a111-111111111111",owner_id:42,active:true,name:"A",mode:"simple",targets:[inventory[0].chat_id]};
+ const b={...a,id:"22222222-2222-4222-a222-222222222222",name:"B",targets:[inventory[1].chat_id]};
+ const config=combinePublicationLists([a,b],inventory,42);
+ const expanded=[a,{...b,targets:[inventory[1].chat_id,inventory[2].chat_id]}];
+ eq(effectiveCampaignConfig(config,expanded,inventory,false)?.targets,config.targets);
+ eq(effectiveCampaignConfig(config,expanded,inventory,true)?.targets,inventory.slice(0,3).map(c=>c.chat_id));
+ eq(effectiveCampaignConfig(config,[a,{...b,active:false}],inventory,true),null);
+ eq(effectiveCampaignConfig(config,[a,{...b,targets:[inventory[4].chat_id]}],inventory,true),null);
+ eq(effectiveCampaignConfig(config,[a],inventory,true),null);
+ const clock=Date.parse("2026-12-02T01:00:00Z");
+ eq(parseCampaignSchedule("quotidien 08:00 destinations=dynamiques",clock)?.dynamicTargets,true);
+ eq(parseCampaignSchedule("quotidien 08:00 destinations=fixes",clock)?.dynamicTargets,undefined);
+ eq(parseCampaignSchedule("quotidien 08:00 destinations=all",clock),null);
+});

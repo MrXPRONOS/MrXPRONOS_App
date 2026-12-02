@@ -120,3 +120,31 @@ export function compactJobDashboard(jobs:R[]){
  for(const j of jobs){if(Object.hasOwn(counts,j.state)&&j.state!=="paused")counts[j.state]++;if(j.paused===true&&["queued","running"].includes(j.state))counts.paused++;}
  return counts;
 }
+
+
+// Combine selected list destinations without changing any stored list.
+// The first list supplies the publishing profile; incompatible modes/archives are rejected.
+export function combinePublicationLists(selected:R[],inventory:R[],owner:unknown):R&{targets:string[];source_list_ids:string[];name:string}{
+ if(!selected.length||selected.length>20)throw Error("Sélectionne de 1 à 20 listes.");
+ const base=selected[0],ids=selected.map(l=>String(l.id));
+ if(new Set(ids).size!==ids.length||selected.some(l=>!l.active||String(l.owner_id)!==String(owner)||!["simple","smart"].includes(l.mode)||l.mode!==base.mode||!Array.isArray(l.targets)))throw Error("Listes incompatibles ou non autorisées.");
+ if(base.mode==="smart"&&selected.some(l=>String(l.archive_chat)!==String(base.archive_chat)||Number(l.hours||0)!==Number(base.hours||0)))throw Error("Les listes intelligentes doivent partager la même vidéothèque et la même durée.");
+ const targets=mergeDistributionTargets([],selected.flatMap(l=>l.targets),inventory);
+ if(!targets.length)throw Error("Aucune destination.");
+ return {...base,targets,source_list_ids:ids,name:ids.length===1?base.name:[...String(base.name)].slice(0,44).join("")+" + "+(ids.length-1)+" liste(s)"};
+}
+export function publicationListIds(config:R){
+ const ids=Array.isArray(config.source_list_ids)?config.source_list_ids.map(String):[String(config.id)];
+ if(!ids.length||ids.length>20||ids[0]!==String(config.id)||new Set(ids).size!==ids.length||ids.some(id=>!/^[a-f0-9-]{36}$/.test(id)))throw Error("Références de listes invalides.");
+ return ids;
+}
+export function snapshotTargetsAllowed(config:R,current:R[],inventory:R[],owner:unknown){
+ try{
+  const expected=publicationListIds(config);
+  if(current.length!==expected.length||current.some((l,i)=>String(l.id)!==expected[i]))return false;
+  const union=combinePublicationLists(current,inventory,owner);
+  if(config.mode!==union.mode||config.mode==="smart"&&(String(config.archive_chat)!==String(union.archive_chat)||Number(config.hours||0)!==Number(union.hours||0)))return false;
+  const targets=Array.isArray(config.targets)?config.targets.map(String):[];
+  return targets.length>0&&targets.length<=100&&new Set(targets).size===targets.length&&targets.every((id:string)=>union.targets.includes(id));
+ }catch{return false;}
+}
