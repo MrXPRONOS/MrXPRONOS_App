@@ -1,10 +1,10 @@
 {
   "schema": "bsd-v2-quality-report-1",
-  "generated_at": "2026-12-02T16:21:35.534532+00:00",
+  "generated_at": "2026-12-02T20:21:40.276035+00:00",
   "total_ever_observed": 591,
   "in_current_feed": 58,
   "absent_from_current_feed": 533,
-  "unexplained_absences": 2,
+  "unexplained_absences": 1,
   "unsettled": 75,
   "settled": 516,
   "primary": {
