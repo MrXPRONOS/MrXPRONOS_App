@@ -220,8 +220,7 @@ async function radarDb(sql:string,params:any[]=[]):Promise<Row[]>{
  const p=await r.json();if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review("Registre CinéRadar indisponible.");
  return p.result[0].results||[];
 }
-async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
- const items=bundleManifest(records);
+export async function checkBundleAccess(api:Api,chats:string[]){
  const health=await fetch("https://cinecanaux-bot.cinecanaux-xpronos.workers.dev/health",{signal:AbortSignal.timeout(7000)});
  const deployed=await health.json();
  if(!health.ok||deployed?.archiveBundles!==true||deployed?.database!==true)throw new Review("La livraison groupée CinéRadar n’est pas encore active.");
@@ -229,10 +228,14 @@ async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single
  if(!Number.isSafeInteger(Number(config?.radar_bot_id))||Number(config.radar_bot_id)<=0)throw new Review("Identité CinéRadar non vérifiée.");
  const gate=(await radarDb("SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled'"))[0];
  if(gate?.value!=="1")throw new Review("Téléchargements CinéRadar suspendus.");
- for(const chat of new Set(items.map(x=>x.chat))){
+ for(const chat of new Set(chats)){
   const c=await api("getChat",{chat_id:chat}),m=await api("getChatMember",{chat_id:chat,user_id:Number(config.radar_bot_id)});
   if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
  }
+}
+export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
+ const items=bundleManifest(records);
+ await checkBundleAccess(api,items.map(x=>x.chat));
  const key=id(source.chat_id)+":"+id(poster.source_message)+(single?":video:"+id(records[0].source_message):"");
  const token=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
  const manifest=JSON.stringify(items);
