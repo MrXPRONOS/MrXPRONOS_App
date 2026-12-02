@@ -1,4 +1,4 @@
-import { guarded, TelegramFailure } from "./cinex-control.ts";
+import { guarded, TelegramFailure, isOwner } from "./cinex-control.ts";
 import { handlePublish, publishTick, publishPreflight, Review as PublishReview } from "./cinex-publish.ts";
 import { handleArchive, archiveContinuation, archivePreflight } from "./cinex-archive.ts";
 import { serve } from "https://deno.land/std@0.170.0/http/server.ts";
@@ -32,12 +32,18 @@ async function expectedWebhookSecret() {
 }
 
 async function telegram(method: string, payload: Record<string, unknown>) {
+  let multipart: FormData | undefined;
+  if (method === "cinexReportDocument") {
+    const uid=Number(payload.chat_id),csv=payload.csv;
+    if(!Number.isSafeInteger(uid)||uid<=0||typeof csv!=="string"||csv.length>4096||!csv.startsWith("\uFEFFdebut_utc;fin_utc;")||!await isOwner(telegram,uid))throw new Error("Export privé refusé.");
+    multipart=new FormData();multipart.append("chat_id",String(uid));multipart.append("document",new Blob([csv],{type:"text/csv;charset=utf-8"}),"cinex-rapport.csv");method="sendDocument";
+  }
   const response = await fetch(
     `https://api.telegram.org/bot${TELEGRAM_BOT_TOKEN}/${method}`,
     {
       method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(payload),
+      headers: multipart ? undefined : { "Content-Type": "application/json" },
+      body: multipart || JSON.stringify(payload),
       signal: AbortSignal.timeout(20000),
     },
   );
