@@ -117,3 +117,63 @@ Deno.test("reports count confirmed receipts separately from uncertain and exclud
  eq(rows.map(r=>[r.confirmed,r.unconfirmed]),[[1,1],[0,0]]);
  eq(compactJobDashboard([{state:"queued",paused:true},{state:"complete"},{state:"partial"},{state:"review"}]),{queued:1,running:0,complete:1,partial:1,review:1,cancelled:0,paused:1});
 });
+
+import {parseCampaignSchedule,nextCampaignOccurrence,campaignJobId,campaignItems,campaignSlot,campaignTargetsValid,createCampaignEngine} from "./cinex-campaign.ts";
+Deno.test("campaign recurrence daily, weekly, monthly and finite period are UTC",()=>{
+ const clock=Date.parse("2026-12-02T01:00:00Z");
+ const daily=parseCampaignSchedule("quotidien 18:00,08:00 debut=2026-12-03 fin=2026-12-04",clock)!;
+ eq(daily.times,["08:00","18:00"]);eq(nextCampaignOccurrence(daily,clock),"2026-12-03T08:00:00.000Z");
+ eq(nextCampaignOccurrence(daily,Date.parse("2026-12-04T18:00:00Z")),null);
+ const weekly=parseCampaignSchedule("hebdo lun,mer,ven 12:00",clock)!;
+ eq(nextCampaignOccurrence(weekly,clock),"2026-12-02T12:00:00.000Z");
+ eq(nextCampaignOccurrence(weekly,Date.parse("2026-12-02T12:00:00Z")),"2026-12-04T12:00:00.000Z");
+ const monthly=parseCampaignSchedule("mensuel 31 09:00",clock)!;
+ eq(nextCampaignOccurrence(monthly,Date.parse("2027-01-31T09:00:00Z")),"2027-03-31T09:00:00.000Z");
+});
+Deno.test("campaign schedule rejects impossible dates, excessive frequency and past end",()=>{
+ const clock=Date.parse("2026-12-02T01:00:00Z");
+ for(const bad of ["quotidien 25:00","quotidien 08:00,08:30","quotidien 23:30,00:00","quotidien 01:00,03:00,05:00,07:00,09:00","hebdo foo 08:00","mensuel 32 09:00","quotidien 08:00 debut=2027-02-30","quotidien 08:00 fin=2026-12-01","quotidien 08:00 rotation=other"])eq(parseCampaignSchedule(bad,clock),null);
+});
+Deno.test("campaign occurrence identity and rotations are deterministic",async()=>{
+ const id="01234567-1234-4123-a123-012345678901",slot="2026-12-02T08:00:00.000Z";
+ const a=await campaignJobId(id,slot);eq(a,await campaignJobId(id,slot));
+ if(a===await campaignJobId(id,"2026-12-03T08:00:00.000Z"))throw Error("collision");
+ if(!/^[a-f0-9-]{36}$/.test(a))throw Error("invalid UUID");
+ const items=[{id:1,kind:"poster"},{id:2,kind:"text"},{id:3,kind:"video"}];
+ eq(campaignItems(items,"fixed",0,slot),items);eq(campaignItems(items,"sequence",1,slot),[items[1]]);
+ eq(campaignItems(items,"sequence",4,slot),[items[1]]);
+ eq(campaignItems(items,"random",1,slot),campaignItems(items,"random",100,slot));
+});
+Deno.test("campaign slots ignore stale runs and snapshot targets never expand silently",()=>{
+ const clock=Date.parse("2026-12-02T08:10:00Z"),c={status:"active",rights_ack:true,next_at:"2026-12-02T08:00:00Z"};
+ eq(campaignSlot(c,clock),"due");eq(campaignSlot(c,clock+6*60000),"missed");eq(campaignSlot({...c,status:"paused"},clock),"inactive");
+ const config={id:"list",mode:"simple",owner_id:1,targets:[inventory[0].chat_id]},l={...config,active:true,targets:inventory.slice(0,2).map(x=>x.chat_id)};
+ eq(campaignTargetsValid(config,l,inventory),true);
+ eq(campaignTargetsValid(config,{...l,targets:[inventory[1].chat_id]},inventory),false);
+ eq(campaignTargetsValid({...config,targets:[inventory[3].chat_id]},{...l,targets:[inventory[3].chat_id]},inventory),false);
+ eq(campaignTargetsValid(config,{...l,owner_id:2},inventory),false);
+});
+Deno.test("campaign engine enqueues one durable occurrence and recovers metadata write failure without duplicating",async()=>{
+ const uid=42,id="01234567-1234-4123-a123-012345678901",listId="11111111-1111-4111-a111-111111111111";
+ const config={id:listId,owner_id:uid,active:true,mode:"simple",name:"Test",targets:[inventory[0].chat_id]};
+ const now=Date.now(),slot=new Date(now-60000).toISOString(),today=new Date(now).toISOString().slice(0,10);
+ const meta={id,owner_id:uid,name:"Test",status:"active",rights_ack:true,activated_at:new Date(now-3600000).toISOString(),next_at:slot,schedule:{frequency:"daily",days:[],times:["08:00"],start:today,end:null,rotation:"fixed"},runs:0,skipped:0};
+ const settings=new Map<string,string>([["campaign_meta:"+id,JSON.stringify(meta)],["campaign_payload:"+id,JSON.stringify({id,owner_id:uid,config,items:[{id:1,kind:"text",raw:"Publicité autorisée"}]})]]);
+ const jobs=new Map<string,Record<string,any>>();let failOnce=true;
+ const db=async(table:string,q:Record<string,any>={},method="GET",data?:any)=>{
+  if(table==="settings"){
+   if(method==="GET"){const key=String(q.key||"");return [...settings].filter(([k])=>key.startsWith("eq.")?k===key.slice(3):k.startsWith("campaign_meta:")).map(([key,value])=>({key,value}));}
+   if(method==="PATCH"){if(failOnce){failOnce=false;throw Error("simulated metadata failure");}const key=String(q.key).slice(3);settings.set(key,data.value);return [{key,value:data.value}];}
+  }
+  if(table==="jobs"){if(method==="POST"){if(jobs.has(data.id))return [];jobs.set(data.id,data);return [data];}const j=jobs.get(String(q.id).slice(3));return j?[j]:[];}
+  throw Error("Unexpected DB operation");
+ };
+ const engine=createCampaignEngine({db,channels:async()=>inventory,listBy:async()=>config,setting:async()=>String(uid),takeLease:async()=>"lease",releaseLease:async()=>{},assertContent:()=>{},preflightTargets:()=>[],begin:async()=>({}),change:async()=>({}),say:async()=>{},btn:(text,callback_data)=>({text,callback_data}),kb:(inline_keyboard)=>({inline_keyboard}),action:()=>"",Review:Error});
+ try{await engine.tick();throw Error("expected simulated failure");}catch(e){if(!(e instanceof Error)||e.message!=="simulated metadata failure")throw e;}
+ eq(jobs.size,1);await engine.tick();eq(jobs.size,1);
+ const job=[...jobs.values()][0],saved=JSON.parse(settings.get("campaign_meta:"+id)!);
+ eq(saved.runs,1);eq(saved.last_job,job.id);eq(job.stats.phase,"preflight");eq(job.stats.campaign_slot,slot);
+ eq(await engine.allowed(job),true);
+ settings.set("campaign_meta:"+id,JSON.stringify({...saved,status:"paused"}));eq(await engine.allowed(job),false);
+ settings.set("campaign_meta:"+id,JSON.stringify({...saved,status:"active",activated_at:new Date(now).toISOString()}));eq(await engine.allowed(job),false);
+});
