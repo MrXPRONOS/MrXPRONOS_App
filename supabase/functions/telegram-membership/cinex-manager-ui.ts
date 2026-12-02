@@ -216,3 +216,22 @@ export function channelProfileConfig(config:R,chat:unknown):R{
  if(p===undefined)return config;
  return {...config,...cleanChannelProfile(p)};
 }
+
+
+export const themeNames:Record<string,string>={films:"Films",series:"Séries",anime:"Animés",sport:"Sport",crypto:"Crypto",autre:"Autres"};
+// A category is a suggestion, never authority to publish. Protected and archive
+// channels are excluded, as are channels with confirmed inadequate permissions.
+export function categoryTargets(inventory:R[],category:string,health:Map<string,R>){
+ if(!themes.includes(category))throw Error("Catégorie invalide.");
+ return [...new Set(inventory.filter(c=>c.role==="distribution"&&channelTheme(c)===category&&!["limited","inaccessible"].includes(health.get(String(c.chat_id))?.status)).map(c=>String(c.chat_id)))].sort();
+}
+export function listUsage(previous:R|undefined,clock=Date.now()){
+ const old=Number(previous?.count);
+ return {count:Math.min(Number.MAX_SAFE_INTEGER,(Number.isSafeInteger(old)&&old>=0?old:0)+1),last_at:new Date(clock).toISOString()};
+}
+export function rankPublicationLists<T extends R>(ls:T[],usage:Map<string,R>,last?:string,category?:string,inventory:R[]=[]){
+ const matching=category&&themes.includes(category)?new Set(inventory.filter(c=>c.role==="distribution"&&channelTheme(c)===category).map(c=>String(c.chat_id))):null;
+ const score=(l:R)=>matching&&Array.isArray(l.targets)&&l.targets.length?l.targets.filter((x:unknown)=>matching.has(String(x))).length/l.targets.length:0;
+ const count=(l:R)=>{const v=Number(usage.get(String(l.id))?.count);return Number.isSafeInteger(v)&&v>=0?v:0;};
+ return [...ls].sort((a,b)=>score(b)-score(a)||Number(String(b.id)===last)-Number(String(a.id)===last)||Number(!!b.favorite)-Number(!!a.favorite)||count(b)-count(a)||String(a.name).localeCompare(String(b.name),"fr",{sensitivity:"base"}));
+}
