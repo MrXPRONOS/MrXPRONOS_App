@@ -1,4 +1,4 @@
-import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig } from "./cinex-manager-ui.ts";
+import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists } from "./cinex-manager-ui.ts";
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
@@ -173,10 +173,51 @@ async function showInventory(api:Api,uid:number,page=0){
  await say(api,uid,"📡 Inventaire des canaux\n"+cs.length+" enregistrés · "+pending.length+" à confirmer\n✅ "+ok+" · ⚠️/⛔ "+limited+" · ❔ "+(cs.length-ok-limited)+"\nContrôle progressif quotidien, sans suppression des listes.\nPage "+(p.page+1)+"/"+p.pages,kb([...p.rows.map(c=>[btn((c.role==="candidate"?"🆕":healthLabel(health.get(String(c.chat_id))))+" "+shorten(String(c.title),36)+(c.role==="archive"?" · archive":c.role==="protected"?" · protégé":""),"pub:channelinfo:"+c.chat_id)]),[...(p.page>0?[btn("◀","pub:inventory:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:inventory:"+(p.page+1))]:[]),btn("Retour","pub:lists")]]));
 }
 
-async function lists(uid:number){return db("lists",{owner_id:"eq."+uid,active:"eq.true",order:"name.asc"});}
+const CATEGORY_RULE="list_category:",USAGE_PREFIX="list_usage:";
+async function categoryRules(uid:number,key?:string){
+ const prefix=CATEGORY_RULE+uid+":";
+ const rows=await db("settings",{key:key?"eq."+prefix+key:"like."+prefix+"*",limit:1000});
+ const map=new Map<string,string>();
+ for(const r of rows){const id=String(r.key).slice(prefix.length);if(!/^[a-f0-9-]{36}$/.test(id)||!themes.includes(r.value))throw new Review("Règle de liste dynamique invalide.");map.set(id,r.value);}
+ return map;
+}
+async function resolveCategoryLists(uid:number,ls:R[],key?:string){
+ if(!ls.length)return ls;
+ const rules=await categoryRules(uid,key);
+ if(!rules.size)return ls;
+ const inventory=await channels(),health=await channelHealthRows();
+ return ls.map(l=>{
+  const category=rules.get(String(l.id));
+  if(!category)return l;
+  if(l.mode!=="simple"||!eq(l.owner_id,uid))throw new Review("Liste dynamique incompatible.");
+  return {...l,targets:categoryTargets(inventory,category,health),category_rule:category};
+ });
+}
+async function lists(uid:number){return resolveCategoryLists(uid,await db("lists",{owner_id:"eq."+uid,active:"eq.true",order:"name.asc"}));}
 async function listBy(uid:number,key:string){
  if(!/^[0-9a-f-]{36}$/.test(key))return undefined;
- return (await db("lists",{id:"eq."+key,owner_id:"eq."+uid,active:"eq.true",limit:1}))[0];
+ return (await resolveCategoryLists(uid,await db("lists",{id:"eq."+key,owner_id:"eq."+uid,active:"eq.true",limit:1}),key))[0];
+}
+async function recordListUsage(uid:number,config:R){
+ try{
+  const ids=publicationListIds(config);
+  for(const id of ids){
+   const key=USAGE_PREFIX+uid+":"+id;
+   const old=(await db("settings",{key:"eq."+key,limit:1}))[0];
+   let prev:R|undefined;try{prev=old?JSON.parse(old.value):undefined;}catch{}
+   await db("settings",{on_conflict:"key"},"POST",{key,value:JSON.stringify(listUsage(prev))},"resolution=merge-duplicates,return=minimal");
+  }
+  await db("settings",{on_conflict:"key"},"POST",{key:"last_publication_list:"+uid,value:ids[0]},"resolution=merge-duplicates,return=minimal");
+ }catch{console.warn("cinex_list_usage_not_saved");}
+}
+async function usageRows(uid:number){
+ const prefix=USAGE_PREFIX+uid+":",rs=await db("settings",{key:"like."+prefix+"*",limit:1000}),out=new Map<string,R>();
+ for(const r of rs){try{out.set(String(r.key).slice(prefix.length),JSON.parse(r.value));}catch{}}
+ return out;
+}
+async function categoryListMenu(api:Api,uid:number){
+ const cs=await channels(),hs=await channelHealthRows();
+ await say(api,uid,"📂 Listes par catégorie\nCrée une liste à partir des canaux de diffusion déjà enregistrés. Les vidéothèques et canaux protégés sont exclus.",kb([...themes.map(t=>[btn(themeNames[t]+" · "+categoryTargets(cs,t,hs).length,"pub:catlist:"+t)]),[btn("Retour","pub:lists")]]));
 }
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
@@ -211,7 +252,7 @@ async function startFilmDraft(api:Api,uid:number,config:R){
 }
 async function showLists(api:Api,uid:number,page=0,query=""){
  const all=sortFavorites(await lists(uid)),ls=searchLists(all,query),p=paginate(ls,page);
- await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish"),btn("📢 Campagnes","pub:campaigns:0")],[btn("Publier dans plusieurs listes","pub:multisend"),btn("🎬 Publier des films","pub:filmchoose:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
+ await say(api,uid,"📋 Tes listes — "+ls.length+"/"+all.length+" · Page "+(p.page+1)+"/"+p.pages+(query?"\nRecherche : "+query:"")+(ls.length?"":"\nAucun résultat."),kb([...p.rows.map(l=>[btn((l.favorite?"⭐ ":"")+(l.protected?"🔒 ":"")+(l.category_rule?"↻ ":"")+l.name+" · "+l.targets.length+" canaux","pub:list:"+l.id)]),...(p.pages>1?[[btn("◀","pub:page:"+Math.max(0,p.page-1)),btn("▶","pub:page:"+(p.page+1))]]:[]),[btn("🔍 Rechercher","pub:searchlist"),btn("Toutes les listes","pub:clearlist")],[btn("⚡ Liste rapide","pub:quicknew"),btn("➕ Créer une liste","pub:new")],[btn("📂 Listes par catégorie","pub:catlists")],[btn("Brouillons","pub:drafts:0"),btn("📊 Tableau de bord","pub:dashboard")],[btn("⚡ Publication rapide","pub:quickpublish"),btn("📢 Campagnes","pub:campaigns:0")],[btn("Publier dans plusieurs listes","pub:multisend"),btn("🎬 Publier des films","pub:filmchoose:0")],[btn("Catégories des canaux","pub:categories:0"),btn("Sauvegardes","pub:backups:0")],[btn("📡 Inventaire et permissions","pub:inventory:0")],[btn("🏠 Menu","pub:menu")]]));
 }
 async function showDrafts(api:Api,uid:number,page=0){
  page=Math.min(10000,Math.max(0,Math.floor(page)||0));const size=10;
@@ -229,8 +270,8 @@ async function showCategories(api:Api,uid:number,page=0){
  await say(api,uid,"Catégories — page "+(p.page+1)+"/"+p.pages+"\nLes catégories automatiques restent indicatives ; tu peux les corriger.",kb([...p.rows.map(c=>[btn((c.category_override?"✓ ":"~ ")+shorten(c.title,32)+" · "+channelTheme(c),"pub:cat:"+String(c.chat_id))]),[...(p.page>0?[btn("◀","pub:categories:"+(p.page-1))]:[]),...(p.page+1<p.pages?[btn("▶","pub:categories:"+(p.page+1))]:[]),btn("Retour","pub:lists")]]));
 }
 async function listMenu(api:Api,uid:number,l:R){
- await say(api,uid,l.name+"\n"+(l.mode==="smart"?"Intelligente":"Simple")+" · "+l.targets.length+" canaux\nNettoyage : "+(l.clean?"oui":"non")+" · Style : "+(l.style?"oui":"non")+(l.mode==="smart"?"\nVidéos : "+(l.hours?l.hours+" h":"permanentes"):""),kb([
- [btn("📤 Publier","pub:send:"+l.id),btn("✏️ Modifier","pub:edit:"+l.id)],...(l.mode==="simple"?[[btn("📢 Créer une campagne","pub:campsend:"+l.id)]]:[]),
+ await say(api,uid,l.name+"\n"+(l.mode==="smart"?"Intelligente":"Simple")+" · "+l.targets.length+" canaux"+(l.category_rule?"\n↻ Dynamique : "+themeNames[l.category_rule]+" · actualisée à chaque utilisation":"")\nNettoyage : "+(l.clean?"oui":"non")+" · Style : "+(l.style?"oui":"non")+(l.mode==="smart"?"\nVidéos : "+(l.hours?l.hours+" h":"permanentes"):""),kb([
+ [btn("📤 Publier","pub:send:"+l.id),l.category_rule?btn("Figer la liste","pub:catfreeze:"+l.id):btn("✏️ Modifier","pub:edit:"+l.id)],...(l.mode==="simple"?[[btn("📢 Créer une campagne","pub:campsend:"+l.id)]]:[]),
  [btn(l.favorite?"Retirer des favoris":"⭐ Ajouter aux favoris","pub:fav:"+l.id+":"+(l.favorite?"0":"1")),btn(l.protected?"🔒 Déverrouiller":"🔒 Protéger","pub:lock:"+l.id+":"+(l.protected?"0":"1"))],[btn("📑 Dupliquer","pub:duplicate:"+l.id),btn("🗑 Supprimer la liste","pub:remove:"+l.id)],[btn("⬅️ Mes listes","pub:lists")]]));
 }
 async function editPanel(api:Api,s:R){
@@ -823,7 +864,8 @@ async function queueDraft(api:Api,uid:number,s:R,auto:boolean){const p=s.payload
    if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
    const config=await snapshotProfiles(uid,p.list);assertContent(p.items,config);preflightTargets(config);
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
-   await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...config,...(bundleDraft(config)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
+   const created=await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...config,...(bundleDraft(config)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
+    if(created.length)await recordListUsage(uid,config);
    await change(s,"idle",{},true);await say(api,uid,auto?"Vérification lancée. La diffusion autorisée démarrera automatiquement si tous les contrôles réussissent.":"Vérification de toutes les destinations lancée. Tu recevras la confirmation finale avant toute diffusion.",kb([[btn("Voir la progression","pub:job:"+s.nonce)]]));
    background(kick(s.nonce));return true;
 }
@@ -903,6 +945,27 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const pending=rows.filter(j=>j.state==="queued"&&!j.paused&&Date.parse(j.run_at)>Date.now()).sort((a,b)=>Date.parse(a.run_at)-Date.parse(b.run_at));
   await say(api,uid,"📊 Tableau de bord — 200 derniers lots maximum\nListes actives : "+ls.length+" · favorites : "+ls.filter(l=>l.favorite).length+"\nCanaux de diffusion vérifiés OK : "+accessible+"/"+cs.filter(c=>c.role==="distribution").length+"\nEn attente : "+count.queued+" · en cours : "+count.running+"\nTerminés : "+count.complete+" · partiels : "+count.partial+"\nÀ vérifier : "+count.review+" · suspendus : "+count.paused+"\nAnnulés : "+count.cancelled+"\nProchaine programmation connue : "+(pending[0]?.run_at||"aucune"),kb([[btn("Actives","pub:active:0"),btn("Historique","pub:history")],[btn("Permissions","pub:inventory:0"),btn("Mes listes","pub:lists")],[btn("Actualiser","pub:dashboard"),btn("Menu","pub:menu")]]));return true;
  }
+ if(raw==="pub:catlists"){await categoryListMenu(api,uid);return true;}
+ const categoryAction=String(raw).match(/^pub:catlist:(films|series|anime|sport|crypto|autre)$/);
+ if(categoryAction){
+  if(s&&s.state!=="idle")throw new Review("Termine ou annule le brouillon actif.");
+  const category=categoryAction[1],all=await channels(),targets=categoryTargets(all,category,await channelHealthRows());
+  if(!targets.length||targets.length>100)throw new Review("Aucun canal éligible ou plus de 100 canaux.");
+  const name=suggestedListName(targets,all,await lists(uid));
+  s=await begin(uid,"category_review",{category,targets,name});
+  await say(api,uid,"📂 "+themeNames[category]+" — "+targets.length+" canaux\n"+all.filter(c=>targets.includes(String(c.chat_id))).slice(0,35).map(c=>shorten(c.title,45)).join("\n")+(targets.length>35?"\n…":"")+"\nFixe : conserve cette sélection. Dynamique : actualise les canaux enregistrés de cette catégorie à chaque utilisation. Le prévol reste obligatoire ; aucune publication maintenant.",kb([[btn("Créer fixe",action(s,"catcreate","fixed")),btn("Créer dynamique",action(s,"catcreate","dynamic"))],[btn("Annuler","pub:cancel")]]));return true;
+ }
+ const freeze=String(raw).match(/^pub:(catfreeze|catfreezeok):([a-f0-9-]{36})$/);
+ if(freeze){
+  if(s&&s.state!=="idle")throw new Review("Termine ou annule le brouillon actif.");
+  const l=await listBy(uid,freeze[2]);if(!l?.category_rule)throw new Review("Liste dynamique indisponible.");
+  if(freeze[1]==="catfreeze"){await say(api,uid,"Figer les "+l.targets.length+" canaux actuels ? Les campagnes ne recevront plus les nouveaux canaux de cette catégorie.",kb([[btn("Confirmer","pub:catfreezeok:"+l.id),btn("Retour","pub:list:"+l.id)]]));return true;}
+  if(!l.targets.length||l.targets.length>100)throw new Review("Nombre de canaux incompatible.");
+  const updated=await db("lists",{id:"eq."+l.id,owner_id:"eq."+uid,active:"eq.true",updated_at:"eq."+l.updated_at},"PATCH",{targets:l.targets,updated_at:now()});
+  if(updated.length!==1)throw new Review("Liste modifiée ; recommence.");
+  await db("settings",{key:"eq."+CATEGORY_RULE+uid+":"+l.id},"DELETE");
+  await say(api,uid,"✅ Liste figée. Les destinataires restent modifiables.");await listMenu(api,uid,updated[0]);return true;
+ }
  if(raw==="pub:quicknew"||raw==="pub:campquick"){
   if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon est ouvert. Termine-le ou annule-le.");return true;}
   s=await begin(uid,"edit",{name:"",mode:"simple",targets:[],clean:false,style:false,silent:false,quick_create:true,...(raw==="pub:campquick"?{campaign_create:true}:{})});
@@ -923,12 +986,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(s&&s.state!=="idle")throw new Review("Termine ou annule ton brouillon actif.");
   s=await begin(uid,"multi_lists",{selected_lists:[],campaign_intent:raw==="pub:campmulti"});await multiListMenu(api,s);return true;
  }
- if(raw==="pub:quickpublish"){
-  const available=sortFavorites(await lists(uid));
-  const last=(await db("settings",{key:"eq.last_publication_list:"+uid,limit:1}))[0]?.value;
-  const recent=available.find(l=>l.id===last);
-  const ordered=recent?[recent,...available.filter(l=>l.id!==last)]:available;
-  await say(api,uid,"⚡ Publication rapide\nChoisis une liste enregistrée. Les réglages sont réutilisés.",kb([...ordered.slice(0,12).map(l=>[btn((l.id===last?"🕘 ":l.favorite?"⭐ ":"")+shorten(l.name,38)+" · "+l.targets.length,"pub:send:"+l.id)]),[btn("Toutes les listes","pub:lists"),btn("Créer une liste","pub:quicknew")],[btn("Plusieurs listes","pub:multisend")]]));return true;
+ const quick=String(raw).match(/^pub:quickpublish(?::(films|series|anime|sport|crypto|autre))?$/);
+ if(quick){
+  const available=await lists(uid),last=(await db("settings",{key:"eq.last_publication_list:"+uid,limit:1}))[0]?.value,usage=await usageRows(uid);
+  const ordered=rankPublicationLists(available,usage,last,quick[1],quick[1]?await channels():[]);
+  await say(api,uid,"⚡ Publication rapide"+(quick[1]?" · "+themeNames[quick[1]]:"")+"\nSuggestions selon la catégorie, les favoris et les utilisations confirmées. Choisis la destination.",kb([...ordered.slice(0,12).map(l=>[btn((l.id===last?"🕘 ":l.favorite?"⭐ ":"")+shorten(l.name,35)+" · "+l.targets.length,"pub:send:"+l.id)]),[btn("Films","pub:quickpublish:films"),btn("Séries","pub:quickpublish:series"),btn("Animés","pub:quickpublish:anime")],[btn("Sport","pub:quickpublish:sport"),btn("Crypto","pub:quickpublish:crypto"),btn("Autres","pub:quickpublish:autre")],[btn("Toutes les listes","pub:lists"),btn("Créer une liste","pub:quicknew")],[btn("Plusieurs listes","pub:multisend")]]));return true;
  }
  if(await campaignEngine.handle(api,uid,s,String(raw)))return true;
  if(raw==="pub:backupnew"){
@@ -1156,7 +1218,8 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(top[1]==="delete"){const rows=await db("lists",{id:"eq."+l.id,owner_id:"eq."+uid,protected:"eq.false",active:"eq.true"},"PATCH",{active:false,updated_at:now()});if(rows.length!==1)throw new Review("Liste protégée ou modifiée.");await showLists(api,uid);return true;}
   if(["edit","duplicate"].includes(top[1])&&s&&s.state!=="idle"){await say(api,uid,"Un brouillon est actif. Termine-le ou annule-le.");return true;}
   if(top[1]==="send"||top[1]==="campsend"){if(top[1]==="campsend"&&l.mode!=="simple")throw new Review("Choisis une liste simple pour la campagne.");if(s&&s.state!=="idle"){await say(api,uid,"Un brouillon existe. Annule-le explicitement avant un nouveau lot.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}s=await begin(uid,"collect",{list:l,items:[],...(top[1]==="campsend"?{campaign_intent:true}:{})});try{await db("settings",{on_conflict:"key"},"POST",{key:"last_publication_list:"+uid,value:l.id},"resolution=merge-duplicates,return=minimal");}catch{console.warn("cinex_last_list_not_saved");}await say(api,uid,"Envoie les contenus pour "+l.name+". "+(l.mode==="smart"?"Affiche puis vidéo(s), répète pour chaque œuvre.":"Texte, photo, vidéo ou document. /bouton Nom | https://adresse pour ajouter un bouton au dernier message.")+"\nTermine lorsque tout est envoyé.",kb([[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("❌ Annuler","pub:cancel")]]));return true;}
-  const p={...l};delete p.owner_id;delete p.updated_at;delete p.active;
+  if(l.category_rule&&top[1]==="edit")throw new Review("Fige la liste dynamique avant de modifier ses destinataires.");
+  const p={...l};delete p.owner_id;delete p.updated_at;delete p.active;delete p.category_rule;
   if(top[1]==="duplicate"){delete p.id;p.favorite=false;p.protected=false;p.name=shorten(l.name,52)+" copie";}s=await begin(uid,"edit",p);await editPanel(api,s);return true;
  }
  if(!s){if(!relevant)return false;await say(api,uid,"Ouvre /listes pour commencer.");return true;}
@@ -1227,6 +1290,18 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(a&&a[1]!==nonce(s)){await say(api,uid,"Ce menu a expiré. Ouvre /listes.");return true;}
  if(a){
   const op=a[2],v=a[3]||"",p=s.payload;
+  if(s.state==="category_review"&&op==="catcreate"&&["fixed","dynamic"].includes(v)){
+   const targets=categoryTargets(await channels(),p.category,await channelHealthRows());
+   if(!targets.length||targets.length>100||JSON.stringify(targets)!==JSON.stringify(p.targets))throw new Review("La catégorie a changé ; ouvre de nouveau le menu.");
+   const data={id:s.nonce,owner_id:uid,name:p.name,mode:"simple",targets,archive_chat:null,hours:null,clean:false,style:false,silent:false,favorite:false,protected:false,updated_at:now()};
+   const written=await db("lists",{on_conflict:"id"},"POST",data,"resolution=ignore-duplicates,return=representation"),l=written[0]||await listBy(uid,s.nonce);
+   if(!l||!eq(l.owner_id,uid)||l.mode!=="simple"||l.name!==p.name||JSON.stringify(l.targets.map(String).sort())!==JSON.stringify(targets))throw new Review("Création non confirmée.");
+   if(v==="dynamic"){
+    const r=await db("settings",{on_conflict:"key"},"POST",{key:CATEGORY_RULE+uid+":"+l.id,value:p.category},"resolution=merge-duplicates,return=representation");
+    if(r.length!==1)throw new Review("Liste créée, règle dynamique non confirmée. Réessaie.");
+   }
+   await change(s,"idle",{},true);await say(api,uid,"✅ Liste "+(v==="dynamic"?"dynamique":"fixe")+" créée.");await listMenu(api,uid,(await listBy(uid,l.id))!);return true;
+  }
   if(s.state==="mutation_choose"&&op==="mutpage"){
    const pg=paginate<string>(p.keys.map(String),Number(v)||0,10);
    await say(api,uid,"Choisis le contenu à modifier.",kb([...pg.rows.map((key:string,i:number)=>[btn("Contenu "+key,action(s,"mutselect",String(pg.page*10+i)))]),[...(pg.page>0?[btn("◀",action(s,"mutpage",String(pg.page-1)))]:[]),...(pg.page+1<pg.pages?[btn("▶",action(s,"mutpage",String(pg.page+1)))]:[])],[btn("Annuler","pub:cancel")]]));return true;
