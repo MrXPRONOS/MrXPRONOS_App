@@ -1,5 +1,64 @@
 [
   {
+    "slug": "013ea8eb0a10de80",
+    "title": "Bayern : Vincent Kompany enrage après la blessure de Jonas Urbig",
+    "summary": "Vincent Kompany n’a pas caché sa colère après la rencontre de Coupe d’Allemagne entre le Bayern Munich et le Hertha Berlin. Le technicien belge a particulièrement regretté le geste de l’attaquant (…)",
+    "summary_short": "Vincent Kompany n’a pas caché sa colère après la rencontre de Coupe d’Allemagne entre le Bayern Munich et le Hertha Berlin. Le technicien belge a particulièrement regretté le geste de l’attaquant (…)",
+    "content": "Vincent Kompany n’a pas caché sa colère après la rencontre de Coupe d’Allemagne entre le Bayern Munich et le Hertha Berlin. Le technicien belge a particulièrement regretté le geste de l’attaquant (…)",
+    "paragraphs": [
+      "Vincent Kompany n’a pas caché sa colère après la rencontre de Coupe d’Allemagne entre le Bayern Munich et le Hertha Berlin. Le technicien belge a particulièrement regretté le geste de l’attaquant (…)"
+    ],
+    "key_points": [
+      "Vincent Kompany n’a pas caché sa colère après la rencontre de Coupe d’Allemagne entre le Bayern Munich et le Hertha Berlin.",
+      "Le technicien belge a particulièrement regretté le geste de l’attaquant (…)"
+    ],
+    "telegram_summary": "Vincent Kompany n’a pas caché sa colère après la rencontre de Coupe d’Allemagne entre le Bayern Munich et le Hertha Berlin. Le technicien belge a particulièrement regretté le geste de l’attaquant (…)",
+    "link": "https://www.footmercato.net/a1086900443856589743-bayern-vincent-kompany-enrage-apres-la-blessure-de-jonas-urbig",
+    "source_url": "https://www.footmercato.net/a1086900443856589743-bayern-vincent-kompany-enrage-apres-la-blessure-de-jonas-urbig",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=013ea8eb0a10de80",
+    "published": "2026-12-02T07:36:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten079384.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten079384.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50312241",
+      "url": "https://www.espn.com/soccer/story/_/id/50312241/bayern-munich-vincent-kompany-hospital-discharged",
+      "published": "2026-10-29T01:01:52Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bayern",
+        "kompany",
+        "vincent"
+      ],
+      "topics": [],
+      "teams": [
+        "Bayern Munich"
+      ],
+      "athletes": [],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "009b1d12757c98c4",
     "title": "Atlético de Madrid : le curieux nouveau message de Julián Alvarez au FC Barcelone",
     "summary": "À quelques heures des retrouvailles avec le FC Barcelone en Copa del Rey, Julián Alvarez a envoyé un message clair aux Blaugranas. L’attaquant de l’Atlético a ciblé leurs faiblesses défensives, loin (…)",
@@ -33,6 +92,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "ba2f1c9c310364dc",
+    "title": "Mercato - OM : le constat terrible sur une possible offre pour Gouiri",
+    "summary": "Installé sur le podium de Ligue 1, l'Olympique de Marseille retrouve des couleurs, mais sa situation financière pourrait pousser le club à revoir ses plans lors du prochain mercato hivernal.",
+    "summary_short": "Installé sur le podium de Ligue 1, l'Olympique de Marseille retrouve des couleurs, mais sa situation financière pourrait pousser le club à revoir ses plans lors du prochain mercato hivernal.",
+    "content": "Installé sur le podium de Ligue 1, l'Olympique de Marseille retrouve des couleurs, mais sa situation financière pourrait pousser le club à revoir ses plans lors du prochain mercato hivernal.",
+    "paragraphs": [
+      "Installé sur le podium de Ligue 1, l'Olympique de Marseille retrouve des couleurs, mais sa situation financière pourrait pousser le club à revoir ses plans lors du prochain mercato hivernal."
+    ],
+    "key_points": [
+      "Installé sur le podium de Ligue 1, l'Olympique de Marseille retrouve des couleurs, mais sa situation financière pourrait pousser le club à revoir ses plans lors du prochain mercato hivernal."
+    ],
+    "telegram_summary": "Installé sur le podium de Ligue 1, l'Olympique de Marseille retrouve des couleurs, mais sa situation financière pourrait pousser le club à revoir ses plans lors du prochain mercato hivernal.",
+    "link": "https://www.onzemondial.com/mercato-om-le-constat-terrible-sur-une-possible-offre-pour-gouiri-1012682",
+    "source_url": "https://www.onzemondial.com/mercato-om-le-constat-terrible-sur-une-possible-offre-pour-gouiri-1012682",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ba2f1c9c310364dc",
+    "published": "2026-12-02T07:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012682/411962/1200-L-mercato-om-le-constat-terrible-sur-une-possible-offre-pour-gouiri.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012682/411962/1200-L-mercato-om-le-constat-terrible-sur-une-possible-offre-pour-gouiri.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "6ed491d97348a655",
@@ -192,7 +285,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -397,7 +490,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -564,7 +657,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -640,6 +733,108 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "b07d61bedffe9612",
+    "title": "Bayern Munich : grosse inquiétude pour Upamecano, l'hécatombe continue en Bavière",
+    "summary": "Malgré sa large victoire face au Hertha Berlin (6-1), le Bayern Munich a encore vu son infirmerie se remplir avec les sorties sur blessure de Jonas Urbig et Dayot Upamecano.",
+    "summary_short": "Malgré sa large victoire face au Hertha Berlin (6-1), le Bayern Munich a encore vu son infirmerie se remplir avec les sorties sur blessure de Jonas Urbig et Dayot Upamecano.",
+    "content": "Malgré sa large victoire face au Hertha Berlin (6-1), le Bayern Munich a encore vu son infirmerie se remplir avec les sorties sur blessure de Jonas Urbig et Dayot Upamecano.",
+    "paragraphs": [
+      "Malgré sa large victoire face au Hertha Berlin (6-1), le Bayern Munich a encore vu son infirmerie se remplir avec les sorties sur blessure de Jonas Urbig et Dayot Upamecano."
+    ],
+    "key_points": [
+      "Malgré sa large victoire face au Hertha Berlin (6-1), le Bayern Munich a encore vu son infirmerie se remplir avec les sorties sur blessure de Jonas Urbig et Dayot Upamecano."
+    ],
+    "telegram_summary": "Malgré sa large victoire face au Hertha Berlin (6-1), le Bayern Munich a encore vu son infirmerie se remplir avec les sorties sur blessure de Jonas Urbig et Dayot Upamecano.",
+    "link": "https://www.onzemondial.com/bundesliga/bayern-munich-grosse-inquietude-pour-upamecano-lhecatombe-continue-en-baviere-1012688",
+    "source_url": "https://www.onzemondial.com/bundesliga/bayern-munich-grosse-inquietude-pour-upamecano-lhecatombe-continue-en-baviere-1012688",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b07d61bedffe9612",
+    "published": "2026-12-02T07:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012688/411964/1200-L-bayern-munich-grosse-inquitude-pour-upamecano-l-hcatombe-continue-en-bavire.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012688/411964/1200-L-bayern-munich-grosse-inquitude-pour-upamecano-l-hcatombe-continue-en-bavire.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "e71113a3a35adaaf",
+    "title": "Real Madrid : \"Je ne peux pas être plus fier d'elle\", Kylian Mbappé défend sa compagne Ester Exposito, critiquée par un streamer espagnol",
+    "summary": "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire…",
+    "summary_short": "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire…",
+    "content": "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire…",
+    "paragraphs": [
+      "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire…"
+    ],
+    "key_points": [
+      "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire…"
+    ],
+    "telegram_summary": "Kylian Mbappé a pris publiquement la parole, mardi soir, sur son compte X, pour soutenir sa compagne, l'actrice espagnole Ester Exposito, cible des remarques sexistes d'un streamer après la victoire…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-je-ne-peux-pas-etre-plus-fier-d-elle-kylian-mbappe-defend-sa-compagne-ester-exposito-critiquee-par-un-streamer-espagnol-547691.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-je-ne-peux-pas-etre-plus-fier-d-elle-kylian-mbappe-defend-sa-compagne-ester-exposito-critiquee-par-un-streamer-espagnol-547691.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e71113a3a35adaaf",
+    "published": "2026-12-02T07:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/uefa-nations-league/2026/une/nations-league-20261115222217-6243.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/uefa-nations-league/2026/une/nations-league-20261115222217-6243.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "67000576c07f4c02",
+    "title": "Lack of cutting edge proves costly for 'surprised' Scotland",
+    "summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+    "summary_short": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+    "content": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+    "paragraphs": [
+      "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display."
+    ],
+    "key_points": [
+      "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display."
+    ],
+    "telegram_summary": "Scotland fell to 2-0 defeat in the first leg of their World Cup play-off against Sweden, but captain for the night Erin Cuthbert is defiant and taking comfort from a dominant first-half display.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmqj5gqzw1vqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67000576c07f4c02",
+    "published": "2026-12-02T07:11:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a43c/live/afffa750-edef-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a43c/live/afffa750-edef-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "54ce45ed7bab9413",
@@ -760,7 +955,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -860,7 +1055,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1197,7 +1392,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1329,7 +1524,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1600,7 +1795,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1933,7 +2128,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2169,208 +2364,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
+      "checked_at": "2026-12-02T07:39:54.772421+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "afaf6269f40d55c3",
-    "title": "Barça - Atlético Madrid : quel accueil pour Julian Alvarez au Camp Nou ?",
-    "summary": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
-    "summary_short": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
-    "content": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
-    "paragraphs": [
-      "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez."
-    ],
-    "key_points": [
-      "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga.",
-      "Avec un joueur au centre des débats : Julian Alvarez."
-    ],
-    "telegram_summary": "Le FC Barcelone et l'Atlético Madrid se retrouvent ce mercredi soir (21h30) au Camp Nou en match avancé de la 23e journée de Liga. Avec un joueur au centre des débats : Julian Alvarez.",
-    "link": "https://www.onzemondial.com/liga/barca-atletico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou-1012560",
-    "source_url": "https://www.onzemondial.com/liga/barca-atletico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou-1012560",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afaf6269f40d55c3",
-    "published": "2026-12-01T21:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012560/411931/1200-L-bara-atltico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012560/411931/1200-L-bara-atltico-madrid-quel-accueil-pour-julian-alvarez-au-camp-nou.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "84c9681b1da3ba03",
-    "title": "Republic of Ireland's first-leg display 'deserves credit' - Ward",
-    "summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
-    "summary_short": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
-    "content": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
-    "paragraphs": [
-      "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland."
-    ],
-    "key_points": [
-      "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland."
-    ],
-    "telegram_summary": "Republic of Ireland boss Carla Ward says her side \"dug deep and stuck together\" in their 1-0 Women's World Cup play-off first leg victory against Poland.",
-    "link": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/articles/cwvg2k15nve0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84c9681b1da3ba03",
-    "published": "2026-12-01T21:24:15+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab7a/live/e01f52a0-edc7-11f1-b7a3-452f692948d0.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "a76ce315f60f781f",
-    "title": "El Xokas fracasse Kylian Mbappé en retour",
-    "summary": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
-    "summary_short": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
-    "content": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
-    "paragraphs": [
-      "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)"
-    ],
-    "key_points": [
-      "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)"
-    ],
-    "telegram_summary": "« Quand je vois le type de personne qui la critiquent, je ne peux pas être plus fier d’elle », avait écrit Kylian Mbappé sous une vidéo d’El Xokas, streamer espagnol, qui s’en était pris à sa copine (…)",
-    "link": "https://www.footmercato.net/a307262781446134998-el-xokas-fracasse-kylian-mbappe-en-retour",
-    "source_url": "https://www.footmercato.net/a307262781446134998-el-xokas-fracasse-kylian-mbappe-en-retour",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a76ce315f60f781f",
-    "published": "2026-12-01T21:19:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappevinicius-6ad92d5967551.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappevinicius-6ad92d5967551.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "000dbd0fd587f35e",
-    "title": "OL : Le porte-parole du syndicat des arbitres réclame une sanction exemplaire contre Matthieu Louis-Jean !",
-    "summary": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
-    "summary_short": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
-    "content": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
-    "paragraphs": [
-      "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL."
-    ],
-    "key_points": [
-      "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL."
-    ],
-    "telegram_summary": "Olivier Lamarre, le porte-parole du Syndicat des Arbitres du Football d'Élite (SAFE), réclame une sanction exemplaire contre Matthieu Louis-Jean, le directeur sportif de l'OL.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-porte-parole-du-syndicat-des-arbitres-reclame-une-sanction-exemplaire-contre-matthieu-louis-jean-547677.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-porte-parole-du-syndicat-des-arbitres-reclame-une-sanction-exemplaire-contre-matthieu-louis-jean-547677.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=000dbd0fd587f35e",
-    "published": "2026-12-01T21:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260302092742-9348.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260302092742-9348.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "44bc9ce859ff14fa",
-    "title": "Real Madrid : c’est le chaos autour de Jude Bellingham",
-    "summary": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
-    "summary_short": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
-    "content": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
-    "paragraphs": [
-      "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)"
-    ],
-    "key_points": [
-      "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)"
-    ],
-    "telegram_summary": "Alors que le Real Madrid va défier la Real Sociedad mercredi (19h), le club de la capitale espagnole ne sait toujours pas s’il pourra compter sur Jude Bellingham ou non.Une fois n’est pas coutume, (…)",
-    "link": "https://www.footmercato.net/a3028168913224116566-real-madrid-cest-le-chaos-autour-de-jude-bellingham",
-    "source_url": "https://www.footmercato.net/a3028168913224116566-real-madrid-cest-le-chaos-autour-de-jude-bellingham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44bc9ce859ff14fa",
-    "published": "2026-12-01T21:12:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine485116-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine485116-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50554950",
-      "url": "https://www.espn.com/video/clip/_/id/50554950/bellingham-espi-rescue-real-madrid-mbappe-missed-penalty",
-      "published": "2026-11-21T22:42:56Z",
-      "score": 0.25,
-      "matched_terms": [
-        "bellingham",
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Celta Vigo",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-02T07:10:04.885279+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
