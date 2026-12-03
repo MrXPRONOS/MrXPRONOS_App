@@ -122,7 +122,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -255,7 +255,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -353,7 +353,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -463,41 +463,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "739811eb80d7464e",
-    "title": "MU : Mauricio Pochettino réalise le pire départ depuis 105 ans",
-    "summary": "Les débuts de Mauricio Pochettino sur le banc de Manchester United virent au cauchemar. Battus par Liverpool et Brentford sur le même score (4-0), les Red Devils ont concédé une troisième défaite (…)",
-    "summary_short": "Les débuts de Mauricio Pochettino sur le banc de Manchester United virent au cauchemar. Battus par Liverpool et Brentford sur le même score (4-0), les Red Devils ont concédé une troisième défaite (…)",
-    "content": "Les débuts de Mauricio Pochettino sur le banc de Manchester United virent au cauchemar. Battus par Liverpool et Brentford sur le même score (4-0), les Red Devils ont concédé une troisième défaite (…)",
-    "paragraphs": [
-      "Les débuts de Mauricio Pochettino sur le banc de Manchester United virent au cauchemar. Battus par Liverpool et Brentford sur le même score (4-0), les Red Devils ont concédé une troisième défaite (…)"
-    ],
-    "key_points": [
-      "Les débuts de Mauricio Pochettino sur le banc de Manchester United virent au cauchemar.",
-      "Battus par Liverpool et Brentford sur le même score (4-0), les Red Devils ont concédé une troisième défaite (…)"
-    ],
-    "telegram_summary": "Les débuts de Mauricio Pochettino sur le banc de Manchester United virent au cauchemar. Battus par Liverpool et Brentford sur le même score (4-0), les Red Devils ont concédé une troisième défaite (…)",
-    "link": "https://www.footmercato.net/a281921225200542605-mu-mauricio-pochettino-realise-le-pire-depart-depuis-105-ans",
-    "source_url": "https://www.footmercato.net/a281921225200542605-mu-mauricio-pochettino-realise-le-pire-depart-depuis-105-ans",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=739811eb80d7464e",
-    "published": "2026-12-03T07:31:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "43aaf0c0228868d0",
@@ -773,7 +738,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -940,13 +905,312 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "87d7e0499633e724",
+    "title": "Plus de 400 passes et 100% de possession : le dernier quart d’heure lunaire entre Mirassol et le Grêmio au Brésil",
+    "summary": "Jogo bonito. Avis aux amateurs de la possession de balle : vous allez aimer cette séquence. On jouait mercredi soir…",
+    "summary_short": "Jogo bonito. Avis aux amateurs de la possession de balle : vous allez aimer cette séquence. On jouait mercredi soir…",
+    "content": "Jogo bonito. Avis aux amateurs de la possession de balle : vous allez aimer cette séquence. On jouait mercredi soir…",
+    "paragraphs": [
+      "Jogo bonito. Avis aux amateurs de la possession de balle : vous allez aimer cette séquence. On jouait mercredi soir…"
+    ],
+    "key_points": [
+      "Avis aux amateurs de la possession de balle : vous allez aimer cette séquence."
+    ],
+    "telegram_summary": "Jogo bonito. Avis aux amateurs de la possession de balle : vous allez aimer cette séquence. On jouait mercredi soir…",
+    "link": "https://www.sofoot.com/breves/plus-de-400-passes-et-100-de-possession-le-dernier-quart-dheure-lunaire-entre-mirassol-et-le-gremio-au-bresil",
+    "source_url": "https://www.sofoot.com/breves/plus-de-400-passes-et-100-de-possession-le-dernier-quart-dheure-lunaire-entre-mirassol-et-le-gremio-au-bresil",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87d7e0499633e724",
+    "published": "2026-12-03T12:08:31+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03125923/15482116.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03125923/15482116.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "ced9b56cd5f2b56d",
+    "title": "Tirage au sort de l’Euro 2028 : ce qui attend l’équipe de France",
+    "summary": "La route vers l’Euro 2028 débute ce week-end, avec le tirage au sort des éliminatoires. 54 sélections vont découvrir leur groupe. L’équipe de France est tête de série, mais le contexte de ces (…)",
+    "summary_short": "La route vers l’Euro 2028 débute ce week-end, avec le tirage au sort des éliminatoires. 54 sélections vont découvrir leur groupe. L’équipe de France est tête de série, mais le contexte de ces (…)",
+    "content": "La route vers l’Euro 2028 débute ce week-end, avec le tirage au sort des éliminatoires. 54 sélections vont découvrir leur groupe. L’équipe de France est tête de série, mais le contexte de ces (…)",
+    "paragraphs": [
+      "La route vers l’Euro 2028 débute ce week-end, avec le tirage au sort des éliminatoires. 54 sélections vont découvrir leur groupe. L’équipe de France est tête de série, mais le contexte de ces (…)"
+    ],
+    "key_points": [
+      "La route vers l’Euro 2028 débute ce week-end, avec le tirage au sort des éliminatoires.",
+      "54 sélections vont découvrir leur groupe.",
+      "L’équipe de France est tête de série, mais le contexte de ces (…)"
+    ],
+    "telegram_summary": "La route vers l’Euro 2028 débute ce week-end, avec le tirage au sort des éliminatoires. 54 sélections vont découvrir leur groupe. L’équipe de France est tête de série, mais le contexte de ces (…)",
+    "link": "https://www.footmercato.net/a7787470048126128404-tirage-au-sort-de-leuro-2028-ce-qui-attend-lequipe-de-france",
+    "source_url": "https://www.footmercato.net/a7787470048126128404-tirage-au-sort-de-leuro-2028-ce-qui-attend-lequipe-de-france",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ced9b56cd5f2b56d",
+    "published": "2026-12-03T12:01:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/euro-2028.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/euro-2028.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "d7b485fc98db9c43",
+    "title": "Barça - Atlético Madrid au Camp Nou en Liga : des airs de Bordeaux - OM ?",
+    "summary": "L'Atlético Madrid est maudit face au FC Barcelone au Camp Nou en Liga. Les statistiques sont cauchemardesques pour les Colchoneros et pour Diego Simeone, incapable de l'emporter dans la mythique enceinte catalane en championnat.",
+    "summary_short": "L'Atlético Madrid est maudit face au FC Barcelone au Camp Nou en Liga. Les statistiques sont cauchemardesques pour les Colchoneros et pour Diego Simeone, incapable de l'emporter dans la mythique enceinte catalane en championnat.",
+    "content": "L'Atlético Madrid est maudit face au FC Barcelone au Camp Nou en Liga. Les statistiques sont cauchemardesques pour les Colchoneros et pour Diego Simeone, incapable de l'emporter dans la mythique enceinte catalane en championnat.",
+    "paragraphs": [
+      "L'Atlético Madrid est maudit face au FC Barcelone au Camp Nou en Liga. Les statistiques sont cauchemardesques pour les Colchoneros et pour Diego Simeone, incapable de l'emporter dans la mythique enceinte catalane en championnat."
+    ],
+    "key_points": [
+      "L'Atlético Madrid est maudit face au FC Barcelone au Camp Nou en Liga.",
+      "Les statistiques sont cauchemardesques pour les Colchoneros et pour Diego Simeone, incapable de l'emporter dans la mythique enceinte catalane en championnat."
+    ],
+    "telegram_summary": "L'Atlético Madrid est maudit face au FC Barcelone au Camp Nou en Liga. Les statistiques sont cauchemardesques pour les Colchoneros et pour Diego Simeone, incapable de l'emporter dans la mythique enceinte catalane en championnat.",
+    "link": "https://www.onzemondial.com/liga/barca-atletico-madrid-au-camp-nou-en-liga-des-airs-de-bordeaux-om-1012954",
+    "source_url": "https://www.onzemondial.com/liga/barca-atletico-madrid-au-camp-nou-en-liga-des-airs-de-bordeaux-om-1012954",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7b485fc98db9c43",
+    "published": "2026-12-03T12:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012954/412030/1200-L-bara-atltico-madrid-au-camp-nou-en-liga-des-airs-de-bordeaux-om.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012954/412030/1200-L-bara-atltico-madrid-au-camp-nou-en-liga-des-airs-de-bordeaux-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50668115",
+      "url": "https://www.espn.com/video/clip/_/id/50668115/barcelona-downs-atletico-madrid-2-1-home",
+      "published": "2026-12-02T23:28:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "atletico",
+        "madrid"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Barcelona"
+      ],
+      "athletes": [
+        "Arnau Ortiz",
+        "Jonathan David",
+        "Karim Adeyemi",
+        "Lamine Yamal",
+        "Raphinha",
+        "Robin Le Normand"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4344f206193cf81d",
+    "title": "Canal+ fait l’impasse sur l’appel d’offres de la Ligue 1",
+    "summary": "Canal+ ne sera pas candidat à l’acquisition des droits télévisés de la Ligue 1 pour la période 2027-2032. Alors que les diffuseurs avaient jusqu’à ce jeudi matin, à 10 heures, pour transmettre leurs (…)",
+    "summary_short": "Canal+ ne sera pas candidat à l’acquisition des droits télévisés de la Ligue 1 pour la période 2027-2032. Alors que les diffuseurs avaient jusqu’à ce jeudi matin, à 10 heures, pour transmettre leurs (…)",
+    "content": "Canal+ ne sera pas candidat à l’acquisition des droits télévisés de la Ligue 1 pour la période 2027-2032. Alors que les diffuseurs avaient jusqu’à ce jeudi matin, à 10 heures, pour transmettre leurs (…)",
+    "paragraphs": [
+      "Canal+ ne sera pas candidat à l’acquisition des droits télévisés de la Ligue 1 pour la période 2027-2032. Alors que les diffuseurs avaient jusqu’à ce jeudi matin, à 10 heures, pour transmettre leurs (…)"
+    ],
+    "key_points": [
+      "Canal+ ne sera pas candidat à l’acquisition des droits télévisés de la Ligue 1 pour la période 2027-2032.",
+      "Alors que les diffuseurs avaient jusqu’à ce jeudi matin, à 10 heures, pour transmettre leurs (…)"
+    ],
+    "telegram_summary": "Canal+ ne sera pas candidat à l’acquisition des droits télévisés de la Ligue 1 pour la période 2027-2032. Alors que les diffuseurs avaient jusqu’à ce jeudi matin, à 10 heures, pour transmettre leurs (…)",
+    "link": "https://www.footmercato.net/a2951620731952892152-canal-fait-limpasse-sur-lappel-doffres-de-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a2951620731952892152-canal-fait-limpasse-sur-lappel-doffres-de-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4344f206193cf81d",
+    "published": "2026-12-03T11:58:42+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/media/un-micro-de-canal-lors-d-un-match-de-ligue-1-277713.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/media/un-micro-de-canal-lors-d-un-match-de-ligue-1-277713.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ac0e4b3249f1339c",
+    "title": "Canal+, Disney, Bein Sports… Les prétendants pour les droits TV de la Ligue 1 sont connus",
+    "summary": "Les jeux sont faits. Ce jeudi matin prenait fin l’appel d’offres pour les droits TV de…",
+    "summary_short": "Les jeux sont faits. Ce jeudi matin prenait fin l’appel d’offres pour les droits TV de…",
+    "content": "Les jeux sont faits. Ce jeudi matin prenait fin l’appel d’offres pour les droits TV de…",
+    "paragraphs": [
+      "Les jeux sont faits. Ce jeudi matin prenait fin l’appel d’offres pour les droits TV de…"
+    ],
+    "key_points": [
+      "Ce jeudi matin prenait fin l’appel d’offres pour les droits TV de…"
+    ],
+    "telegram_summary": "Les jeux sont faits. Ce jeudi matin prenait fin l’appel d’offres pour les droits TV de…",
+    "link": "https://www.sofoot.com/breves/canal-disney-bein-sports-les-pretendants-pour-les-droits-tv-de-la-ligue-1-sont-connus",
+    "source_url": "https://www.sofoot.com/breves/canal-disney-bein-sports-les-pretendants-pour-les-droits-tv-de-la-ligue-1-sont-connus",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac0e4b3249f1339c",
+    "published": "2026-12-03T11:53:25+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03125212/15466473.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03125212/15466473.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "87bfc6353addec4a",
+    "title": "Manchester United : Pochettino, par ici le théâtre des cauchemars...",
+    "summary": "Malgré l'arrivée du manager Mauricio Pochettino, Manchester United poursuit sa descente aux enfers. Le technicien argentin ré...",
+    "summary_short": "Malgré l'arrivée du manager Mauricio Pochettino, Manchester United poursuit sa descente aux enfers. Le technicien argentin ré...",
+    "content": "Malgré l'arrivée du manager Mauricio Pochettino, Manchester United poursuit sa descente aux enfers. Le technicien argentin ré...",
+    "paragraphs": [
+      "Malgré l'arrivée du manager Mauricio Pochettino, Manchester United poursuit sa descente aux enfers. Le technicien argentin ré..."
+    ],
+    "key_points": [
+      "Malgré l'arrivée du manager Mauricio Pochettino, Manchester United poursuit sa descente aux enfers."
+    ],
+    "telegram_summary": "Malgré l'arrivée du manager Mauricio Pochettino, Manchester United poursuit sa descente aux enfers. Le technicien argentin ré...",
+    "link": "https://m.maxifoot.fr/football/article-66750.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66750.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87bfc6353addec4a",
+    "published": "2026-12-03T11:48:20+00:00",
+    "image": "https://photo.maxifoot.fr/pochettino-91.jpg",
+    "source_image": "https://photo.maxifoot.fr/pochettino-91.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50591416",
+      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
+      "published": "2026-11-25T09:47:58Z",
+      "score": 0.429,
+      "matched_terms": [
+        "manchester",
+        "pochettino",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "677a731e853b5082",
+    "title": "Argentine : Boca Juniors remporte son troisième trophée de la saison après sa victoire en finale de la Copa Argentina",
+    "summary": "L’Argentine est bleue et jaune. Boca Juniors est inarrêtable en ce moment. Un, deux et trois zéro dans la nuit…",
+    "summary_short": "L’Argentine est bleue et jaune. Boca Juniors est inarrêtable en ce moment. Un, deux et trois zéro dans la nuit…",
+    "content": "L’Argentine est bleue et jaune. Boca Juniors est inarrêtable en ce moment. Un, deux et trois zéro dans la nuit…",
+    "paragraphs": [
+      "L’Argentine est bleue et jaune. Boca Juniors est inarrêtable en ce moment. Un, deux et trois zéro dans la nuit…"
+    ],
+    "key_points": [
+      "Boca Juniors est inarrêtable en ce moment.",
+      "Un, deux et trois zéro dans la nuit…"
+    ],
+    "telegram_summary": "L’Argentine est bleue et jaune. Boca Juniors est inarrêtable en ce moment. Un, deux et trois zéro dans la nuit…",
+    "link": "https://www.sofoot.com/breves/argentine-boca-juniors-remporte-son-troisieme-trophee-de-la-saison-apres-sa-victoire-en-finale-de-la-copa-argentina",
+    "source_url": "https://www.sofoot.com/breves/argentine-boca-juniors-remporte-son-troisieme-trophee-de-la-saison-apres-sa-victoire-en-finale-de-la-copa-argentina",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=677a731e853b5082",
+    "published": "2026-12-03T11:45:04+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03124616/15378632.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03124616/15378632.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "af380f79e9c5a55b",
@@ -1001,7 +1265,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1062,13 +1326,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "1df60e6f47c98127",
+    "title": "L’ancien de l’OM Facundo Medina a pété les plombs ce mercredi face au RB Leipzig",
+    "summary": "Complètement disjoncté. Le huitième de finale de coupe d’Allemagne opposant le Bayer Leverkusen au RB Leipzig, ce mercredi,…",
+    "summary_short": "Complètement disjoncté. Le huitième de finale de coupe d’Allemagne opposant le Bayer Leverkusen au RB Leipzig, ce mercredi,…",
+    "content": "Complètement disjoncté. Le huitième de finale de coupe d’Allemagne opposant le Bayer Leverkusen au RB Leipzig, ce mercredi,…",
+    "paragraphs": [
+      "Complètement disjoncté. Le huitième de finale de coupe d’Allemagne opposant le Bayer Leverkusen au RB Leipzig, ce mercredi,…"
+    ],
+    "key_points": [
+      "Le huitième de finale de coupe d’Allemagne opposant le Bayer Leverkusen au RB Leipzig, ce mercredi,…"
+    ],
+    "telegram_summary": "Complètement disjoncté. Le huitième de finale de coupe d’Allemagne opposant le Bayer Leverkusen au RB Leipzig, ce mercredi,…",
+    "link": "https://www.sofoot.com/breves/lancien-de-lom-facundo-medina-a-pete-les-plombs-ce-mercredi-face-au-rb-leipzig",
+    "source_url": "https://www.sofoot.com/breves/lancien-de-lom-facundo-medina-a-pete-les-plombs-ce-mercredi-face-au-rb-leipzig",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1df60e6f47c98127",
+    "published": "2026-12-03T11:23:36+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03124331/15483087.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03124331/15483087.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "d3622f3bfb1ea2da",
@@ -1160,7 +1458,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1852,29 +2150,31 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50652057",
-      "url": "https://www.espn.com/soccer/story/_/id/50652057/enzo-maresca-man-city-arsenal-var-decisions",
-      "published": "2026-12-01T11:51:04Z",
-      "score": 0.231,
+      "article_id": "50586567",
+      "url": "https://www.espn.com/soccer/story/_/id/50586567/rayan-cherki-man-city-goal-napoli-champions-league",
+      "published": "2026-11-24T23:52:03Z",
+      "score": 0.2,
       "matched_terms": [
+        "cherki",
         "city",
-        "enzo",
-        "maresca"
+        "rayan"
       ],
       "topics": [
         "news"
       ],
       "teams": [
-        "Arsenal",
-        "Manchester City"
+        "Manchester City",
+        "Napoli"
       ],
-      "athletes": [],
+      "athletes": [
+        "Rayan Cherki"
+      ],
       "leagues": [
-        "English Premier League",
-        "Soccer"
+        "Soccer",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2068,7 +2368,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
+      "checked_at": "2026-12-03T12:10:23.812345+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2109,299 +2409,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "54756ed2edc646e4",
-    "title": "Premier League – Malgré un nouvelle défaite, Mauricio Pochettino tente de relativiser la situation de Manchester United",
-    "summary": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
-    "summary_short": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
-    "content": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
-    "paragraphs": [
-      "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…"
-    ],
-    "key_points": [
-      "En conférence de presse après la nouvelle débâcle de Manchester United, cette…"
-    ],
-    "telegram_summary": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
-    "link": "https://www.sofoot.com/breves/premier-league-malgre-un-nouvelle-defaite-mauricio-pochettino-tente-de-relativiser-la-situation-de-manchester-united",
-    "source_url": "https://www.sofoot.com/breves/premier-league-malgre-un-nouvelle-defaite-mauricio-pochettino-tente-de-relativiser-la-situation-de-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54756ed2edc646e4",
-    "published": "2026-12-03T08:59:07+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03093510/15477436.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03093510/15477436.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50591416",
-      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
-      "published": "2026-11-25T09:47:58Z",
-      "score": 0.308,
-      "matched_terms": [
-        "manchester",
-        "pochettino",
-        "situation",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "63ea5305da459c00",
-    "title": "Bayer Leverkusen : Facundo Medina perd son sang-froid et provoque une scène surréaliste en Coupe d'Allemagne",
-    "summary": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
-    "summary_short": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
-    "content": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
-    "paragraphs": [
-      "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig."
-    ],
-    "key_points": [
-      "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig."
-    ],
-    "telegram_summary": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-perd-son-sang-froid-et-provoque-une-scene-surrealiste-en-coupe-d-allemagne-547783.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-perd-son-sang-froid-et-provoque-une-scene-surrealiste-en-coupe-d-allemagne-547783.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63ea5305da459c00",
-    "published": "2026-12-03T08:49:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260719230301-9006.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260719230301-9006.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b9bf5329c3778670",
-    "title": "PSG : Khalil Ayari envoie un message à Luis Enrique",
-    "summary": "Recruté définitivement par le PSG l’été dernier en provenance de l’Espérance Tunis, Khalil Ayari poursuit aujourd’hui sa progression en Ligue 2, à Dunkerque. L’ailier de 21 ans a inscrit 3 buts et (…)",
-    "summary_short": "Recruté définitivement par le PSG l’été dernier en provenance de l’Espérance Tunis, Khalil Ayari poursuit aujourd’hui sa progression en Ligue 2, à Dunkerque. L’ailier de 21 ans a inscrit 3 buts et (…)",
-    "content": "Recruté définitivement par le PSG l’été dernier en provenance de l’Espérance Tunis, Khalil Ayari poursuit aujourd’hui sa progression en Ligue 2, à Dunkerque. L’ailier de 21 ans a inscrit 3 buts et (…)",
-    "paragraphs": [
-      "Recruté définitivement par le PSG l’été dernier en provenance de l’Espérance Tunis, Khalil Ayari poursuit aujourd’hui sa progression en Ligue 2, à Dunkerque. L’ailier de 21 ans a inscrit 3 buts et (…)"
-    ],
-    "key_points": [
-      "Recruté définitivement par le PSG l’été dernier en provenance de l’Espérance Tunis, Khalil Ayari poursuit aujourd’hui sa progression en Ligue 2, à Dunkerque.",
-      "L’ailier de 21 ans a inscrit 3 buts et (…)"
-    ],
-    "telegram_summary": "Recruté définitivement par le PSG l’été dernier en provenance de l’Espérance Tunis, Khalil Ayari poursuit aujourd’hui sa progression en Ligue 2, à Dunkerque. L’ailier de 21 ans a inscrit 3 buts et (…)",
-    "link": "https://www.footmercato.net/a3697994028577791637-psg-khalil-ayari-envoie-un-message-a-luis-enrique",
-    "source_url": "https://www.footmercato.net/a3697994028577791637-psg-khalil-ayari-envoie-un-message-a-luis-enrique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9bf5329c3778670",
-    "published": "2026-12-03T08:38:04+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo810163-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo810163-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "09c699e27fe7ca82",
-    "title": "Ligue 1 : Tony Chapron se livre sans détour sur son tacle surréaliste sur Diego Carlos",
-    "summary": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
-    "summary_short": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
-    "content": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
-    "paragraphs": [
-      "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018."
-    ],
-    "key_points": [
-      "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018."
-    ],
-    "telegram_summary": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-tony-chapron-se-livre-sans-detour-sur-son-tacle-surrealiste-sur-diego-carlos-547782.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-tony-chapron-se-livre-sans-detour-sur-son-tacle-surrealiste-sur-diego-carlos-547782.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09c699e27fe7ca82",
-    "published": "2026-12-03T08:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180115093816-6639.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180115093816-6639.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1c3fd51fbf90f67a",
-    "title": "Real Madrid : 129 matchs plus tard, Arda Güler met enfin un terme à une anomalie historique !",
-    "summary": "En trouvant la faille face à la Real Sociedad, Arda Güler a mis fin à une série dingue de 129 matchs pour le Real Madrid.",
-    "summary_short": "En trouvant la faille face à la Real Sociedad, Arda Güler a mis fin à une série dingue de 129 matchs pour le Real Madrid.",
-    "content": "En trouvant la faille face à la Real Sociedad, Arda Güler a mis fin à une série dingue de 129 matchs pour le Real Madrid.",
-    "paragraphs": [
-      "En trouvant la faille face à la Real Sociedad, Arda Güler a mis fin à une série dingue de 129 matchs pour le Real Madrid."
-    ],
-    "key_points": [
-      "En trouvant la faille face à la Real Sociedad, Arda Güler a mis fin à une série dingue de 129 matchs pour le Real Madrid."
-    ],
-    "telegram_summary": "En trouvant la faille face à la Real Sociedad, Arda Güler a mis fin à une série dingue de 129 matchs pour le Real Madrid.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-129-matchs-plus-tard-arda-guler-met-enfin-un-terme-a-une-anomalie-historique-1012928",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-129-matchs-plus-tard-arda-guler-met-enfin-un-terme-a-une-anomalie-historique-1012928",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c3fd51fbf90f67a",
-    "published": "2026-12-03T08:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012928/412024/1200-L-real-madrid-129-matchs-plus-tard-arda-gler-met-enfin-un-terme-une-anomalie-historique.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012928/412024/1200-L-real-madrid-129-matchs-plus-tard-arda-gler-met-enfin-un-terme-une-anomalie-historique.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "cf2a5d80cdc7fe44",
-    "title": "Coupe de France : Les primes de l'édition 2026-2027 dévoilées, un joli pactole attend le vainqueur",
-    "summary": "La Coupe de France de l'édition 2026-2027 a enfin atteint les 32es de finale avec l'entrée en lice des clubs de Ligue 1.",
-    "summary_short": "La Coupe de France de l'édition 2026-2027 a enfin atteint les 32es de finale avec l'entrée en lice des clubs de Ligue 1.",
-    "content": "La Coupe de France de l'édition 2026-2027 a enfin atteint les 32es de finale avec l'entrée en lice des clubs de Ligue 1.",
-    "paragraphs": [
-      "La Coupe de France de l'édition 2026-2027 a enfin atteint les 32es de finale avec l'entrée en lice des clubs de Ligue 1."
-    ],
-    "key_points": [
-      "La Coupe de France de l'édition 2026-2027 a enfin atteint les 32es de finale avec l'entrée en lice des clubs de Ligue 1."
-    ],
-    "telegram_summary": "La Coupe de France de l'édition 2026-2027 a enfin atteint les 32es de finale avec l'entrée en lice des clubs de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-primes-de-l-edition-2026-2027-devoilees-un-joli-pactole-attend-le-vainqueur-547781.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-primes-de-l-edition-2026-2027-devoilees-un-joli-pactole-attend-le-vainqueur-547781.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf2a5d80cdc7fe44",
-    "published": "2026-12-03T08:32:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f1b1be3fb7d777a6",
-    "title": "Manchester United : ça tourne à l’humiliation pour Mauricio Pochettino",
-    "summary": "Battu hier à Newcastle (1-2), Manchester United est plus que jamais relégable. Et Mauricio Pochettino en prend pour son grade. C’est ce qui s’appelle faire une entrée remarquée.",
-    "summary_short": "Battu hier à Newcastle (1-2), Manchester United est plus que jamais relégable. Et Mauricio Pochettino en prend pour son grade. C’est ce qui s’appelle faire une entrée remarquée.",
-    "content": "Battu hier à Newcastle (1-2), Manchester United est plus que jamais relégable. Et Mauricio Pochettino en prend pour son grade. C’est ce qui s’appelle faire une entrée remarquée. Bien que prolongé à la (…)",
-    "paragraphs": [
-      "Battu hier à Newcastle (1-2), Manchester United est plus que jamais relégable. Et Mauricio Pochettino en prend pour son grade. C’est ce qui s’appelle faire une entrée remarquée.",
-      "Bien que prolongé à la (…)"
-    ],
-    "key_points": [
-      "Battu hier à Newcastle (1-2), Manchester United est plus que jamais relégable.",
-      "Et Mauricio Pochettino en prend pour son grade.",
-      "C’est ce qui s’appelle faire une entrée remarquée."
-    ],
-    "telegram_summary": "Battu hier à Newcastle (1-2), Manchester United est plus que jamais relégable. Et Mauricio Pochettino en prend pour son grade. C’est ce qui s’appelle faire une entrée remarquée.",
-    "link": "https://www.footmercato.net/a6223339991881934528-manchester-united-ca-tourne-a-lhumiliation-pour-mauricio-pochettino",
-    "source_url": "https://www.footmercato.net/a6223339991881934528-manchester-united-ca-tourne-a-lhumiliation-pour-mauricio-pochettino",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1b1be3fb7d777a6",
-    "published": "2026-12-03T08:31:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour820546-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour820546-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50668931",
-      "url": "https://www.espn.com/soccer/story/_/id/50668931/manchester-united-pochettino-crisis-premier-league",
-      "published": "2026-12-03T00:14:33Z",
-      "score": 0.444,
-      "matched_terms": [
-        "manchester",
-        "mauricio",
-        "pochettino",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United",
-        "Newcastle United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T11:40:21.638254+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
