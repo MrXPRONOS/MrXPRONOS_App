@@ -52,7 +52,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -163,9 +163,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50626435",
-      "url": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
-      "published": "2026-11-29T02:13:22Z",
+      "article_id": "50673839",
+      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
+      "published": "2026-12-03T10:46:25Z",
       "score": 0.286,
       "matched_terms": [
         "jose",
@@ -173,22 +173,19 @@
         "mourinho",
         "real"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
+        "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Arda Güler",
-        "Vinícius Júnior"
-      ],
+      "athletes": [],
       "leagues": [
         "Soccer",
-        "Spanish LALIGA"
+        "Spanish LALIGA",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -286,7 +283,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -471,54 +468,19 @@
     "quality_score": 83
   },
   {
-    "slug": "306aee31539356c3",
-    "title": "Les terribles aveux de Tony Chapron sur son tacle en plein match sur Diego Carlos",
-    "summary": "Le 14 janvier 2018, le FC Nantes affrontait le Paris Saint-Germain pour le compte de la 20e journée de Ligue 1. Les Franciliens se sont imposés 1-0 sur un but d’Ángel Di María. Mais ce match reste (…)",
-    "summary_short": "Le 14 janvier 2018, le FC Nantes affrontait le Paris Saint-Germain pour le compte de la 20e journée de Ligue 1. Les Franciliens se sont imposés 1-0 sur un but d’Ángel Di María. Mais ce match reste (…)",
-    "content": "Le 14 janvier 2018, le FC Nantes affrontait le Paris Saint-Germain pour le compte de la 20e journée de Ligue 1. Les Franciliens se sont imposés 1-0 sur un but d’Ángel Di María. Mais ce match reste (…)",
-    "paragraphs": [
-      "Le 14 janvier 2018, le FC Nantes affrontait le Paris Saint-Germain pour le compte de la 20e journée de Ligue 1. Les Franciliens se sont imposés 1-0 sur un but d’Ángel Di María. Mais ce match reste (…)"
-    ],
-    "key_points": [
-      "Le 14 janvier 2018, le FC Nantes affrontait le Paris Saint-Germain pour le compte de la 20e journée de Ligue 1.",
-      "Les Franciliens se sont imposés 1-0 sur un but d’Ángel Di María."
-    ],
-    "telegram_summary": "Le 14 janvier 2018, le FC Nantes affrontait le Paris Saint-Germain pour le compte de la 20e journée de Ligue 1. Les Franciliens se sont imposés 1-0 sur un but d’Ángel Di María. Mais ce match reste (…)",
-    "link": "https://www.footmercato.net/a521146780676655350-les-terribles-aveux-de-tony-chapron-sur-son-tacle-en-plein-match-sur-diego-carlos",
-    "source_url": "https://www.footmercato.net/a521146780676655350-les-terribles-aveux-de-tony-chapron-sur-son-tacle-en-plein-match-sur-diego-carlos",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=306aee31539356c3",
-    "published": "2026-12-03T06:18:11+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/chapron.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/chapron.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "9a1344b7ec1b9130",
-    "title": "CAF Awards 2026: Temwa Chawinga et Achraf Hakimi, élus Meilleure joueuse et Meilleur joueur de l'année",
-    "summary": "Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-    "summary_short": "Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-    "content": "Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été désignée Meilleure joueuse africaine de l'année.",
+    "title": "CAF Awards 2026: Temwa Chawinga et Achraf Hakimi, élus Joueuse et Joueur de l'année",
+    "summary": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
+    "summary_short": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
+    "content": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été désignée Joueuse africaine de l'année.",
     "paragraphs": [
-      "Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été désignée Meilleure joueuse africaine de l'année."
+      "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été désignée Joueuse africaine de l'année."
     ],
     "key_points": [
-      "Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-      "Côté féminin, Temwa Chawinga (Malawi) a été désignée Meilleure joueuse africaine de l'année."
+      "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
+      "Côté féminin, Temwa Chawinga (Malawi) a été désignée Joueuse africaine de l'année."
     ],
-    "telegram_summary": "Achraf Hakimi a conservé son prestigieux trophée individuel de Meilleur joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
+    "telegram_summary": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
     "link": "https://www.rfi.fr/fr/afrique-foot/20261202-caf-awards-2026-temwa-chawinga-et-achraf-hakimi-%C3%A9lus-meilleure-joueuse-et-meilleur-joueur-de-l-ann%C3%A9e",
     "source_url": "https://www.rfi.fr/fr/afrique-foot/20261202-caf-awards-2026-temwa-chawinga-et-achraf-hakimi-%C3%A9lus-meilleure-joueuse-et-meilleur-joueur-de-l-ann%C3%A9e",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a1344b7ec1b9130",
@@ -741,7 +703,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,13 +870,352 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "d3622f3bfb1ea2da",
+    "title": "OM : Le projet de nouveau centre d'entraînement à Trets se heurte à un obstacle financier",
+    "summary": "D'après les informations de L'Équipe, la mairie de Trets espérerait entre 6 et 7 millions d'euros pour le nouveau centre d'entraînement de l'OM.",
+    "summary_short": "D'après les informations de L'Équipe, la mairie de Trets espérerait entre 6 et 7 millions d'euros pour le nouveau centre d'entraînement de l'OM.",
+    "content": "D'après les informations de L'Équipe, la mairie de Trets espérerait entre 6 et 7 millions d'euros pour le nouveau centre d'entraînement de l'OM.",
+    "paragraphs": [
+      "D'après les informations de L'Équipe, la mairie de Trets espérerait entre 6 et 7 millions d'euros pour le nouveau centre d'entraînement de l'OM."
+    ],
+    "key_points": [
+      "D'après les informations de L'Équipe, la mairie de Trets espérerait entre 6 et 7 millions d'euros pour le nouveau centre d'entraînement de l'OM."
+    ],
+    "telegram_summary": "D'après les informations de L'Équipe, la mairie de Trets espérerait entre 6 et 7 millions d'euros pour le nouveau centre d'entraînement de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-projet-de-nouveau-centre-d-entrainement-a-trets-se-heurte-a-un-obstacle-financier-547795.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-projet-de-nouveau-centre-d-entrainement-a-trets-se-heurte-a-un-obstacle-financier-547795.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3622f3bfb1ea2da",
+    "published": "2026-12-03T11:09:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260410115251-6516.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260410115251-6516.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "29a8eab06ddf930a",
+    "title": "Pro Ref admits VAR error over Gyokeres handball",
+    "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+    "summary_short": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+    "content": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+    "paragraphs": [
+      "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday."
+    ],
+    "key_points": [
+      "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday."
+    ],
+    "telegram_summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29a8eab06ddf930a",
+    "published": "2026-12-03T11:08:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50673497",
+      "url": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city",
+      "published": "2026-12-03T09:28:19Z",
+      "score": 0.5,
+      "matched_terms": [
+        "admits",
+        "error",
+        "gyokeres",
+        "handball"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Manchester City"
+      ],
+      "athletes": [
+        "Viktor Gyökeres"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "fdf62b7bae69cf41",
+    "title": "Barça : la décision radicale de Flick avec Yamal pour protéger son crack",
+    "summary": "Par peur d'une grosse blessure, Hansi Flick met en place une gestion précise de Lamine Yamal pour en tirer le maximum sans pour autant prendre trop de risques.",
+    "summary_short": "Par peur d'une grosse blessure, Hansi Flick met en place une gestion précise de Lamine Yamal pour en tirer le maximum sans pour autant prendre trop de risques.",
+    "content": "Par peur d'une grosse blessure, Hansi Flick met en place une gestion précise de Lamine Yamal pour en tirer le maximum sans pour autant prendre trop de risques.",
+    "paragraphs": [
+      "Par peur d'une grosse blessure, Hansi Flick met en place une gestion précise de Lamine Yamal pour en tirer le maximum sans pour autant prendre trop de risques."
+    ],
+    "key_points": [
+      "Par peur d'une grosse blessure, Hansi Flick met en place une gestion précise de Lamine Yamal pour en tirer le maximum sans pour autant prendre trop de risques."
+    ],
+    "telegram_summary": "Par peur d'une grosse blessure, Hansi Flick met en place une gestion précise de Lamine Yamal pour en tirer le maximum sans pour autant prendre trop de risques.",
+    "link": "https://www.onzemondial.com/liga/barca-la-decision-radicale-de-flick-avec-yamal-pour-proteger-son-crack-1012945",
+    "source_url": "https://www.onzemondial.com/liga/barca-la-decision-radicale-de-flick-avec-yamal-pour-proteger-son-crack-1012945",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fdf62b7bae69cf41",
+    "published": "2026-12-03T11:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012945/412028/1200-L-bara-la-dcision-radicale-de-flick-avec-yamal-pour-protger-son-crack.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012945/412028/1200-L-bara-la-dcision-radicale-de-flick-avec-yamal-pour-protger-son-crack.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5eb521a07b00814f",
+    "title": "Le Brésilien Palhinha est décédé dans un accident de voiture",
+    "summary": "Ancien joueur brésilien passé en Europe brièvement à Majorque en 1997, Jorge Ferreira da Silva dit Palhinha vient de s’éteindre à la suite d’un accident de voiture dans le sud-est du Brésil à 58 ans. (…)",
+    "summary_short": "Ancien joueur brésilien passé en Europe brièvement à Majorque en 1997, Jorge Ferreira da Silva dit Palhinha vient de s’éteindre à la suite d’un accident de voiture dans le sud-est du Brésil à 58 ans. (…)",
+    "content": "Ancien joueur brésilien passé en Europe brièvement à Majorque en 1997, Jorge Ferreira da Silva dit Palhinha vient de s’éteindre à la suite d’un accident de voiture dans le sud-est du Brésil à 58 ans. (…)",
+    "paragraphs": [
+      "Ancien joueur brésilien passé en Europe brièvement à Majorque en 1997, Jorge Ferreira da Silva dit Palhinha vient de s’éteindre à la suite d’un accident de voiture dans le sud-est du Brésil à 58 ans. (…)"
+    ],
+    "key_points": [
+      "Ancien joueur brésilien passé en Europe brièvement à Majorque en 1997, Jorge Ferreira da Silva dit Palhinha vient de s’éteindre à la suite d’un accident de voiture dans le sud-est du Brésil à 58 ans. (…)"
+    ],
+    "telegram_summary": "Ancien joueur brésilien passé en Europe brièvement à Majorque en 1997, Jorge Ferreira da Silva dit Palhinha vient de s’éteindre à la suite d’un accident de voiture dans le sud-est du Brésil à 58 ans. (…)",
+    "link": "https://www.footmercato.net/a3730844402153650371-le-bresilien-palhinha-est-decede-dans-un-accident-de-voiture",
+    "source_url": "https://www.footmercato.net/a3730844402153650371-le-bresilien-palhinha-est-decede-dans-un-accident-de-voiture",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5eb521a07b00814f",
+    "published": "2026-12-03T10:56:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/police.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/police.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "9b568e3610dcdede",
+    "title": "PSG : Nuno Mendes bien présent à l'entraînement collectif avant Toulouse",
+    "summary": "Bonne nouvelle pour le Paris Saint-Germain et Luis Enrique ! En effet, ce jeudi, le club de la capitale a disputé son dernier entraînement avant le déplacement à Toulouse ce vendredi.",
+    "summary_short": "Bonne nouvelle pour le Paris Saint-Germain et Luis Enrique ! En effet, ce jeudi, le club de la capitale a disputé son dernier entraînement avant le déplacement à Toulouse ce vendredi.",
+    "content": "Bonne nouvelle pour le Paris Saint-Germain et Luis Enrique ! En effet, ce jeudi, le club de la capitale a disputé son dernier entraînement avant le déplacement à Toulouse ce vendredi.",
+    "paragraphs": [
+      "Bonne nouvelle pour le Paris Saint-Germain et Luis Enrique ! En effet, ce jeudi, le club de la capitale a disputé son dernier entraînement avant le déplacement à Toulouse ce vendredi."
+    ],
+    "key_points": [
+      "Bonne nouvelle pour le Paris Saint-Germain et Luis Enrique !",
+      "En effet, ce jeudi, le club de la capitale a disputé son dernier entraînement avant le déplacement à Toulouse ce vendredi."
+    ],
+    "telegram_summary": "Bonne nouvelle pour le Paris Saint-Germain et Luis Enrique ! En effet, ce jeudi, le club de la capitale a disputé son dernier entraînement avant le déplacement à Toulouse ce vendredi.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-bien-present-a-l-entrainement-collectif-avant-toulouse-547794.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-bien-present-a-l-entrainement-collectif-avant-toulouse-547794.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b568e3610dcdede",
+    "published": "2026-12-03T10:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261126115043-1777.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261126115043-1777.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2bc02391db43f266",
+    "title": "Fenerbahçe : Le joli clin d'œil de Mason Greenwood à l'OM pour expliquer sa réussite en Turquie",
+    "summary": "Mason Greenwood a lâché un joli clin d'œil sur son passage à l'OM, notamment en quoi il a été profitable pour sa réussite au Fenerbahçe.",
+    "summary_short": "Mason Greenwood a lâché un joli clin d'œil sur son passage à l'OM, notamment en quoi il a été profitable pour sa réussite au Fenerbahçe.",
+    "content": "Mason Greenwood a lâché un joli clin d'œil sur son passage à l'OM, notamment en quoi il a été profitable pour sa réussite au Fenerbahçe.",
+    "paragraphs": [
+      "Mason Greenwood a lâché un joli clin d'œil sur son passage à l'OM, notamment en quoi il a été profitable pour sa réussite au Fenerbahçe."
+    ],
+    "key_points": [
+      "Mason Greenwood a lâché un joli clin d'œil sur son passage à l'OM, notamment en quoi il a été profitable pour sa réussite au Fenerbahçe."
+    ],
+    "telegram_summary": "Mason Greenwood a lâché un joli clin d'œil sur son passage à l'OM, notamment en quoi il a été profitable pour sa réussite au Fenerbahçe.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-fenerbahce-le-joli-clin-d-oeil-de-mason-greenwood-a-l-om-pour-expliquer-sa-reussite-en-turquie-547793.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fenerbahce-le-joli-clin-d-oeil-de-mason-greenwood-a-l-om-pour-expliquer-sa-reussite-en-turquie-547793.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2bc02391db43f266",
+    "published": "2026-12-03T10:48:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260805220810-8873.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260805220810-8873.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5d944461a54b6315",
+    "title": "Droits TV : plus que deux diffuseurs en lice pour la Ligue 1 ?",
+    "summary": "Deux diffuseurs seraient désormais au coude à coude pour remporter les droits TV de la Ligue 1 sur la période 2027-2032. Le verdict est attendu dès ce vendredi.",
+    "summary_short": "Deux diffuseurs seraient désormais au coude à coude pour remporter les droits TV de la Ligue 1 sur la période 2027-2032. Le verdict est attendu dès ce vendredi.",
+    "content": "Deux diffuseurs seraient désormais au coude à coude pour remporter les droits TV de la Ligue 1 sur la période 2027-2032. Le verdict est attendu dès ce vendredi.",
+    "paragraphs": [
+      "Deux diffuseurs seraient désormais au coude à coude pour remporter les droits TV de la Ligue 1 sur la période 2027-2032. Le verdict est attendu dès ce vendredi."
+    ],
+    "key_points": [
+      "Deux diffuseurs seraient désormais au coude à coude pour remporter les droits TV de la Ligue 1 sur la période 2027-2032.",
+      "Le verdict est attendu dès ce vendredi."
+    ],
+    "telegram_summary": "Deux diffuseurs seraient désormais au coude à coude pour remporter les droits TV de la Ligue 1 sur la période 2027-2032. Le verdict est attendu dès ce vendredi.",
+    "link": "https://www.onzemondial.com/ligue-1/droits-tv-plus-que-deux-diffuseurs-en-lice-pour-la-ligue-1-1012973",
+    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-plus-que-deux-diffuseurs-en-lice-pour-la-ligue-1-1012973",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5d944461a54b6315",
+    "published": "2026-12-03T10:46:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012973/412035/1200-L-droits-tv-plus-que-deux-diffuseurs-en-lice-pour-la-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012973/412035/1200-L-droits-tv-plus-que-deux-diffuseurs-en-lice-pour-la-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "61533109ef3b6e10",
+    "title": "La LFP a reçu deux offres pour les droits TV de la Ligue 1",
+    "summary": "Le dossier des droits télévisés de la Ligue 1 entre dans sa dernière ligne droite. Après un mois de consultation, l’appel d’offres lancé par la Ligue de football professionnel pour la période (…)",
+    "summary_short": "Le dossier des droits télévisés de la Ligue 1 entre dans sa dernière ligne droite. Après un mois de consultation, l’appel d’offres lancé par la Ligue de football professionnel pour la période (…)",
+    "content": "Le dossier des droits télévisés de la Ligue 1 entre dans sa dernière ligne droite. Après un mois de consultation, l’appel d’offres lancé par la Ligue de football professionnel pour la période (…)",
+    "paragraphs": [
+      "Le dossier des droits télévisés de la Ligue 1 entre dans sa dernière ligne droite. Après un mois de consultation, l’appel d’offres lancé par la Ligue de football professionnel pour la période (…)"
+    ],
+    "key_points": [
+      "Le dossier des droits télévisés de la Ligue 1 entre dans sa dernière ligne droite.",
+      "Après un mois de consultation, l’appel d’offres lancé par la Ligue de football professionnel pour la période (…)"
+    ],
+    "telegram_summary": "Le dossier des droits télévisés de la Ligue 1 entre dans sa dernière ligne droite. Après un mois de consultation, l’appel d’offres lancé par la Ligue de football professionnel pour la période (…)",
+    "link": "https://www.footmercato.net/a1049039577319969553-la-lfp-a-recu-deux-offres-pour-les-droits-tv-de-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a1049039577319969553-la-lfp-a-recu-deux-offres-pour-les-droits-tv-de-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=61533109ef3b6e10",
+    "published": "2026-12-03T10:43:58+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lfp-60e325d44b2f0.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lfp-60e325d44b2f0.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "a568ae8b18114bec",
+    "title": "Droits TV : La LFP a reçu des offres de beIN Sports et Disney + pour la diffusion de la Ligue 1",
+    "summary": "Au moins deux offres concrètes sont arrivées sur la table de la LFP pour la diffusion de la LIgue 1 pour la période 2027-2032.",
+    "summary_short": "Au moins deux offres concrètes sont arrivées sur la table de la LFP pour la diffusion de la LIgue 1 pour la période 2027-2032.",
+    "content": "Au moins deux offres concrètes sont arrivées sur la table de la LFP pour la diffusion de la LIgue 1 pour la période 2027-2032.",
+    "paragraphs": [
+      "Au moins deux offres concrètes sont arrivées sur la table de la LFP pour la diffusion de la LIgue 1 pour la période 2027-2032."
+    ],
+    "key_points": [
+      "Au moins deux offres concrètes sont arrivées sur la table de la LFP pour la diffusion de la LIgue 1 pour la période 2027-2032."
+    ],
+    "telegram_summary": "Au moins deux offres concrètes sont arrivées sur la table de la LFP pour la diffusion de la LIgue 1 pour la période 2027-2032.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-la-lfp-a-recu-des-offres-de-bein-sports-et-disney-pour-la-diffusion-de-la-ligue-1-547791.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-la-lfp-a-recu-des-offres-de-bein-sports-et-disney-pour-la-diffusion-de-la-ligue-1-547791.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a568ae8b18114bec",
+    "published": "2026-12-03T10:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250819093004-5551.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250819093004-5551.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "08077606f9cbe1c0",
@@ -985,8 +1286,42 @@
     "quality_score": 88
   },
   {
+    "slug": "d0bd810587f5b3c1",
+    "title": "Clarke 'one phone call away' from return to management",
+    "summary": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.",
+    "summary_short": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.",
+    "content": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.",
+    "paragraphs": [
+      "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management."
+    ],
+    "key_points": [
+      "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management."
+    ],
+    "telegram_summary": "Steve Clarke has no regrets about stepping down as Scotland head coach and is \"enjoying my time out\" but admits he is \"one phone call away\" from a return to football management.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6lym1x7y0m2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d0bd810587f5b3c1",
+    "published": "2026-12-03T10:20:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08c8/live/09a40300-ef03-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/08c8/live/09a40300-ef03-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "b7c4c622538d8c3e",
-    "title": "Rennes : une bataille entre Regragui et Motta ?",
+    "title": "Rennes : Regragui en pole, Motta à l'affût",
     "summary": "La liste des candidats pour le poste d'entraîneur à Rennes se resserre. Après l'abandon de la piste Rui Borges, Walid Regr...",
     "summary_short": "La liste des candidats pour le poste d'entraîneur à Rennes se resserre. Après l'abandon de la piste Rui Borges, Walid Regr...",
     "content": "La liste des candidats pour le poste d'entraîneur à Rennes se resserre. Après l'abandon de la piste Rui Borges, Walid Regr...",
@@ -1087,70 +1422,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "29a8eab06ddf930a",
-    "title": "Pro Ref admits VAR error over Gyokeres handball",
-    "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-    "summary_short": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-    "content": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-    "paragraphs": [
-      "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday."
-    ],
-    "key_points": [
-      "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday."
-    ],
-    "telegram_summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29a8eab06ddf930a",
-    "published": "2026-12-03T10:02:31+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50673497",
-      "url": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city",
-      "published": "2026-12-03T09:28:19Z",
-      "score": 0.5,
-      "matched_terms": [
-        "admits",
-        "error",
-        "gyokeres",
-        "handball"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Manchester City"
-      ],
-      "athletes": [
-        "Viktor Gyökeres"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "75233f28a9cece5f",
@@ -1343,7 +1614,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1537,7 +1808,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1631,7 +1902,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1865,7 +2136,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
+      "checked_at": "2026-12-03T11:11:01.861267+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2079,335 +2350,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "c669df9cb190b1f6",
-    "title": "La sortie médiatique vexante de Diego Simeone sur les joueurs de l’Atlético de Madrid",
-    "summary": "Hier soir, l’Atlético de Madrid n’a pas pesé bien lourd face au Barça. Battus 2-1, les Colchoneros ont trop rarement su inquiéter les Blaugranas. Et à l’issue du match, leur entraîneur a tenu des (…)",
-    "summary_short": "Hier soir, l’Atlético de Madrid n’a pas pesé bien lourd face au Barça. Battus 2-1, les Colchoneros ont trop rarement su inquiéter les Blaugranas. Et à l’issue du match, leur entraîneur a tenu des (…)",
-    "content": "Hier soir, l’Atlético de Madrid n’a pas pesé bien lourd face au Barça. Battus 2-1, les Colchoneros ont trop rarement su inquiéter les Blaugranas. Et à l’issue du match, leur entraîneur a tenu des (…)",
-    "paragraphs": [
-      "Hier soir, l’Atlético de Madrid n’a pas pesé bien lourd face au Barça. Battus 2-1, les Colchoneros ont trop rarement su inquiéter les Blaugranas. Et à l’issue du match, leur entraîneur a tenu des (…)"
-    ],
-    "key_points": [
-      "Hier soir, l’Atlético de Madrid n’a pas pesé bien lourd face au Barça.",
-      "Battus 2-1, les Colchoneros ont trop rarement su inquiéter les Blaugranas.",
-      "Et à l’issue du match, leur entraîneur a tenu des (…)"
-    ],
-    "telegram_summary": "Hier soir, l’Atlético de Madrid n’a pas pesé bien lourd face au Barça. Battus 2-1, les Colchoneros ont trop rarement su inquiéter les Blaugranas. Et à l’issue du match, leur entraîneur a tenu des (…)",
-    "link": "https://www.footmercato.net/a1326478569465352850-la-sortie-mediatique-vexante-de-diego-simeone-sur-les-joueurs-de-latletico-de-madrid",
-    "source_url": "https://www.footmercato.net/a1326478569465352850-la-sortie-mediatique-vexante-de-diego-simeone-sur-les-joueurs-de-latletico-de-madrid",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c669df9cb190b1f6",
-    "published": "2026-12-03T07:42:50+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218815-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218815-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50574062",
-      "url": "https://www.espn.com/soccer/story/_/id/50574062/diego-simeone-atletico-madrid-laliga",
-      "published": "2026-11-23T17:18:23Z",
-      "score": 0.214,
-      "matched_terms": [
-        "diego",
-        "madrid",
-        "simeone"
-      ],
-      "topics": [],
-      "teams": [
-        "Atlético Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "7aab3bd730df05c5",
-    "title": "Brésil : Botafogo, l'ex-club de John Textor, relégué en deuxième division",
-    "summary": "Deux ans seulement après avoir remporté la Copa Libertadores et le titre de champion du Brésil, Botafogo est au fond du trou.",
-    "summary_short": "Deux ans seulement après avoir remporté la Copa Libertadores et le titre de champion du Brésil, Botafogo est au fond du trou.",
-    "content": "Deux ans seulement après avoir remporté la Copa Libertadores et le titre de champion du Brésil, Botafogo est au fond du trou.",
-    "paragraphs": [
-      "Deux ans seulement après avoir remporté la Copa Libertadores et le titre de champion du Brésil, Botafogo est au fond du trou."
-    ],
-    "key_points": [
-      "Deux ans seulement après avoir remporté la Copa Libertadores et le titre de champion du Brésil, Botafogo est au fond du trou."
-    ],
-    "telegram_summary": "Deux ans seulement après avoir remporté la Copa Libertadores et le titre de champion du Brésil, Botafogo est au fond du trou.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-bresil-botafogo-l-ex-club-de-john-textor-relegue-en-deuxieme-division-547778.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bresil-botafogo-l-ex-club-de-john-textor-relegue-en-deuxieme-division-547778.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7aab3bd730df05c5",
-    "published": "2026-12-03T07:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620093011-1629.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620093011-1629.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "6ba9f1ee704cb028",
-    "title": "Futur stade du PSG : la direction annonce trois ultimes options et fixe l’échéance !",
-    "summary": "Le Paris Saint-Germain touche au but pour son prochain stade et le compte à rebours est lancé !",
-    "summary_short": "Le Paris Saint-Germain touche au but pour son prochain stade et le compte à rebours est lancé !",
-    "content": "Le Paris Saint-Germain touche au but pour son prochain stade et le compte à rebours est lancé !",
-    "paragraphs": [
-      "Le Paris Saint-Germain touche au but pour son prochain stade et le compte à rebours est lancé !"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain touche au but pour son prochain stade et le compte à rebours est lancé !"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain touche au but pour son prochain stade et le compte à rebours est lancé !",
-    "link": "https://www.onzemondial.com/ligue-1/futur-stade-du-psg-la-direction-annonce-trois-ultimes-options-et-fixe-lecheance-1012919",
-    "source_url": "https://www.onzemondial.com/ligue-1/futur-stade-du-psg-la-direction-annonce-trois-ultimes-options-et-fixe-lecheance-1012919",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ba9f1ee704cb028",
-    "published": "2026-12-03T07:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012919/412021/1200-L-futur-stade-du-psg-la-direction-annonce-trois-ultimes-options-et-fixe-lchance.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012919/412021/1200-L-futur-stade-du-psg-la-direction-annonce-trois-ultimes-options-et-fixe-lchance.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8c7a7563226671b6",
-    "title": "Real Madrid : ils en ont tous marre de José Mourinho !",
-    "summary": "Malgré la très belle victoire des Merengues face à la Real Sociedad (4-0), José Mourinho a une nouvelle fois clashé les instances arbitrales. Mais en Espagne, cette attitude commence à agacer.Le Real (…)",
-    "summary_short": "Malgré la très belle victoire des Merengues face à la Real Sociedad (4-0), José Mourinho a une nouvelle fois clashé les instances arbitrales. Mais en Espagne, cette attitude commence à agacer.Le Real (…)",
-    "content": "Malgré la très belle victoire des Merengues face à la Real Sociedad (4-0), José Mourinho a une nouvelle fois clashé les instances arbitrales. Mais en Espagne, cette attitude commence à agacer.Le Real (…)",
-    "paragraphs": [
-      "Malgré la très belle victoire des Merengues face à la Real Sociedad (4-0), José Mourinho a une nouvelle fois clashé les instances arbitrales. Mais en Espagne, cette attitude commence à agacer.Le Real (…)"
-    ],
-    "key_points": [
-      "Malgré la très belle victoire des Merengues face à la Real Sociedad (4-0), José Mourinho a une nouvelle fois clashé les instances arbitrales.",
-      "Mais en Espagne, cette attitude commence à agacer.Le Real (…)"
-    ],
-    "telegram_summary": "Malgré la très belle victoire des Merengues face à la Real Sociedad (4-0), José Mourinho a une nouvelle fois clashé les instances arbitrales. Mais en Espagne, cette attitude commence à agacer.Le Real (…)",
-    "link": "https://www.footmercato.net/a6315770508343037324-real-madrid-ils-en-ont-tous-marre-de-jose-mourinho",
-    "source_url": "https://www.footmercato.net/a6315770508343037324-real-madrid-ils-en-ont-tous-marre-de-jose-mourinho",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c7a7563226671b6",
-    "published": "2026-12-03T07:14:10+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine494374-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine494374-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50626435",
-      "url": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
-      "published": "2026-11-29T02:13:22Z",
-      "score": 0.333,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Arda Güler",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T10:40:14.858813+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "ac3237eefc1cdaf3",
-    "title": "Neymar va signer un nouveau contrat !",
-    "summary": "Après une interview qui a fait le tour de la planète, dans laquelle il a notamment réglé ses comptes avec Kylian Mbappé, Neymar devrait aussi régler son avenir dans les prochains jours.",
-    "summary_short": "Après une interview qui a fait le tour de la planète, dans laquelle il a notamment réglé ses comptes avec Kylian Mbappé, Neymar devrait aussi régler son avenir dans les prochains jours.",
-    "content": "Après une interview qui a fait le tour de la planète, dans laquelle il a notamment réglé ses comptes avec Kylian Mbappé, Neymar devrait aussi régler son avenir dans les prochains jours. Comme (…)",
-    "paragraphs": [
-      "Après une interview qui a fait le tour de la planète, dans laquelle il a notamment réglé ses comptes avec Kylian Mbappé, Neymar devrait aussi régler son avenir dans les prochains jours. Comme (…)"
-    ],
-    "key_points": [
-      "Après une interview qui a fait le tour de la planète, dans laquelle il a notamment réglé ses comptes avec Kylian Mbappé, Neymar devrait aussi régler son avenir dans les prochains jours."
-    ],
-    "telegram_summary": "Après une interview qui a fait le tour de la planète, dans laquelle il a notamment réglé ses comptes avec Kylian Mbappé, Neymar devrait aussi régler son avenir dans les prochains jours.",
-    "link": "https://www.footmercato.net/a7095508931356704018-neymar-va-signer-un-nouveau-contrat",
-    "source_url": "https://www.footmercato.net/a7095508931356704018-neymar-va-signer-un-nouveau-contrat",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac3237eefc1cdaf3",
-    "published": "2026-12-03T07:03:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2425-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neymar-2425-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "1c5fb7db24a45b49",
-    "title": "Barça : \"Il a ressenti quelque chose…\" Flick brise le silence sur la blessure de Lamine Yamal",
-    "summary": "Sorti avant la fin de la rencontre face à l'Atlético Madrid, Lamine Yamal inquiète en Catalogne mais Hansi Flick a tenu à rassurer tout le monde.",
-    "summary_short": "Sorti avant la fin de la rencontre face à l'Atlético Madrid, Lamine Yamal inquiète en Catalogne mais Hansi Flick a tenu à rassurer tout le monde.",
-    "content": "Sorti avant la fin de la rencontre face à l'Atlético Madrid, Lamine Yamal inquiète en Catalogne mais Hansi Flick a tenu à rassurer tout le monde.",
-    "paragraphs": [
-      "Sorti avant la fin de la rencontre face à l'Atlético Madrid, Lamine Yamal inquiète en Catalogne mais Hansi Flick a tenu à rassurer tout le monde."
-    ],
-    "key_points": [
-      "Sorti avant la fin de la rencontre face à l'Atlético Madrid, Lamine Yamal inquiète en Catalogne mais Hansi Flick a tenu à rassurer tout le monde."
-    ],
-    "telegram_summary": "Sorti avant la fin de la rencontre face à l'Atlético Madrid, Lamine Yamal inquiète en Catalogne mais Hansi Flick a tenu à rassurer tout le monde.",
-    "link": "https://www.onzemondial.com/liga/barca-il-a-ressenti-quelque-chose-flick-brise-le-silence-sur-la-blessure-de-lamine-yamal-1012916",
-    "source_url": "https://www.onzemondial.com/liga/barca-il-a-ressenti-quelque-chose-flick-brise-le-silence-sur-la-blessure-de-lamine-yamal-1012916",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c5fb7db24a45b49",
-    "published": "2026-12-03T06:57:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012916/412020/1200-L-bara-il-a-ressenti-quelque-chose-flick-brise-le-silence-sur-la-blessure-de-lamine-yamal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012916/412020/1200-L-bara-il-a-ressenti-quelque-chose-flick-brise-le-silence-sur-la-blessure-de-lamine-yamal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "be0776535f6950e9",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cr3wg725jnzxo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be0776535f6950e9",
-    "published": "2026-12-03T06:38:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "c369c73bb1c59311",
-    "title": "ASSE : trois énormes retours en vue pour le choc contre Nancy ?",
-    "summary": "L'ASSE et Nancy s'affrontent dans un choc absolu de Ligue 2 ce samedi soir (20h). Les nouvelles sont très bonnes pour Ian Cathro d'un point de vue infirmerie.",
-    "summary_short": "L'ASSE et Nancy s'affrontent dans un choc absolu de Ligue 2 ce samedi soir (20h). Les nouvelles sont très bonnes pour Ian Cathro d'un point de vue infirmerie.",
-    "content": "L'ASSE et Nancy s'affrontent dans un choc absolu de Ligue 2 ce samedi soir (20h). Les nouvelles sont très bonnes pour Ian Cathro d'un point de vue infirmerie.",
-    "paragraphs": [
-      "L'ASSE et Nancy s'affrontent dans un choc absolu de Ligue 2 ce samedi soir (20h). Les nouvelles sont très bonnes pour Ian Cathro d'un point de vue infirmerie."
-    ],
-    "key_points": [
-      "L'ASSE et Nancy s'affrontent dans un choc absolu de Ligue 2 ce samedi soir (20h).",
-      "Les nouvelles sont très bonnes pour Ian Cathro d'un point de vue infirmerie."
-    ],
-    "telegram_summary": "L'ASSE et Nancy s'affrontent dans un choc absolu de Ligue 2 ce samedi soir (20h). Les nouvelles sont très bonnes pour Ian Cathro d'un point de vue infirmerie.",
-    "link": "https://www.onzemondial.com/ligue-2/asse-trois-enormes-retours-en-vue-pour-le-choc-contre-nancy-1012892",
-    "source_url": "https://www.onzemondial.com/ligue-2/asse-trois-enormes-retours-en-vue-pour-le-choc-contre-nancy-1012892",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c369c73bb1c59311",
-    "published": "2026-12-03T06:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012892/412014/1200-L-asse-trois-normes-retours-en-vue-pour-le-choc-contre-nancy.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012892/412014/1200-L-asse-trois-normes-retours-en-vue-pour-le-choc-contre-nancy.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
