@@ -87,7 +87,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -531,7 +531,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -741,7 +741,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -952,6 +952,40 @@
     "quality_score": 83
   },
   {
+    "slug": "b9181a6f7351f4fa",
+    "title": "Change of striker but same story as lack of killer instinct hurts Arsenal",
+    "summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+    "summary_short": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+    "content": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+    "paragraphs": [
+      "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them."
+    ],
+    "key_points": [
+      "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them."
+    ],
+    "telegram_summary": "Arsenal draw for their fourth successive match as a failure to take chances continues to hurt them.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck24e60gdq1zo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9181a6f7351f4fa",
+    "published": "2026-12-03T00:36:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/87c6/live/7d2ec2a0-eeaf-11f1-9f44-c7b69f08ca82.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "dc8b589574f192f7",
     "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
     "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
@@ -984,7 +1018,7 @@
       "source": "ESPN News API",
       "article_id": "50668339",
       "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
-      "published": "2026-12-03T00:01:08Z",
+      "published": "2026-12-03T00:24:33Z",
       "score": 0.333,
       "matched_terms": [
         "pochettino",
@@ -1004,47 +1038,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "d91af340c4f8e31b",
-    "title": "Football Daily",
-    "summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
-    "summary_short": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
-    "content": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
-    "paragraphs": [
-      "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle."
-    ],
-    "key_points": [
-      "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle."
-    ],
-    "telegram_summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d91af340c4f8e31b",
-    "published": "2026-12-03T00:05:00+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "b9402be8aec7b7fd",
@@ -1101,7 +1101,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1198,7 +1198,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1502,7 +1502,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1560,7 +1560,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1601,7 +1601,7 @@
       "source": "ESPN News API",
       "article_id": "50668399",
       "url": "https://www.espn.com/soccer/story/_/id/50668399/mikel-arteta-arsenal-brentford-premier-league",
-      "published": "2026-12-02T23:50:39Z",
+      "published": "2026-12-03T00:26:53Z",
       "score": 0.25,
       "matched_terms": [
         "arsenal",
@@ -1621,7 +1621,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1686,7 +1686,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1760,9 +1760,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50646579",
-      "url": "https://www.espn.com/video/clip/_/id/50646579/pochettino-adamant-manchester-united-improving",
-      "published": "2026-11-30T18:43:33Z",
+      "article_id": "50591416",
+      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
+      "published": "2026-11-25T09:47:58Z",
       "score": 0.333,
       "matched_terms": [
         "manchester",
@@ -1776,10 +1776,11 @@
       "athletes": [],
       "leagues": [
         "English Premier League",
-        "Soccer"
+        "Soccer",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2010,7 +2011,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2142,7 +2143,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2204,7 +2205,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2263,7 +2264,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+      "checked_at": "2026-12-03T00:40:17.765056+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
