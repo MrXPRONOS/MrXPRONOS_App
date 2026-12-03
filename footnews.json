@@ -190,7 +190,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+      "checked_at": "2026-12-03T21:40:04.522343+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -302,40 +302,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "4a6dbae9c722face",
-    "title": "Mercato OM : Les déclarations fortes d'Igor Paixão sur un potentiel départ lors du mercato hivernal",
-    "summary": "Igor Paixão s'est exprimé sur son avenir pour le compte d'une interview accordée à RMC Sport.",
-    "summary_short": "Igor Paixão s'est exprimé sur son avenir pour le compte d'une interview accordée à RMC Sport.",
-    "content": "Igor Paixão s'est exprimé sur son avenir pour le compte d'une interview accordée à RMC Sport.",
-    "paragraphs": [
-      "Igor Paixão s'est exprimé sur son avenir pour le compte d'une interview accordée à RMC Sport."
-    ],
-    "key_points": [
-      "Igor Paixão s'est exprimé sur son avenir pour le compte d'une interview accordée à RMC Sport."
-    ],
-    "telegram_summary": "Igor Paixão s'est exprimé sur son avenir pour le compte d'une interview accordée à RMC Sport.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-declarations-fortes-d-igor-paixao-sur-un-potentiel-depart-lors-du-mercato-hivernal-547844.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-declarations-fortes-d-igor-paixao-sur-un-potentiel-depart-lors-du-mercato-hivernal-547844.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a6dbae9c722face",
-    "published": "2026-12-03T18:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251001091106-3334.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251001091106-3334.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "b1d6e98e9f71dca7",
@@ -932,7 +898,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+      "checked_at": "2026-12-03T21:40:04.522343+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -975,6 +941,212 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "849c820fffc960ec",
+    "title": "Courtisé par le PSG, Rodrigo Mora affole l’Italie avec l’AS Rome",
+    "summary": "Pisté par le PSG depuis des mois, Rodrigo Mora s’éclate du côté de l’AS Rome. Des performances qui ont encore tapé dans l’oeil du Paris Saint-Germain, qui pourrait revenir à la charge cet hiver pour (…)",
+    "summary_short": "Pisté par le PSG depuis des mois, Rodrigo Mora s’éclate du côté de l’AS Rome. Des performances qui ont encore tapé dans l’oeil du Paris Saint-Germain, qui pourrait revenir à la charge cet hiver pour (…)",
+    "content": "Pisté par le PSG depuis des mois, Rodrigo Mora s’éclate du côté de l’AS Rome. Des performances qui ont encore tapé dans l’oeil du Paris Saint-Germain, qui pourrait revenir à la charge cet hiver pour (…)",
+    "paragraphs": [
+      "Pisté par le PSG depuis des mois, Rodrigo Mora s’éclate du côté de l’AS Rome. Des performances qui ont encore tapé dans l’oeil du Paris Saint-Germain, qui pourrait revenir à la charge cet hiver pour (…)"
+    ],
+    "key_points": [
+      "Pisté par le PSG depuis des mois, Rodrigo Mora s’éclate du côté de l’AS Rome.",
+      "Des performances qui ont encore tapé dans l’oeil du Paris Saint-Germain, qui pourrait revenir à la charge cet hiver pour (…)"
+    ],
+    "telegram_summary": "Pisté par le PSG depuis des mois, Rodrigo Mora s’éclate du côté de l’AS Rome. Des performances qui ont encore tapé dans l’oeil du Paris Saint-Germain, qui pourrait revenir à la charge cet hiver pour (…)",
+    "link": "https://www.footmercato.net/a2043001765012076382-courtise-par-le-psg-rodrigo-mora-affole-litalie-avec-las-rome",
+    "source_url": "https://www.footmercato.net/a2043001765012076382-courtise-par-le-psg-rodrigo-mora-affole-litalie-avec-las-rome",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=849c820fffc960ec",
+    "published": "2026-12-03T21:38:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree205149-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree205149-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "87ef679a60f55ff7",
+    "title": "OM : Le message fort des joueurs du Levski Sofia à leurs supporters une semaine après les incidents à Marseille",
+    "summary": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
+    "summary_short": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
+    "content": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
+    "paragraphs": [
+      "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters."
+    ],
+    "key_points": [
+      "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters."
+    ],
+    "telegram_summary": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-message-fort-des-joueurs-du-levski-sofia-a-leurs-supporters-une-semaine-apres-les-incidents-a-marseille-547868.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-message-fort-des-joueurs-du-levski-sofia-a-leurs-supporters-une-semaine-apres-les-incidents-a-marseille-547868.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87ef679a60f55ff7",
+    "published": "2026-12-03T21:38:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3a12c1ae8acf5a67",
+    "title": "La MLS dévoile sa nouvelle formule pour 2027",
+    "summary": "Un jeu de chamboule-tout. C’était dans les petits papiers depuis un moment, la MLS va bel et bien…",
+    "summary_short": "Un jeu de chamboule-tout. C’était dans les petits papiers depuis un moment, la MLS va bel et bien…",
+    "content": "Un jeu de chamboule-tout. C’était dans les petits papiers depuis un moment, la MLS va bel et bien…",
+    "paragraphs": [
+      "Un jeu de chamboule-tout. C’était dans les petits papiers depuis un moment, la MLS va bel et bien…"
+    ],
+    "key_points": [
+      "C’était dans les petits papiers depuis un moment, la MLS va bel et bien…"
+    ],
+    "telegram_summary": "Un jeu de chamboule-tout. C’était dans les petits papiers depuis un moment, la MLS va bel et bien…",
+    "link": "https://www.sofoot.com/breves/la-mls-devoile-sa-nouvelle-formule-pour-2027",
+    "source_url": "https://www.sofoot.com/breves/la-mls-devoile-sa-nouvelle-formule-pour-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a12c1ae8acf5a67",
+    "published": "2026-12-03T21:27:52+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03222552/15131406.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03222552/15131406.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "3d7e46c2dff3e77f",
+    "title": "Ligue 1 : un montant irréaliste visé par Labrune pour les droits TV ?",
+    "summary": "Pour le prochain cycle des droits TV de la Ligue 1, Vincent Labrune espère convaincre les diffuseurs de débourser entre 350 et 400 millions d’euros par saison.",
+    "summary_short": "Pour le prochain cycle des droits TV de la Ligue 1, Vincent Labrune espère convaincre les diffuseurs de débourser entre 350 et 400 millions d’euros par saison.",
+    "content": "Pour le prochain cycle des droits TV de la Ligue 1, Vincent Labrune espère convaincre les diffuseurs de débourser entre 350 et 400 millions d’euros par saison.",
+    "paragraphs": [
+      "Pour le prochain cycle des droits TV de la Ligue 1, Vincent Labrune espère convaincre les diffuseurs de débourser entre 350 et 400 millions d’euros par saison."
+    ],
+    "key_points": [
+      "Pour le prochain cycle des droits TV de la Ligue 1, Vincent Labrune espère convaincre les diffuseurs de débourser entre 350 et 400 millions d’euros par saison."
+    ],
+    "telegram_summary": "Pour le prochain cycle des droits TV de la Ligue 1, Vincent Labrune espère convaincre les diffuseurs de débourser entre 350 et 400 millions d’euros par saison.",
+    "link": "https://www.onzemondial.com/ligue-1/ligue-1-un-montant-irrealiste-vise-par-labrune-pour-les-droits-tv-1013068",
+    "source_url": "https://www.onzemondial.com/ligue-1/ligue-1-un-montant-irrealiste-vise-par-labrune-pour-les-droits-tv-1013068",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d7e46c2dff3e77f",
+    "published": "2026-12-03T21:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013068/412059/1200-L-ligue-1-un-montant-irraliste-vis-par-labrune-pour-les-droits-tv.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013068/412059/1200-L-ligue-1-un-montant-irraliste-vis-par-labrune-pour-les-droits-tv.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3acc4cdbcb9dffc9",
+    "title": "Manchester City : le like provocateur de Rayan Cherki après sa brouille avec Maresca",
+    "summary": "Rayan Cherki n’a visiblement pas digéré sa situation à Manchester City. Alors que les tensions avec Enzo Maresca alimentent les discussions, l’international français a été repéré en train d’aimer une (…)",
+    "summary_short": "Rayan Cherki n’a visiblement pas digéré sa situation à Manchester City. Alors que les tensions avec Enzo Maresca alimentent les discussions, l’international français a été repéré en train d’aimer une (…)",
+    "content": "Rayan Cherki n’a visiblement pas digéré sa situation à Manchester City. Alors que les tensions avec Enzo Maresca alimentent les discussions, l’international français a été repéré en train d’aimer une (…)",
+    "paragraphs": [
+      "Rayan Cherki n’a visiblement pas digéré sa situation à Manchester City. Alors que les tensions avec Enzo Maresca alimentent les discussions, l’international français a été repéré en train d’aimer une (…)"
+    ],
+    "key_points": [
+      "Rayan Cherki n’a visiblement pas digéré sa situation à Manchester City.",
+      "Alors que les tensions avec Enzo Maresca alimentent les discussions, l’international français a été repéré en train d’aimer une (…)"
+    ],
+    "telegram_summary": "Rayan Cherki n’a visiblement pas digéré sa situation à Manchester City. Alors que les tensions avec Enzo Maresca alimentent les discussions, l’international français a été repéré en train d’aimer une (…)",
+    "link": "https://www.footmercato.net/a5320298662106421844-manchester-city-le-like-provocateur-de-rayan-cherki-apres-sa-brouille-avec-maresca",
+    "source_url": "https://www.footmercato.net/a5320298662106421844-manchester-city-le-like-provocateur-de-rayan-cherki-apres-sa-brouille-avec-maresca",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3acc4cdbcb9dffc9",
+    "published": "2026-12-03T21:18:27+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cherki2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cherki2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "6b7cc42a56583cf5",
+    "title": "OM : Igor Paixão déclare sa flamme aux supporters marseillais",
+    "summary": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
+    "summary_short": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
+    "content": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
+    "paragraphs": [
+      "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen."
+    ],
+    "key_points": [
+      "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen."
+    ],
+    "telegram_summary": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-igor-paixao-declare-sa-flamme-aux-supporters-marseillais-547865.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-igor-paixao-declare-sa-flamme-aux-supporters-marseillais-547865.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b7cc42a56583cf5",
+    "published": "2026-12-03T21:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820142414-4499.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820142414-4499.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "3ffa884f03dfacd4",
@@ -1046,6 +1218,74 @@
     "quality_score": 92
   },
   {
+    "slug": "e6fea5e4e24ff488",
+    "title": "Mercato - ASSE : concurrence avec Strasbourg et deux cadors néerlandais pour un joueur de Toulouse ?",
+    "summary": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
+    "summary_short": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
+    "content": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
+    "paragraphs": [
+      "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat."
+    ],
+    "key_points": [
+      "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat."
+    ],
+    "telegram_summary": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
+    "link": "https://www.onzemondial.com/transferts/mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-neerlandais-pour-un-joueur-de-toulouse-1013084",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-neerlandais-pour-un-joueur-de-toulouse-1013084",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6fea5e4e24ff488",
+    "published": "2026-12-03T21:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013084/412064/1200-L-mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-nerlandais-pour-un-joueur-de-toulouse.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013084/412064/1200-L-mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-nerlandais-pour-un-joueur-de-toulouse.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "8e4f0aa2f9ea9ec7",
+    "title": "Atletico : Simeone fait grincer des dents",
+    "summary": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
+    "summary_short": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
+    "content": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
+    "paragraphs": [
+      "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag..."
+    ],
+    "key_points": [
+      "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag..."
+    ],
+    "telegram_summary": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
+    "link": "https://m.maxifoot.fr/football/article-66754.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66754.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8e4f0aa2f9ea9ec7",
+    "published": "2026-12-03T20:53:43+00:00",
+    "image": "https://photo.maxifoot.fr/atl-madrid-simeone-21.jpg",
+    "source_image": "https://photo.maxifoot.fr/atl-madrid-simeone-21.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "b8ea682e08465ce5",
     "title": "PSG : Luis Enrique détaille ses choix tactiques pour Dembélé et Mayulu",
     "summary": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
@@ -1094,7 +1334,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+      "checked_at": "2026-12-03T21:40:04.522343+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1600,7 +1840,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+      "checked_at": "2026-12-03T21:40:04.522343+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1665,7 +1905,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+      "checked_at": "2026-12-03T21:40:04.522343+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1797,7 +2037,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+      "checked_at": "2026-12-03T21:40:04.522343+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1944,40 +2184,6 @@
     "quality_score": 88
   },
   {
-    "slug": "1b01884348139b7c",
-    "title": "Stade Rennais : Le Stade Rennais donne des nouvelles de Brice Samba après son opération de la hanche",
-    "summary": "Le Stade Rennais a donné des nouvelles de Brice Samba sur les réseaux sociaux.",
-    "summary_short": "Le Stade Rennais a donné des nouvelles de Brice Samba sur les réseaux sociaux.",
-    "content": "Le Stade Rennais a donné des nouvelles de Brice Samba sur les réseaux sociaux.",
-    "paragraphs": [
-      "Le Stade Rennais a donné des nouvelles de Brice Samba sur les réseaux sociaux."
-    ],
-    "key_points": [
-      "Le Stade Rennais a donné des nouvelles de Brice Samba sur les réseaux sociaux."
-    ],
-    "telegram_summary": "Le Stade Rennais a donné des nouvelles de Brice Samba sur les réseaux sociaux.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-stade-rennais-donne-des-nouvelles-de-brice-samba-apres-son-operation-de-la-hanche-547845.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-stade-rennais-donne-des-nouvelles-de-brice-samba-apres-son-operation-de-la-hanche-547845.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b01884348139b7c",
-    "published": "2026-12-03T18:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250315213709-1681.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250315213709-1681.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "3518fcd79cc061d6",
     "title": "« Maintenant il va y avoir des buts »: Igor Paixão affiche ses ambitions",
     "summary": "Les ambitions sont claires. Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…",
@@ -2044,237 +2250,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "e96daa2bcd9dcfc4",
-    "title": "Barça : après Lamine Yamal, année 2026 terminée pour un autre joueur",
-    "summary": "Hamza Abdelkarim va devoir patienter avant de retrouver les terrains. Alors qu’il devait effectuer son retour à la compétition avec le Barça Atlètic face à Terrassa le week-end dernier, l’attaquant (…)",
-    "summary_short": "Hamza Abdelkarim va devoir patienter avant de retrouver les terrains. Alors qu’il devait effectuer son retour à la compétition avec le Barça Atlètic face à Terrassa le week-end dernier, l’attaquant (…)",
-    "content": "Hamza Abdelkarim va devoir patienter avant de retrouver les terrains. Alors qu’il devait effectuer son retour à la compétition avec le Barça Atlètic face à Terrassa le week-end dernier, l’attaquant (…)",
-    "paragraphs": [
-      "Hamza Abdelkarim va devoir patienter avant de retrouver les terrains. Alors qu’il devait effectuer son retour à la compétition avec le Barça Atlètic face à Terrassa le week-end dernier, l’attaquant (…)"
-    ],
-    "key_points": [
-      "Hamza Abdelkarim va devoir patienter avant de retrouver les terrains.",
-      "Alors qu’il devait effectuer son retour à la compétition avec le Barça Atlètic face à Terrassa le week-end dernier, l’attaquant (…)"
-    ],
-    "telegram_summary": "Hamza Abdelkarim va devoir patienter avant de retrouver les terrains. Alors qu’il devait effectuer son retour à la compétition avec le Barça Atlètic face à Terrassa le week-end dernier, l’attaquant (…)",
-    "link": "https://www.footmercato.net/a7948295279777583270-barca-apres-lamine-yamal-annee-2026-terminee-pour-un-autre-joueur",
-    "source_url": "https://www.footmercato.net/a7948295279777583270-barca-apres-lamine-yamal-annee-2026-terminee-pour-un-autre-joueur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e96daa2bcd9dcfc4",
-    "published": "2026-12-03T18:18:46+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "1ce937a8b7258ad3",
-    "title": "OM : Sunderland, les critiques, son retour en forme, son avenir… Igor Paixão se lâche !",
-    "summary": "Après un début d’exercice chaotique, Igor Paixão semble enfin avoir retrouvé confiance sous les couleurs de l’Olympique de Marseille. Décisif face à Auxerre dimanche dernier, l’ailier brésilien (…)",
-    "summary_short": "Après un début d’exercice chaotique, Igor Paixão semble enfin avoir retrouvé confiance sous les couleurs de l’Olympique de Marseille. Décisif face à Auxerre dimanche dernier, l’ailier brésilien (…)",
-    "content": "Après un début d’exercice chaotique, Igor Paixão semble enfin avoir retrouvé confiance sous les couleurs de l’Olympique de Marseille. Décisif face à Auxerre dimanche dernier, l’ailier brésilien (…)",
-    "paragraphs": [
-      "Après un début d’exercice chaotique, Igor Paixão semble enfin avoir retrouvé confiance sous les couleurs de l’Olympique de Marseille. Décisif face à Auxerre dimanche dernier, l’ailier brésilien (…)"
-    ],
-    "key_points": [
-      "Après un début d’exercice chaotique, Igor Paixão semble enfin avoir retrouvé confiance sous les couleurs de l’Olympique de Marseille.",
-      "Décisif face à Auxerre dimanche dernier, l’ailier brésilien (…)"
-    ],
-    "telegram_summary": "Après un début d’exercice chaotique, Igor Paixão semble enfin avoir retrouvé confiance sous les couleurs de l’Olympique de Marseille. Décisif face à Auxerre dimanche dernier, l’ailier brésilien (…)",
-    "link": "https://www.footmercato.net/a2185893678745431126-om-sunderland-les-critiques-son-retour-en-forme-son-avenir-igor-paixao-se-lache",
-    "source_url": "https://www.footmercato.net/a2185893678745431126-om-sunderland-les-critiques-son-retour-en-forme-son-avenir-igor-paixao-se-lache",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ce937a8b7258ad3",
-    "published": "2026-12-03T18:01:54+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paixao.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paixao.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "33e776f695b1879e",
-    "title": "La sortie de Mason Greenwood sur les supporters \"fous\" de l’OM",
-    "summary": "Parti cet été de l’Olympique de Marseille pour rejoindre la Turquie et Fenerbahçe, Mason Greenwood (25 ans) crève l’écran. L’ailier anglais compte 12 buts et 6 passes décisives en 23 matches.",
-    "summary_short": "Parti cet été de l’Olympique de Marseille pour rejoindre la Turquie et Fenerbahçe, Mason Greenwood (25 ans) crève l’écran. L’ailier anglais compte 12 buts et 6 passes décisives en 23 matches.",
-    "content": "Parti cet été de l’Olympique de Marseille pour rejoindre la Turquie et Fenerbahçe, Mason Greenwood (25 ans) crève l’écran. L’ailier anglais compte 12 buts et 6 passes décisives en 23 matches. Des (…)",
-    "paragraphs": [
-      "Parti cet été de l’Olympique de Marseille pour rejoindre la Turquie et Fenerbahçe, Mason Greenwood (25 ans) crève l’écran. L’ailier anglais compte 12 buts et 6 passes décisives en 23 matches. Des (…)"
-    ],
-    "key_points": [
-      "Parti cet été de l’Olympique de Marseille pour rejoindre la Turquie et Fenerbahçe, Mason Greenwood (25 ans) crève l’écran.",
-      "L’ailier anglais compte 12 buts et 6 passes décisives en 23 matches."
-    ],
-    "telegram_summary": "Parti cet été de l’Olympique de Marseille pour rejoindre la Turquie et Fenerbahçe, Mason Greenwood (25 ans) crève l’écran. L’ailier anglais compte 12 buts et 6 passes décisives en 23 matches.",
-    "link": "https://www.footmercato.net/a2289364514352788182-la-sortie-de-mason-greenwood-sur-les-supporters-fous-de-lom",
-    "source_url": "https://www.footmercato.net/a2289364514352788182-la-sortie-de-mason-greenwood-sur-les-supporters-fous-de-lom",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33e776f695b1879e",
-    "published": "2026-12-03T17:33:10+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/greenwoodfener.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/greenwoodfener.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4ce9725e4af52690",
-    "title": "Manchester City, Real Sociedad, Coupe du Roi… Les 5 chocs que Yamal va rater avec le Barça",
-    "summary": "Le Barça accuse le coup après l'annonce du forfait de Lamine Yamal surtout que le crack espagnol va rater de grosses échéances en 2026.",
-    "summary_short": "Le Barça accuse le coup après l'annonce du forfait de Lamine Yamal surtout que le crack espagnol va rater de grosses échéances en 2026.",
-    "content": "Le Barça accuse le coup après l'annonce du forfait de Lamine Yamal surtout que le crack espagnol va rater de grosses échéances en 2026.",
-    "paragraphs": [
-      "Le Barça accuse le coup après l'annonce du forfait de Lamine Yamal surtout que le crack espagnol va rater de grosses échéances en 2026."
-    ],
-    "key_points": [
-      "Le Barça accuse le coup après l'annonce du forfait de Lamine Yamal surtout que le crack espagnol va rater de grosses échéances en 2026."
-    ],
-    "telegram_summary": "Le Barça accuse le coup après l'annonce du forfait de Lamine Yamal surtout que le crack espagnol va rater de grosses échéances en 2026.",
-    "link": "https://www.onzemondial.com/liga/manchester-city-real-sociedad-coupe-du-roi-les-5-chocs-que-yamal-va-rater-avec-le-barca-1013026",
-    "source_url": "https://www.onzemondial.com/liga/manchester-city-real-sociedad-coupe-du-roi-les-5-chocs-que-yamal-va-rater-avec-le-barca-1013026",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ce9725e4af52690",
-    "published": "2026-12-03T17:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013026/412050/1200-L-manchester-city-real-sociedad-coupe-du-roi-les-5-chocs-que-yamal-va-rater-avec-le-bara.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013026/412050/1200-L-manchester-city-real-sociedad-coupe-du-roi-les-5-chocs-que-yamal-va-rater-avec-le-bara.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "84a81fd3d3836864",
-    "title": "Manchester United peut craindre un drame financier !",
-    "summary": "Manchester United pourrait subir un véritable séisme financier en cas de relégation en Championship à l’issue de la saison. Selon les estimations de l’expert en économie du football Kieran Maguire, (…)",
-    "summary_short": "Manchester United pourrait subir un véritable séisme financier en cas de relégation en Championship à l’issue de la saison. Selon les estimations de l’expert en économie du football Kieran Maguire, (…)",
-    "content": "Manchester United pourrait subir un véritable séisme financier en cas de relégation en Championship à l’issue de la saison. Selon les estimations de l’expert en économie du football Kieran Maguire, (…)",
-    "paragraphs": [
-      "Manchester United pourrait subir un véritable séisme financier en cas de relégation en Championship à l’issue de la saison. Selon les estimations de l’expert en économie du football Kieran Maguire, (…)"
-    ],
-    "key_points": [
-      "Manchester United pourrait subir un véritable séisme financier en cas de relégation en Championship à l’issue de la saison.",
-      "Selon les estimations de l’expert en économie du football Kieran Maguire, (…)"
-    ],
-    "telegram_summary": "Manchester United pourrait subir un véritable séisme financier en cas de relégation en Championship à l’issue de la saison. Selon les estimations de l’expert en économie du football Kieran Maguire, (…)",
-    "link": "https://www.footmercato.net/a3900686163380527129-manchester-united-peut-craindre-un-drame-financier",
-    "source_url": "https://www.footmercato.net/a3900686163380527129-manchester-united-peut-craindre-un-drame-financier",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84a81fd3d3836864",
-    "published": "2026-12-03T17:17:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-fernandes-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50591416",
-      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
-      "published": "2026-11-25T09:47:58Z",
-      "score": 0.222,
-      "matched_terms": [
-        "manchester",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T21:10:19.970773+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "7ebfefe986ba18a4",
-    "title": "Ligue 2 – Les supporters nantais interdits de déplacement à Montpellier",
-    "summary": "Encore, ça fait beaucoup là, non ? Il n’y aura pas de supporters nantais à…",
-    "summary_short": "Encore, ça fait beaucoup là, non ? Il n’y aura pas de supporters nantais à…",
-    "content": "Encore, ça fait beaucoup là, non ? Il n’y aura pas de supporters nantais à…",
-    "paragraphs": [
-      "Encore, ça fait beaucoup là, non ? Il n’y aura pas de supporters nantais à…"
-    ],
-    "key_points": [
-      "Il n’y aura pas de supporters nantais à…"
-    ],
-    "telegram_summary": "Encore, ça fait beaucoup là, non ? Il n’y aura pas de supporters nantais à…",
-    "link": "https://www.sofoot.com/breves/ligue-2-les-supporters-nantais-interdits-de-deplacement-a-montpellier",
-    "source_url": "https://www.sofoot.com/breves/ligue-2-les-supporters-nantais-interdits-de-deplacement-a-montpellier",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7ebfefe986ba18a4",
-    "published": "2026-12-03T17:07:29+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2024/06/28115240/6926599.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2024/06/28115240/6926599.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
