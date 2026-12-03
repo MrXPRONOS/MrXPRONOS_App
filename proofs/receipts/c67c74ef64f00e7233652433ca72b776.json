@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-8ea2c77041f512eb:1X",
+    "recorded_at_utc": "2026-12-03T00:13:03+00:00",
+    "kickoff_utc": "2026-12-03T18:00:00+00:00",
+    "fixture": {
+      "home_team": "Real Ávila CF",
+      "away_team": "Getafe",
+      "league": "Copa del Rey"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 84.0,
+      "odds": 2.32,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "bfab7bd6542de92a02a149b693bbc3bf7066b8f3150a6f9d538ccac122edde93"
+}
