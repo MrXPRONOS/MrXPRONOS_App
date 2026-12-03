@@ -87,7 +87,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -426,8 +426,8 @@
     "published": "2026-12-02T20:40:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260121095240-9748.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260121095240-9748.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -531,7 +531,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -741,7 +741,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -950,6 +950,74 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "5143c8446ca12664",
+    "title": "Valentin Blanchet, créateur de la websérie 5-3-2 : « Le personnage central de la série, c’est Coadout »",
+    "summary": "Dans les Côtes d’Armor, sa web-série pour faire revivre le foot dans son patelin cartonne.",
+    "summary_short": "Dans les Côtes d’Armor, sa web-série pour faire revivre le foot dans son patelin cartonne.",
+    "content": "Dans les Côtes d’Armor, sa web-série pour faire revivre le foot dans son patelin cartonne.",
+    "paragraphs": [
+      "Dans les Côtes d’Armor, sa web-série pour faire revivre le foot dans son patelin cartonne."
+    ],
+    "key_points": [
+      "Dans les Côtes d’Armor, sa web-série pour faire revivre le foot dans son patelin cartonne."
+    ],
+    "telegram_summary": "Dans les Côtes d’Armor, sa web-série pour faire revivre le foot dans son patelin cartonne.",
+    "link": "https://www.sofoot.com/articles/valentin-blanchet-createur-de-la-webserie-5-3-2-le-personnage-central-de-la-serie-cest-coadout",
+    "source_url": "https://www.sofoot.com/articles/valentin-blanchet-createur-de-la-webserie-5-3-2-le-personnage-central-de-la-serie-cest-coadout",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5143c8446ca12664",
+    "published": "2026-12-03T05:00:12+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01172146/532-Antoine-Patanchon.jpeg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/01172146/532-Antoine-Patanchon.jpeg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "f3b69b68e9848159",
+    "title": "« Nous sommes la famille de Mbappé au Pérou » : ce quartier péruvien vibre pour Mbappé… et sa famille",
+    "summary": "À Linaje de David II, les enfants rêvent de foot dans l’univers de Kylian Mbappé.",
+    "summary_short": "À Linaje de David II, les enfants rêvent de foot dans l’univers de Kylian Mbappé.",
+    "content": "À Linaje de David II, les enfants rêvent de foot dans l’univers de Kylian Mbappé.",
+    "paragraphs": [
+      "À Linaje de David II, les enfants rêvent de foot dans l’univers de Kylian Mbappé."
+    ],
+    "key_points": [
+      "À Linaje de David II, les enfants rêvent de foot dans l’univers de Kylian Mbappé."
+    ],
+    "telegram_summary": "À Linaje de David II, les enfants rêvent de foot dans l’univers de Kylian Mbappé.",
+    "link": "https://www.sofoot.com/articles/nous-sommes-la-famille-de-mbappe-au-perou-ce-quartier-peruvien-vibre-pour-mbappe-et-sa-famille",
+    "source_url": "https://www.sofoot.com/articles/nous-sommes-la-famille-de-mbappe-au-perou-ce-quartier-peruvien-vibre-pour-mbappe-et-sa-famille",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3b69b68e9848159",
+    "published": "2026-12-03T05:00:00+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02160817/ICONSPORT_380573_0022-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02160817/ICONSPORT_380573_0022-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "b9181a6f7351f4fa",
@@ -1052,7 +1120,7 @@
       "source": "ESPN News API",
       "article_id": "50668339",
       "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
-      "published": "2026-12-03T00:24:33Z",
+      "published": "2026-12-03T04:44:37Z",
       "score": 0.333,
       "matched_terms": [
         "pochettino",
@@ -1072,7 +1140,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1135,7 +1203,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1232,7 +1300,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1536,7 +1604,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1594,7 +1662,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1655,7 +1723,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1720,7 +1788,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1814,7 +1882,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2045,7 +2113,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2177,7 +2245,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2239,72 +2307,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
+      "checked_at": "2026-12-03T05:10:20.714747+00:00"
     },
     "quality_sources": [
       "So Foot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "08b754b0e2dbcb55",
-    "title": "FC Barcelone : La prestation XXL de Lamine Yamal face à l'Atlético de Madrid gâchée par une blessure",
-    "summary": "Lamine Yamal est sorti sur blessure lors du match entre le FC Barcelone et l'Atlético de Madrid (J23 Liga).",
-    "summary_short": "Lamine Yamal est sorti sur blessure lors du match entre le FC Barcelone et l'Atlético de Madrid (J23 Liga).",
-    "content": "Lamine Yamal est sorti sur blessure lors du match entre le FC Barcelone et l'Atlético de Madrid (J23 Liga).",
-    "paragraphs": [
-      "Lamine Yamal est sorti sur blessure lors du match entre le FC Barcelone et l'Atlético de Madrid (J23 Liga)."
-    ],
-    "key_points": [
-      "Lamine Yamal est sorti sur blessure lors du match entre le FC Barcelone et l'Atlético de Madrid (J23 Liga)."
-    ],
-    "telegram_summary": "Lamine Yamal est sorti sur blessure lors du match entre le FC Barcelone et l'Atlético de Madrid (J23 Liga).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-la-prestation-xxl-de-lamine-yamal-face-a-l-atletico-de-madrid-gachee-par-une-blessure-547767.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-la-prestation-xxl-de-lamine-yamal-face-a-l-atletico-de-madrid-gachee-par-une-blessure-547767.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08b754b0e2dbcb55",
-    "published": "2026-12-02T22:08:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260309143358-5148.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260309143358-5148.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50668805",
-      "url": "https://www.espn.com/video/clip/_/id/50668805/yamal-raphinha-give-barcelona-win-atletico-madrid",
-      "published": "2026-12-02T23:46:53Z",
-      "score": 0.25,
-      "matched_terms": [
-        "atletico",
-        "madrid",
-        "yamal"
-      ],
-      "topics": [],
-      "teams": [
-        "Atlético Madrid",
-        "Barcelona"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T04:41:39.529069+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "fe0bd0d34b683edc",
@@ -2339,40 +2348,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "722001f54261aa9d",
-    "title": "Mercato : Des cadors européens s'arrachent un ancien défenseur de l'OL, estimé à 25 millions d'euros",
-    "summary": "D'après les informations de Foot Mercato, Oumar Solet pourrait quitter l'Udinese.",
-    "summary_short": "D'après les informations de Foot Mercato, Oumar Solet pourrait quitter l'Udinese.",
-    "content": "D'après les informations de Foot Mercato, Oumar Solet pourrait quitter l'Udinese.",
-    "paragraphs": [
-      "D'après les informations de Foot Mercato, Oumar Solet pourrait quitter l'Udinese."
-    ],
-    "key_points": [
-      "D'après les informations de Foot Mercato, Oumar Solet pourrait quitter l'Udinese."
-    ],
-    "telegram_summary": "D'après les informations de Foot Mercato, Oumar Solet pourrait quitter l'Udinese.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-des-cadors-europeens-s-arrachent-un-ancien-defenseur-de-l-ol-estime-a-25-millions-d-euros-547764.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-des-cadors-europeens-s-arrachent-un-ancien-defenseur-de-l-ol-estime-a-25-millions-d-euros-547764.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=722001f54261aa9d",
-    "published": "2026-12-02T22:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220707135951-6750.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220707135951-6750.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "869ee0d77f07b5fb",
@@ -2443,40 +2418,6 @@
     "quality_score": 77
   },
   {
-    "slug": "b29af5781b471295",
-    "title": "Justice : Du nouveau dans l'enquête sur l'attribution du Mondial 2022, des bureaux de Nicolas Sarkozy perquisitionnés",
-    "summary": "D'après les informations de l'AFP, des bureaux de l'ancien président de la République Nicolas Sarkozy ont été perquisitionnés en février dernier.",
-    "summary_short": "D'après les informations de l'AFP, des bureaux de l'ancien président de la République Nicolas Sarkozy ont été perquisitionnés en février dernier.",
-    "content": "D'après les informations de l'AFP, des bureaux de l'ancien président de la République Nicolas Sarkozy ont été perquisitionnés en février dernier.",
-    "paragraphs": [
-      "D'après les informations de l'AFP, des bureaux de l'ancien président de la République Nicolas Sarkozy ont été perquisitionnés en février dernier."
-    ],
-    "key_points": [
-      "D'après les informations de l'AFP, des bureaux de l'ancien président de la République Nicolas Sarkozy ont été perquisitionnés en février dernier."
-    ],
-    "telegram_summary": "D'après les informations de l'AFP, des bureaux de l'ancien président de la République Nicolas Sarkozy ont été perquisitionnés en février dernier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-justice-du-nouveau-dans-l-enquete-sur-l-attribution-du-mondial-2022-des-bureaux-de-nicolas-sarkozy-perquisitionnes-547763.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-justice-du-nouveau-dans-l-enquete-sur-l-attribution-du-mondial-2022-des-bureaux-de-nicolas-sarkozy-perquisitionnes-547763.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b29af5781b471295",
-    "published": "2026-12-02T21:38:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164313-4803.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164313-4803.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "e4b0d338b3b00b19",
     "title": "Premier League : Chelsea arrache une victoire inespérée, Barcola délivre Liverool",
     "summary": "Très longtemps mené sur sa pelouse, Chelsea a fini par renverser Crystal Palace, la lanterne rouge, dans les arrêts de jeu (2-1). Liverpool aussi a galéré mais est venu à bout de Sunderland (2-1) (…)",
@@ -2510,5 +2451,39 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "bcd231e516de67c3",
+    "title": "CAF Awards 2026 : découvrez la liste de tous les vainqueurs",
+    "summary": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
+    "summary_short": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
+    "content": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
+    "paragraphs": [
+      "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria."
+    ],
+    "key_points": [
+      "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria."
+    ],
+    "telegram_summary": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
+    "link": "https://www.onzemondial.com/can/caf-awards-2026-decouvrez-la-liste-de-tous-les-vainqueurs-1012756",
+    "source_url": "https://www.onzemondial.com/can/caf-awards-2026-decouvrez-la-liste-de-tous-les-vainqueurs-1012756",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bcd231e516de67c3",
+    "published": "2026-12-02T21:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012756/411980/1200-L-caf-awards-2026-dcouvrez-la-liste-de-tous-les-vainqueurs.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012756/411980/1200-L-caf-awards-2026-dcouvrez-la-liste-de-tous-les-vainqueurs.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
