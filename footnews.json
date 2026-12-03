@@ -1,5 +1,104 @@
 [
   {
+    "slug": "8bf0d066459109e2",
+    "title": "Endrick a demandé à quitter le Real Madrid !",
+    "summary": "L’information est signée par la Gazzetta dello Sport, qui annonce donc qu’Endrick a communiqué à José Mourinho son désir de partir lors du mercato hivernal, avec l’AC Milan en point de chute idéal. (…)",
+    "summary_short": "L’information est signée par la Gazzetta dello Sport, qui annonce donc qu’Endrick a communiqué à José Mourinho son désir de partir lors du mercato hivernal, avec l’AC Milan en point de chute idéal. (…)",
+    "content": "L’information est signée par la Gazzetta dello Sport, qui annonce donc qu’Endrick a communiqué à José Mourinho son désir de partir lors du mercato hivernal, avec l’AC Milan en point de chute idéal. (…)",
+    "paragraphs": [
+      "L’information est signée par la Gazzetta dello Sport, qui annonce donc qu’Endrick a communiqué à José Mourinho son désir de partir lors du mercato hivernal, avec l’AC Milan en point de chute idéal. (…)"
+    ],
+    "key_points": [
+      "L’information est signée par la Gazzetta dello Sport, qui annonce donc qu’Endrick a communiqué à José Mourinho son désir de partir lors du mercato hivernal, avec l’AC Milan en point de chute idéal. (…)"
+    ],
+    "telegram_summary": "L’information est signée par la Gazzetta dello Sport, qui annonce donc qu’Endrick a communiqué à José Mourinho son désir de partir lors du mercato hivernal, avec l’AC Milan en point de chute idéal. (…)",
+    "link": "https://www.footmercato.net/a5812782998718360526-endrick-a-demande-a-quitter-le-real-madrid",
+    "source_url": "https://www.footmercato.net/a5812782998718360526-endrick-a-demande-a-quitter-le-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8bf0d066459109e2",
+    "published": "2026-12-03T09:06:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine395520-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine395520-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "e3a12107265921b2",
+    "title": "MU : Bruno Fernandes s’en prend à un arbitre après la défaite à Newcastle",
+    "summary": "La frustration commence sérieusement à gagner les rangs de Manchester United. Battus sur la pelouse de Newcastle (2-1) ce mercredi soir, les Red Devils ont concédé leur troisième défaite consécutive (…)",
+    "summary_short": "La frustration commence sérieusement à gagner les rangs de Manchester United. Battus sur la pelouse de Newcastle (2-1) ce mercredi soir, les Red Devils ont concédé leur troisième défaite consécutive (…)",
+    "content": "La frustration commence sérieusement à gagner les rangs de Manchester United. Battus sur la pelouse de Newcastle (2-1) ce mercredi soir, les Red Devils ont concédé leur troisième défaite consécutive (…)",
+    "paragraphs": [
+      "La frustration commence sérieusement à gagner les rangs de Manchester United. Battus sur la pelouse de Newcastle (2-1) ce mercredi soir, les Red Devils ont concédé leur troisième défaite consécutive (…)"
+    ],
+    "key_points": [
+      "La frustration commence sérieusement à gagner les rangs de Manchester United.",
+      "Battus sur la pelouse de Newcastle (2-1) ce mercredi soir, les Red Devils ont concédé leur troisième défaite consécutive (…)"
+    ],
+    "telegram_summary": "La frustration commence sérieusement à gagner les rangs de Manchester United. Battus sur la pelouse de Newcastle (2-1) ce mercredi soir, les Red Devils ont concédé leur troisième défaite consécutive (…)",
+    "link": "https://www.footmercato.net/a1412348346647271580-mu-bruno-fernandes-sen-prend-a-un-arbitre-apres-la-defaite-a-newcastle",
+    "source_url": "https://www.footmercato.net/a1412348346647271580-mu-bruno-fernandes-sen-prend-a-un-arbitre-apres-la-defaite-a-newcastle",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e3a12107265921b2",
+    "published": "2026-12-03T09:02:06+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno123-6ada6288c109d.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno123-6ada6288c109d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "03e7dcc9a6145347",
     "title": "Italie : Côme éliminé dès les huitièmes de finale de Coupe d’Italie après sa défaite contre Cremonese",
     "summary": "Cremonese > Lens. La grosse surprise des matchs du mercredi soir nous est venue d’Italie, où, sur les bords du…",
@@ -204,41 +303,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "28cc7774d319a580",
-    "title": "CAF Awards : Hakimi conserve son titre de meilleur joueur africain de l'année !",
-    "summary": "Favori à sa propre succession, Achraf Hakimi a été élu meilleur joueur africain de l'année 2026 ce mercredi. Le latéral droit a notamment remporté la Ligue des Champions avec le PSG, et atteint la finale de la CAN et les quarts de finale de la Coupe du monde avec le Maroc....",
-    "summary_short": "Favori à sa propre succession, Achraf Hakimi a été élu meilleur joueur africain de l'année 2026 ce mercredi. Le latéral droit a notamment remporté la Ligue des Champions avec le PSG, et atteint la finale de la CAN et les quarts de finale de la Coupe du monde avec le Maroc....",
-    "content": "Favori à sa propre succession, Achraf Hakimi a été élu meilleur joueur africain de l'année 2026 ce mercredi. Le latéral droit a notamment remporté la Ligue des Champions avec le PSG, et atteint la finale de la CAN et les quarts de finale de la Coupe du monde avec le Maroc....",
-    "paragraphs": [
-      "Favori à sa propre succession, Achraf Hakimi a été élu meilleur joueur africain de l'année 2026 ce mercredi. Le latéral droit a notamment remporté la Ligue des Champions avec le PSG, et atteint la finale de la CAN et les quarts de finale de la Coupe du monde avec le Maroc...."
-    ],
-    "key_points": [
-      "Favori à sa propre succession, Achraf Hakimi a été élu meilleur joueur africain de l'année 2026 ce mercredi.",
-      "Le latéral droit a notamment remporté la Ligue des Champions avec le PSG, et atteint la finale de la CAN et les quarts de finale de la Coupe du monde avec le Maroc...."
-    ],
-    "telegram_summary": "Favori à sa propre succession, Achraf Hakimi a été élu meilleur joueur africain de l'année 2026 ce mercredi. Le latéral droit a notamment remporté la Ligue des Champions avec le PSG, et atteint la finale de la CAN et les quarts de finale de la Coupe du monde avec le Maroc....",
-    "link": "https://m.maxifoot.fr/football/article-66745.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66745.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28cc7774d319a580",
-    "published": "2026-12-02T21:24:23+00:00",
-    "image": "https://photo.maxifoot.fr/hakimi-maroc-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/hakimi-maroc-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
     "espn_verification": {},
     "quality_sources": [
       "Maxifoot"
@@ -583,7 +647,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -750,13 +814,141 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "316b0d0f917d59f2",
+    "title": "\"Le seul club français...\" : la statistique glaçante de l’OL pour répondre à la polémique sur l'arbitrage",
+    "summary": "L'Olympique Lyonnais a décidé de contre-attaquer suite aux propos polémiques dénoncés de Matthieu Louis-Jean après la défaite face à l'AS Monaco.",
+    "summary_short": "L'Olympique Lyonnais a décidé de contre-attaquer suite aux propos polémiques dénoncés de Matthieu Louis-Jean après la défaite face à l'AS Monaco.",
+    "content": "L'Olympique Lyonnais a décidé de contre-attaquer suite aux propos polémiques dénoncés de Matthieu Louis-Jean après la défaite face à l'AS Monaco.",
+    "paragraphs": [
+      "L'Olympique Lyonnais a décidé de contre-attaquer suite aux propos polémiques dénoncés de Matthieu Louis-Jean après la défaite face à l'AS Monaco."
+    ],
+    "key_points": [
+      "L'Olympique Lyonnais a décidé de contre-attaquer suite aux propos polémiques dénoncés de Matthieu Louis-Jean après la défaite face à l'AS Monaco."
+    ],
+    "telegram_summary": "L'Olympique Lyonnais a décidé de contre-attaquer suite aux propos polémiques dénoncés de Matthieu Louis-Jean après la défaite face à l'AS Monaco.",
+    "link": "https://www.onzemondial.com/ligue-1/le-seul-club-francais-la-statistique-glacante-de-lol-pour-repondre-a-la-polemique-sur-larbitrage-1012925",
+    "source_url": "https://www.onzemondial.com/ligue-1/le-seul-club-francais-la-statistique-glacante-de-lol-pour-repondre-a-la-polemique-sur-larbitrage-1012925",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=316b0d0f917d59f2",
+    "published": "2026-12-03T09:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012925/412023/1200-L-le-seul-club-franais-la-statistique-glaante-de-lol-pour-rpondre-la-polmique-sur-l-arbitrage.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012925/412023/1200-L-le-seul-club-franais-la-statistique-glaante-de-lol-pour-rpondre-la-polmique-sur-l-arbitrage.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "54756ed2edc646e4",
+    "title": "Premier League – Malgré un nouvelle défaite, Mauricio Pochettino tente de relativiser la situation de Manchester United",
+    "summary": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
+    "summary_short": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
+    "content": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
+    "paragraphs": [
+      "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…"
+    ],
+    "key_points": [
+      "En conférence de presse après la nouvelle débâcle de Manchester United, cette…"
+    ],
+    "telegram_summary": "La méthode Coué. En conférence de presse après la nouvelle débâcle de Manchester United, cette…",
+    "link": "https://www.sofoot.com/breves/premier-league-malgre-un-nouvelle-defaite-mauricio-pochettino-tente-de-relativiser-la-situation-de-manchester-united",
+    "source_url": "https://www.sofoot.com/breves/premier-league-malgre-un-nouvelle-defaite-mauricio-pochettino-tente-de-relativiser-la-situation-de-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54756ed2edc646e4",
+    "published": "2026-12-03T08:59:07+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03093510/15477436.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03093510/15477436.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50591416",
+      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
+      "published": "2026-11-25T09:47:58Z",
+      "score": 0.308,
+      "matched_terms": [
+        "manchester",
+        "pochettino",
+        "situation",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "63ea5305da459c00",
+    "title": "Bayer Leverkusen : Facundo Medina perd son sang-froid et provoque une scène surréaliste en Coupe d'Allemagne",
+    "summary": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
+    "summary_short": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
+    "content": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
+    "paragraphs": [
+      "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig."
+    ],
+    "key_points": [
+      "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig."
+    ],
+    "telegram_summary": "Facundo Medina a totalement perdu ses nerfs hier lors du match de Coupe d'Allemagne entre le Bayer Leverkusen et le RB Leipzig.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-perd-son-sang-froid-et-provoque-une-scene-surrealiste-en-coupe-d-allemagne-547783.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-perd-son-sang-froid-et-provoque-une-scene-surrealiste-en-coupe-d-allemagne-547783.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63ea5305da459c00",
+    "published": "2026-12-03T08:49:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260719230301-9006.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260719230301-9006.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "b9bf5329c3778670",
@@ -792,6 +984,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "09c699e27fe7ca82",
+    "title": "Ligue 1 : Tony Chapron se livre sans détour sur son tacle surréaliste sur Diego Carlos",
+    "summary": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
+    "summary_short": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
+    "content": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
+    "paragraphs": [
+      "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018."
+    ],
+    "key_points": [
+      "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018."
+    ],
+    "telegram_summary": "Tony Chapron est revenu sur son tacle sur Diego Carlos lors de FC Nantes - PSG en 2018.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-tony-chapron-se-livre-sans-detour-sur-son-tacle-surrealiste-sur-diego-carlos-547782.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-tony-chapron-se-livre-sans-detour-sur-son-tacle-surrealiste-sur-diego-carlos-547782.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09c699e27fe7ca82",
+    "published": "2026-12-03T08:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180115093816-6639.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180115093816-6639.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "1c3fd51fbf90f67a",
@@ -916,7 +1142,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1183,7 +1409,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1316,7 +1542,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1788,7 +2014,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1851,7 +2077,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1948,7 +2174,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
+      "checked_at": "2026-12-03T09:10:17.070072+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1958,7 +2184,7 @@
   },
   {
     "slug": "e452c9b36e3f6dbd",
-    "title": "Estevao's escape act drags Chelsea manager Alonso back from crisis point",
+    "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
     "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
     "summary_short": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
     "content": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
@@ -2126,260 +2352,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "2ae491067242f508",
-    "title": "Teenager Madjo scores winner as Villa come from behind to beat Everton",
-    "summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-    "summary_short": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-    "content": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-    "paragraphs": [
-      "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton."
-    ],
-    "key_points": [
-      "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton."
-    ],
-    "telegram_summary": "Teenage substitute Brian Madjo earns Aston Villa a first win in eight games with a goal 54 seconds after coming on against Everton.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm4gnelrn81lo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ae491067242f508",
-    "published": "2026-12-02T23:00:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad1f/live/6b4bd300-eea2-11f1-a094-5fdc692f3e33.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ad1f/live/6b4bd300-eea2-11f1-a094-5fdc692f3e33.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50673117",
-      "url": "https://www.espn.com/soccer/story/_/id/50673117/unai-emery-brian-madjo-aston-villa",
-      "published": "2026-12-03T08:03:16Z",
-      "score": 0.25,
-      "matched_terms": [
-        "everton",
-        "madjo",
-        "villa",
-        "winner"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Everton"
-      ],
-      "athletes": [
-        "Brian Madjo"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "c658696df956a22f",
-    "title": "Jeux vidéo : L’ancien joueur de Liverpool et du Portugal Diogo Jota aura une carte spécial dans le jeu FC, anciennement FIFA",
-    "summary": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
-    "summary_short": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
-    "content": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
-    "paragraphs": [
-      "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…"
-    ],
-    "key_points": [
-      "Il continuera de vivre dans le Playstore.",
-      "Depuis sa mort dans un accident de voiture en juillet 2025,…"
-    ],
-    "telegram_summary": "Il continuera de vivre dans le Playstore. Depuis sa mort dans un accident de voiture en juillet 2025,…",
-    "link": "https://www.sofoot.com/breves/jeux-videos-lancien-joueur-de-liverpool-et-du-portugal-diogo-jota-aura-une-carte-special-dans-le-jeu-fc-anciennement-fifa",
-    "source_url": "https://www.sofoot.com/breves/jeux-videos-lancien-joueur-de-liverpool-et-du-portugal-diogo-jota-aura-une-carte-special-dans-le-jeu-fc-anciennement-fifa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c658696df956a22f",
-    "published": "2026-12-02T22:57:15+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02235250/11910212.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02235250/11910212.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "7a6b50fc955af3bc",
-    "title": "Real Madrid : José Mourinho a encore clashé les arbitres",
-    "summary": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
-    "summary_short": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
-    "content": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
-    "paragraphs": [
-      "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)"
-    ],
-    "key_points": [
-      "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol."
-    ],
-    "telegram_summary": "Le Real Madrid a beau avoir gagné face à la Real Sociedad (4-0), ça n’aura pas servi à apaiser José Mourinho, toujours aussi en rogne contre les arbitres du championnat espagnol. Effectivement, (…)",
-    "link": "https://www.footmercato.net/a3680050810641869107-real-madrid-jose-mourinho-a-encore-clashe-les-arbitres",
-    "source_url": "https://www.footmercato.net/a3680050810641869107-real-madrid-jose-mourinho-a-encore-clashe-les-arbitres",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a6b50fc955af3bc",
-    "published": "2026-12-02T22:54:51+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhovinicius.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinhovinicius.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50626435",
-      "url": "https://www.espn.com/soccer/story/_/id/50626435/jose-mourinho-vinicius-junior-real-madrid-alaves",
-      "published": "2026-11-29T02:13:22Z",
-      "score": 0.308,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Arda Güler",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "93e7dff1671286b4",
-    "title": "Barça : premier verdict pour Yamal !",
-    "summary": "Le FC Barcelone a remporté le choc face à l'Atlético Madrid (2-1) pendant lequel Lamine Yamal est sorti à l'heure de jeu.",
-    "summary_short": "Le FC Barcelone a remporté le choc face à l'Atlético Madrid (2-1) pendant lequel Lamine Yamal est sorti à l'heure de jeu.",
-    "content": "Le FC Barcelone a remporté le choc face à l'Atlético Madrid (2-1) pendant lequel Lamine Yamal est sorti à l'heure de jeu.",
-    "paragraphs": [
-      "Le FC Barcelone a remporté le choc face à l'Atlético Madrid (2-1) pendant lequel Lamine Yamal est sorti à l'heure de jeu."
-    ],
-    "key_points": [
-      "Le FC Barcelone a remporté le choc face à l'Atlético Madrid (2-1) pendant lequel Lamine Yamal est sorti à l'heure de jeu."
-    ],
-    "telegram_summary": "Le FC Barcelone a remporté le choc face à l'Atlético Madrid (2-1) pendant lequel Lamine Yamal est sorti à l'heure de jeu.",
-    "link": "https://www.onzemondial.com/liga/barca-premier-verdict-pour-yamal-1012913",
-    "source_url": "https://www.onzemondial.com/liga/barca-premier-verdict-pour-yamal-1012913",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=93e7dff1671286b4",
-    "published": "2026-12-02T22:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012913/412019/1200-L-bara-premier-verdict-pour-yamal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012913/412019/1200-L-bara-premier-verdict-pour-yamal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ae7ebc4f0d8691ab",
-    "title": "Man Utd woes continue with defeat at Newcastle",
-    "summary": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-    "summary_short": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-    "content": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-    "paragraphs": [
-      "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety."
-    ],
-    "key_points": [
-      "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety."
-    ],
-    "telegram_summary": "Manchester United's dreadful start to the season continues as they lose at Newcastle to leave new boss Mauricio Pochettino winless and his side three points adrift of a position of safety.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/ckn801y02leyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ae7ebc4f0d8691ab",
-    "published": "2026-12-02T22:43:32+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a20c/live/736a07b0-eea1-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a20c/live/736a07b0-eea1-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50668402",
-      "url": "https://www.espn.com/video/clip/_/id/50668402/man-united-relegation-battle-defeat-vs-newcastle",
-      "published": "2026-12-02T23:13:54Z",
-      "score": 0.25,
-      "matched_terms": [
-        "defeat",
-        "newcastle"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United",
-        "Newcastle United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T08:40:26.208409+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
