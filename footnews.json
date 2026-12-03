@@ -1,5 +1,39 @@
 [
   {
+    "slug": "a3a94c1c42a45d34",
+    "title": "AS Monaco : Filipe Luis tease un probable retour de Stanis Idumbo face à Angers SCO",
+    "summary": "Absent depuis le mois d'octobre en raison d'une blessure au psoas, Stanis Idumbo, l'ailier belge de l'AS Monaco, pourrait faire son retour dans le groupe ce samedi 5 décembre, pour la réception…",
+    "summary_short": "Absent depuis le mois d'octobre en raison d'une blessure au psoas, Stanis Idumbo, l'ailier belge de l'AS Monaco, pourrait faire son retour dans le groupe ce samedi 5 décembre, pour la réception…",
+    "content": "Absent depuis le mois d'octobre en raison d'une blessure au psoas, Stanis Idumbo, l'ailier belge de l'AS Monaco, pourrait faire son retour dans le groupe ce samedi 5 décembre, pour la réception…",
+    "paragraphs": [
+      "Absent depuis le mois d'octobre en raison d'une blessure au psoas, Stanis Idumbo, l'ailier belge de l'AS Monaco, pourrait faire son retour dans le groupe ce samedi 5 décembre, pour la réception…"
+    ],
+    "key_points": [
+      "Absent depuis le mois d'octobre en raison d'une blessure au psoas, Stanis Idumbo, l'ailier belge de l'AS Monaco, pourrait faire son retour dans le groupe ce samedi 5 décembre, pour la réception…"
+    ],
+    "telegram_summary": "Absent depuis le mois d'octobre en raison d'une blessure au psoas, Stanis Idumbo, l'ailier belge de l'AS Monaco, pourrait faire son retour dans le groupe ce samedi 5 décembre, pour la réception…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-tease-un-probable-retour-de-stanis-idumbo-face-a-angers-sco-547863.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-tease-un-probable-retour-de-stanis-idumbo-face-a-angers-sco-547863.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a3a94c1c42a45d34",
+    "published": "2026-12-03T20:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260916114635-5613.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260916114635-5613.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "e1daaf90aa328388",
     "title": "OM : Igor Paixão envoie un message fort aux supporters",
     "summary": "Igor Paixão a été particulièrement touché par l’accueil et le soutien des supporters de l’Olympique de Marseille. Dans un entretien accordé à RMC Sport, l’ailier brésilien est revenu sur la relation (…)",
@@ -156,7 +190,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -337,40 +371,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "58fedde5f2f98ca6",
-    "title": "Mercato OM : Les révélations marquantes d'Igor Paixão sur son transfert avorté à Sunderland",
-    "summary": "Igor Paixão a accordé une interview à RMC Sport.",
-    "summary_short": "Igor Paixão a accordé une interview à RMC Sport.",
-    "content": "Igor Paixão a accordé une interview à RMC Sport.",
-    "paragraphs": [
-      "Igor Paixão a accordé une interview à RMC Sport."
-    ],
-    "key_points": [
-      "Igor Paixão a accordé une interview à RMC Sport."
-    ],
-    "telegram_summary": "Igor Paixão a accordé une interview à RMC Sport.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-revelations-marquantes-d-igor-paixao-sur-son-transfert-avorte-a-sunderland-547843.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-revelations-marquantes-d-igor-paixao-sur-son-transfert-avorte-a-sunderland-547843.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58fedde5f2f98ca6",
-    "published": "2026-12-03T18:03:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025182725-7887.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025182725-7887.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "2c9d4f11ef4b03fe",
@@ -932,7 +932,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -975,6 +975,166 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "3ffa884f03dfacd4",
+    "title": "Bayer Leverkusen : Facundo Medina dans la tourmente après son geste scandaleux, une lourde suspension se profile",
+    "summary": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
+    "summary_short": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
+    "content": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
+    "paragraphs": [
+      "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction."
+    ],
+    "key_points": [
+      "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction."
+    ],
+    "telegram_summary": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-dans-la-tourmente-apres-son-geste-scandaleux-une-lourde-suspension-se-profile-547864.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-dans-la-tourmente-apres-son-geste-scandaleux-une-lourde-suspension-se-profile-547864.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ffa884f03dfacd4",
+    "published": "2026-12-03T21:08:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260423100836-3648.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260423100836-3648.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "98b8a303b5e37ce9",
+    "title": "Le PSG s’active pour remplacer Lucas Chevalier",
+    "summary": "Le PSG aura du pain sur la planche lors des prochains mercatos, à commencer par le mois de janvier. Les longues blessures de Désiré Doué et de Khvicha Kvaratskhelia sont passées par là et obligent le (…)",
+    "summary_short": "Le PSG aura du pain sur la planche lors des prochains mercatos, à commencer par le mois de janvier. Les longues blessures de Désiré Doué et de Khvicha Kvaratskhelia sont passées par là et obligent le (…)",
+    "content": "Le PSG aura du pain sur la planche lors des prochains mercatos, à commencer par le mois de janvier. Les longues blessures de Désiré Doué et de Khvicha Kvaratskhelia sont passées par là et obligent le (…)",
+    "paragraphs": [
+      "Le PSG aura du pain sur la planche lors des prochains mercatos, à commencer par le mois de janvier. Les longues blessures de Désiré Doué et de Khvicha Kvaratskhelia sont passées par là et obligent le (…)"
+    ],
+    "key_points": [
+      "Le PSG aura du pain sur la planche lors des prochains mercatos, à commencer par le mois de janvier.",
+      "Les longues blessures de Désiré Doué et de Khvicha Kvaratskhelia sont passées par là et obligent le (…)"
+    ],
+    "telegram_summary": "Le PSG aura du pain sur la planche lors des prochains mercatos, à commencer par le mois de janvier. Les longues blessures de Désiré Doué et de Khvicha Kvaratskhelia sont passées par là et obligent le (…)",
+    "link": "https://www.footmercato.net/a749079094055114121-le-psg-sactive-pour-remplacer-lucas-chevalier",
+    "source_url": "https://www.footmercato.net/a749079094055114121-le-psg-sactive-pour-remplacer-lucas-chevalier",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=98b8a303b5e37ce9",
+    "published": "2026-12-03T21:07:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/safonov-69328434ea360.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/safonov-69328434ea360.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "b8ea682e08465ce5",
+    "title": "PSG : Luis Enrique détaille ses choix tactiques pour Dembélé et Mayulu",
+    "summary": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
+    "summary_short": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
+    "content": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
+    "paragraphs": [
+      "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)"
+    ],
+    "key_points": [
+      "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)"
+    ],
+    "telegram_summary": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
+    "link": "https://www.footmercato.net/a5862428101885158526-psg-luis-enrique-detaille-ses-choix-tactiques-pour-dembele-et-mayulu",
+    "source_url": "https://www.footmercato.net/a5862428101885158526-psg-luis-enrique-detaille-ses-choix-tactiques-pour-dembele-et-mayulu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8ea682e08465ce5",
+    "published": "2026-12-03T20:53:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T20:27:59Z",
+      "score": 0.2,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "c6364ba7f23ef657",
+    "title": "OM : Le souhait fort de Chris Waddle que seul Frank McCourt peut exaucer pour l'avenir du club",
+    "summary": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
+    "summary_short": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
+    "content": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
+    "paragraphs": [
+      "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM."
+    ],
+    "key_points": [
+      "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM."
+    ],
+    "telegram_summary": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-souhait-fort-de-chris-waddle-que-seul-frank-mccourt-peut-exaucer-pour-l-avenir-du-club-547862.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-souhait-fort-de-chris-waddle-que-seul-frank-mccourt-peut-exaucer-pour-l-avenir-du-club-547862.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6364ba7f23ef657",
+    "published": "2026-12-03T20:49:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "55a0bde7aad85903",
@@ -1440,7 +1600,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1505,7 +1665,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1637,7 +1797,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2075,7 +2235,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
+      "checked_at": "2026-12-03T21:10:19.970773+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2111,169 +2271,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "6dbcd422ab7ee718",
-    "title": "Sporting Portugal : l’ancien entraîneur de l’OL Paulo Fonseca déjà sous pression au Sporting ?",
-    "summary": "Courte lune de miel. Début novembre, Paulo Fonseca débarquait tout sourire à Lisbonne, pour signer dans son club…",
-    "summary_short": "Courte lune de miel. Début novembre, Paulo Fonseca débarquait tout sourire à Lisbonne, pour signer dans son club…",
-    "content": "Courte lune de miel. Début novembre, Paulo Fonseca débarquait tout sourire à Lisbonne, pour signer dans son club…",
-    "paragraphs": [
-      "Courte lune de miel. Début novembre, Paulo Fonseca débarquait tout sourire à Lisbonne, pour signer dans son club…"
-    ],
-    "key_points": [
-      "Début novembre, Paulo Fonseca débarquait tout sourire à Lisbonne, pour signer dans son club…"
-    ],
-    "telegram_summary": "Courte lune de miel. Début novembre, Paulo Fonseca débarquait tout sourire à Lisbonne, pour signer dans son club…",
-    "link": "https://www.sofoot.com/breves/sporting-portugal-lancien-entraineur-de-lol-paulo-fonseca-deja-sous-pression-au-sporting",
-    "source_url": "https://www.sofoot.com/breves/sporting-portugal-lancien-entraineur-de-lol-paulo-fonseca-deja-sous-pression-au-sporting",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6dbcd422ab7ee718",
-    "published": "2026-12-03T17:01:54+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03180636/ICONSPORT_380459_0533-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03180636/ICONSPORT_380459_0533-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "825d4aa84e3aa141",
-    "title": "L’Atlético de Madrid est furieux contre Diego Simeone",
-    "summary": "Les propos élogieux de Diego Simeone envers Lamine Yamal, et rabaissant envers son équipe, ne passent pas du tout au sein de l’Atlético de Madrid.«La réalité, c’est qu’ils sont meilleurs et que (…)",
-    "summary_short": "Les propos élogieux de Diego Simeone envers Lamine Yamal, et rabaissant envers son équipe, ne passent pas du tout au sein de l’Atlético de Madrid.«La réalité, c’est qu’ils sont meilleurs et que (…)",
-    "content": "Les propos élogieux de Diego Simeone envers Lamine Yamal, et rabaissant envers son équipe, ne passent pas du tout au sein de l’Atlético de Madrid.«La réalité, c’est qu’ils sont meilleurs et que (…)",
-    "paragraphs": [
-      "Les propos élogieux de Diego Simeone envers Lamine Yamal, et rabaissant envers son équipe, ne passent pas du tout au sein de l’Atlético de Madrid.«La réalité, c’est qu’ils sont meilleurs et que (…)"
-    ],
-    "key_points": [
-      "Les propos élogieux de Diego Simeone envers Lamine Yamal, et rabaissant envers son équipe, ne passent pas du tout au sein de l’Atlético de Madrid.«La réalité, c’est qu’ils sont meilleurs et que (…)"
-    ],
-    "telegram_summary": "Les propos élogieux de Diego Simeone envers Lamine Yamal, et rabaissant envers son équipe, ne passent pas du tout au sein de l’Atlético de Madrid.«La réalité, c’est qu’ils sont meilleurs et que (…)",
-    "link": "https://www.footmercato.net/a1335763558078062544-latletico-de-madrid-est-furieux-contre-diego-simeone",
-    "source_url": "https://www.footmercato.net/a1335763558078062544-latletico-de-madrid-est-furieux-contre-diego-simeone",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=825d4aa84e3aa141",
-    "published": "2026-12-03T17:00:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218797.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218797.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50574062",
-      "url": "https://www.espn.com/soccer/story/_/id/50574062/diego-simeone-atletico-madrid-laliga",
-      "published": "2026-11-23T17:18:23Z",
-      "score": 0.25,
-      "matched_terms": [
-        "diego",
-        "madrid",
-        "simeone"
-      ],
-      "topics": [],
-      "teams": [
-        "Atlético Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T20:42:53.235794+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "57c8efae6569e015",
-    "title": "Ligue 1 et Ligue 2 : quel serait le programme TV type d'un week-end sur Canal+ et beIN Sports ?",
-    "summary": "beIN Sports a candidaté pour récupérer les droits TV de la Ligue 1 sur la période 2027/2032. Une alliance avec Canal+ pourrait alors voir le jour. Mais comment s'articulerait un week-end en cas de partenariat ?",
-    "summary_short": "beIN Sports a candidaté pour récupérer les droits TV de la Ligue 1 sur la période 2027/2032. Une alliance avec Canal+ pourrait alors voir le jour. Mais comment s'articulerait un week-end en cas de partenariat ?",
-    "content": "beIN Sports a candidaté pour récupérer les droits TV de la Ligue 1 sur la période 2027/2032. Une alliance avec Canal+ pourrait alors voir le jour. Mais comment s'articulerait un week-end en cas de partenariat ?",
-    "paragraphs": [
-      "beIN Sports a candidaté pour récupérer les droits TV de la Ligue 1 sur la période 2027/2032. Une alliance avec Canal+ pourrait alors voir le jour. Mais comment s'articulerait un week-end en cas de partenariat ?"
-    ],
-    "key_points": [
-      "beIN Sports a candidaté pour récupérer les droits TV de la Ligue 1 sur la période 2027/2032.",
-      "Une alliance avec Canal+ pourrait alors voir le jour.",
-      "Mais comment s'articulerait un week-end en cas de partenariat ?"
-    ],
-    "telegram_summary": "beIN Sports a candidaté pour récupérer les droits TV de la Ligue 1 sur la période 2027/2032. Une alliance avec Canal+ pourrait alors voir le jour. Mais comment s'articulerait un week-end en cas de partenariat ?",
-    "link": "https://www.onzemondial.com/ligue-1/ligue-1-et-ligue-2-quel-serait-le-programme-tv-type-dun-week-end-sur-canal-et-bein-sports-1013023",
-    "source_url": "https://www.onzemondial.com/ligue-1/ligue-1-et-ligue-2-quel-serait-le-programme-tv-type-dun-week-end-sur-canal-et-bein-sports-1013023",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=57c8efae6569e015",
-    "published": "2026-12-03T17:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013023/412049/1200-L-ligue-1-et-ligue-2-quel-serait-le-programme-tv-type-d-un-week-end-sur-canalplus-et-bein-sports.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013023/412049/1200-L-ligue-1-et-ligue-2-quel-serait-le-programme-tv-type-d-un-week-end-sur-canalplus-et-bein-sports.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "cf1ab7c85c4f08f3",
-    "title": "Allemagne : la Bundesliga annonce le maintien du 50 + 1, Leverkusen, Wolfsburg et Leipzig votent contre",
-    "summary": "Les supporters ont gagné (pour une fois). La Bundesliga a annoncé ce jeudi le maintien de la règle du 50…",
-    "summary_short": "Les supporters ont gagné (pour une fois). La Bundesliga a annoncé ce jeudi le maintien de la règle du 50…",
-    "content": "Les supporters ont gagné (pour une fois). La Bundesliga a annoncé ce jeudi le maintien de la règle du 50…",
-    "paragraphs": [
-      "Les supporters ont gagné (pour une fois). La Bundesliga a annoncé ce jeudi le maintien de la règle du 50…"
-    ],
-    "key_points": [
-      "Les supporters ont gagné (pour une fois).",
-      "La Bundesliga a annoncé ce jeudi le maintien de la règle du 50…"
-    ],
-    "telegram_summary": "Les supporters ont gagné (pour une fois). La Bundesliga a annoncé ce jeudi le maintien de la règle du 50…",
-    "link": "https://www.sofoot.com/breves/allemagne-la-bundesliga-annonce-le-maintien-du-50-1-leverkusen-wolfsburg-et-leipzig-votent-contre",
-    "source_url": "https://www.sofoot.com/breves/allemagne-la-bundesliga-annonce-le-maintien-du-50-1-leverkusen-wolfsburg-et-leipzig-votent-contre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf1ab7c85c4f08f3",
-    "published": "2026-12-03T16:56:54+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03180127/ICONSPORT_381060_0290-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03180127/ICONSPORT_381060_0290-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "So Foot"
