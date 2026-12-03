@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-e565ec0c79f10c2b:UNDER_35",
+    "recorded_at_utc": "2026-12-03T13:33:29+00:00",
+    "kickoff_utc": "2026-12-05T13:00:00+00:00",
+    "fixture": {
+      "home_team": "ES Hammam-Sousse",
+      "away_team": "Etoile Sportive Du Sahel",
+      "league": "Tunisian Ligue Professionnelle 1"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "ce3187baac51a2a9bf778e629e25d479e240c73b2813b36b695eb60232e66f0b"
+}
