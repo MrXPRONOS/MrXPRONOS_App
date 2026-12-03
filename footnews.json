@@ -1,5 +1,66 @@
 [
   {
+    "slug": "690967c0aca58332",
+    "title": "Mercato Real Madrid : Endrick veut quitter le Real Madrid et l'a annoncé à José Mourinho",
+    "summary": "Lors de son rassemblement avec la sélection brésilienne en novembre, Endrick avait déjà évoqué son avenir au Real Madrid et un possible départ dès janvier 2027.",
+    "summary_short": "Lors de son rassemblement avec la sélection brésilienne en novembre, Endrick avait déjà évoqué son avenir au Real Madrid et un possible départ dès janvier 2027.",
+    "content": "Lors de son rassemblement avec la sélection brésilienne en novembre, Endrick avait déjà évoqué son avenir au Real Madrid et un possible départ dès janvier 2027.",
+    "paragraphs": [
+      "Lors de son rassemblement avec la sélection brésilienne en novembre, Endrick avait déjà évoqué son avenir au Real Madrid et un possible départ dès janvier 2027."
+    ],
+    "key_points": [
+      "Lors de son rassemblement avec la sélection brésilienne en novembre, Endrick avait déjà évoqué son avenir au Real Madrid et un possible départ dès janvier 2027."
+    ],
+    "telegram_summary": "Lors de son rassemblement avec la sélection brésilienne en novembre, Endrick avait déjà évoqué son avenir au Real Madrid et un possible départ dès janvier 2027.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-endrick-veut-quitter-le-real-madrid-et-l-a-annonce-a-jose-mourinho-547850.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-endrick-veut-quitter-le-real-madrid-et-l-a-annonce-a-jose-mourinho-547850.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=690967c0aca58332",
+    "published": "2026-12-03T19:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260101191823-3999.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260101191823-3999.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50673839",
+      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
+      "published": "2026-12-03T10:46:25Z",
+      "score": 0.286,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "d308860c73e2fdb4",
     "title": "Milan : Kaka a tout fait pour Endrick",
     "summary": "L’AC Milan a activé un renfort de prestige pour tenter de convaincre Endrick de rejoindre ses rangs cet hiver. Alors que les dirigeants lombards négocient actuellement avec l’entourage de l’attaquant (…)",
@@ -420,40 +481,6 @@
     "quality_score": 80
   },
   {
-    "slug": "d5141ec03f13930a",
-    "title": "Barça : Yamal, le surrégime et la panne",
-    "summary": "Coup d'arrêt pour Lamine Yamal. Blessé à la cuisse droite quelques minutes après son but contre l'Atletico Madrid (2-1) mercredi en Liga, l'ailier du FC Barcelone ne rejouera qu'en 2027....",
-    "summary_short": "Coup d'arrêt pour Lamine Yamal. Blessé à la cuisse droite quelques minutes après son but contre l'Atletico Madrid (2-1) mercredi en Liga, l'ailier du FC Barcelone ne rejouera qu'en 2027....",
-    "content": "Coup d'arrêt pour Lamine Yamal. Blessé à la cuisse droite quelques minutes après son but contre l'Atletico Madrid (2-1) mercredi en Liga, l'ailier du FC Barcelone ne rejouera qu'en 2027....",
-    "paragraphs": [
-      "Coup d'arrêt pour Lamine Yamal. Blessé à la cuisse droite quelques minutes après son but contre l'Atletico Madrid (2-1) mercredi en Liga, l'ailier du FC Barcelone ne rejouera qu'en 2027...."
-    ],
-    "key_points": [
-      "Blessé à la cuisse droite quelques minutes après son but contre l'Atletico Madrid (2-1) mercredi en Liga, l'ailier du FC Barcelone ne rejouera qu'en 2027...."
-    ],
-    "telegram_summary": "Coup d'arrêt pour Lamine Yamal. Blessé à la cuisse droite quelques minutes après son but contre l'Atletico Madrid (2-1) mercredi en Liga, l'ailier du FC Barcelone ne rejouera qu'en 2027....",
-    "link": "https://m.maxifoot.fr/football/article-66752.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66752.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5141ec03f13930a",
-    "published": "2026-12-03T15:16:10+00:00",
-    "image": "https://photo.maxifoot.fr/yamal-fc-barcelone-251.jpg",
-    "source_image": "https://photo.maxifoot.fr/yamal-fc-barcelone-251.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "fabe789461b3c7ee",
     "title": "TFC : Toulouse privé de son capitaine face au PSG !",
     "summary": "Après une grosse alerte au genou gauche face au Stade Rennais (victoire 3-2) le week-end dernier, qui l'avait contraint de quitter la pelouse à la mi-temps, Rasmus Nicolaisen, le capitaine du TFC…",
@@ -521,67 +548,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "575820ebbc9781d5",
-    "title": "Barça : Yamal, Flick répond à Simeone",
-    "summary": "Admiratif du talent de Lamine Yamal (19 ans, 15 matchs et 12 buts en Liga cette saison) après la défaite contre le FC Bar......",
-    "summary_short": "Admiratif du talent de Lamine Yamal (19 ans, 15 matchs et 12 buts en Liga cette saison) après la défaite contre le FC Bar......",
-    "content": "Admiratif du talent de Lamine Yamal (19 ans, 15 matchs et 12 buts en Liga cette saison) après la défaite contre le FC Bar......",
-    "paragraphs": [
-      "Admiratif du talent de Lamine Yamal (19 ans, 15 matchs et 12 buts en Liga cette saison) après la défaite contre le FC Bar......"
-    ],
-    "key_points": [
-      "Admiratif du talent de Lamine Yamal (19 ans, 15 matchs et 12 buts en Liga cette saison) après la défaite contre le FC Bar......"
-    ],
-    "telegram_summary": "Admiratif du talent de Lamine Yamal (19 ans, 15 matchs et 12 buts en Liga cette saison) après la défaite contre le FC Bar......",
-    "link": "https://www.maxifoot.fr/barca/yamal-flick-repond-a-simeone-foot-468830.htm",
-    "source_url": "https://www.maxifoot.fr/barca/yamal-flick-repond-a-simeone-foot-468830.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=575820ebbc9781d5",
-    "published": "2026-12-03T14:56:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468830.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468830.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50634597",
-      "url": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
-      "published": "2026-11-29T18:34:51Z",
-      "score": 0.2,
-      "matched_terms": [
-        "barca",
-        "flick"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Barcelona"
-      ],
-      "athletes": [
-        "Raphinha"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-03T19:10:45.524638+00:00"
-    },
-    "quality_sources": [
-      "Maxifoot",
-      "ESPN"
-    ],
-    "quality_score": 86
   },
   {
     "slug": "00bcce8078a7f936",
@@ -713,40 +679,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Officiel",
     "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "013477aeadea92fb",
-    "title": "PSG : Luis Enrique apporte son soutien à Campos et envoie un message aux recrues potentielles",
-    "summary": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est présenté en conférence de presse à la veille du déplacement de son équipe sur le terrain de Toulouse pour le compte de la 13e journée de Ligue 1.",
-    "summary_short": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est présenté en conférence de presse à la veille du déplacement de son équipe sur le terrain de Toulouse pour le compte de la 13e journée de Ligue 1.",
-    "content": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est présenté en conférence de presse à la veille du déplacement de son équipe sur le terrain de Toulouse pour le compte de la 13e journée de Ligue 1.",
-    "paragraphs": [
-      "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est présenté en conférence de presse à la veille du déplacement de son équipe sur le terrain de Toulouse pour le compte de la 13e journée de Ligue 1."
-    ],
-    "key_points": [
-      "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est présenté en conférence de presse à la veille du déplacement de son équipe sur le terrain de Toulouse pour le compte de la 13e journée de Ligue 1."
-    ],
-    "telegram_summary": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est présenté en conférence de presse à la veille du déplacement de son équipe sur le terrain de Toulouse pour le compte de la 13e journée de Ligue 1.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-luis-enrique-apporte-son-soutien-a-campos-et-envoie-un-message-aux-recrues-potentielles-1012960",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-luis-enrique-apporte-son-soutien-a-campos-et-envoie-un-message-aux-recrues-potentielles-1012960",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=013477aeadea92fb",
-    "published": "2026-12-03T12:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012960/412032/1200-L-toulouse-psg-la-confrence-de-presse-de-luis-enrique.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012960/412032/1200-L-toulouse-psg-la-confrence-de-presse-de-luis-enrique.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -1066,7 +998,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T19:10:45.524638+00:00"
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1109,6 +1041,235 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "7eb2b8401d5de2f1",
+    "title": "OM-Levski Sofia : un supporter marseillais mis en examen pour violence aggravée",
+    "summary": "Le supporter de l’OM placé en garde à vue ce mardi a été mis en examen pour violence aggravée. Il a reconnu les faits qui lui sont reprochés lors de la réception du Levski Sofia la semaine dernière en (…)",
+    "summary_short": "Le supporter de l’OM placé en garde à vue ce mardi a été mis en examen pour violence aggravée. Il a reconnu les faits qui lui sont reprochés lors de la réception du Levski Sofia la semaine dernière en (…)",
+    "content": "Le supporter de l’OM placé en garde à vue ce mardi a été mis en examen pour violence aggravée. Il a reconnu les faits qui lui sont reprochés lors de la réception du Levski Sofia la semaine dernière en (…)",
+    "paragraphs": [
+      "Le supporter de l’OM placé en garde à vue ce mardi a été mis en examen pour violence aggravée. Il a reconnu les faits qui lui sont reprochés lors de la réception du Levski Sofia la semaine dernière en (…)"
+    ],
+    "key_points": [
+      "Le supporter de l’OM placé en garde à vue ce mardi a été mis en examen pour violence aggravée.",
+      "Il a reconnu les faits qui lui sont reprochés lors de la réception du Levski Sofia la semaine dernière en (…)"
+    ],
+    "telegram_summary": "Le supporter de l’OM placé en garde à vue ce mardi a été mis en examen pour violence aggravée. Il a reconnu les faits qui lui sont reprochés lors de la réception du Levski Sofia la semaine dernière en (…)",
+    "link": "https://www.footmercato.net/a1609210333459090171-om-levski-sofia-un-supporter-marseillais-mis-en-examen-pour-violence-aggravee",
+    "source_url": "https://www.footmercato.net/a1609210333459090171-om-levski-sofia-un-supporter-marseillais-mis-en-examen-pour-violence-aggravee",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eb2b8401d5de2f1",
+    "published": "2026-12-03T19:38:15+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "b716e21c92ce9952",
+    "title": "PSG : bonne nouvelle pour Khvicha Kvaratskhelia",
+    "summary": "Le Paris Saint-Germain peut se montrer optimiste concernant la récupération de Khvicha Kvaratskhelia. En effet, selon les dernières informations du Parisien, le club de la capitale est satisfait de la (…)",
+    "summary_short": "Le Paris Saint-Germain peut se montrer optimiste concernant la récupération de Khvicha Kvaratskhelia. En effet, selon les dernières informations du Parisien, le club de la capitale est satisfait de la (…)",
+    "content": "Le Paris Saint-Germain peut se montrer optimiste concernant la récupération de Khvicha Kvaratskhelia. En effet, selon les dernières informations du Parisien, le club de la capitale est satisfait de la (…)",
+    "paragraphs": [
+      "Le Paris Saint-Germain peut se montrer optimiste concernant la récupération de Khvicha Kvaratskhelia. En effet, selon les dernières informations du Parisien, le club de la capitale est satisfait de la (…)"
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain peut se montrer optimiste concernant la récupération de Khvicha Kvaratskhelia.",
+      "En effet, selon les dernières informations du Parisien, le club de la capitale est satisfait de la (…)"
+    ],
+    "telegram_summary": "Le Paris Saint-Germain peut se montrer optimiste concernant la récupération de Khvicha Kvaratskhelia. En effet, selon les dernières informations du Parisien, le club de la capitale est satisfait de la (…)",
+    "link": "https://www.footmercato.net/a1705591021445231348-psg-bonne-nouvelle-pour-khvicha-kvaratskhelia",
+    "source_url": "https://www.footmercato.net/a1705591021445231348-psg-bonne-nouvelle-pour-khvicha-kvaratskhelia",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b716e21c92ce9952",
+    "published": "2026-12-03T19:34:17+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/khvicha-kvaratskhelia-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/khvicha-kvaratskhelia-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50297566",
+      "url": "https://www.espn.com/soccer/story/_/id/50297566/psg-khvicha-kvaratskhelia-successful-knee-surgery",
+      "published": "2026-10-27T15:37:31Z",
+      "score": 0.25,
+      "matched_terms": [
+        "khvicha",
+        "kvaratskhelia"
+      ],
+      "topics": [],
+      "teams": [
+        "Georgia",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Khvicha Kvaratskhelia"
+      ],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "d327bd2ed3e1ae0b",
+    "title": "Mercato - Real Madrid : Endrick a déjà choisi son futur club",
+    "summary": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "summary_short": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "content": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "paragraphs": [
+      "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination."
+    ],
+    "key_points": [
+      "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal.",
+      "L'international brésilien aurait même déjà choisi sa future destination."
+    ],
+    "telegram_summary": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-endrick-a-deja-choisi-son-futur-club-1013007",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-endrick-a-deja-choisi-son-futur-club-1013007",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d327bd2ed3e1ae0b",
+    "published": "2026-12-03T19:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013007/412045/1200-L-mercato-real-madrid-endrick-a-dj-choisi-son-futur-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013007/412045/1200-L-mercato-real-madrid-endrick-a-dj-choisi-son-futur-club.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "46a3ecb72ca3937f",
+    "title": "PSG : Les révélations saisissantes sur le quotidien de Luis Campos, qui ne lâche rien malgré sa maladie",
+    "summary": "Luis Campos continue de remplir activement ses fonctions à temps plein malgré sa maladie, à en croire les informations de L'Équipe.",
+    "summary_short": "Luis Campos continue de remplir activement ses fonctions à temps plein malgré sa maladie, à en croire les informations de L'Équipe.",
+    "content": "Luis Campos continue de remplir activement ses fonctions à temps plein malgré sa maladie, à en croire les informations de L'Équipe.",
+    "paragraphs": [
+      "Luis Campos continue de remplir activement ses fonctions à temps plein malgré sa maladie, à en croire les informations de L'Équipe."
+    ],
+    "key_points": [
+      "Luis Campos continue de remplir activement ses fonctions à temps plein malgré sa maladie, à en croire les informations de L'Équipe."
+    ],
+    "telegram_summary": "Luis Campos continue de remplir activement ses fonctions à temps plein malgré sa maladie, à en croire les informations de L'Équipe.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-revelations-saisissantes-sur-le-quotidien-de-luis-campos-qui-ne-lache-rien-malgre-sa-maladie-547853.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-revelations-saisissantes-sur-le-quotidien-de-luis-campos-qui-ne-lache-rien-malgre-sa-maladie-547853.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46a3ecb72ca3937f",
+    "published": "2026-12-03T19:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250209193940-5501.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250209193940-5501.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7eb0a9e9954cf0f0",
+    "title": "ASSE : L'AS Saint-Etienne dévoile son maillot spécial Sainte-Barbe (officiel)",
+    "summary": "Ce jeudi 3 décembre, en début de soirée, l'AS Saint-Etienne a dévoilé un nouveau maillot confectionné pour le week-end de la Sainte-Barbe qui arrive, et qui célébrera les villes minières françaises.",
+    "summary_short": "Ce jeudi 3 décembre, en début de soirée, l'AS Saint-Etienne a dévoilé un nouveau maillot confectionné pour le week-end de la Sainte-Barbe qui arrive, et qui célébrera les villes minières françaises.",
+    "content": "Ce jeudi 3 décembre, en début de soirée, l'AS Saint-Etienne a dévoilé un nouveau maillot confectionné pour le week-end de la Sainte-Barbe qui arrive, et qui célébrera les villes minières françaises.",
+    "paragraphs": [
+      "Ce jeudi 3 décembre, en début de soirée, l'AS Saint-Etienne a dévoilé un nouveau maillot confectionné pour le week-end de la Sainte-Barbe qui arrive, et qui célébrera les villes minières françaises."
+    ],
+    "key_points": [
+      "Ce jeudi 3 décembre, en début de soirée, l'AS Saint-Etienne a dévoilé un nouveau maillot confectionné pour le week-end de la Sainte-Barbe qui arrive, et qui célébrera les villes minières françaises."
+    ],
+    "telegram_summary": "Ce jeudi 3 décembre, en début de soirée, l'AS Saint-Etienne a dévoilé un nouveau maillot confectionné pour le week-end de la Sainte-Barbe qui arrive, et qui célébrera les villes minières françaises.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-asse-l-as-saint-etienne-devoile-son-maillot-special-sainte-barbe-officiel-547852.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-asse-l-as-saint-etienne-devoile-son-maillot-special-sainte-barbe-officiel-547852.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eb0a9e9954cf0f0",
+    "published": "2026-12-03T19:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2022/une/l2-20220820160135-6619.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2022/une/l2-20220820160135-6619.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "c4419ea1e76b2b98",
@@ -1166,7 +1327,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T19:10:45.524638+00:00"
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1242,6 +1403,41 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "9cd47a608924563a",
+    "title": "Equipe de France : un coup de cœur de Zidane chez les Espoirs bientôt en Ligue 1 ?",
+    "summary": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "summary_short": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "content": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "paragraphs": [
+      "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club."
+    ],
+    "key_points": [
+      "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal.",
+      "Il flambe actuellement sous les couleurs de son club."
+    ],
+    "telegram_summary": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "link": "https://www.onzemondial.com/transferts/equipe-de-france-un-coup-de-coeur-de-zidane-chez-les-espoirs-bientot-en-ligue-1-1012978",
+    "source_url": "https://www.onzemondial.com/transferts/equipe-de-france-un-coup-de-coeur-de-zidane-chez-les-espoirs-bientot-en-ligue-1-1012978",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9cd47a608924563a",
+    "published": "2026-12-03T19:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012978/412037/1200-L-equipe-de-france-un-coup-de-cur-de-zidane-chez-les-espoirs-bientt-en-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012978/412037/1200-L-equipe-de-france-un-coup-de-cur-de-zidane-chez-les-espoirs-bientt-en-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c3514e9169a4416f",
@@ -1569,7 +1765,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T19:10:45.524638+00:00"
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1695,7 +1891,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T19:10:45.524638+00:00"
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2100,150 +2296,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T19:10:45.524638+00:00"
+      "checked_at": "2026-12-03T19:40:18.503361+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "4d81c4a486903741",
-    "title": "Botafogo : la terrible descente aux enfers de l’ancien jouet de John Textor",
-    "summary": "Relégué en deuxième division brésilienne, Botafogo est tombé de haut après avoir vécu les plus belles heures de son histoire. Des années marquées par le passage de John Textor à la tête du club et qui (…)",
-    "summary_short": "Relégué en deuxième division brésilienne, Botafogo est tombé de haut après avoir vécu les plus belles heures de son histoire. Des années marquées par le passage de John Textor à la tête du club et qui (…)",
-    "content": "Relégué en deuxième division brésilienne, Botafogo est tombé de haut après avoir vécu les plus belles heures de son histoire. Des années marquées par le passage de John Textor à la tête du club et qui (…)",
-    "paragraphs": [
-      "Relégué en deuxième division brésilienne, Botafogo est tombé de haut après avoir vécu les plus belles heures de son histoire. Des années marquées par le passage de John Textor à la tête du club et qui (…)"
-    ],
-    "key_points": [
-      "Relégué en deuxième division brésilienne, Botafogo est tombé de haut après avoir vécu les plus belles heures de son histoire.",
-      "Des années marquées par le passage de John Textor à la tête du club et qui (…)"
-    ],
-    "telegram_summary": "Relégué en deuxième division brésilienne, Botafogo est tombé de haut après avoir vécu les plus belles heures de son histoire. Des années marquées par le passage de John Textor à la tête du club et qui (…)",
-    "link": "https://www.footmercato.net/a1059865265177227838-botafogo-la-terrible-descente-aux-enfers-de-lancien-jouet-de-john-textor",
-    "source_url": "https://www.footmercato.net/a1059865265177227838-botafogo-la-terrible-descente-aux-enfers-de-lancien-jouet-de-john-textor",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d81c4a486903741",
-    "published": "2026-12-03T16:01:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/textor123.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/textor123.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "fbb69405e307ec73",
-    "title": "PSG - AS Rome : saluts nazis au Parc des Princes, Paris prend une grosse décision",
-    "summary": "Le 25 novembre dernier, des saluts nazis ont été rapportés dans le parcage romain lors du match entre le PSG et l'AS Rome. Le club de la capitale a pris une grande décision.",
-    "summary_short": "Le 25 novembre dernier, des saluts nazis ont été rapportés dans le parcage romain lors du match entre le PSG et l'AS Rome. Le club de la capitale a pris une grande décision.",
-    "content": "Le 25 novembre dernier, des saluts nazis ont été rapportés dans le parcage romain lors du match entre le PSG et l'AS Rome. Le club de la capitale a pris une grande décision.",
-    "paragraphs": [
-      "Le 25 novembre dernier, des saluts nazis ont été rapportés dans le parcage romain lors du match entre le PSG et l'AS Rome. Le club de la capitale a pris une grande décision."
-    ],
-    "key_points": [
-      "Le 25 novembre dernier, des saluts nazis ont été rapportés dans le parcage romain lors du match entre le PSG et l'AS Rome.",
-      "Le club de la capitale a pris une grande décision."
-    ],
-    "telegram_summary": "Le 25 novembre dernier, des saluts nazis ont été rapportés dans le parcage romain lors du match entre le PSG et l'AS Rome. Le club de la capitale a pris une grande décision.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/psg-as-rome-saluts-nazis-au-parc-des-princes-paris-prend-une-grosse-decision-1013038",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/psg-as-rome-saluts-nazis-au-parc-des-princes-paris-prend-une-grosse-decision-1013038",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fbb69405e307ec73",
-    "published": "2026-12-03T16:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013038/412053/1200-L-psg-as-rome-saluts-nazis-au-parc-des-princes-paris-prend-une-grosse-dcision.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013038/412053/1200-L-psg-as-rome-saluts-nazis-au-parc-des-princes-paris-prend-une-grosse-dcision.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d5fe285329cb815a",
-    "title": "PSG : \"Merci beaucoup !\", la question qui a ravi Luis Enrique en conférence de presse avant Toulouse",
-    "summary": "Luis Enrique a été ravi qu'en conférence de presse, on l'interroge sur la réussite du PSG sur coup de pied arrêté cette saison.",
-    "summary_short": "Luis Enrique a été ravi qu'en conférence de presse, on l'interroge sur la réussite du PSG sur coup de pied arrêté cette saison.",
-    "content": "Luis Enrique a été ravi qu'en conférence de presse, on l'interroge sur la réussite du PSG sur coup de pied arrêté cette saison.",
-    "paragraphs": [
-      "Luis Enrique a été ravi qu'en conférence de presse, on l'interroge sur la réussite du PSG sur coup de pied arrêté cette saison."
-    ],
-    "key_points": [
-      "Luis Enrique a été ravi qu'en conférence de presse, on l'interroge sur la réussite du PSG sur coup de pied arrêté cette saison."
-    ],
-    "telegram_summary": "Luis Enrique a été ravi qu'en conférence de presse, on l'interroge sur la réussite du PSG sur coup de pied arrêté cette saison.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-merci-beaucoup-la-question-qui-a-ravi-luis-enrique-en-conference-de-presse-avant-toulouse-547825.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-merci-beaucoup-la-question-qui-a-ravi-luis-enrique-en-conference-de-presse-avant-toulouse-547825.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5fe285329cb815a",
-    "published": "2026-12-03T16:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251031143845-6697.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251031143845-6697.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "41a36fae0b97e3d6",
-    "title": "Un dirigeant français de Manchester United viré par un fan après la défaite contre Newcastle",
-    "summary": "Ce n’était pas le moment. À la fin de la rencontre entre Newcastle et Manchester United ce mercredi,…",
-    "summary_short": "Ce n’était pas le moment. À la fin de la rencontre entre Newcastle et Manchester United ce mercredi,…",
-    "content": "Ce n’était pas le moment. À la fin de la rencontre entre Newcastle et Manchester United ce mercredi,…",
-    "paragraphs": [
-      "Ce n’était pas le moment. À la fin de la rencontre entre Newcastle et Manchester United ce mercredi,…"
-    ],
-    "key_points": [
-      "À la fin de la rencontre entre Newcastle et Manchester United ce mercredi,…"
-    ],
-    "telegram_summary": "Ce n’était pas le moment. À la fin de la rencontre entre Newcastle et Manchester United ce mercredi,…",
-    "link": "https://www.sofoot.com/breves/un-dirigeant-francais-de-manchester-united-vire-par-un-fan-apres-la-defaite-contre-newcastle",
-    "source_url": "https://www.sofoot.com/breves/un-dirigeant-francais-de-manchester-united-vire-par-un-fan-apres-la-defaite-contre-newcastle",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=41a36fae0b97e3d6",
-    "published": "2026-12-03T15:59:54+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03171401/ICONSPORT_378349_0007-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03171401/ICONSPORT_378349_0007-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
