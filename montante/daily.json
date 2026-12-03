@@ -1,23 +1,19 @@
 {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "status": "no_pick",
   "selection": null,
+  "reason": "no_qualified_real_quote",
   "frozen": false,
-  "reason": "nim_no_approved_candidate",
   "policy": "bsd-v2-montante-daily-1",
-  "nim": {
-    "model": "nvidia/nemotron-3-ultra-550b-a55b",
-    "policy": "bsd-v2-montante-nim-review-v1",
-    "checked": 1,
-    "shortlisted": 1,
-    "reviewed": 1,
-    "approved": 0,
-    "status": "completed",
-    "limited_to_top_n_candidates": false,
-    "verdict_counts": {
-      "approve": 1
-    }
+  "rejections": {
+    "non_bsd_or_combo_or_finished": 57,
+    "match_started": 2,
+    "wrong_day_or_too_late": 1,
+    "weak_conservative_probability": 1
   },
   "eligible_count": 0,
-  "rejections": {}
+  "nim": {
+    "status": "not_called_no_baseline_pick",
+    "model": "nvidia/nemotron-3-ultra-550b-a55b"
+  }
 }
