@@ -55,7 +55,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -448,40 +448,6 @@
     "quality_score": 77
   },
   {
-    "slug": "48552a9ef65489ff",
-    "title": "CAF : Deux joueurs de Ligue 1 dans l'équipe type africaine de l'année",
-    "summary": "Alors que se déroule, ce mercredi 2 décembre, la cérémonie des CAF Awards au Nigeria, la Confédération africaine de football, qui va remettre le Ballon d'or africain 2026, a constitué l'équipe type…",
-    "summary_short": "Alors que se déroule, ce mercredi 2 décembre, la cérémonie des CAF Awards au Nigeria, la Confédération africaine de football, qui va remettre le Ballon d'or africain 2026, a constitué l'équipe type…",
-    "content": "Alors que se déroule, ce mercredi 2 décembre, la cérémonie des CAF Awards au Nigeria, la Confédération africaine de football, qui va remettre le Ballon d'or africain 2026, a constitué l'équipe type…",
-    "paragraphs": [
-      "Alors que se déroule, ce mercredi 2 décembre, la cérémonie des CAF Awards au Nigeria, la Confédération africaine de football, qui va remettre le Ballon d'or africain 2026, a constitué l'équipe type…"
-    ],
-    "key_points": [
-      "Alors que se déroule, ce mercredi 2 décembre, la cérémonie des CAF Awards au Nigeria, la Confédération africaine de football, qui va remettre le Ballon d'or africain 2026, a constitué l'équipe type…"
-    ],
-    "telegram_summary": "Alors que se déroule, ce mercredi 2 décembre, la cérémonie des CAF Awards au Nigeria, la Confédération africaine de football, qui va remettre le Ballon d'or africain 2026, a constitué l'équipe type…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-caf-deux-joueurs-de-ligue-1-dans-l-equipe-type-africaine-de-l-annee-547756.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-caf-deux-joueurs-de-ligue-1-dans-l-equipe-type-africaine-de-l-annee-547756.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48552a9ef65489ff",
-    "published": "2026-12-02T20:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260121095240-9748.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260121095240-9748.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "bbd249393b58a74b",
     "title": "CAF Awards 2026 : découvrez le palmarès complet de cette nouvelle édition",
     "summary": "La cérémonie des CAF Awards 2026 a eu lieu mercredi à Lagos, au Nigeria. Comme chaque année, la prestigieuse cérémonie du football africain récompense les plus grands talents de son continent.",
@@ -647,7 +613,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -814,13 +780,271 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "eeb4694706467042",
+    "title": "Mercato PSG : Khalil Ayari adresse un message fort à Luis Enrique concernant son avenir !",
+    "summary": "Khalil Ayari s'est exprimé pour le compte de Transfermarkt sur le PSG.",
+    "summary_short": "Khalil Ayari s'est exprimé pour le compte de Transfermarkt sur le PSG.",
+    "content": "Khalil Ayari s'est exprimé pour le compte de Transfermarkt sur le PSG.",
+    "paragraphs": [
+      "Khalil Ayari s'est exprimé pour le compte de Transfermarkt sur le PSG."
+    ],
+    "key_points": [
+      "Khalil Ayari s'est exprimé pour le compte de Transfermarkt sur le PSG."
+    ],
+    "telegram_summary": "Khalil Ayari s'est exprimé pour le compte de Transfermarkt sur le PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-khalil-ayari-adresse-un-message-fort-a-luis-enrique-concernant-son-avenir-547785.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-khalil-ayari-adresse-un-message-fort-a-luis-enrique-concernant-son-avenir-547785.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eeb4694706467042",
+    "published": "2026-12-03T09:37:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260804092657-7169.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260804092657-7169.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "618e9b31a1854d74",
+    "title": "La presse mondiale à genoux devant Lamine Yamal, Rayan Cherki encore boycotté",
+    "summary": "La presse ébahie devant Lamine Yamal, Enzo Maresca snobe Rayan Cherki, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive européenne.### Une prestation (…)",
+    "summary_short": "La presse ébahie devant Lamine Yamal, Enzo Maresca snobe Rayan Cherki, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive européenne.### Une prestation (…)",
+    "content": "La presse ébahie devant Lamine Yamal, Enzo Maresca snobe Rayan Cherki, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive européenne.### Une prestation (…)",
+    "paragraphs": [
+      "La presse ébahie devant Lamine Yamal, Enzo Maresca snobe Rayan Cherki, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive européenne.### Une prestation (…)"
+    ],
+    "key_points": [
+      "La presse ébahie devant Lamine Yamal, Enzo Maresca snobe Rayan Cherki, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive européenne.### Une prestation (…)"
+    ],
+    "telegram_summary": "La presse ébahie devant Lamine Yamal, Enzo Maresca snobe Rayan Cherki, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la presse sportive européenne.### Une prestation (…)",
+    "link": "https://www.footmercato.net/a3924282834644123956-la-presse-mondiale-a-genoux-devant-lamine-yamal-rayan-cherki-encore-boycotte",
+    "source_url": "https://www.footmercato.net/a3924282834644123956-la-presse-mondiale-a-genoux-devant-lamine-yamal-rayan-cherki-encore-boycotte",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=618e9b31a1854d74",
+    "published": "2026-12-03T09:31:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b113487be760.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b113487be760.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "005c7a9c82d66580",
+    "title": "Barça : \"Avoir Yamal un petit moment\", le fantasme assumé de Simeone après la défaite",
+    "summary": "Après la défaite 2-1 de l'Atlético Madrid face au Barça, Diego Simeone a du s'incliner face au talent de Lamine Yamal... avec un rêve caché.",
+    "summary_short": "Après la défaite 2-1 de l'Atlético Madrid face au Barça, Diego Simeone a du s'incliner face au talent de Lamine Yamal... avec un rêve caché.",
+    "content": "Après la défaite 2-1 de l'Atlético Madrid face au Barça, Diego Simeone a du s'incliner face au talent de Lamine Yamal... avec un rêve caché.",
+    "paragraphs": [
+      "Après la défaite 2-1 de l'Atlético Madrid face au Barça, Diego Simeone a du s'incliner face au talent de Lamine Yamal... avec un rêve caché."
+    ],
+    "key_points": [
+      "Après la défaite 2-1 de l'Atlético Madrid face au Barça, Diego Simeone a du s'incliner face au talent de Lamine Yamal... avec un rêve caché."
+    ],
+    "telegram_summary": "Après la défaite 2-1 de l'Atlético Madrid face au Barça, Diego Simeone a du s'incliner face au talent de Lamine Yamal... avec un rêve caché.",
+    "link": "https://www.onzemondial.com/liga/barca-avoir-yamal-un-petit-moment-le-fantasme-assume-de-simeone-apres-la-defaite-1012937",
+    "source_url": "https://www.onzemondial.com/liga/barca-avoir-yamal-un-petit-moment-le-fantasme-assume-de-simeone-apres-la-defaite-1012937",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=005c7a9c82d66580",
+    "published": "2026-12-03T09:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012937/412026/1200-L-bara-avoir-yamal-un-petit-moment-le-fantasme-assum-de-simeone-aprs-la-dfaite.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012937/412026/1200-L-bara-avoir-yamal-un-petit-moment-le-fantasme-assum-de-simeone-aprs-la-dfaite.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "29a8eab06ddf930a",
+    "title": "Pro Ref admits VAR error over Gyokeres handball",
+    "summary": "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres.",
+    "summary_short": "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres.",
+    "content": "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres.",
+    "paragraphs": [
+      "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres."
+    ],
+    "key_points": [
+      "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres."
+    ],
+    "telegram_summary": "Pro Ref writes to Manchester City acknowledging there should have been a VAR penalty review for handball by Arsenal's Viktor Gyokeres.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29a8eab06ddf930a",
+    "published": "2026-12-03T09:23:40+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c317/live/35c6ade0-ed6c-11f1-ae3c-8f16736f1535.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50673497",
+      "url": "https://www.espn.com/soccer/story/_/id/50673497/pro-ref-var-viktor-gyokeres-handball-man-city",
+      "published": "2026-12-03T09:28:19Z",
+      "score": 0.5,
+      "matched_terms": [
+        "admits",
+        "error",
+        "gyokeres",
+        "handball"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Manchester City"
+      ],
+      "athletes": [
+        "Viktor Gyökeres"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1c38987717e4918e",
+    "title": "Coupe du Roi : Le Celta Vigo prend la porte face à une équipe de quatrième division à une semaine de défier l'OM (résumé)",
+    "summary": "Le résumé du match entre Arosa et le Ceta Vigo (Coupe du Roi).",
+    "summary_short": "Le résumé du match entre Arosa et le Ceta Vigo (Coupe du Roi).",
+    "content": "Le résumé du match entre Arosa et le Ceta Vigo (Coupe du Roi).",
+    "paragraphs": [
+      "Le résumé du match entre Arosa et le Ceta Vigo (Coupe du Roi)."
+    ],
+    "key_points": [
+      "Le résumé du match entre Arosa et le Ceta Vigo (Coupe du Roi)."
+    ],
+    "telegram_summary": "Le résumé du match entre Arosa et le Ceta Vigo (Coupe du Roi).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-du-roi-le-celta-vigo-prend-la-porte-face-a-une-equipe-de-quatrieme-division-a-une-semaine-de-defier-l-om-resume-547784.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-du-roi-le-celta-vigo-prend-la-porte-face-a-une-equipe-de-quatrieme-division-a-une-semaine-de-defier-l-om-resume-547784.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c38987717e4918e",
+    "published": "2026-12-03T09:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261203101704-9745.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261203101704-9745.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0d9b7ab964058bb4",
+    "title": "Real : les grandes heures de Güler",
+    "summary": "Encore séduisant contre la Real Sociedad (4-0) mercredi en Liga, Arda Güler s'affirme comme l'un des nouveaux leaders du Real Madr...",
+    "summary_short": "Encore séduisant contre la Real Sociedad (4-0) mercredi en Liga, Arda Güler s'affirme comme l'un des nouveaux leaders du Real Madr...",
+    "content": "Encore séduisant contre la Real Sociedad (4-0) mercredi en Liga, Arda Güler s'affirme comme l'un des nouveaux leaders du Real Madr...",
+    "paragraphs": [
+      "Encore séduisant contre la Real Sociedad (4-0) mercredi en Liga, Arda Güler s'affirme comme l'un des nouveaux leaders du Real Madr..."
+    ],
+    "key_points": [
+      "Encore séduisant contre la Real Sociedad (4-0) mercredi en Liga, Arda Güler s'affirme comme l'un des nouveaux leaders du Real Madr..."
+    ],
+    "telegram_summary": "Encore séduisant contre la Real Sociedad (4-0) mercredi en Liga, Arda Güler s'affirme comme l'un des nouveaux leaders du Real Madr...",
+    "link": "https://m.maxifoot.fr/football/article-66747.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66747.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d9b7ab964058bb4",
+    "published": "2026-12-03T09:14:21+00:00",
+    "image": "https://photo.maxifoot.fr/arda-guler-real-madrid-joie-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/arda-guler-real-madrid-joie-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666790",
+      "url": "https://www.espn.com/video/clip/_/id/50666790/guler-crucial-real-madrid-long-term-future",
+      "published": "2026-12-02T20:30:58Z",
+      "score": 0.2,
+      "matched_terms": [
+        "guler",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "316b0d0f917d59f2",
@@ -908,7 +1132,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1142,7 +1366,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1409,7 +1633,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1542,7 +1766,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2014,7 +2238,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2077,7 +2301,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2174,183 +2398,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T09:10:17.070072+00:00"
+      "checked_at": "2026-12-03T09:40:18.241097+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "e452c9b36e3f6dbd",
-    "title": "Estevao's escape act drags Chelsea's Alonso back from crisis point",
-    "summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
-    "summary_short": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
-    "content": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
-    "paragraphs": [
-      "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty."
-    ],
-    "key_points": [
-      "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty."
-    ],
-    "telegram_summary": "Chelsea manager Xabi Alonso is pulled back from crisis point by a late win against Crystal Palace - but he still needs improvement says chief football writer Phil McNulty.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cknv4201ry9no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e452c9b36e3f6dbd",
-    "published": "2026-12-02T23:13:46+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4727/live/50b32f00-eea9-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "d3b12523f2d77ecf",
-    "title": "Bournemouth's 11-game winning streak ends against Brighton",
-    "summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
-    "summary_short": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
-    "content": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
-    "paragraphs": [
-      "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton."
-    ],
-    "key_points": [
-      "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton."
-    ],
-    "telegram_summary": "Bournemouth misses the chance to move into the Premier League top four as their 11-game winning streak in all competitions is ended by a goalless draw at home against Brighton.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmqlqk5064edo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3b12523f2d77ecf",
-    "published": "2026-12-02T23:09:51+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e5b/live/638a7970-eea5-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e5b/live/638a7970-eea5-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4e7b599d85c03ef1",
-    "title": "Maresca finds solution to Fernandez problem as Man City's £125m man shines",
-    "summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
-    "summary_short": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
-    "content": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
-    "paragraphs": [
-      "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore."
-    ],
-    "key_points": [
-      "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents ha"
-    ],
-    "telegram_summary": "Enzo Maresca's decision to drop mercurial midfielder Rayan Cherki from the starting line-up for Sunday's controversial Premier League draw at champions Arsenal felt like a seismic moment in his managerial reign at Manchester City as Enzo Fernandez's talents have come to the fore.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5n4el4kj237o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e7b599d85c03ef1",
-    "published": "2026-12-02T23:05:43+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0769/live/be861350-ee9d-11f1-84ef-d165e8353ef2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "50bb0053e1b4059d",
-    "title": "Éric Cantona a tourné un film de propagande en Chine à quelques kilomètres de centres de détention de Ouïghours",
-    "summary": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
-    "summary_short": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
-    "content": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
-    "paragraphs": [
-      "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…"
-    ],
-    "key_points": [
-      "Quand le King se met au service de Xi Jinping.",
-      "En 2017, Éric Cantona s’est rendu en Chine.…"
-    ],
-    "telegram_summary": "Quand le King se met au service de Xi Jinping. En 2017, Éric Cantona s’est rendu en Chine.…",
-    "link": "https://www.sofoot.com/breves/eric-cantona-a-tourne-un-film-de-propagande-en-chine-a-quelques-kilometres-de-centres-de-detention-de-ouighours",
-    "source_url": "https://www.sofoot.com/breves/eric-cantona-a-tourne-un-film-de-propagande-en-chine-a-quelques-kilometres-de-centres-de-detention-de-ouighours",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=50bb0053e1b4059d",
-    "published": "2026-12-02T23:03:27+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02113133/ICONSPORT_366423_0003-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02113133/ICONSPORT_366423_0003-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "bd80299b652b7df9",
-    "title": "Coupe du monde 2027 : vers un succès totalement inédit pour la FIFA ?",
-    "summary": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
-    "summary_short": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
-    "content": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
-    "paragraphs": [
-      "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil."
-    ],
-    "key_points": [
-      "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil."
-    ],
-    "telegram_summary": "La Coupe du Monde féminine se déroulera au Brésil à l'été 2027 et connaît déjà un engouement sans pareil.",
-    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2027-vers-un-succes-totalement-inedit-pour-la-fifa-1012870",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2027-vers-un-succes-totalement-inedit-pour-la-fifa-1012870",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd80299b652b7df9",
-    "published": "2026-12-02T23:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012870/412008/1200-L-coupe-du-monde-2027-vers-un-succs-totalement-indit-pour-la-fifa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012870/412008/1200-L-coupe-du-monde-2027-vers-un-succs-totalement-indit-pour-la-fifa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
