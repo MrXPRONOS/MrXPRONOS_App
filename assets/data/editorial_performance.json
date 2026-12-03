@@ -1,6 +1,6 @@
 {
   "period_days": 30,
-  "generated_at": "2026-11-30T06:18:14.174762+00:00",
+  "generated_at": "2026-12-03T06:18:58.169325+00:00",
   "data_origin": "Supabase analytics events; anonymous attributed page reads",
   "attributed_visits": 0,
   "promo_copy_actions": 0,
@@ -27,6 +27,24 @@
       "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209663",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209663",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
       "status": "insufficient_data"
     },
     {
@@ -249,7 +267,7 @@
       "kind": "article",
       "slug": "bsd-match-603173",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 4,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -357,7 +375,7 @@
       "kind": "article",
       "slug": "bsd-match-649330",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 3,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -409,6 +427,24 @@
     },
     {
       "kind": "article",
+      "slug": "bsd-match-656537",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-656537",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
       "slug": "bsd-match-7328",
       "variant": "a",
       "impressions": 1,
@@ -437,6 +473,24 @@
     {
       "kind": "article",
       "slug": "bsd-match-7347",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7369",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7369",
       "variant": "b",
       "impressions": 0,
       "opens": 0,
