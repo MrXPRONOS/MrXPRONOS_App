@@ -213,3 +213,33 @@ Deno.test("only obsolete private diagnostic keyboards may be removed",()=>{
  equal(obsoleteArchiveKeyboard({inline_keyboard:[]}),false);
  equal(obsoleteArchiveKeyboard(undefined),false);
 });
+
+
+import {recoverableArchiveCopy,archiveRadarUnavailable} from "./cinex-archive.ts";
+Deno.test("confirmed copy recovery requires exact selected source, poster, file and destination",()=>{
+ const poster={source_chat:"-1001000000001",source_message:1,unique:"photo"};
+ const videos=[{source_chat:poster.source_chat,source_message:2,unique:"file"}];
+ const dest="-1001000000002";
+ const r={stage:"saved",source_chat:poster.source_chat,source_poster:1,source_message:2,source_unique:"file",destination_chat:dest,archive_photo:10,archive_video:11,token:"token",proof:{batch_id:"previous-batch",video_attempt:"confirmed",media_unique:"file"}};
+ equal(recoverableArchiveCopy(r,poster,videos,dest),true);
+ for(const invalid of [{...r,stage:"photo_saved"},{...r,source_poster:3},{...r,archive_video:10},{...r,source_unique:"other"},{...r,destination_chat:poster.source_chat},{...r,proof:{...r.proof,video_attempt:"inflight"}},{...r,proof:{...r.proof,media_unique:"other"}},{...r,proof:{...r.proof,private_ready:true}}])equal(recoverableArchiveCopy(invalid,poster,videos,dest),false);
+ equal(recoverableArchiveCopy(r,poster,[],dest),false);
+});
+Deno.test("both Radar outage messages allow bounded automatic recovery only before a link exists",()=>{
+ const clock=Date.parse("2026-12-02T20:00:00Z");
+ const msg="Registre CinéRadar indisponible.";
+ equal(archiveRadarUnavailable(msg),true);
+ equal(archiveRadarUnavailable("Téléchargements CinéRadar suspendus."),false);
+ const base={state:"review",updated_at:new Date(clock).toISOString(),payload:{rights_ack:true,work:{phase:"finish"},result:{notes:[msg]}}};
+ equal(archiveAutomaticRetryAt(base,clock),clock+30*60000);
+ equal(archiveAutomaticRetryAt({...base,payload:{...base.payload,work:{phase:"finish_inflight"}}},clock),null);
+});
+
+
+import {archiveReconciliationTargets} from "./cinex-archive.ts";
+Deno.test("only exact skipped groups are revisited once, not unrelated errors",()=>{
+ const msg=(i:number)=>"Affiche "+i+" : Archive antérieure incertaine ou destination différente : réconciliation nécessaire.";
+ equal(archiveReconciliationTargets([msg(2),msg(1),msg(2),msg(0),msg(9),"Affiche 3 : autre erreur"],4),[0,1]);
+ equal(archiveReconciliationTargets([],4),[]);
+ equal(archiveReconciliationTargets(null,4),[]);
+});
