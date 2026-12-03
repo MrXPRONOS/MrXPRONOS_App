@@ -87,7 +87,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -531,7 +531,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -741,7 +741,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -986,6 +986,40 @@
     "quality_score": 85
   },
   {
+    "slug": "2700966f5da801d1",
+    "title": "Five days, 12 games, 48 goals - what can we learn from Premiership chaos?",
+    "summary": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+    "summary_short": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+    "content": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+    "paragraphs": [
+      "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?"
+    ],
+    "key_points": [
+      "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?"
+    ],
+    "telegram_summary": "The Scottish Premiership has been wildly unpredictable this season, but what have we learned from the 48 goals in 12 games across the past five days?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm930wzd9x81o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2700966f5da801d1",
+    "published": "2026-12-03T00:35:45+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2776/live/696b2e50-eeb1-11f1-b6db-b10e6944dbb6.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2776/live/696b2e50-eeb1-11f1-b6db-b10e6944dbb6.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "dc8b589574f192f7",
     "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
     "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
@@ -1038,7 +1072,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1101,7 +1135,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1198,7 +1232,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1502,7 +1536,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1560,7 +1594,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1621,7 +1655,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1686,7 +1720,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1780,7 +1814,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2011,7 +2045,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2143,7 +2177,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2205,7 +2239,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2264,7 +2298,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:40:17.765056+00:00"
+      "checked_at": "2026-12-03T01:10:18.865054+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2476,39 +2510,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "bcd231e516de67c3",
-    "title": "CAF Awards 2026 : découvrez la liste de tous les vainqueurs",
-    "summary": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
-    "summary_short": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
-    "content": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
-    "paragraphs": [
-      "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria."
-    ],
-    "key_points": [
-      "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria."
-    ],
-    "telegram_summary": "Découvrez la liste de tous les vainqueurs lors de la cérémonie des CAF Awards, qui s'est tenue ce mercredi du côté de Lagos, au Nigeria.",
-    "link": "https://www.onzemondial.com/can/caf-awards-2026-decouvrez-la-liste-de-tous-les-vainqueurs-1012756",
-    "source_url": "https://www.onzemondial.com/can/caf-awards-2026-decouvrez-la-liste-de-tous-les-vainqueurs-1012756",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bcd231e516de67c3",
-    "published": "2026-12-02T21:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012756/411980/1200-L-caf-awards-2026-dcouvrez-la-liste-de-tous-les-vainqueurs.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012756/411980/1200-L-caf-awards-2026-dcouvrez-la-liste-de-tous-les-vainqueurs.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
