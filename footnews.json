@@ -198,7 +198,7 @@
       "Foot Mercato",
       "ESPN"
     ],
-    "quality_score": 100
+    "quality_score": 97
   },
   {
     "slug": "f7a5fe559d9381d4",
@@ -257,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -317,7 +317,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -415,7 +415,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -981,7 +981,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1024,6 +1024,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "97b912be1d98f78f",
+    "title": "Nouvelle grosse surprise en Coupe du Roi",
+    "summary": "L’hécatombe se poursuit. C’est devenu la coutume, la Coupe du Roi nous a offert une nouvelle grosse surprise ce jeudi…",
+    "summary_short": "L’hécatombe se poursuit. C’est devenu la coutume, la Coupe du Roi nous a offert une nouvelle grosse surprise ce jeudi…",
+    "content": "L’hécatombe se poursuit. C’est devenu la coutume, la Coupe du Roi nous a offert une nouvelle grosse surprise ce jeudi…",
+    "paragraphs": [
+      "L’hécatombe se poursuit. C’est devenu la coutume, la Coupe du Roi nous a offert une nouvelle grosse surprise ce jeudi…"
+    ],
+    "key_points": [
+      "C’est devenu la coutume, la Coupe du Roi nous a offert une nouvelle grosse surprise ce jeudi…"
+    ],
+    "telegram_summary": "L’hécatombe se poursuit. C’est devenu la coutume, la Coupe du Roi nous a offert une nouvelle grosse surprise ce jeudi…",
+    "link": "https://www.sofoot.com/breves/nouvelle-grosse-surprise-en-coupe-du-roi",
+    "source_url": "https://www.sofoot.com/breves/nouvelle-grosse-surprise-en-coupe-du-roi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97b912be1d98f78f",
+    "published": "2026-12-03T23:15:21+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04000002/15468118.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04000002/15468118.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "0002f0f6e24fe7f1",
@@ -1078,7 +1112,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1156,7 +1190,7 @@
   },
   {
     "slug": "86063c5ac30154cc",
-    "title": "Spurs' Maddison problem as tinkerman De Zerbi struggles for fix",
+    "title": "Missing the Maddison X-factor - tinkerman De Zerbi struggles for Spurs fix",
     "summary": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
     "summary_short": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
     "content": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really needed was in the stands.",
@@ -1172,8 +1206,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=86063c5ac30154cc",
     "published": "2026-12-03T22:46:44+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afe0/live/29750920-ef64-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afe0/live/29750920-ef64-11f1-99a1-253766e7ad8b.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc5a/live/4d2a8b20-ef72-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc5a/live/4d2a8b20-ef72-11f1-99b6-a35a62fa4264.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1444,7 +1478,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1505,7 +1539,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1667,7 +1701,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2153,7 +2187,7 @@
       "source": "ESPN News API",
       "article_id": "50677888",
       "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T20:27:59Z",
+      "published": "2026-12-03T23:35:28Z",
       "score": 0.2,
       "matched_terms": [
         "enrique",
@@ -2169,7 +2203,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:14:53.211888+00:00"
+      "checked_at": "2026-12-03T23:41:22.792143+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2313,39 +2347,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "da7bf663c22e1ef4",
-    "title": "OM-Levski : un supporter marseillais mis en examen",
-    "summary": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
-    "summary_short": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
-    "content": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
-    "paragraphs": [
-      "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…"
-    ],
-    "key_points": [
-      "Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…"
-    ],
-    "telegram_summary": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
-    "link": "https://www.sofoot.com/breves/om-levski-un-supporter-marseillais-mis-en-examen",
-    "source_url": "https://www.sofoot.com/breves/om-levski-un-supporter-marseillais-mis-en-examen",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da7bf663c22e1ef4",
-    "published": "2026-12-03T20:18:23+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03205714/15421790.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03205714/15421790.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
