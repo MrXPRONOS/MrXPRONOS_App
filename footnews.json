@@ -87,7 +87,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -531,7 +531,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -741,7 +741,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -908,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -950,6 +950,101 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "dc8b589574f192f7",
+    "title": "Pochettino makes worst Man Utd start for 105 years - next, a 'must-win' game",
+    "summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+    "summary_short": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+    "content": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+    "paragraphs": [
+      "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next."
+    ],
+    "key_points": [
+      "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next."
+    ],
+    "telegram_summary": "Mauricio Pochettino has made the worst start of any new Man Utd boss for 105 years - and they have a \"massive\" match next.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwvg2r0jyx1po?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc8b589574f192f7",
+    "published": "2026-12-03T00:16:50+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62e7/live/c9ce59a0-eeae-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50668339",
+      "url": "https://www.espn.com/soccer/story/_/id/50668339/mauricio-pochettino-man-united-transfers-january-newcastle",
+      "published": "2026-12-03T00:01:08Z",
+      "score": 0.333,
+      "matched_terms": [
+        "pochettino",
+        "start",
+        "worst",
+        "years"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "d91af340c4f8e31b",
+    "title": "Football Daily",
+    "summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+    "summary_short": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+    "content": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+    "paragraphs": [
+      "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle."
+    ],
+    "key_points": [
+      "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle."
+    ],
+    "telegram_summary": "Reaction as Chelsea strike late to beat Palace, and Man Utd are beaten at Newcastle.",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sounds/play/p0pr57kc?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d91af340c4f8e31b",
+    "published": "2026-12-03T00:05:00+00:00",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "b9402be8aec7b7fd",
@@ -1006,47 +1101,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "7c1656d071cd3adb",
-    "title": "'We have to keep believing' - Pochettino urges Man Utd to 'stay strong'",
-    "summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
-    "summary_short": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
-    "content": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
-    "paragraphs": [
-      "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table."
-    ],
-    "key_points": [
-      "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table."
-    ],
-    "telegram_summary": "Manchester United manager Mauricio Pochettino says his team must \"keep believing\" after losing 2-1 at Newcastle United, leaving the club 19th in the Premier League table.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c64gnkvv7ejlo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c1656d071cd3adb",
-    "published": "2026-12-02T23:38:25+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45b5/live/ad39e370-eea6-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "05b8b81c0d2622ee",
@@ -1137,7 +1198,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1441,7 +1502,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1499,7 +1560,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1560,7 +1621,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1625,7 +1686,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1718,7 +1779,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1949,7 +2010,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2081,7 +2142,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2143,7 +2204,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2202,7 +2263,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T00:10:09.078216+00:00"
+      "checked_at": "2026-12-03T00:21:25.975829+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2448,40 +2509,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "abefb2eb1189496c",
-    "title": "Premier League : Chelsea vainqueur sur le gong face à Crystal Palace, Manchester City tranquille face à Leeds",
-    "summary": "Toujours rester jusqu’à la fin, on vous dit. Crystal Palace était à « ça » d’abandonner sa place de lanterne…",
-    "summary_short": "Toujours rester jusqu’à la fin, on vous dit. Crystal Palace était à « ça » d’abandonner sa place de lanterne…",
-    "content": "Toujours rester jusqu’à la fin, on vous dit. Crystal Palace était à « ça » d’abandonner sa place de lanterne…",
-    "paragraphs": [
-      "Toujours rester jusqu’à la fin, on vous dit. Crystal Palace était à « ça » d’abandonner sa place de lanterne…"
-    ],
-    "key_points": [
-      "Toujours rester jusqu’à la fin, on vous dit.",
-      "Crystal Palace était à « ça » d’abandonner sa place de lanterne…"
-    ],
-    "telegram_summary": "Toujours rester jusqu’à la fin, on vous dit. Crystal Palace était à « ça » d’abandonner sa place de lanterne…",
-    "link": "https://www.sofoot.com/breves/premier-league-chelsea-vainqueur-sur-le-gong-face-a-crystal-palace-manchester-city-tranquille-face-a-leeds",
-    "source_url": "https://www.sofoot.com/breves/premier-league-chelsea-vainqueur-sur-le-gong-face-a-crystal-palace-manchester-city-tranquille-face-a-leeds",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=abefb2eb1189496c",
-    "published": "2026-12-02T21:28:15+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02222528/15410909.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/02222528/15410909.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
