@@ -255,20 +255,20 @@ export async function handleFranchiseDownloadStart(env,update){
  return {handled:true,accepted:true,planned:media.length};
 }
 
-export async function processFranchiseQueue(env,{limit=2}={}){
+export async function processFranchiseQueue(env,{limit=2,updateId=null,repairStale=true}={}){
  if(!env?.DB||!env.TELEGRAM_TOKEN)return {processed:0,disabled:true};
  const gate=await env.DB.prepare("SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled'").first();
  if(gate?.value!=='1')return {processed:0,disabled:true};
- await env.DB.prepare(
+ if(repairStale&&updateId===null)await env.DB.prepare(
   "UPDATE cine_franchise_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP"
  ).run();
- await env.DB.prepare(
+ if(repairStale&&updateId===null)await env.DB.prepare(
   "UPDATE cine_franchise_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_franchise_jobs WHERE status='needs_review')"
  ).run();
  const rows=(await env.DB.prepare(
   "SELECT j.id,j.slug,j.telegram_chat_id,c.title AS franchise_title,c.source_chat_id AS original_chat "+
   "FROM cine_franchise_jobs j JOIN cine_franchise_catalog c ON c.slug=j.slug "+
-  "WHERE j.status='queued' AND j.not_before<=CURRENT_TIMESTAMP AND c.rights_attested=1 "+
+  "WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND c.rights_attested=1 "+
   "AND (c.status='published' OR (c.status='draft' AND EXISTS(SELECT 1 FROM admin_users a WHERE a.user_id=j.telegram_chat_id AND a.role='owner'))) "+
   "ORDER BY j.id LIMIT 2"
  ).all()).results||[];

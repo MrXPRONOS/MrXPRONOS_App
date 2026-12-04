@@ -59,10 +59,10 @@ export async function handleClassicDeliveryStart(env,update){
  return {handled:true,accepted:true};
 }
 
-export async function processClassicDeliveryQueue(env,{limit=3}={}){
+export async function processClassicDeliveryQueue(env,{limit=3,updateId=null,repairStale=true}={}){
  if(!env?.DB||!env?.TELEGRAM_TOKEN||!await enabled(env))return {processed:0,disabled:true};
  // Expired leases are ambiguous: Telegram may have sent despite a lost response.
- await env.DB.prepare("UPDATE cine_classic_deliveries SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
+ if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_classic_deliveries SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  const rows=await env.DB.prepare(
   "SELECT d.id,d.telegram_chat_id,l.title,l.source_chat_id,l.source_message_id,"+
   "CASE WHEN a.user_id IS NOT NULL THEN v.owner_chat_id END AS owner_chat_id,"+
@@ -70,7 +70,7 @@ export async function processClassicDeliveryQueue(env,{limit=3}={}){
   "FROM cine_classic_deliveries d JOIN cine_classic_links l ON l.token=d.token "+
   "LEFT JOIN cine_owner_vault v ON v.source_chat_id=l.source_chat_id AND v.source_message_id=l.source_message_id AND v.status='stored' "+
   "LEFT JOIN admin_users a ON a.role='owner' AND a.user_id=v.owner_chat_id "+
-  "WHERE d.status='queued' AND l.status='published' ORDER BY d.id LIMIT ?"
+  "WHERE d.status='queued'"+(Number.isSafeInteger(updateId)?" AND d.telegram_update_id="+updateId:"")+" AND l.status='published' ORDER BY d.id LIMIT ?"
  ).bind(Math.min(5,Math.max(1,Number(limit)||3))).all();
  let processed=0,errors=0;
  for(const row of rows.results||[]){

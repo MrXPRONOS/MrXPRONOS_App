@@ -58,19 +58,13 @@ const recentPreviews=new Map();
 export async function channelPreview(env,id){
  if(!Number.isSafeInteger(id)||id<1)return {status:400,error:"Identifiant de canal invalide"};
  const current=recentPreviews.get(id);
- if(current&&current.expires>Date.now()){
-  const result=await current.value;
-  return result.status===200?{...result,data:{...result.data,cached:true}}:result;
+ if(current&&current.expires>Date.now())return {...current.value,data:{...current.value.data,cached:true}};
+ const result=await loadChannelPreview(env,id);
+ if(result.status===200&&result.data?.preview_status!=="private"){
+  recentPreviews.set(id,{expires:Date.now()+300000,value:result});
+  if(recentPreviews.size>100)recentPreviews.delete(recentPreviews.keys().next().value);
  }
- if(current)recentPreviews.delete(id);
- const pending=loadChannelPreview(env,id);
- recentPreviews.set(id,{expires:Date.now()+30000,value:pending});
- if(recentPreviews.size>100)recentPreviews.delete(recentPreviews.keys().next().value);
- try{
-  const result=await pending;
-  if(result.status!==200)recentPreviews.delete(id);
-  return result;
- }catch(e){recentPreviews.delete(id);throw e;}
+ return result;
 }
 async function loadChannelPreview(env,id){
  // One joined D1 read instead of two sequential round trips for every preview.

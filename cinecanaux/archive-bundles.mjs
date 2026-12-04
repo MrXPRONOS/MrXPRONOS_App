@@ -43,11 +43,11 @@ export async function handleBundleStart(env,update){
   return {handled:true,accepted:true};
  }catch(e){console.warn('cine_bundle_start_failed',String(e?.name||'Error'));await notify(env,chat,'Service temporairement indisponible.');return {handled:true,accepted:false}}
 }
-export async function processBundleQueue(env,{limit=8}={}){
+export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=true}={}){
  if(!env?.DB||!env?.TELEGRAM_TOKEN||!await enabled(env))return {processed:0,disabled:true};
- await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
- await env.DB.prepare("UPDATE cine_bundle_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_bundle_jobs WHERE status='needs_review')").run();
- const jobs=(await env.DB.prepare("SELECT j.id,j.telegram_chat_id,j.token,j.planned_items,b.items_json FROM cine_bundle_jobs j JOIN cine_archive_bundles b ON b.token=j.token WHERE j.status='queued' AND j.not_before<=CURRENT_TIMESTAMP AND b.status='published' AND b.rights_attested=1 ORDER BY j.id LIMIT 2").all()).results||[];
+ if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
+ if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_bundle_jobs WHERE status='needs_review')").run();
+ const jobs=(await env.DB.prepare("SELECT j.id,j.telegram_chat_id,j.token,j.planned_items,b.items_json FROM cine_bundle_jobs j JOIN cine_archive_bundles b ON b.token=j.token WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND b.status='published' AND b.rights_attested=1 ORDER BY j.id LIMIT 2").all()).results||[];
  let processed=0,errors=0;
  for(const j of jobs){
   const items=(await env.DB.prepare("SELECT ordinal,source_chat_id,source_message_id,state FROM cine_bundle_job_items WHERE job_id=? ORDER BY ordinal").bind(j.id).all()).results||[];

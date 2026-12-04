@@ -70,18 +70,18 @@ async function storeHealth(env,family,value){
 
 // Caller may inject pure fake runners in offline tests; production always uses
 // the four verified cleanup routines. One family cannot stop the other three.
-export async function runCopyExpirySweep(env,{now=Date.now(),limit=12,runners={}}={}){
+export async function runCopyExpirySweep(env,{now=Date.now(),limit=12,runners={},repairLegacy=true,reportHealth=true}={}){
  if(!env?.DB||!env?.TELEGRAM_TOKEN)return {disabled:true,checked:0};
- await ensureCleanupHealth(env);
+ if(reportHealth)await ensureCleanupHealth(env);
  const max=Math.min(24,Math.max(1,Number(limit)||12));
  const tasks=Object.entries(FAMILIES).map(async([family,config])=>{
   let backfilled=0,overdue=0,status='ok',error='',stats={};
   try{
-   backfilled=await backfillExpiry(env,config);
+   if(repairLegacy)try{backfilled=await backfillExpiry(env,config)}catch(e){console.warn("cine_expiry_backfill_failed",family,String(e?.name||"error"))}
    const runner=runners[family]||config.runner;
    stats=await runner(env,{now,limit:max});
    if(stats?.disabled)throw Error('cleanup_handler_disabled');
-   overdue=await backlog(env,config);
+   if(reportHealth||backfilled||stats?.deleted||stats?.already_gone||stats?.retried||stats?.retries||stats?.retry||stats?.manual_review)overdue=await backlog(env,config);
   }catch(reason){
    status='error';error=String(reason?.name||'Error').slice(0,55);
    console.warn('cinex_cleanup_family_failed',family,error); // no private identifiers
@@ -91,7 +91,7 @@ export async function runCopyExpirySweep(env,{now=Date.now(),limit=12,runners={}
    already_gone:Number(stats?.already_gone||0),
    retried:Number(stats?.retried||stats?.retries||stats?.retry||0),
    manual_review:Number(stats?.manual_review||0),overdue,backfilled};
-  try{await storeHealth(env,family,value)}catch{
+  try{if(reportHealth||status==="error"||backfilled||value.deleted||value.already_gone||value.retried||value.manual_review){if(!reportHealth)await ensureCleanupHealth(env);await storeHealth(env,family,value)}}catch{
    console.warn('cinex_cleanup_health_unavailable',family);
   }
   return {family,...value};

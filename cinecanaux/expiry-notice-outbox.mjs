@@ -89,20 +89,22 @@ export async function queueExpiryNotice(env,family,jobId){
 
 // Rebuild a missed notification only for jobs created after this feature was
 // enabled; do not retroactively spam subscribers for earlier deliveries.
-async function recoverCompletedNotices(env){
+async function recoverCompletedNotices(env,{full=false}={}){
  const cutover=await env.DB.prepare(
   "SELECT value FROM bot_settings WHERE setting_key='cine_expiry_notice_cutover'"
  ).first();
  if(!cutover?.value)return;
+ const recent=new Date(Date.now()-48*3600000).toISOString().slice(0,19).replace("T"," ");
+ const since=full?cutover.value:(cutover.value>recent?cutover.value:recent);
  for(const [family,cfg] of Object.entries(FAMILIES)){
   const state=family==='classics'?'sent':'complete';
   const sql="SELECT j.id FROM "+cfg.jobs+" j WHERE j.status=? AND j.created_at>=? "+
    "AND NOT EXISTS (SELECT 1 FROM cine_expiry_notice_outbox n WHERE n.family=? AND n.job_id=j.id) "+
-   "ORDER BY j.id DESC LIMIT 10";
+   "ORDER BY j.created_at ASC,j.id ASC LIMIT 10";
   // Each media family is independent: a partially installed/disabled
   // family must not block notices for other delivered videos.
   try{
-   const rows=(await env.DB.prepare(sql).bind(state,cutover.value,family).all()).results||[];
+   const rows=(await env.DB.prepare(sql).bind(state,since,family).all()).results||[];
    for(const row of rows)await queueExpiryNotice(env,family,row.id);
   }catch(e){console.warn('cine_expiry_notice_family_reconcile_skipped',family,String(e?.name||'error'))}
  }
@@ -121,29 +123,21 @@ async function markUncertain(env,row,code=0){
  ).bind(Number(code)||0,row.family,row.job_id).run();
 }
 
-export async function processExpiryNotices(env,{limit=3,family=null,jobId=null}={}){
+export async function processExpiryNotices(env,{limit=3,family=null,jobId=null,recoverMissing=true,fullRecovery=false}={}){
  if(!env?.DB||!env?.TELEGRAM_TOKEN)return {sent:0,disabled:true};
  await ensureNoticeStorage(env);
- // A send whose response is lost may already have reached Telegram.
- await env.DB.prepare(
-  "UPDATE cine_expiry_notice_outbox SET state='needs_review',lock_until=NULL,"+
-  "updated_at=CURRENT_TIMESTAMP WHERE state='sending' AND lock_until<CURRENT_TIMESTAMP"
- ).run();
- if(!family)await recoverCompletedNotices(env);
  const preferred=family&&FAMILIES[family]&&safeId(jobId);
- const sql="SELECT family,job_id,chat_id,first_expiry,last_expiry,media_count "+
-  "FROM cine_expiry_notice_outbox WHERE state='queued' AND retry_at<=CURRENT_TIMESTAMP"+
-  (preferred?" AND family=? AND job_id=?":"")+" ORDER BY created_at,job_id LIMIT ?";
- const binds=preferred?[family,Number(jobId),Math.max(1,Math.min(6,limit))]:[Math.max(1,Math.min(6,limit))];
- const rows=(await env.DB.prepare(sql).bind(...binds).all()).results||[];
+ if(!preferred){
+  await env.DB.prepare("UPDATE cine_expiry_notice_outbox SET state='needs_review',lock_until=NULL,updated_at=CURRENT_TIMESTAMP WHERE state='sending' AND lock_until<CURRENT_TIMESTAMP").run();
+  if(recoverMissing)await recoverCompletedNotices(env,{full:fullRecovery});
+ }
  let sent=0,deferred=0,review=0;
- for(const row of rows){
+ for(let i=0;i<(preferred?1:Math.max(1,Math.min(6,limit)));i++){
+  const sql="UPDATE cine_expiry_notice_outbox SET state='sending',lock_until=datetime('now','+2 minutes'),updated_at=CURRENT_TIMESTAMP WHERE state='queued' AND retry_at<=CURRENT_TIMESTAMP AND "+(preferred?"family=? AND job_id=?":"(family,job_id)=(SELECT family,job_id FROM cine_expiry_notice_outbox WHERE state='queued' AND retry_at<=CURRENT_TIMESTAMP ORDER BY retry_at,created_at,job_id LIMIT 1)")+" RETURNING family,job_id,chat_id,first_expiry,last_expiry,media_count";
+  const stmt=env.DB.prepare(sql);
+  const row=await (preferred?stmt.bind(family,Number(jobId)):stmt).first();
+  if(!row)break;
   if(!safeId(row.chat_id)){await markUncertain(env,row,400);review++;continue}
-  const claimed=await env.DB.prepare(
-   "UPDATE cine_expiry_notice_outbox SET state='sending',lock_until=datetime('now','+2 minutes'),"+
-   "updated_at=CURRENT_TIMESTAMP WHERE family=? AND job_id=? AND state='queued' AND retry_at<=CURRENT_TIMESTAMP"
-  ).bind(row.family,row.job_id).run();
-  if(Number(claimed.meta?.changes||0)!==1)continue;
   let message;
   try{message=expiryNoticeText({mediaCount:row.media_count,firstExpiry:row.first_expiry,lastExpiry:row.last_expiry})}
   catch{await markUncertain(env,row,400);review++;continue}

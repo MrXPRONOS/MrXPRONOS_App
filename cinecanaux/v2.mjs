@@ -1,3 +1,4 @@
+import {cachedQuotaValue,dropQuotaValue} from "./quota-cache.mjs";
 import {markD1Maintenance,maintenanceResponse} from "./quota-maintenance.mjs";
 // Cine Radar V2 — public channel directory, search, quality feedback, and link checks.
 // Requires cinecanaux/migrations/001_v2.sql. No media is copied or redistributed.
@@ -178,7 +179,7 @@ async function getCatalog(env,{query='',types='',sort='relevant',limit=60,offset
  const groups=String(query||"").split(/[;|]/).slice(0,4).map(tokenize).filter(x=>x.length);
  if(!groups.length)groups.push([]);
  // A single bounded query for a medium directory; later expand with FTS/pagination if needed.
- const result=await env.DB.prepare(`SELECT c.id,c.title,c.link,c.description,c.content_type,c.genre,c.language,
+ const catalogSql=`SELECT c.updated_at AS cache_updated_at,c.id,c.title,c.link,c.description,c.content_type,c.genre,c.language,
  COALESCE(NULLIF(q.last_post_at,''),c.last_post_at) AS last_post_at,
  COALESCE(NULLIF(p.post_image_url,''),NULLIF(p.avatar_url,''),'') AS photo,
  q.avatar_status,q.audit_status,q.total_posts,q.posts_7d,q.posts_30d,q.media_30d,
@@ -193,7 +194,9 @@ async function getCatalog(env,{query='',types='',sort='relevant',limit=60,offset
  LEFT JOIN owned_channel_features f ON f.channel_id=c.id
  LEFT JOIN owned_channel_quality q ON q.channel_id=c.id
  WHERE c.status='approved' AND COALESCE(m.listing_status,'listed')='listed'
- ORDER BY c.updated_at DESC LIMIT 2500`).all();
+ AND COALESCE(f.private_channel,0)=? ORDER BY c.updated_at DESC LIMIT 2500`;
+ const [pub,priv]=await Promise.all([cachedQuotaValue(env,"catalog",60000,()=>env.DB.prepare(catalogSql).bind(0).all()),env.DB.prepare(catalogSql).bind(1).all()]);
+ const result={results:[...(pub.results||[]),...(priv.results||[])].sort((a,b)=>String(b.cache_updated_at||"").localeCompare(String(a.cache_updated_at||""))||a.id-b.id).slice(0,2500)};
  const rows=(result.results||[]).filter(c=>validListingLink(c)&&(!selected.length||selected.includes(c.content_type)||String(c.tags||'').split(',').some(t=>selected.includes(t))));
  const ranked=rows.map(c=>({c,score:rank(c,groups)})).filter(x=>x.score!==null);
  if(sort==='rated')ranked.sort((a,b)=>(Number(b.c.review_count)>=3?Number(b.c.rating):0)-(Number(a.c.review_count)>=3?Number(a.c.rating):0)||b.score-a.score);
@@ -208,7 +211,8 @@ async function getCatalog(env,{query='',types='',sort='relevant',limit=60,offset
  posts_30d:c.audit_status==='verified'&&c.posts_30d!=null?Number(c.posts_30d):null,
  rating:c.review_count?Number(c.rating):null,review_count:Number(c.review_count),accuracy:c.review_count?Number(c.accuracy):null,link_status:c.link_status,last_post_at:c.last_post_at||null}))};
 }
-async function reviews(env,channelId){
+async function reviews(env,channelId){return cachedQuotaValue(env,"reviews:"+channelId,120000,()=>loadReviewsQuota(env,channelId))}
+async function loadReviewsQuota(env,channelId){
  const info=await env.DB.prepare("SELECT COUNT(*) AS total,ROUND(AVG(rating),2) AS rating,ROUND(AVG(CASE WHEN matches_description='yes' THEN 1.0 WHEN matches_description='part' THEN 0.5 ELSE 0 END)*100) AS accuracy FROM channel_reviews WHERE channel_id=? AND visibility='visible'").bind(channelId).first();
  const data=await env.DB.prepare("SELECT rating,matches_description,comment,created_at FROM channel_reviews WHERE channel_id=? AND visibility='visible' AND comment<>'' ORDER BY created_at DESC LIMIT 20").bind(channelId).all();
  return {summary:{count:Number(info?.total||0),rating:info?.rating==null?null:Number(info.rating),accuracy:info?.accuracy==null?null:Number(info.accuracy)},reviews:data.results||[]};
@@ -226,6 +230,7 @@ async function postReview(request,env,id,uid){
  // Comments containing links are held for moderation; ratings remain usable.
  const visibility=BAD_WORDS.some(w=>comment.toLowerCase().includes(w))?'held':'visible';
  await env.DB.prepare("INSERT INTO channel_reviews(channel_id,telegram_user_hash,rating,matches_description,comment,visibility) VALUES(?,?,?,?,?,?) ON CONFLICT(channel_id,telegram_user_hash) DO UPDATE SET rating=excluded.rating,matches_description=excluded.matches_description,comment=excluded.comment,visibility=excluded.visibility,updated_at=CURRENT_TIMESTAMP").bind(id,uid,rating,matches,comment,visibility).run();
+ dropQuotaValue(env,"reviews:"+id);dropQuotaValue(env,"catalog");
  return json({ok:true,moderation:visibility==='held'?'pending':'visible'});
 }
 async function postReport(request,env,id,uid){
