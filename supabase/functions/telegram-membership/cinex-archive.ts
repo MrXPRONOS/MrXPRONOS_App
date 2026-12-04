@@ -701,6 +701,57 @@ export function legacyPosterKeyboard(live:Row,snapshot:Row|undefined,unique:stri
 async function legacyRecords(chat:string,poster:number){
  return db("receipts",{source_chat:"eq."+chat,source_poster:"eq."+poster,order:"source_message.asc",limit:49});
 }
+// Read-only reconciliation: compare exact manifests and recorded proofs, not
+// live availability. A missing proof is not proof of a broken Telegram link.
+export function legacyAuditEntry(records:Row[],registered:Row|undefined){
+ const first=records[0],plan=first&&legacyPosterPlan(records,first.source_chat,Number(first.source_poster));
+ if(!plan)return {status:"receipt_uncertain",missing:records.length};
+ if(!registered)return {status:"registry_missing",missing:records.length};
+ if(registered.status!=="published"||Number(registered.rights_attested)!==1)return {status:"rights_unconfirmed",missing:records.length};
+ if(!matchLegacyManifest(plan,registered))return {status:"manifest_mismatch",missing:records.length};
+ const url=RADAR+registered.token;
+ const missing=records.filter(r=>!Array.isArray(r.proof?.private_urls)||!r.proof.private_urls.includes(url)).length;
+ return {status:missing?"proof_missing":"recorded",missing};
+}
+async function legacyInventory(){
+ const all:Row[]=[];
+ for(let offset=0;offset<5000;offset+=500){
+  const batch=await db("receipts",{order:"source_chat.asc,source_poster.asc,source_message.asc",offset,limit:500});
+  all.push(...batch);if(batch.length<500)break;
+  if(offset===4500)throw new Review("Inventaire trop volumineux ; aucun résultat tronqué.");
+ }
+ const groups=new Map<string,Row[]>();
+ for(const r of all){const key=r.source_chat+":"+r.source_poster;if(!/^[-]100\d+:\d+$/.test(key))throw new Review("Référence d’archive invalide.");const g=groups.get(key)||[];g.push(r);groups.set(key,g);}
+ const keys=[...groups.keys()],registry=new Map<string,Row>();
+ for(let i=0;i<keys.length;i+=40){
+  const chunk=keys.slice(i,i+40);
+  const found=await radarDb("SELECT source_key,token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key IN ("+chunk.map(()=>"?").join(",")+")",chunk);
+  for(const r of found){if(!chunk.includes(r.source_key)||registry.has(r.source_key))throw new Review("Registre ambigu.");registry.set(r.source_key,r);}
+ }
+ return [...groups.entries()].map(([key,records])=>({key,records,...legacyAuditEntry(records,registry.get(key))}));
+}
+const LEGACY_STATUS:Record<string,string>={recorded:"Preuves enregistrées",proof_missing:"Preuve de lien à compléter",receipt_uncertain:"Reçus incertains",registry_missing:"Registre absent",rights_unconfirmed:"Droits non confirmés",manifest_mismatch:"Registre différent"};
+async function legacyAuditMenu(api:Api,uid:number,page=0){
+ const entries=await legacyInventory(),issues=entries.filter(x=>x.status!=="recorded"),at=Math.max(0,Math.min(Math.max(0,Math.ceil(issues.length/8)-1),page||0));
+ await send(api,uid,"🔎 Audit des archives (registre et reçus, sans mutation)\nAffiches : "+entries.length+" · fichiers : "+entries.reduce((n,x)=>n+x.records.length,0)+"\nConformes en base : "+(entries.length-issues.length)+"\nÀ contrôler : "+issues.length+" · preuves de lien incomplètes : "+issues.filter(x=>x.status==="proof_missing").reduce((n,x)=>n+x.missing,0)+"\nLa présence réelle des boutons et fichiers doit être relue dans Telegram.",{inline_keyboard:[...issues.slice(at*8,at*8+8).map(x=>[{text:"#"+x.records[0].source_poster+" · "+LEGACY_STATUS[x.status],callback_data:"arc:old:"+x.key}]),[...(at>0?[{text:"◀",callback_data:"arc:auditpage:"+(at-1)}]:[]),...(at*8+8<issues.length?[{text:"▶",callback_data:"arc:auditpage:"+(at+1)}]:[]),{text:"Toutes les affiches",callback_data:"arc:oldpage:0"}]]});
+}
+// Add only the exact attested URL; never remove or rewrite unrelated buttons.
+export function legacyLinkMarkup(old:Row|undefined,url:string){
+ if(!Array.isArray(old?.inline_keyboard)||!/^https:\/\/t\.me\/CineRadarFr_Bot\?start=ab_[A-Za-z0-9_-]{24}$/.test(url))return null;
+ const buttons=old.inline_keyboard;
+ if(!buttons.every((row:unknown)=>Array.isArray(row)))return null;
+ // A different Radar bundle is not replaced on the basis of a guess.
+ if(buttons.flat().some((b:Row)=>typeof b?.url==="string"&&b.url.startsWith(RADAR)&&b.url!==url))return null;
+ if(buttons.flat().some((b:Row)=>b?.url===url))return old;
+ if(buttons.flat().length>=100)return null;
+ return {inline_keyboard:[...buttons,[{text:"⬇️ Télécharger dans CinéRadar",url}]]};
+}
+export function legacyProofUpdate(r:Row,cover:Row,url:string,at:string){
+ if(r.proof?.private_ready!==true||!eq(cover?.forward_origin?.chat?.id,r.destination_chat)||!eq(cover?.forward_origin?.message_id,r.archive_photo)||media(cover)?.unique!==r.proof?.photo_unique||!hasUrls(cover,[url]))return null;
+ const observed=cover.reply_markup.inline_keyboard.flat().map((b:Row)=>b.url).filter((u:unknown)=>typeof u==="string");
+ // Record observed URLs, without rewriting the historical receipt or its rights.
+ return {...r.proof,private_urls:[...new Set([...(Array.isArray(r.proof.private_urls)?r.proof.private_urls.filter((u:unknown)=>typeof u==="string"&&!String(u).startsWith(RADAR)):[]),...observed])],legacy_link_verified_at:at};
+}
 async function legacyMenu(api:Api,uid:number,page:number){
  const sources=await routes(),all:Row[]=[];
  // Bounded pages of receipts, without loading a user's media or secrets.
@@ -711,7 +762,7 @@ async function legacyMenu(api:Api,uid:number,page:number){
  }
  const groups=[...new Map(all.map(r=>[r.source_chat+":"+r.source_poster,r])).values()].filter(r=>sources.some(s=>eq(s.chat_id,r.source_chat)));
  const at=Math.max(0,Math.min(Math.max(0,Math.ceil(groups.length/8)-1),page||0)),subset=groups.slice(at*8,at*8+8);
- await send(api,uid,"🗂 Anciennes affiches — "+groups.length+" recensées\nSélectionne une affiche pour vérifier le rapprochement. Aucun fichier ne sera supprimé.",{inline_keyboard:[...subset.map(r=>[{text:(sources.find(s=>eq(s.chat_id,r.source_chat))?.title||"Canal").slice(0,36)+" · #"+r.source_poster,callback_data:"arc:old:"+r.source_chat+":"+r.source_poster}]),[...(at>0?[{text:"◀",callback_data:"arc:oldpage:"+(at-1)}]:[]),...(at*8+8<groups.length?[{text:"▶",callback_data:"arc:oldpage:"+(at+1)}]:[]),{text:"Retour",callback_data:"arc:status"}]]});
+ await send(api,uid,"🗂 Anciennes affiches — "+groups.length+" recensées\nSélectionne une affiche pour vérifier le rapprochement. Aucun fichier ne sera supprimé.",{inline_keyboard:[...subset.map(r=>[{text:(sources.find(s=>eq(s.chat_id,r.source_chat))?.title||"Canal").slice(0,36)+" · #"+r.source_poster,callback_data:"arc:old:"+r.source_chat+":"+r.source_poster}]),[{text:"🔎 Audit des liens",callback_data:"arc:auditpage:0"}],[...(at>0?[{text:"◀",callback_data:"arc:oldpage:"+(at-1)}]:[]),...(at*8+8<groups.length?[{text:"▶",callback_data:"arc:oldpage:"+(at+1)}]:[]),{text:"Retour",callback_data:"arc:status"}]]});
 }
 async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:boolean){
  const source=(await routes()).find(r=>eq(r.chat_id,chat));
@@ -719,39 +770,66 @@ async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:b
  if(!source||!plan)throw new Review("Rapprochement incomplet ; aucun changement.");
  const dest=(await destinations()).find(r=>eq(r.chat_id,plan.destination)&&r.code===source.destination_code);
  if(!dest)throw new Review("Vidéothèque différente de la route autorisée.");
- const registered=(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=? LIMIT 1",[chat+":"+poster]))[0];
- const ordered=matchLegacyManifest(plan,registered);
- if(!ordered){await send(api,uid,"Aucun ensemble CinéRadar déjà autorisé ne correspond exactement aux fichiers. Conserve l’affiche ; réarchive via le parcours normal avec attestation des droits.",{inline_keyboard:[[{text:"Retour",callback_data:"arc:oldpage:0"}]]});return;}
- if(!apply){await send(api,uid,"Affiche #"+poster+" · "+ordered.length+" fichier(s) · registre correspondant.\nL’actualisation portera uniquement sur les boutons de l’affiche publique. La description, les autres boutons et les fichiers sont conservés. Elle exige une relecture directe et un clavier connu.",{inline_keyboard:[[{text:"Vérifier et actualiser",callback_data:"arc:oldapply:"+chat+":"+poster}],[{text:"Retour",callback_data:"arc:oldpage:0"}]]});return;}
+ const readManifest=async()=>(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=? LIMIT 1",[chat+":"+poster]))[0];
+ const registered=await readManifest(),ordered=matchLegacyManifest(plan,registered);
+ if(!ordered){await send(api,uid,"Aucun ensemble CinéRadar déjà autorisé ne correspond exactement aux fichiers. Aucun changement.",{inline_keyboard:[[{text:"Retour",callback_data:"arc:auditpage:0"}]]});return;}
+ if(!apply){await send(api,uid,"Affiche #"+poster+" · "+ordered.length+" fichier(s) · "+LEGACY_STATUS[legacyAuditEntry(plan.records,registered).status]+".\nLe contrôle relit tous les fichiers et affiches privées. Les preuves sont complétées uniquement si les liens sont effectivement visibles. Les corrections de boutons restent soumises aux verrous.",{inline_keyboard:[[{text:"Vérifier et réparer si possible",callback_data:"arc:oldapply:"+chat+":"+poster}],[{text:"Retour",callback_data:"arc:auditpage:0"}]]});return;}
  const lease=await takeLease();if(!lease)throw new Review("Gestionnaire occupé.");
  try{
   const current=legacyPosterPlan(await legacyRecords(chat,poster),chat,poster);
   if(!current||JSON.stringify(current)!==JSON.stringify(plan))throw new Review("Les reçus ont changé ; recommence.");
-  const sourceRights=await verifyChannel(api,source,true);await verifyChannel(api,dest,false);
-  if(!sourceRights.rights.edit)throw new Review("Droit de modification absent.");
+  const sourceRights=await verifyChannel(api,source,true),destRights=await verifyChannel(api,dest,false);
   await checkBundleAccess(api,[plan.destination]);
-  const cover=Number(ordered[0].archive_photo);
-  const privateCover=await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true);
-  const url=RADAR+registered.token;
-  if(!hasUrls(privateCover,[url]))throw new Review("Lien de téléchargement privé non relu ; affiche conservée.");
-  const buttons=archiveButtons(ordered,source,poster,true,await verifiedRescue(api,source),url,cover);
+  const url=RADAR+registered.token,verified=new Map<number,Row>();
   await verifyLegacyFiles(api,uid,plan);
-  const currentManifest=(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=? LIMIT 1",[chat+":"+poster]))[0];
-  if(!sameLegacyManifest(plan,registered,currentManifest))throw new Review("Le registre a changé ; aucune modification.");
-  // Read the public caption and keyboard last, after the private media checks.
-  const live=await probeMedia(api,uid,chat,poster,plan.unique,"poster",true);
-  const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+chat,message_id:"eq."+poster,limit:1}))[0];
-  const old=legacyPosterKeyboard(live,snapshot,plan.unique);
-  if(!old)throw new Review("Ancien clavier non relu ; aucune modification pour éviter une perte de boutons.");
-  const markup=replaceArchiveMarkup(old,buttons,ordered);
-  if(preservesKeyboard(old,markup)){await send(api,uid,"✅ Affiche déjà conforme.");return;}
-  // The expected old keyboard was read immediately above. No destructive or
-  // automatic retries after an uncertain edit.
-  const m=await api("editMessageReplyMarkup",{chat_id:chat,message_id:poster,reply_markup:markup});
-  if(!eq(m?.chat?.id,chat)||!eq(m.message_id,poster)||!m.photo?.some((p:Row)=>p.file_unique_id===plan.unique)||String(m.caption||"")!==String(live.caption||"")||!preservesKeyboard(m.reply_markup,markup))throw new Review("Modification non confirmée ; vérification requise.");
-  await rememberKeyboard(m);await send(api,uid,"✅ Affiche actualisée : boutons vérifiés. Aucun fichier supprimé.");
+  // Read every distinct private cover, not only the first one.
+  for(const cover of plan.covers){
+   let live=await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true);
+   if(!hasUrls(live,[url])){
+    if(await setting("legacy_mutation_paused")!=="false"||!destRights.rights.edit)continue;
+    const markup=legacyLinkMarkup(live.reply_markup,url);
+    if(!markup||!sameLegacyManifest(plan,registered,await readManifest()))continue;
+    const edit=await api("editMessageReplyMarkup",{chat_id:plan.destination,message_id:cover,reply_markup:markup});
+    if(!eq(edit?.chat?.id,plan.destination)||!eq(edit?.message_id,cover)||media(edit)?.unique!==plan.unique||String(edit.caption||"")!==String(live.caption||"")||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Modification privée non confirmée ; aucun renvoi automatique.");
+    // Re-read, do not manufacture the forward origin or the proof.
+    live=await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true);
+   }
+   if(hasUrls(live,[url]))verified.set(cover,live);
+  }
+  if(!sameLegacyManifest(plan,registered,await readManifest()))throw new Review("Le registre a changé ; aucune modification de preuve.");
+  const latest=legacyPosterPlan(await legacyRecords(chat,poster),chat,poster);
+  if(!latest||JSON.stringify(latest)!==JSON.stringify(plan))throw new Review("Les reçus ont changé ; aucune modification de preuve.");
+  let fixed=0;
+  for(const r of plan.records){
+   const live=verified.get(r.archive_photo);
+   if(!live||r.proof?.private_urls?.includes(url))continue;
+   const proof=legacyProofUpdate(r,live,url,now());if(!proof)continue;
+   const changed=await db("receipts",{source_chat:"eq."+r.source_chat,source_message:"eq."+r.source_message,stage:"eq."+r.stage,updated_at:"eq."+r.updated_at},"PATCH",{proof,updated_at:now()});
+   if(changed.length!==1)throw new Review("Reçu modifié pendant le contrôle ; arrêt.");
+   fixed++;
+  }
+  let publicState="Non vérifié";
+  if(verified.size===plan.covers.length){
+   const live=await probeMedia(api,uid,chat,poster,plan.unique,"poster",true);
+   if(hasUrls(live,[url]))publicState="Lien confirmé";
+   else if(await setting("legacy_mutation_paused")!=="false")publicState="Modification suspendue";
+   else if(!sourceRights.rights.edit)publicState="Droit de modification absent";
+   else{
+    const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+chat,message_id:"eq."+poster,limit:1}))[0];
+    const old=legacyPosterKeyboard(live,snapshot,plan.unique),markup=legacyLinkMarkup(old||undefined,url);
+    if(!markup)publicState="Clavier inconnu ou lien concurrent ; conservé";
+    else if(!sameLegacyManifest(plan,registered,await readManifest()))throw new Review("Le registre a changé ; aucune modification publique.");
+    else{
+     const edit=await api("editMessageReplyMarkup",{chat_id:chat,message_id:poster,reply_markup:markup});
+     if(!eq(edit?.chat?.id,chat)||!eq(edit.message_id,poster)||media(edit)?.unique!==plan.unique||String(edit.caption||"")!==String(live.caption||"")||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Modification publique non confirmée ; aucun renvoi automatique.");
+     await rememberKeyboard(edit);publicState="Lien confirmé après actualisation";
+    }
+   }
+  }
+  await send(api,uid,"🔎 Affiche #"+poster+"\nFichiers privés vérifiés : "+plan.records.length+"/"+plan.records.length+"\nAffiches privées avec lien relu : "+verified.size+"/"+plan.covers.length+"\nPreuves complétées : "+fixed+"\nAffiche publique : "+publicState+"\nAucun fichier supprimé.",{inline_keyboard:[[{text:"Retour à l’audit",callback_data:"arc:auditpage:0"}]]});
  }finally{await releaseLease(lease);}
 }
+
 async function answer(api:Api,cb:any){if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}}
 function active(s:Row){return s&&["collecting","choosing","running"].includes(s.state);}
 export function archiveBatchFinished(s:Row|undefined){
@@ -929,7 +1007,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  if(download&&!cb)return serveDownload(api,m,download[1]);
  const command=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
  const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
- const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source|actualiser_archives)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
+ const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source|actualiser_archives|audit_archives)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
  const f=media(m),unsupported=cb?null:unsupportedArchiveMedia(m);
  if(!known&&!f&&!unsupported)return false;
  if(!await owner(api,uid)){if(cb)await answer(api,cb);return false;}
@@ -939,6 +1017,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   try{await api("editMessageReplyMarkup",{chat_id:uid,message_id:m.message_id,reply_markup:{inline_keyboard:[]}});}catch{/* old message may already be cleared */}
  }
  let s=await session(uid);
+ if(action==="/audit_archives"||/^arc:auditpage:\d+$/.test(String(action))){try{if(active(s))throw new Review("Termine le lot d’archivage avant cet audit.");await legacyAuditMenu(api,uid,Number(String(action).split(":")[2])||0);}catch(e){await send(api,uid,e instanceof Review?e.message:"Audit indisponible ; aucune modification.",MENU);}return true;}
  if(action==="/actualiser_archives"||/^arc:oldpage:\d+$/.test(String(action))||/^arc:old(?:apply)?:-100\d+:\d+$/.test(String(action))){
   try{
    if(active(s))throw new Review("Termine le lot d’archivage avant cette opération.");
