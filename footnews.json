@@ -1,5 +1,104 @@
 [
   {
+    "slug": "f28cffff901eeb88",
+    "title": "Bundesliga : le Bayern Munich retrouve la victoire contre Paderborn grâce à Olise",
+    "summary": "Le Bayern Munich a rapidement pris les commandes de la rencontre face à Paderborn grâce à Olise. À la 11e minute, l’international français a profité d’une récupération de Karl, à la suite d’une (…)",
+    "summary_short": "Le Bayern Munich a rapidement pris les commandes de la rencontre face à Paderborn grâce à Olise. À la 11e minute, l’international français a profité d’une récupération de Karl, à la suite d’une (…)",
+    "content": "Le Bayern Munich a rapidement pris les commandes de la rencontre face à Paderborn grâce à Olise. À la 11e minute, l’international français a profité d’une récupération de Karl, à la suite d’une (…)",
+    "paragraphs": [
+      "Le Bayern Munich a rapidement pris les commandes de la rencontre face à Paderborn grâce à Olise. À la 11e minute, l’international français a profité d’une récupération de Karl, à la suite d’une (…)"
+    ],
+    "key_points": [
+      "Le Bayern Munich a rapidement pris les commandes de la rencontre face à Paderborn grâce à Olise.",
+      "À la 11e minute, l’international français a profité d’une récupération de Karl, à la suite d’une (…)"
+    ],
+    "telegram_summary": "Le Bayern Munich a rapidement pris les commandes de la rencontre face à Paderborn grâce à Olise. À la 11e minute, l’international français a profité d’une récupération de Karl, à la suite d’une (…)",
+    "link": "https://www.footmercato.net/a3980617411549128781-bundesliga-le-bayern-munich-retrouve-la-victoire-contre-paderborn-grace-a-olise",
+    "source_url": "https://www.footmercato.net/a3980617411549128781-bundesliga-le-bayern-munich-retrouve-la-victoire-contre-paderborn-grace-a-olise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f28cffff901eeb88",
+    "published": "2026-12-04T21:24:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-lennart-karl-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-lennart-karl-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.2,
+      "matched_terms": [
+        "bayern",
+        "munich",
+        "olise"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-04T21:39:29.626715+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "8827ce9d1f3f4819",
+    "title": "Man City : Maresca s'attend à des départs",
+    "summary": "Enzo Maresca se prépare à devoir gérer plusieurs envies d'ailleurs au sein de son effectif lors du prochain mercato hivernal. Le manager de Manc......",
+    "summary_short": "Enzo Maresca se prépare à devoir gérer plusieurs envies d'ailleurs au sein de son effectif lors du prochain mercato hivernal. Le manager de Manc......",
+    "content": "Enzo Maresca se prépare à devoir gérer plusieurs envies d'ailleurs au sein de son effectif lors du prochain mercato hivernal. Le manager de Manc......",
+    "paragraphs": [
+      "Enzo Maresca se prépare à devoir gérer plusieurs envies d'ailleurs au sein de son effectif lors du prochain mercato hivernal. Le manager de Manc......"
+    ],
+    "key_points": [
+      "Enzo Maresca se prépare à devoir gérer plusieurs envies d'ailleurs au sein de son effectif lors du prochain mercato hivernal."
+    ],
+    "telegram_summary": "Enzo Maresca se prépare à devoir gérer plusieurs envies d'ailleurs au sein de son effectif lors du prochain mercato hivernal. Le manager de Manc......",
+    "link": "https://www.maxifoot.fr/man-city/maresca-s-attend-a-des-departs-foot-468911.htm",
+    "source_url": "https://www.maxifoot.fr/man-city/maresca-s-attend-a-des-departs-foot-468911.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8827ce9d1f3f4819",
+    "published": "2026-12-04T21:14:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/468911.webp",
+    "source_image": "https://news.maxifoot.fr/amp/468911.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "77258c506e015c39",
     "title": "CAF Awards 2026 : le Maroc rafle la mise",
     "summary": "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos.",
@@ -86,7 +185,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T21:09:54.032473+00:00"
+      "checked_at": "2026-12-04T21:39:29.626715+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -157,76 +256,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "378eec9ce4eabacd",
-    "title": "Sénégal : la Fédération conteste les CAF Awards",
-    "summary": "Le palmarès des CAF Awards ne passe pas au Sénégal. Alors que le Maroc a raflé les principales récompenses individuelles et collectives mercredi à Lag......",
-    "summary_short": "Le palmarès des CAF Awards ne passe pas au Sénégal. Alors que le Maroc a raflé les principales récompenses individuelles et collectives mercredi à Lag......",
-    "content": "Le palmarès des CAF Awards ne passe pas au Sénégal. Alors que le Maroc a raflé les principales récompenses individuelles et collectives mercredi à Lag......",
-    "paragraphs": [
-      "Le palmarès des CAF Awards ne passe pas au Sénégal. Alors que le Maroc a raflé les principales récompenses individuelles et collectives mercredi à Lag......"
-    ],
-    "key_points": [
-      "Le palmarès des CAF Awards ne passe pas au Sénégal.",
-      "Alors que le Maroc a raflé les principales récompenses individuelles et collectives mercredi à Lag......"
-    ],
-    "telegram_summary": "Le palmarès des CAF Awards ne passe pas au Sénégal. Alors que le Maroc a raflé les principales récompenses individuelles et collectives mercredi à Lag......",
-    "link": "https://www.maxifoot.fr/senegal/la-federation-conteste-les-caf-awards-foot-468902.htm",
-    "source_url": "https://www.maxifoot.fr/senegal/la-federation-conteste-les-caf-awards-foot-468902.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=378eec9ce4eabacd",
-    "published": "2026-12-04T18:18:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468902.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468902.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "ee15e4bbd92d6844",
-    "title": "OM : Amine Gouiri juge son début de saison",
-    "summary": "Avec 11 buts en 17 matchs toutes compétitions confondues, Amine Gouiri (26 ans) est en grande forme depuis le début de la saison. Ses performances portent l’OM jusqu’à la 3e place de Ligue 1 pour le (…)",
-    "summary_short": "Avec 11 buts en 17 matchs toutes compétitions confondues, Amine Gouiri (26 ans) est en grande forme depuis le début de la saison. Ses performances portent l’OM jusqu’à la 3e place de Ligue 1 pour le (…)",
-    "content": "Avec 11 buts en 17 matchs toutes compétitions confondues, Amine Gouiri (26 ans) est en grande forme depuis le début de la saison. Ses performances portent l’OM jusqu’à la 3e place de Ligue 1 pour le (…)",
-    "paragraphs": [
-      "Avec 11 buts en 17 matchs toutes compétitions confondues, Amine Gouiri (26 ans) est en grande forme depuis le début de la saison. Ses performances portent l’OM jusqu’à la 3e place de Ligue 1 pour le (…)"
-    ],
-    "key_points": [
-      "Avec 11 buts en 17 matchs toutes compétitions confondues, Amine Gouiri (26 ans) est en grande forme depuis le début de la saison.",
-      "Ses performances portent l’OM jusqu’à la 3e place de Ligue 1 pour le (…)"
-    ],
-    "telegram_summary": "Avec 11 buts en 17 matchs toutes compétitions confondues, Amine Gouiri (26 ans) est en grande forme depuis le début de la saison. Ses performances portent l’OM jusqu’à la 3e place de Ligue 1 pour le (…)",
-    "link": "https://www.footmercato.net/a7756108104987835353-om-amine-gouiri-juge-son-debut-de-saison",
-    "source_url": "https://www.footmercato.net/a7756108104987835353-om-amine-gouiri-juge-son-debut-de-saison",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee15e4bbd92d6844",
-    "published": "2026-12-04T17:21:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amine-gouiri-2627-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amine-gouiri-2627-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
@@ -707,6 +736,143 @@
     "quality_score": 86
   },
   {
+    "slug": "1d6120e02da82598",
+    "title": "Ligue 1 : tombeur de Toulouse, le PSG s’envole au classement",
+    "summary": "Leader de Ligue 1 au coup d’envoi de cette 13e journée, le Paris Saint-Germain pouvait asseoir sa domination en cas de victoire sur la pelouse de Toulouse, dixième. Au Stadium, les hommes de Luis (…)",
+    "summary_short": "Leader de Ligue 1 au coup d’envoi de cette 13e journée, le Paris Saint-Germain pouvait asseoir sa domination en cas de victoire sur la pelouse de Toulouse, dixième. Au Stadium, les hommes de Luis (…)",
+    "content": "Leader de Ligue 1 au coup d’envoi de cette 13e journée, le Paris Saint-Germain pouvait asseoir sa domination en cas de victoire sur la pelouse de Toulouse, dixième. Au Stadium, les hommes de Luis (…)",
+    "paragraphs": [
+      "Leader de Ligue 1 au coup d’envoi de cette 13e journée, le Paris Saint-Germain pouvait asseoir sa domination en cas de victoire sur la pelouse de Toulouse, dixième. Au Stadium, les hommes de Luis (…)"
+    ],
+    "key_points": [
+      "Leader de Ligue 1 au coup d’envoi de cette 13e journée, le Paris Saint-Germain pouvait asseoir sa domination en cas de victoire sur la pelouse de Toulouse, dixième."
+    ],
+    "telegram_summary": "Leader de Ligue 1 au coup d’envoi de cette 13e journée, le Paris Saint-Germain pouvait asseoir sa domination en cas de victoire sur la pelouse de Toulouse, dixième. Au Stadium, les hommes de Luis (…)",
+    "link": "https://www.footmercato.net/a130457582405737937-ligue-1-tombeur-de-toulouse-le-psg-senvole-au-classement",
+    "source_url": "https://www.footmercato.net/a130457582405737937-ligue-1-tombeur-de-toulouse-le-psg-senvole-au-classement",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d6120e02da82598",
+    "published": "2026-12-04T21:38:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldseven322668.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldseven322668.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "64accc500933375e",
+    "title": "Et de dix - Débrief et NOTES des joueurs (TFC 0-2 PSG)",
+    "summary": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
+    "summary_short": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
+    "content": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
+    "paragraphs": [
+      "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points...."
+    ],
+    "key_points": [
+      "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1.",
+      "Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points...."
+    ],
+    "telegram_summary": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
+    "link": "https://m.maxifoot.fr/football/article-66763.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66763.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64accc500933375e",
+    "published": "2026-12-04T21:37:45+00:00",
+    "image": "https://photo.maxifoot.fr/paris-sg-torres-joie-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/paris-sg-torres-joie-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "bd6a54ad08ab7086",
+    "title": "Ligue 1 : Les notes de TFC - PSG : Paris l'emporte sans forcer et enchaîne un 10e succès de suite en championnat avant Aston Villa",
+    "summary": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
+    "summary_short": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
+    "content": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
+    "paragraphs": [
+      "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-tfc-psg-paris-l-emporte-sans-forcer-et-enchaine-un-10e-succes-de-suite-en-championnat-avant-aston-villa-547978.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-tfc-psg-paris-l-emporte-sans-forcer-et-enchaine-un-10e-succes-de-suite-en-championnat-avant-aston-villa-547978.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd6a54ad08ab7086",
+    "published": "2026-12-04T21:37:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261204223625-3160.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261204223625-3160.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c59be64db850d457",
+    "title": "Espanyol : Grosse inquiétude pour Gabriel Moscardo, prêté par le PSG et sorti en larmes après une blessure au genou (vidéo)",
+    "summary": "Prêté par le PSG à l'Espanyol Barcelone, Gabriel Moscardo est sorti sur blessure.",
+    "summary_short": "Prêté par le PSG à l'Espanyol Barcelone, Gabriel Moscardo est sorti sur blessure.",
+    "content": "Prêté par le PSG à l'Espanyol Barcelone, Gabriel Moscardo est sorti sur blessure.",
+    "paragraphs": [
+      "Prêté par le PSG à l'Espanyol Barcelone, Gabriel Moscardo est sorti sur blessure."
+    ],
+    "key_points": [
+      "Prêté par le PSG à l'Espanyol Barcelone, Gabriel Moscardo est sorti sur blessure."
+    ],
+    "telegram_summary": "Prêté par le PSG à l'Espanyol Barcelone, Gabriel Moscardo est sorti sur blessure.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-espanyol-grosse-inquietude-pour-gabriel-moscardo-prete-par-le-psg-et-sorti-en-larmes-apres-une-blessure-au-genou-video-547975.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-espanyol-grosse-inquietude-pour-gabriel-moscardo-prete-par-le-psg-et-sorti-en-larmes-apres-une-blessure-au-genou-video-547975.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c59be64db850d457",
+    "published": "2026-12-04T21:23:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260203110438-1643.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260203110438-1643.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "cee5b8719c2de436",
     "title": "Ligue 2 : Le FC Metz cartonne et se rapproche du podium, Guingamp fait le travail, match fou à Boulogne… Le récap de la soirée",
     "summary": "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre.",
@@ -739,6 +905,42 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "39e9f591622c45ab",
+    "title": "Ligue 2 (J14) : Boulogne et Pau régalent, Metz déroule, Montpellier et Nantes se quittent dos à dos",
+    "summary": "Le spectacle était au rendez-vous ce vendredi soir sur les pelouses de Ligue 2. À l’occasion du quatorzième multiplex de la saison, 21 buts ont été inscrits en cinq rencontres, dont un véritable festival offensif à Boulogne-sur-Mer.",
+    "summary_short": "Le spectacle était au rendez-vous ce vendredi soir sur les pelouses de Ligue 2. À l’occasion du quatorzième multiplex de la saison, 21 buts ont été inscrits en cinq rencontres, dont un véritable festival offensif à Boulogne-sur-Mer.",
+    "content": "Le spectacle était au rendez-vous ce vendredi soir sur les pelouses de Ligue 2. À l’occasion du quatorzième multiplex de la saison, 21 buts ont été inscrits en cinq rencontres, dont un véritable festival offensif à Boulogne-sur-Mer. Metz a assuré de son côté, tandis que Montpellier et Nantes se sont neutralisés.",
+    "paragraphs": [
+      "Le spectacle était au rendez-vous ce vendredi soir sur les pelouses de Ligue 2. À l’occasion du quatorzième multiplex de la saison, 21 buts ont été inscrits en cinq rencontres, dont un véritable festival offensif à Boulogne-sur-Mer. Metz a assuré de son côté, tandis que Montpellier et Nantes se sont neutralisés."
+    ],
+    "key_points": [
+      "Le spectacle était au rendez-vous ce vendredi soir sur les pelouses de Ligue 2.",
+      "À l’occasion du quatorzième multiplex de la saison, 21 buts ont été inscrits en cinq rencontres, dont un véritable festival offensif à Boulogne-sur-Mer.",
+      "Metz a assuré de son côté, tandis que Montpellier et Nantes se sont neutralisés."
+    ],
+    "telegram_summary": "Le spectacle était au rendez-vous ce vendredi soir sur les pelouses de Ligue 2. À l’occasion du quatorzième multiplex de la saison, 21 buts ont été inscrits en cinq rencontres, dont un véritable festival offensif à Boulogne-sur-Mer.",
+    "link": "https://www.onzemondial.com/ligue-2/ligue-2-j14-boulogne-et-pau-regalent-metz-deroule-montpellier-et-nantes-se-quittent-dos-a-dos-1013277",
+    "source_url": "https://www.onzemondial.com/ligue-2/ligue-2-j14-boulogne-et-pau-regalent-metz-deroule-montpellier-et-nantes-se-quittent-dos-a-dos-1013277",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39e9f591622c45ab",
+    "published": "2026-12-04T21:07:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013277/412108/1200-L-ligue-2-j14-boulogne-et-pau-rgalent-metz-droule-montpellier-et-nantes-se-quittent-dos-dos.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013277/412108/1200-L-ligue-2-j14-boulogne-et-pau-rgalent-metz-droule-montpellier-et-nantes-se-quittent-dos-dos.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "9a7153ca46614d0b",
@@ -774,6 +976,40 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "7da72521f0cc3b5e",
+    "title": "Lille : \"On n'a pas fait assez face au Mans\", l'aveu terrible de Nathan Ngoy",
+    "summary": "Le défenseur central lillois a pris la parole en amont de la rencontre de la 13ème journée qui opposera le LOSC à Auxerre samedi (17h15).",
+    "summary_short": "Le défenseur central lillois a pris la parole en amont de la rencontre de la 13ème journée qui opposera le LOSC à Auxerre samedi (17h15).",
+    "content": "Le défenseur central lillois a pris la parole en amont de la rencontre de la 13ème journée qui opposera le LOSC à Auxerre samedi (17h15).",
+    "paragraphs": [
+      "Le défenseur central lillois a pris la parole en amont de la rencontre de la 13ème journée qui opposera le LOSC à Auxerre samedi (17h15)."
+    ],
+    "key_points": [
+      "Le défenseur central lillois a pris la parole en amont de la rencontre de la 13ème journée qui opposera le LOSC à Auxerre samedi (17h15)."
+    ],
+    "telegram_summary": "Le défenseur central lillois a pris la parole en amont de la rencontre de la 13ème journée qui opposera le LOSC à Auxerre samedi (17h15).",
+    "link": "https://www.onzemondial.com/ligue-1/lille-on-na-pas-fait-assez-face-au-mans-laveu-terrible-de-nathan-ngoy-1013207",
+    "source_url": "https://www.onzemondial.com/ligue-1/lille-on-na-pas-fait-assez-face-au-mans-laveu-terrible-de-nathan-ngoy-1013207",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7da72521f0cc3b5e",
+    "published": "2026-12-04T21:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013207/412092/1200-L-lille-on-n-a-pas-fait-assez-face-au-mans-l-aveu-terrible-de-nathan-ngoy.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013207/412092/1200-L-lille-on-n-a-pas-fait-assez-face-au-mans-l-aveu-terrible-de-nathan-ngoy.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "040135664cfbe549",
@@ -1413,7 +1649,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T21:09:54.032473+00:00"
+      "checked_at": "2026-12-04T21:39:29.626715+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1583,7 +1819,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T21:09:54.032473+00:00"
+      "checked_at": "2026-12-04T21:39:29.626715+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1966,213 +2202,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d55530df1dd68eb8",
-    "title": "Un club turc s’attaque à un ancien milieu de l’OL",
-    "summary": "Selon nos informations, le club turc de Bursaspor serait passé à l’action pour s’attacher les services d’Islamdine Halifa. La formation de Bursa aurait transmis une offre au milieu de terrain français (…)",
-    "summary_short": "Selon nos informations, le club turc de Bursaspor serait passé à l’action pour s’attacher les services d’Islamdine Halifa. La formation de Bursa aurait transmis une offre au milieu de terrain français (…)",
-    "content": "Selon nos informations, le club turc de Bursaspor serait passé à l’action pour s’attacher les services d’Islamdine Halifa. La formation de Bursa aurait transmis une offre au milieu de terrain français (…)",
-    "paragraphs": [
-      "Selon nos informations, le club turc de Bursaspor serait passé à l’action pour s’attacher les services d’Islamdine Halifa. La formation de Bursa aurait transmis une offre au milieu de terrain français (…)"
-    ],
-    "key_points": [
-      "Selon nos informations, le club turc de Bursaspor serait passé à l’action pour s’attacher les services d’Islamdine Halifa.",
-      "La formation de Bursa aurait transmis une offre au milieu de terrain français (…)"
-    ],
-    "telegram_summary": "Selon nos informations, le club turc de Bursaspor serait passé à l’action pour s’attacher les services d’Islamdine Halifa. La formation de Bursa aurait transmis une offre au milieu de terrain français (…)",
-    "link": "https://www.footmercato.net/a4173407777993988773-un-club-turc-sattaque-a-un-ancien-milieu-de-lol",
-    "source_url": "https://www.footmercato.net/a4173407777993988773-un-club-turc-sattaque-a-un-ancien-milieu-de-lol",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d55530df1dd68eb8",
-    "published": "2026-12-04T18:18:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/groupama-stadium-olympique-lyonnais.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/groupama-stadium-olympique-lyonnais.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "88522fb98936d2cd",
-    "title": "Ligue 1 : beIN Sports, Disney+ ou personne ? Le conseil d’administration de la LFP repoussé de deux heures",
-    "summary": "Le secret d’une bonne série : toujours maintenir le spectateur en haleine. C’est le cas avec le dossier des droits…",
-    "summary_short": "Le secret d’une bonne série : toujours maintenir le spectateur en haleine. C’est le cas avec le dossier des droits…",
-    "content": "Le secret d’une bonne série : toujours maintenir le spectateur en haleine. C’est le cas avec le dossier des droits…",
-    "paragraphs": [
-      "Le secret d’une bonne série : toujours maintenir le spectateur en haleine. C’est le cas avec le dossier des droits…"
-    ],
-    "key_points": [
-      "Le secret d’une bonne série : toujours maintenir le spectateur en haleine.",
-      "C’est le cas avec le dossier des droits…"
-    ],
-    "telegram_summary": "Le secret d’une bonne série : toujours maintenir le spectateur en haleine. C’est le cas avec le dossier des droits…",
-    "link": "https://www.sofoot.com/breves/ligue-1-bein-sports-disney-ou-personne-le-conseil-dadministration-de-la-lfp-repousse-de-deux-heures",
-    "source_url": "https://www.sofoot.com/breves/ligue-1-bein-sports-disney-ou-personne-le-conseil-dadministration-de-la-lfp-repousse-de-deux-heures",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88522fb98936d2cd",
-    "published": "2026-12-04T18:15:22+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04191419/15488509.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04191419/15488509.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "cde930ffd94e507d",
-    "title": "Liga : Yassir Zabiri élu joueur du mois de novembre",
-    "summary": "Yassir Zabiri continue d’impressionner en Espagne. Ce vendredi, l’attaquant marocain du Racing Santander a été désigné meilleur joueur du mois de novembre en Liga, récompensant ses performances (…)",
-    "summary_short": "Yassir Zabiri continue d’impressionner en Espagne. Ce vendredi, l’attaquant marocain du Racing Santander a été désigné meilleur joueur du mois de novembre en Liga, récompensant ses performances (…)",
-    "content": "Yassir Zabiri continue d’impressionner en Espagne. Ce vendredi, l’attaquant marocain du Racing Santander a été désigné meilleur joueur du mois de novembre en Liga, récompensant ses performances (…)",
-    "paragraphs": [
-      "Yassir Zabiri continue d’impressionner en Espagne. Ce vendredi, l’attaquant marocain du Racing Santander a été désigné meilleur joueur du mois de novembre en Liga, récompensant ses performances (…)"
-    ],
-    "key_points": [
-      "Yassir Zabiri continue d’impressionner en Espagne.",
-      "Ce vendredi, l’attaquant marocain du Racing Santander a été désigné meilleur joueur du mois de novembre en Liga, récompensant ses performances (…)"
-    ],
-    "telegram_summary": "Yassir Zabiri continue d’impressionner en Espagne. Ce vendredi, l’attaquant marocain du Racing Santander a été désigné meilleur joueur du mois de novembre en Liga, récompensant ses performances (…)",
-    "link": "https://www.footmercato.net/a4310159873693733623-liga-yassir-zabiri-elu-joueur-du-mois-de-novembre",
-    "source_url": "https://www.footmercato.net/a4310159873693733623-liga-yassir-zabiri-elu-joueur-du-mois-de-novembre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cde930ffd94e507d",
-    "published": "2026-12-04T18:05:28+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6b47362971a0dca9",
-    "title": "Ligue 2 : MHSC - FC Nantes : les compos officielles",
-    "summary": "Les compos officielles du match entre le MHSC et le FC Nantes (J14 L2).",
-    "summary_short": "Les compos officielles du match entre le MHSC et le FC Nantes (J14 L2).",
-    "content": "Les compos officielles du match entre le MHSC et le FC Nantes (J14 L2).",
-    "paragraphs": [
-      "Les compos officielles du match entre le MHSC et le FC Nantes (J14 L2)."
-    ],
-    "key_points": [
-      "Les compos officielles du match entre le MHSC et le FC Nantes (J14 L2)."
-    ],
-    "telegram_summary": "Les compos officielles du match entre le MHSC et le FC Nantes (J14 L2).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-mhsc-fc-nantes-les-compos-officielles-547959.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-mhsc-fc-nantes-les-compos-officielles-547959.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b47362971a0dca9",
-    "published": "2026-12-04T18:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261106212829-5032.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261106212829-5032.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2a03c5b114cffbde",
-    "title": "VIDÉO / EDF U17 : le geste digne de Neymar d'un Rennais",
-    "summary": "La France battu la Serbie et s'est qualifiée dans les derniers instants pour les quarts de finale de la Coupe du Monde",
-    "summary_short": "La France battu la Serbie et s'est qualifiée dans les derniers instants pour les quarts de finale de la Coupe du Monde",
-    "content": "La France battu la Serbie et s'est qualifiée dans les derniers instants pour les quarts de finale de la Coupe du Monde",
-    "paragraphs": [
-      "La France battu la Serbie et s'est qualifiée dans les derniers instants pour les quarts de finale de la Coupe du Monde"
-    ],
-    "key_points": [
-      "La France battu la Serbie et s'est qualifiée dans les derniers instants pour les quarts de finale de la Coupe du Monde"
-    ],
-    "telegram_summary": "La France battu la Serbie et s'est qualifiée dans les derniers instants pour les quarts de finale de la Coupe du Monde",
-    "link": "https://www.onzemondial.com/coupe-du-monde/video-edf-u17-le-geste-digne-de-neymar-dun-rennais-1013259",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/video-edf-u17-le-geste-digne-de-neymar-dun-rennais-1013259",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2a03c5b114cffbde",
-    "published": "2026-12-04T18:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013259/412104/1200-L-vido-edf-u17-le-geste-digne-de-neymar-d-un-rennais.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013259/412104/1200-L-vido-edf-u17-le-geste-digne-de-neymar-d-un-rennais.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "fd18c92972dccc4e",
-    "title": "Droits TV : changement de dernière minute pour le futur diffuseur !",
-    "summary": "Le conseil d’administration de la Ligue de football professionnel (LFP) va devoir patienter un peu plus longtemps que prévu. Initialement programmée à 19 heures ce vendredi, la réunion a finalement (…)",
-    "summary_short": "Le conseil d’administration de la Ligue de football professionnel (LFP) va devoir patienter un peu plus longtemps que prévu. Initialement programmée à 19 heures ce vendredi, la réunion a finalement (…)",
-    "content": "Le conseil d’administration de la Ligue de football professionnel (LFP) va devoir patienter un peu plus longtemps que prévu. Initialement programmée à 19 heures ce vendredi, la réunion a finalement (…)",
-    "paragraphs": [
-      "Le conseil d’administration de la Ligue de football professionnel (LFP) va devoir patienter un peu plus longtemps que prévu. Initialement programmée à 19 heures ce vendredi, la réunion a finalement (…)"
-    ],
-    "key_points": [
-      "Le conseil d’administration de la Ligue de football professionnel (LFP) va devoir patienter un peu plus longtemps que prévu.",
-      "Initialement programmée à 19 heures ce vendredi, la réunion a finalement (…)"
-    ],
-    "telegram_summary": "Le conseil d’administration de la Ligue de football professionnel (LFP) va devoir patienter un peu plus longtemps que prévu. Initialement programmée à 19 heures ce vendredi, la réunion a finalement (…)",
-    "link": "https://www.footmercato.net/a3809275538707051378-droits-tv-changement-de-derniere-minute-pour-le-futur-diffuseur",
-    "source_url": "https://www.footmercato.net/a3809275538707051378-droits-tv-changement-de-derniere-minute-pour-le-futur-diffuseur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd18c92972dccc4e",
-    "published": "2026-12-04T17:53:47+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
