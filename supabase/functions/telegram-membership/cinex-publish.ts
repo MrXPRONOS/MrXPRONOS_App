@@ -2,7 +2,7 @@ import { fold, searchLists, paginate, stateLabel, theme, expectedRange, prefligh
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
-import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia } from "./cinex-archive.ts";
+import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
@@ -991,7 +991,7 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  const response=(status:number)=>new Response(JSON.stringify({ok:status===200}),{status,headers:{"Content-Type":"application/json"}});
  try{const key=await schedulerKey();if(!key||provided!==key||req.method!=="POST")return response(401);
  const data=await req.json();if(data.job&&!/^[a-f0-9-]{36}$/.test(data.job))return response(400);
- background((async()=>{if(!data.job&&await drainArchive(api))return;await tick(api,data.job);})());return response(200);}catch{return response(503);}
+ background((async()=>{if(!data.job&&await drainArchive(api))return;await tick(api,data.job);if(!data.job)await legacyProofTick(api);})());return response(200);}catch{return response(503);}
 }
 async function queueDraft(api:Api,uid:number,s:R,auto:boolean){const p=s.payload;
    if(!validDraftSchedule(p.run_at)){await say(api,uid,"La date du brouillon a expiré ou est invalide. Choisis un nouvel horaire ou explicitement la publication immédiate.",kb([[btn("Reprogrammer",action(s,"schedule"))],[btn("Annuler","pub:cancel")]]));return true;}
