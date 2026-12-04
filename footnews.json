@@ -257,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -317,7 +317,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -415,7 +415,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -981,7 +981,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1024,6 +1024,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "d7fdb4d5bac603a7",
+    "title": "Barça : Koundé blessé contre l'Atlético Madrid, le verdict est tombé",
+    "summary": "Sorti par précaution face à l’Atlético de Madrid, Jules Koundé a finalement évité le pire et devrait être disponible pour le déplacement du Barça à Vigo ce samedi.",
+    "summary_short": "Sorti par précaution face à l’Atlético de Madrid, Jules Koundé a finalement évité le pire et devrait être disponible pour le déplacement du Barça à Vigo ce samedi.",
+    "content": "Sorti par précaution face à l’Atlético de Madrid, Jules Koundé a finalement évité le pire et devrait être disponible pour le déplacement du Barça à Vigo ce samedi.",
+    "paragraphs": [
+      "Sorti par précaution face à l’Atlético de Madrid, Jules Koundé a finalement évité le pire et devrait être disponible pour le déplacement du Barça à Vigo ce samedi."
+    ],
+    "key_points": [
+      "Sorti par précaution face à l’Atlético de Madrid, Jules Koundé a finalement évité le pire et devrait être disponible pour le déplacement du Barça à Vigo ce samedi."
+    ],
+    "telegram_summary": "Sorti par précaution face à l’Atlético de Madrid, Jules Koundé a finalement évité le pire et devrait être disponible pour le déplacement du Barça à Vigo ce samedi.",
+    "link": "https://www.onzemondial.com/liga/barca-kounde-blesse-contre-latletico-madrid-le-verdict-est-tombe-1013058",
+    "source_url": "https://www.onzemondial.com/liga/barca-kounde-blesse-contre-latletico-madrid-le-verdict-est-tombe-1013058",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7fdb4d5bac603a7",
+    "published": "2026-12-04T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013058/412057/1200-L-bara-kound-bless-contre-l-atltico-madrid-le-verdict-est-tomb.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013058/412057/1200-L-bara-kound-bless-contre-l-atltico-madrid-le-verdict-est-tomb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c0ebc974416d9ea5",
@@ -1284,7 +1318,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1650,7 +1684,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1711,7 +1745,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1873,7 +1907,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:10:00.889254+00:00"
+      "checked_at": "2026-12-04T05:39:59.666106+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2291,39 +2325,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "8e4f0aa2f9ea9ec7",
-    "title": "Atletico : Simeone fait grincer des dents",
-    "summary": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
-    "summary_short": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
-    "content": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
-    "paragraphs": [
-      "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag..."
-    ],
-    "key_points": [
-      "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag..."
-    ],
-    "telegram_summary": "Les déclarations de Diego Simeone après la défaite contre le FC Barcelone (2-1), mercredi en Liga, ont particulièrement ag...",
-    "link": "https://m.maxifoot.fr/football/article-66754.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66754.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8e4f0aa2f9ea9ec7",
-    "published": "2026-12-03T20:53:43+00:00",
-    "image": "https://photo.maxifoot.fr/atl-madrid-simeone-21.jpg",
-    "source_image": "https://photo.maxifoot.fr/atl-madrid-simeone-21.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
