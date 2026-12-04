@@ -257,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -317,7 +317,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -344,8 +344,8 @@
     "published": "2026-12-03T21:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261203223548-8693.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261203223548-8693.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -415,7 +415,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -442,8 +442,8 @@
     "published": "2026-12-03T20:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260916114635-5613.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260916114635-5613.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -511,8 +511,8 @@
     "published": "2026-12-03T20:26:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021073110-4127.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021073110-4127.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -981,7 +981,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1146,7 +1146,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1187,40 +1187,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "75933d0049f0c8dd",
-    "title": "OM : Stéphane Richard a pris une décision forte concernant les groupes de supporters après les débordements au Vélodrome",
-    "summary": "Selon les informations du journaliste Nordine Ali Said, patron de L'Instant N, Stéphane Richard va s'entretenir avec les groupes de supporters marseillais.",
-    "summary_short": "Selon les informations du journaliste Nordine Ali Said, patron de L'Instant N, Stéphane Richard va s'entretenir avec les groupes de supporters marseillais.",
-    "content": "Selon les informations du journaliste Nordine Ali Said, patron de L'Instant N, Stéphane Richard va s'entretenir avec les groupes de supporters marseillais.",
-    "paragraphs": [
-      "Selon les informations du journaliste Nordine Ali Said, patron de L'Instant N, Stéphane Richard va s'entretenir avec les groupes de supporters marseillais."
-    ],
-    "key_points": [
-      "Selon les informations du journaliste Nordine Ali Said, patron de L'Instant N, Stéphane Richard va s'entretenir avec les groupes de supporters marseillais."
-    ],
-    "telegram_summary": "Selon les informations du journaliste Nordine Ali Said, patron de L'Instant N, Stéphane Richard va s'entretenir avec les groupes de supporters marseillais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-a-pris-une-decision-forte-concernant-les-groupes-de-supporters-apres-les-debordements-au-velodrome-547876.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-a-pris-une-decision-forte-concernant-les-groupes-de-supporters-apres-les-debordements-au-velodrome-547876.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75933d0049f0c8dd",
-    "published": "2026-12-03T22:53:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250925170104-4849.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250925170104-4849.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "86063c5ac30154cc",
@@ -1430,40 +1396,6 @@
     "quality_score": 82
   },
   {
-    "slug": "e53d81797ff76d03",
-    "title": "OM : Stéphane Richard rend un hommage appuyé à Bruno Genesio et à deux piliers de l'effectif marseillais",
-    "summary": "Dans les colonnes de La Provence, Stéphane Richard s'est exprimé sur la saison actuelle de l'OM.",
-    "summary_short": "Dans les colonnes de La Provence, Stéphane Richard s'est exprimé sur la saison actuelle de l'OM.",
-    "content": "Dans les colonnes de La Provence, Stéphane Richard s'est exprimé sur la saison actuelle de l'OM.",
-    "paragraphs": [
-      "Dans les colonnes de La Provence, Stéphane Richard s'est exprimé sur la saison actuelle de l'OM."
-    ],
-    "key_points": [
-      "Dans les colonnes de La Provence, Stéphane Richard s'est exprimé sur la saison actuelle de l'OM."
-    ],
-    "telegram_summary": "Dans les colonnes de La Provence, Stéphane Richard s'est exprimé sur la saison actuelle de l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-rend-un-hommage-appuye-a-bruno-genesio-et-a-deux-piliers-de-l-effectif-marseillais-547874.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-rend-un-hommage-appuye-a-bruno-genesio-et-a-deux-piliers-de-l-effectif-marseillais-547874.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e53d81797ff76d03",
-    "published": "2026-12-03T22:23:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114243-9551.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114243-9551.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "c4ec1310af67d588",
     "title": "Tottenham et Fulham se neutralisent",
     "summary": "Tottenham 1-1 Fulham",
@@ -1512,7 +1444,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1573,7 +1505,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1615,40 +1547,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "98a097b963051961",
-    "title": "OM : Stéphane Richard brise enfin le silence et dénonce avec force les provocations racistes des supporters du Levski Sofia",
-    "summary": "Stéphane Richard est enfin sorti du silence à l'occasion des Trophées de l'Économie organisés par La Provence.",
-    "summary_short": "Stéphane Richard est enfin sorti du silence à l'occasion des Trophées de l'Économie organisés par La Provence.",
-    "content": "Stéphane Richard est enfin sorti du silence à l'occasion des Trophées de l'Économie organisés par La Provence.",
-    "paragraphs": [
-      "Stéphane Richard est enfin sorti du silence à l'occasion des Trophées de l'Économie organisés par La Provence."
-    ],
-    "key_points": [
-      "Stéphane Richard est enfin sorti du silence à l'occasion des Trophées de l'Économie organisés par La Provence."
-    ],
-    "telegram_summary": "Stéphane Richard est enfin sorti du silence à l'occasion des Trophées de l'Économie organisés par La Provence.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-brise-enfin-le-silence-et-denonce-avec-force-les-provocations-racistes-des-supporters-du-levski-sofia-547873.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-brise-enfin-le-silence-et-denonce-avec-force-les-provocations-racistes-des-supporters-du-levski-sofia-547873.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=98a097b963051961",
-    "published": "2026-12-03T22:09:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114242-9827.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114242-9827.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "14700980a4fe4819",
@@ -1735,7 +1633,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1881,40 +1779,6 @@
     "quality_score": 92
   },
   {
-    "slug": "87ef679a60f55ff7",
-    "title": "OM : Le message fort des joueurs du Levski Sofia à leurs supporters une semaine après les incidents à Marseille",
-    "summary": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
-    "summary_short": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
-    "content": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
-    "paragraphs": [
-      "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters."
-    ],
-    "key_points": [
-      "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters."
-    ],
-    "telegram_summary": "Une semaine après les énormes débordements survenus au stade Vélodrome lors du match de Ligue Europa face à l'OM, les joueurs du Levski Sofia ont tenu à apporter leur soutien à leurs supporters.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-message-fort-des-joueurs-du-levski-sofia-a-leurs-supporters-une-semaine-apres-les-incidents-a-marseille-547868.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-message-fort-des-joueurs-du-levski-sofia-a-leurs-supporters-une-semaine-apres-les-incidents-a-marseille-547868.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87ef679a60f55ff7",
-    "published": "2026-12-03T21:38:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "3a12c1ae8acf5a67",
     "title": "La MLS dévoile sa nouvelle formule pour 2027",
     "summary": "Un jeu de chamboule-tout. C’était dans les petits papiers depuis un moment, la MLS va bel et bien…",
@@ -2016,74 +1880,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "6b7cc42a56583cf5",
-    "title": "OM : Igor Paixão déclare sa flamme aux supporters marseillais",
-    "summary": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
-    "summary_short": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
-    "content": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
-    "paragraphs": [
-      "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen."
-    ],
-    "key_points": [
-      "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen."
-    ],
-    "telegram_summary": "Alors qu'il a bien failli quitter l'Olympique de Marseille pour la Premier League l'été dernier, Igor Paixão a été touché par le soutien du public phocéen.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-igor-paixao-declare-sa-flamme-aux-supporters-marseillais-547865.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-igor-paixao-declare-sa-flamme-aux-supporters-marseillais-547865.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b7cc42a56583cf5",
-    "published": "2026-12-03T21:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820142414-4499.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820142414-4499.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3ffa884f03dfacd4",
-    "title": "Bayer Leverkusen : Facundo Medina dans la tourmente après son geste scandaleux, une lourde suspension se profile",
-    "summary": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
-    "summary_short": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
-    "content": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
-    "paragraphs": [
-      "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction."
-    ],
-    "key_points": [
-      "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction."
-    ],
-    "telegram_summary": "Après son geste scandaleux lors du match en Coupe d'Allemagne avec le Bayer Leverkusen contre le RB Leipzig, Facundo Medina risquerait une énorme sanction.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-dans-la-tourmente-apres-son-geste-scandaleux-une-lourde-suspension-se-profile-547864.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bayer-leverkusen-facundo-medina-dans-la-tourmente-apres-son-geste-scandaleux-une-lourde-suspension-se-profile-547864.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ffa884f03dfacd4",
-    "published": "2026-12-03T21:08:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260423100836-3648.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260423100836-3648.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "98b8a303b5e37ce9",
@@ -2237,47 +2033,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T00:11:00.418044+00:00"
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "c6364ba7f23ef657",
-    "title": "OM : Le souhait fort de Chris Waddle que seul Frank McCourt peut exaucer pour l'avenir du club",
-    "summary": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "summary_short": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "content": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "paragraphs": [
-      "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM."
-    ],
-    "key_points": [
-      "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM."
-    ],
-    "telegram_summary": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-souhait-fort-de-chris-waddle-que-seul-frank-mccourt-peut-exaucer-pour-l-avenir-du-club-547862.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-souhait-fort-de-chris-waddle-que-seul-frank-mccourt-peut-exaucer-pour-l-avenir-du-club-547862.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6364ba7f23ef657",
-    "published": "2026-12-03T20:49:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "55a0bde7aad85903",
@@ -2315,37 +2077,337 @@
     "quality_score": 92
   },
   {
-    "slug": "a0a74b0ca6df4501",
-    "title": "Coupe de France : Le stade du 32ème de finale entre l'US Castanet et l'OM est connu",
-    "summary": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "summary_short": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "content": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
+    "slug": "da7bf663c22e1ef4",
+    "title": "OM-Levski : un supporter marseillais mis en examen",
+    "summary": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
+    "summary_short": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
+    "content": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
     "paragraphs": [
-      "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse."
+      "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…"
     ],
     "key_points": [
-      "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse."
+      "Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…"
     ],
-    "telegram_summary": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-du-32eme-de-finale-entre-l-us-castanet-et-l-om-est-connu-547860.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-du-32eme-de-finale-entre-l-us-castanet-et-l-om-est-connu-547860.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0a74b0ca6df4501",
-    "published": "2026-12-03T20:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731221723-3305.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731221723-3305.jpg",
+    "telegram_summary": "L’affaire suit son cours. Après les violences qui ont émaillé le match entre l’OM et le Levski Sofia…",
+    "link": "https://www.sofoot.com/breves/om-levski-un-supporter-marseillais-mis-en-examen",
+    "source_url": "https://www.sofoot.com/breves/om-levski-un-supporter-marseillais-mis-en-examen",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da7bf663c22e1ef4",
+    "published": "2026-12-03T20:18:23+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03205714/15421790.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03205714/15421790.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
+    "source": "So Foot",
+    "source_priority": 77,
     "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "MadeInFoot"
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "9dd26f9d167fd1e3",
+    "title": "Lens : énorme retour pour Digard en vue de ses retrouvailles avec Le Havre",
+    "summary": "Didier Digard, l'entraîneur du RC Lens, a annoncé un gros retour dans son groupe alors qu'il va retrouver son ancien club du Havre samedi soir (20h45) au Stade Bollaert-Delelis.",
+    "summary_short": "Didier Digard, l'entraîneur du RC Lens, a annoncé un gros retour dans son groupe alors qu'il va retrouver son ancien club du Havre samedi soir (20h45) au Stade Bollaert-Delelis.",
+    "content": "Didier Digard, l'entraîneur du RC Lens, a annoncé un gros retour dans son groupe alors qu'il va retrouver son ancien club du Havre samedi soir (20h45) au Stade Bollaert-Delelis.",
+    "paragraphs": [
+      "Didier Digard, l'entraîneur du RC Lens, a annoncé un gros retour dans son groupe alors qu'il va retrouver son ancien club du Havre samedi soir (20h45) au Stade Bollaert-Delelis."
+    ],
+    "key_points": [
+      "Didier Digard, l'entraîneur du RC Lens, a annoncé un gros retour dans son groupe alors qu'il va retrouver son ancien club du Havre samedi soir (20h45) au Stade Bollaert-Delelis."
+    ],
+    "telegram_summary": "Didier Digard, l'entraîneur du RC Lens, a annoncé un gros retour dans son groupe alors qu'il va retrouver son ancien club du Havre samedi soir (20h45) au Stade Bollaert-Delelis.",
+    "link": "https://www.onzemondial.com/ligue-1/lens-enorme-retour-pour-digard-pour-en-vue-de-ses-retrouvailles-avec-le-havre-1013047",
+    "source_url": "https://www.onzemondial.com/ligue-1/lens-enorme-retour-pour-digard-pour-en-vue-de-ses-retrouvailles-avec-le-havre-1013047",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9dd26f9d167fd1e3",
+    "published": "2026-12-03T20:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013047/412055/1200-L-lens-norme-retour-pour-digard-pour-en-vue-de-ses-retrouvailles-avec-le-havre.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013047/412055/1200-L-lens-norme-retour-pour-digard-pour-en-vue-de-ses-retrouvailles-avec-le-havre.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "00767a33b41b59f9",
+    "title": "Du très beau monde au jubilé de Carlos Tévez",
+    "summary": "Noël avant l’heure. La liste des participants au jubilé de Carlos Tévez le 20 décembre prochain à la Bombonera a…",
+    "summary_short": "Noël avant l’heure. La liste des participants au jubilé de Carlos Tévez le 20 décembre prochain à la Bombonera a…",
+    "content": "Noël avant l’heure. La liste des participants au jubilé de Carlos Tévez le 20 décembre prochain à la Bombonera a…",
+    "paragraphs": [
+      "Noël avant l’heure. La liste des participants au jubilé de Carlos Tévez le 20 décembre prochain à la Bombonera a…"
+    ],
+    "key_points": [
+      "La liste des participants au jubilé de Carlos Tévez le 20 décembre prochain à la Bombonera a…"
+    ],
+    "telegram_summary": "Noël avant l’heure. La liste des participants au jubilé de Carlos Tévez le 20 décembre prochain à la Bombonera a…",
+    "link": "https://www.sofoot.com/breves/du-tres-beau-monde-au-jubile-de-carlos-tevez",
+    "source_url": "https://www.sofoot.com/breves/du-tres-beau-monde-au-jubile-de-carlos-tevez",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=00767a33b41b59f9",
+    "published": "2026-12-03T19:47:47+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03202549/2496751.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03202549/2496751.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "d327bd2ed3e1ae0b",
+    "title": "Mercato - Real Madrid : Endrick a déjà choisi son futur club",
+    "summary": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "summary_short": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "content": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "paragraphs": [
+      "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination."
+    ],
+    "key_points": [
+      "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal.",
+      "L'international brésilien aurait même déjà choisi sa future destination."
+    ],
+    "telegram_summary": "Endrick aurait demandé au Real Madrid et à José Mourinho de le laisser partir durant le prochain Mercato hivernal. L'international brésilien aurait même déjà choisi sa future destination.",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-endrick-a-deja-choisi-son-futur-club-1013007",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-endrick-a-deja-choisi-son-futur-club-1013007",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d327bd2ed3e1ae0b",
+    "published": "2026-12-03T19:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013007/412045/1200-L-mercato-real-madrid-endrick-a-dj-choisi-son-futur-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013007/412045/1200-L-mercato-real-madrid-endrick-a-dj-choisi-son-futur-club.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "c4419ea1e76b2b98",
+    "title": "Endrick aurait demandé à quitter le Real Madrid",
+    "summary": "Le début de la fin ? Selon The Athletic, Endrick aurait annoncé à son entraîneur, José Mourinho, son…",
+    "summary_short": "Le début de la fin ? Selon The Athletic, Endrick aurait annoncé à son entraîneur, José Mourinho, son…",
+    "content": "Le début de la fin ? Selon The Athletic, Endrick aurait annoncé à son entraîneur, José Mourinho, son…",
+    "paragraphs": [
+      "Le début de la fin ? Selon The Athletic, Endrick aurait annoncé à son entraîneur, José Mourinho, son…"
+    ],
+    "key_points": [
+      "Selon The Athletic, Endrick aurait annoncé à son entraîneur, José Mourinho, son…"
+    ],
+    "telegram_summary": "Le début de la fin ? Selon The Athletic, Endrick aurait annoncé à son entraîneur, José Mourinho, son…",
+    "link": "https://www.sofoot.com/breves/endrick-aurait-demande-a-quitter-le-real-madrid",
+    "source_url": "https://www.sofoot.com/breves/endrick-aurait-demande-a-quitter-le-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c4419ea1e76b2b98",
+    "published": "2026-12-03T19:08:59+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03200459/15204511.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03200459/15204511.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-04T00:40:36.569006+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "6e062b39b29e6dbe",
+    "title": "A bad month for VAR - but has it actually got worse?",
+    "summary": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
+    "summary_short": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
+    "content": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
+    "paragraphs": [
+      "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?"
+    ],
+    "key_points": [
+      "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga."
+    ],
+    "telegram_summary": "It has been a month of VAR controversy in the Premier League, topped by the Viktor Gyokeres saga. Is it getting worse?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cklyew1d45xjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6e062b39b29e6dbe",
+    "published": "2026-12-03T19:02:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/f423a4e0-ef43-11f1-ac9e-c777e43aa98b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecf8/live/f423a4e0-ef43-11f1-ac9e-c777e43aa98b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "9cd47a608924563a",
+    "title": "Equipe de France : un coup de cœur de Zidane chez les Espoirs bientôt en Ligue 1 ?",
+    "summary": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "summary_short": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "content": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "paragraphs": [
+      "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club."
+    ],
+    "key_points": [
+      "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal.",
+      "Il flambe actuellement sous les couleurs de son club."
+    ],
+    "telegram_summary": "Un petit coup de cœur de Zinedine Zidane chez les Espoirs pourrait faire parler de lui durant le prochain Mercato hivernal. Il flambe actuellement sous les couleurs de son club.",
+    "link": "https://www.onzemondial.com/transferts/equipe-de-france-un-coup-de-coeur-de-zidane-chez-les-espoirs-bientot-en-ligue-1-1012978",
+    "source_url": "https://www.onzemondial.com/transferts/equipe-de-france-un-coup-de-coeur-de-zidane-chez-les-espoirs-bientot-en-ligue-1-1012978",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9cd47a608924563a",
+    "published": "2026-12-03T19:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012978/412037/1200-L-equipe-de-france-un-coup-de-cur-de-zidane-chez-les-espoirs-bientt-en-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012978/412037/1200-L-equipe-de-france-un-coup-de-cur-de-zidane-chez-les-espoirs-bientt-en-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3518fcd79cc061d6",
+    "title": "« Maintenant il va y avoir des buts »: Igor Paixão affiche ses ambitions",
+    "summary": "Les ambitions sont claires. Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…",
+    "summary_short": "Les ambitions sont claires. Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…",
+    "content": "Les ambitions sont claires. Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…",
+    "paragraphs": [
+      "Les ambitions sont claires. Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…"
+    ],
+    "key_points": [
+      "Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…"
+    ],
+    "telegram_summary": "Les ambitions sont claires. Dans une interview accordée à RMC Sport, Igor Paixão est revenu sur son début…",
+    "link": "https://www.sofoot.com/breves/maintenant-il-va-y-avoir-des-buts-igor-paixao-affiche-ses-ambitions",
+    "source_url": "https://www.sofoot.com/breves/maintenant-il-va-y-avoir-des-buts-igor-paixao-affiche-ses-ambitions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3518fcd79cc061d6",
+    "published": "2026-12-03T18:31:12+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03193054/15450354.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03193054/15450354.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   }
 ]
