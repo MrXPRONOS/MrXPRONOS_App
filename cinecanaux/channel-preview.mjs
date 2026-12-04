@@ -59,7 +59,7 @@ const recentPreviews=new Map();
 export async function channelPreview(env,id){
  if(!Number.isSafeInteger(id)||id<1)return {status:400,error:"Identifiant de canal invalide"};
  // Only resolved public responses may be reused across independent Worker requests.
- const result=await cachedQuotaValue(env,"preview:"+id,300000,()=>loadChannelPreview(env,id),v=>v.status===200&&v.data?.preview_status!=="private");
+ const result=await cachedQuotaValue(env,"preview:"+id,300000,()=>loadChannelPreview(env,id),v=>v.status===200&&v.data?.preview_status!=="private",v=>({...v,data:{...v.data,cached:true}}));
  return result;
 }
 async function loadChannelPreview(env,id){
