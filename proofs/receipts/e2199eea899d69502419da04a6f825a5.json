@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-36dc7df3354428d0:1X",
+    "recorded_at_utc": "2026-12-04T09:08:23+00:00",
+    "kickoff_utc": "2026-12-05T15:30:00+00:00",
+    "fixture": {
+      "home_team": "CSKA Sofia",
+      "away_team": "FK Septemvri Sofia",
+      "league": "Bulgarian First League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "567d0fa37c340e688f5f29aa4bdc38c16465f726ecd7a90a74daea58d5d3431f"
+}
