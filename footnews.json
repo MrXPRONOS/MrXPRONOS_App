@@ -257,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -317,7 +317,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -415,7 +415,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -981,7 +981,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1024,6 +1024,144 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "c0ebc974416d9ea5",
+    "title": "Un « contrat pro » à 14 ans pour Thyméo Hanyurwimana Ferreira Cruz à Rennes : un cas d’école pour le foot français",
+    "summary": "Des limites toujours plus repoussées pour mieux conserver des jeunes prometteurs.",
+    "summary_short": "Des limites toujours plus repoussées pour mieux conserver des jeunes prometteurs.",
+    "content": "Des limites toujours plus repoussées pour mieux conserver des jeunes prometteurs.",
+    "paragraphs": [
+      "Des limites toujours plus repoussées pour mieux conserver des jeunes prometteurs."
+    ],
+    "key_points": [
+      "Des limites toujours plus repoussées pour mieux conserver des jeunes prometteurs."
+    ],
+    "telegram_summary": "Des limites toujours plus repoussées pour mieux conserver des jeunes prometteurs.",
+    "link": "https://www.sofoot.com/articles/un-contrat-pro-a-14-ans-pour-thymeo-hanyurwimana-ferreira-cruz-a-rennes-un-cas-decole-pour-le-foot-francais",
+    "source_url": "https://www.sofoot.com/articles/un-contrat-pro-a-14-ans-pour-thymeo-hanyurwimana-ferreira-cruz-a-rennes-un-cas-decole-pour-le-foot-francais",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c0ebc974416d9ea5",
+    "published": "2026-12-04T05:00:37+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03214324/ICONSPORT_283224_0314-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03214324/ICONSPORT_283224_0314-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "b50d668a9ec6aaa5",
+    "title": "Pourquoi le résultat de l'appel d'offres de la Ligue 1 est un moment charnière pour le football français",
+    "summary": "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi.",
+    "summary_short": "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi.",
+    "content": "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi.",
+    "paragraphs": [
+      "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi."
+    ],
+    "key_points": [
+      "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi."
+    ],
+    "telegram_summary": "La décision sur l'appel d'offres concernant les droits TV de la Ligue 1 sur la période 2027-2032 est attendue pour 19 heures vendredi.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/pourquoi-le-resultat-de-l-appel-d-offres-de-la-ligue-1-est-un-moment-charniere-pour-le-football-francais_8312604.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/pourquoi-le-resultat-de-l-appel-d-offres-de-la-ligue-1-est-un-moment-charniere-pour-le-football-francais_8312604.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b50d668a9ec6aaa5",
+    "published": "2026-12-04T05:00:03+00:00",
+    "image": "https://www.franceinfo.fr/pictures/5xCmONX5SMxmFEv-NI1eb671KmE/0x0:1024x576/432x243/filters:format(jpg)/2026/11/03/6ae9f541d76f8524341283.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/5xCmONX5SMxmFEv-NI1eb671KmE/0x0:1024x576/432x243/filters:format(jpg)/2026/11/03/6ae9f541d76f8524341283.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "40a3de788cafcf22",
+    "title": "Toulouse-PSG : chaîne TV, streaming… À quelle heure et où suivre ce match d'ouverture de la 13ème journée de Ligue 1 ?",
+    "summary": "Le Paris Saint-Germain ouvre le bal de cette 13ème journée de Ligue 1 avec un déplacement sur la pelouse de Toulouse. Les deux formations croisent le fer ce vendredi soir, à 20h45, au Stadium.",
+    "summary_short": "Le Paris Saint-Germain ouvre le bal de cette 13ème journée de Ligue 1 avec un déplacement sur la pelouse de Toulouse. Les deux formations croisent le fer ce vendredi soir, à 20h45, au Stadium.",
+    "content": "Le Paris Saint-Germain ouvre le bal de cette 13ème journée de Ligue 1 avec un déplacement sur la pelouse de Toulouse. Les deux formations croisent le fer ce vendredi soir, à 20h45, au Stadium. En tête du championnat, les Parisiens auront comme objectif de poursuivre leur marche en avant et préserver leur avance sur leurs poursuivants. Les Violets, de leur côté, entendent profiter de cette réception prestigieuse pour confirmer leur bonne forme et se rapprocher des places européennes.",
+    "paragraphs": [
+      "Le Paris Saint-Germain ouvre le bal de cette 13ème journée de Ligue 1 avec un déplacement sur la pelouse de Toulouse. Les deux formations croisent le fer ce vendredi soir, à 20h45, au Stadium. En tête du championnat, les Parisiens auront comme objectif de poursuivre leur marche en avant et préserver leur avance sur leurs poursuivants.",
+      "Les Violets, de leur côté, entendent profiter de cette réception prestigieuse pour confirmer leur bonne forme et se rapprocher des places européennes."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain ouvre le bal de cette 13ème journée de Ligue 1 avec un déplacement sur la pelouse de Toulouse.",
+      "Les deux formations croisent le fer ce vendredi soir, à 20h45, au Stadium.",
+      "En tête du championnat, les Parisiens auront comme objectif de poursuivre leur marche en avant et préserver leur avance sur leurs poursuivants.",
+      "Les Violets, de leur côté, entendent profiter de cette réception prestigieuse pour confirmer leur bonne forme et se rapprocher des places européennes."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain ouvre le bal de cette 13ème journée de Ligue 1 avec un déplacement sur la pelouse de Toulouse. Les deux formations croisent le fer ce vendredi soir, à 20h45, au Stadium.",
+    "link": "https://www.onzemondial.com/ligue-1/toulouse-psg-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-douverture-de-la-13eme-journee-de-ligue-1-1012358",
+    "source_url": "https://www.onzemondial.com/ligue-1/toulouse-psg-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-douverture-de-la-13eme-journee-de-ligue-1-1012358",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40a3de788cafcf22",
+    "published": "2026-12-04T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012358/411879/1200-L-toulouse-psg-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-d-ouverture-de-la-13me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012358/411879/1200-L-toulouse-psg-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-d-ouverture-de-la-13me-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ee3ea51970a45fc7",
+    "title": "Toulouse FC – Cristian Cásseres, le petit taureau des Violets",
+    "summary": "Top à la vachette !",
+    "summary_short": "Top à la vachette !",
+    "content": "Top à la vachette !",
+    "paragraphs": [
+      "Top à la vachette !"
+    ],
+    "key_points": [],
+    "telegram_summary": "Top à la vachette !",
+    "link": "https://www.sofoot.com/articles/toulouse-fc-cristian-casseres-le-petit-taureau-des-violets",
+    "source_url": "https://www.sofoot.com/articles/toulouse-fc-cristian-casseres-le-petit-taureau-des-violets",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee3ea51970a45fc7",
+    "published": "2026-12-04T05:00:00+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03161259/ICONSPORT_376177_0309-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03161259/ICONSPORT_376177_0309-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "fe661bee82a577a1",
@@ -1146,7 +1284,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1512,7 +1650,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1573,7 +1711,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1735,7 +1873,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
+      "checked_at": "2026-12-04T05:10:00.889254+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2187,165 +2325,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "b8ea682e08465ce5",
-    "title": "PSG : Luis Enrique détaille ses choix tactiques pour Dembélé et Mayulu",
-    "summary": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
-    "summary_short": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
-    "content": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
-    "paragraphs": [
-      "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)"
-    ],
-    "key_points": [
-      "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)"
-    ],
-    "telegram_summary": "Positionné sur le côté droit de l’attaque parisienne face à Lorient le week-end dernier, Ousmane Dembélé a retrouvé un rôle différent de celui de faux numéro 9 dans lequel il a particulièrement brillé (…)",
-    "link": "https://www.footmercato.net/a5862428101885158526-psg-luis-enrique-detaille-ses-choix-tactiques-pour-dembele-et-mayulu",
-    "source_url": "https://www.footmercato.net/a5862428101885158526-psg-luis-enrique-detaille-ses-choix-tactiques-pour-dembele-et-mayulu",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8ea682e08465ce5",
-    "published": "2026-12-03T20:53:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ousmane-dembele-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-04T04:41:23.572376+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "c6364ba7f23ef657",
-    "title": "OM : Le souhait fort de Chris Waddle que seul Frank McCourt peut exaucer pour l'avenir du club",
-    "summary": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "summary_short": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "content": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "paragraphs": [
-      "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM."
-    ],
-    "key_points": [
-      "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM."
-    ],
-    "telegram_summary": "Dans une interview à Get French Football News, Chris Waddle s'est exprimé sur l'actualité de l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-souhait-fort-de-chris-waddle-que-seul-frank-mccourt-peut-exaucer-pour-l-avenir-du-club-547862.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-souhait-fort-de-chris-waddle-que-seul-frank-mccourt-peut-exaucer-pour-l-avenir-du-club-547862.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6364ba7f23ef657",
-    "published": "2026-12-03T20:49:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114251-8503.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "55a0bde7aad85903",
-    "title": "On connaît les deux finalistes pour les droits de la Ligue 1 !",
-    "summary": "Le duel final pour les droits TV de la Ligue 1 est désormais connu. Une issue est attendue ce vendredi pour déterminer l’identité du futur diffuseur du championnat de France, à compter de la saison (…)",
-    "summary_short": "Le duel final pour les droits TV de la Ligue 1 est désormais connu. Une issue est attendue ce vendredi pour déterminer l’identité du futur diffuseur du championnat de France, à compter de la saison (…)",
-    "content": "Le duel final pour les droits TV de la Ligue 1 est désormais connu. Une issue est attendue ce vendredi pour déterminer l’identité du futur diffuseur du championnat de France, à compter de la saison (…)",
-    "paragraphs": [
-      "Le duel final pour les droits TV de la Ligue 1 est désormais connu. Une issue est attendue ce vendredi pour déterminer l’identité du futur diffuseur du championnat de France, à compter de la saison (…)"
-    ],
-    "key_points": [
-      "Le duel final pour les droits TV de la Ligue 1 est désormais connu.",
-      "Une issue est attendue ce vendredi pour déterminer l’identité du futur diffuseur du championnat de France, à compter de la saison (…)"
-    ],
-    "telegram_summary": "Le duel final pour les droits TV de la Ligue 1 est désormais connu. Une issue est attendue ce vendredi pour déterminer l’identité du futur diffuseur du championnat de France, à compter de la saison (…)",
-    "link": "https://www.footmercato.net/a1835185365890869061-on-connait-les-deux-finalistes-pour-les-droits-de-la-ligue-1",
-    "source_url": "https://www.footmercato.net/a1835185365890869061-on-connait-les-deux-finalistes-pour-les-droits-de-la-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=55a0bde7aad85903",
-    "published": "2026-12-03T20:39:43+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a0a74b0ca6df4501",
-    "title": "Coupe de France : Le stade du 32ème de finale entre l'US Castanet et l'OM est connu",
-    "summary": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "summary_short": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "content": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "paragraphs": [
-      "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse."
-    ],
-    "key_points": [
-      "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse."
-    ],
-    "telegram_summary": "Programmé le dimanche 20 décembre à 14h45, le 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'Olympique de Marseille aura lieu au Stadium de Toulouse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-du-32eme-de-finale-entre-l-us-castanet-et-l-om-est-connu-547860.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-du-32eme-de-finale-entre-l-us-castanet-et-l-om-est-connu-547860.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0a74b0ca6df4501",
-    "published": "2026-12-03T20:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731221723-3305.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731221723-3305.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
