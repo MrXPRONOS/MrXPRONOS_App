@@ -239,7 +239,12 @@ async function radarDb(sql:string,params:any[]=[]):Promise<Row[]>{
  let r:Response,p:Row;
  try{r=await fetch("https://api.cloudflare.com/client/v4/accounts/9c86118191b804d91b5f5b2c89114999/d1/database/fa8b5009-bc1a-4a6e-b143-7a487c7297a5/query",{method:"POST",headers:{Authorization:"Bearer "+CF,"Content-Type":"application/json"},body:JSON.stringify({sql,params:params.map(String)}),signal:AbortSignal.timeout(12000)});p=await r.json();}
  catch(e){if(/^SELECT\s/i.test(sql))throw new Review(RADAR_REGISTRY_OUTAGE);throw e;}
- if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review(RADAR_REGISTRY_OUTAGE);
+ if(!r.ok||!p.success||!p.result?.[0]?.success){
+  const quota=Array.isArray(p.errors)&&p.errors.some((x:Row)=>Number(x.code)===7500);
+  if(/^SELECT\s/i.test(sql)||quota)throw new Review(RADAR_REGISTRY_OUTAGE);
+  // A failed write response can be ambiguous; do not enqueue it for automatic replay.
+  throw new Error("archive_registry_write_unconfirmed");
+ }
  return p.result[0].results||[];
 }
 export async function checkBundleAccess(api:Api,chats:string[]){
@@ -749,10 +754,15 @@ async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:b
 }
 async function answer(api:Api,cb:any){if(cb)try{await api("answerCallbackQuery",{callback_query_id:cb.id});}catch{}}
 function active(s:Row){return s&&["collecting","choosing","running"].includes(s.state);}
+export function archiveBatchFinished(s:Row|undefined){
+ if(!s||!["partial","complete"].includes(s.state)||s.payload?.work||s.payload?.deferred?.length)return false;
+ const p=s.payload||{},g=groupItems(p.items||[]),count=g.groups.reduce((n,x)=>n+x.videos.length,0);
+ return count>0&&g.orphans.length===0&&Number(p.cursor)>=g.groups.length&&Number(p.result?.saved||0)+Number(p.result?.already||0)===count;
+}
 function stateText(s:Row){
  if(!s)return "Aucun lot. Utilise /archivage.";
  const items=s.payload?.items||[],r=s.payload?.result||{},groups=groupItems(items).groups,w=s.payload?.work;
- return "📦 "+stateLabel(s.state)+(w?"\nÉtape : "+archivePhaseLabel(w.phase):"")+(s.state==="running"?"\nAffiche "+Math.min(groups.length,Number(s.payload.cursor||0)+1)+"/"+groups.length+(w?.phase==="video"?" · vidéo "+Math.min(w.pending?.length||0,Number(w.index||0)+1)+"/"+(w.pending?.length||0):""):"")+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nFichiers associés : "+items.filter((x:Row)=>x.kind==="video").length+" (dont documents : "+items.filter((x:Row)=>x.media_type==="document").length+")"+
+ return "📦 "+stateLabel(s.state)+(w?"\nÉtape : "+archivePhaseLabel(w.phase):"")+(s.state==="running"?"\nAffiche "+Math.min(groups.length,Number(s.payload.cursor||0)+1)+"/"+groups.length+(w?.phase==="video"?" · vidéo "+Math.min(w.pending?.length||0,Number(w.index||0)+1)+"/"+(w.pending?.length||0):""):"")+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nFichiers associés : "+groups.reduce((n,g)=>n+g.videos.length,0)+" (dont documents : "+groups.reduce((n,g)=>n+g.videos.filter((x:Row)=>x.media_type==="document").length,0)+")"+
  "\nFichiers finalisés : "+((r.saved||0)+(r.already||0))+" (dont "+(r.already||0)+" déjà copiés)\nOriginaux conservés : "+(r.kept||0)+" · retirés : "+(r.removed||0)+(s.payload?.deferred?.length?"\nAffiches en attente : "+s.payload.deferred.length+(s.payload.deferred.some((x:Row)=>x.kind==="manual")?"\nÀ vérifier : "+s.payload.deferred.filter((x:Row)=>x.kind==="manual").map((x:Row)=>"affiche "+(x.cursor+1)+" — "+String(x.reason||"contrôle requis")).slice(0,4).join("; "):""):"")+(r.notes?.length?"\n"+[...new Set<string>(r.notes)].slice(0,12).join("\n"):"");
 }
 async function nextChoice(api:Api,s:Row){
@@ -995,7 +1005,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  if(action==="/archivage"){
   if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
   if(s?.state==="review"&&(archiveAutomaticRetryAt(s)!==null||s.payload.deferred?.length||s.payload.work)){await send(api,uid,"Lot conservé. "+(archiveAutomaticRetryAt(s)!==null?"Finalisation CinéRadar en attente.":"Consulte /statut_archivage ; aucun nouveau transfert nécessaire."),MENU);return true;}
-  if(s?.state==="partial"||s?.state==="review"){await send(api,uid,"Ton ancien lot est conservé. Termine et archive pour reprendre une étape sûre, ou ouvre un nouveau lot.",{inline_keyboard:[[{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
+  if((s?.state==="partial"||s?.state==="review")&&!archiveBatchFinished(s)){await send(api,uid,"Ton ancien lot est conservé. Termine et archive pour reprendre une étape sûre, ou ouvre un nouveau lot.",{inline_keyboard:[[{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
   const payload={items:[],opened:m.message_id,result:{},rights_ack:false};
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
