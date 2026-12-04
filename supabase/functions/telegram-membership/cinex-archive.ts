@@ -385,10 +385,13 @@ export function obsoleteArchiveKeyboard(markup:Row|undefined):boolean{
 export function safeRadarCheckpoint(work:Row|undefined){
  return !!work&&["finish","refresh_private","public"].includes(work.phase)&&!work.radar_url;
 }
+export function archiveDeferredEligible(entry:Row){
+ return entry?.kind==="manual"?entry.manual_ready===true&&!!entry.work&&archivePhaseRetryable(entry.work):safeRadarCheckpoint(entry?.work);
+}
 export function archiveDeferredNext(payload:Row,clock=Date.now(),dueOnly=false):Row|undefined{
  if(payload?.rights_ack!==true||payload.work||!Array.isArray(payload.deferred))return undefined;
  const total=groupItems(payload.items||[]).groups.length;
- return payload.deferred.filter((x:Row)=>Number.isInteger(x.cursor)&&x.cursor>=0&&x.cursor<total&&safeRadarCheckpoint(x.work)&&Number.isInteger(x.attempts)&&x.attempts>=1&&x.attempts<16&&Number.isFinite(x.next_at)&&(!dueOnly||x.next_at<=clock)).sort((a:Row,b:Row)=>a.next_at-b.next_at||a.cursor-b.cursor)[0];
+ return payload.deferred.filter((x:Row)=>Number.isInteger(x.cursor)&&x.cursor>=0&&x.cursor<total&&archiveDeferredEligible(x)&&Number.isInteger(x.attempts)&&x.attempts>=1&&x.attempts<16&&Number.isFinite(x.next_at)&&(!dueOnly||x.next_at<=clock)).sort((a:Row,b:Row)=>a.next_at-b.next_at||a.cursor-b.cursor)[0];
 }
 export function archiveAutomaticRetryAt(s:Row,clock=Date.now()):number|null{
  const p=s.payload,w=p?.work,n=Number(p?.radar_retry_count||0);
@@ -750,7 +753,7 @@ function stateText(s:Row){
  if(!s)return "Aucun lot. Utilise /archivage.";
  const items=s.payload?.items||[],r=s.payload?.result||{},groups=groupItems(items).groups,w=s.payload?.work;
  return "📦 "+stateLabel(s.state)+(w?"\nÉtape : "+archivePhaseLabel(w.phase):"")+(s.state==="running"?"\nAffiche "+Math.min(groups.length,Number(s.payload.cursor||0)+1)+"/"+groups.length+(w?.phase==="video"?" · vidéo "+Math.min(w.pending?.length||0,Number(w.index||0)+1)+"/"+(w.pending?.length||0):""):"")+"\nAffiches : "+items.filter((x:Row)=>x.kind==="poster").length+"\nFichiers associés : "+items.filter((x:Row)=>x.kind==="video").length+" (dont documents : "+items.filter((x:Row)=>x.media_type==="document").length+")"+
- "\nFichiers finalisés : "+((r.saved||0)+(r.already||0))+" (dont "+(r.already||0)+" déjà copiés)\nOriginaux conservés : "+(r.kept||0)+" · retirés : "+(r.removed||0)+(s.payload?.deferred?.length?"\nAffiches en attente de liens : "+s.payload.deferred.length:"")+(r.notes?.length?"\n"+[...new Set<string>(r.notes)].slice(0,12).join("\n"):"");
+ "\nFichiers finalisés : "+((r.saved||0)+(r.already||0))+" (dont "+(r.already||0)+" déjà copiés)\nOriginaux conservés : "+(r.kept||0)+" · retirés : "+(r.removed||0)+(s.payload?.deferred?.length?"\nAffiches en attente : "+s.payload.deferred.length+(s.payload.deferred.some((x:Row)=>x.kind==="manual")?"\nÀ vérifier : "+s.payload.deferred.filter((x:Row)=>x.kind==="manual").map((x:Row)=>"affiche "+(x.cursor+1)+" — "+String(x.reason||"contrôle requis")).slice(0,4).join("; "):""):"")+(r.notes?.length?"\n"+[...new Set<string>(r.notes)].slice(0,12).join("\n"):"");
 }
 async function nextChoice(api:Api,s:Row){
  const missing=(s.payload.missing||[])[0];
@@ -815,15 +818,21 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
    }
    const deferred=archiveDeferredNext(current.payload,Date.now(),true);
    if(deferred){
+    if(!await canRetryArchive({...current,payload:{...current.payload,work:deferred.work}})){
+     const parked=current.payload.deferred.map((x:Row)=>x.cursor===deferred.cursor?{...x,kind:"manual",manual_ready:false,reason:"Reçu incertain ; reprise bloquée."}:x);
+     const n=await cas(current,{payload:{...current.payload,deferred:parked,result,continuation:crypto.randomUUID()}});
+     if(!n)throw new Review("Relais de finalisation impossible.");
+     return n;
+    }
     const n=await cas(current,{payload:{...current.payload,cursor:deferred.cursor,work:deferred.work,radar_resume:true,continuation:crypto.randomUUID()}});
     if(!n)throw new Review("Relais de finalisation impossible.");
     return n;
    }
    const remaining=Array.isArray(current.payload.deferred)?current.payload.deferred.length:0;
    const final=await cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
-   if(final&&(!remaining||!current.payload.deferred_notice_sent)){
+   if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final)===null)){
     if(remaining)await cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
-    await send(api,s.owner_id,(remaining?"⏳ Copies conservées — finalisation CinéRadar en attente.":"✅ Traitement terminé.")+"\n"+stateText(final),managerMenu);
+    await send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final)!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu);
    }return;
   }
   const g=plan.groups[i],source=(await routes()).find(x=>x.code===g.poster.category),d=(await destinations()).find(x=>x.code===source?.destination_code);
@@ -846,6 +855,18 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
    const old=existing.find(x=>x.cursor===i),attempts=Number(old?.attempts||0)+1;
    if(plan.groups[i]&&attempts<=16){
     const deferred=[...existing.filter(x=>x.cursor!==i),{cursor:i,work:current.payload.work,attempts,next_at:Date.now()+30*60000}];
+    const n=await cas(current,{payload:{...current.payload,deferred,work:null,radar_resume:false,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),continuation:crypto.randomUUID()}});
+    if(n)return n;
+   }
+  }
+  // A definite group-local error may be parked, but only after confirming
+  // there is no in-flight or uncertain write to replay. Global holds and
+  // ambiguous external outcomes still stop the whole worker.
+  if(current.payload.rights_ack===true&&current.payload.work&&(e instanceof Review||classifyFailure(e)==="rejected")&&await canRetryArchive(current).catch(()=>false)){
+   const i=Number(current.payload.cursor||0),existing=(current.payload.deferred||[]) as Row[];
+   if(plan.groups[i]){
+    const message=e instanceof Review?e.message:"Telegram a refusé l’opération.";
+    const deferred=[...existing.filter(x=>x.cursor!==i),{cursor:i,work:current.payload.work,kind:"manual",manual_ready:false,attempts:1,next_at:Date.now(),reason:message}];
     const n=await cas(current,{payload:{...current.payload,deferred,work:null,radar_resume:false,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),continuation:crypto.randomUUID()}});
     if(n)return n;
    }
@@ -1047,7 +1068,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  }
  if(action==="/terminer"){
   if(s?.state==="review"&&s.payload.rights_ack===true&&!s.payload.work&&s.payload.deferred?.length){
-   const deferred=s.payload.deferred.map((x:Row)=>safeRadarCheckpoint(x.work)?{...x,attempts:Math.min(Number(x.attempts)||1,15),next_at:Date.now()}:x);
+   const deferred=s.payload.deferred.map((x:Row)=>x.kind==="manual"&&x.work&&archivePhaseRetryable(x.work)?{...x,manual_ready:true,attempts:1,next_at:Date.now()}:safeRadarCheckpoint(x.work)?{...x,attempts:Math.min(Number(x.attempts)||1,15),next_at:Date.now()}:x);
    const n=await cas(s,{state:"running",payload:{...s.payload,deferred,continuation:crypto.randomUUID()}});
    if(n)await launch(api,n);return true;
   }
