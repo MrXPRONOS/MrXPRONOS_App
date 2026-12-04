@@ -179,7 +179,7 @@ async function getCatalog(env,{query='',types='',sort='relevant',limit=60,offset
  const groups=String(query||"").split(/[;|]/).slice(0,4).map(tokenize).filter(x=>x.length);
  if(!groups.length)groups.push([]);
  // A single bounded query for a medium directory; later expand with FTS/pagination if needed.
- const catalogSql=`SELECT c.updated_at AS cache_updated_at,c.id,c.title,c.link,c.description,c.content_type,c.genre,c.language,
+ const catalogSql=`SELECT c.id,c.title,c.link,c.description,c.content_type,c.genre,c.language,c.updated_at AS cache_updated_at,
  COALESCE(NULLIF(q.last_post_at,''),c.last_post_at) AS last_post_at,
  COALESCE(NULLIF(p.post_image_url,''),NULLIF(p.avatar_url,''),'') AS photo,
  q.avatar_status,q.audit_status,q.total_posts,q.posts_7d,q.posts_30d,q.media_30d,
