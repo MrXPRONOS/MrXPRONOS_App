@@ -243,3 +243,108 @@ Deno.test("only exact skipped groups are revisited once, not unrelated errors",(
  equal(archiveReconciliationTargets([],4),[]);
  equal(archiveReconciliationTargets(null,4),[]);
 });
+
+
+import {archiveSuggestedDestination,safeRadarCheckpoint,archiveDeferredNext,archiveDeferredEligible,nextArchiveCursor} from "./cinex-archive.ts";
+Deno.test("only unambiguous approved aliases use an existing distinct library",()=>{
+ const ds=[{code:"anime",chat_id:"-1001000000002"},{code:"films",chat_id:"-1001000000003"},{code:"series",chat_id:"-1001000000004"}];
+ const source={chat_id:"-1001000000001",destination_code:null};
+ equal(archiveSuggestedDestination({...source,code:"anime_zone"},ds),"anime");
+ equal(archiveSuggestedDestination({...source,code:"hollywood_fr"},ds),"films");
+ equal(archiveSuggestedDestination({...source,code:"anime_zone",destination_code:"series"},ds),"series");
+ for(const code of ["africa_cine","cine_zone","fichiers_cloud","kdrama_zone","unknown"])equal(archiveSuggestedDestination({...source,code},ds),null);
+ equal(archiveSuggestedDestination({...source,chat_id:ds[0].chat_id,code:"anime_zone"},ds),null);
+ equal(archiveSuggestedDestination({...source,code:"anime_zone"},[]),null);
+});
+Deno.test("Radar checkpoints are deferred independently and resume only when due",()=>{
+ const clock=Date.parse("2026-12-04T07:00:00Z");
+ const items=[item(1,"poster","A"),item(2,"video","A"),item(3,"poster","B"),item(4,"video","B"),item(5,"poster","C"),item(6,"video","C")];
+ const a={cursor:0,work:{phase:"finish",cover:10},attempts:1,next_at:clock+30000};
+ const b={cursor:1,work:{phase:"refresh_private"},attempts:2,next_at:clock};
+ const p={rights_ack:true,items,cursor:3,deferred:[a,b]};
+ equal(nextArchiveCursor({},0,3),1);
+ equal(nextArchiveCursor({radar_resume:true},0,3),3);
+ equal(archiveDeferredNext(p,clock,true)?.cursor,1);
+ equal(archiveDeferredNext({...p,deferred:[a]},clock,true),undefined);
+ equal(archiveAutomaticRetryAt({state:"review",payload:p},clock),clock);
+ equal(archiveAutomaticRetryAt({state:"review",payload:{...p,deferred:[a]}},clock),clock+30000);
+ equal(archiveDeferredNext({...p,work:{phase:"video"}},clock,true),undefined);
+ equal(archiveDeferredNext({...p,rights_ack:false},clock,true),undefined);
+ equal(archiveDeferredNext({...p,deferred:[{...b,attempts:16}]},clock,true),undefined);
+ equal(archiveDeferredNext({...p,deferred:[{...b,cursor:3}]},clock,true),undefined);
+ for(const phase of ["cover_inflight","finish_inflight","public_inflight","delete_inflight","video","delete"])equal(safeRadarCheckpoint({phase}),false);
+ equal(safeRadarCheckpoint({phase:"finish",radar_url:"existing"}),false);
+});
+Deno.test("group-local errors are retried only by explicit request; uncertain writes stay blocked",()=>{
+ const m={kind:"manual",manual_ready:false,work:{phase:"video"}};
+ equal(archiveDeferredEligible(m),false);
+ equal(archiveDeferredEligible({...m,manual_ready:true}),true);
+ equal(archiveDeferredEligible({...m,manual_ready:true,work:{phase:"cover_inflight"}}),false);
+ equal(archiveDeferredEligible({...m,manual_ready:true,work:undefined}),false);
+ equal(archiveDeferredEligible({work:{phase:"finish"}}),true);
+});
+
+
+import {archiveBatchFinished} from "./cinex-archive.ts";
+Deno.test("a fully archived batch with originals kept opens the next batch directly",()=>{
+ const items=[item(1,"poster","A"),item(2,"video","A"),item(3,"poster","B"),item(4,"video","B")];
+ const done={state:"partial",payload:{items,cursor:2,result:{saved:1,already:1,kept:2}}};
+ equal(archiveBatchFinished(done),true);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,deferred:[{cursor:0}]} }),false);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,result:{saved:1,kept:2}}}),false);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,cursor:1}}),false);
+ equal(archiveBatchFinished({...done,state:"review"}),false);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,items:[...items,item(5,"video","C","-1001000000002")]}}),false);
+});
+
+
+import {processBatch,Review,archivePhaseRetryable} from "./cinex-archive.ts";
+Deno.test("offline batch orchestration: Radar outage on A does not block B, then A finalizes without another copy",async()=>{
+ type R=Record<string,any>;
+ let clock=Date.parse("2026-12-04T08:00:00Z"),available=false,copies=0;
+ const items=[{...item(1,"poster","A"),category:"films"},item(2,"video","A"),{...item(3,"poster","B"),category:"films"},item(4,"video","B")];
+ let row:R={owner_id:42,batch_id:"batch",revision:0,state:"running",updated_at:new Date(clock).toISOString(),payload:{items,rights_ack:true,cursor:0,result:{saved:0,already:0,kept:0,removed:0,notes:[]},deferred:[]}};
+ const messages:string[]=[];
+ const api=async()=>{throw Error("No Telegram or network calls allowed in this test");};
+ const deps={
+  owner:async()=>true,
+  cas:async(old:R,change:R)=>{equal(old.revision,row.revision);row={...row,...structuredClone(change),revision:row.revision+1,updated_at:new Date(clock).toISOString()};return structuredClone(row);},
+  routes:async()=>[{code:"films",destination_code:"films"}],
+  destinations:async()=>[{code:"films"}],
+  canRetryArchive:async(s:R)=>archivePhaseRetryable(s.payload.work),
+  send:async(_api:unknown,_uid:unknown,message:string)=>{messages.push(message);},
+  clock:()=>clock,
+  archiveGroupStep:async(_api:unknown,_source:R,_dest:R,g:R,_batch:string,_uid:number,w:R|undefined,save:(w:R)=>Promise<void>)=>{
+   if(!w){copies++;await save({phase:"finish",poster:g.poster.source_message,cover:g.poster.source_message+100});return null;}
+   if(g.poster.source_message===1&&!available)throw new Review("Registre CinéRadar indisponible.");
+   return {saved:1,already:0,removed:0,kept:1,notes:[]};
+  }
+ };
+ const drain=async()=>{for(let i=0;i<30&&row.state==="running";i++)await processBatch(api,structuredClone(row),deps);};
+ await drain();
+ equal(row.state,"review");equal(row.payload.cursor,2);equal(row.payload.result.saved,1);
+ equal(row.payload.deferred.length,1);equal(copies,2);
+ equal(messages.length,1);
+ clock+=30*60000;available=true;
+ row={...row,state:"running"};
+ await drain();
+ equal(row.state,"partial");equal(row.payload.result.saved,2);equal(row.payload.result.kept,2);
+ equal(row.payload.deferred.length,0);equal(copies,2);equal(messages.length,2);
+});
+Deno.test("offline batch orchestration: uncertain write is never queued or replayed",async()=>{
+ type R=Record<string,any>;
+ let row:R={owner_id:42,batch_id:"batch",revision:0,state:"running",payload:{items:[{...item(1,"poster","A"),category:"films"},item(2,"video","A")],rights_ack:true,cursor:0,result:{notes:[]},deferred:[]}};
+ const deps={
+  owner:async()=>true,
+  cas:async(old:R,change:R)=>{equal(old.revision,row.revision);row={...row,...structuredClone(change),revision:row.revision+1};return structuredClone(row);},
+  routes:async()=>[{code:"films",destination_code:"films"}],destinations:async()=>[{code:"films"}],
+  canRetryArchive:async(s:R)=>archivePhaseRetryable(s.payload.work),
+  send:async()=>{},clock:()=>Date.now(),
+  archiveGroupStep:async(_a:unknown,_b:R,_c:R,_g:R,_batch:string,_uid:number,_work:R|undefined,save:(w:R)=>Promise<void>)=>{
+   await save({phase:"finish_inflight"});throw new Review("Boutons privés non confirmés.");
+  }
+ };
+ await processBatch(async()=>{throw Error("network disabled");},structuredClone(row),deps);
+ equal(row.state,"review");equal(row.payload.work.phase,"finish_inflight");equal(row.payload.deferred,[]);
+ equal(archiveAutomaticRetryAt(row),null);
+});
