@@ -86,7 +86,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T20:40:19.461990+00:00"
+      "checked_at": "2026-12-04T21:09:54.032473+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -191,40 +191,6 @@
     "source_feed": "http://rss.maxifoot.com/football-general.xml",
     "category": "Afrique",
     "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "f2a7bcbb149d0221",
-    "title": "Mercato LAFC : un coach français nommé (officiel)",
-    "summary": "Près d'un an après son échec au Celtic, où son aventure n'avait duré que 33 jours, Wilfried Nancy retrouve du service. L'entraîneur ......",
-    "summary_short": "Près d'un an après son échec au Celtic, où son aventure n'avait duré que 33 jours, Wilfried Nancy retrouve du service. L'entraîneur ......",
-    "content": "Près d'un an après son échec au Celtic, où son aventure n'avait duré que 33 jours, Wilfried Nancy retrouve du service. L'entraîneur ......",
-    "paragraphs": [
-      "Près d'un an après son échec au Celtic, où son aventure n'avait duré que 33 jours, Wilfried Nancy retrouve du service. L'entraîneur ......"
-    ],
-    "key_points": [
-      "Près d'un an après son échec au Celtic, où son aventure n'avait duré que 33 jours, Wilfried Nancy retrouve du service."
-    ],
-    "telegram_summary": "Près d'un an après son échec au Celtic, où son aventure n'avait duré que 33 jours, Wilfried Nancy retrouve du service. L'entraîneur ......",
-    "link": "https://www.maxifoot.fr/lafc/un-coach-francais-nomme-officiel-foot-468900.htm",
-    "source_url": "https://www.maxifoot.fr/lafc/un-coach-francais-nomme-officiel-foot-468900.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f2a7bcbb149d0221",
-    "published": "2026-12-04T17:22:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/468900.webp",
-    "source_image": "https://news.maxifoot.fr/amp/468900.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -741,6 +707,213 @@
     "quality_score": 86
   },
   {
+    "slug": "cee5b8719c2de436",
+    "title": "Ligue 2 : Le FC Metz cartonne et se rapproche du podium, Guingamp fait le travail, match fou à Boulogne… Le récap de la soirée",
+    "summary": "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre.",
+    "summary_short": "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre.",
+    "content": "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre.",
+    "paragraphs": [
+      "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre."
+    ],
+    "key_points": [
+      "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre."
+    ],
+    "telegram_summary": "Le résumé des matches de la 14e journée de Ligue 2 disputés ce vendredi 4 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-fc-metz-cartonne-et-se-rapproche-du-podium-guingamp-fait-le-travail-match-fou-a-boulogne-le-recap-de-la-soiree-547974.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-fc-metz-cartonne-et-se-rapproche-du-podium-guingamp-fait-le-travail-match-fou-a-boulogne-le-recap-de-la-soiree-547974.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cee5b8719c2de436",
+    "published": "2026-12-04T21:08:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2023/une/l2-20231031223643-2670.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2023/une/l2-20231031223643-2670.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9a7153ca46614d0b",
+    "title": "Ligue 2 : Metz revient sur les talons de Montpellier, Julien Boyer porte Boulogne avec un triplé",
+    "summary": "Le feu d’artifice, ce n’est pas seulement le 14 juillet. Le multiplex de Ligue 2 du soir nous a offert…",
+    "summary_short": "Le feu d’artifice, ce n’est pas seulement le 14 juillet. Le multiplex de Ligue 2 du soir nous a offert…",
+    "content": "Le feu d’artifice, ce n’est pas seulement le 14 juillet. Le multiplex de Ligue 2 du soir nous a offert…",
+    "paragraphs": [
+      "Le feu d’artifice, ce n’est pas seulement le 14 juillet. Le multiplex de Ligue 2 du soir nous a offert…"
+    ],
+    "key_points": [
+      "Le feu d’artifice, ce n’est pas seulement le 14 juillet.",
+      "Le multiplex de Ligue 2 du soir nous a offert…"
+    ],
+    "telegram_summary": "Le feu d’artifice, ce n’est pas seulement le 14 juillet. Le multiplex de Ligue 2 du soir nous a offert…",
+    "link": "https://www.sofoot.com/breves/ligue-2-metz-revient-sur-les-talons-de-montpellier-julien-boyer-porte-boulogne-avec-un-triple",
+    "source_url": "https://www.sofoot.com/breves/ligue-2-metz-revient-sur-les-talons-de-montpellier-julien-boyer-porte-boulogne-avec-un-triple",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a7153ca46614d0b",
+    "published": "2026-12-04T21:02:39+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04220145/15149676.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04220145/15149676.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "040135664cfbe549",
+    "title": "Ligue 2 : Metz cartonne, Boulogne s’offre un festival face à Pau, Montpellier cale encore",
+    "summary": "La soirée de Ligue 2 a été particulièrement folle ce vendredi, avec notamment le festival offensif de Boulogne face à Pau (4-3) et un triplé de Julien Boyer. Un succès qui permet aux Boulonnais de (…)",
+    "summary_short": "La soirée de Ligue 2 a été particulièrement folle ce vendredi, avec notamment le festival offensif de Boulogne face à Pau (4-3) et un triplé de Julien Boyer. Un succès qui permet aux Boulonnais de (…)",
+    "content": "La soirée de Ligue 2 a été particulièrement folle ce vendredi, avec notamment le festival offensif de Boulogne face à Pau (4-3) et un triplé de Julien Boyer. Un succès qui permet aux Boulonnais de (…)",
+    "paragraphs": [
+      "La soirée de Ligue 2 a été particulièrement folle ce vendredi, avec notamment le festival offensif de Boulogne face à Pau (4-3) et un triplé de Julien Boyer. Un succès qui permet aux Boulonnais de (…)"
+    ],
+    "key_points": [
+      "La soirée de Ligue 2 a été particulièrement folle ce vendredi, avec notamment le festival offensif de Boulogne face à Pau (4-3) et un triplé de Julien Boyer.",
+      "Un succès qui permet aux Boulonnais de (…)"
+    ],
+    "telegram_summary": "La soirée de Ligue 2 a été particulièrement folle ce vendredi, avec notamment le festival offensif de Boulogne face à Pau (4-3) et un triplé de Julien Boyer. Un succès qui permet aux Boulonnais de (…)",
+    "link": "https://www.footmercato.net/a5383033730233017998-ligue-2-metz-cartonne-boulogne-soffre-un-festival-face-a-pau-montpellier-cale-encore",
+    "source_url": "https://www.footmercato.net/a5383033730233017998-ligue-2-metz-cartonne-boulogne-soffre-un-festival-face-a-pau-montpellier-cale-encore",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=040135664cfbe549",
+    "published": "2026-12-04T20:57:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo729332-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo729332-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "da90e463afd3ad76",
+    "title": "Ligue 2 : Le MHSC tenu en échec par le FC Nantes et enchaîne un troisième match sans victoire (résumé)",
+    "summary": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
+    "summary_short": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
+    "content": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
+    "paragraphs": [
+      "Le résumé du match entre le MHSC et le FC Nantes (J14 L2)."
+    ],
+    "key_points": [
+      "Le résumé du match entre le MHSC et le FC Nantes (J14 L2)."
+    ],
+    "telegram_summary": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-mhsc-tenu-en-echec-par-le-fc-nantes-et-enchaine-un-troisieme-match-sans-victoire-resume-547972.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-mhsc-tenu-en-echec-par-le-fc-nantes-et-enchaine-un-troisieme-match-sans-victoire-resume-547972.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da90e463afd3ad76",
+    "published": "2026-12-04T20:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261204215407-7261.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261204215407-7261.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "02382b058f851f0a",
+    "title": "Espanyol : prêté par le PSG, Gabriel Moscardo sort en larmes après une blessure au genou",
+    "summary": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
+    "summary_short": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
+    "content": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
+    "paragraphs": [
+      "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)"
+    ],
+    "key_points": [
+      "La soirée a viré au cauchemar pour Gabriel Moscardo.",
+      "Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)"
+    ],
+    "telegram_summary": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
+    "link": "https://www.footmercato.net/a496326596315623132-espanyol-prete-par-le-psg-gabriel-moscardo-sort-en-larmes-apres-une-blessure-au-genou",
+    "source_url": "https://www.footmercato.net/a496326596315623132-espanyol-prete-par-le-psg-gabriel-moscardo-sort-en-larmes-apres-une-blessure-au-genou",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02382b058f851f0a",
+    "published": "2026-12-04T20:51:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/moscardo-bresil.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/moscardo-bresil.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "9019bcc8daa05371",
+    "title": "Bristol Rovers appoint Evatt as boss",
+    "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+    "summary_short": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+    "content": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+    "paragraphs": [
+      "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal."
+    ],
+    "key_points": [
+      "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal."
+    ],
+    "telegram_summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9019bcc8daa05371",
+    "published": "2026-12-04T20:48:21+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "3af4a17b183291f5",
     "title": "Cristiano Ronaldo Jr inscrit un doublé spectaculaire avec Al Nassr",
     "summary": "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite. Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)",
@@ -1240,7 +1413,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T20:40:19.461990+00:00"
+      "checked_at": "2026-12-04T21:09:54.032473+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1410,7 +1583,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T20:40:19.461990+00:00"
+      "checked_at": "2026-12-04T21:09:54.032473+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2001,175 +2174,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "cdf4410b70f40526",
-    "title": "FIFA : Platini veut faire payer Infantino",
-    "summary": "Définitivement acquitté par la justice suisse en 2025, Michel Platini n'en a pas terminé avec la FIFA. L'ancien pré...",
-    "summary_short": "Définitivement acquitté par la justice suisse en 2025, Michel Platini n'en a pas terminé avec la FIFA. L'ancien pré...",
-    "content": "Définitivement acquitté par la justice suisse en 2025, Michel Platini n'en a pas terminé avec la FIFA. L'ancien pré...",
-    "paragraphs": [
-      "Définitivement acquitté par la justice suisse en 2025, Michel Platini n'en a pas terminé avec la FIFA. L'ancien pré..."
-    ],
-    "key_points": [
-      "Définitivement acquitté par la justice suisse en 2025, Michel Platini n'en a pas terminé avec la FIFA."
-    ],
-    "telegram_summary": "Définitivement acquitté par la justice suisse en 2025, Michel Platini n'en a pas terminé avec la FIFA. L'ancien pré...",
-    "link": "https://m.maxifoot.fr/football/article-66762.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66762.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdf4410b70f40526",
-    "published": "2026-12-04T17:49:26+00:00",
-    "image": "https://photo.maxifoot.fr/platini-gianni-infantino-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/platini-gianni-infantino-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "d8ea5b2bfc47e9dc",
-    "title": "Stade Rennais : Malgré l'urgence de la situation, Sébastien Tambouret affiche sa confiance avant le derby face au Stade Brestois !",
-    "summary": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais FC, s'est exprimé sur le match à venir face au Stade Brestois 29 (J13 L1).",
-    "summary_short": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais FC, s'est exprimé sur le match à venir face au Stade Brestois 29 (J13 L1).",
-    "content": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais FC, s'est exprimé sur le match à venir face au Stade Brestois 29 (J13 L1).",
-    "paragraphs": [
-      "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais FC, s'est exprimé sur le match à venir face au Stade Brestois 29 (J13 L1)."
-    ],
-    "key_points": [
-      "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais FC, s'est exprimé sur le match à venir face au Stade Brestois 29 (J13 L1)."
-    ],
-    "telegram_summary": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais FC, s'est exprimé sur le match à venir face au Stade Brestois 29 (J13 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-malgre-l-urgence-de-la-situation-sebastien-tambouret-affiche-sa-confiance-avant-le-derby-face-au-stade-brestois-547958.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-malgre-l-urgence-de-la-situation-sebastien-tambouret-affiche-sa-confiance-avant-le-derby-face-au-stade-brestois-547958.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d8ea5b2bfc47e9dc",
-    "published": "2026-12-04T17:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260212180144-3833.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260212180144-3833.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ecb556b1c01df7c5",
-    "title": "OM-Nice : \"Imposer ce qu'on a envie de mettre en place\", Clauss annonce ses ambitions pour le Vélodrome",
-    "summary": "L'OGC Nice se déplace à Marseille dimanche soir en clôture de la 13ème journée de Ligue 1.",
-    "summary_short": "L'OGC Nice se déplace à Marseille dimanche soir en clôture de la 13ème journée de Ligue 1.",
-    "content": "L'OGC Nice se déplace à Marseille dimanche soir en clôture de la 13ème journée de Ligue 1.",
-    "paragraphs": [
-      "L'OGC Nice se déplace à Marseille dimanche soir en clôture de la 13ème journée de Ligue 1."
-    ],
-    "key_points": [
-      "L'OGC Nice se déplace à Marseille dimanche soir en clôture de la 13ème journée de Ligue 1."
-    ],
-    "telegram_summary": "L'OGC Nice se déplace à Marseille dimanche soir en clôture de la 13ème journée de Ligue 1.",
-    "link": "https://www.onzemondial.com/ligue-1/om-nice-cest-a-nous-dimposer-ce-quon-a-envie-de-mettre-en-place-clauss-annonce-ses-ambitions-pour-le-velodrome-1013179",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-nice-cest-a-nous-dimposer-ce-quon-a-envie-de-mettre-en-place-clauss-annonce-ses-ambitions-pour-le-velodrome-1013179",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ecb556b1c01df7c5",
-    "published": "2026-12-04T17:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013179/412085/1200-L-om-nice-imposer-ce-qu-on-a-envie-de-mettre-en-place-clauss-annonce-ses-ambitions-pour-le-vlodrome.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013179/412085/1200-L-om-nice-imposer-ce-qu-on-a-envie-de-mettre-en-place-clauss-annonce-ses-ambitions-pour-le-vlodrome.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "6b8ed72f45366773",
-    "title": "Mercato Le Havre AC : Le HAC blinde une de ses pépites avec un premier contrat pro longue durée (officiel)",
-    "summary": "Hakim Dongopandji a signé son premier contrat professionnel, longue durée, en faveur du Havre AC.",
-    "summary_short": "Hakim Dongopandji a signé son premier contrat professionnel, longue durée, en faveur du Havre AC.",
-    "content": "Hakim Dongopandji a signé son premier contrat professionnel, longue durée, en faveur du Havre AC.",
-    "paragraphs": [
-      "Hakim Dongopandji a signé son premier contrat professionnel, longue durée, en faveur du Havre AC."
-    ],
-    "key_points": [
-      "Hakim Dongopandji a signé son premier contrat professionnel, longue durée, en faveur du Havre AC."
-    ],
-    "telegram_summary": "Hakim Dongopandji a signé son premier contrat professionnel, longue durée, en faveur du Havre AC.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-havre-ac-le-hac-blinde-une-de-ses-pepites-avec-un-premier-contrat-pro-longue-duree-officiel-547957.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-havre-ac-le-hac-blinde-une-de-ses-pepites-avec-un-premier-contrat-pro-longue-duree-officiel-547957.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b8ed72f45366773",
-    "published": "2026-12-04T17:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241202165557-2220.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241202165557-2220.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a5eb8c15ae72ea68",
-    "title": "FIFA : Michel Platini assigne en justice la FIFA et lui demande plus de 50 millions d’euros",
-    "summary": "Nouvelle tempête à la FIFA. Selon les infos de L’Équipe, révélées ce vendredi soir, Michel Platini…",
-    "summary_short": "Nouvelle tempête à la FIFA. Selon les infos de L’Équipe, révélées ce vendredi soir, Michel Platini…",
-    "content": "Nouvelle tempête à la FIFA. Selon les infos de L’Équipe, révélées ce vendredi soir, Michel Platini…",
-    "paragraphs": [
-      "Nouvelle tempête à la FIFA. Selon les infos de L’Équipe, révélées ce vendredi soir, Michel Platini…"
-    ],
-    "key_points": [
-      "Selon les infos de L’Équipe, révélées ce vendredi soir, Michel Platini…"
-    ],
-    "telegram_summary": "Nouvelle tempête à la FIFA. Selon les infos de L’Équipe, révélées ce vendredi soir, Michel Platini…",
-    "link": "https://www.sofoot.com/breves/fifa-michel-platini-assigne-en-justice-la-fifa-et-lui-demande-plus-de-50-millions-deuros",
-    "source_url": "https://www.sofoot.com/breves/fifa-michel-platini-assigne-en-justice-la-fifa-et-lui-demande-plus-de-50-millions-deuros",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5eb8c15ae72ea68",
-    "published": "2026-12-04T17:22:51+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04183422/ICONSPORT_235444_0006-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04183422/ICONSPORT_235444_0006-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "blur-contain",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
