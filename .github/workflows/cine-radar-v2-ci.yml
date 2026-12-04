@@ -81,6 +81,8 @@ jobs:
         run: node --test cinecanaux/tests/quota-maintenance.test.mjs
       - name: Guard CI-before-deploy invariants
         run: node --test cinecanaux/tests/deploy-safety.test.mjs
+      - name: Guard quota optimizations against regression
+        run: node --test cinecanaux/tests/quota-restoration.test.mjs
       - name: Verify privacy-preserving public metrics rate-limit
         run: node --test cinecanaux/tests/public-event-limiter.test.mjs
       - name: Verify 90-day receipt retention never deletes live Telegram media

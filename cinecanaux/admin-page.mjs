@@ -540,7 +540,7 @@ $("analytics-csv").onclick=()=>{
  const csv=rows.map(r=>r.join(",")).join("\n"),blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
  const a=document.createElement("a");a.href=URL.createObjectURL(blob);a.download="cine-radar-stats.csv";a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500);
 };
-setInterval(()=>{if(!document.hidden&&init&&!$("private").hidden)refreshAnalytics()},30000);
+setInterval(()=>{if(!document.hidden&&init&&!$("private").hidden&&!document.getElementById("ad-view-dashboard")?.hidden)refreshAnalytics()},300000);
 
 $("runChecks").onclick=async()=>{
  const btn=$("runChecks");btn.disabled=true;status("Contrôle des liens en cours…");

@@ -1,3 +1,4 @@
+import {cachedQuotaValue} from "./quota-cache.mjs";
 // Public channel profiles for the Ciné Radar Mini App.
 // Read-only metadata from public Telegram preview pages. No login or media download.
 const PUBLIC_LINK=/^https:\/\/t\.me\/([A-Za-z][A-Za-z0-9_]{4,31})\/?$/;
@@ -57,20 +58,9 @@ const errPreview=(channel,username)=>({
 const recentPreviews=new Map();
 export async function channelPreview(env,id){
  if(!Number.isSafeInteger(id)||id<1)return {status:400,error:"Identifiant de canal invalide"};
- const current=recentPreviews.get(id);
- if(current&&current.expires>Date.now()){
-  const result=await current.value;
-  return result.status===200?{...result,data:{...result.data,cached:true}}:result;
- }
- if(current)recentPreviews.delete(id);
- const pending=loadChannelPreview(env,id);
- recentPreviews.set(id,{expires:Date.now()+30000,value:pending});
- if(recentPreviews.size>100)recentPreviews.delete(recentPreviews.keys().next().value);
- try{
-  const result=await pending;
-  if(result.status!==200)recentPreviews.delete(id);
-  return result;
- }catch(e){recentPreviews.delete(id);throw e;}
+ // Only resolved public responses may be reused across independent Worker requests.
+ const result=await cachedQuotaValue(env,"preview:"+id,300000,()=>loadChannelPreview(env,id),v=>v.status===200&&v.data?.preview_status!=="private",v=>({...v,data:{...v.data,cached:true}}));
+ return result;
 }
 async function loadChannelPreview(env,id){
  // One joined D1 read instead of two sequential round trips for every preview.

@@ -2,6 +2,7 @@ import {serveChannelAvatar} from "./channel-avatar.mjs";
 import {pruneTelegramQuota} from "./telegram-global-quota.mjs";
 import {markD1Maintenance,d1MaintenanceActive,maintenanceResponse,telegramMaintenanceReply} from "./quota-maintenance.mjs";
 import {queueKnownStockSources,processPrivateStockQueue} from "./private-stock.mjs";
+import {ensureQuotaIndexes,processDueCineQueues} from "./quota-optimizations.mjs";
 import {ingestManualChannelPost} from "./manual-fallback-inbox.mjs";
 import {serveShowcase} from "./poster-showcase.mjs";
 import {servePartnerCards,servePartnerAvatar} from "./partner-promotions.mjs";
@@ -137,8 +138,9 @@ async function receiveTelegram(request,env,ctx){
   // Never replay duplicate updates or activate a rejected delivery.
   const startDelivery=async (answer,processor,label)=>{
    if(answer.accepted===true&&!answer.duplicate){
-    const pending=processor(env).catch(e=>console.warn(label,String(e?.name||"error")));
-    if(ctx?.waitUntil)ctx.waitUntil(pending);else await pending;
+    const pending=processor(env,{updateId:update.update_id,repairStale:false}).catch(e=>console.warn(label,String(e?.name||"error")));
+    const action=telegram(env,"sendChatAction",{chat_id:update.message?.chat?.id,action:"upload_video"}).catch(()=>{});
+    if(ctx?.waitUntil){ctx.waitUntil(action);ctx.waitUntil(pending)}else await Promise.allSettled([action,pending]);
    }
   };
   const bundle=await handleBundleStart(env,update);
@@ -535,18 +537,17 @@ export default {
    }
   })().catch(e=>console.warn("broadcast_schedule_failed",String(e?.name||"error"))));
   if(controller.cron==="* * * * *"){
+   const utc=new Date(controller.scheduledTime||Date.now()),minute=utc.getUTCMinutes(),hour=utc.getUTCHours();
    // Explicit one-off owner smoke test (D1 flag); never scheduled to a subscriber.
-   ctx.waitUntil(runDelivery44SmokeOnce(env).catch(e=>console.warn("cine_delivery44_smoke_failed",String(e?.name||"error"))));
-   ctx.waitUntil(processDeliveryQueue(env).catch(e=>console.warn("cinex_delivery_queue_failed",String(e?.name||"error"))));
-   ctx.waitUntil(processClassicDeliveryQueue(env).catch(e=>console.warn("cinex_classic_queue_failed",String(e?.name||"error"))));
-   ctx.waitUntil(processBundleQueue(env).catch(e=>console.warn("cinex_bundle_queue_failed",String(e?.name||"error"))));
+   if(minute%15===0)ctx.waitUntil(runDelivery44SmokeOnce(env).catch(e=>console.warn("cine_delivery44_smoke_failed",String(e?.name||"error"))));
+   ctx.waitUntil(processDueCineQueues(env,minute%5===0,[processClassicDeliveryQueue,processDeliveryQueue,processSeriesQueue,processBundleQueue,processFranchiseQueue]).catch(e=>{markD1Maintenance(e);console.warn("cine_due_queues_failed",String(e?.name||"error"))}));
+   if(minute%5===0)ctx.waitUntil(syncLatestPinned(env).catch(e=>console.warn("pin_sync_failed",String(e?.name||"error"))));
+   if(minute===7&&hour%6===0)ctx.waitUntil(ensureQuotaIndexes(env).catch(e=>console.warn("cine_quota_indexes_failed",String(e?.name||"error"))));
    ctx.waitUntil(cleanupBundleCopies(env).catch(e=>console.warn("cinex_bundle_cleanup_failed",String(e?.name||"error"))));
-   ctx.waitUntil(processSeriesQueue(env).catch(e=>console.warn("cinex_series_queue_failed",String(e?.name||"error"))));
    ctx.waitUntil(processOwnerVaultQueue(env).catch(e=>console.warn("cinex_owner_vault_queue_failed",String(e?.name||"error"))));
-   ctx.waitUntil(processFranchiseQueue(env).catch(e=>console.warn("cinex_franchise_queue_failed",String(e?.name||"error"))));
-   ctx.waitUntil(processExpiryNotices(env).catch(e=>console.warn("cinex_expiry_notice_queue_failed",String(e?.name||"error"))));
-   ctx.waitUntil((async()=>{await queueKnownStockSources(env,{limit:10});await processPrivateStockQueue(env,{limit:1})})().catch(e=>console.warn("cinex_stock_sync_failed",String(e?.name||"error"))));
-   ctx.waitUntil(runCopyExpirySweep(env).catch(e=>console.warn("cinex_private_expiry_sweep_failed",String(e?.name||"error"))));
+   if(minute%5===0)ctx.waitUntil(processExpiryNotices(env,{limit:6,recoverMissing:minute%30===0,fullRecovery:hour===0&&minute===30}).catch(e=>console.warn("cinex_expiry_notice_queue_failed",String(e?.name||"error"))));
+   ctx.waitUntil((async()=>{if(minute===20)try{await queueKnownStockSources(env,{limit:25})}catch(e){console.warn("cine_stock_discovery_failed",String(e?.name||"error"))}await processPrivateStockQueue(env,{limit:1})})().catch(e=>console.warn("cinex_stock_sync_failed",String(e?.name||"error"))));
+   ctx.waitUntil(runCopyExpirySweep(env,{repairLegacy:minute===10&&hour%12===0,reportHealth:minute%5===0}).catch(e=>console.warn("cinex_private_expiry_sweep_failed",String(e?.name||"error"))));
    return;
   }
   else if(controller.cron==="0 */4 * * *")ctx.waitUntil(runLoggedJob(env,'discovery',async()=>{
@@ -566,11 +567,7 @@ export default {
   else if(controller.cron==="0 */6 * * *")ctx.waitUntil(runLoggedJob(env,'housekeeping',async()=>{
    const hour=new Date(controller.scheduledTime||Date.now()).getUTCHours();
    const jobs=[provisionTelegramWebhook(env),initializeProfile(env)];
-   // Existing six-hour housekeeping remains unchanged. Reconcile Telegram
-   // pinned messages only twice a day (00:00 and 12:00 UTC): up to three
-   // getChat calls per pass. In between, channel_post webhooks update pins
-   // directly without extra API polling or any new GitHub workflow.
-   if(hour===0||hour===12)jobs.push(syncLatestPinned(env,{force:true}));
+   // Pin reconciliation runs on the five-minute cron; webhooks remain immediate.
    const upkeep=await Promise.allSettled(jobs);
    let errors=upkeep.filter(x=>x.status==="rejected").length;
    // At 06:00 UTC run the daily catalog reconciliation and link checks.

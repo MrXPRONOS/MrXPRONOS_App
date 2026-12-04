@@ -1,3 +1,4 @@
+import {cachedQuotaValue,dropQuotaValue} from "./quota-cache.mjs";
 // Privacy-first first-party analytics, no IP, message content or raw Telegram IDs stored.
 import {allowPublicEvent,publicRateLimited} from './public-event-limiter.mjs';
 const enc=new TextEncoder(),hex=a=>[...new Uint8Array(a)].map(x=>x.toString(16).padStart(2,'0')).join('');
@@ -56,6 +57,10 @@ function period(url){
 export async function adminAnalytics(env,request){
  let time;try{time=period(new URL(request.url))}catch(e){return reply({error:e.message},400)}
  const {from,to}=time;
+ return reply(await cachedQuotaValue(env,"admin:"+from+":"+to,300000,()=>adminAnalyticsPayload(env,time)));
+}
+async function adminAnalyticsPayload(env,time){
+ const {from,to}=time;
  const countSql=[
   'SELECT (SELECT COUNT(*) FROM analytics_bot_users WHERE starts>0) bot_total,',
   "(SELECT COUNT(*) FROM analytics_bot_users WHERE last_seen_at>=datetime('now','-5 minutes')) bot_recent,",
@@ -78,9 +83,9 @@ export async function adminAnalytics(env,request){
  const [metrics,app,bot,events,channels,historical,pins]=await Promise.all(queries);
  const evt=events.results||[];
  const count=e=>evt.filter(x=>x.event_name===e).reduce((a,x)=>a+Number(x.hits),0);
- return reply({range:time,generated_at:new Date().toISOString(),metrics:Object.fromEntries(Object.entries(metrics||{}).map(([k,v])=>[k,Number(v)||0])),
+ return {range:time,generated_at:new Date().toISOString(),metrics:Object.fromEntries(Object.entries(metrics||{}).map(([k,v])=>[k,Number(v)||0])),
   daily:{app:app.results||[],bot:bot.results||[]},events:{channel_open:count('channel_open'),pin_open:count('pin_open'),promo_open:count('promo_open'),share:count('share'),rating:count('rating')},
   top_channels:channels.results||[],historical_channels:historical.results||[],top_pins:pins.results||[],
   promos:evt.filter(x=>x.event_name==='promo_open'),ratings:evt.filter(x=>x.event_name==='rating'),
-  note:'Depuis activation du suivi. Démarrages du bot ≠ abonnements confirmés ; clics Telegram ≠ adhésions. Statistiques anonymisées et sans fingerprint.'});
+  note:'Depuis activation du suivi. Démarrages du bot ≠ abonnements confirmés ; clics Telegram ≠ adhésions. Statistiques anonymisées et sans fingerprint.'};
 }

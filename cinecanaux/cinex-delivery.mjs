@@ -111,15 +111,15 @@ export async function handleSaveHelp(env,update){
  }catch(e){console.warn('cinex_save_help_failed',String(e?.name||'Error'));}
  return true;
 }
-export async function processDeliveryQueue(env,{limit=4}={}){
+export async function processDeliveryQueue(env,{limit=4,updateId=null,repairStale=true}={}){
  if(!env?.TELEGRAM_TOKEN||!env?.DB)return {processed:0,errors:0};
  const enabled=await env.DB.prepare("SELECT value FROM bot_settings WHERE setting_key='cine_delivery_enabled'").first();
  if(enabled?.value!=='1')return {processed:0,errors:0,disabled:true};
  // Never blindly retry an uncertain Telegram send; require human reconciliation.
- await env.DB.prepare("UPDATE cine_delivery_jobs SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<datetime('now')").run();
- await env.DB.prepare("UPDATE cine_delivery_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_delivery_jobs WHERE status='needs_review')").run();
+ if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_delivery_jobs SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<datetime('now')").run();
+ if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_delivery_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_delivery_jobs WHERE status='needs_review')").run();
  const candidates=await env.DB.prepare(
-  "SELECT j.id,j.telegram_chat_id,j.token,l.category,l.title_key,l.season_key,t.display_title,b.private_chat_id FROM cine_delivery_jobs j JOIN cine_delivery_links l ON l.token=j.token JOIN cine_delivery_titles t ON t.title_key=l.title_key JOIN cine_delivery_libraries b ON b.category=l.category LEFT JOIN cine_delivery_season_evidence e ON e.category=l.category AND e.title_key=l.title_key AND e.season_key=l.season_key AND e.observed_at=b.last_scanned_at WHERE j.status='queued' AND j.not_before<=CURRENT_TIMESTAMP AND l.enabled=1 AND t.rights_attested=1 AND b.bot_access='verified' AND b.rights_attested=1 AND (l.season_key=0 OR e.expected_episodes=j.planned_items) ORDER BY j.created_at,j.id LIMIT ?"
+  "SELECT j.id,j.telegram_chat_id,j.token,l.category,l.title_key,l.season_key,t.display_title,b.private_chat_id FROM cine_delivery_jobs j JOIN cine_delivery_links l ON l.token=j.token JOIN cine_delivery_titles t ON t.title_key=l.title_key JOIN cine_delivery_libraries b ON b.category=l.category LEFT JOIN cine_delivery_season_evidence e ON e.category=l.category AND e.title_key=l.title_key AND e.season_key=l.season_key AND e.observed_at=b.last_scanned_at WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND l.enabled=1 AND t.rights_attested=1 AND b.bot_access='verified' AND b.rights_attested=1 AND (l.season_key=0 OR e.expected_episodes=j.planned_items) ORDER BY j.created_at,j.id LIMIT ?"
  ).bind(Math.min(4,Math.max(1,Number(limit)||2))).all();
  let processed=0,errors=0;
  for(const job of candidates.results||[]){

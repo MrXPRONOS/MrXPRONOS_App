@@ -101,7 +101,7 @@ test("A cached channel profile uses one D1 read, not two",async()=>{
 });
 
 
-test("Concurrent requests for the same preview reuse one D1 read and no extra rows",async()=>{
+test("Concurrent previews avoid cross-request pending I/O; subsequent reads use resolved cache",async()=>{
  let databaseReads=0;
  const checked_at=new Date().toISOString().replace("T"," ").replace(/\.\d+Z$/,"");
  const env={DB:{prepare(sql){
@@ -115,8 +115,8 @@ test("Concurrent requests for the same preview reuse one D1 read and no extra ro
  }}};
  const [one,two,three]=await Promise.all([channelPreview(env,99),channelPreview(env,99),channelPreview(env,99)]);
  assert.equal(one.status,200);assert.equal(two.status,200);assert.equal(three.status,200);
- assert.equal(databaseReads,1);
+ assert.equal(databaseReads,3);
  const repeat=await channelPreview(env,99);
  assert.equal(repeat.data.cached,true);
- assert.equal(databaseReads,1);
+ assert.equal(databaseReads,3);
 });

@@ -1,3 +1,4 @@
+import {cachedQuotaValue,dropQuotaValue} from "./quota-cache.mjs";
 // Ciné Radar — tendances et index des trois canaux officiels.
 // N'enregistre jamais de fichiers média, clés de fichiers ni données des spectateurs.
 export const RADAR_CHANNELS=Object.freeze([
@@ -235,6 +236,9 @@ export async function radarFeed(env,kind='all',limit=24){
 // No private channel links, sessions, user identities or video files are exposed.
 export async function exportRadarTrends(env,{limit=12}={}){
  const n=Math.max(1,Math.min(20,Number(limit)||12));
+ return cachedQuotaValue(env,"trends:"+n,300000,()=>loadTrendsQuota(env,n));
+}
+async function loadTrendsQuota(env,n){
  const result=[];
  for(const kind of ['films','series','animes']){
   const rows=(await env.DB.prepare(
