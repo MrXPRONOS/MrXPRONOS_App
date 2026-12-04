@@ -789,13 +789,13 @@ export function archiveReconciliationTargets(notes:unknown,groupCount:number):nu
   return Number.isSafeInteger(i)&&i>=0&&i<groupCount?[i]:[];
  }))].sort((a,b)=>a-b);
 }
-function nextArchiveCursor(payload:Row,i:number,total:number){
+export function nextArchiveCursor(payload:Row,i:number,total:number){
  const targets=payload.reconciliation_targets;
  return payload.radar_resume===true?total:Array.isArray(targets)?targets.find((n:number)=>n>i)??total:i+1;
 }
 async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
  const plan=groupItems(s.payload.items||[]);
- let current=s,result={...s.payload.result,notes:[...(s.payload.result?.notes||[])]};
+ let current=s,result={...s.payload.result,notes:[...(s.payload.result?.notes||[])]},authorized=false;
  const save=async(w:Row)=>{
   const n=await cas(current,{payload:{...current.payload,work:w,result,continuation:null}});
   if(!n)throw new Review("Session modifiée pendant traitement.");
@@ -808,6 +808,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
  try{
   if(!await owner(api,s.owner_id))throw new Review("Propriétaire non confirmé.");
   if(current.payload.rights_ack!==true)throw new Review("Confirme les droits de republication avant archivage.");
+  authorized=true;
   const i=Number(current.payload.cursor||0);
   if(i>=plan.groups.length){
    const targets=current.payload.reconciliation_targets===undefined?archiveReconciliationTargets(result.notes,plan.groups.length):[];
@@ -850,7 +851,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
   if(e instanceof Hold||classifyFailure(e)==="rate_limit"){
    if(archivePhaseRetryable(current.payload.work))return await handoff();
   }
-  if(e instanceof Review&&archiveRadarUnavailable(e.message)&&current.payload.rights_ack===true&&safeRadarCheckpoint(current.payload.work)){
+  if(authorized&&e instanceof Review&&archiveRadarUnavailable(e.message)&&current.payload.rights_ack===true&&safeRadarCheckpoint(current.payload.work)){
    const i=Number(current.payload.cursor||0),existing=(current.payload.deferred||[]) as Row[];
    const old=existing.find(x=>x.cursor===i),attempts=Number(old?.attempts||0)+1;
    if(plan.groups[i]&&attempts<=16){
@@ -862,7 +863,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
   // A definite group-local error may be parked, but only after confirming
   // there is no in-flight or uncertain write to replay. Global holds and
   // ambiguous external outcomes still stop the whole worker.
-  if(current.payload.rights_ack===true&&current.payload.work&&(e instanceof Review||classifyFailure(e)==="rejected")&&await canRetryArchive(current).catch(()=>false)){
+  if(authorized&&current.payload.rights_ack===true&&current.payload.work&&(e instanceof Review||classifyFailure(e)==="rejected")&&await canRetryArchive(current).catch(()=>false)){
    const i=Number(current.payload.cursor||0),existing=(current.payload.deferred||[]) as Row[];
    if(plan.groups[i]){
     const message=e instanceof Review?e.message:"Telegram a refusé l’opération.";
@@ -871,7 +872,7 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
     if(n)return n;
    }
   }
-  if(e instanceof Review&&!current.payload.work&&current.payload.rights_ack===true){
+  if(authorized&&e instanceof Review&&!current.payload.work&&current.payload.rights_ack===true){
    const i=Number(current.payload.cursor||0),g=plan.groups[i];
    if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null}});if(n){current=n;return await handoff();}}
   }
