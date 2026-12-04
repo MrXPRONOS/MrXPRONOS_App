@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-02f866a66974be7f:1X",
+    "recorded_at_utc": "2026-12-04T00:15:58+00:00",
+    "kickoff_utc": "2026-12-05T14:00:00+00:00",
+    "fixture": {
+      "home_team": "Sagrada Esperança",
+      "away_team": "FC Luanda",
+      "league": "Girabola"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.1,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "dfaef1821e5f4e10be8a79ddb7b9d201f854d2a4744389c6d1b20098f1ffb07b"
+}

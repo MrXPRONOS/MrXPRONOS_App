@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-3fe442707c642b37:1X",
+    "recorded_at_utc": "2026-12-04T00:15:58+00:00",
+    "kickoff_utc": "2026-12-05T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Wigan Athletic",
+      "away_team": "Barnsley",
+      "league": "FA Cup"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 79.1,
+      "odds": 1.386,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "d523cf245e63dbee6ecfe13a0c858a73b3d24099981ff282e9d44c750c105586"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-d36e639bf572cd32:UNDER_35",
+    "recorded_at_utc": "2026-12-04T00:15:58+00:00",
+    "kickoff_utc": "2026-12-05T16:00:00+00:00",
+    "fixture": {
+      "home_team": "Club Africain",
+      "away_team": "Young Africans SC",
+      "league": "CAF Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.7,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "2120be27744fff92110312dbd09d77e2c3be7aea544f441060e8efa0b649e7d0"
+}

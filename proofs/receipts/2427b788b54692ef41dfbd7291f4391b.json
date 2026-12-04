@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-3b62fd3ac4b417cf:UNDER_35",
+    "recorded_at_utc": "2026-12-04T00:15:58+00:00",
+    "kickoff_utc": "2026-12-05T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Exeter City",
+      "away_team": "Stevenage",
+      "league": "FA Cup"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.0,
+      "odds": 1.277,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "1c70cc60ef9595d522d84a7e6a7f4b4bf707e9c717a0f0b19b05e70fe6fc2035"
+}

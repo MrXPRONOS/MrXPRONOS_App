@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-e06599d7fad47409:UNDER_35",
+    "recorded_at_utc": "2026-12-04T00:15:58+00:00",
+    "kickoff_utc": "2026-12-05T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Interclube Luanda",
+      "away_team": "Recreativo da Caala",
+      "league": "Girabola"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "83e47686a07303cc9ef1a81d0d016b7738ef1d1620bb66cec58caf9f19dade4c"
+}
