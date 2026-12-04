@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-2c75f102d3a67489:1X",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Chaves B",
+      "away_team": "SC Maria da Fonte",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 82.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "b45dac6712fa3e21fb8d081251f07d092168313cf3ff6ed40ef5f6a3566d39d8"
+}

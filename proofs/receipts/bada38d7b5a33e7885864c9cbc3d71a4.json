@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-0930ee50e6b8a055:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T16:00:00+00:00",
+    "fixture": {
+      "home_team": "Renaissance Zemamra",
+      "away_team": "Wydad Casablanca",
+      "league": "Botola Pro"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "34fac8e59a6cc4b76b546a090cc880200e7dfb72ac3229260296cc3dc07581fd"
+}

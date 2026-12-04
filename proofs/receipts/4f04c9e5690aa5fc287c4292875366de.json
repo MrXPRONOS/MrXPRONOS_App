@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-cbacd61ddb660aeb:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:00:00+00:00",
+    "fixture": {
+      "home_team": "AC Vila Meã",
+      "away_team": "CDC Montalegre",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "2ce1f6a54be1feb83e7b8fb7c4fb5a9f037985474fbd7e75d074d6d4e4ae89e6"
+}

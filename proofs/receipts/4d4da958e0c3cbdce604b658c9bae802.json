@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-37f02f1219e2b156:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T13:00:00+00:00",
+    "fixture": {
+      "home_team": "Olympique Béja",
+      "away_team": "ES Métlaoui",
+      "league": "Tunisian Ligue Professionnelle 1"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "ac412ab9ec6d6b8764d43477cc365b8a0136f207ee2804899b5fcc805fe1eff8"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-20eeb963859d1ac4:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T16:00:00+00:00",
+    "fixture": {
+      "home_team": "Wiliete SC",
+      "away_team": "Atlético Petróleos de Luanda",
+      "league": "CAF Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.6,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "09bacf75b3ef5d38482f3e841ef8e5dd45c4bd2787416e7a125333bedd6ef073"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-c90069c9453c70ae:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T14:00:00+00:00",
+    "fixture": {
+      "home_team": "CD São Salvador",
+      "away_team": "Recreativo do Libolo",
+      "league": "Girabola"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "291216333b062636ccd2d6030396edaa4534fd6bf5e259c40896379e87023d84"
+}

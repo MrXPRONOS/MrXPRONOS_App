@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-24eb8a7205b8a860:1X",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T12:15:00+00:00",
+    "fixture": {
+      "home_team": "Salisbury",
+      "away_team": "Blackpool",
+      "league": "FA Cup"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 92.9,
+      "odds": 2.082,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "ebd1d7cbf27f4d0f50bb95e72fdf033f87d0d188059945f0f2a861baa8866b45"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-ebcf35e0a4bf0d93:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Barau FC",
+      "away_team": "Kano Pillars",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.7,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "bbd867bc96778117ed281ede34ac2dab3f2ff25612e5f4025dcc115cd1c7b844"
+}

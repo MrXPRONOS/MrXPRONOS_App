@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-943f23fef9dbfe7b:1X",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T12:30:00+00:00",
+    "fixture": {
+      "home_team": "Darmstadt 98",
+      "away_team": "Eintracht Braunschweig",
+      "league": "bl2"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 79.7,
+      "odds": 1.41,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "ce901a89194df9e2191e1c0159bc5af181957a07c7cc721f2f5f1b4b85cfbbf3"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-9d11a8e476c43884:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:00:00+00:00",
+    "fixture": {
+      "home_team": "CD Cinfães",
+      "away_team": "AD Machico",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "d17c3d9312dd7694014a7499125303eac1966d420ba4ee2b29178c2c4d44d98b"
+}

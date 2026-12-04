@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-893a449c1c60c6e8:X2",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:00:00+00:00",
+    "fixture": {
+      "home_team": "FC Vinhais",
+      "away_team": "SC Braga B",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "X2",
+      "type": "X2",
+      "confidence": 80.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "07bdd0f79bfe8e56423c9018c9c8020d2a4f0fc8fefbf9f63bf7cefb6b1ee43d"
+}

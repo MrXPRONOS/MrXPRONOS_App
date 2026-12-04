@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-4caf608eb75f1c3f:UNDER_35",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Kwara United",
+      "away_team": "Shooting Stars",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.4,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "623e201a36d502a6a0ef4a2300b8b4aedf7019924f01e4a6e3a0134d35eab0f6"
+}

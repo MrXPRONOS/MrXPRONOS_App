@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-34762b7412a482a4:1X",
+    "recorded_at_utc": "2026-12-04T19:56:53+00:00",
+    "kickoff_utc": "2026-12-06T15:45:00+00:00",
+    "fixture": {
+      "home_team": "NAC Breda",
+      "away_team": "FC Volendam",
+      "league": "Eerste Divisie"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "4ce12637bc9b74aaf9fa358c9b532d6d8d21bc23086c39f609a099bedaa31271"
+}
