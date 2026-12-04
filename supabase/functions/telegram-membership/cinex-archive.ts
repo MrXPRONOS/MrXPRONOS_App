@@ -18,7 +18,7 @@ const id=(x:any)=>String(x??"");
 const eq=(a:any,b:any)=>id(a)===id(b);
 const channel=(x:any)=>/^-100\d{6,}$/.test(id(x));
 const rows=(r:any)=>Array.isArray(r)?r:[];
-class Review extends Error {}
+export class Review extends Error {}
 async function db(table:string, query:Row={}, method="GET", data?:any, prefer="return=representation"):Promise<Row[]>{
  if(!TABLES.has(table)||!DB_URL||!DB_KEY)throw new Error("archive_database_unavailable");
  const u=new URL(DB_URL+"/rest/v1/"+(table==="events"?"cinex_manager_events":"cinex_archive_"+table));
@@ -803,57 +803,59 @@ export function nextArchiveCursor(payload:Row,i:number,total:number){
  const targets=payload.reconciliation_targets;
  return payload.radar_resume===true?total:Array.isArray(targets)?targets.find((n:number)=>n>i)??total:i+1;
 }
-async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
+// Dependencies are injectable for offline end-to-end orchestration tests.
+const archiveBatchDeps={owner,cas,routes,destinations,archiveGroupStep,canRetryArchive,send,clock:()=>Date.now()};
+export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row|undefined>{
  const plan=groupItems(s.payload.items||[]);
  let current=s,result={...s.payload.result,notes:[...(s.payload.result?.notes||[])]},authorized=false;
  const save=async(w:Row)=>{
-  const n=await cas(current,{payload:{...current.payload,work:w,result,continuation:null}});
+  const n=await d.cas(current,{payload:{...current.payload,work:w,result,continuation:null}});
   if(!n)throw new Review("Session modifiée pendant traitement.");
   current=n;
  };
  const handoff=async():Promise<Row|undefined>=>{
-  const n=await cas(current,{payload:{...current.payload,result,continuation:crypto.randomUUID()}});
+  const n=await d.cas(current,{payload:{...current.payload,result,continuation:crypto.randomUUID()}});
   if(!n)throw new Review("Relais du traitement impossible.");return n;
  };
  try{
-  if(!await owner(api,s.owner_id))throw new Review("Propriétaire non confirmé.");
+  if(!await d.owner(api,s.owner_id))throw new Review("Propriétaire non confirmé.");
   if(current.payload.rights_ack!==true)throw new Review("Confirme les droits de republication avant archivage.");
   authorized=true;
   const i=Number(current.payload.cursor||0);
   if(i>=plan.groups.length){
    const targets=current.payload.reconciliation_targets===undefined?archiveReconciliationTargets(result.notes,plan.groups.length):[];
    if(targets.length){
-    const n=await cas(current,{payload:{...current.payload,reconciliation_targets:targets,cursor:targets[0],work:null,result,continuation:crypto.randomUUID()}});
+    const n=await d.cas(current,{payload:{...current.payload,reconciliation_targets:targets,cursor:targets[0],work:null,result,continuation:crypto.randomUUID()}});
     if(!n)throw new Review("Relais de réconciliation impossible.");
     return n;
    }
-   const deferred=archiveDeferredNext(current.payload,Date.now(),true);
+   const deferred=archiveDeferredNext(current.payload,d.clock(),true);
    if(deferred){
-    if(!await canRetryArchive({...current,payload:{...current.payload,work:deferred.work}})){
+    if(!await d.canRetryArchive({...current,payload:{...current.payload,work:deferred.work}})){
      const parked=current.payload.deferred.map((x:Row)=>x.cursor===deferred.cursor?{...x,kind:"manual",manual_ready:false,reason:"Reçu incertain ; reprise bloquée."}:x);
-     const n=await cas(current,{payload:{...current.payload,deferred:parked,result,continuation:crypto.randomUUID()}});
+     const n=await d.cas(current,{payload:{...current.payload,deferred:parked,result,continuation:crypto.randomUUID()}});
      if(!n)throw new Review("Relais de finalisation impossible.");
      return n;
     }
-    const n=await cas(current,{payload:{...current.payload,cursor:deferred.cursor,work:deferred.work,radar_resume:true,continuation:crypto.randomUUID()}});
+    const n=await d.cas(current,{payload:{...current.payload,cursor:deferred.cursor,work:deferred.work,radar_resume:true,continuation:crypto.randomUUID()}});
     if(!n)throw new Review("Relais de finalisation impossible.");
     return n;
    }
    const remaining=Array.isArray(current.payload.deferred)?current.payload.deferred.length:0;
-   const final=await cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
-   if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final)===null)){
-    if(remaining)await cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
-    await send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final)!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu);
+   const final=await d.cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
+   if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final,d.clock())===null)){
+    if(remaining)await d.cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
+    await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu);
    }return;
   }
-  const g=plan.groups[i],source=(await routes()).find(x=>x.code===g.poster.category),d=(await destinations()).find(x=>x.code===source?.destination_code);
+  const g=plan.groups[i],source=(await d.routes()).find(x=>x.code===g.poster.category),d=(await d.destinations()).find(x=>x.code===source?.destination_code);
   if(!source||!d)throw new Review("Destination privée manquante.");
-  const r=await archiveGroupStep(api,source,d,g,s.batch_id,s.owner_id,current.payload.work,save);
+  const r=await d.archiveGroupStep(api,source,d,g,s.batch_id,s.owner_id,current.payload.work,save);
   if(r){
    for(const k of ["saved","removed","kept","already"])result[k]=(result[k]||0)+r[k];
    if(Array.isArray(current.payload.reconciliation_targets))result.notes=result.notes.filter((x:string)=>x!=="Affiche "+(i+1)+" : Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
    if(Array.isArray(r.notes))result.notes.push(...r.notes);
-   const n=await cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null,radar_resume:false,deferred:(current.payload.deferred||[]).filter((x:Row)=>x.cursor!==i)}});
+   const n=await d.cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null,radar_resume:false,deferred:(current.payload.deferred||[]).filter((x:Row)=>x.cursor!==i)}});
    if(!n)throw new Review("Session modifiée pendant traitement.");current=n;
   }
   return await handoff();
@@ -865,34 +867,34 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
    const i=Number(current.payload.cursor||0),existing=(current.payload.deferred||[]) as Row[];
    const old=existing.find(x=>x.cursor===i),attempts=Number(old?.attempts||0)+1;
    if(plan.groups[i]&&attempts<=16){
-    const deferred=[...existing.filter(x=>x.cursor!==i),{cursor:i,work:current.payload.work,attempts,next_at:Date.now()+30*60000}];
-    const n=await cas(current,{payload:{...current.payload,deferred,work:null,radar_resume:false,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),continuation:crypto.randomUUID()}});
+    const deferred=[...existing.filter(x=>x.cursor!==i),{cursor:i,work:current.payload.work,attempts,next_at:d.clock()+30*60000}];
+    const n=await d.cas(current,{payload:{...current.payload,deferred,work:null,radar_resume:false,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),continuation:crypto.randomUUID()}});
     if(n)return n;
    }
   }
   // A definite group-local error may be parked, but only after confirming
   // there is no in-flight or uncertain write to replay. Global holds and
   // ambiguous external outcomes still stop the whole worker.
-  if(authorized&&current.payload.rights_ack===true&&current.payload.work&&(e instanceof Review||classifyFailure(e)==="rejected")&&await canRetryArchive(current).catch(()=>false)){
+  if(authorized&&current.payload.rights_ack===true&&current.payload.work&&(e instanceof Review||classifyFailure(e)==="rejected")&&await d.canRetryArchive(current).catch(()=>false)){
    const i=Number(current.payload.cursor||0),existing=(current.payload.deferred||[]) as Row[];
    if(plan.groups[i]){
     const message=e instanceof Review?e.message:"Telegram a refusé l’opération.";
-    const deferred=[...existing.filter(x=>x.cursor!==i),{cursor:i,work:current.payload.work,kind:"manual",manual_ready:false,attempts:1,next_at:Date.now(),reason:message}];
-    const n=await cas(current,{payload:{...current.payload,deferred,work:null,radar_resume:false,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),continuation:crypto.randomUUID()}});
+    const deferred=[...existing.filter(x=>x.cursor!==i),{cursor:i,work:current.payload.work,kind:"manual",manual_ready:false,attempts:1,next_at:d.clock(),reason:message}];
+    const n=await d.cas(current,{payload:{...current.payload,deferred,work:null,radar_resume:false,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),continuation:crypto.randomUUID()}});
     if(n)return n;
    }
   }
   if(authorized&&e instanceof Review&&!current.payload.work&&current.payload.rights_ack===true){
    const i=Number(current.payload.cursor||0),g=plan.groups[i];
-   if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null}});if(n){current=n;return await handoff();}}
+   if(g){result.notes.push("Affiche "+(i+1)+" : "+e.message);const n=await d.cas(current,{payload:{...current.payload,result,cursor:nextArchiveCursor(current.payload,i,plan.groups.length),work:null}});if(n){current=n;return await handoff();}}
   }
   const message=e instanceof Review?e.message:e instanceof TelegramFailure?"Telegram a refusé "+e.method+" (code "+e.code+"). Aucun renvoi incertain.":"Interruption : aucun renvoi automatique ni suppression non vérifiée.";
-  const final=await cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes.filter((x:string)=>!archiveRadarUnavailable(x)),message]},continuation:null}});
+  const final=await d.cas(current,{state:"review",payload:{...current.payload,result:{...result,notes:[...result.notes.filter((x:string)=>!archiveRadarUnavailable(x)),message]},continuation:null}});
   if(final){
-   const auto=archiveAutomaticRetryAt(final);
+   const auto=archiveAutomaticRetryAt(final,d.clock());
    if(auto!==null){
-    if(!Number(final.payload.radar_retry_count||0))await send(api,s.owner_id,"⏳ CinéRadar indisponible. Copies et originaux conservés ; reprise automatique toutes les 30 minutes lorsque le service revient. Aucun nouveau transfert nécessaire.",MENU).catch(()=>{});
-   }else await send(api,s.owner_id,stateText(final)+"\nLes copies confirmées sont conservées. Aucun renvoi incertain.",MENU).catch(()=>{});
+    if(!Number(final.payload.radar_retry_count||0))await d.send(api,s.owner_id,"⏳ CinéRadar indisponible. Copies et originaux conservés ; reprise automatique toutes les 30 minutes lorsque le service revient. Aucun nouveau transfert nécessaire.",MENU).catch(()=>{});
+   }else await d.send(api,s.owner_id,stateText(final)+"\nLes copies confirmées sont conservées. Aucun renvoi incertain.",MENU).catch(()=>{});
   }
  }
 }
