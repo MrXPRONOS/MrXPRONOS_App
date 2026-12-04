@@ -557,6 +557,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    try{edit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover,reply_markup:markup});}
    catch(e){if(definite(e))await save({...work,phase:"refresh_private"});throw e;}
    if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,cover)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Actualisation de l’affiche privée non confirmée.");
+   await rememberKeyboard(edit).catch(()=>console.warn("cinex_private_keyboard_snapshot_failed"));
   }
   await save({...work,phase:"refresh_private",index:index+1});return null;
  }
@@ -576,6 +577,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   try{edit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:work.cover,reply_markup:markup});}
   catch(e){if(definite(e))await save({...work,phase:"finish"});throw e;}
   if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,work.cover)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Boutons privés non confirmés.");
+  await rememberKeyboard(edit).catch(()=>console.warn("cinex_private_keyboard_snapshot_failed"));
   await save({...work,phase:"confirm",index:0,private_urls:urls});return null;
  }
  if(work.phase==="confirm"){
@@ -788,6 +790,10 @@ async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:b
   // Read every distinct private cover, not only the first one.
   for(const cover of plan.covers){
    let live=await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true);
+   if(!Array.isArray(live.reply_markup?.inline_keyboard)){
+    const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+plan.destination,message_id:"eq."+cover,limit:1}))[0];
+    if(freshKeyboard(snapshot,{unique:plan.unique}))live={...live,reply_markup:snapshot.markup};
+   }
    if(!hasUrls(live,[url])){
     if(proofOnly||await setting("legacy_mutation_paused")!=="false"||!destRights.rights.edit)continue;
     const markup=legacyLinkMarkup(live.reply_markup,url);
@@ -796,7 +802,9 @@ async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:b
     const edit=await api("editMessageReplyMarkup",{chat_id:plan.destination,message_id:cover,reply_markup:markup});
     if(!eq(edit?.chat?.id,plan.destination)||!eq(edit?.message_id,cover)||media(edit)?.unique!==plan.unique||String(edit.caption||"")!==String(live.caption||"")||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Modification privée non confirmée ; aucun renvoi automatique.");
     // Re-read, do not manufacture the forward origin or the proof.
+    await rememberKeyboard(edit);
     live=await probeMedia(api,uid,plan.destination,cover,plan.unique,"poster",true);
+    if(!Array.isArray(live.reply_markup?.inline_keyboard)){const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+plan.destination,message_id:"eq."+cover,limit:1}))[0];if(freshKeyboard(snapshot,{unique:plan.unique}))live={...live,reply_markup:snapshot.markup};}
    }
    if(hasUrls(live,[url])&&legacyLinkMarkup(live.reply_markup,url))verified.set(cover,live);
   }
@@ -815,12 +823,13 @@ async function legacyPoster(api:Api,uid:number,chat:string,poster:number,apply:b
   let publicState="Non vérifié";
   if(verified.size===plan.covers.length){
    const live=await probeMedia(api,uid,chat,poster,plan.unique,"poster",true);
-   if(hasUrls(live,[url])&&legacyLinkMarkup(live.reply_markup,url))publicState="Lien confirmé";
+   const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+chat,message_id:"eq."+poster,limit:1}))[0];
+   const observed=legacyPosterKeyboard(live,snapshot,plan.unique);
+   if(observed&&hasUrls({reply_markup:observed},[url])&&legacyLinkMarkup(observed,url))publicState="Lien confirmé";
    else if(proofOnly||await setting("legacy_mutation_paused")!=="false")publicState="Modification suspendue";
    else if(!sourceRights.rights.edit)publicState="Droit de modification absent";
    else{
-    const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+chat,message_id:"eq."+poster,limit:1}))[0];
-    const old=legacyPosterKeyboard(live,snapshot,plan.unique),markup=legacyLinkMarkup(old||undefined,url);
+    const markup=legacyLinkMarkup(observed||undefined,url);
     if(!markup)publicState="Clavier inconnu ou lien concurrent ; conservé";
     else if(!sameLegacyManifest(plan,registered,await readManifest()))throw new Review("Le registre a changé ; aucune modification publique.");
     else{
@@ -1059,7 +1068,7 @@ async function serveDownload(api:Api,m:Row,key:string){
 export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const post=update.channel_post||update.edited_channel_post;
  if(post?.chat?.type==="channel"&&post.photo?.length){
-  if((await routes()).some(r=>eq(r.chat_id,post.chat.id))){
+  if((await routes()).some(r=>eq(r.chat_id,post.chat.id))||(await destinations()).some(r=>eq(r.chat_id,post.chat.id))){
    await rememberKeyboard(post);
   }
   return true;
