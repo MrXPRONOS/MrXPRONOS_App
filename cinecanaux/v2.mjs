@@ -195,8 +195,9 @@ async function getCatalog(env,{query='',types='',sort='relevant',limit=60,offset
  LEFT JOIN owned_channel_quality q ON q.channel_id=c.id
  WHERE c.status='approved' AND COALESCE(m.listing_status,'listed')='listed'
  AND COALESCE(f.private_channel,0)=? ORDER BY c.updated_at DESC LIMIT 2500`;
- const [pub,priv]=await Promise.all([cachedQuotaValue(env,"catalog",60000,()=>env.DB.prepare(catalogSql).bind(0).all()),env.DB.prepare(catalogSql).bind(1).all()]);
- const result={results:[...(pub.results||[]),...(priv.results||[])].sort((a,b)=>String(b.cache_updated_at||"").localeCompare(String(a.cache_updated_at||""))||a.id-b.id).slice(0,2500)};
+ const pub=await cachedQuotaValue(env,"catalog",60000,()=>env.DB.prepare(catalogSql.replace("private_channel,0)=?","private_channel,0)=0")).all());
+ const priv=await env.DB.prepare(catalogSql.replace("private_channel,0)=?","private_channel,0)=1")).all();
+ const result={results:[...new Map([...(pub.results||[]),...(priv.results||[])].map(c=>[c.id,c])).values()].sort((a,b)=>String(b.cache_updated_at||"").localeCompare(String(a.cache_updated_at||""))||a.id-b.id).slice(0,2500)};
  const rows=(result.results||[]).filter(c=>validListingLink(c)&&(!selected.length||selected.includes(c.content_type)||String(c.tags||'').split(',').some(t=>selected.includes(t))));
  const ranked=rows.map(c=>({c,score:rank(c,groups)})).filter(x=>x.score!==null);
  if(sort==='rated')ranked.sort((a,b)=>(Number(b.c.review_count)>=3?Number(b.c.rating):0)-(Number(a.c.review_count)>=3?Number(a.c.rating):0)||b.score-a.score);
