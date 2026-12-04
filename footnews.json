@@ -257,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -317,7 +317,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -415,7 +415,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -598,41 +598,6 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "f81969a7c1167a85",
-    "title": "OFFICIEL - Coupe de France : Reipertswiller - Lens aura lieu à Bollaert",
-    "summary": "Le RC Lens vient d'officialiser la tenue de son 32e de finale de Coupe de France contre l'US Reipertswiller au Stade Bollaert-Delelis. Attention cependant, c'est bien le club alsacien qui demeure l'hôte.",
-    "summary_short": "Le RC Lens vient d'officialiser la tenue de son 32e de finale de Coupe de France contre l'US Reipertswiller au Stade Bollaert-Delelis. Attention cependant, c'est bien le club alsacien qui demeure l'hôte.",
-    "content": "Le RC Lens vient d'officialiser la tenue de son 32e de finale de Coupe de France contre l'US Reipertswiller au Stade Bollaert-Delelis. Attention cependant, c'est bien le club alsacien qui demeure l'hôte.",
-    "paragraphs": [
-      "Le RC Lens vient d'officialiser la tenue de son 32e de finale de Coupe de France contre l'US Reipertswiller au Stade Bollaert-Delelis. Attention cependant, c'est bien le club alsacien qui demeure l'hôte."
-    ],
-    "key_points": [
-      "Le RC Lens vient d'officialiser la tenue de son 32e de finale de Coupe de France contre l'US Reipertswiller au Stade Bollaert-Delelis.",
-      "Attention cependant, c'est bien le club alsacien qui demeure l'hôte."
-    ],
-    "telegram_summary": "Le RC Lens vient d'officialiser la tenue de son 32e de finale de Coupe de France contre l'US Reipertswiller au Stade Bollaert-Delelis. Attention cependant, c'est bien le club alsacien qui demeure l'hôte.",
-    "link": "https://www.onzemondial.com/coupe-de-france/officiel-coupe-de-france-reipertswiller-lens-aura-lieu-a-bollaert-1013073",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/officiel-coupe-de-france-reipertswiller-lens-aura-lieu-a-bollaert-1013073",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f81969a7c1167a85",
-    "published": "2026-12-03T17:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013073/412060/1200-L-officiel-coupe-de-france-reipertswiller-lens-aura-lieu-bollaert.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013073/412060/1200-L-officiel-coupe-de-france-reipertswiller-lens-aura-lieu-bollaert.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "62ad611c50417297",
@@ -981,7 +946,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1024,6 +989,74 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "1a86ccdcbf2f9fc4",
+    "title": "ASSE : Cathro annonce une mauvaise nouvelle pour le choc contre Nancy",
+    "summary": "Ian Cathro, l'entraîneur de l'AS Saint-Étienne, a annoncé une mauvaise nouvelle en vue de la réception de l'AS Nancy-Lorraine ce samedi soir (20h) à Geoffroy-Guichard.",
+    "summary_short": "Ian Cathro, l'entraîneur de l'AS Saint-Étienne, a annoncé une mauvaise nouvelle en vue de la réception de l'AS Nancy-Lorraine ce samedi soir (20h) à Geoffroy-Guichard.",
+    "content": "Ian Cathro, l'entraîneur de l'AS Saint-Étienne, a annoncé une mauvaise nouvelle en vue de la réception de l'AS Nancy-Lorraine ce samedi soir (20h) à Geoffroy-Guichard.",
+    "paragraphs": [
+      "Ian Cathro, l'entraîneur de l'AS Saint-Étienne, a annoncé une mauvaise nouvelle en vue de la réception de l'AS Nancy-Lorraine ce samedi soir (20h) à Geoffroy-Guichard."
+    ],
+    "key_points": [
+      "Ian Cathro, l'entraîneur de l'AS Saint-Étienne, a annoncé une mauvaise nouvelle en vue de la réception de l'AS Nancy-Lorraine ce samedi soir (20h) à Geoffroy-Guichard."
+    ],
+    "telegram_summary": "Ian Cathro, l'entraîneur de l'AS Saint-Étienne, a annoncé une mauvaise nouvelle en vue de la réception de l'AS Nancy-Lorraine ce samedi soir (20h) à Geoffroy-Guichard.",
+    "link": "https://www.onzemondial.com/ligue-2/asse-cathro-annonce-une-mauvaise-nouvelle-pour-le-choc-contre-nancy-1013063",
+    "source_url": "https://www.onzemondial.com/ligue-2/asse-cathro-annonce-une-mauvaise-nouvelle-pour-le-choc-contre-nancy-1013063",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a86ccdcbf2f9fc4",
+    "published": "2026-12-04T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013063/412058/1200-L-asse-cathro-annonce-une-mauvaise-nouvelle-pour-le-choc-contre-nancy.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013063/412058/1200-L-asse-cathro-annonce-une-mauvaise-nouvelle-pour-le-choc-contre-nancy.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f6fb8fc78f458bf5",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (04/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-04-12-2026-547882.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-04-12-2026-547882.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f6fb8fc78f458bf5",
+    "published": "2026-12-04T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "d7fdb4d5bac603a7",
@@ -1318,7 +1351,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1684,7 +1717,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1745,7 +1778,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1907,7 +1940,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T05:39:59.666106+00:00"
+      "checked_at": "2026-12-04T06:10:08.027671+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2291,39 +2324,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "e6fea5e4e24ff488",
-    "title": "Mercato - ASSE : concurrence avec Strasbourg et deux cadors néerlandais pour un joueur de Toulouse ?",
-    "summary": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
-    "summary_short": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
-    "content": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
-    "paragraphs": [
-      "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat."
-    ],
-    "key_points": [
-      "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat."
-    ],
-    "telegram_summary": "Éliminé de la Coupe du monde U17 avec le Maroc, le jeune défenseur toulousain Adam Soudi suscite déjà l’intérêt de plusieurs clubs français et européens à quelques mois de la fin de son contrat.",
-    "link": "https://www.onzemondial.com/transferts/mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-neerlandais-pour-un-joueur-de-toulouse-1013084",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-neerlandais-pour-un-joueur-de-toulouse-1013084",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6fea5e4e24ff488",
-    "published": "2026-12-03T21:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013084/412064/1200-L-mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-nerlandais-pour-un-joueur-de-toulouse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013084/412064/1200-L-mercato-asse-concurrence-avec-strasbourg-et-deux-cadors-nerlandais-pour-un-joueur-de-toulouse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
