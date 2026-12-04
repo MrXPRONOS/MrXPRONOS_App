@@ -283,3 +283,16 @@ Deno.test("group-local errors are retried only by explicit request; uncertain wr
  equal(archiveDeferredEligible({...m,manual_ready:true,work:undefined}),false);
  equal(archiveDeferredEligible({work:{phase:"finish"}}),true);
 });
+
+
+import {archiveBatchFinished} from "./cinex-archive.ts";
+Deno.test("a fully archived batch with originals kept opens the next batch directly",()=>{
+ const items=[item(1,"poster","A"),item(2,"video","A"),item(3,"poster","B"),item(4,"video","B")];
+ const done={state:"partial",payload:{items,cursor:2,result:{saved:1,already:1,kept:2}}};
+ equal(archiveBatchFinished(done),true);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,deferred:[{cursor:0}]} }),false);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,result:{saved:1,kept:2}}}),false);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,cursor:1}}),false);
+ equal(archiveBatchFinished({...done,state:"review"}),false);
+ equal(archiveBatchFinished({...done,payload:{...done.payload,items:[...items,item(5,"video","C","-1001000000002")]}}),false);
+});
