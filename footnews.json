@@ -257,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -317,7 +317,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -415,7 +415,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -981,7 +981,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1024,6 +1024,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "fe661bee82a577a1",
+    "title": "Who has made Troy's Premier League team of the week?",
+    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "summary_short": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "content": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "paragraphs": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
+    ],
+    "key_points": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week."
+    ],
+    "telegram_summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx5y125y0rr7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe661bee82a577a1",
+    "published": "2026-12-04T00:04:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a50c/live/0cc33300-ef74-11f1-a094-5fdc692f3e33.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a50c/live/0cc33300-ef74-11f1-a094-5fdc692f3e33.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "97b912be1d98f78f",
@@ -1112,7 +1146,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1478,7 +1512,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1539,7 +1573,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1701,7 +1735,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2187,7 +2221,7 @@
       "source": "ESPN News API",
       "article_id": "50677888",
       "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:35:28Z",
+      "published": "2026-12-03T23:41:29Z",
       "score": 0.2,
       "matched_terms": [
         "enrique",
@@ -2203,7 +2237,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-03T23:41:22.792143+00:00"
+      "checked_at": "2026-12-04T00:11:00.418044+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2308,40 +2342,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "68df202e82d49003",
-    "title": "AJ Auxerre : Will Still charge violemment ses joueurs, \"les champions du monde pour se chercher des excuses\"",
-    "summary": "Actuel barragiste avec seulement 11 points remportés depuis le début de saison, l'AJ Auxerre peine à lancer une belle série en Ligue 1.",
-    "summary_short": "Actuel barragiste avec seulement 11 points remportés depuis le début de saison, l'AJ Auxerre peine à lancer une belle série en Ligue 1.",
-    "content": "Actuel barragiste avec seulement 11 points remportés depuis le début de saison, l'AJ Auxerre peine à lancer une belle série en Ligue 1.",
-    "paragraphs": [
-      "Actuel barragiste avec seulement 11 points remportés depuis le début de saison, l'AJ Auxerre peine à lancer une belle série en Ligue 1."
-    ],
-    "key_points": [
-      "Actuel barragiste avec seulement 11 points remportés depuis le début de saison, l'AJ Auxerre peine à lancer une belle série en Ligue 1."
-    ],
-    "telegram_summary": "Actuel barragiste avec seulement 11 points remportés depuis le début de saison, l'AJ Auxerre peine à lancer une belle série en Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-will-still-charge-violemment-ses-joueurs-les-champions-du-monde-pour-se-chercher-des-excuses-547858.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-aj-auxerre-will-still-charge-violemment-ses-joueurs-les-champions-du-monde-pour-se-chercher-des-excuses-547858.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68df202e82d49003",
-    "published": "2026-12-03T20:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240930091802-8706.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240930091802-8706.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
