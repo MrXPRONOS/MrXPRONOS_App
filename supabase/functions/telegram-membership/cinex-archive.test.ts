@@ -243,3 +243,43 @@ Deno.test("only exact skipped groups are revisited once, not unrelated errors",(
  equal(archiveReconciliationTargets([],4),[]);
  equal(archiveReconciliationTargets(null,4),[]);
 });
+
+
+import {archiveSuggestedDestination,safeRadarCheckpoint,archiveDeferredNext,archiveDeferredEligible,nextArchiveCursor} from "./cinex-archive.ts";
+Deno.test("only unambiguous approved aliases use an existing distinct library",()=>{
+ const ds=[{code:"anime",chat_id:"-1001000000002"},{code:"films",chat_id:"-1001000000003"},{code:"series",chat_id:"-1001000000004"}];
+ const source={chat_id:"-1001000000001",destination_code:null};
+ equal(archiveSuggestedDestination({...source,code:"anime_zone"},ds),"anime");
+ equal(archiveSuggestedDestination({...source,code:"hollywood_fr"},ds),"films");
+ equal(archiveSuggestedDestination({...source,code:"anime_zone",destination_code:"series"},ds),"series");
+ for(const code of ["africa_cine","cine_zone","fichiers_cloud","kdrama_zone","unknown"])equal(archiveSuggestedDestination({...source,code},ds),null);
+ equal(archiveSuggestedDestination({...source,chat_id:ds[0].chat_id,code:"anime_zone"},ds),null);
+ equal(archiveSuggestedDestination({...source,code:"anime_zone"},[]),null);
+});
+Deno.test("Radar checkpoints are deferred independently and resume only when due",()=>{
+ const clock=Date.parse("2026-12-04T07:00:00Z");
+ const items=[item(1,"poster","A"),item(2,"video","A"),item(3,"poster","B"),item(4,"video","B"),item(5,"poster","C"),item(6,"video","C")];
+ const a={cursor:0,work:{phase:"finish",cover:10},attempts:1,next_at:clock+30000};
+ const b={cursor:1,work:{phase:"refresh_private"},attempts:2,next_at:clock};
+ const p={rights_ack:true,items,cursor:3,deferred:[a,b]};
+ equal(nextArchiveCursor({},0,3),1);
+ equal(nextArchiveCursor({radar_resume:true},0,3),3);
+ equal(archiveDeferredNext(p,clock,true)?.cursor,1);
+ equal(archiveDeferredNext({...p,deferred:[a]},clock,true),undefined);
+ equal(archiveAutomaticRetryAt({state:"review",payload:p},clock),clock);
+ equal(archiveAutomaticRetryAt({state:"review",payload:{...p,deferred:[a]}},clock),clock+30000);
+ equal(archiveDeferredNext({...p,work:{phase:"video"}},clock,true),undefined);
+ equal(archiveDeferredNext({...p,rights_ack:false},clock,true),undefined);
+ equal(archiveDeferredNext({...p,deferred:[{...b,attempts:16}]},clock,true),undefined);
+ equal(archiveDeferredNext({...p,deferred:[{...b,cursor:3}]},clock,true),undefined);
+ for(const phase of ["cover_inflight","finish_inflight","public_inflight","delete_inflight","video","delete"])equal(safeRadarCheckpoint({phase}),false);
+ equal(safeRadarCheckpoint({phase:"finish",radar_url:"existing"}),false);
+});
+Deno.test("group-local errors are retried only by explicit request; uncertain writes stay blocked",()=>{
+ const m={kind:"manual",manual_ready:false,work:{phase:"video"}};
+ equal(archiveDeferredEligible(m),false);
+ equal(archiveDeferredEligible({...m,manual_ready:true}),true);
+ equal(archiveDeferredEligible({...m,manual_ready:true,work:{phase:"cover_inflight"}}),false);
+ equal(archiveDeferredEligible({...m,manual_ready:true,work:undefined}),false);
+ equal(archiveDeferredEligible({work:{phase:"finish"}}),true);
+});
