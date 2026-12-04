@@ -848,9 +848,9 @@ export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row
     await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu);
    }return;
   }
-  const g=plan.groups[i],source=(await d.routes()).find(x=>x.code===g.poster.category),d=(await d.destinations()).find(x=>x.code===source?.destination_code);
-  if(!source||!d)throw new Review("Destination privée manquante.");
-  const r=await d.archiveGroupStep(api,source,d,g,s.batch_id,s.owner_id,current.payload.work,save);
+  const g=plan.groups[i],source=(await d.routes()).find(x=>x.code===g.poster.category),dest=(await d.destinations()).find(x=>x.code===source?.destination_code);
+  if(!source||!dest)throw new Review("Destination privée manquante.");
+  const r=await d.archiveGroupStep(api,source,dest,g,s.batch_id,s.owner_id,current.payload.work,save);
   if(r){
    for(const k of ["saved","removed","kept","already"])result[k]=(result[k]||0)+r[k];
    if(Array.isArray(current.payload.reconciliation_targets))result.notes=result.notes.filter((x:string)=>x!=="Affiche "+(i+1)+" : Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
