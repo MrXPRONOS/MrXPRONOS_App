@@ -236,8 +236,10 @@ export function bundleManifest(records:Row[]){
 }
 async function radarDb(sql:string,params:any[]=[]):Promise<Row[]>{
  if(!CF)throw new Review("Registre CinéRadar non configuré.");
- const r=await fetch("https://api.cloudflare.com/client/v4/accounts/9c86118191b804d91b5f5b2c89114999/d1/database/fa8b5009-bc1a-4a6e-b143-7a487c7297a5/query",{method:"POST",headers:{Authorization:"Bearer "+CF,"Content-Type":"application/json"},body:JSON.stringify({sql,params:params.map(String)}),signal:AbortSignal.timeout(12000)});
- const p=await r.json();if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review("Registre CinéRadar indisponible.");
+ let r:Response,p:Row;
+ try{r=await fetch("https://api.cloudflare.com/client/v4/accounts/9c86118191b804d91b5f5b2c89114999/d1/database/fa8b5009-bc1a-4a6e-b143-7a487c7297a5/query",{method:"POST",headers:{Authorization:"Bearer "+CF,"Content-Type":"application/json"},body:JSON.stringify({sql,params:params.map(String)}),signal:AbortSignal.timeout(12000)});p=await r.json();}
+ catch(e){if(/^SELECT\s/i.test(sql))throw new Review(RADAR_REGISTRY_OUTAGE);throw e;}
+ if(!r.ok||!p.success||!p.result?.[0]?.success)throw new Review(RADAR_REGISTRY_OUTAGE);
  return p.result[0].results||[];
 }
 export async function checkBundleAccess(api:Api,chats:string[]){
@@ -450,13 +452,13 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   }
   const recovery=previous.filter(r=>r.stage==="saved"&&r.proof?.private_ready!==true);
   if(recovery.length){
-   if(recovery.length!==previous.length||recovery.some(r=>!recoverableArchiveCopy(r,p,annotated,dest.chat_id))||new Set(recovery.map(r=>r.archive_photo)).size!==1||annotated.length!==recovery.length||new Set(recovery.map(r=>r.archive_video)).size!==recovery.length)throw new Review("Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
-   // Re-read exact private messages, without any new media copy.
+   if(recovery.some(r=>!recoverableArchiveCopy(r,p,annotated,dest.chat_id))||new Set(recovery.map(r=>r.archive_photo)).size!==1||new Set(previous.map(r=>r.archive_video)).size!==previous.length||new Set(previous.map(r=>r.source_unique)).size!==previous.length)throw new Review("Archive antérieure incertaine ou destination différente : réconciliation nécessaire.");
+   // Recover only exact owner-selected files; other proven files and new
+   // attachments can share the group. No receipt is promoted by this read.
    await probeMedia(api,uid,dest.chat_id,recovery[0].archive_photo,p.unique,"poster",false);
    for(const r of recovery)await probeMedia(api,uid,dest.chat_id,r.archive_video,r.source_unique,"video",false);
-   await save({phase:"finish",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,labels:Object.fromEntries(annotated.map((v:Row)=>[String(v.source_message),v.label])),pending:[],prior:recovery.map(r=>r.source_message),recovered:recovery.map(r=>({source_message:r.source_message,source_unique:r.source_unique,archive_photo:r.archive_photo,archive_video:r.archive_video,batch_id:r.proof.batch_id})),cover:recovery[0].archive_photo,already:recovery.length,index:0,notes:[]});return null;
   }
-  const plan=planArchiveAdditions(previous,annotated,dest.chat_id);
+  const plan=planArchiveAdditions(previous.map(r=>recovery.includes(r)?{...r,proof:{...r.proof,private_ready:true}}:r),annotated,dest.chat_id);
   const pending=plan.pending;
   if(pending.length){
    const unique=pending.map(v=>String(v.unique||""));
@@ -468,7 +470,8 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const expected=Number(p.expected_count||0),allLabels=[...new Set([...previous.map(r=>r.label).filter(Boolean),...annotated.map((v:Row)=>v.label)])] as string[];
   const absent=missingArchiveLabels(allLabels,expected);
   const notes=absent.length?["Épisodes/parties non recensés : "+absent.slice(0,20).join(", ")]:[];
-  const w={phase:pending.length?"cover":"refresh_private",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,labels:Object.fromEntries(annotated.map((v:Row)=>[String(v.source_message),v.label])),pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),already:plan.already.length,index:0,notes};
+  const recovered=recovery.map(r=>({source_message:r.source_message,source_unique:r.source_unique,archive_photo:r.archive_photo,archive_video:r.archive_video,batch_id:r.proof.batch_id}));
+  const w={phase:recovery.length?(pending.length?"video":"finish"):pending.length?"cover":"refresh_private",source:id(source.chat_id),dest:id(dest.chat_id),poster:p.source_message,unique:p.unique,labels:Object.fromEntries(annotated.map((v:Row)=>[String(v.source_message),v.label])),pending:pending.map(v=>v.source_message),prior:previous.map(r=>r.source_message),recovered,...(recovery.length?{cover:recovery[0].archive_photo}:{}),already:plan.already.length,index:0,notes};
   await save(w);return null;
  }
  if(!eq(work.source,source.chat_id)||!eq(work.dest,dest.chat_id)||!eq(work.poster,p.source_message)||work.unique!==p.unique)throw new Review("La route d’archivage a changé ; aucun nouvel envoi.");
@@ -558,6 +561,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    // Newly copied private covers were created without any keyboard; an earlier
    // uncertain edit is not accepted by the recovery predicate.
    if(Array.isArray(live.reply_markup?.inline_keyboard))markup=replaceArchiveMarkup(live.reply_markup,buttons,selected);
+   else if(selected.some(r=>eq(r.archive_photo,work.cover)&&r.proof?.private_ready===true))throw new Review("Clavier privé existant non relu ; aucune modification.");
   }
   await save({...work,phase:"finish_inflight"});
   let edit:Row;
