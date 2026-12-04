@@ -194,7 +194,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-04T23:10:02.204516+00:00"
+      "checked_at": "2026-12-04T23:40:05.047071+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -710,6 +710,100 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "116db755f60c6d42",
+    "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+    "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+    "summary_short": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+    "content": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+    "paragraphs": [
+      "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup."
+    ],
+    "key_points": [
+      "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup."
+    ],
+    "telegram_summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=116db755f60c6d42",
+    "published": "2026-12-04T23:36:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4078/live/198b1330-f02f-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d2f99f6cf6a61cf3",
+    "title": "Chelsea : Xabi Alonso conservé même dans la tempête ?",
+    "summary": "Chelsea est mal en point sportivement mais devrait conserver Xabi Alonso à son poste.",
+    "summary_short": "Chelsea est mal en point sportivement mais devrait conserver Xabi Alonso à son poste.",
+    "content": "Chelsea est mal en point sportivement mais devrait conserver Xabi Alonso à son poste.",
+    "paragraphs": [
+      "Chelsea est mal en point sportivement mais devrait conserver Xabi Alonso à son poste."
+    ],
+    "key_points": [
+      "Chelsea est mal en point sportivement mais devrait conserver Xabi Alonso à son poste."
+    ],
+    "telegram_summary": "Chelsea est mal en point sportivement mais devrait conserver Xabi Alonso à son poste.",
+    "link": "https://www.onzemondial.com/premier-league/chelsea-xabi-alonso-conserve-meme-dans-la-tempete-1013226",
+    "source_url": "https://www.onzemondial.com/premier-league/chelsea-xabi-alonso-conserve-meme-dans-la-tempete-1013226",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2f99f6cf6a61cf3",
+    "published": "2026-12-04T23:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013226/412096/1200-L-chelsea-xabi-alonso-conserv-mme-dans-la-tempte.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013226/412096/1200-L-chelsea-xabi-alonso-conserv-mme-dans-la-tempte.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50684819",
+      "url": "https://www.espn.com/soccer/story/_/id/50684819/chelsea-xabi-alonso-premier-league-manager",
+      "published": "2026-12-04T16:01:24Z",
+      "score": 0.214,
+      "matched_terms": [
+        "alonso",
+        "chelsea",
+        "xabi"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Chelsea"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-04T23:40:05.047071+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "56ecb3bcb686f7a8",
@@ -1548,7 +1642,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T23:10:02.204516+00:00"
+      "checked_at": "2026-12-04T23:40:05.047071+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1816,7 +1910,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-04T23:10:02.204516+00:00"
+      "checked_at": "2026-12-04T23:40:05.047071+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2086,75 +2180,6 @@
     "published": "2026-12-04T20:51:47+00:00",
     "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/moscardo-bresil.jpg",
     "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/moscardo-bresil.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9019bcc8daa05371",
-    "title": "Bristol Rovers appoint Evatt as boss",
-    "summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-    "summary_short": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-    "content": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-    "paragraphs": [
-      "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal."
-    ],
-    "key_points": [
-      "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal."
-    ],
-    "telegram_summary": "Bristol Rovers appoint Ian Evatt as their new head coach on a one-and-a-half-year deal.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9vg26kzxrpvo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9019bcc8daa05371",
-    "published": "2026-12-04T20:48:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d8b/live/af1ab240-f023-11f1-baaf-215dc37ff506.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "3af4a17b183291f5",
-    "title": "Cristiano Ronaldo Jr inscrit un doublé spectaculaire avec Al Nassr",
-    "summary": "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite. Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)",
-    "summary_short": "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite. Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)",
-    "content": "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite. Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)",
-    "paragraphs": [
-      "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite. Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)"
-    ],
-    "key_points": [
-      "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite.",
-      "Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)"
-    ],
-    "telegram_summary": "Cristiano Ronaldo Jr continue de faire parler de lui en Arabie saoudite. Ce vendredi, le fils aîné de la star portugaise a signé un doublé avec les U17 d’Al Nassr face à Al-Fateh (2-2), dans le (…)",
-    "link": "https://www.footmercato.net/a1483976953386971607-cristiano-ronaldo-jr-inscrit-un-double-spectaculaire-avec-al-nassr",
-    "source_url": "https://www.footmercato.net/a1483976953386971607-cristiano-ronaldo-jr-inscrit-un-double-spectaculaire-avec-al-nassr",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3af4a17b183291f5",
-    "published": "2026-12-04T20:31:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ronaldo-jr-portugal.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ronaldo-jr-portugal.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
