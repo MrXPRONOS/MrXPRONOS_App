@@ -296,3 +296,55 @@ Deno.test("a fully archived batch with originals kept opens the next batch direc
  equal(archiveBatchFinished({...done,state:"review"}),false);
  equal(archiveBatchFinished({...done,payload:{...done.payload,items:[...items,item(5,"video","C","-1001000000002")]}}),false);
 });
+
+
+import {processBatch,Review,archivePhaseRetryable} from "./cinex-archive.ts";
+Deno.test("offline batch orchestration: Radar outage on A does not block B, then A finalizes without another copy",async()=>{
+ type R=Record<string,any>;
+ let clock=Date.parse("2026-12-04T08:00:00Z"),available=false,copies=0;
+ const items=[{...item(1,"poster","A"),category:"films"},item(2,"video","A"),{...item(3,"poster","B"),category:"films"},item(4,"video","B")];
+ let row:R={owner_id:42,batch_id:"batch",revision:0,state:"running",updated_at:new Date(clock).toISOString(),payload:{items,rights_ack:true,cursor:0,result:{saved:0,already:0,kept:0,removed:0,notes:[]},deferred:[]}};
+ const messages:string[]=[];
+ const api=async()=>{throw Error("No Telegram or network calls allowed in this test");};
+ const deps={
+  owner:async()=>true,
+  cas:async(old:R,change:R)=>{equal(old.revision,row.revision);row={...row,...structuredClone(change),revision:row.revision+1,updated_at:new Date(clock).toISOString()};return structuredClone(row);},
+  routes:async()=>[{code:"films",destination_code:"films"}],
+  destinations:async()=>[{code:"films"}],
+  canRetryArchive:async(s:R)=>archivePhaseRetryable(s.payload.work),
+  send:async(_api:unknown,_uid:unknown,message:string)=>{messages.push(message);},
+  clock:()=>clock,
+  archiveGroupStep:async(_api:unknown,_source:R,_dest:R,g:R,_batch:string,_uid:number,w:R|undefined,save:(w:R)=>Promise<void>)=>{
+   if(!w){copies++;await save({phase:"finish",poster:g.poster.source_message,cover:g.poster.source_message+100});return null;}
+   if(g.poster.source_message===1&&!available)throw new Review("Registre CinéRadar indisponible.");
+   return {saved:1,already:0,removed:0,kept:1,notes:[]};
+  }
+ };
+ const drain=async()=>{for(let i=0;i<30&&row.state==="running";i++)await processBatch(api,structuredClone(row),deps);};
+ await drain();
+ equal(row.state,"review");equal(row.payload.cursor,2);equal(row.payload.result.saved,1);
+ equal(row.payload.deferred.length,1);equal(copies,2);
+ equal(messages.length,1);
+ clock+=30*60000;available=true;
+ row={...row,state:"running"};
+ await drain();
+ equal(row.state,"partial");equal(row.payload.result.saved,2);equal(row.payload.result.kept,2);
+ equal(row.payload.deferred.length,0);equal(copies,2);equal(messages.length,2);
+});
+Deno.test("offline batch orchestration: uncertain write is never queued or replayed",async()=>{
+ type R=Record<string,any>;
+ let row:R={owner_id:42,batch_id:"batch",revision:0,state:"running",payload:{items:[{...item(1,"poster","A"),category:"films"},item(2,"video","A")],rights_ack:true,cursor:0,result:{notes:[]},deferred:[]}};
+ const deps={
+  owner:async()=>true,
+  cas:async(old:R,change:R)=>{equal(old.revision,row.revision);row={...row,...structuredClone(change),revision:row.revision+1};return structuredClone(row);},
+  routes:async()=>[{code:"films",destination_code:"films"}],destinations:async()=>[{code:"films"}],
+  canRetryArchive:async(s:R)=>archivePhaseRetryable(s.payload.work),
+  send:async()=>{},clock:()=>Date.now(),
+  archiveGroupStep:async(_a:unknown,_b:R,_c:R,_g:R,_batch:string,_uid:number,_work:R|undefined,save:(w:R)=>Promise<void>)=>{
+   await save({phase:"finish_inflight"});throw new Review("Boutons privés non confirmés.");
+  }
+ };
+ await processBatch(async()=>{throw Error("network disabled");},structuredClone(row),deps);
+ equal(row.state,"review");equal(row.payload.work.phase,"finish_inflight");equal(row.payload.deferred,[]);
+ equal(archiveAutomaticRetryAt(row),null);
+});
