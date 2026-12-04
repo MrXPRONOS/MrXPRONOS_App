@@ -241,8 +241,9 @@ async function radarDb(sql:string,params:any[]=[]):Promise<Row[]>{
  return p.result[0].results||[];
 }
 export async function checkBundleAccess(api:Api,chats:string[]){
- const health=await fetch("https://cinecanaux-bot.cinecanaux-xpronos.workers.dev/health",{signal:AbortSignal.timeout(7000)});
- const deployed=await health.json();
+ let health:Response,deployed:Row;
+ try{health=await fetch("https://cinecanaux-bot.cinecanaux-xpronos.workers.dev/health",{signal:AbortSignal.timeout(7000)});deployed=await health.json();}
+ catch{throw new Review(RADAR_OUTAGE);}
  if(!health.ok||deployed?.archiveBundles!==true||deployed?.database!==true)throw new Review("La livraison groupée CinéRadar n’est pas encore active.");
  const config=(await radarDb("SELECT radar_bot_id FROM cine_private_stock_config WHERE singleton=1 AND ready=1"))[0];
  if(!Number.isSafeInteger(Number(config?.radar_bot_id))||Number(config.radar_bot_id)<=0)throw new Review("Identité CinéRadar non vérifiée.");
@@ -385,7 +386,7 @@ export function safeRadarCheckpoint(work:Row|undefined){
 export function archiveDeferredNext(payload:Row,clock=Date.now(),dueOnly=false):Row|undefined{
  if(payload?.rights_ack!==true||payload.work||!Array.isArray(payload.deferred))return undefined;
  const total=groupItems(payload.items||[]).groups.length;
- return payload.deferred.filter((x:Row)=>Number.isInteger(x.cursor)&&x.cursor>=0&&x.cursor<total&&safeRadarCheckpoint(x.work)&&Number.isInteger(x.attempts)&&x.attempts>=1&&x.attempts<=16&&Number.isFinite(x.next_at)&&(!dueOnly||x.next_at<=clock)&&x.attempts<16).sort((a:Row,b:Row)=>a.next_at-b.next_at||a.cursor-b.cursor)[0];
+ return payload.deferred.filter((x:Row)=>Number.isInteger(x.cursor)&&x.cursor>=0&&x.cursor<total&&safeRadarCheckpoint(x.work)&&Number.isInteger(x.attempts)&&x.attempts>=1&&x.attempts<16&&Number.isFinite(x.next_at)&&(!dueOnly||x.next_at<=clock)).sort((a:Row,b:Row)=>a.next_at-b.next_at||a.cursor-b.cursor)[0];
 }
 export function archiveAutomaticRetryAt(s:Row,clock=Date.now()):number|null{
  const p=s.payload,w=p?.work,n=Number(p?.radar_retry_count||0);
@@ -766,7 +767,7 @@ async function closeBatch(api:Api,s:Row){
  const codes=new Set<string>(plan.groups.filter(g=>g.videos.length).map(g=>String(g.poster.category)));
  const sourceList=await ensureArchiveRoutes(api,await routes(),codes);
  const missing=[...codes].filter(c=>!sourceList.find(r=>r.code===c)?.destination_code);
- const payload={...s.payload,rights_ack:true,work:null,missing,deferred:[],radar_retry_count:0,reconciliation_targets:undefined,radar_resume:undefined,result:{saved:0,removed:0,kept:0,already:0,notes:plan.orphans.length?["Vidéos sans affiche : "+plan.orphans.length]:[]},cursor:0,continuation:missing.length?null:crypto.randomUUID()};
+ const payload={...s.payload,rights_ack:true,work:null,missing,deferred:[],deferred_notice_sent:false,radar_retry_count:0,reconciliation_targets:undefined,radar_resume:undefined,result:{saved:0,removed:0,kept:0,already:0,notes:plan.orphans.length?["Vidéos sans affiche : "+plan.orphans.length]:[]},cursor:0,continuation:missing.length?null:crypto.randomUUID()};
  const n=await cas(s,{state:missing.length?"choosing":"running",payload});
  if(!n){await send(api,s.owner_id,"Le lot a changé. Réessaie /terminer.",MENU);return;}
  if(missing.length)await nextChoice(api,n);else await launch(api,n);
@@ -816,7 +817,10 @@ async function processBatch(api:Api,s:Row):Promise<Row|undefined>{
    }
    const remaining=Array.isArray(current.payload.deferred)?current.payload.deferred.length:0;
    const final=await cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
-   if(final)await send(api,s.owner_id,(remaining?"⏳ Copies conservées — finalisation CinéRadar en attente.":"✅ Traitement terminé.")+"\n"+stateText(final),MENU);return;
+   if(final&&(!remaining||!current.payload.deferred_notice_sent)){
+    if(remaining)await cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
+    await send(api,s.owner_id,(remaining?"⏳ Copies conservées — finalisation CinéRadar en attente.":"✅ Traitement terminé.")+"\n"+stateText(final),managerMenu);
+   }return;
   }
   const g=plan.groups[i],source=(await routes()).find(x=>x.code===g.poster.category),d=(await destinations()).find(x=>x.code===source?.destination_code);
   if(!source||!d)throw new Review("Destination privée manquante.");
@@ -957,14 +961,14 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  }
  if(["/start","/menu"].includes(action)){await send(api,uid,"🎬 CINÉX — MENU PRINCIPAL\n📦 Archivage : transfère une affiche puis le ou les fichiers associés.\nTermine le lot pour le traiter.",MENU);return true;}
  if(String(action).startsWith("arc:new:")){
-  if(s?.payload?.deferred?.length||s?.payload?.work&&!archivePhaseRetryable(s.payload.work)){await send(api,uid,"Lot conservé : une finalisation ou une écriture incertaine reste à contrôler.",MENU);return true;}
+  if(s?.payload?.deferred?.length||s?.payload?.work){await send(api,uid,"Lot conservé : une finalisation ou une écriture incertaine reste à contrôler.",MENU);return true;}
   if(!s||!["partial","review"].includes(s.state)||String(action).split(":")[2]!==s.batch_id.slice(0,8)){await send(api,uid,"Menu expiré.",MENU);return true;}
   const n=await cas(s,{batch_id:crypto.randomUUID(),state:"collecting",payload:{items:[],opened:m.message_id,result:{},rights_ack:false}});
   if(n)await send(api,uid,"Nouveau lot ouvert. Transfère chaque affiche puis ses fichiers (vidéos ou documents) dont tu possèdes les droits. Les archives sont conservées telles quelles.",MENU);return true;
  }
  if(action==="/archivage"){
   if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
-  if(s?.state==="review"&&(archiveAutomaticRetryAt(s)!==null||s.payload.deferred?.length)){await send(api,uid,"⏳ Copies conservées. Finalisation CinéRadar en attente ; aucun nouveau transfert nécessaire.",MENU);return true;}
+  if(s?.state==="review"&&(archiveAutomaticRetryAt(s)!==null||s.payload.deferred?.length||s.payload.work)){await send(api,uid,"Lot conservé. "+(archiveAutomaticRetryAt(s)!==null?"Finalisation CinéRadar en attente.":"Consulte /statut_archivage ; aucun nouveau transfert nécessaire."),MENU);return true;}
   if(s?.state==="partial"||s?.state==="review"){await send(api,uid,"Ton ancien lot est conservé. Termine et archive pour reprendre une étape sûre, ou ouvre un nouveau lot.",{inline_keyboard:[[{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
   const payload={items:[],opened:m.message_id,result:{},rights_ack:false};
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
