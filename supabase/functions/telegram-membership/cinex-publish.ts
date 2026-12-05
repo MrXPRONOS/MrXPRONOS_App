@@ -1,7 +1,7 @@
 import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists, inferContentCategory, suggestedDraftTargets, nextUtcTime, schedulingChoices, archiveMediaDiagnostic, webhookHealth, schedulerHealth, bundleRegistryHealth, shouldRunDailyHealth, validDraftSchedule, verifiedPostingMember, suggestedContentLists, canRestartPreflight, scheduledPreflightNeeded, workspaceNavigation, publicationSnapshotStillAllowed } from "./cinex-manager-ui.ts";
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
-import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
+import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner, durableNotice, drainNotices } from "./cinex-control.ts";
 import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
@@ -955,7 +955,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   const receipts=await db("receipts",{job_id:"eq."+old.id,limit:1});
   const retry=canRestartPreflight(old,receipts);
   const changed=await db("jobs",{id:"eq."+old.id,state:"eq.running",cursor:"eq."+old.cursor,updated_at:"eq."+old.updated_at},"PATCH",{state:retry?"queued":"review",...(retry?{run_at:now(),stats:{...old.stats,interrupted_preflight:Number(old.stats?.interrupted_preflight||0)+1}}:{stats:{...old.stats,notes:[...(old.stats?.notes||[]),"Interruption détectée ; reçus conservés."]}}),updated_at:now()});
-  if(changed.length===1&&!retry&&await owner(api,old.owner_id))await say(api,old.owner_id,"⚠️ Lot interrompu ; aucun renvoi automatique.",kb([[btn("Voir le lot","pub:job:"+old.id)]])).catch(()=>console.warn("cinex_review_notice_uncertain"));
+  if(changed.length===1&&!retry&&await owner(api,old.owner_id))await durableNotice(api,"job:"+old.id+":interrupted:"+old.cursor,old.owner_id,"⚠️ Lot interrompu ; aucun renvoi automatique.",kb([[btn("Voir le lot","pub:job:"+old.id)]])).catch(()=>console.warn("cinex_review_notice_uncertain"));
  }
  await db("expiry",{state:"eq.running",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString()},"PATCH",{state:"review",updated_at:now()});
  await expire(api);
@@ -996,13 +996,13 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     if((e instanceof RetryRead||!(e instanceof Review)&&classifyFailure(e)==="uncertain")&&await deferRead(j,stats,"preflight:"+idx))return;
     stats.notes.push(e instanceof Review?e.message:"Prévol indisponible.");
     await updateJob(j,{state:"review",stats});
-    if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats});else await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
+    if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats});else await durableNotice(api,"job:"+j.id+":preflight_rejected:"+j.updated_at.replace(/[^a-z0-9]/gi,""),j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
    }
    if(stats.auto_confirm){if(stats.scheduled_at&&Date.now()-Date.parse(stats.scheduled_at)>15*60000){stats.schedule_late=true;throw new Review("Prévol terminé avec plus de 15 minutes de retard ; reprogramme ce lot.");}if(stats.scheduled_at&&!stats.due_rechecked&&Date.parse(stats.scheduled_at)<=Date.now()){stats.due_rechecked=true;stats.notes.push("Prévol terminé dans la tolérance de 15 minutes après l’horaire prévu.");}stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,run_at:stats.due_rechecked?now():stats.scheduled_at||now(),stats});if(!stats.scheduled_at||stats.due_rechecked)return j.id;return;}
    if(stats.campaign_id){stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,stats});return j.id;}
    stats.phase="preflight_ready";stats.preflight_at=now();
    await updateJob(j,{state:"queued",paused:true,stats});
-   await say(api,j.owner_id,"✅ Prévol réussi : "+plan.length+" destinations vérifiées"+(j.config.mode==="smart"?", connexion CineRadar confirmée":"")+". Aucune diffusion n’a encore eu lieu.",kb([[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)],[btn("Annuler","pub:canceljob:"+j.id)]]));
+   await durableNotice(api,"job:"+j.id+":preflight_ready:"+j.updated_at.replace(/[^a-z0-9]/gi,""),j.owner_id,"✅ Prévol réussi : "+plan.length+" destinations vérifiées"+(j.config.mode==="smart"?", connexion CineRadar confirmée":"")+". Aucune diffusion n’a encore eu lieu.",kb([[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)],[btn("Annuler","pub:canceljob:"+j.id)]])).catch(()=>console.warn("cinex_preflight_notice_not_persisted"));
    return;
   }
   if(stats.phase==="preflight_ready"){await updateJob(j,{state:"queued",paused:true,stats});return;}
@@ -1019,13 +1019,14 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   if(done)delete stats.retry_chat;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed||stats.completed.length<ts.length?"partial":"complete"):"queued",stats});
    if(done&&stats.campaign_id)await campaignEngine.notice(api,{...j,state:stats.failed||stats.completed.length<ts.length?"partial":"complete",stats});
-   else if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
+   else if(done)await durableNotice(api,"job:"+j.id+":final:"+j.cursor,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
   else return j.id;
  }catch(e){const failure={...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]};
-  try{await updateJob(j,{state:"review",stats:failure});if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats:failure});else if(await owner(api,j.owner_id))await say(api,j.owner_id,"⚠️ Publication arrêtée. Reçus conservés. "+failure.notes.at(-1),kb([[btn("Voir le lot","pub:job:"+j.id)]]));}catch{console.warn("cinex_job_review_not_confirmed");}
+  try{await updateJob(j,{state:"review",stats:failure});if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats:failure});else if(await owner(api,j.owner_id))await durableNotice(api,"job:"+j.id+":review:"+j.updated_at.replace(/[^a-z0-9]/gi,""),j.owner_id,"⚠️ Publication arrêtée. Reçus conservés. "+failure.notes.at(-1),kb([[btn("Voir le lot","pub:job:"+j.id)]]));}catch{console.warn("cinex_job_review_not_confirmed");}
  }
 }
 async function tick(api:Api,exact?:string){
+ if(!exact)await drainNotices(api).catch(()=>console.warn("cinex_notice_drain_failed"));
  if(!await ready())return "held";
  const lock=await takeLease();if(!lock)return "busy";
  let next:string|undefined;
@@ -1114,7 +1115,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(!cb&&!relevant&&current&&current.state!=="idle"){
   if(["📊 Statut","📦 Statut archivage","/statut_archivage"].includes(cmd))return false;
   const collecting=["collect","smart_collect"].includes(current.state);
-  const cancel=["❌ Annuler","/annuler","/annuler_archivage"].includes(cmd);
+  const cancel=["❌ Annuler","/annuler_archivage"].includes(cmd)||cmd==="/annuler"&&!["signatures","archive_signatures","expected_count","manual_labels","edit_text","channel_profile","mutation_text","campaign_name","campaign_schedule","reschedule"].includes(current.state);
   const finish=["✅ Terminer et archiver","/terminer"].includes(cmd);
   if(!collecting&&(cancel||finish||cmd.startsWith("/bouton "))){
    if(!await owner(api,uid))return false;
