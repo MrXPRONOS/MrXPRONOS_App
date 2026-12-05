@@ -662,3 +662,10 @@ Deno.test("campaigns on shared channels block adjacent slots and outstanding job
  eq(campaignJobConflict({targets:["x"]},{...job,state:"cancelled"},slot,clock),false);
  eq(campaignJobConflict({targets:["x"]},{...job,state:"complete",stats:{...job.stats,campaign_slot:new Date(clock-10*60000).toISOString()}},slot,clock),true);
 });
+
+import {validChannelReport} from "./cinex-campaign.ts";
+Deno.test("per-channel reports distinguish confirmed, pending, uncertain and unsent deliveries",()=>{
+ const r={chat_id:"-1001",planned:7,confirmed:3,uncertain:1,pending:2,not_sent:1};
+ eq(validChannelReport([r]),true);eq(validChannelReport([]),true);
+ eq(validChannelReport([r,r]),false);eq(validChannelReport([{...r,planned:6}]),false);eq(validChannelReport([{...r,uncertain:-1}]),false);
+});
