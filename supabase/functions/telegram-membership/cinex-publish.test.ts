@@ -612,3 +612,33 @@ Deno.test("legacy expiry requires an exact archive, public poster, public file a
  eq(legacyExpiryPlan(job,r,proofs.map(x=>x.chat_id===stock?{...x,proof:{unique:"wrong"}}:x),inventory,now),null);
  eq(legacyExpiryPlan({...job,config:{...job.config,hours:72}},r,proofs,inventory,now),null);
 });
+
+
+import {classifyContentCategory,suggestedContentLists,canRestartPreflight,scheduledPreflightNeeded} from "./cinex-manager-ui.ts";
+Deno.test("smart publishing distinguishes anime episodes and mixed works without majority guesses",()=>{
+ eq(classifyContentCategory({raw:"Anime Saison 2 Episode 4"}),"anime");
+ eq(classifyContentCategory({name:"Titre.S02.E04.mkv"}),"series");
+ eq(inferContentCategory([{kind:"poster",raw:"Anime Saison 1"},{kind:"video",name:"S01E01.mp4"}]),"anime");
+ eq(inferContentCategory([{kind:"poster",raw:"Film VF"},{kind:"poster",raw:"Série saison 1"},...Array.from({length:10},()=>({raw:"Film"}))]),null);
+ eq(classifyContentCategory({raw:"Bitcoin football"}),null);
+ eq(classifyContentCategory({raw:"Film série"}),null);
+});
+Deno.test("content-first suggestions remain inside active owner lists and eligible distribution channels",()=>{
+ const all=[{chat_id:"1",role:"distribution",title:"Films"},{chat_id:"2",role:"distribution",title:"Anime"},{chat_id:"3",role:"protected",title:"Films"},{chat_id:"4",role:"distribution",title:"Films"}];
+ const a={id:"a",owner_id:42,active:true,name:"A",targets:["1"]};
+ const b={...a,id:"b",name:"B",targets:["2"],favorite:true};
+ const candidates=[b,a,{...a,id:"c",targets:["3"]},{...a,id:"d",targets:["4"]},{...a,id:"e",owner_id:99},{...a,id:"f",active:false},{...a,id:"g",targets:[]}];
+ eq(suggestedContentLists(candidates,all,new Map([["4",{status:"inaccessible"}]]),"films",42).map(l=>l.id),["a","b"]);
+});
+Deno.test("only interrupted read-only preflights are eligible for bounded automatic restart",()=>{
+ const j={state:"running",cursor:0,paused:false,stats:{phase:"preflight"}};
+ eq(canRestartPreflight(j,[]),true);
+ for(const bad of [{...j,cursor:1},{...j,paused:true},{...j,stats:{phase:"publish"}},{...j,stats:{phase:"preflight",interrupted_preflight:3}},{...j,stats:{phase:"preflight",interrupted_preflight:-1}}])eq(canRestartPreflight(bad,[]),false);
+ eq(canRestartPreflight(j,[{stage:"reserved"}]),false);
+});
+Deno.test("scheduled one-off jobs require a fresh due preflight before first send only",()=>{
+ const clock=Date.parse("2026-12-05T12:00:00Z"),j={cursor:0,stats:{phase:"publish",scheduled_at:"2026-12-05T12:00:00Z"}};
+ eq(scheduledPreflightNeeded(j,clock),true);
+ for(const bad of [{...j,cursor:1},{...j,stats:{...j.stats,due_rechecked:true}},{...j,stats:{...j.stats,campaign_id:"x"}},{...j,stats:{...j.stats,completed:[0]}},{...j,stats:{...j.stats,failed_tasks:[0]}},{...j,stats:{...j.stats,scheduled_at:"invalid"}}])eq(scheduledPreflightNeeded(bad,clock),false);
+ eq(scheduledPreflightNeeded(j,clock-1),false);
+});
