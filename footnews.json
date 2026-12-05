@@ -194,7 +194,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-05T05:40:02.900606+00:00"
+      "checked_at": "2026-12-05T06:10:05.834505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -677,6 +677,76 @@
     "quality_score": 86
   },
   {
+    "slug": "ad0eeea8210dc4f2",
+    "title": "Programme TV Foot : Les matchs du jour à la télévision (05/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-05-12-2026-547997.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-05-12-2026-547997.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ad0eeea8210dc4f2",
+    "published": "2026-12-05T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b40c1f662757b453",
+    "title": "Paris FC-Le Mans : chaîne TV, streaming… À quelle heure et où suivre ce match de la 13ème journée de Ligue 1 ?",
+    "summary": "Le Paris FC retrouve son public ce samedi soir avec la réception du Mans, dans le cadre de la 13ème journée de Ligue 1. Toujours deuxièmes au classement, les Parisiens souhaitent repartir de l'avant après leur récent revers à Brest.",
+    "summary_short": "Le Paris FC retrouve son public ce samedi soir avec la réception du Mans, dans le cadre de la 13ème journée de Ligue 1. Toujours deuxièmes au classement, les Parisiens souhaitent repartir de l'avant après leur récent revers à Brest.",
+    "content": "Le Paris FC retrouve son public ce samedi soir avec la réception du Mans, dans le cadre de la 13ème journée de Ligue 1. Toujours deuxièmes au classement, les Parisiens souhaitent repartir de l'avant après leur récent revers à Brest. Le promu manceau, lui, vient de réaliser deux performances remarquables à Marseille et contre Lille et espère poursuivre sur cette très belle dynamique.",
+    "paragraphs": [
+      "Le Paris FC retrouve son public ce samedi soir avec la réception du Mans, dans le cadre de la 13ème journée de Ligue 1. Toujours deuxièmes au classement, les Parisiens souhaitent repartir de l'avant après leur récent revers à Brest. Le promu manceau, lui, vient de réaliser deux performances remarquables à Marseille et contre Lille et espère poursuivre sur cette très belle dynamique."
+    ],
+    "key_points": [
+      "Le Paris FC retrouve son public ce samedi soir avec la réception du Mans, dans le cadre de la 13ème journée de Ligue 1.",
+      "Toujours deuxièmes au classement, les Parisiens souhaitent repartir de l'avant après leur récent revers à Brest.",
+      "Le promu manceau, lui, vient de réaliser deux performances remarquables à Marseille et contre Lille et espère poursuivre sur cette très belle dynamique."
+    ],
+    "telegram_summary": "Le Paris FC retrouve son public ce samedi soir avec la réception du Mans, dans le cadre de la 13ème journée de Ligue 1. Toujours deuxièmes au classement, les Parisiens souhaitent repartir de l'avant après leur récent revers à Brest.",
+    "link": "https://www.onzemondial.com/ligue-1/paris-fc-le-mans-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-13eme-journee-de-ligue-1-1012403",
+    "source_url": "https://www.onzemondial.com/ligue-1/paris-fc-le-mans-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-13eme-journee-de-ligue-1-1012403",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b40c1f662757b453",
+    "published": "2026-12-05T05:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012403/411891/1200-L-paris-fc-le-mans-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-13me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012403/411891/1200-L-paris-fc-le-mans-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-13me-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "37f6a66da5e4b788",
     "title": "De géant du foot anglais à avant-dernier de Premier League, la lente descente aux enfers de Manchester United",
     "summary": "Depuis plus de dix ans, les Red Devils ne sont plus aussi effrayants qu'avant. Ils vivent actuellement un début de saison catastrophique et peinent à redresser la barre malgré un nouveau changement d'entraîneur.",
@@ -1027,7 +1097,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T05:40:02.900606+00:00"
+      "checked_at": "2026-12-05T06:10:05.834505+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1156,7 +1226,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T05:40:02.900606+00:00"
+      "checked_at": "2026-12-05T06:10:05.834505+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2001,7 +2071,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T05:40:02.900606+00:00"
+      "checked_at": "2026-12-05T06:10:05.834505+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2144,74 +2214,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "64accc500933375e",
-    "title": "Et de dix - Débrief et NOTES des joueurs (TFC 0-2 PSG)",
-    "summary": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
-    "summary_short": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
-    "content": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
-    "paragraphs": [
-      "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points...."
-    ],
-    "key_points": [
-      "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1.",
-      "Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points...."
-    ],
-    "telegram_summary": "Même réduit à dix après l'expulsion de Senny Mayulu, le Paris Saint-Germain s'est imposé sur la pelouse de Toulouse (0-2), ce vendredi, en ouverture de la 13e journée de Ligue 1. Un dixième succès consécutif en championnat qui permet au club de la capitale de repousser provisoirement son dauphin, le Paris FC, à neuf points....",
-    "link": "https://m.maxifoot.fr/football/article-66763.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66763.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64accc500933375e",
-    "published": "2026-12-04T21:37:45+00:00",
-    "image": "https://photo.maxifoot.fr/paris-sg-torres-joie-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/paris-sg-torres-joie-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "bd6a54ad08ab7086",
-    "title": "Ligue 1 : Les notes de TFC - PSG : Paris l'emporte sans forcer et enchaîne un 10e succès de suite en championnat avant Aston Villa",
-    "summary": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
-    "summary_short": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
-    "content": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
-    "paragraphs": [
-      "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain s'est imposé sur la pelouse du Toulouse FC (0-2), ce vendredi 4 décembre, en ouverture de la 13e journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-tfc-psg-paris-l-emporte-sans-forcer-et-enchaine-un-10e-succes-de-suite-en-championnat-avant-aston-villa-547978.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-tfc-psg-paris-l-emporte-sans-forcer-et-enchaine-un-10e-succes-de-suite-en-championnat-avant-aston-villa-547978.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd6a54ad08ab7086",
-    "published": "2026-12-04T21:37:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261204223625-3160.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261204223625-3160.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
