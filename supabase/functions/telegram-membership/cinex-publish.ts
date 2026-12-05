@@ -1078,6 +1078,11 @@ async function queueDraft(api:Api,uid:number,s:R,auto:boolean,massConfirmed=fals
    await change(s,"idle",{},true);await say(api,uid,auto?"Vérification lancée. La diffusion autorisée démarrera automatiquement si tous les contrôles réussissent.":"Vérification de toutes les destinations lancée. Tu recevras la confirmation finale avant toute diffusion.",kb([[btn("Voir la progression","pub:job:"+s.nonce)]]));
    background(kick(s.nonce));return true;
 }
+async function showSchedule(api:Api,s:R){
+ const uid=s.owner_id,previous=(await db("settings",{key:"eq.last_schedule_time:"+uid,limit:1}))[0]?.value;
+ const choices=schedulingChoices(previous);
+ await say(api,uid,"🗓 Choisis le prochain créneau UTC (Togo), ou saisis une date AAAA-MM-JJ HH:MM.\nAucune diffusion avant validation.",kb([...choices.map(c=>[btn((c.time===previous?"🕘 ":"")+c.at.slice(0,10)+" · "+c.time,action(s,"scheduleat",c.at))]),[btn("Publication immédiate",action(s,"scheduleclear")),btn("Annuler","pub:cancel")]]));
+}
 async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];
  try{assertContent(items,l);}catch(e){
@@ -1105,7 +1110,17 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  // An archive or foreign callback is never text input to the publication wizard.
  if(cb&&!relevant&&raw!=="arc:open")return false;
- if(!cb&&!relevant&&current&&current.state!=="idle"&&["✅ Terminer et archiver","❌ Annuler","📦 Statut archivage"].includes(txt)&&!["collect","smart_collect"].includes(current.state)){if(!await owner(api,uid))return false;await say(api,uid,"Utilise les actions du brouillon, pas l’ancien clavier.",kb([[btn("Reprendre","pub:keepdraft"),btn("Annuler","pub:cancel")]]));return true;}
+ // Legacy reply keyboards and commands must never become wizard text.
+ if(!cb&&!relevant&&current&&current.state!=="idle"){
+  if(["📊 Statut","📦 Statut archivage","/statut_archivage"].includes(cmd))return false;
+  const collecting=["collect","smart_collect"].includes(current.state);
+  const cancel=["❌ Annuler","/annuler","/annuler_archivage"].includes(cmd);
+  const finish=["✅ Terminer et archiver","/terminer"].includes(cmd);
+  if(!collecting&&(cancel||finish||cmd.startsWith("/bouton "))){
+   if(!await owner(api,uid))return false;
+   await say(api,uid,cancel?"Abandonner le brouillon actuel ?":"Cette action est réservée à la collecte. Reprends la configuration.",kb(cancel?[[btn("Confirmer l’abandon",action(current,"discard")),btn("Conserver","pub:keepdraft")]]:[[btn("Reprendre","pub:keepdraft"),btn("Annuler","pub:cancel")]]));return true;
+  }
+ }
  if((["/archivage","📦 Archivage"].includes(cmd)&&!cb||raw==="arc:open")){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
  if(!relevant&&(!current||!["name","collect","smart_collect","schedule","reschedule","campaign_schedule","campaign_name","mutation_text","channel_profile","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m)&&!["collect","smart_collect"].includes(current.state))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
@@ -1277,7 +1292,8 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(s&&s.state!=="idle"){await say(api,uid,"Sauvegarde ou termine le brouillon actif avant de reprendre celui-ci.",kb([[btn("Brouillon actif","pub:keepdraft")]]));return true;}
    if(!s)s=await begin(uid,"idle",{});
    if(!await workspaceRpc("cinex_restore_draft_v16",{p_owner:uid,p_draft:d.id}))throw new Review("Brouillon ou session modifié.");
-   s=await getSession(uid);if(s.state==="edit"){await editPanel(api,s);return true;}if(s.state==="smart_choose"){await contentListMenu(api,s);return true;}if(s.state==="smart_collect"){await say(api,uid,"Contenu repris. Continue ou choisis la destination.",kb([[btn("Choisir la destination",action(s,"cfdone"))],[btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;}await say(api,uid,"Brouillon repris. Tu peux ajouter des contenus ou prévisualiser.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;
+   // Restore using the same state-specific renderer as a live interrupted session.
+   return handlePublish({callback_query:{id:cb?.id,from:{id:uid},data:"pub:keepdraft",message:m}},api);
   }
   if(draftAction[1]==="removedraft"){await say(api,uid,"Effacer seulement ce brouillon sauvegardé ?",kb([[btn("Confirmer","pub:deletedraft:"+d.id),btn("Retour","pub:draft:"+d.id)]]));return true;}
   if(draftAction[1]==="deletedraft"){await db("drafts",{owner_id:"eq."+uid,id:"eq."+d.id},"DELETE");await showDrafts(api,uid);return true;}
@@ -1304,9 +1320,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(s?.state==="collect"){await say(api,uid,"Brouillon conservé. Continue ou prévisualise.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver le brouillon",action(s,"savedraft"))]]));return true;}
   if(s?.state==="draft_targets"){await draftTargets(api,s);return true;}
   if(s?.state==="edit"){await editPanel(api,s);return true;}
+  if(s?.state==="schedule"){await showSchedule(api,s);return true;}
   if(s?.state==="multi_lists"){await multiListMenu(api,s);return true;}
   if(s?.state==="category_review"){const p=s.payload;await say(api,uid,"Liste "+p.name+" · "+p.targets.length+" canaux. Choisis le mode de la liste.",kb([[btn("Créer fixe",action(s,"catcreate","fixed")),btn("Créer dynamique",action(s,"catcreate","dynamic"))],[btn("Annuler","pub:cancel")]]));return true;}
   if(s?.state==="campaign_review"){await campaignEngine.showReview(api,uid,s);return true;}
+  if(s&&await campaignEngine.resume(api,uid,s))return true;
   if(s?.state==="mutation_choose"){const p=s.payload;await say(api,uid,"Choisis le contenu à modifier.",kb([...p.keys.slice(0,10).map((key:string,i:number)=>[btn("Contenu "+key,action(s,"mutselect",String(i)))]),...(p.keys.length>10?[[btn("Suivants",action(s,"mutpage","1") )]]:[]),[btn("Annuler","pub:cancel")]]));return true;}
   if(s?.state==="mutation_review"){await say(api,uid,"Vérifie "+s.payload.entries.length+" copies confirmées. "+(s.payload.kind==="delete"?"Retrait de copies uniquement.":"Modification : "+String(s.payload.raw||"").slice(0,800)),kb([[btn("Confirmer",action(s,"mutok")),btn("Annuler","pub:cancel")]]));return true;}
   const prompts:R={name:"Envoie le nom de la liste (1 à 60 caractères).",schedule:"Envoie une date UTC AAAA-MM-JJ HH:MM.",reschedule:"Envoie la nouvelle date UTC AAAA-MM-JJ HH:MM.",campaign_schedule:"Envoie la fréquence et l’horaire de la campagne. Exemple : quotidien 08:00.",campaign_name:"Envoie le nouveau nom de la campagne.",mutation_text:"Envoie le nouveau texte à appliquer aux copies.",channel_profile:"Envoie style=oui|non|liste silence=oui|non|liste et éventuellement un pied de description.",edit_text:"Envoie le texte de remplacement.",channel_search:"Envoie le nom ou une partie du nom du canal.",list_search:"Envoie une partie du nom de la liste.",expected_count:"Envoie le nombre attendu d’épisodes (0 = inconnu).",signatures:"Envoie les signatures exactes, une par ligne ; - pour vider.",archive_signatures:"Envoie les signatures d’archive, une par ligne ; - pour vider.",manual_labels:"Envoie un libellé par fichier dans l’ordre : Film, Partie 1, S01E01…"};
@@ -1680,10 +1698,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="backpreview"&&s.state==="expected_count"){s=await change(s,"preview",p);await preview(api,s);return true;}
   if(op==="edittext"&&s.state==="preview"){if(!p.items.some((i:R)=>String(i.id)===v))throw new Review("Contenu introuvable.");await change(s,"edit_text",{...p,edit_id:v});await say(api,uid,"Envoie le nouveau texte (ou /annuler pour revenir).");return true;}
   if(op==="schedule"&&s.state==="preview"){
-   const previous=(await db("settings",{key:"eq.last_schedule_time:"+uid,limit:1}))[0]?.value;
-   const choices=schedulingChoices(previous);
-   s=await change(s,"schedule",p,true);
-   await say(api,uid,"🗓 Choisis le prochain créneau UTC (Togo), ou saisis une date AAAA-MM-JJ HH:MM.\nAucune diffusion avant validation.",kb([...choices.map(c=>[btn((c.time===previous?"🕘 ":"")+c.at.slice(0,10)+" · "+c.time,action(s,"scheduleat",c.at))]),[btn("Publication immédiate",action(s,"scheduleclear")),btn("Annuler","pub:cancel")]]));return true;
+   s=await change(s,"schedule",p,true);await showSchedule(api,s);return true;
   }
   if(op==="scheduleat"&&s.state==="schedule"){
    const at=parseFutureUtc(v.slice(0,16).replace("T"," "));
