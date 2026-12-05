@@ -236,7 +236,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T10:40:28.886556+00:00"
+      "checked_at": "2026-12-05T11:10:24.550593+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -587,40 +587,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "8f86f8fbdedd6461",
-    "title": "Ligue 1 : LOSC - AJ Auxerre : les compos probables",
-    "summary": "Les compositions probables du match entre le LOSC et L'AJ Auxerre (J13 L1).",
-    "summary_short": "Les compositions probables du match entre le LOSC et L'AJ Auxerre (J13 L1).",
-    "content": "Les compositions probables du match entre le LOSC et L'AJ Auxerre (J13 L1).",
-    "paragraphs": [
-      "Les compositions probables du match entre le LOSC et L'AJ Auxerre (J13 L1)."
-    ],
-    "key_points": [
-      "Les compositions probables du match entre le LOSC et L'AJ Auxerre (J13 L1)."
-    ],
-    "telegram_summary": "Les compositions probables du match entre le LOSC et L'AJ Auxerre (J13 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-losc-aj-auxerre-les-compos-probables-547999.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-losc-aj-auxerre-les-compos-probables-547999.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f86f8fbdedd6461",
-    "published": "2026-12-05T07:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251214180702-4289.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251214180702-4289.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "80801d83f15cdfbc",
@@ -1134,6 +1100,144 @@
     "quality_score": 83
   },
   {
+    "slug": "5dc67d9957f3e757",
+    "title": "Rennes : un nouveau nom XXL pour le poste d’entraîneur",
+    "summary": "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc. Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)",
+    "summary_short": "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc. Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)",
+    "content": "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc. Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)",
+    "paragraphs": [
+      "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc. Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)"
+    ],
+    "key_points": [
+      "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc.",
+      "Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)"
+    ],
+    "telegram_summary": "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc. Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)",
+    "link": "https://www.footmercato.net/a4507769426126796618-rennes-un-nouveau-nom-xxl-pour-le-poste-dentraineur",
+    "source_url": "https://www.footmercato.net/a4507769426126796618-rennes-un-nouveau-nom-xxl-pour-le-poste-dentraineur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5dc67d9957f3e757",
+    "published": "2026-12-05T11:00:25+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo808892-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo808892-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e518a1028951ffea",
+    "title": "Ligue 1 : Luis Enrique explique le repositionnement d’Ousmane Dembélé sur l’aile droite face à Toulouse",
+    "summary": "La définition même de « faire avec les moyens du bord ». Face à Toulouse vendredi soir (0-2), Ousmane Dembélé…",
+    "summary_short": "La définition même de « faire avec les moyens du bord ». Face à Toulouse vendredi soir (0-2), Ousmane Dembélé…",
+    "content": "La définition même de « faire avec les moyens du bord ». Face à Toulouse vendredi soir (0-2), Ousmane Dembélé…",
+    "paragraphs": [
+      "La définition même de « faire avec les moyens du bord ». Face à Toulouse vendredi soir (0-2), Ousmane Dembélé…"
+    ],
+    "key_points": [
+      "La définition même de « faire avec les moyens du bord ».",
+      "Face à Toulouse vendredi soir (0-2), Ousmane Dembélé…"
+    ],
+    "telegram_summary": "La définition même de « faire avec les moyens du bord ». Face à Toulouse vendredi soir (0-2), Ousmane Dembélé…",
+    "link": "https://www.sofoot.com/breves/ligue-1-luis-enrique-explique-le-repositionnement-dousmane-dembele-sur-laile-droite-face-a-toulouse",
+    "source_url": "https://www.sofoot.com/breves/ligue-1-luis-enrique-explique-le-repositionnement-dousmane-dembele-sur-laile-droite-face-a-toulouse",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e518a1028951ffea",
+    "published": "2026-12-05T10:49:24+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05114816/15490548.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05114816/15490548.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "3b58b80960bc2154",
+    "title": "Les mots forts de CR7 sur Cristiano Ronaldo Jr",
+    "summary": "Décisif lors du succès d’Al-Nassr face à Al-Qadisiyah, Cristiano Ronaldo a une nouvelle fois porté son équipe tout en faisant grimper son compteur personnel à 988 réalisations en carrière.",
+    "summary_short": "Décisif lors du succès d’Al-Nassr face à Al-Qadisiyah, Cristiano Ronaldo a une nouvelle fois porté son équipe tout en faisant grimper son compteur personnel à 988 réalisations en carrière.",
+    "content": "Décisif lors du succès d’Al-Nassr face à Al-Qadisiyah, Cristiano Ronaldo a une nouvelle fois porté son équipe tout en faisant grimper son compteur personnel à 988 réalisations en carrière. Au-delà de (…)",
+    "paragraphs": [
+      "Décisif lors du succès d’Al-Nassr face à Al-Qadisiyah, Cristiano Ronaldo a une nouvelle fois porté son équipe tout en faisant grimper son compteur personnel à 988 réalisations en carrière. Au-delà de (…)"
+    ],
+    "key_points": [
+      "Décisif lors du succès d’Al-Nassr face à Al-Qadisiyah, Cristiano Ronaldo a une nouvelle fois porté son équipe tout en faisant grimper son compteur personnel à 988 réalisations en carrière."
+    ],
+    "telegram_summary": "Décisif lors du succès d’Al-Nassr face à Al-Qadisiyah, Cristiano Ronaldo a une nouvelle fois porté son équipe tout en faisant grimper son compteur personnel à 988 réalisations en carrière.",
+    "link": "https://www.footmercato.net/a7339076557624561419-les-mots-forts-de-cr7-sur-cristiano-ronaldo-jr",
+    "source_url": "https://www.footmercato.net/a7339076557624561419-les-mots-forts-de-cr7-sur-cristiano-ronaldo-jr",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b58b80960bc2154",
+    "published": "2026-12-05T10:46:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-junior-2425-4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-junior-2425-4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "431bb94677b9cb21",
+    "title": "Mercato Rennes : Le dossier Walid Regragui prend de l'ampleur, les premières indiscrétions sur son potentiel staff",
+    "summary": "D'après les informations de Foot Mercato, le dossier Walid Regragui prend de plus en plus d'épaisseur.",
+    "summary_short": "D'après les informations de Foot Mercato, le dossier Walid Regragui prend de plus en plus d'épaisseur.",
+    "content": "D'après les informations de Foot Mercato, le dossier Walid Regragui prend de plus en plus d'épaisseur.",
+    "paragraphs": [
+      "D'après les informations de Foot Mercato, le dossier Walid Regragui prend de plus en plus d'épaisseur."
+    ],
+    "key_points": [
+      "D'après les informations de Foot Mercato, le dossier Walid Regragui prend de plus en plus d'épaisseur."
+    ],
+    "telegram_summary": "D'après les informations de Foot Mercato, le dossier Walid Regragui prend de plus en plus d'épaisseur.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-dossier-walid-regragui-prend-de-l-ampleur-les-premieres-indiscretions-sur-son-potentiel-staff-548025.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-dossier-walid-regragui-prend-de-l-ampleur-les-premieres-indiscretions-sur-son-potentiel-staff-548025.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=431bb94677b9cb21",
+    "published": "2026-12-05T10:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221215082629-2769.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221215082629-2769.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "671980b3a2bf445f",
     "title": "PSG : Luis Enrique dévoile sa réflexion tactique derrière le positionnement d'Ousmane Dembélé",
     "summary": "Luis Enrique a évoqué en conférence de presse la position d'Ousmane Dembélé.",
@@ -1270,6 +1374,40 @@
     "quality_score": 88
   },
   {
+    "slug": "8d7e886b89dc59e2",
+    "title": "O'Neill 'confident' NI will qualify for Euro 2028",
+    "summary": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+    "summary_short": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+    "content": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+    "paragraphs": [
+      "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028."
+    ],
+    "key_points": [
+      "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028."
+    ],
+    "telegram_summary": "Northern Ireland manager Michael O'Neill says his side \"have a real chance\" to qualify for Euro 2028.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6742wkpj459o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8d7e886b89dc59e2",
+    "published": "2026-12-05T10:17:27+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1abd/live/785ce460-f011-11f1-b798-c3540079c0bd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1abd/live/785ce460-f011-11f1-b798-c3540079c0bd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "078054275fd9b28a",
     "title": "Angers SCO : Le groupe angevin pour défier l'AS Monaco avec trois absents dont un majeur",
     "summary": "Le groupe d'Angers SCO pour affronter l'AS Monaco (J13 L1).",
@@ -1304,38 +1442,80 @@
     "quality_score": 88
   },
   {
-    "slug": "3b9840f96dfbfdcf",
-    "title": "One game from Brazil - can Republic of Ireland reach World Cup?",
-    "summary": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
-    "summary_short": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
-    "content": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
+    "slug": "a9253457995da84f",
+    "title": "Wales eyeing history again in World Cup bid",
+    "summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+    "summary_short": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+    "content": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
     "paragraphs": [
-      "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday."
+      "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo."
     ],
     "key_points": [
-      "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday."
+      "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo."
     ],
-    "telegram_summary": "Captain Katie McCabe said it would be \"right up there\" if the Republic of Ireland can reach consecutive World Cups with a play-off victory over Poland on Saturday.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crgj3w3j6p3lo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b9840f96dfbfdcf",
-    "published": "2026-12-05T10:09:37+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d581/live/56a0c8f0-f025-11f1-baaf-215dc37ff506.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d581/live/56a0c8f0-f025-11f1-baaf-215dc37ff506.jpg",
+    "telegram_summary": "Two years since securing qualification to a first major tournament, Wales have their eyes on history once more against Norway in Oslo.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm9q8p3ewynvo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9253457995da84f",
+    "published": "2026-12-05T10:06:03+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ff2/live/d81f8e20-f007-11f1-8975-399a36592ce4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ff2/live/d81f8e20-f007-11f1-8975-399a36592ce4.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
     "source_priority": 85,
     "source_region": "international",
     "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50454088",
+      "url": "https://www.espn.com/soccer/story/_/id/50454088/10-best-ranking-top-soccer-players-november",
+      "published": "2026-11-13T16:22:58Z",
+      "score": 0.25,
+      "matched_terms": [
+        "again",
+        "world"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Barcelona",
+        "Bayern Munich",
+        "Manchester City",
+        "Paris Saint-Germain",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Declan Rice",
+        "Erling Haaland",
+        "Harry Kane",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Lamine Yamal",
+        "Michael Olise",
+        "Pedri",
+        "Raphinha",
+        "Vitinha"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T11:10:24.550593+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "725c66c567d99faa",
@@ -1374,17 +1554,17 @@
   {
     "slug": "e0cd488ee12552dc",
     "title": "Premier League : Fenway Sports Group, propriétaire de Liverpool, a proposé de racheter les Boston Bruins, franchise historique de NHL, pour 4 milliards d’euros",
-    "summary": "Plutôt que d’investir dans les droits tv de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
-    "summary_short": "Plutôt que d’investir dans les droits tv de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
-    "content": "Plutôt que d’investir dans les droits tv de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
+    "summary": "Plutôt que d’investir dans les droits TV de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
+    "summary_short": "Plutôt que d’investir dans les droits TV de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
+    "content": "Plutôt que d’investir dans les droits TV de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
     "paragraphs": [
-      "Plutôt que d’investir dans les droits tv de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…"
+      "Plutôt que d’investir dans les droits TV de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…"
     ],
     "key_points": [
-      "Plutôt que d’investir dans les droits tv de la Ligue 1.",
+      "Plutôt que d’investir dans les droits TV de la Ligue 1.",
       "Selon The Athletic, Fenway Sports Group, propriétaire…"
     ],
-    "telegram_summary": "Plutôt que d’investir dans les droits tv de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
+    "telegram_summary": "Plutôt que d’investir dans les droits TV de la Ligue 1. Selon The Athletic, Fenway Sports Group, propriétaire…",
     "link": "https://www.sofoot.com/breves/premier-league-fenway-sports-group-proprietaire-de-liverpool-a-propose-de-racheter-les-boston-bruins-franchise-historique-de-nhl-pour-4-milliards-deuros",
     "source_url": "https://www.sofoot.com/breves/premier-league-fenway-sports-group-proprietaire-de-liverpool-a-propose-de-racheter-les-boston-bruins-franchise-historique-de-nhl-pour-4-milliards-deuros",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0cd488ee12552dc",
@@ -1838,7 +2018,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T10:40:28.886556+00:00"
+      "checked_at": "2026-12-05T11:10:24.550593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2038,149 +2218,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T10:40:28.886556+00:00"
+      "checked_at": "2026-12-05T11:10:24.550593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "23c28920224073e2",
-    "title": "Droits TV : \"On va encore passer pour des rigolos\", les dirigeants de clubs agacés par la gestion de la LFP",
-    "summary": "D'après les informations de L'Équipe, les dirigeants de clubs et du conseil d'administration de la Ligue sont partagés entre optimisme et inquiétude pour l'avenir.",
-    "summary_short": "D'après les informations de L'Équipe, les dirigeants de clubs et du conseil d'administration de la Ligue sont partagés entre optimisme et inquiétude pour l'avenir.",
-    "content": "D'après les informations de L'Équipe, les dirigeants de clubs et du conseil d'administration de la Ligue sont partagés entre optimisme et inquiétude pour l'avenir.",
-    "paragraphs": [
-      "D'après les informations de L'Équipe, les dirigeants de clubs et du conseil d'administration de la Ligue sont partagés entre optimisme et inquiétude pour l'avenir."
-    ],
-    "key_points": [
-      "D'après les informations de L'Équipe, les dirigeants de clubs et du conseil d'administration de la Ligue sont partagés entre optimisme et inquiétude pour l'avenir."
-    ],
-    "telegram_summary": "D'après les informations de L'Équipe, les dirigeants de clubs et du conseil d'administration de la Ligue sont partagés entre optimisme et inquiétude pour l'avenir.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-on-va-encore-passer-pour-des-rigolos-les-dirigeants-de-clubs-agaces-par-la-gestion-de-la-lfp-548005.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-on-va-encore-passer-pour-des-rigolos-les-dirigeants-de-clubs-agaces-par-la-gestion-de-la-lfp-548005.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=23c28920224073e2",
-    "published": "2026-12-05T08:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240912174001-8579.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240912174001-8579.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e55529d13fd5181c",
-    "title": "« Ça vire au fiasco » : les révélations surréalistes sur l’attribution des droits de la L1",
-    "summary": "La journée de discussions à la LFP pour l’attribution des droits TV de la Ligue 1 n’a rien donné ce vendredi. Mais ses dernières heures ont donné lieu à des épisodes assez inattendus.Initialement (…)",
-    "summary_short": "La journée de discussions à la LFP pour l’attribution des droits TV de la Ligue 1 n’a rien donné ce vendredi. Mais ses dernières heures ont donné lieu à des épisodes assez inattendus.Initialement (…)",
-    "content": "La journée de discussions à la LFP pour l’attribution des droits TV de la Ligue 1 n’a rien donné ce vendredi. Mais ses dernières heures ont donné lieu à des épisodes assez inattendus.Initialement (…)",
-    "paragraphs": [
-      "La journée de discussions à la LFP pour l’attribution des droits TV de la Ligue 1 n’a rien donné ce vendredi. Mais ses dernières heures ont donné lieu à des épisodes assez inattendus.Initialement (…)"
-    ],
-    "key_points": [
-      "La journée de discussions à la LFP pour l’attribution des droits TV de la Ligue 1 n’a rien donné ce vendredi.",
-      "Mais ses dernières heures ont donné lieu à des épisodes assez inattendus.Initialement (…)"
-    ],
-    "telegram_summary": "La journée de discussions à la LFP pour l’attribution des droits TV de la Ligue 1 n’a rien donné ce vendredi. Mais ses dernières heures ont donné lieu à des épisodes assez inattendus.Initialement (…)",
-    "link": "https://www.footmercato.net/a6638371214404133132-ca-vire-au-fiasco-les-revelations-surrealistes-sur-lattribution-des-droits-de-la-l1",
-    "source_url": "https://www.footmercato.net/a6638371214404133132-ca-vire-au-fiasco-les-revelations-surrealistes-sur-lattribution-des-droits-de-la-l1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e55529d13fd5181c",
-    "published": "2026-12-05T08:13:26+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/labrune-667c14d0e5a77.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/labrune-667c14d0e5a77.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "32b4e412351a2312",
-    "title": "Toone's England comeback a show of character",
-    "summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-    "summary_short": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-    "content": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-    "paragraphs": [
-      "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving."
-    ],
-    "key_points": [
-      "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving."
-    ],
-    "telegram_summary": "Ella Toone's character was tested when she was left out of the England's squad for the Women's World Cup play-offs against Greece in October - but she is back, and thriving.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqn70jx2zz3yo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=32b4e412351a2312",
-    "published": "2026-12-05T08:00:37+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a112/live/f53387d0-efff-11f1-8e99-17a57ee02872.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "c38f63dd27559bef",
-    "title": "Top Déclarations : Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor dégoupille...",
-    "summary": "Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor insulte un coach, Spalletti sans pitié avec Kolo Muani, Louis-Jean c...",
-    "summary_short": "Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor insulte un coach, Spalletti sans pitié avec Kolo Muani, Louis-Jean c...",
-    "content": "Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor insulte un coach, Spalletti sans pitié avec Kolo Muani, Louis-Jean c...",
-    "paragraphs": [
-      "Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor insulte un coach, Spalletti sans pitié avec Kolo Muani, Louis-Jean c..."
-    ],
-    "key_points": [
-      "Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor insulte un coach, Spalletti sans pitié avec Kolo Muani, Louis-Jean c..."
-    ],
-    "telegram_summary": "Eto'o recadre Dugarry, les regrets de Neymar sur Mbappé, Textor insulte un coach, Spalletti sans pitié avec Kolo Muani, Louis-Jean c...",
-    "link": "https://m.maxifoot.fr/football/article-66766.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66766.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c38f63dd27559bef",
-    "published": "2026-12-05T07:58:26+00:00",
-    "image": "https://photo.maxifoot.fr/eto-o-cameroun-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/eto-o-cameroun-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
