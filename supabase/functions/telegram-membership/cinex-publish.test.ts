@@ -669,3 +669,29 @@ Deno.test("per-channel reports distinguish confirmed, pending, uncertain and uns
  eq(validChannelReport([r]),true);eq(validChannelReport([]),true);
  eq(validChannelReport([r,r]),false);eq(validChannelReport([{...r,planned:6}]),false);eq(validChannelReport([{...r,uncertain:-1}]),false);
 });
+
+
+import {workspaceNavigation,interruptedArchive,archiveReviewPatch,publicationSnapshotStillAllowed} from "./cinex-manager-ui.ts";
+Deno.test("workspace navigation preserves active work and exposes only explicit choices",()=>{
+ const empty=workspaceNavigation(undefined,undefined);eq(empty.rows.length,3);eq(empty.archiveActive,false);eq(empty.publicationActive,false);
+ const active=workspaceNavigation({state:"smart_collect"},{state:"review",payload:{deferred:[{}]}});
+ eq(active.rows[0][0].callback_data,"arc:status");eq(active.rows[1][0].callback_data,"pub:keepdraft");
+ eq(workspaceNavigation({state:"idle"},{state:"complete",payload:{}}).rows,empty.rows);
+ eq(workspaceNavigation(undefined,{state:"review",payload:{work:{phase:"video_inflight"}}}).archiveActive,true);
+});
+Deno.test("interrupted archive review preserves receipts, uncertain phase and earlier notes",()=>{
+ const clock=Date.parse("2026-12-05T12:00:00Z"),s={state:"running",updated_at:new Date(clock-16*60000).toISOString(),payload:{rights_ack:true,cursor:2,work:{phase:"video_inflight"},deferred:[{cursor:1}],result:{saved:3,notes:["Earlier note"]},continuation:null}};
+ eq(interruptedArchive(s,clock),true);
+ eq(interruptedArchive({...s,payload:{...s.payload,continuation:"handoff"}},clock),false);
+ eq(interruptedArchive({...s,updated_at:new Date(clock-60000).toISOString()},clock),false);
+ eq(interruptedArchive({...s,state:"review"},clock),false);
+ const patch=archiveReviewPatch(s);eq(patch.state,"review");eq(patch.payload.work,s.payload.work);eq(patch.payload.deferred,s.payload.deferred);eq(patch.payload.result.saved,3);eq(patch.payload.result.notes[0],"Earlier note");
+});
+Deno.test("ordinary publication snapshots cannot send after a destination or list is withdrawn",()=>{
+ const base={id:"list",owner_id:42,active:true,targets:["a","b"]},config={id:"list",targets:["a"]},all=[{chat_id:"a",role:"distribution"},{chat_id:"b",role:"distribution"}];
+ eq(publicationSnapshotStillAllowed(config,base,all,42),true);
+ eq(publicationSnapshotStillAllowed(config,{...base,targets:["b"]},all,42),false);
+ eq(publicationSnapshotStillAllowed(config,{...base,active:false},all,42),false);
+ eq(publicationSnapshotStillAllowed(config,{...base,owner_id:43},all,42),false);
+ eq(publicationSnapshotStillAllowed(config,base,[{chat_id:"a",role:"protected"}],42),false);
+});
