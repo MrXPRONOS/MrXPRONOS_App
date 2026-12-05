@@ -9,7 +9,7 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
  const list={id,owner_id:uid,active:true,mode:"simple",name:"Fixture",targets:inventory.map(x=>x.chat_id),clean:false,style:false,silent:false};
  let row:R|undefined={owner_id:uid,nonce,revision:0,state:"preview",payload:{list,items:[{id:1,kind:"text",raw:"Fixture autorisée",entities:[]}]}};
  let inserts=0,patches=0;
- const messages:R[]=[];
+ const messages:R[]=[],outbox=new Map<string,string>();
  const eq=(a:unknown,b:unknown)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(JSON.stringify({a,b}));};
  const response=(x:unknown)=>new Response(JSON.stringify(x),{status:200,headers:{"Content-Type":"application/json"}});
  globalThis.fetch=async(input,init)=>{
@@ -23,6 +23,15 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   }
   if(table==="cinex_publish_settings"){
    if(method==="GET"&&u.searchParams.get("key")==="eq.manager_owner_id")return response([{key:"manager_owner_id",value:String(uid)}]);
+   const k=u.searchParams.get("key")||"";
+   if(method==="POST"&&String(body?.key||"").startsWith("cinex_notice_v22:")){
+    if(outbox.has(body.key))return response([]);outbox.set(body.key,body.value);return response([body]);
+   }
+   if(method==="PATCH"&&k.startsWith("eq.cinex_notice_v22:")){
+    const key=k.slice(3);if(u.searchParams.get("value")!=="eq."+outbox.get(key))return response([]);
+    outbox.set(key,body.value);return response([{key,value:body.value}]);
+   }
+   if(method==="GET"&&k.startsWith("like.cinex_notice_v22:"))return response([...outbox].filter(([,v])=>v.startsWith("pending:")).map(([key,value])=>({key,value})));
    if(method==="POST")return response([]);
    return response([]);
   }
@@ -50,6 +59,31 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   await handlePublish(cb(confirmation),api);eq(inserts,1);
   row={owner_id:uid,nonce,revision:0,state:"campaign_name",payload:{campaign_id:id}};
   const count=patches;eq(await handlePublish(cb("arc:status","📦 Statut archivage"),api),false);eq(patches,count);eq(row.state,"campaign_name");
+  const msg=(text:string)=>({message:{message_id:500,from:{id:uid},chat:{type:"private",id:uid},text}});
+  for(const state of ["name","campaign_name","campaign_schedule","schedule","reschedule","edit_text","manual_labels","expected_count","signatures","archive_signatures","channel_search","list_search","mutation_text","channel_profile","collect","smart_collect"]){
+   row={owner_id:uid,nonce,revision:0,state,payload:{campaign_id:id,items:[]}};
+   const before=patches;eq(await handlePublish(msg("📊 Statut"),api),false);eq(patches,before);eq(row.state,state);
+   if(!["collect","smart_collect"].includes(state)){eq(await handlePublish(msg("✅ Terminer et archiver"),api),true);eq(patches,before);eq(row.state,state);}
+  }
+  row={owner_id:uid,nonce,revision:0,state:"campaign_extra",payload:{campaign_id:id,targets:list.targets,content_revision:null}};
+  await handlePublish(cb("pub:keepdraft"),api);eq(row.state,"campaign_extra");eq(messages.at(-1)!.reply_markup.inline_keyboard[0][0].callback_data,"pub:aaaaaaaa:campextraok");
+  row={owner_id:uid,nonce,revision:0,state:"campaign_dest",payload:{campaign_edit:id,list,items:[{id:1}]}};
+  await handlePublish(cb("pub:keepdraft"),api);eq(row.state,"campaign_dest");
+  if(!messages.at(-1)!.reply_markup.inline_keyboard.flat().some((b:R)=>String(b.callback_data).endsWith(":campdestdone")))throw Error("campaign destination screen not restored");
+  row={owner_id:uid,nonce,revision:0,state:"schedule",payload:{list,items:[{id:1}]}};
+  await handlePublish(cb("pub:keepdraft"),api);eq(row.state,"schedule");
+  if(!messages.at(-1)!.reply_markup.inline_keyboard.flat().some((b:R)=>String(b.callback_data).endsWith(":scheduleclear")))throw Error("schedule screen not restored");
+  const {durableNotice,drainNotices,decodeNotice,TelegramFailure}=await import("./cinex-control.ts");
+  let attempts=0;
+  const noticeApi=async(method:string,data:R)=>{eq(method,"sendMessage");eq(data.chat_id,uid);attempts++;if(attempts===1)throw new TelegramFailure(method,429,120);return {message_id:501};};
+  await durableNotice(noticeApi,"fixture",uid,"Private failure");
+  eq(attempts,1);const pending=decodeNotice(outbox.get("cinex_notice_v22:fixture"));
+  if(!pending||pending.at<Date.now()+118000)throw Error("retry not persisted");
+  await drainNotices(noticeApi,pending.at-1);eq(attempts,1);
+  await drainNotices(noticeApi,pending.at+1);eq(attempts,2);
+  if(!outbox.get("cinex_notice_v22:fixture")?.startsWith("sent:"))throw Error("receipt not persisted");
+  await durableNotice(noticeApi,"fixture",uid,"Duplicate");eq(attempts,2);
+  await durableNotice(noticeApi,"foreign",uid+1,"Do not leak");eq(attempts,2);
   // Race between initial check and begin(): active row must not be replaced.
   row={owner_id:uid,nonce,revision:0,state:"idle",payload:{}};
   let reads=0;const previous=globalThis.fetch;
