@@ -610,18 +610,400 @@
     "quality_score": 83
   },
   {
-    "slug": "ebfc5c3744de45b7",
-    "title": "Brentford's Thiago snatches late equaliser against Man City",
-    "summary": "A 88th minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal in the Premier League.",
-    "summary_short": "A 88th minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal in the Premier League.",
-    "content": "A 88th minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal in the Premier League.",
+    "slug": "fcd3a14e40518b05",
+    "title": "Chaos, confusion and a game that nearly didn't happen",
+    "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+    "summary_short": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+    "content": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
     "paragraphs": [
-      "A 88th minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal in the Premier League."
+      "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off."
     ],
     "key_points": [
-      "A 88th minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal in the Premier League."
+      "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off."
     ],
-    "telegram_summary": "A 88th minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal in the Premier League.",
+    "telegram_summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fcd3a14e40518b05",
+    "published": "2026-12-05T22:58:35+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2b8c/live/543f0d50-f0f8-11f1-9ead-8bd38ce17237.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "33699beb9b43f5b6",
+    "title": "Angleterre : Mauricio Pochettino racontre la folle journée de Manchester United",
+    "summary": "Une journée forte en émotions. D’abord bloqués par des supporters mécontents à leur centre d’entraînement, les…",
+    "summary_short": "Une journée forte en émotions. D’abord bloqués par des supporters mécontents à leur centre d’entraînement, les…",
+    "content": "Une journée forte en émotions. D’abord bloqués par des supporters mécontents à leur centre d’entraînement, les…",
+    "paragraphs": [
+      "Une journée forte en émotions. D’abord bloqués par des supporters mécontents à leur centre d’entraînement, les…"
+    ],
+    "key_points": [
+      "D’abord bloqués par des supporters mécontents à leur centre d’entraînement, les…"
+    ],
+    "telegram_summary": "Une journée forte en émotions. D’abord bloqués par des supporters mécontents à leur centre d’entraînement, les…",
+    "link": "https://www.sofoot.com/breves/angleterre-mauricio-pochettino-racontre-la-folle-journee-de-manchester-united",
+    "source_url": "https://www.sofoot.com/breves/angleterre-mauricio-pochettino-racontre-la-folle-journee-de-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33699beb9b43f5b6",
+    "published": "2026-12-05T22:54:39+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05233544/15500271.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05233544/15500271.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50591416",
+      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
+      "published": "2026-11-25T09:47:58Z",
+      "score": 0.3,
+      "matched_terms": [
+        "manchester",
+        "pochettino",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T23:09:55.912733+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "89a0669059f90a61",
+    "title": "Manchester United : Pochettino met fin à une disette de 97 jours",
+    "summary": "Manchester United peut enfin souffler ! Après 97 jours d’attente, les Red Devils ont renoué avec la victoire en Premier League en s’imposant face à Coventry City (3-1). Il fallait remonter au succès (…)",
+    "summary_short": "Manchester United peut enfin souffler ! Après 97 jours d’attente, les Red Devils ont renoué avec la victoire en Premier League en s’imposant face à Coventry City (3-1). Il fallait remonter au succès (…)",
+    "content": "Manchester United peut enfin souffler ! Après 97 jours d’attente, les Red Devils ont renoué avec la victoire en Premier League en s’imposant face à Coventry City (3-1). Il fallait remonter au succès (…)",
+    "paragraphs": [
+      "Manchester United peut enfin souffler ! Après 97 jours d’attente, les Red Devils ont renoué avec la victoire en Premier League en s’imposant face à Coventry City (3-1). Il fallait remonter au succès (…)"
+    ],
+    "key_points": [
+      "Manchester United peut enfin souffler !",
+      "Après 97 jours d’attente, les Red Devils ont renoué avec la victoire en Premier League en s’imposant face à Coventry City (3-1)."
+    ],
+    "telegram_summary": "Manchester United peut enfin souffler ! Après 97 jours d’attente, les Red Devils ont renoué avec la victoire en Premier League en s’imposant face à Coventry City (3-1). Il fallait remonter au succès (…)",
+    "link": "https://www.footmercato.net/a2891957803586928280-manchester-united-pochettino-met-fin-a-une-disette-de-97-jours",
+    "source_url": "https://www.footmercato.net/a2891957803586928280-manchester-united-pochettino-met-fin-a-une-disette-de-97-jours",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89a0669059f90a61",
+    "published": "2026-12-05T22:53:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pochettino-pk.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pochettino-pk.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50591416",
+      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
+      "published": "2026-11-25T09:47:58Z",
+      "score": 0.429,
+      "matched_terms": [
+        "manchester",
+        "pochettino",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T23:09:55.912733+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "031b0e5d64fe7fd7",
+    "title": "Forest and Brighton both miss chances in goalless draw",
+    "summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
+    "summary_short": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
+    "content": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
+    "paragraphs": [
+      "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League."
+    ],
+    "key_points": [
+      "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League."
+    ],
+    "telegram_summary": "Nottingham Forest and Brighton pick up a point each after a goalless draw at the City Ground in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c9p837g6pdx3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=031b0e5d64fe7fd7",
+    "published": "2026-12-05T22:46:33+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b88f/live/05debbe0-f0eb-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b88f/live/05debbe0-f0eb-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "8643f953e3b7da1d",
+    "title": "Calvert-Lewin double sees Leeds overcome Ipswich",
+    "summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+    "summary_short": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+    "content": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+    "paragraphs": [
+      "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road."
+    ],
+    "key_points": [
+      "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road."
+    ],
+    "telegram_summary": "Dominic Calvert-Lewin scores twice including an added-time winner as Leeds beat Ipswich 2-1 at Elland Road.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmewv8e0794ko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8643f953e3b7da1d",
+    "published": "2026-12-05T22:46:16+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f7a/live/b0cfaed0-f0df-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9f7a/live/b0cfaed0-f0df-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "6e036e8e92d37f96",
+    "title": "Hull end Bournemouth's unbeaten run with ruthless away victory",
+    "summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
+    "summary_short": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
+    "content": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
+    "paragraphs": [
+      "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium."
+    ],
+    "key_points": [
+      "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium."
+    ],
+    "telegram_summary": "Hull end Bournemouth's 12-game unbeaten run with a goal in each half to win 2-0 at the Vitality Stadium.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c64gn31kq0ywo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6e036e8e92d37f96",
+    "published": "2026-12-05T22:45:46+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b63f/live/7ba3bbd0-f0de-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b63f/live/7ba3bbd0-f0de-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "8602672e791b2a26",
+    "title": "Villa fight back from three goals down to earn draw against Palace",
+    "summary": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
+    "summary_short": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
+    "content": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
+    "paragraphs": [
+      "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace."
+    ],
+    "key_points": [
+      "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace."
+    ],
+    "telegram_summary": "Aston Villa produce a stunning recovery from 3-0 down with 11 minutes left to salvage a point against Crystal Palace.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c68081zp1x78o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8602672e791b2a26",
+    "published": "2026-12-05T22:45:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2521/live/aa9609e0-f0e6-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2521/live/aa9609e0-f0e6-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "7cbe0d3281c71931",
+    "title": "Chelsea impress in victory over 10-man Liverpool",
+    "summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
+    "summary_short": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
+    "content": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
+    "paragraphs": [
+      "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge."
+    ],
+    "key_points": [
+      "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge."
+    ],
+    "telegram_summary": "Chelsea register successive Premier League wins for the first time since mid-October after cruising to a 3-0 win over 10-man Liverpool at Stamford Bridge.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cwp802gmzl7qo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7cbe0d3281c71931",
+    "published": "2026-12-05T22:45:10+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1dd/live/f848e8a0-f0c4-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1dd/live/f848e8a0-f0c4-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50693161",
+      "url": "https://www.espn.com/video/clip/_/id/50693161/alonso-labels-chelsea-win-vs-liverpool-complete",
+      "published": "2026-12-05T17:35:33Z",
+      "score": 0.286,
+      "matched_terms": [
+        "chelsea",
+        "liverpool"
+      ],
+      "topics": [],
+      "teams": [
+        "Chelsea",
+        "Liverpool"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T23:09:55.912733+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "26bba96363827f5a",
+    "title": "L’Italie qualifiée pour la Coupe du monde, l’Angleterre et les Pays-Bas faciles",
+    "summary": "Incroyable mais vrai, l’Italie sera à la Coupe du monde. Les Italiennes ont validé leur billet pour le Brésil ce…",
+    "summary_short": "Incroyable mais vrai, l’Italie sera à la Coupe du monde. Les Italiennes ont validé leur billet pour le Brésil ce…",
+    "content": "Incroyable mais vrai, l’Italie sera à la Coupe du monde. Les Italiennes ont validé leur billet pour le Brésil ce…",
+    "paragraphs": [
+      "Incroyable mais vrai, l’Italie sera à la Coupe du monde. Les Italiennes ont validé leur billet pour le Brésil ce…"
+    ],
+    "key_points": [
+      "Incroyable mais vrai, l’Italie sera à la Coupe du monde.",
+      "Les Italiennes ont validé leur billet pour le Brésil ce…"
+    ],
+    "telegram_summary": "Incroyable mais vrai, l’Italie sera à la Coupe du monde. Les Italiennes ont validé leur billet pour le Brésil ce…",
+    "link": "https://www.sofoot.com/breves/litalie-qualifiee-pour-la-coupe-du-monde-langleterre-et-les-pays-bas-faciles",
+    "source_url": "https://www.sofoot.com/breves/litalie-qualifiee-pour-la-coupe-du-monde-langleterre-et-les-pays-bas-faciles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=26bba96363827f5a",
+    "published": "2026-12-05T22:42:23+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05232515/14979588.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05232515/14979588.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "ebfc5c3744de45b7",
+    "title": "Brentford's Igor Thiago snatches late equaliser against Man City",
+    "summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
+    "summary_short": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
+    "content": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
+    "paragraphs": [
+      "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal."
+    ],
+    "key_points": [
+      "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal."
+    ],
+    "telegram_summary": "A 88th-minute equaliser from Brentford striker Igor Thiago prevents Manchester City from moving within a point of Premier League leaders Arsenal.",
     "link": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/videos/c9kgmkj574rxo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ebfc5c3744de45b7",
@@ -883,38 +1265,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1c4623015e666c65",
-    "title": "Le Barça se promène encore face à Vigo",
-    "summary": "FC Barcelone 4-1 Celta de Vigo",
-    "summary_short": "FC Barcelone 4-1 Celta de Vigo",
-    "content": "FC Barcelone 4-1 Celta de Vigo",
-    "paragraphs": [
-      "FC Barcelone 4-1 Celta de Vigo"
-    ],
-    "key_points": [],
-    "telegram_summary": "FC Barcelone 4-1 Celta de Vigo",
-    "link": "https://www.sofoot.com/breves/le-barca-se-promene-encore-face-a-vigo",
-    "source_url": "https://www.sofoot.com/breves/le-barca-se-promene-encore-face-a-vigo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c4623015e666c65",
-    "published": "2026-12-05T22:15:48+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05231441/15483131.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05231441/15483131.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   },
   {
     "slug": "f479b6f5791a0559",
@@ -1256,68 +1606,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "04a21e7580c43db4",
-    "title": "Foden might leave Man City - Sunday's gossip",
-    "summary": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-    "summary_short": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-    "content": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-    "paragraphs": [
-      "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more."
-    ],
-    "key_points": [
-      "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more."
-    ],
-    "telegram_summary": "Phil Foden might leave Manchester City in January, AC Milan want Manchester United captain Bruno Fernandes, a number of Premier League clubs are keen on Jobe Bellingham, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqjd79y8rkd0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=04a21e7580c43db4",
-    "published": "2026-12-05T21:55:54+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e4f/live/35d2b090-f0f5-11f1-9ead-8bd38ce17237.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e4f/live/35d2b090-f0f5-11f1-9ead-8bd38ce17237.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50188084",
-      "url": "https://www.espn.com/soccer/story/_/id/50188084/dembele-jokes-holidays-psg-win-man-city",
-      "published": "2026-10-15T11:54:37Z",
-      "score": 0.2,
-      "matched_terms": [
-        "city",
-        "might"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Ousmane Dembélé"
-      ],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-05T22:41:01.446831+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "4ad807fee5cc6805",
@@ -1782,7 +2070,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T22:41:01.446831+00:00"
+      "checked_at": "2026-12-05T23:09:55.912733+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1843,47 +2131,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T22:41:01.446831+00:00"
+      "checked_at": "2026-12-05T23:09:55.912733+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "123d8c31036b2127",
-    "title": "Chesterfield ease past Cheltenham to progress in the FA Cup",
-    "summary": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
-    "summary_short": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
-    "content": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
-    "paragraphs": [
-      "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town."
-    ],
-    "key_points": [
-      "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town."
-    ],
-    "telegram_summary": "Two goals from Josh Koroma help send Chesterfield into the third round of the FA Cup for the fourth time in six years as they swept aside Cheltenham Town.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g7y68v5zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=123d8c31036b2127",
-    "published": "2026-12-05T21:29:11+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb2d/live/956c9870-f0f2-11f1-a094-5fdc692f3e33.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bb2d/live/956c9870-f0f2-11f1-a094-5fdc692f3e33.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "7b4ce47c5e57c3ab",
@@ -1955,212 +2209,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "eaf8946923178b0f",
-    "title": "OM : un club italien soutient les supporters marseillais face au Levski Sofia",
-    "summary": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
-    "summary_short": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
-    "content": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
-    "paragraphs": [
-      "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)"
-    ],
-    "key_points": [
-      "Un soutien surprenant mais nécessaire.",
-      "Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille.",
-      "Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)"
-    ],
-    "telegram_summary": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
-    "link": "https://www.footmercato.net/a953064828062772461-om-un-club-italien-soutient-les-supporters-marseillais-face-au-levski-sofia",
-    "source_url": "https://www.footmercato.net/a953064828062772461-om-un-club-italien-soutient-les-supporters-marseillais-face-au-levski-sofia",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eaf8946923178b0f",
-    "published": "2026-12-05T20:53:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "1cb37c73e402f57d",
-    "title": "RC Lens : L'énorme pétage de plomb de Yannick Cahuzac dans le vestiaire à la mi-temps du naufrage face à Côme (vidéo)",
-    "summary": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
-    "summary_short": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
-    "content": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
-    "paragraphs": [
-      "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9)."
-    ],
-    "key_points": [
-      "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9)."
-    ],
-    "telegram_summary": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-l-enorme-petage-de-plomb-de-yannick-cahuzac-dans-le-vestiaire-a-la-mi-temps-du-naufrage-face-a-come-video-548077.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-l-enorme-petage-de-plomb-de-yannick-cahuzac-dans-le-vestiaire-a-la-mi-temps-du-naufrage-face-a-come-video-548077.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cb37c73e402f57d",
-    "published": "2026-12-05T20:53:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261007190434-4306.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261007190434-4306.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3f0d14e7e8b128fc",
-    "title": "Le mea culpa d’une joueuse néerlandaise sur ses propos racistes",
-    "summary": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
-    "summary_short": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
-    "content": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
-    "paragraphs": [
-      "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…"
-    ],
-    "key_points": [
-      "La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…"
-    ],
-    "telegram_summary": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
-    "link": "https://www.sofoot.com/breves/le-mea-culpa-dune-joueuse-neerlandaise-sur-ses-propos-racistes",
-    "source_url": "https://www.sofoot.com/breves/le-mea-culpa-dune-joueuse-neerlandaise-sur-ses-propos-racistes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f0d14e7e8b128fc",
-    "published": "2026-12-05T20:51:35+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05214927/10631236.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05214927/10631236.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "4b7acc66e52ac8bb",
-    "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
-    "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-    "summary_short": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-    "content": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-    "paragraphs": [
-      "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden."
-    ],
-    "key_points": [
-      "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden."
-    ],
-    "telegram_summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b7acc66e52ac8bb",
-    "published": "2026-12-05T20:45:30+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "1f19091e8d7ee2a7",
-    "title": "Espanyol : saison terminée pour Gabriel Moscardo",
-    "summary": "Le verdict est tombé pour Gabriel Moscardo. Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)",
-    "summary_short": "Le verdict est tombé pour Gabriel Moscardo. Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)",
-    "content": "Le verdict est tombé pour Gabriel Moscardo. Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)",
-    "paragraphs": [
-      "Le verdict est tombé pour Gabriel Moscardo. Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)"
-    ],
-    "key_points": [
-      "Le verdict est tombé pour Gabriel Moscardo.",
-      "Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)"
-    ],
-    "telegram_summary": "Le verdict est tombé pour Gabriel Moscardo. Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)",
-    "link": "https://www.footmercato.net/a1609562113974801271-espanyol-saison-terminee-pour-gabriel-moscardo",
-    "source_url": "https://www.footmercato.net/a1609562113974801271-espanyol-saison-terminee-pour-gabriel-moscardo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f19091e8d7ee2a7",
-    "published": "2026-12-05T20:32:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine506729-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine506729-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "fc5bd33fe48691d9",
-    "title": "'People wrote me off' - critics fuel Calvert-Lewin's Leeds revival",
-    "summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-    "summary_short": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-    "content": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-    "paragraphs": [
-      "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall."
-    ],
-    "key_points": [
-      "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall."
-    ],
-    "telegram_summary": "When Dominic Calvert-Lewin arrived at Elland Road in August 2025, few could have imagined that he would transform Leeds' fortunes or earn an England recall.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5y4jwxkmr74o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fc5bd33fe48691d9",
-    "published": "2026-12-05T20:32:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9669/live/11167bb0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9669/live/11167bb0-f0e1-11f1-9e7a-2f3e6e7f1688.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
