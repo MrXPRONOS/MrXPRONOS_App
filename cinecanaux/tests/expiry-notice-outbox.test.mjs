@@ -11,6 +11,8 @@ function fixture(){
    delivered_message_id INTEGER,sent_at TEXT,delete_after TEXT,created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE cine_delivery_jobs(id INTEGER PRIMARY KEY,telegram_chat_id INTEGER,status TEXT,planned_items INTEGER,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE cine_delivery_job_items(job_id INTEGER,ordinal INTEGER,state TEXT,delivered_message_id INTEGER,sent_at TEXT,delete_after TEXT);
+  CREATE TABLE cine_bundle_jobs(id INTEGER PRIMARY KEY,telegram_chat_id INTEGER,status TEXT,planned_items INTEGER,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
+  CREATE TABLE cine_bundle_job_items(job_id INTEGER,ordinal INTEGER,state TEXT,delivered_message_id INTEGER,sent_at TEXT,delete_after TEXT);
   CREATE TABLE cine_series_jobs(id INTEGER PRIMARY KEY,telegram_chat_id INTEGER,status TEXT,planned_items INTEGER,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
   CREATE TABLE cine_series_job_items(job_id INTEGER,ordinal INTEGER,state TEXT,delivered_message_id INTEGER,sent_at TEXT,delete_after TEXT);
   CREATE TABLE cine_franchise_jobs(id INTEGER PRIMARY KEY,telegram_chat_id INTEGER,status TEXT,planned_items INTEGER,created_at TEXT DEFAULT CURRENT_TIMESTAMP);
@@ -61,5 +63,17 @@ test('a definite Telegram rate limit defers the notice instead of blindly resend
   assert.equal(sqlite.prepare("SELECT state FROM cine_expiry_notice_outbox WHERE job_id=5").get().state,'queued');
   assert.equal((await processExpiryNotices(env,{family:'classics',jobId:5})).sent,0);
   assert.deepEqual(calls,['sendMessage']);
+ }finally{globalThis.fetch=old;sqlite.close()}
+});
+
+test('bundle recovery finds a recently sent older job and queues no duplicate',async()=>{
+ const {sqlite,env}=fixture(),old=globalThis.fetch;
+ globalThis.fetch=async()=>Response.json({ok:true,result:{message_id:900}});
+ try{
+  await processExpiryNotices(env,{recoverMissing:false});
+  sqlite.exec("UPDATE bot_settings SET value=datetime('now','-5 days') WHERE setting_key='cine_expiry_notice_cutover'; INSERT INTO cine_bundle_jobs VALUES(99,789,'complete',1,datetime('now','-3 days')); INSERT INTO cine_bundle_job_items VALUES(99,1,'sent',800,CURRENT_TIMESTAMP,datetime('now','+12 hours'));");
+  assert.equal((await processExpiryNotices(env)).sent,1);
+  assert.equal((await processExpiryNotices(env)).sent,0);
+  assert.equal(sqlite.prepare("SELECT state FROM cine_expiry_notice_outbox WHERE family='bundles' AND job_id=99").get().state,'sent');
  }finally{globalThis.fetch=old;sqlite.close()}
 });

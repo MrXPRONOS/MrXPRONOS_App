@@ -1,4 +1,4 @@
-import {cachedQuotaValue,dropQuotaValue} from "./quota-cache.mjs";
+import {cachedPublicQuotaValue,invalidatePublicQuotaValue} from "./quota-cache.mjs";
 // Cine Radar - covers of pinned posts from three verified public channels.
 import {allowPublicEvent,publicRateLimited} from './public-event-limiter.mjs';
 // Bot API getChat returns only the most recent pin, not all historic pins.
@@ -40,7 +40,7 @@ async function insertPin(env,pin){
  if(known?.chat_id&&String(known.chat_id)!==pin.chatId)return false;
  const changed=await env.DB.prepare("INSERT INTO cine_pinned_posts(kind,chat_id,message_id,title,caption,image_file_id,media_kind,source) VALUES(?,?,?,?,?,?,?,?) ON CONFLICT(kind,message_id) DO UPDATE SET title=excluded.title,caption=excluded.caption,image_file_id=CASE WHEN excluded.image_file_id<>'' THEN excluded.image_file_id ELSE cine_pinned_posts.image_file_id END,media_kind=excluded.media_kind,last_seen_at=CURRENT_TIMESTAMP,active=1 WHERE cine_pinned_posts.active<>1 OR cine_pinned_posts.title IS NOT excluded.title OR cine_pinned_posts.caption IS NOT excluded.caption OR cine_pinned_posts.media_kind IS NOT excluded.media_kind OR (excluded.image_file_id<>'' AND cine_pinned_posts.image_file_id IS NOT excluded.image_file_id)")
  .bind(pin.kind,pin.chatId,pin.id,pin.title,pin.caption,pin.image,pin.media,pin.source).run();
- if(Number(changed.meta?.changes||0)>0)dropQuotaValue(env,"pins");
+ if(Number(changed.meta?.changes||0)>0)await invalidatePublicQuotaValue(env,"pins");
  return true;
 }
 export async function syncLatestPinned(env,{force=false}={}){
@@ -67,7 +67,7 @@ export async function syncLatestPinned(env,{force=false}={}){
    // Do not guess when a pin exists but has no usable image.
    if(!info.pinned_message){
     const removed=await env.DB.prepare("UPDATE cine_pinned_posts SET active=0 WHERE kind=? AND chat_id=? AND active=1").bind(channel.kind,chatId).run();
-    if(Number(removed.meta?.changes||0)>0)dropQuotaValue(env,"pins");
+    if(Number(removed.meta?.changes||0)>0)await invalidatePublicQuotaValue(env,"pins");
    }
    detail=pin?"Most recent pin indexed":!info.pinned_message?"No pins: inactive posters removed":"Latest pin has no usable image";
    ok=true;
@@ -111,7 +111,7 @@ export async function ingestOwnerForward(env,message){
 }
 const covers=kind=>KINDS.has(kind);
 export async function listPinned(env,{limit=24}={}){
- const rows=(await cachedQuotaValue(env,"pins",60000,()=>env.DB.prepare("SELECT p.kind,p.message_id,p.title,p.media_kind,p.click_count,p.last_seen_at,c.username FROM cine_pinned_posts p JOIN radar_primary_channels c ON c.kind=p.kind AND c.chat_id=p.chat_id WHERE p.active=1 AND p.image_file_id<>'' ORDER BY p.last_seen_at DESC LIMIT 500").all())).results||[];
+ const rows=(await cachedPublicQuotaValue(env,"pins",60000,()=>env.DB.prepare("SELECT p.kind,p.message_id,p.title,p.media_kind,p.click_count,p.last_seen_at,c.username FROM cine_pinned_posts p JOIN radar_primary_channels c ON c.kind=p.kind AND c.chat_id=p.chat_id WHERE p.active=1 AND p.image_file_id<>'' ORDER BY p.last_seen_at DESC LIMIT 500").all())).results||[];
  const dated=rows.map(x=>{
   const age=Math.max(0,(Date.now()-Date.parse(String(x.last_seen_at).replace(" ","T")+"Z"))/86400000);
   return {...x,rank:Math.log1p(Math.max(0,Number(x.click_count)||0))*24+Math.max(0,40-age*.45)};
@@ -185,7 +185,7 @@ export async function ownerRemovePin(env,kind,messageId,{unpinTelegram=false}={}
   await tgApi(env,"unpinChatMessage",{chat_id:row.chat_id,message_id:messageId});
  }
  await env.DB.prepare("UPDATE cine_pinned_posts SET active=0 WHERE kind=? AND message_id=? AND active=1").bind(kind,messageId).run();
- dropQuotaValue(env,"pins");
+ await invalidatePublicQuotaValue(env,"pins");
  return {ok:true,telegram_unpinned:unpinTelegram};
 }
 

@@ -26,11 +26,22 @@ const INDEXES=[
   "CREATE INDEX IF NOT EXISTS cine_opt_bundle_jobs_ready_v2 ON cine_bundle_jobs(not_before,id) WHERE status='queued'",
   "CREATE INDEX IF NOT EXISTS cine_opt_franchise_jobs_ready_v2 ON cine_franchise_jobs(not_before,id) WHERE status='queued'"
 ];
+const EXTRA_INDEXES=[
+  "CREATE INDEX IF NOT EXISTS cine_opt_channel_lower_link_v4 ON channels(LOWER(link))",
+  "CREATE INDEX IF NOT EXISTS cine_opt_private_channel_v4 ON owned_channel_features(private_channel,channel_id)",
+  "CREATE INDEX IF NOT EXISTS cine_opt_bundle_sent_v4 ON cine_bundle_job_items(sent_at DESC,job_id,ordinal) WHERE sent_at IS NOT NULL",
+  "CREATE INDEX IF NOT EXISTS cine_opt_series_sent_v4 ON cine_series_job_items(sent_at DESC,job_id,ordinal) WHERE sent_at IS NOT NULL",
+  "CREATE INDEX IF NOT EXISTS cine_opt_library_sent_v4 ON cine_delivery_job_items(sent_at DESC,job_id,ordinal) WHERE sent_at IS NOT NULL",
+  "CREATE INDEX IF NOT EXISTS cine_opt_franchise_sent_v4 ON cine_franchise_job_items(sent_at DESC,job_id,part) WHERE sent_at IS NOT NULL",
+  "CREATE INDEX IF NOT EXISTS cine_opt_classic_sent_v4 ON cine_classic_deliveries(sent_at DESC,created_at) WHERE sent_at IS NOT NULL",
+  "CREATE INDEX IF NOT EXISTS cine_opt_notice_sent_v4 ON cine_expiry_notice_outbox(state,sent_at DESC)",
+  "CREATE INDEX IF NOT EXISTS cine_opt_active_pins_v4 ON cine_pinned_posts(last_seen_at DESC,kind,chat_id) WHERE active=1 AND image_file_id<>''"
+];
 export async function ensureQuotaIndexes(env){
- const marker=await env.DB.prepare("SELECT value FROM bot_settings WHERE setting_key='cine_quota_indexes_source_v1'").first();
+ const marker=await env.DB.prepare("SELECT value FROM bot_settings WHERE setting_key='cine_quota_indexes_source_v2'").first();
  if(marker?.value==='1')return;
- for(const sql of INDEXES)await env.DB.prepare(sql).run();
- await env.DB.prepare("INSERT INTO bot_settings(setting_key,value) VALUES('cine_quota_indexes_source_v1','1') ON CONFLICT(setting_key) DO UPDATE SET value='1'").run();
+ for(const sql of [...INDEXES,...EXTRA_INDEXES])await env.DB.prepare(sql).run();
+ await env.DB.prepare("INSERT INTO bot_settings(setting_key,value) VALUES('cine_quota_indexes_source_v2','1') ON CONFLICT(setting_key) DO UPDATE SET value='1'").run();
 }
 export async function processDueCineQueues(env,repairStale,processors){
  let due;
