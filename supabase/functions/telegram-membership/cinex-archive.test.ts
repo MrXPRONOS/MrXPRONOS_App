@@ -408,3 +408,20 @@ Deno.test("historical file probes address only the owner and never delete origin
  equal(calls[0].data.from_chat_id,legacyDest);
  equal(calls[1].data.message_id,100);
 });
+
+
+import {registryManifestMatches,registryManifestExtension} from "./cinex-archive.ts";
+Deno.test("registry readback can certify only the same authorized manifest; extensions cannot remove or rename files",()=>{
+ const items=[{chat:"-1001000000001",message:1,label:"Film"}],manifest=JSON.stringify(items);
+ const prior={token:"a".repeat(24),status:"published",rights_attested:1,items_json:manifest};
+ equal(registryManifestMatches(prior,manifest),true);
+ equal(registryManifestMatches({...prior,rights_attested:0},manifest),false);
+ equal(registryManifestMatches({...prior,status:"disabled"},manifest),false);
+ equal(registryManifestMatches(prior,"[]"),false);
+ equal(registryManifestMatches(undefined,manifest),false);
+ equal(registryManifestExtension(prior,[...items,{chat:"-1001000000001",message:2,label:"Partie 2"}]),true);
+ equal(registryManifestExtension(prior,[]),false);
+ equal(registryManifestExtension(prior,[{...items[0],label:"Autre"}]),false);
+ equal(registryManifestExtension(prior,[{...items[0],message:5}]),false);
+ equal(registryManifestExtension({...prior,items_json:"malformed"},items),false);
+});
