@@ -108,7 +108,7 @@ export function guarded(api:Api,control={state,noteCooldown,pause:()=>setSetting
  };
 }
 
-export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📋 Mes listes"},{text:"➕ Créer une liste"}],[{text:"🕘 Historique"},{text:"📅 Programmations"}],[{text:"📁 Brouillons"},{text:"⚙️ Contrôle"}],[{text:"📢 Campagnes"},{text:"🎬 Publier des films"}]],resize_keyboard:true,is_persistent:true};
+export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📢 Campagnes"},{text:"📋 Mes listes"}],[{text:"📊 Activité"},{text:"⚙️ Outils"}],[{text:"🏠 Menu"}]],resize_keyboard:true,is_persistent:true};
 export async function bootstrapOwner(api:Api){
  const saved=await setting("manager_owner_id");
  if(saved&&/^[1-9]\d{3,15}$/.test(saved))return true;
