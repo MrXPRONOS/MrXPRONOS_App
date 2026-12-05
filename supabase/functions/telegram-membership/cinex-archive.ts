@@ -261,7 +261,7 @@ export async function checkBundleAccess(api:Api,chats:string[]){
   if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||m?.user?.id!==Number(config.radar_bot_id)||m.user.is_bot!==true||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
  }
 }
-export function registryManifestMatches(row:Row|undefined,manifest:string):row is Row{
+export function registryManifestMatches(row:Row|undefined,manifest:string):boolean{
  return !!row&&/^[A-Za-z0-9_-]{24}$/.test(row.token||"")&&row.status==="published"&&Number(row.rights_attested)===1&&row.items_json===manifest;
 }
 export function registryManifestExtension(prior:Row,next:Row[]){
@@ -279,7 +279,7 @@ export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[]
  const manifest=JSON.stringify(items);
  const read=async()=>(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
  const prior=await read();
- if(registryManifestMatches(prior,manifest))return RADAR+prior.token;
+ if(prior&&registryManifestMatches(prior,manifest))return RADAR+prior.token;
  if(prior&&!registryManifestExtension(prior,items))throw new Review("Registre existant différent ou non autorisé ; aucune substitution.");
  try{
   if(prior)await radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
@@ -289,11 +289,11 @@ export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[]
   if(e instanceof Review&&archiveRadarUnavailable(e.message))throw e;
   // Never repeat an ambiguous INSERT. Accept only an exact readback.
   const observed=await read().catch(()=>undefined);
-  if(registryManifestMatches(observed,manifest))return RADAR+observed.token;
+  if(observed&&registryManifestMatches(observed,manifest))return RADAR+observed.token;
   throw new Review("Écriture CinéRadar incertaine ; contrôle manuel nécessaire.");
  }
  const row=await read();
- if(!registryManifestMatches(row,manifest))throw new Review("Ensemble CinéRadar non confirmé.");
+ if(!row||!registryManifestMatches(row,manifest))throw new Review("Ensemble CinéRadar non confirmé.");
  return RADAR+row.token;
 }
 export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean,rescue?:string,download?:string,cover?:number):Row[][]{
