@@ -264,6 +264,13 @@ export async function checkBundleAccess(api:Api,chats:string[]){
 export function registryManifestMatches(row:Row|undefined,manifest:string){
  return !!row&&/^[A-Za-z0-9_-]{24}$/.test(row.token||"")&&row.status==="published"&&Number(row.rights_attested)===1&&row.items_json===manifest;
 }
+export function registryManifestExtension(prior:Row,next:Row[]){
+ if(!registryManifestMatches(prior,prior?.items_json)||!Array.isArray(next))return false;
+ try{
+  const old=JSON.parse(prior.items_json);
+  return Array.isArray(old)&&old.length>0&&old.length<=next.length&&new Set(old.map(x=>String(x.chat)+":"+x.message)).size===old.length&&old.every(x=>next.some(y=>String(x.chat)===String(y.chat)&&x.message===y.message&&x.label===y.label));
+ }catch{return false;}
+}
 export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
  const items=bundleManifest(records);
  await checkBundleAccess(api,items.map(x=>x.chat));
@@ -273,8 +280,11 @@ export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[]
  const read=async()=>(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
  const prior=await read();
  if(registryManifestMatches(prior,manifest))return RADAR+prior.token;
- if(prior&&(prior.status!=="published"||Number(prior.rights_attested)!==1))throw new Review("Registre existant non autorisé.");
- try{await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO UPDATE SET items_json=excluded.items_json,title=excluded.title,updated_at=CURRENT_TIMESTAMP WHERE cine_archive_bundles.status='published' AND cine_archive_bundles.rights_attested=1",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);}
+ if(prior&&!registryManifestExtension(prior,items))throw new Review("Registre existant différent ou non autorisé ; aucune substitution.");
+ try{
+  if(prior)await radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
+  else await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO NOTHING",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
+ }
  catch(e){
   if(e instanceof Review&&archiveRadarUnavailable(e.message))throw e;
   // Never repeat an ambiguous INSERT. Accept only an exact readback.
