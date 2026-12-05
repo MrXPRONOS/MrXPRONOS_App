@@ -434,6 +434,11 @@ export function createCampaignEngine(d:Dependencies){
   if(!config)throw new Review("Liste ou destinations indisponibles.");
   const snapshot=d.profileSnapshot?await d.profileSnapshot(uid,config):config;assertContent(s.payload.items,snapshot);
   const p={...s.payload,list:snapshot,schedule};s=await change(s,"campaign_review",p,true);
+  await showReview(api,uid,s);return true;
+ }
+ async function showReview(api:Api,uid:number,s:R){
+  const p=s.payload,schedule=p.schedule;
+  if(s.state!=="campaign_review"||!validCampaignSchedule(schedule)||!Array.isArray(p.items)||!p.items.length||!Array.isArray(p.list?.targets))throw new Review("Brouillon de campagne invalide.");
   const cs=await channels(),names=p.list.targets.map((id:unknown)=>cs.find(c=>eq(c.chat_id,id))?.title||"Canal");
   await say(api,uid,"📢 Confirmation de campagne\n"+(p.campaign_name||p.list.name)+"\n"+p.list.targets.length+" canaux ("+(schedule.dynamicTargets?"listes dynamiques":"liste fixe")+") · "+Object.keys(p.list.channel_profiles||{}).length+" profils personnalisés · "+p.items.length+" messages\n"+names.slice(0,20).join(", ")+(names.length>20?" …":"")+"\n"+scheduleText(schedule)+"\nPremière occurrence : "+nextCampaignOccurrence(schedule,Date.now()+60000)+"\nEn confirmant, tu attestes les droits de republication et autorises les envois récurrents dans ces destinations."+(schedule.dynamicTargets?" Les canaux de diffusion ajoutés à ces listes seront également inclus lors des prochaines occurrences.":"")+(schedule.visibilityHours?" Tu autorises le retrait à échéance de ces seules copies publicitaires ; aucun original ni fichier privé ne sera supprimé.":" Aucune suppression automatique."),kb([[btn("✅ Activer la campagne",action(s,"campaignok"))],[btn("👁 Aperçu facultatif",action(s,"camppreview","0"))],[btn("Modifier les horaires",action(s,"campaignstart")),btn("Annuler","pub:cancel")]]));return true;
  }
@@ -641,5 +646,5 @@ export function createCampaignEngine(d:Dependencies){
   }
   return false;
  }
- return {tick,allowed,start,textInput,confirm,handle,destinationAction,reportTick,notice};
+ return {tick,allowed,start,textInput,showReview,confirm,handle,destinationAction,reportTick,notice};
 }
