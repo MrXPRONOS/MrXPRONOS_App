@@ -360,5 +360,6 @@ export function archiveReviewPatch(s:R){
 }
 export function publicationSnapshotStillAllowed(config:R,base:R|undefined,inventory:R[],uid:number){
  if(!base||base.active!==true||String(base.owner_id)!==String(uid)||String(config.id)!==String(base.id)||!Array.isArray(config.targets)||!config.targets.length||!Array.isArray(base.targets))return false;
- return config.targets.every((id:unknown)=>base.targets.some((x:unknown)=>String(x)===String(id))&&inventory.some(c=>String(c.chat_id)===String(id)&&c.role==="distribution"));
+ const baseIds=new Set(base.targets.map(String)),extras=new Set(Array.isArray(config.explicit_extra_targets)?config.explicit_extra_targets.map(String):[]);
+ return new Set(config.targets.map(String)).size===config.targets.length&&config.targets.every((id:unknown)=>(baseIds.has(String(id))||extras.has(String(id)))&&inventory.some(c=>String(c.chat_id)===String(id)&&c.role==="distribution"));
 }
