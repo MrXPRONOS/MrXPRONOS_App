@@ -998,7 +998,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     await updateJob(j,{state:"review",stats});
     if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats});else await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
    }
-   if(stats.auto_confirm){if(stats.scheduled_at&&Date.now()-Date.parse(stats.scheduled_at)>15*60000)throw new Review("Prévol terminé avec plus de 15 minutes de retard ; reprogramme ce lot.");if(stats.scheduled_at&&!stats.due_rechecked&&Date.parse(stats.scheduled_at)<=Date.now()){stats.due_rechecked=true;stats.notes.push("Prévol terminé dans la tolérance de 15 minutes après l’horaire prévu.");}stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,run_at:stats.due_rechecked?now():stats.scheduled_at||now(),stats});if(!stats.scheduled_at||stats.due_rechecked)return j.id;return;}
+   if(stats.auto_confirm){if(stats.scheduled_at&&Date.now()-Date.parse(stats.scheduled_at)>15*60000){stats.schedule_late=true;throw new Review("Prévol terminé avec plus de 15 minutes de retard ; reprogramme ce lot.");}if(stats.scheduled_at&&!stats.due_rechecked&&Date.parse(stats.scheduled_at)<=Date.now()){stats.due_rechecked=true;stats.notes.push("Prévol terminé dans la tolérance de 15 minutes après l’horaire prévu.");}stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,run_at:stats.due_rechecked?now():stats.scheduled_at||now(),stats});if(!stats.scheduled_at||stats.due_rechecked)return j.id;return;}
    if(stats.campaign_id){stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,stats});return j.id;}
    stats.phase="preflight_ready";stats.preflight_at=now();
    await updateJob(j,{state:"queued",paused:true,stats});
@@ -1365,7 +1365,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const j=(await db("jobs",{id:"eq."+jobAction[2],owner_id:"eq."+uid,limit:1}))[0];
   if(!j){await say(api,uid,"Publication introuvable.");return true;}
   if(jobAction[1]==="resched"){
-   if(!canRescheduleJob(j)||(await db("receipts",{job_id:"eq."+j.id,limit:1})).length){await say(api,uid,"Seules les programmations futures sans envoi peuvent être modifiées.");return true;}
+   if(!canRescheduleJob(j)||(await db("receipts",{job_id:"eq."+j.id,limit:1})).length){await say(api,uid,"Seuls les lots programmés admissibles sans envoi peuvent être reprogrammés.");return true;}
    if(s&&s.state!=="idle"){await say(api,uid,"Termine ton brouillon actif avant de modifier la programmation.");return true;}
    await begin(uid,"reschedule",{job_id:j.id});
    await say(api,uid,"Nouvelle date UTC (Togo) : AAAA-MM-JJ HH:MM, dans les 30 prochains jours. /annuler pour revenir.",kb([[btn("Annuler","pub:cancel")]]));return true;
@@ -1402,7 +1402,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    }
    const scheduled=j.stats.scheduled_at?Date.parse(j.stats.scheduled_at):NaN;
    if(j.stats.scheduled_at&&(!Number.isFinite(scheduled)||scheduled<=Date.now())){
-    await say(api,uid,"L’heure programmée est passée. Annule ce lot et programme-le de nouveau.");return true;
+    await say(api,uid,"L’heure programmée est passée. Reprogramme ce lot sans retransférer les contenus.",kb([[btn("Modifier la date","pub:resched:"+j.id)],[btn("Voir le lot","pub:job:"+j.id)]]));return true;
    }
    const res=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq.queued",paused:"eq.true",cursor:"eq.0"},"PATCH",{paused:false,run_at:j.stats.scheduled_at||now(),stats:{...j.stats,phase:"publish"},updated_at:now()});
    if(res.length&&!j.stats.scheduled_at)background(kick(j.id));
@@ -1543,8 +1543,9 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const patch=j?reschedulePatch(j,txt):null;
   if(!patch){await say(api,uid,"Date invalide ou lot déjà démarré. /annuler pour quitter.");return true;}
   if((await db("receipts",{job_id:"eq."+j.id,limit:1})).length)throw new Review("Des envois existent : aucun déplacement.");
-  const rows=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq.queued",cursor:"eq.0",run_at:"eq."+j.run_at,updated_at:"eq."+j.updated_at},"PATCH",{...patch,updated_at:now()});
-  await change(s,"idle",{},true);await say(api,uid,rows.length?"✅ Nouvelle date : "+patch.run_at:"Le lot a changé, aucune modification.",kb([[btn("Retour","pub:job:"+j.id)]]));return true;
+  const rows=await db("jobs",{id:"eq."+j.id,owner_id:"eq."+uid,state:"eq."+j.state,cursor:"eq.0",run_at:"eq."+j.run_at,updated_at:"eq."+j.updated_at},"PATCH",{...patch,updated_at:now()});
+  if(rows.length&&patch.stats.phase==="preflight")background(kick(j.id));
+  await change(s,"idle",{},true);await say(api,uid,rows.length?"✅ Nouvelle date : "+patch.stats.scheduled_at:"Le lot a changé, aucune modification.",kb([[btn("Retour","pub:job:"+j.id)]]));return true;
  }
  if(s.state==="schedule"&&!relevant&&m.text&&!cmd.startsWith("/")){
   const at=parseFutureUtc(txt);
