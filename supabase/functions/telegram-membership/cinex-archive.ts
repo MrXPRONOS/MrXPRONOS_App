@@ -1,4 +1,4 @@
-import {stateLabel,missingArchiveLabels,archivePhaseLabel} from "./cinex-manager-ui.ts";
+import {stateLabel,missingArchiveLabels,archivePhaseLabel,interruptedArchive,archiveReviewPatch} from "./cinex-manager-ui.ts";
 import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures,mergeSourceSignatures} from "./cinex-text.ts";
 import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, TelegramFailure, classifyFailure } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only; subscriber downloads are delegated to CineRadar.
@@ -1081,7 +1081,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const download=/^\/start(?:@[A-Za-z0-9_]+)?\s+arc_([a-f0-9]{32})$/i.exec(txt);
  if(download&&!cb)return serveDownload(api,m,download[1]);
  const command=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const action=cb?.data||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage"} as Row)[command]||command;
+ const action=(cb?.data==="arc:open"?"/archivage":cb?.data)||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage","/annuler":"/annuler_archivage"} as Row)[command]||command;
  const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source|actualiser_archives|audit_archives)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
  const f=media(m),unsupported=cb?null:unsupportedArchiveMedia(m);
  if(!known&&!f&&!unsupported)return false;
@@ -1217,9 +1217,12 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   if(n)await launch(api,n);return true;
  }
  if(action==="/statut_archivage"||action==="arc:status"){
-  if(s?.state==="running"&&!s.payload?.continuation&&Date.now()-Date.parse(s.updated_at)>15*60*1000){s=await cas(s,{state:"review",payload:{...s.payload,result:{...s.payload.result,notes:["Traitement interrompu : reçus à réconcilier."]}}})||s;}
+  if(s&&interruptedArchive(s)){
+   const lock=await takeLease();
+   if(lock)try{const fresh=await session(uid);if(fresh&&interruptedArchive(fresh))s=await cas(fresh,archiveReviewPatch(fresh))||fresh;}finally{await releaseLease(lock);}
+  }
   const waiting=s&&archiveAutomaticRetryAt(s)!==null;
-  await send(api,uid,stateText(s)+(waiting?"\nReprise automatique en attente de CinéRadar.":""),MENU);if(s?.state==="choosing")await nextChoice(api,s);return true;
+  await send(api,uid,stateText(s)+(waiting?"\nReprise automatique en attente de CinéRadar.":""),{inline_keyboard:[...(s?.state==="collecting"?[[{text:"Continuer les transferts, puis /terminer",callback_data:"arc:open"}]]:[]),...(s?.state==="review"?[[{text:"Consulter les droits",callback_data:"arc:rights"}]]:[]),[{text:"Actualiser",callback_data:"arc:status"},{text:"Journal",callback_data:"arc:journal:0"}],[{text:"Audit des anciennes archives",callback_data:"arc:auditpage:0"}],[{text:"Accueil",callback_data:"pub:menu"}]]});if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
   if(s&&["collecting","choosing"].includes(s.state)){
@@ -1293,6 +1296,13 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
   if(uid!==undefined)q.owner_id="eq."+uid;
   let s:Row|null|undefined=(await db("sessions",q))[0];
   if(!s&&uid===undefined){
+   const stale=await db("sessions",{state:"eq.running","payload->>continuation":"is.null",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString(),order:"updated_at.asc",limit:1});
+   const abandoned=stale[0];
+   if(abandoned&&interruptedArchive(abandoned)&&await owner(api,abandoned.owner_id)){
+    const reviewed=await cas(abandoned,archiveReviewPatch(abandoned));
+    if(reviewed)await send(api,reviewed.owner_id,"⚠️ Archivage interrompu. Reçus conservés ; consulte /statut_archivage. Aucun renvoi automatique.",managerMenu).catch(()=>{});
+    return !!reviewed;
+   }
    const waiting=await db("sessions",{state:"eq.review","payload->>rights_ack":"eq.true",order:"updated_at.asc",limit:20});
    const candidate=waiting.find(x=>{const at=archiveAutomaticRetryAt(x);return at!==null&&at<=Date.now();});
    if(candidate&&await owner(api,candidate.owner_id)&&await canRetryArchive(candidate)){
