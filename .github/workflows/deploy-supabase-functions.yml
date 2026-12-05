@@ -6,6 +6,7 @@ on:
     paths:
       - 'supabase/functions/**'
       - '!supabase/functions/live/**'
+      - '!supabase/functions/telegram-membership/**'
       - 'supabase/migrations/**'
       - 'supabase/config.toml'
       - 'scripts/reconcile_supabase_migrations.py'
