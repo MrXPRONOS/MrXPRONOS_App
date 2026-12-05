@@ -348,3 +348,63 @@ Deno.test("offline batch orchestration: uncertain write is never queued or repla
  equal(row.state,"review");equal(row.payload.work.phase,"finish_inflight");equal(row.payload.deferred,[]);
  equal(archiveAutomaticRetryAt(row),null);
 });
+
+
+import {legacyAuditEntry,legacyRecordedLink,legacyLinkMarkup,legacyProofUpdate,parseLegacyProofQueue,verifyLegacyFiles} from "./cinex-archive.ts";
+const legacyChat="-1001000000001",legacyDest="-1001000000002";
+const legacyToken="a".repeat(24),legacyUrl="https://t.me/CineRadarFr_Bot?start=ab_"+legacyToken,otherLegacyUrl="https://t.me/CineRadarFr_Bot?start=ab_"+"b".repeat(24);
+const legacyReceipt={source_chat:legacyChat,source_poster:1,destination_chat:legacyDest,source_message:2,source_unique:"v1",archive_video:10,archive_photo:9,stage:"saved",token:"old",label:"Film",proof:{private_ready:true,photo_unique:"poster",private_urls:["https://example.org"],batch_id:"original"}};
+const legacyRegistered={status:"published",rights_attested:1,token:legacyToken,items_json:JSON.stringify([{chat:legacyDest,message:10,label:"Film"}])};
+Deno.test("historical audit distinguishes missing proof from mismatched or unauthorized manifests",()=>{
+ equal(legacyAuditEntry([legacyReceipt],legacyRegistered),{status:"proof_missing",missing:1});
+ equal(legacyAuditEntry([legacyReceipt],undefined),{status:"registry_missing",missing:1});
+ equal(legacyAuditEntry([legacyReceipt],{...legacyRegistered,rights_attested:0}).status,"rights_unconfirmed");
+ equal(legacyAuditEntry([legacyReceipt],{...legacyRegistered,items_json:"[]"}).status,"manifest_mismatch");
+ equal(legacyAuditEntry([{...legacyReceipt,stage:"photo_saved"}],legacyRegistered).status,"receipt_uncertain");
+ const proved={...legacyReceipt,proof:{...legacyReceipt.proof,private_urls:[legacyUrl]}};
+ equal(legacyAuditEntry([proved],legacyRegistered),{status:"recorded",missing:0});
+ equal(legacyRecordedLink({...proved,proof:{...proved.proof,private_urls:[legacyUrl,otherLegacyUrl]}},legacyUrl),false);
+});
+Deno.test("historical link repair preserves existing buttons and refuses unknown or competing links",()=>{
+ const old={inline_keyboard:[[{text:"Existing",callback_data:"action"},{text:"Other",url:"https://example.org"}],[{text:"Web",web_app:{url:"https://example.org/app"}}]]};
+ const next=legacyLinkMarkup(old,legacyUrl)!;
+ equal(next.inline_keyboard.slice(0,2),old.inline_keyboard);
+ equal(next.inline_keyboard[2][0].url,legacyUrl);
+ equal(legacyLinkMarkup(next,legacyUrl),next);
+ equal(legacyLinkMarkup(undefined,legacyUrl),null);
+ equal(legacyLinkMarkup(old,"https://example.org"),null);
+ equal(legacyLinkMarkup({inline_keyboard:[[{text:"Other bundle",url:otherLegacyUrl}]]},legacyUrl),null);
+ equal(legacyLinkMarkup({inline_keyboard:[null]},legacyUrl),null);
+ equal(legacyLinkMarkup({inline_keyboard:[Array.from({length:100},()=>({text:"Existing",callback_data:"x"}))]},legacyUrl),null);
+});
+Deno.test("historical proof is refreshed only with exact origin, cover identity and observed link",()=>{
+ const cover={forward_origin:{type:"channel",chat:{id:legacyDest},message_id:9},photo:[{file_unique_id:"poster",file_id:"p"}],reply_markup:{inline_keyboard:[[{text:"Download",url:legacyUrl}]]}};
+ const at="2026-12-04T08:00:00Z";
+ equal(legacyProofUpdate(legacyReceipt,cover,legacyUrl,at),{...legacyReceipt.proof,private_urls:[legacyUrl],legacy_link_verified_at:at});
+ equal(legacyProofUpdate(legacyReceipt,{...cover,reply_markup:undefined},legacyUrl,at),null);
+ equal(legacyProofUpdate(legacyReceipt,{...cover,forward_origin:{...cover.forward_origin,message_id:8}},legacyUrl,at),null);
+ equal(legacyProofUpdate(legacyReceipt,{...cover,photo:[{file_unique_id:"other"}]},legacyUrl,at),null);
+ equal(legacyProofUpdate(legacyReceipt,{...cover,reply_markup:{inline_keyboard:[[{text:"a",url:legacyUrl},{text:"b",url:otherLegacyUrl}]]}},legacyUrl,at),null);
+ equal(legacyProofUpdate({...legacyReceipt,proof:{...legacyReceipt.proof,private_ready:false}},cover,legacyUrl,at),null);
+ equal(legacyProofUpdate(legacyReceipt,cover,legacyUrl,"invalid"),null);
+});
+Deno.test("historical proof queue validates bounded unique scope and durable progress",()=>{
+ const q={owner:42,state:"queued",keys:[legacyChat+":1",legacyChat+":2"],cursor:0,fixed:0};
+ equal(parseLegacyProofQueue(JSON.stringify(q)),q);
+ for(const bad of [{...q,owner:0},{...q,keys:[legacyChat+":1",legacyChat+":1"]},{...q,keys:["invalid"]},{...q,keys:[]},{...q,cursor:3},{...q,fixed:-1},{...q,state:"retry_unknown"},{...q,keys:Array.from({length:21},(_,i)=>legacyChat+":"+(i+1))}])equal(parseLegacyProofQueue(JSON.stringify(bad)),null);
+ equal(parseLegacyProofQueue("bad"),null);
+});
+Deno.test("historical file probes address only the owner and never delete original channel files",async()=>{
+ const calls:Array<{method:string,data:Record<string,any>}>=[];
+ const api=async(method:string,data:Record<string,any>)=>{
+  calls.push({method,data});
+  if(method==="forwardMessage")return {message_id:100,chat:{id:42,type:"private"},video:{file_unique_id:"v1",file_id:"v"},forward_origin:{type:"channel",chat:{id:legacyDest},message_id:10}};
+  if(method==="deleteMessage")return true;
+  throw Error("unexpected method");
+ };
+ await verifyLegacyFiles(api,42,legacyPosterPlan([legacyReceipt],legacyChat,1)!);
+ equal(calls.map(x=>x.method),["forwardMessage","deleteMessage"]);
+ equal(calls.map(x=>x.data.chat_id),[42,42]);
+ equal(calls[0].data.from_chat_id,legacyDest);
+ equal(calls[1].data.message_id,100);
+});
