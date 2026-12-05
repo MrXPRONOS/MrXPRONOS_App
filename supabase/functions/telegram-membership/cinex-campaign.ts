@@ -46,7 +46,18 @@ export function campaignVisibilityHours(s:unknown):number|null{
  const n=(s as R|undefined)?.visibilityHours;
  return n===undefined||n===0?0:typeof n==="number"&&Number.isInteger(n)&&n>=1&&n<=47?n:null;
 }
+export function validCampaignSchedule(s:Schedule|undefined){
+ if(!s||!["daily","weekly","monthly","interval"].includes(s.frequency)||!["fixed","sequence","random"].includes(s.rotation)||!validDate(s.start)||s.end!==null&&(!validDate(s.end)||s.end<s.start)||!Array.isArray(s.days)||!Array.isArray(s.times)||!s.times.length||s.times.length>4||s.times.some(t=>typeof t!=="string"||!TIME.test(t))||new Set(s.times).size!==s.times.length||campaignVisibilityHours(s)===null)return false;
+ if(s.dynamicTargets!==undefined&&typeof s.dynamicTargets!=="boolean")return false;
+ const mins=s.times.map(t=>Number(t.slice(0,2))*60+Number(t.slice(3))).sort((a,b)=>a-b);
+ if(mins.some((n,i)=>i>0&&n-mins[i-1]<60)||mins.length>1&&1440+mins[0]-mins.at(-1)!<60)return false;
+ if(s.frequency==="weekly"&&(!s.days.length||s.days.some(d=>!Number.isInteger(d)||d<0||d>6)))return false;
+ if(s.frequency==="monthly"&&(!s.days.length||s.days.some(d=>!Number.isInteger(d)||d<1||d>31)))return false;
+ if(s.frequency==="interval"&&(!Number.isInteger(s.interval)||Number(s.interval)<2||Number(s.interval)>90))return false;
+ return true;
+}
 export function nextCampaignOccurrence(s:Schedule,after:number):string|null{
+ if(!validCampaignSchedule(s))return null;
  if(campaignVisibilityHours(s)===null||!["daily","weekly","monthly","interval"].includes(s.frequency)||s.frequency==="interval"&&(!Number.isInteger(s.interval)||Number(s.interval)<2||Number(s.interval)>90)||!Array.isArray(s.days)||s.frequency==="weekly"&&!s.days.some(d=>Number.isInteger(d)&&d>=0&&d<=6)||s.frequency==="monthly"&&!s.days.some(d=>Number.isInteger(d)&&d>=1&&d<=31)||!Number.isFinite(after)||!validDate(s.start)||s.end!==null&&!validDate(s.end)||!s.times.length||s.times.some(t=>!TIME.test(t)))return null;
  const first=Math.max(Date.parse(s.start+"T00:00:00Z"),Math.floor(after/DAY)*DAY);
  for(let i=0;i<=367;i++){
@@ -67,7 +78,8 @@ export function scheduleText(s:Schedule){
  return label+" · "+s.times.join(", ")+" UTC\nDébut : "+s.start+" · Fin : "+(s.end||"manuelle")+"\nContenu : "+(s.rotation==="fixed"?"identique à chaque fois":s.rotation==="sequence"?"rotation séquentielle":"rotation aléatoire déterministe")+"\nDestinations : "+(s.dynamicTargets?"listes dynamiques autorisées":"fixes")+"\nVisibilité : "+(s.visibilityHours?s.visibilityHours+" h (retrait des copies autorisées)":"permanente");
 }
 export function campaignSlot(c:R,clock=Date.now()){
- if(c.status!=="active"||c.rights_ack!==true||!c.next_at)return "inactive";
+ if(c.status!=="active")return "inactive";
+ if(c.rights_ack!==true||!c.next_at||!validCampaignSchedule(c.schedule))return "invalid";
  const due=Date.parse(c.next_at);
  if(!Number.isFinite(due))return "invalid";
  if(due>clock)return "future";
@@ -102,6 +114,7 @@ type DB=(table:string,query?:R,method?:string,data?:any,prefer?:string)=>Promise
 type Dependencies={
  db:DB; channels:()=>Promise<R[]>; listBy:(uid:number,id:string)=>Promise<R|undefined>;
  setting:(key:string)=>Promise<string|undefined>; expiryEnabled?:()=>Promise<boolean>;
+ channelTotals?:(uid:number,id:string,from:string|null,to:string|null)=>Promise<R[]>;
  lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string|null,from:string|null,to:string|null)=>Promise<R>; profileSnapshot?:(uid:number,config:R)=>Promise<R>; wake?:(id:string)=>void; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
  assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
@@ -127,13 +140,22 @@ export function appendCampaignAudit(c:R,previous:R|undefined,at:string){
  const changes=previous?fields.filter(k=>JSON.stringify(c[k])!==JSON.stringify(previous[k])):["creation"];
  return [...(Array.isArray(previous?.audit)?previous.audit:[]),...(changes.length?[{at,changes}]:[])].slice(-100);
 }
+export function sharedCampaignTargets(a:unknown,b:unknown){
+ return Array.isArray(a)&&Array.isArray(b)&&a.some(x=>b.some(y=>eq(x,y)));
+}
+export function campaignJobConflict(config:R,job:R,slot:string,clock=Date.now()){
+ if(job.state==="cancelled"||!job.stats?.campaign_id||!sharedCampaignTargets(config.targets,job.config?.targets))return false;
+ if(["queued","running"].includes(job.state))return true;
+ const at=Date.parse(job.stats.campaign_slot),due=Date.parse(slot);
+ return Number.isFinite(at)&&Number.isFinite(due)&&Math.abs(at-due)<15*60000&&Math.abs(clock-at)<30*60000;
+}
 export function campaignConflict(a:R,b:R,clock=Date.now()){
  if(b.status!=="active"||a.id===b.id||!Array.isArray(a.target_ids)||!Array.isArray(b.target_ids)||!a.target_ids.some((id:unknown)=>b.target_ids.some((x:unknown)=>eq(x,id))))return false;
  // Compare the next 31 days, not just the first occurrence.
- const horizon=clock+31*DAY;let x=nextCampaignOccurrence(a.schedule,clock),y=nextCampaignOccurrence(b.schedule,clock);
+ const horizon=clock+31*DAY;let x=nextCampaignOccurrence(a.schedule,clock-15*60000),y=nextCampaignOccurrence(b.schedule,clock-15*60000);
  for(let i=0;i<260&&x&&y;i++){
   const n=Date.parse(x),m=Date.parse(y);if(Math.min(n,m)>horizon)return false;
-  if(n===m)return true;
+  if(Math.abs(n-m)<15*60000)return true;
   if(n<m)x=nextCampaignOccurrence(a.schedule,n);else y=nextCampaignOccurrence(b.schedule,m);
  }
  return false;
@@ -160,6 +182,15 @@ export function campaignReportPeriod(days:number,clock=Date.now()){
  if(![0,1,7,30].includes(days)||!Number.isFinite(clock))throw Error("Période invalide.");
  const midnight=Math.floor(clock/DAY)*DAY;
  return {from:days?new Date(midnight-(days-1)*DAY).toISOString():null,to:new Date(clock).toISOString(),label:days===0?"Toutes les occurrences":days===1?"Aujourd’hui (UTC)":days+" jours calendaires UTC"};
+}
+export function validChannelReport(rows:unknown):rows is R[]{
+ if(!Array.isArray(rows))return false;
+ const keys=new Set<string>();
+ for(const r of rows){
+  if(!r||typeof r.chat_id!=="string"||keys.has(r.chat_id)||!["planned","confirmed","uncertain","pending","not_sent"].every(k=>Number.isSafeInteger(r[k])&&r[k]>=0)||r.confirmed+r.uncertain+r.pending+r.not_sent!==r.planned)return false;
+  keys.add(r.chat_id);
+ }
+ return true;
 }
 export function reportCountsText(n:R){
  const fields=["jobs","completed_jobs","partial_jobs","review_jobs","planned","confirmed","uncertain","pending","not_sent","failed_steps"];
@@ -288,6 +319,24 @@ export function createCampaignEngine(d:Dependencies){
    [btn("Actualiser","pub:campinfo:"+c.id),btn("Retour","pub:campaigns:0")]
   ]));
  }
+ async function currentConflict(candidate:R,uid:number){
+  const inventory=await channels();
+  for(const other of await rows(uid)){
+   if(other.id===candidate.id||other.status!=="active")continue;
+   const stored=await payload(other),actual=effectiveCampaignConfig(stored.config,await sourceLists(uid,stored.config),inventory,other.schedule.dynamicTargets===true);
+   if(!actual)throw new Review("Destinations d’une autre campagne active non confirmées.");
+   if(campaignConflict(candidate,{...other,target_ids:actual.targets.map(String)}))return true;
+  }
+  return false;
+ }
+ async function conflictingJob(uid:number,config:R,slot:string,id:string,clock:number){
+  // Active jobs are checked even if their planned slot is old.
+  const active=await db("jobs",{owner_id:"eq."+uid,id:"neq."+id,"stats->>campaign_id":"not.is.null",state:"in.(queued,running)",limit:101});
+  if(active.length>100)throw new Review("Trop de lots actifs ; contrôle de conflit incomplet.");
+  const recent=await db("jobs",{owner_id:"eq."+uid,id:"neq."+id,"stats->>campaign_slot":"gte."+new Date(Date.parse(slot)-15*60000).toISOString(),limit:101});
+  if(recent.length>100)throw new Review("Trop de créneaux voisins ; contrôle incomplet.");
+  return [...active,...recent].some(j=>campaignJobConflict(config,j,slot,clock));
+ }
  async function advance(c:R,slot:string,clock:number,job?:string,reason?:string){
   const next=nextCampaignOccurrence(c.schedule,Math.max(clock,Date.parse(slot)));
   await save({...c,next_at:next,status:next?"active":"finished",last_slot:slot,...(job?{last_job:job,runs:(c.runs||0)+1,last_error:null}:{skipped:(c.skipped||0)+1,last_skip:reason||"Créneau dépassé"})});
@@ -338,12 +387,11 @@ export function createCampaignEngine(d:Dependencies){
   if(!config){
    await markReview(c,"Liste ou destinations modifiées.",api);return;
   }
-  const overlapping=await db("jobs",{owner_id:"eq."+uid,"stats->>campaign_slot":"eq."+slot,id:"neq."+id,limit:100});
-  if(overlapping.some(j=>j.state!=="cancelled"&&Array.isArray(j.config?.targets)&&config.targets.some((x:unknown)=>j.config.targets.some((y:unknown)=>eq(x,y))))){await markReview(c,"Conflit réel avec une autre campagne sur le même créneau.",api);return;}
+  if(await conflictingJob(uid,config,slot,id,clock)){await markReview(c,"Conflit réel avec une autre campagne : lot actif ou créneau voisin sur les mêmes canaux.",api);return;}
   const visibility=campaignVisibilityHours(c.schedule);
   if(visibility===null||visibility>0&&(!d.expiryEnabled||!await d.expiryEnabled())){await markReview(c,"Retrait sécurisé indisponible : aucune nouvelle diffusion temporaire.",api);return;}
   const items=campaignItems(p.items,c.schedule.rotation,c.runs||0,slot);assertContent(items,config);preflightTargets(config);
-  const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:config.id,config:{...config,campaign_expiry_hours:visibility},items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot}},"resolution=ignore-duplicates,return=representation");
+  const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:config.id,config:{...config,campaign_expiry_hours:visibility},items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot,campaign_revision:c.content_revision||null}},"resolution=ignore-duplicates,return=representation");
   if(!result.length){const j=(await db("jobs",{id:"eq."+id,owner_id:"eq."+uid,limit:1}))[0];if(!j||j.stats?.campaign_id!==c.id||j.stats?.campaign_slot!==slot)throw new Review("Occurrence non confirmée.");}
   await advance({...c,target_ids:config.targets.map(String)},slot,clock,id);
  }
@@ -351,6 +399,7 @@ export function createCampaignEngine(d:Dependencies){
   if(!j.stats?.campaign_id)return true;
   const c=await read(j.stats.campaign_id,j.owner_id);
   if(!c||c.rights_ack!==true||!(c.status==="active"||c.status==="finished"&&c.last_job===j.id)||!Number.isFinite(Date.parse(j.stats.campaign_slot))||Date.parse(j.stats.campaign_slot)<Date.parse(c.activated_at||c.created_at))return false;
+  if(!validCampaignSchedule(c.schedule)||j.stats.campaign_revision!==undefined&&j.stats.campaign_revision!==(c.content_revision||null))return false;
   const visibility=campaignVisibilityHours(c.schedule);
   if(visibility===null||Number(j.config.campaign_expiry_hours||0)!==visibility||visibility>0&&(!d.expiryEnabled||!await d.expiryEnabled()))return false;
   return campaignTargetsValid(j.config,await sourceLists(j.owner_id,j.config),await channels());
@@ -392,10 +441,11 @@ export function createCampaignEngine(d:Dependencies){
    if(!current||JSON.stringify(current.targets.map(String).sort())!==JSON.stringify(p.list.targets.map(String).sort()))throw new Review("Destinations modifiées, recommence la confirmation.");
    if(d.profileSnapshot){const fresh=await d.profileSnapshot(uid,current);if(JSON.stringify(fresh.channel_profiles||{})!==JSON.stringify(p.list.channel_profiles||{}))throw new Review("Profils modifiés, recommence la confirmation.");}
    const old=p.campaign_edit?await read(id,uid):undefined;if(p.campaign_edit&&!old)throw new Review("Campagne introuvable.");
+   if(old&&p.campaign_base_revision!==undefined&&p.campaign_base_revision!==(old.content_revision||null))throw new Review("Campagne modifiée depuis l’ouverture du brouillon.");
    if(!old&&(await rows(uid)).length>=50)throw new Review("Maximum 50 campagnes enregistrées.");
    if(old?.last_job){const last=(await db("jobs",{id:"eq."+old.last_job,owner_id:"eq."+uid,limit:1}))[0];if(last&&["queued","running"].includes(last.state))throw new Review("Un lot de cette campagne est encore actif.");}
    const c={id,owner_id:uid,name:cut(p.campaign_name||p.list.name,60),schedule:p.schedule,target_ids:p.list.targets.map(String),content_revision:s.nonce,status:"active",next_at:next,rights_ack:true,activated_at:now(),review_ack_job:old?.last_job||null,runs:old?.runs||0,skipped:old?.skipped||0,last_job:old?.last_job||null,created_at:old?.created_at||now(),updated_at:now()};
-   for(const other of await rows(uid)){if(other.id===c.id||other.status!=="active")continue;const enriched=other.target_ids?other:{...other,target_ids:(await payload(other)).config.targets.map(String)};if(campaignConflict(c,enriched))throw new Review("Horaire en conflit avec une autre campagne sur les mêmes canaux. Modifie les horaires.");}
+   if(await currentConflict(c,uid))throw new Review("Horaire en conflit avec une autre campagne sur les mêmes canaux (15 min minimum). Modifie les horaires.");
    await saveWithContent(c,p,!old);
   });
   await change(s,"idle",{},true);await say(api,uid,"✅ Campagne activée. Prochaine occurrence : "+next,kb([[btn("Voir la campagne","pub:campinfo:"+id)]]));return true;
@@ -420,9 +470,11 @@ export function createCampaignEngine(d:Dependencies){
     const stored=await payload(c),config=effectiveCampaignConfig(stored.config,await sourceLists(uid,stored.config),await channels(),c.schedule.dynamicTargets===true);
     if(!config||JSON.stringify(config.targets.map(String).sort())!==JSON.stringify(p.targets.map(String).sort()))throw new Review("Destinations modifiées.");
     const visibility=campaignVisibilityHours(c.schedule);if(visibility===null||visibility>0&&(!d.expiryEnabled||!await d.expiryEnabled()))throw new Review("Retrait sécurisé indisponible.");
-    const slot=new Date(clock).toISOString(),items=campaignItems(stored.items,c.schedule.rotation,c.runs||0,slot);
+    const slot=new Date(clock).toISOString();
+    if(await conflictingJob(uid,config,slot,id,clock))throw new Review("Un autre lot publicitaire utilise ces canaux.");
+    const items=campaignItems(stored.items,c.schedule.rotation,c.runs||0,slot);
     assertContent(items,config);preflightTargets(config);
-    const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:config.id,config:{...config,campaign_expiry_hours:visibility},items,state:"queued",run_at:slot,stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot,campaign_extra:true}},"resolution=ignore-duplicates,return=representation");
+    const result=await db("jobs",{on_conflict:"id"},"POST",{id,owner_id:uid,list_id:config.id,config:{...config,campaign_expiry_hours:visibility},items,state:"queued",run_at:slot,stats:{phase:"preflight",preflight_cursor:0,campaign_id:c.id,campaign_slot:slot,campaign_extra:true,campaign_revision:c.content_revision||null}},"resolution=ignore-duplicates,return=representation");
     if(result.length!==1)throw new Review("Lot exceptionnel non confirmé.");
     // Keep the next regular slot and sequence rotation unchanged.
     await save({...c,last_job:id,extra_runs:(c.extra_runs||0)+1});
@@ -484,7 +536,7 @@ export function createCampaignEngine(d:Dependencies){
    let count=0;await locked(async()=>{for(const c of await rows(uid)){if(c.status==="active"){await save({...c,status:"paused",next_at:null});count++;}}});
    await say(api,uid,count+" campagne(s) suspendue(s).",kb([[btn("Mes campagnes","pub:campaigns:0")]]));return true;
   }
-  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit|campcounts|camppreview|campstat|campnow):([a-f0-9-]{36})(?::(\d+))?$/);
+  const m=raw.match(/^pub:(campinfo|camptoggle|campstop|campstopok|campedit|camprename|campreplace|campduplicate|campreport|campdest|campaudit|campcounts|camppreview|campstat|campnow|campchannels):([a-f0-9-]{36})(?::(\d+))?$/);
   if(!m)return false;
   const [,op,id]=m,c=await read(id,uid);if(!c){await say(api,uid,"Campagne introuvable.");return true;}
   if(op==="campinfo"){await detail(api,uid,c);return true;}
@@ -505,6 +557,13 @@ export function createCampaignEngine(d:Dependencies){
    ].filter(row=>row.length)));
    await d.previewItem(api,uid,p.items[n],p.config);return true;
   }
+  if(op==="campchannels"){
+   if(!d.channelTotals)throw new Review("Statistiques par canal indisponibles.");
+   const rows=await d.channelTotals(uid,id,null,null);
+   if(!validChannelReport(rows))throw new Review("Rapport par canal incohérent.");
+   const inventory=await channels(),pg=paginate(rows,Number(m[3])||0,8);
+   await say(api,uid,"📊 "+c.name+" — par canal, toutes les occurrences\n"+(pg.rows.map(r=>cut(inventory.find(x=>eq(x.chat_id,r.chat_id))?.title||"Canal "+r.chat_id,50)+"\n"+r.confirmed+"/"+r.planned+" confirmés · "+r.uncertain+" incertains · "+r.pending+" en attente · "+r.not_sent+" non envoyés").join("\n\n")||"Aucun envoi enregistré."),kb([[...(pg.page>0?[btn("◀","pub:campchannels:"+id+":"+(pg.page-1))]:[]),...(pg.page+1<pg.pages?[btn("▶","pub:campchannels:"+id+":"+(pg.page+1))]:[]),btn("Retour","pub:campstat:"+id+":0")]]));return true;
+  }
   if(op==="campstat"){
    if(!d.totals)throw new Review("Statistiques globales indisponibles.");
    const period=campaignReportPeriod(Number(m[3])||0);
@@ -512,7 +571,7 @@ export function createCampaignEngine(d:Dependencies){
    await say(api,uid,"📊 "+c.name+"\n"+period.label+" (lots créés pendant la période)\n"+reportCountsText(n)+"\nAucun échantillonnage ; les envois incertains restent séparés.",kb([
     [btn("Aujourd’hui","pub:campstat:"+id+":1"),btn("7 jours","pub:campstat:"+id+":7")],
     [btn("30 jours","pub:campstat:"+id+":30"),btn("Tout","pub:campstat:"+id+":0")],
-    [btn("Par occurrence","pub:campcounts:"+id+":0"),btn("Retour","pub:campinfo:"+id)]
+    [btn("Par occurrence","pub:campcounts:"+id+":0"),btn("Par canal","pub:campchannels:"+id+":0")],[btn("Retour","pub:campinfo:"+id)]
    ]));return true;
   }
   if(op==="campcounts"){
@@ -544,7 +603,8 @@ export function createCampaignEngine(d:Dependencies){
     if(!["paused","review"].includes(fresh.status))throw new Review("Campagne terminée ou arrêtée.");
     const p=await payload(fresh),config=effectiveCampaignConfig(p.config,await sourceLists(uid,p.config),await channels(),fresh.schedule.dynamicTargets===true);if(!config)throw new Review("Vérifie les destinations avant la reprise.");
     const next=nextCampaignOccurrence(fresh.schedule,Date.now()+60000);if(!next)throw new Review("Aucune occurrence future ; modifie les horaires.");
-    const candidate={...fresh,target_ids:config.targets.map(String)};for(const other of await rows(uid)){if(other.id===id||other.status!=="active")continue;const enriched=other.target_ids?other:{...other,target_ids:(await payload(other)).config.targets.map(String)};if(campaignConflict(candidate,enriched))throw new Review("Conflit d’horaires avec une autre campagne.");}
+    const candidate={...fresh,target_ids:config.targets.map(String)};if(await currentConflict(candidate,uid))throw new Review("Conflit d’horaires avec une autre campagne.");
+    if(fresh.schedule.visibilityHours&&(!d.expiryEnabled||!await d.expiryEnabled()))throw new Review("Retrait sécurisé suspendu ; reprise temporaire refusée.");
     await save({...candidate,status:"active",next_at:next,activated_at:now(),review_ack_job:fresh.last_job||null,last_error:null});
    });
    const fresh=await read(id,uid);if(fresh)await detail(api,uid,fresh);return true;
@@ -564,13 +624,13 @@ export function createCampaignEngine(d:Dependencies){
   const p=await payload(c),l=await sourceUnion(uid,p.config);
   if(op==="campdest"){
    if(!l||l.mode!=="simple"||!l.active)throw new Review("Liste indisponible.");
-   const n=await begin(uid,"campaign_dest",{campaign_edit:id,campaign_name:c.name,list:{...l,targets:p.config.targets.filter((id:unknown)=>l.targets.some((x:unknown)=>eq(x,id)))},items:p.items,schedule:c.schedule});
+   const n=await begin(uid,"campaign_dest",{campaign_edit:id,campaign_base_revision:c.content_revision||null,campaign_name:c.name,list:{...l,targets:p.config.targets.filter((id:unknown)=>l.targets.some((x:unknown)=>eq(x,id)))},items:p.items,schedule:c.schedule});
    await destinations(api,uid,n,0);return true;
   }
   if(!effectiveCampaignConfig(p.config,await sourceLists(uid,p.config),await channels(),c.schedule.dynamicTargets===true))throw new Review("Liste ou destinations indisponibles ; aucune modification.");
-  if(op==="campedit"){await begin(uid,"campaign_schedule",{list:p.config,items:p.items,campaign_edit:id,campaign_name:c.name});await say(api,uid,scheduleText(c.schedule)+"\n\n"+HELP);return true;}
+  if(op==="campedit"){await begin(uid,"campaign_schedule",{list:p.config,items:p.items,campaign_edit:id,campaign_base_revision:c.content_revision||null,campaign_name:c.name});await say(api,uid,scheduleText(c.schedule)+"\n\n"+HELP);return true;}
   if(op==="campreplace"||op==="campduplicate"){
-   const n=await begin(uid,"collect",{list:p.config,items:op==="campduplicate"?p.items:[],campaign_intent:true,...(op==="campreplace"?{campaign_edit:id,campaign_name:c.name}:{campaign_name:cut(c.name,50)+" copie"})});
+   const n=await begin(uid,"collect",{list:p.config,items:op==="campduplicate"?p.items:[],campaign_intent:true,...(op==="campreplace"?{campaign_edit:id,campaign_base_revision:c.content_revision||null,campaign_name:c.name}:{campaign_name:cut(c.name,50)+" copie"})});
    await say(api,uid,op==="campreplace"?"Envoie le nouveau contenu. L’ancienne campagne reste inchangée jusqu’à confirmation.":"Contenu dupliqué dans un brouillon. Termine pour choisir les horaires.",kb([[btn("✅ Terminer",action(n,"finish")),btn("Annuler","pub:cancel")]]));return true;
   }
   return false;
