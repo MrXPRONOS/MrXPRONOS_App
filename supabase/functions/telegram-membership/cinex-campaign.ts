@@ -646,5 +646,11 @@ export function createCampaignEngine(d:Dependencies){
   }
   return false;
  }
- return {tick,allowed,start,textInput,showReview,confirm,handle,destinationAction,reportTick,notice};
+ async function resume(api:Api,uid:number,s:R){
+  if(s.state==="campaign_dest"){await destinations(api,uid,s,0);return true;}
+  if(s.state==="campaign_extra"){await say(api,uid,"Publier exceptionnellement maintenant dans "+s.payload.targets.length+" canaux ? Les horaires réguliers restent inchangés.",kb([[btn("Confirmer cet envoi",action(s,"campextraok"))],[btn("Annuler","pub:cancel")]]));return true;}
+  if(s.state==="campaign_schedule"){await say(api,uid,HELP,kb([[btn("Annuler","pub:cancel")]]));return true;}
+  return false;
+ }
+ return {tick,allowed,start,textInput,showReview,confirm,handle,destinationAction,reportTick,notice,resume};
 }
