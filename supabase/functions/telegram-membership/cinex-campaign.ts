@@ -267,7 +267,13 @@ export function createCampaignEngine(d:Dependencies){
   return true;
  }
  async function rows(uid?:number){
-  const records=await db("settings",{key:"like."+META+"*",limit:100});
+  const records:R[]=[];
+  for(let offset=0;;offset+=100){
+   const page=await db("settings",{key:"like."+META+"*",order:"key.asc",offset,limit:100});
+   records.push(...page);
+   if(page.length<100)break;
+   if(offset>=4900)throw new Review("Inventaire campagnes trop volumineux ; aucun résultat tronqué.");
+  }
   const out:R[]=[];for(const row of records){try{const c=JSON.parse(row.value);if(uuid(c.id)&&row.key===META+c.id&&(uid===undefined||eq(c.owner_id,uid)))out.push(c);}catch{/* invalid record is not scheduled */}}
   return out;
  }
