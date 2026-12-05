@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-5ee62ffbca9ab1cc:1X",
+    "recorded_at_utc": "2026-12-05T00:18:46+00:00",
+    "kickoff_utc": "2026-12-06T22:00:00+00:00",
+    "fixture": {
+      "home_team": "River Plate",
+      "away_team": "CA Independiente",
+      "league": "Argentina Division 1"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "709b74cb7d211cd9f8aa92f4ffacca4ff55e9656a9b8d813c64f2cd3b42c04c6"
+}

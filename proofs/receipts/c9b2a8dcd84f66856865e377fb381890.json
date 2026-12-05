@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-1ceb976c1588eb2b:1X",
+    "recorded_at_utc": "2026-12-05T00:18:46+00:00",
+    "kickoff_utc": "2026-12-06T23:30:00+00:00",
+    "fixture": {
+      "home_team": "Vancouver Whitecaps",
+      "away_team": "San Jose Earthquakes",
+      "league": "United States Major League Soccer"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.7,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "b6704d3716f51bb8ce8927b7ba6ff6dc4b24a0733c62f5ae05c4e3bbd14b9915"
+}
