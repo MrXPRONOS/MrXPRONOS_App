@@ -694,4 +694,6 @@ Deno.test("ordinary publication snapshots cannot send after a destination or lis
  eq(publicationSnapshotStillAllowed(config,{...base,active:false},all,42),false);
  eq(publicationSnapshotStillAllowed(config,{...base,owner_id:43},all,42),false);
  eq(publicationSnapshotStillAllowed(config,base,[{chat_id:"a",role:"protected"}],42),false);
+ eq(publicationSnapshotStillAllowed({...config,targets:["a","c"],explicit_extra_targets:["c"]},base,[...all,{chat_id:"c",role:"distribution"}],42),true);
+ eq(publicationSnapshotStillAllowed({...config,targets:["a","c"]},base,[...all,{chat_id:"c",role:"distribution"}],42),false);
 });
