@@ -1,5 +1,67 @@
 [
   {
+    "slug": "8020248223e99826",
+    "title": "Chelsea - Liverpool : les compositions officielles",
+    "summary": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
+    "summary_short": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
+    "content": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
+    "paragraphs": [
+      "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)"
+    ],
+    "key_points": [
+      "C’est l’un des chocs de cette 14e journée de Premier League !",
+      "À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes."
+    ],
+    "telegram_summary": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
+    "link": "https://www.footmercato.net/a5126448082372470693-chelsea-liverpool-les-compositions-officielles",
+    "source_url": "https://www.footmercato.net/a5126448082372470693-chelsea-liverpool-les-compositions-officielles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8020248223e99826",
+    "published": "2026-12-05T11:34:42+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xabi-alonso-2526-689b456eec0e1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xabi-alonso-2526-689b456eec0e1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677506",
+      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+      "published": "2026-12-05T11:31:33Z",
+      "score": 0.2,
+      "matched_terms": [
+        "chelsea",
+        "liverpool"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Chelsea",
+        "Liverpool",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T11:40:14.573211+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "7e1f99b3d13cf5d8",
     "title": "Droits TV : les offres des diffuseurs dévoilées",
     "summary": "On comprend mieux pourquoi la LFP a décidé de prolonger les négociations pour l'attribution des droits TV de la Ligue 1 sur la période 2027-2032......",
@@ -204,10 +266,10 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50666720",
-      "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose",
-      "published": "2026-12-03T08:51:11Z",
-      "score": 0.25,
+      "article_id": "50677506",
+      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
+      "published": "2026-12-05T11:31:33Z",
+      "score": 0.267,
       "matched_terms": [
         "chelsea",
         "league",
@@ -215,28 +277,20 @@
         "premier"
       ],
       "topics": [
-        "blog - the match"
+        "live blog"
       ],
       "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Brentford",
-        "Brighton & Hove Albion",
         "Chelsea",
-        "Crystal Palace",
-        "Leeds United",
         "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Sunderland"
+        "Manchester United"
       ],
       "athletes": [],
       "leagues": [
-        "English Premier League"
+        "English Premier League",
+        "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T11:10:24.550593+00:00"
+      "checked_at": "2026-12-05T11:40:14.573211+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -521,40 +575,6 @@
     "quality_score": 88
   },
   {
-    "slug": "c4c147eaa85fe4fc",
-    "title": "Ligue 2 : ASSE - AS Nancy-Lorraine : les compos probables",
-    "summary": "Les compositions probables du match entre l'ASSE et l'AS Nancy-Lorraine (J14 L2).",
-    "summary_short": "Les compositions probables du match entre l'ASSE et l'AS Nancy-Lorraine (J14 L2).",
-    "content": "Les compositions probables du match entre l'ASSE et l'AS Nancy-Lorraine (J14 L2).",
-    "paragraphs": [
-      "Les compositions probables du match entre l'ASSE et l'AS Nancy-Lorraine (J14 L2)."
-    ],
-    "key_points": [
-      "Les compositions probables du match entre l'ASSE et l'AS Nancy-Lorraine (J14 L2)."
-    ],
-    "telegram_summary": "Les compositions probables du match entre l'ASSE et l'AS Nancy-Lorraine (J14 L2).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-asse-as-nancy-lorraine-les-compos-probables-548000.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-asse-as-nancy-lorraine-les-compos-probables-548000.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c4c147eaa85fe4fc",
-    "published": "2026-12-05T07:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20260404213204-3201.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20260404213204-3201.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "35b5f4b0036e4cd6",
     "title": "PSG : un joueur prêté sort en larmes après une terrible blessure au genou",
     "summary": "Gabriel Moscardo s'est gravement blessé avec l’Espanyol Barcelone ce vendredi soir. Les images sont glaçantes.",
@@ -625,41 +645,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "4d1079f7a8620bcd",
-    "title": "PSG : Matvey Safonov savoure un nouveau clean sheet",
-    "summary": "Présent au micro de Ligue 1+ après la victoire (2-0) du PSG à Toulouse, Matvey Safonov était logiquement satisfait de la nouvelle victoire des siens. Comblé de ne pas avoir encaissé de but malgré (…)",
-    "summary_short": "Présent au micro de Ligue 1+ après la victoire (2-0) du PSG à Toulouse, Matvey Safonov était logiquement satisfait de la nouvelle victoire des siens. Comblé de ne pas avoir encaissé de but malgré (…)",
-    "content": "Présent au micro de Ligue 1+ après la victoire (2-0) du PSG à Toulouse, Matvey Safonov était logiquement satisfait de la nouvelle victoire des siens. Comblé de ne pas avoir encaissé de but malgré (…)",
-    "paragraphs": [
-      "Présent au micro de Ligue 1+ après la victoire (2-0) du PSG à Toulouse, Matvey Safonov était logiquement satisfait de la nouvelle victoire des siens. Comblé de ne pas avoir encaissé de but malgré (…)"
-    ],
-    "key_points": [
-      "Présent au micro de Ligue 1+ après la victoire (2-0) du PSG à Toulouse, Matvey Safonov était logiquement satisfait de la nouvelle victoire des siens.",
-      "Comblé de ne pas avoir encaissé de but malgré (…)"
-    ],
-    "telegram_summary": "Présent au micro de Ligue 1+ après la victoire (2-0) du PSG à Toulouse, Matvey Safonov était logiquement satisfait de la nouvelle victoire des siens. Comblé de ne pas avoir encaissé de but malgré (…)",
-    "link": "https://www.footmercato.net/a5174994272403223996-psg-matvey-safonov-savoure-un-nouveau-clean-sheet",
-    "source_url": "https://www.footmercato.net/a5174994272403223996-psg-matvey-safonov-savoure-un-nouveau-clean-sheet",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d1079f7a8620bcd",
-    "published": "2026-12-04T21:55:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine090118-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine090118-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "77258c506e015c39",
@@ -1100,6 +1085,173 @@
     "quality_score": 83
   },
   {
+    "slug": "8f29714ef8946111",
+    "title": "Rennes : fumée blanche, le staff de Walid Regragui se précise, un homme bien connu du club en adjoint",
+    "summary": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
+    "summary_short": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
+    "content": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
+    "paragraphs": [
+      "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise."
+    ],
+    "key_points": [
+      "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise."
+    ],
+    "telegram_summary": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-fumee-blanche-le-staff-de-walid-regragui-se-precise-un-homme-bien-connu-du-club-en-adjoint-1013337",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-fumee-blanche-le-staff-de-walid-regragui-se-precise-un-homme-bien-connu-du-club-en-adjoint-1013337",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f29714ef8946111",
+    "published": "2026-12-05T11:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013337/412122/1200-L-rennes-fume-blanche-le-staff-de-walid-regragui-se-prcise-un-homme-bien-connu-du-club-en-adjoint.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013337/412122/1200-L-rennes-fume-blanche-le-staff-de-walid-regragui-se-prcise-un-homme-bien-connu-du-club-en-adjoint.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "46390baec6f2b067",
+    "title": "La réponse cinglante de Real Madrid TV après le tacle de Deco",
+    "summary": "La riposte ne s’est pas fait attendre dans la capitale espagnole. Quelques heures seulement après la sortie remarquée de Deco, qui accusait les joueurs madrilènes de réciter un discours préparé sur (…)",
+    "summary_short": "La riposte ne s’est pas fait attendre dans la capitale espagnole. Quelques heures seulement après la sortie remarquée de Deco, qui accusait les joueurs madrilènes de réciter un discours préparé sur (…)",
+    "content": "La riposte ne s’est pas fait attendre dans la capitale espagnole. Quelques heures seulement après la sortie remarquée de Deco, qui accusait les joueurs madrilènes de réciter un discours préparé sur (…)",
+    "paragraphs": [
+      "La riposte ne s’est pas fait attendre dans la capitale espagnole. Quelques heures seulement après la sortie remarquée de Deco, qui accusait les joueurs madrilènes de réciter un discours préparé sur (…)"
+    ],
+    "key_points": [
+      "La riposte ne s’est pas fait attendre dans la capitale espagnole.",
+      "Quelques heures seulement après la sortie remarquée de Deco, qui accusait les joueurs madrilènes de réciter un discours préparé sur (…)"
+    ],
+    "telegram_summary": "La riposte ne s’est pas fait attendre dans la capitale espagnole. Quelques heures seulement après la sortie remarquée de Deco, qui accusait les joueurs madrilènes de réciter un discours préparé sur (…)",
+    "link": "https://www.footmercato.net/a474910841343587180-la-reponse-cinglante-de-real-madrid-tv-apres-le-tacle-de-deco",
+    "source_url": "https://www.footmercato.net/a474910841343587180-la-reponse-cinglante-de-real-madrid-tv-apres-le-tacle-de-deco",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46390baec6f2b067",
+    "published": "2026-12-05T11:15:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/deco-2324.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/deco-2324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T11:40:14.573211+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "17cc5917184d4859",
+    "title": "Droits TV : Daniel Riolo tranche en faveur de Disney+ et met en garde la LFP contre un nouveau fiasco",
+    "summary": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
+    "summary_short": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
+    "content": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
+    "paragraphs": [
+      "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France."
+    ],
+    "key_points": [
+      "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France."
+    ],
+    "telegram_summary": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-daniel-riolo-tranche-en-faveur-de-disney-et-met-en-garde-la-lfp-contre-un-nouveau-fiasco-548028.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-daniel-riolo-tranche-en-faveur-de-disney-et-met-en-garde-la-lfp-contre-un-nouveau-fiasco-548028.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17cc5917184d4859",
+    "published": "2026-12-05T11:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143947-4547.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143947-4547.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "bfac0cf30c9243cd",
+    "title": "PSG : l'incroyable montée en puissance de Godts, Doué et Kvaratskhelia déjà oubliés ?",
+    "summary": "Encore très bon contre Toulouse, Mika Godts incarne l'espoir pour les Parisiens ces dernières semaines.",
+    "summary_short": "Encore très bon contre Toulouse, Mika Godts incarne l'espoir pour les Parisiens ces dernières semaines.",
+    "content": "Encore très bon contre Toulouse, Mika Godts incarne l'espoir pour les Parisiens ces dernières semaines.",
+    "paragraphs": [
+      "Encore très bon contre Toulouse, Mika Godts incarne l'espoir pour les Parisiens ces dernières semaines."
+    ],
+    "key_points": [
+      "Encore très bon contre Toulouse, Mika Godts incarne l'espoir pour les Parisiens ces dernières semaines."
+    ],
+    "telegram_summary": "Encore très bon contre Toulouse, Mika Godts incarne l'espoir pour les Parisiens ces dernières semaines.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-lincroyable-montee-en-puissance-de-godts-doue-et-kvaratskhelia-deja-oublies-1013316",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-lincroyable-montee-en-puissance-de-godts-doue-et-kvaratskhelia-deja-oublies-1013316",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bfac0cf30c9243cd",
+    "published": "2026-12-05T11:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013316/412117/1200-L-psg-l-incroyable-monte-en-puissance-de-godts-dou-et-kvaratskhelia-dj-oublis.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013316/412117/1200-L-psg-l-incroyable-monte-en-puissance-de-godts-dou-et-kvaratskhelia-dj-oublis.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "5dc67d9957f3e757",
     "title": "Rennes : un nouveau nom XXL pour le poste d’entraîneur",
     "summary": "Toujours sans successeur désigné à Franck Haise, le Stade Rennais continue d’explorer plusieurs pistes pour son banc. Un nouveau nom a fait surface ces dernières heures, même si cette option s’annonce (…)",
@@ -1306,6 +1458,40 @@
     "quality_score": 80
   },
   {
+    "slug": "a88a268f69fcf6fd",
+    "title": "Journal des Transferts : le PSG refroidi pour Nico Williams, l'OM ferme la porte pour Gouiri, revirement pour Endrick...",
+    "summary": "Le PSG refroidi pour Nico Williams, l'OM veut conserver Gouiri, Endrick finalement retenu par le Real, la Roma ouvre la porte pour Manu Koné...",
+    "summary_short": "Le PSG refroidi pour Nico Williams, l'OM veut conserver Gouiri, Endrick finalement retenu par le Real, la Roma ouvre la porte pour Manu Koné...",
+    "content": "Le PSG refroidi pour Nico Williams, l'OM veut conserver Gouiri, Endrick finalement retenu par le Real, la Roma ouvre la porte pour Manu Koné...",
+    "paragraphs": [
+      "Le PSG refroidi pour Nico Williams, l'OM veut conserver Gouiri, Endrick finalement retenu par le Real, la Roma ouvre la porte pour Manu Koné..."
+    ],
+    "key_points": [
+      "Le PSG refroidi pour Nico Williams, l'OM veut conserver Gouiri, Endrick finalement retenu par le Real, la Roma ouvre la porte pour Manu Koné..."
+    ],
+    "telegram_summary": "Le PSG refroidi pour Nico Williams, l'OM veut conserver Gouiri, Endrick finalement retenu par le Real, la Roma ouvre la porte pour Manu Koné...",
+    "link": "https://m.maxifoot.fr/football/article-66768.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66768.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a88a268f69fcf6fd",
+    "published": "2026-12-05T10:26:25+00:00",
+    "image": "https://photo.maxifoot.fr/athletic-bilbao-williams-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/athletic-bilbao-williams-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "ec2982edc70438c6",
     "title": "Bundesliga : L’hommage émouvant rendu par Sven Ulreich à son fils décédé en août 2025 après le match face à Paderborn",
     "summary": "Un retour gagnant. Titulaire à l’Allianz Arena pour la première fois depuis le décès tragique de son fils en août…",
@@ -1509,7 +1695,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T11:10:24.550593+00:00"
+      "checked_at": "2026-12-05T11:40:14.573211+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2018,7 +2204,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T11:10:24.550593+00:00"
+      "checked_at": "2026-12-05T11:40:14.573211+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2059,171 +2245,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d7390130130d58dc",
-    "title": "Amical F : Laurent Bonadei, sélectionneur de l’équipe de France féminine, juge le travail de Marie-Antoinette Katoto (OL Lyonnes) insuffisant avec les Bleues",
-    "summary": "Vive le vent. En conférence de presse avant la rencontre amicale de ce samedi entre la France et le Maroc…",
-    "summary_short": "Vive le vent. En conférence de presse avant la rencontre amicale de ce samedi entre la France et le Maroc…",
-    "content": "Vive le vent. En conférence de presse avant la rencontre amicale de ce samedi entre la France et le Maroc…",
-    "paragraphs": [
-      "Vive le vent. En conférence de presse avant la rencontre amicale de ce samedi entre la France et le Maroc…"
-    ],
-    "key_points": [
-      "En conférence de presse avant la rencontre amicale de ce samedi entre la France et le Maroc…"
-    ],
-    "telegram_summary": "Vive le vent. En conférence de presse avant la rencontre amicale de ce samedi entre la France et le Maroc…",
-    "link": "https://www.sofoot.com/breves/amical-f-laurent-bonadei-selectionneur-de-lequipe-de-france-feminine-juge-le-travail-de-marie-antoinette-katoto-ol-lyonnes-insuffisant-avec-les-bleues",
-    "source_url": "https://www.sofoot.com/breves/amical-f-laurent-bonadei-selectionneur-de-lequipe-de-france-feminine-juge-le-travail-de-marie-antoinette-katoto-ol-lyonnes-insuffisant-avec-les-bleues",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7390130130d58dc",
-    "published": "2026-12-05T08:31:03+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05092851/15465317.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05092851/15465317.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "4656c49d7e102f08",
-    "title": "PSG : Matvey Safonov satisfait de la victoire du PSG face au TFC et du nouveau clean-sheet (vidéo)",
-    "summary": "Matvey Safonov s'est exprimé en zone mixte après la victoire du PSG.",
-    "summary_short": "Matvey Safonov s'est exprimé en zone mixte après la victoire du PSG.",
-    "content": "Matvey Safonov s'est exprimé en zone mixte après la victoire du PSG.",
-    "paragraphs": [
-      "Matvey Safonov s'est exprimé en zone mixte après la victoire du PSG."
-    ],
-    "key_points": [
-      "Matvey Safonov s'est exprimé en zone mixte après la victoire du PSG."
-    ],
-    "telegram_summary": "Matvey Safonov s'est exprimé en zone mixte après la victoire du PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-matvey-safonov-satisfait-de-la-victoire-du-psg-face-au-tfc-et-du-nouveau-clean-sheet-video-548006.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-matvey-safonov-satisfait-de-la-victoire-du-psg-face-au-tfc-et-du-nouveau-clean-sheet-video-548006.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4656c49d7e102f08",
-    "published": "2026-12-05T08:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260415104251-1286.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260415104251-1286.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b6c12eae6b53e229",
-    "title": "PSG : du jamais vu depuis 5 ans, Ferran Torres s'est totalement relancé à Toulouse",
-    "summary": "Auteur d'un but et d'un match plein contre le TFC, Ferran Torres avait cruellement besoin de confiance avec le PSG.",
-    "summary_short": "Auteur d'un but et d'un match plein contre le TFC, Ferran Torres avait cruellement besoin de confiance avec le PSG.",
-    "content": "Auteur d'un but et d'un match plein contre le TFC, Ferran Torres avait cruellement besoin de confiance avec le PSG.",
-    "paragraphs": [
-      "Auteur d'un but et d'un match plein contre le TFC, Ferran Torres avait cruellement besoin de confiance avec le PSG."
-    ],
-    "key_points": [
-      "Auteur d'un but et d'un match plein contre le TFC, Ferran Torres avait cruellement besoin de confiance avec le PSG."
-    ],
-    "telegram_summary": "Auteur d'un but et d'un match plein contre le TFC, Ferran Torres avait cruellement besoin de confiance avec le PSG.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-du-jamais-vu-depuis-5-ans-ferran-torres-sest-totalement-relance-a-toulouse-1013301",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-du-jamais-vu-depuis-5-ans-ferran-torres-sest-totalement-relance-a-toulouse-1013301",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6c12eae6b53e229",
-    "published": "2026-12-05T08:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013301/412114/1200-L-psg-du-jamais-vu-depuis-5-ans-ferran-torres-s-est-totalement-relanc-toulouse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013301/412114/1200-L-psg-du-jamais-vu-depuis-5-ans-ferran-torres-s-est-totalement-relanc-toulouse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "2d3a8e5b432f5be2",
-    "title": "Barça : la grosse punchline de Deco sur le Real Madrid",
-    "summary": "Interrogé en marge du match caritatif des stars organisé à Castelldefels, le directeur sportif du FC Barcelone, Deco, n’a pas mâché ses mots au moment d’évoquer l’attitude du rival madrilène.",
-    "summary_short": "Interrogé en marge du match caritatif des stars organisé à Castelldefels, le directeur sportif du FC Barcelone, Deco, n’a pas mâché ses mots au moment d’évoquer l’attitude du rival madrilène.",
-    "content": "Interrogé en marge du match caritatif des stars organisé à Castelldefels, le directeur sportif du FC Barcelone, Deco, n’a pas mâché ses mots au moment d’évoquer l’attitude du rival madrilène. Alors (…)",
-    "paragraphs": [
-      "Interrogé en marge du match caritatif des stars organisé à Castelldefels, le directeur sportif du FC Barcelone, Deco, n’a pas mâché ses mots au moment d’évoquer l’attitude du rival madrilène. Alors (…)"
-    ],
-    "key_points": [
-      "Interrogé en marge du match caritatif des stars organisé à Castelldefels, le directeur sportif du FC Barcelone, Deco, n’a pas mâché ses mots au moment d’évoquer l’attitude du rival madrilène."
-    ],
-    "telegram_summary": "Interrogé en marge du match caritatif des stars organisé à Castelldefels, le directeur sportif du FC Barcelone, Deco, n’a pas mâché ses mots au moment d’évoquer l’attitude du rival madrilène.",
-    "link": "https://www.footmercato.net/a6351245016444337112-barca-la-grosse-punchline-de-deco-sur-le-real-madrid",
-    "source_url": "https://www.footmercato.net/a6351245016444337112-barca-la-grosse-punchline-de-deco-sur-le-real-madrid",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d3a8e5b432f5be2",
-    "published": "2026-12-05T08:23:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/deco-2526-69a59dbaa890c.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/deco-2526-69a59dbaa890c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50666582",
-      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
-      "published": "2026-12-02T20:00:40Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Real Madrid",
-        "Real Sociedad"
-      ],
-      "athletes": [
-        "Antonio Rüdiger",
-        "Arda Güler",
-        "Eduardo Camavinga",
-        "Jon Martín",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-05T11:10:24.550593+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
