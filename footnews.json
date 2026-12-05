@@ -125,7 +125,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
+      "checked_at": "2026-12-05T21:10:05.153649+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -188,7 +188,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
+      "checked_at": "2026-12-05T21:10:05.153649+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -320,74 +320,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
+      "checked_at": "2026-12-05T21:10:05.153649+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "1d436a050bea3365",
-    "title": "Mercato Real Madrid : José Mourinho n'envisage pas de vendre de joueurs en janvier",
-    "summary": "Alors que des rumeurs circulent sur le départ d'Endrick du Real Madrid en janvier, José Mourinho a évoqué le mercato hivernal et a affirmé qu'il souhaité garder le même groupe jusqu'à la fin de la…",
-    "summary_short": "Alors que des rumeurs circulent sur le départ d'Endrick du Real Madrid en janvier, José Mourinho a évoqué le mercato hivernal et a affirmé qu'il souhaité garder le même groupe jusqu'à la fin de la…",
-    "content": "Alors que des rumeurs circulent sur le départ d'Endrick du Real Madrid en janvier, José Mourinho a évoqué le mercato hivernal et a affirmé qu'il souhaité garder le même groupe jusqu'à la fin de la…",
-    "paragraphs": [
-      "Alors que des rumeurs circulent sur le départ d'Endrick du Real Madrid en janvier, José Mourinho a évoqué le mercato hivernal et a affirmé qu'il souhaité garder le même groupe jusqu'à la fin de la…"
-    ],
-    "key_points": [
-      "Alors que des rumeurs circulent sur le départ d'Endrick du Real Madrid en janvier, José Mourinho a évoqué le mercato hivernal et a affirmé qu'il souhaité garder le même groupe jusqu'à la fin de la…"
-    ],
-    "telegram_summary": "Alors que des rumeurs circulent sur le départ d'Endrick du Real Madrid en janvier, José Mourinho a évoqué le mercato hivernal et a affirmé qu'il souhaité garder le même groupe jusqu'à la fin de la…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-jose-mourinho-n-envisage-pas-de-vendre-de-joueurs-en-janvier-548062.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-jose-mourinho-n-envisage-pas-de-vendre-de-joueurs-en-janvier-548062.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d436a050bea3365",
-    "published": "2026-12-05T17:45:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hWuHc1h54wFqodm3E/x480",
-    "source_image": "https://s1.dmcdn.net/v/hWuHc1h54wFqodm3E/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50673839",
-      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
-      "published": "2026-12-03T10:46:25Z",
-      "score": 0.286,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "e9f4e319971521bd",
@@ -424,40 +363,6 @@
     "quality_score": 80
   },
   {
-    "slug": "9660af4f79ed32d9",
-    "title": "Lens : les images choc de Yannick Cahuzac après le 1-9 concédé contre Côme",
-    "summary": "La lourde défaite du RC Lens face à Côme (1-9) avait fait le tour du monde et précipité la chute de Yannick Cahuzac, démis de ses fonctions huit jours plus tard après un nouveau revers face à (…)",
-    "summary_short": "La lourde défaite du RC Lens face à Côme (1-9) avait fait le tour du monde et précipité la chute de Yannick Cahuzac, démis de ses fonctions huit jours plus tard après un nouveau revers face à (…)",
-    "content": "La lourde défaite du RC Lens face à Côme (1-9) avait fait le tour du monde et précipité la chute de Yannick Cahuzac, démis de ses fonctions huit jours plus tard après un nouveau revers face à (…)",
-    "paragraphs": [
-      "La lourde défaite du RC Lens face à Côme (1-9) avait fait le tour du monde et précipité la chute de Yannick Cahuzac, démis de ses fonctions huit jours plus tard après un nouveau revers face à (…)"
-    ],
-    "key_points": [
-      "La lourde défaite du RC Lens face à Côme (1-9) avait fait le tour du monde et précipité la chute de Yannick Cahuzac, démis de ses fonctions huit jours plus tard après un nouveau revers face à (…)"
-    ],
-    "telegram_summary": "La lourde défaite du RC Lens face à Côme (1-9) avait fait le tour du monde et précipité la chute de Yannick Cahuzac, démis de ses fonctions huit jours plus tard après un nouveau revers face à (…)",
-    "link": "https://www.footmercato.net/a8062983638631661592-lens-les-images-choc-de-yannick-cahuzac-apres-le-1-9-concede-contre-come",
-    "source_url": "https://www.footmercato.net/a8062983638631661592-lens-les-images-choc-de-yannick-cahuzac-apres-le-1-9-concede-contre-come",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9660af4f79ed32d9",
-    "published": "2026-12-05T17:14:36+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cahu.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cahu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "976e0dec7544921f",
     "title": "Football: les joueurs de Manchester United bloqués au centre d’entraînement par leurs supporters, la rencontre face à Coventry retardée",
     "summary": "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement de Carrington.",
@@ -491,41 +396,6 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "ffe1e757cd4fa791",
-    "title": "Premier League : Aston Villa arrache un nul spectaculaire contre Crystal Palace, Hull City surprend Bournemouth",
-    "summary": "L’après-midi a été marqué par plusieurs surprises en Premier League. Sur une terrible série de défaites, Crystal Palace pensait signer une belle performance en s’imposant sur la pelouse d’Aston Villa, (…)",
-    "summary_short": "L’après-midi a été marqué par plusieurs surprises en Premier League. Sur une terrible série de défaites, Crystal Palace pensait signer une belle performance en s’imposant sur la pelouse d’Aston Villa, (…)",
-    "content": "L’après-midi a été marqué par plusieurs surprises en Premier League. Sur une terrible série de défaites, Crystal Palace pensait signer une belle performance en s’imposant sur la pelouse d’Aston Villa, (…)",
-    "paragraphs": [
-      "L’après-midi a été marqué par plusieurs surprises en Premier League. Sur une terrible série de défaites, Crystal Palace pensait signer une belle performance en s’imposant sur la pelouse d’Aston Villa, (…)"
-    ],
-    "key_points": [
-      "L’après-midi a été marqué par plusieurs surprises en Premier League.",
-      "Sur une terrible série de défaites, Crystal Palace pensait signer une belle performance en s’imposant sur la pelouse d’Aston Villa, (…)"
-    ],
-    "telegram_summary": "L’après-midi a été marqué par plusieurs surprises en Premier League. Sur une terrible série de défaites, Crystal Palace pensait signer une belle performance en s’imposant sur la pelouse d’Aston Villa, (…)",
-    "link": "https://www.footmercato.net/a7639493921835966364-premier-league-aston-villa-arrache-un-nul-spectaculaire-contre-crystal-palace-hull-city-surprend-bournemouth",
-    "source_url": "https://www.footmercato.net/a7639493921835966364-premier-league-aston-villa-arrache-un-nul-spectaculaire-contre-crystal-palace-hull-city-surprend-bournemouth",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ffe1e757cd4fa791",
-    "published": "2026-12-05T16:59:55+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735874.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735874.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "e615b09a30118168",
@@ -858,74 +728,110 @@
     "quality_score": 83
   },
   {
-    "slug": "9a1344b7ec1b9130",
-    "title": "CAF Awards 2026: Temwa Chawinga et Achraf Hakimi, élus Joueuse et Joueur de l'année",
-    "summary": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-    "summary_short": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-    "content": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été désignée Joueuse africaine de l'année.",
+    "slug": "7fb453708019fd14",
+    "title": "Un homme est mort en Suède après un débat CR7-Messi",
+    "summary": "Quand le football provoque des drames. En juillet, un débat autour de Lionel Messi et Cristiano Ronaldo a pris une tournure tragique en Suède. Selon le quotidien Aftonbladet, une discussion lancée sur (…)",
+    "summary_short": "Quand le football provoque des drames. En juillet, un débat autour de Lionel Messi et Cristiano Ronaldo a pris une tournure tragique en Suède. Selon le quotidien Aftonbladet, une discussion lancée sur (…)",
+    "content": "Quand le football provoque des drames. En juillet, un débat autour de Lionel Messi et Cristiano Ronaldo a pris une tournure tragique en Suède. Selon le quotidien Aftonbladet, une discussion lancée sur (…)",
     "paragraphs": [
-      "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria. Côté féminin, Temwa Chawinga (Malawi) a été désignée Joueuse africaine de l'année."
+      "Quand le football provoque des drames. En juillet, un débat autour de Lionel Messi et Cristiano Ronaldo a pris une tournure tragique en Suède. Selon le quotidien Aftonbladet, une discussion lancée sur (…)"
     ],
     "key_points": [
-      "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-      "Côté féminin, Temwa Chawinga (Malawi) a été désignée Joueuse africaine de l'année."
+      "Quand le football provoque des drames.",
+      "En juillet, un débat autour de Lionel Messi et Cristiano Ronaldo a pris une tournure tragique en Suède.",
+      "Selon le quotidien Aftonbladet, une discussion lancée sur (…)"
     ],
-    "telegram_summary": "Achraf Hakimi a conservé son prestigieux trophée individuel de Joueur africain de l’année décerné par la Confédération africaine de football ce mercredi 2 décembre à Lagos au Nigeria.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261202-caf-awards-2026-temwa-chawinga-et-achraf-hakimi-%C3%A9lus-meilleure-joueuse-et-meilleur-joueur-de-l-ann%C3%A9e",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261202-caf-awards-2026-temwa-chawinga-et-achraf-hakimi-%C3%A9lus-meilleure-joueuse-et-meilleur-joueur-de-l-ann%C3%A9e",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a1344b7ec1b9130",
-    "published": "2026-12-02T21:09:47+00:00",
-    "image": "https://s.rfi.fr/media/display/7e519cd4-ef2c-11f1-9eb4-abf6b28f8633/w:1024/p:16x9/AP26337082851401-1.jpg",
-    "source_image": "https://s.rfi.fr/media/display/7e519cd4-ef2c-11f1-9eb4-abf6b28f8633/w:1024/p:16x9/AP26337082851401-1.jpg",
+    "telegram_summary": "Quand le football provoque des drames. En juillet, un débat autour de Lionel Messi et Cristiano Ronaldo a pris une tournure tragique en Suède. Selon le quotidien Aftonbladet, une discussion lancée sur (…)",
+    "link": "https://www.footmercato.net/a638944291230405958-un-homme-est-men-suede-apres-un-debat-cr7-messi",
+    "source_url": "https://www.footmercato.net/a638944291230405958-un-homme-est-men-suede-apres-un-debat-cr7-messi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7fb453708019fd14",
+    "published": "2026-12-05T21:06:27+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree187326-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree187326-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "Foot Mercato"
     ],
-    "quality_score": 90
+    "quality_score": 92
   },
   {
-    "slug": "bddb46e6959d83dd",
-    "title": "Ballon d'Or africain : comme en 2025, le Marocain Achraf Hakimi sacré lors des CAF Awards",
-    "summary": "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la Coupe du monde.",
-    "summary_short": "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la Coupe du monde.",
-    "content": "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la Coupe du monde.",
+    "slug": "eaf8946923178b0f",
+    "title": "OM : un club italien soutient les supporters marseillais face au Levski Sofia",
+    "summary": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
+    "summary_short": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
+    "content": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
     "paragraphs": [
-      "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la Coupe du monde."
+      "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)"
     ],
     "key_points": [
-      "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025.",
-      "Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la Coupe du monde."
+      "Un soutien surprenant mais nécessaire.",
+      "Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille.",
+      "Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)"
     ],
-    "telegram_summary": "Au terme des CAF Awards 2026, c'est Achraf Hakimi qui a remporté le titre de meilleur joueur africain, comme en 2025. Une décision logique au vu de la saison XXL entre Ligue des champions avec Paris, finale de la CAN avec le Maroc et quart de finale de la Coupe du monde.",
-    "link": "https://www.france24.com/fr/sports/20261202-ballon-or-africain-marocain-achraf-hakimi-caf-awards",
-    "source_url": "https://www.france24.com/fr/sports/20261202-ballon-or-africain-marocain-achraf-hakimi-caf-awards",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bddb46e6959d83dd",
-    "published": "2026-12-02T21:09:24+00:00",
-    "image": "https://s.france24.com/media/display/83046b10-ee98-11f1-bec7-abf6b28f8633/w:1024/p:16x9/AFP-20261202-D9BK2VN-v2-HighRes-TopshotNigeriaCafAwards.jpg",
-    "source_image": "https://s.france24.com/media/display/83046b10-ee98-11f1-bec7-abf6b28f8633/w:1024/p:16x9/AFP-20261202-D9BK2VN-v2-HighRes-TopshotNigeriaCafAwards.jpg",
+    "telegram_summary": "Un soutien surprenant mais nécessaire. Les supporters de Livourne ont affiché leur solidarité avec ceux de l’Olympique de Marseille. Ce samedi, les ultras du club italien, pensionnaire de Serie C, ont (…)",
+    "link": "https://www.footmercato.net/a953064828062772461-om-un-club-italien-soutient-les-supporters-marseillais-face-au-levski-sofia",
+    "source_url": "https://www.footmercato.net/a953064828062772461-om-un-club-italien-soutient-les-supporters-marseillais-face-au-levski-sofia",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eaf8946923178b0f",
+    "published": "2026-12-05T20:53:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
+    "source": "Foot Mercato",
+    "source_priority": 92,
     "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "France 24"
+      "Foot Mercato"
     ],
-    "quality_score": 83
+    "quality_score": 92
+  },
+  {
+    "slug": "1cb37c73e402f57d",
+    "title": "RC Lens : L'énorme pétage de plomb de Yannick Cahuzac dans le vestiaire à la mi-temps du naufrage face à Côme (vidéo)",
+    "summary": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
+    "summary_short": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
+    "content": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
+    "paragraphs": [
+      "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9)."
+    ],
+    "key_points": [
+      "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9)."
+    ],
+    "telegram_summary": "Canal+ a dévoilé la vidéo de l'énorme coup de gueule de Yannick Cahuzac à la mi-temps du match entre le RC Lens et Côme en Ligue des Champions (1-9).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-l-enorme-petage-de-plomb-de-yannick-cahuzac-dans-le-vestiaire-a-la-mi-temps-du-naufrage-face-a-come-video-548077.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-l-enorme-petage-de-plomb-de-yannick-cahuzac-dans-le-vestiaire-a-la-mi-temps-du-naufrage-face-a-come-video-548077.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cb37c73e402f57d",
+    "published": "2026-12-05T20:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261007190434-4306.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261007190434-4306.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "3f0d14e7e8b128fc",
@@ -960,6 +866,40 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "4b7acc66e52ac8bb",
+    "title": "Why latest Scotland heartache feels different for 'numb' Cuthbert",
+    "summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+    "summary_short": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+    "content": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+    "paragraphs": [
+      "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden."
+    ],
+    "key_points": [
+      "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden."
+    ],
+    "telegram_summary": "Scotland's latest play-off pain feels \"different\", according to a \"numb\" Erin Cuthbert, after hopes of reaching the 2027 Women's World Cup are ended by Sweden.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gn54w8r4do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b7acc66e52ac8bb",
+    "published": "2026-12-05T20:45:30+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/540d/live/89d1e0d0-f0eb-11f1-9615-5dbe8274acae.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "1f19091e8d7ee2a7",
@@ -1151,7 +1091,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
+      "checked_at": "2026-12-05T21:10:05.153649+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1187,6 +1127,40 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "74a88d9971a03e63",
+    "title": "Stalwarts McGregor & Forrest 'massive' for Celtic - but where is Hassan?",
+    "summary": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+    "summary_short": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+    "content": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+    "paragraphs": [
+      "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone."
+    ],
+    "key_points": [
+      "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone."
+    ],
+    "telegram_summary": "Celtic manager Martin O'Neill hails the influence of club stalwarts James Forrest and Callum McGregor after both score in Saturday's comprehensive 5-1 win over St Johnstone.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6zjr1mw81rjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74a88d9971a03e63",
+    "published": "2026-12-05T20:17:11+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d457/live/8818e0d0-f0d8-11f1-9e7a-2f3e6e7f1688.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d457/live/8818e0d0-f0d8-11f1-9e7a-2f3e6e7f1688.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -1516,7 +1490,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
+      "checked_at": "2026-12-05T21:10:05.153649+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1785,7 +1759,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:53:20.124641+00:00"
+      "checked_at": "2026-12-05T21:10:05.153649+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
