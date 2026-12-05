@@ -1,5 +1,1164 @@
 [
   {
+    "id": "e30e93a4c0bae4ad48fc6cd4",
+    "kind": "article",
+    "title": "Wiliete SC vs Atlético Petróleos de Luanda : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-649336/",
+    "source_date": "2026-12-05T05:42:27.084055+00:00",
+    "visual_variant": "v1",
+    "image": "assets/images/editorial/match-bsd-match-649336-622d1e52-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-649336-622d1e52-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-649336-622d1e52-social.jpg"
+  },
+  {
+    "id": "95560877ebd130b351c5e177",
+    "kind": "article",
+    "title": "River Plate vs CA Independiente : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-656569/",
+    "source_date": "2026-12-05T00:18:29.640020+00:00",
+    "visual_variant": "v1",
+    "image": "assets/images/editorial/match-bsd-match-656569-264e6ca9-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-656569-264e6ca9-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-656569-264e6ca9-social.jpg"
+  },
+  {
+    "id": "8e510acbb19c928c3a065cc5",
+    "kind": "article",
+    "title": "Lazio vs Atalanta : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-210193/",
+    "source_date": "2026-12-04T19:56:33.420670+00:00",
+    "visual_variant": "v3",
+    "image": "assets/images/editorial/match-bsd-match-210193-78d9056f-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-210193-78d9056f-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-210193-78d9056f-social.jpg"
+  },
+  {
+    "id": "929b713367c7455a72ee46f6",
+    "kind": "article",
+    "title": "Renaissance Zemamra vs Wydad Casablanca : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-655574/",
+    "source_date": "2026-12-04T19:56:33.420670+00:00",
+    "visual_variant": "v2",
+    "image": "assets/images/editorial/match-bsd-match-655574-434cd2ae-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-655574-434cd2ae-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-655574-434cd2ae-social.jpg"
+  },
+  {
+    "id": "1ebdd2a9a3f0a9be8606d506",
+    "kind": "news",
+    "title": "CAF Awards : l'erreur du votant sénégalais",
+    "url": "https://www.maxifoot.fr/caf-awards/l-erreur-du-votant-senegalais-foot-468930.htm",
+    "source_date": "2026-12-04T22:45:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c1ea4316a25485fbfca8df31",
+    "kind": "news",
+    "title": "Barça : l'énorme coup de froid jeté par Déco sur le mercato hivernal",
+    "url": "https://www.onzemondial.com/transferts/barca-lenorme-coup-de-froid-jete-par-deco-sur-le-mercato-hivernal-1013263",
+    "source_date": "2026-12-04T22:31:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "03fe8e891b293940c089cb72",
+    "kind": "news",
+    "title": "PSG : Matvey Safonov savoure un nouveau clean sheet",
+    "url": "https://www.footmercato.net/a5174994272403223996-psg-matvey-safonov-savoure-un-nouveau-clean-sheet",
+    "source_date": "2026-12-04T21:55:44+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c03b8f41edf4d29ddb688c39",
+    "kind": "news",
+    "title": "CAF Awards 2026 : le Sénégal dénonce de « sérieuses irrégularités » après la razzia du Maroc",
+    "url": "https://www.footmercato.net/a1069320352289664901-caf-awards-2026-le-senegal-denonce-de-serieuses-irregularites-apres-la-razzia-du-maroc",
+    "source_date": "2026-12-04T21:40:05+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "083acf756faff224dd92fac5",
+    "kind": "news",
+    "title": "Bundesliga : le Bayern Munich retrouve la victoire contre Paderborn grâce à Olise",
+    "url": "https://www.footmercato.net/a3980617411549128781-bundesliga-le-bayern-munich-retrouve-la-victoire-contre-paderborn-grace-a-olise",
+    "source_date": "2026-12-04T21:24:05+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1619cb77f1de5c8a3d8544c8",
+    "kind": "news",
+    "title": "CAF Awards 2026 : le Maroc rafle la mise",
+    "url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
+    "source_date": "2026-12-04T20:31:54+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a55881d895dfeda76627c889",
+    "kind": "news",
+    "title": "Le Café des Sports : CAF Awards 2026: le Maroc rafle la mise !",
+    "url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261204-le-caf%C3%A9-des-sports-caf-awards-2026-le-maroc-rafle-la-mise",
+    "source_date": "2026-12-04T17:05:42+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e3b4cceacd3d449c49c8ae77",
+    "kind": "news",
+    "title": "Un œil sur les réseaux - CAF Awards 2026 : le Sénégal, grand oublié de la cérémonie?",
+    "url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261204-un-%C5%93il-sur-les-r%C3%A9seaux-caf-awards-2026-le-s%C3%A9n%C3%A9gal-grand-oubli%C3%A9-de-la-c%C3%A9r%C3%A9monie",
+    "source_date": "2026-12-04T09:15:50+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "3af68634a70dc63f4fc19b69",
+    "kind": "news",
+    "title": "Le PSG vise une 10e victoire consécutive en Ligue 1 à Toulouse",
+    "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261204-le-psg-vise-une-10e-victoire-cons%C3%A9cutive-en-ligue-1-%C3%A0-toulouse",
+    "source_date": "2026-12-04T07:35:36+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "deb866335e63fe19969d1760",
+    "kind": "news",
+    "title": "De géant du foot anglais à avant-dernier de Premier League, la lente descente aux enfers de Manchester United",
+    "url": "https://www.franceinfo.fr/sports/foot/premier-league/de-geant-du-foot-anglais-a-avant-dernier-de-premier-league-la-lente-descente-aux-enfers-de-manchester-united_8314920.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-05T05:30:02+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9ef9febbbb5b106d6df66419",
+    "kind": "news",
+    "title": "Strasbourg-Lorient : chaîne TV, streaming… À quelle heure et où suivre ce duel dans le cadre de la 13ème journée de Ligue 1 ?",
+    "url": "https://www.onzemondial.com/ligue-1/strasbourg-lorient-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-dans-le-cadre-de-la-13eme-journee-de-ligue-1-1012393",
+    "source_date": "2026-12-05T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "bf2f51a95f13d4f00b23384a",
+    "kind": "news",
+    "title": "Barça : Adeyemi, Olmo… Flick face à un casse-tête après la blessure de Yamal",
+    "url": "https://www.onzemondial.com/liga/barca-adeyemi-olmo-flick-face-a-un-casse-tete-apres-la-blessure-de-yamal-1013224",
+    "source_date": "2026-12-05T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e8c76dd0489ac6d75661fcad",
+    "kind": "news",
+    "title": "Monaco-Angers : chaîne TV, streaming… À quelle heure et où suivre cette opposition de la 13ème journée de Ligue 1 ?",
+    "url": "https://www.onzemondial.com/ligue-1/monaco-angers-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-opposition-de-la-13eme-journee-de-ligue-1-1012379",
+    "source_date": "2026-12-05T05:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4b24f8f7894e735719a3af19",
+    "kind": "news",
+    "title": "Ligue 1 : Pourquoi le championnat de France n’a pas de Hall of Fame, contrairement à la Premier League ?",
+    "url": "https://www.sofoot.com/articles/ligue-1-pourquoi-le-championnat-de-france-na-pas-de-hall-of-fame-contrairement-a-la-premier-league",
+    "source_date": "2026-12-05T05:00:29+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a15983af92ae3aafb5a9e81e",
+    "kind": "news",
+    "title": "Multipropriété, consultations… Les supporters de foot ont-ils des alliés à l’Assemblée nationale ?",
+    "url": "https://www.sofoot.com/articles/multipropriete-consultations-les-supporters-de-foot-ont-ils-des-allies-a-lassemblee-nationale",
+    "source_date": "2026-12-05T05:00:24+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2fc4f856fdb2dcee4d8326fc",
+    "kind": "news",
+    "title": "Lens-Le Havre : chaîne TV, streaming… À quelle heure et où suivre ce rendez-vous de la 13ème journée de Ligue 1 ?",
+    "url": "https://www.onzemondial.com/ligue-1/lens-le-havre-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-rendez-vous-de-la-13eme-journee-de-ligue-1-1012375",
+    "source_date": "2026-12-05T04:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "00032f3f64e272a964a08a3d",
+    "kind": "news",
+    "title": "Lille-Auxerre : chaîne TV, streaming… À quelle heure et où suivre cette rencontre de la 13ème journée de Ligue 1 ?",
+    "url": "https://www.onzemondial.com/ligue-1/lille-auxerre-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-13eme-journee-de-ligue-1-1012368",
+    "source_date": "2026-12-05T04:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0dc12f19906ca703c3c11889",
+    "kind": "news",
+    "title": "Chelsea-Liverpool : chaîne TV, streaming… À quelle heure et où suivre ce classique de la 14ème journée de Premier League ?",
+    "url": "https://www.onzemondial.com/premier-league/chelsea-liverpool-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-classique-de-la-14eme-journee-de-premier-league-1012982",
+    "source_date": "2026-12-05T04:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c0309bde5d0d21d821017e4f",
+    "kind": "news",
+    "title": "PSG : plus personne ne peut arrêter la fusée Mika Godts !",
+    "url": "https://www.footmercato.net/a786863160998767054-psg-plus-personne-ne-peut-arreter-la-fusee-mika-godts",
+    "source_date": "2026-12-05T00:12:23+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "094204a76772810c9e76e20f",
+    "kind": "news",
+    "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cjx2rx365g73o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-04T23:36:57+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e1c06a818083e10366157a5f",
+    "kind": "news",
+    "title": "Chelsea : Xabi Alonso conservé même dans la tempête ?",
+    "url": "https://www.onzemondial.com/premier-league/chelsea-xabi-alonso-conserve-meme-dans-la-tempete-1013226",
+    "source_date": "2026-12-04T23:02:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9cc2ba27fedb1639dfe9a12a",
+    "kind": "news",
+    "title": "Portugal : Le Sporting de Paulo Fonseca renverse Maritimo à dix contre onze",
+    "url": "https://www.sofoot.com/breves/portugal-le-sporting-de-paulo-fonseca-renverse-maritimo-a-dix-contre-onze",
+    "source_date": "2026-12-04T22:59:23+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "36e5840da36bc7f1d8fc3d62",
+    "kind": "news",
+    "title": "Rennes-Brest : Tambouret doit encore faire sans 3 cadres pour le derby",
+    "url": "https://www.onzemondial.com/ligue-1/rennes-brest-tambouret-doit-encore-faire-sans-3-cadres-pour-le-derby-1013248",
+    "source_date": "2026-12-04T22:57:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "370e97cc5ee229552843c1ad",
+    "kind": "news",
+    "title": "European giants eye Donnarumma - Saturday's gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwn70j4pnd5ko?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-04T22:51:24+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "419e3bbf2c0308cd524ce591",
+    "kind": "news",
+    "title": "PSG : Les mots élogieux de Luis Enrique à l'égard de Mika Godts après le succès face au TFC",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-mots-elogieux-de-luis-enrique-a-l-egard-de-mika-godts-apres-le-succes-face-au-tfc-547990.html",
+    "source_date": "2026-12-04T22:39:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4895fcad4d026c64dc45a43a",
+    "kind": "news",
+    "title": "Droits TV : la LFP sort du silence",
+    "url": "https://www.footmercato.net/a4478629238061124848-droits-tv-la-lfp-sort-du-silence",
+    "source_date": "2026-12-04T22:35:22+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "cd4861b706620f010a3db353",
+    "kind": "news",
+    "title": "Ligue 1 : La statistique ahurissante du PSG en infériorité numérique",
+    "url": "https://www.sofoot.com/breves/ligue-1-la-stat-ahurissante-du-psg-en-inferiorite-numerique",
+    "source_date": "2026-12-04T22:32:25+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "7949808b3f95ce2b1eec46ea",
+    "kind": "news",
+    "title": "Droits TV : LFP Média sort du silence après le report du conseil d'administration, le suspense reste entier",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-lfp-media-sort-du-silence-apres-le-report-du-conseil-d-administration-le-suspense-reste-entier-547987.html",
+    "source_date": "2026-12-04T22:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "af601977bee56a604a5fe1a2",
+    "kind": "news",
+    "title": "La décision pour l'appel d'offres des droits TV de la Ligue 1 reportée de plusieurs jours par la Ligue de football professionnel",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-1/la-decision-pour-l-appel-d-offres-des-droits-tv-de-la-ligue-1-reportee-de-plusieurs-jours-par-la-ligue-de-football-professionnel_8315460.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-04T22:28:21+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "fbf9705bca3d3c0870a7fd9f",
+    "kind": "news",
+    "title": "Droits TV : la LFP joue les prolongations",
+    "url": "https://m.maxifoot.fr/football/article-66764.htm",
+    "source_date": "2026-12-04T22:25:52+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d294d76bcfd1136ee7fdd639",
+    "kind": "news",
+    "title": "Ligue 1 : Après la victoire contre Toulouse, Luis Enrique est toujours aussi fan de son PSG",
+    "url": "https://www.sofoot.com/breves/ligue-1-apres-la-victoire-contre-toulouse-luis-enrique-est-toujours-aussi-fan-de-son-psg-2026",
+    "source_date": "2026-12-04T22:19:43+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "869e07e4b056206f4541911c",
+    "kind": "news",
+    "title": "PSG : Matvey Safonov revient sur la petite colère de Luis Enrique à son encontre face au TFC",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-matvey-safonov-revient-sur-la-petite-colere-de-luis-enrique-a-son-encontre-face-au-tfc-547986.html",
+    "source_date": "2026-12-04T22:18:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d2d61d5bee2aab563d636ece",
+    "kind": "news",
+    "title": "PSG : Luis Enrique dithyrambique sur l'état d'esprit de son équipe après le succès à Toulouse",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-dithyrambique-sur-l-etat-d-esprit-de-son-equipe-apres-le-succes-a-toulouse-547985.html",
+    "source_date": "2026-12-04T22:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e2c133f647d9110ce89b8ad2",
+    "kind": "news",
+    "title": "Droits TV : Nouveau rebondissement, la LFP reporte son conseil d'administration et le dossier est loin d'être bouclé",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-nouveau-rebondissement-la-lfp-reporte-son-conseil-d-administration-et-le-dossier-est-loin-d-etre-boucle-547984.html",
+    "source_date": "2026-12-04T22:05:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f835bfea47a5b691cf049fcf",
+    "kind": "news",
+    "title": "Toulouse - PSG : « La mentalité a été incroyable », Luis Enrique encense ses joueurs après la victoire",
+    "url": "https://www.onzemondial.com/ligue-1/toulouse-psg-la-mentalite-a-ete-incroyable-luis-enriqueencense-ses-joueurs-apres-la-victoire-21013203",
+    "source_date": "2026-12-04T22:04:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f2a29c722ed839cb76de0a49",
+    "kind": "news",
+    "title": "Ligue 1 : La LFP ne prendra pas de décision ce vendredi sur le sujet des droits TV",
+    "url": "https://www.sofoot.com/breves/ligue-1-la-lfp-ne-prendra-pas-de-decision-ce-vendredi-sur-le-sujet-des-droits-tv",
+    "source_date": "2026-12-04T22:00:36+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4d5a75abd72fd4fecad86a55",
+    "kind": "news",
+    "title": "Saudi official Alalshikh to revive interest in Derby takeover",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6kgv15pvlddo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-04T21:58:19+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e7d16fd3e4af9154c86e56d4",
+    "kind": "news",
+    "title": "Italie : Battue par Bologne, la Roma n’est plus invaincue en Serie A",
+    "url": "https://www.sofoot.com/breves/italie-battue-par-bologne-la-roma-nest-plus-invaincue-en-serie-a",
+    "source_date": "2026-12-04T21:56:38+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "79319900f927ac48387c90c5",
+    "kind": "news",
+    "title": "PSG : La grande satisfaction de Ferran Torres après sa prestation aboutie face au TFC",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-grande-satisfaction-de-ferran-torres-apres-sa-prestation-aboutie-face-au-tfc-547980.html",
+    "source_date": "2026-12-04T21:52:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2ca1ab73c5d33b44abcbb861",
+    "kind": "news",
+    "title": "Toulouse - PSG : les notes du match",
+    "url": "https://www.footmercato.net/a613162920143673812-toulouse-psg-les-notes-du-match",
+    "source_date": "2026-12-04T21:50:16+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "80be726a25aa31ba0db0ab76",
+    "kind": "news",
+    "title": "PSG : la réaction à chaud de Ferran Torres",
+    "url": "https://www.footmercato.net/a8464208369149593985-psg-la-reaction-a-chaud-de-ferran-torres",
+    "source_date": "2026-12-04T21:47:49+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "83ed823030a3f5130ec51b1b",
+    "kind": "news",
+    "title": "Droits TV Ligue 1 : la LFP reporte sa décision pour l’attribution de la Ligue 1 pour 2027-2032",
+    "url": "https://www.footmercato.net/a8822062262326410899-droits-tv-ligue-1-la-lfp-reporte-sa-decision-pour-lattribution-de-la-ligue-1-pour-2027-2032",
+    "source_date": "2026-12-04T21:46:15+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b04a63f6be53741e7bb7f872",
+    "kind": "news",
+    "title": "Droits TV : nouveau coup de théâtre à la LFP, le conseil d’administration reporté",
+    "url": "https://www.onzemondial.com/ligue-1/droits-tv-nouveau-coup-de-theatre-a-la-lfp-le-conseil-dadministration-reporte-1013282",
+    "source_date": "2026-12-04T21:42:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2b36a889400383803bb48aa1",
+    "kind": "news",
+    "title": "Le PSG se promène à Toulouse et enchaîne un dixième succès en Ligue 1",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-se-promene-a-toulouse-et-enchaine-un-dixieme-succes-en-ligue-1_8315430.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-04T21:41:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4d3e891af44e06d93baddcfc",
+    "kind": "news",
+    "title": "En direct : Toulouse-Paris Saint-Germain",
+    "url": "https://www.sofoot.com/articles/en-direct-toulouse-paris-saint-germain",
+    "source_date": "2026-12-04T21:39:40+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b2b228f967b89c2bc54735f1",
+    "kind": "news",
+    "title": "PSG : Les votes détaillés du Ballon d'Or africain dévoilés, Achraf Hakimi écrase la concurrence",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-votes-detailles-du-ballon-d-or-africain-devoiles-achraf-hakimi-ecrase-la-concurrence-547979.html",
+    "source_date": "2026-12-04T21:39:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a0842477c24c3d25e6157f53",
+    "kind": "news",
+    "title": "Ligue 1 : tombeur de Toulouse, le PSG s’envole au classement",
+    "url": "https://www.footmercato.net/a130457582405737937-ligue-1-tombeur-de-toulouse-le-psg-senvole-au-classement",
+    "source_date": "2026-12-04T21:38:02+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "56318276a707516497a1c250",
+    "kind": "news",
+    "title": "Le PSG s’impose à Toulouse et empoche un dixième succès de suite en Ligue 1",
+    "url": "https://www.sofoot.com/articles/le-psg-simpose-a-toulouse-et-empoche-un-dixieme-succes-de-suite-en-ligue-1",
+    "source_date": "2026-12-04T21:38:02+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "67a2522a89e0408cf877ace0",
+    "kind": "news",
+    "title": "Ligue 1 : porté par Ferran Torres, le PSG s'impose tranquillement à Toulouse",
+    "url": "https://www.onzemondial.com/ligue-1-porte-par-ferran-torres-le-psg-s-impose-tranquillement-a-toulouse-1013271",
+    "source_date": "2026-12-04T21:38:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1ebb3632d71a0eddb755355b",
+    "kind": "news",
+    "title": "Et de dix - Débrief et NOTES des joueurs (TFC 0-2 PSG)",
+    "url": "https://m.maxifoot.fr/football/article-66763.htm",
+    "source_date": "2026-12-04T21:37:45+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "fc2e75dbf86c020222174339",
+    "kind": "news",
+    "title": "Ligue 1 : Les notes de TFC - PSG : Paris l'emporte sans forcer et enchaîne un 10e succès de suite en championnat avant Aston Villa",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-tfc-psg-paris-l-emporte-sans-forcer-et-enchaine-un-10e-succes-de-suite-en-championnat-avant-aston-villa-547978.html",
+    "source_date": "2026-12-04T21:37:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-05T05:42:29.826683+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
     "id": "98415a2babf4947d849909cc",
     "kind": "article",
     "title": "Club Africain vs Young Africans SC : analyse du match",
@@ -62,7 +1221,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "05acc8b5aa0a19445ff8e7db",
@@ -83,7 +1242,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "294c7b2fc8a04643d7314672",
@@ -104,7 +1263,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "fe17003011bb9ec8bf493663",
@@ -125,7 +1284,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "228f3107f58b8e4ce550eeb4",
@@ -146,7 +1305,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5cad3590b10054dc882c6ad3",
@@ -167,7 +1326,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "de385f0fe67e4f9fc499e358",
@@ -188,7 +1347,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "531f72c6bb5c136e9e850984",
@@ -209,7 +1368,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f65a09526b13a10b31288c75",
@@ -230,7 +1389,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3d832ad6b33c3bee0928671b",
@@ -251,7 +1410,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "0e3ba51bcfb9b6b804c83634",
@@ -272,7 +1431,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e74990fe0bfdb775c5f084f8",
@@ -293,7 +1452,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "901feec1bceb0f6a0c48b1ca",
@@ -314,7 +1473,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "7ee9aaaea72bcb290a17d388",
@@ -356,7 +1515,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "103112ac0b32f9b7adb8b716",
@@ -440,7 +1599,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "eafe7b14e5fd0868b5a3b67f",
@@ -461,7 +1620,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "01b41e13a7a8cf602ead0eed",
@@ -482,7 +1641,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c1d00c41ae127fa05dc134c7",
@@ -503,7 +1662,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "89246427e4159e08f03b0001",
@@ -524,7 +1683,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ae605eb7558c0d52621432eb",
@@ -545,7 +1704,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4b25a79b7e63464b14d3a021",
@@ -566,7 +1725,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f7a8d3e328188448ea18a48e",
@@ -587,7 +1746,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e9eba97d2bcb7050d6fed7c7",
@@ -608,7 +1767,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "27857ae3ae8a721c58c66219",
@@ -629,7 +1788,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f8294266575f816c9c5f7093",
@@ -650,7 +1809,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "cc89516a7e32c302e8fdb0cc",
@@ -671,7 +1830,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "abba70244f28acf80f17d600",
@@ -692,7 +1851,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3417c6e3b671bb56d0fd09f3",
@@ -713,7 +1872,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a7078a60caceb038d60ae95e",
@@ -734,7 +1893,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e236824f72f437eee35df205",
@@ -755,7 +1914,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b1c328b0616c8be925ff471e",
@@ -776,7 +1935,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "089f505b2ec9fe77c428c21a",
@@ -797,7 +1956,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a1025e50a3f8a65745243416",
@@ -818,7 +1977,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6f65d91e769a6b7dc04c0337",
@@ -839,7 +1998,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d3ae0610af0f83d31dffe585",
@@ -860,7 +2019,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1bf4a7de4b31b4afc07c9de8",
@@ -881,7 +2040,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d1b981b837fc8cf3175cf295",
@@ -902,7 +2061,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ea3065a2f6e2b3b5a0820b16",
@@ -923,7 +2082,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c9c1e8a332e4e10450d4c5a1",
@@ -944,7 +2103,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c043a0c2d39e41a7968fec35",
@@ -965,7 +2124,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d61cacb1a96a36eadff426b4",
@@ -986,7 +2145,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5edddf66ec96a4501e8ddb29",
@@ -1007,7 +2166,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c29685980c4786cd80d75af9",
@@ -1028,7 +2187,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9780de3e35be20063f2d11bc",
@@ -1049,7 +2208,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "bbca8d0f1bd04bc2236df728",
@@ -1070,7 +2229,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c32856f5333769e993d1373c",
@@ -1091,7 +2250,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "55f5d81eff895540633e9df7",
@@ -1112,7 +2271,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "fe18fddf3f0cf9cad452240f",
@@ -1133,7 +2292,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b175022e67352621d8e03dec",
@@ -1154,7 +2313,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6ee22b0971ded2db69da9d8d",
@@ -2564,7 +3723,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "77e3a7db78a3ddc0ff18879a",
@@ -2585,7 +3744,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d23931c1d0749748d234c87d",

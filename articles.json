@@ -1,5 +1,38 @@
 [
   {
+    "slug": "bsd-match-649336",
+    "title": "Wiliete SC vs Atlético Petróleos de Luanda : analyse du match",
+    "date": "2026-12-05T05:42:27.084055+00:00",
+    "author": "Mr XPRONOS",
+    "reading_time": 2,
+    "excerpt": "Wiliete SC – Atlético Petróleos de Luanda : présentation de la rencontre du 06/12/2026 à 16h00 (heure du Togo).",
+    "meta_description": "Wiliete SC – Atlético Petróleos de Luanda : présentation de la rencontre du 06/12/2026 à 16h00 (heure du Togo).",
+    "keywords": "football, analyse de match, CAF Champions League, Wiliete SC, Atlético Petróleos de Luanda",
+    "content": "# Wiliete SC – Atlético Petróleos de Luanda\n\n## 1. Présentation de la rencontre\n**Date et heure :** 06/12/2026 à 16h00 (GMT, Togo).\n**Compétition :** CAF Champions League.\n**Équipes :** Wiliete SC et Atlético Petróleos de Luanda.\n\n## 2. Contexte et enjeux\nCette rencontre oppose Wiliete SC à Atlético Petróleos de Luanda en CAF Champions League.\nLe classement, la qualification et les enjeux précis ne sont pas confirmés dans les informations disponibles pour cette fiche.\n\n## 3. Forme récente\nWiliete SC — 5 derniers matchs vérifiés disponibles : 3 victoire(s), 1 nul(s), 1 défaite(s), 8 but(s) marqué(s), 6 encaissé(s).\nAtlético Petróleos de Luanda — 5 derniers matchs vérifiés disponibles : 4 victoire(s), 1 nul(s), 0 défaite(s), 9 but(s) marqué(s), 1 encaissé(s).\nBilan établi uniquement à partir des matchs terminés et identifiés avant cette rencontre ; il ne représente pas forcément la totalité de la saison.\n\n## 4. Confrontations directes\nMoins de deux confrontations directes confirmées sur les trois dernières années.\nLa synthèse prend uniquement en compte les rencontres terminées antérieures à cette affiche.\n\n## 5. Statistiques disponibles\nLe score final n'est pas encore disponible ou n'est pas confirmé.\nLes chiffres de tirs, de possession, d'occasions et de corners ne sont pas publiés sans confirmation.\n\n## 6. Points de vigilance\nLes échantillons de forme ou de confrontations peuvent être incomplets ; leur taille est indiquée dans cette analyse. Ils ne suffisent pas à garantir l'issue du match.\nLes cotes et les compositions peuvent évoluer : il faut vérifier les informations au moment de la rencontre.\n\n## 7. Notre lecture\nCette analyse tient également compte des résultats historiques vérifiés présentés ci-dessus, sans en déduire de certitude sportive.\nSans données supplémentaires vérifiées, il serait trompeur de présenter une équipe comme favorite sur des critères chiffrés.\n\n## 8. Pronostic associé\n**Sélection Pro/VIP publiée dans le flux courant :** Total buts : Under 3,5 (confiance estimée 81.6 %).\nCe pourcentage est une estimation, pas une garantie. Consultez la page Pronostics pour vérifier la sélection disponible.\n\nCette présentation est informative : elle ne constitue ni une promesse de gain ni une validation rétroactive d'un pronostic.\n**18+ — Les paris sportifs comportent un risque de perte.**",
+    "active": true,
+    "type": "match",
+    "source": "bsd",
+    "match": "Wiliete SC vs Atlético Petróleos de Luanda",
+    "league": "CAF Champions League",
+    "bsd_event_id": "649336",
+    "bsd_match_date": "2026-12-06T16:00:00+00:00",
+    "editorial_importance": 505,
+    "editorial_reasons": [
+      "Ligue des champions CAF"
+    ],
+    "editorial_role": "grande_affiche",
+    "home_logo": "https://sports.bzzoiro.com/img/team/619/?bg=transparent",
+    "away_logo": "https://sports.bzzoiro.com/img/team/597/?bg=transparent",
+    "visual_variant": "v1",
+    "visual_hash": "622d1e52",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-649336-622d1e52-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-649336-622d1e52-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-649336-622d1e52-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-649336-622d1e52-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-649336-622d1e52-ab.webp"
+  },
+  {
     "slug": "bsd-match-656569",
     "title": "River Plate vs CA Independiente : analyse du match",
     "date": "2026-12-05T00:18:29.640020+00:00",
@@ -23,7 +56,15 @@
     ],
     "editorial_role": "grande_affiche",
     "home_logo": "https://sports.bzzoiro.com/img/team/755/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/2390/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/2390/?bg=transparent",
+    "visual_variant": "v1",
+    "visual_hash": "264e6ca9",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-656569-264e6ca9-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-656569-264e6ca9-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-656569-264e6ca9-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-656569-264e6ca9-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-656569-264e6ca9-ab.webp"
   },
   {
     "slug": "bsd-match-210193",
@@ -50,7 +91,15 @@
     ],
     "editorial_role": "grande_affiche",
     "home_logo": "https://sports.bzzoiro.com/img/team/70/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/71/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/71/?bg=transparent",
+    "visual_variant": "v3",
+    "visual_hash": "78d9056f",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-210193-78d9056f-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-210193-78d9056f-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-210193-78d9056f-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-210193-78d9056f-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-210193-78d9056f-ab.webp"
   },
   {
     "slug": "bsd-match-655574",
@@ -76,7 +125,15 @@
     ],
     "editorial_role": "grande_affiche",
     "home_logo": "https://sports.bzzoiro.com/img/team/2072/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/2064/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/2064/?bg=transparent",
+    "visual_variant": "v2",
+    "visual_hash": "434cd2ae",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-655574-434cd2ae-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-655574-434cd2ae-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-655574-434cd2ae-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-655574-434cd2ae-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-655574-434cd2ae-ab.webp"
   },
   {
     "slug": "bsd-match-649751",

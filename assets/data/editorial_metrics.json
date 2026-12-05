@@ -1,18 +1,18 @@
 {
   "contents": {
     "articles.json": {
-      "count": 64,
-      "unique_titles": 63,
-      "with_editorial_image": 64,
+      "count": 68,
+      "unique_titles": 67,
+      "with_editorial_image": 68,
       "visual_variants": {
-        "v1": 23,
-        "v2": 19,
-        "v3": 22
+        "v1": 25,
+        "v2": 20,
+        "v3": 23
       },
       "source_types": {
-        "bsd": 64
+        "bsd": 68
       },
-      "with_social_image": 64
+      "with_social_image": 68
     },
     "conseils.json": {
       "count": 0,
@@ -30,38 +30,39 @@
         "legacy": 60
       },
       "source_types": {
-        "BBC Sport": 6,
-        "Foot Mercato": 14,
-        "France 24": 6,
-        "Franceinfo": 2,
-        "MadeInFoot": 9,
-        "Onze Mondial": 11,
-        "RFI": 3,
+        "BBC Sport": 3,
+        "Foot Mercato": 9,
+        "France 24": 7,
+        "Franceinfo": 3,
+        "MadeInFoot": 8,
+        "Maxifoot": 3,
+        "Onze Mondial": 12,
+        "RFI": 4,
         "RFI Afrique Foot": 2,
-        "So Foot": 7
+        "So Foot": 9
       },
       "with_social_image": 0
     }
   },
   "delivery": {
-    "items": 2073,
-    "active_items": 124,
-    "retired_items": 1949,
+    "items": 2128,
+    "active_items": 128,
+    "retired_items": 2000,
     "platform_states": {
-      "facebook:not_requested": 2073,
-      "instagram:not_requested": 2073,
-      "telegram:not_requested": 2073,
-      "threads:not_requested": 2073,
-      "tiktok:not_requested": 2073,
-      "youtube:not_requested": 2073
+      "facebook:not_requested": 2128,
+      "instagram:not_requested": 2128,
+      "telegram:not_requested": 2128,
+      "threads:not_requested": 2128,
+      "tiktok:not_requested": 2128,
+      "youtube:not_requested": 2128
     }
   },
   "assets": {
-    "files": 1809,
-    "size_mb": 101.28,
+    "files": 1829,
+    "size_mb": 102.53,
     "by_format": {
-      ".jpg": 102,
-      ".webp": 1707
+      ".jpg": 106,
+      ".webp": 1723
     }
   },
   "real_clicks": null,
