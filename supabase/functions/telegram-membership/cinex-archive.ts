@@ -1345,6 +1345,10 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
   const n=await cas(s,{payload:{...s.payload,continuation:null}});
   if(!n)return false;
   next=await processBatch(api,n);
+  try{
+   const observed=next||await session(n.owner_id);
+   if(observed&&eq(observed.batch_id,n.batch_id))await db("settings",{on_conflict:"key"},"POST",{key:"cinex_last_archive_progress_v21",value:JSON.stringify({at:now(),state:observed.state,cursor:observed.payload?.cursor||0,phase:observed.payload?.work?.phase||null})},"resolution=merge-duplicates,return=minimal");
+  }catch{console.warn("cinex_archive_progress_telemetry_failed");}
  }finally{await releaseLease(lock);}
  if(next){
   const key=await setting("scheduler_key");if(!key)return true;
