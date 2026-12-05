@@ -108,6 +108,53 @@ export function guarded(api:Api,control={state,noteCooldown,pause:()=>setSetting
  };
 }
 
+// Durable owner-only notification outbox, stored in the existing private settings
+// table. Pending values sort by due time; completed keys retain deduplication.
+// Only private sendMessage is retried; no channel operation is ever replayed.
+const NOTICE_PREFIX="cinex_notice_v22:";
+type Notice={uid:number;text:string;markup?:Row;attempt:number};
+export function noticeDelay(attempt:number,retryAfter=0){
+ const delays=[60,300,900,3600,21600,86400];
+ return Math.max(delays[Math.min(Math.max(0,attempt-1),delays.length-1)],Number.isFinite(retryAfter)?Math.max(0,retryAfter):0)*1000;
+}
+export function encodeNotice(at:number,n:Notice){return "pending:"+String(Math.trunc(at)).padStart(13,"0")+":"+JSON.stringify(n);}
+export function decodeNotice(raw:unknown):{at:number;notice:Notice}|null{
+ if(typeof raw!=="string"||!/^pending:\d{13}:/.test(raw))return null;
+ try{const n=JSON.parse(raw.slice(22)),at=Number(raw.slice(8,21));if(!Number.isSafeInteger(n.uid)||n.uid<=0||typeof n.text!=="string"||!n.text||!Number.isSafeInteger(n.attempt)||n.attempt<0)return null;return {at,notice:n};}catch{return null;}
+}
+async function deliverNotice(api:Api,key:string,raw:string,clock=Date.now()){
+ const parsed=decodeNotice(raw);if(!parsed||parsed.at>clock)return false;
+ const n=parsed.notice;
+ // Check owner again on every retry; old owner notifications must not leak.
+ if(await setting("manager_owner_id")!==String(n.uid)){await compareSetting(key,raw,"discarded:owner_changed");return false;}
+ const attempt=n.attempt+1,claimed=encodeNotice(clock+Math.max(600000,noticeDelay(attempt)),{...n,attempt});
+ if(!await compareSetting(key,raw,claimed))return false;
+ try{
+  const result=await api("sendMessage",{chat_id:n.uid,text:n.text.slice(0,3900),disable_web_page_preview:true,...(n.markup?{reply_markup:n.markup}:{})});
+  if(!result||!Number.isSafeInteger(result.message_id)||result.message_id<=0)throw Error("notification_unconfirmed");
+  await compareSetting(key,claimed,"sent:"+new Date(clock).toISOString());return true;
+ }catch(e){
+  const retry=e instanceof TelegramFailure&&e.code===429?e.retryAfter:0;
+  // Private notifications can be duplicated after a lost response, but the
+  // same publication or archive is never repeated. Do not retry permanently
+  // invalid request payloads; keep a visible failure marker.
+  const value=e instanceof TelegramFailure&&e.code===400?"failed:invalid_request":encodeNotice(Date.now()+noticeDelay(attempt,retry),{...n,attempt});
+  await compareSetting(key,claimed,value).catch(()=>false);return false;
+ }
+}
+export async function durableNotice(api:Api,key:string,uid:number,text:string,markup?:Row){
+ if(!/^[a-z0-9:_-]{1,150}$/i.test(key)||!Number.isSafeInteger(uid)||uid<=0)throw Error("notification_invalid");
+ const k=NOTICE_PREFIX+key,raw=encodeNotice(Date.now(),{uid,text:text.slice(0,3900),markup,attempt:0});
+ if(!URL||!KEY)throw new Hold("Contrôle de sécurité indisponible.");
+ const res=await fetch(TABLE+"?on_conflict=key",{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:"resolution=ignore-duplicates,return=representation"},body:JSON.stringify({key:k,value:raw}),signal:AbortSignal.timeout(7000)});
+ if(!res.ok)throw Error("notification_not_persisted");
+ const rows=await res.json();
+ if(rows.length===1)await deliverNotice(api,k,raw);
+}
+export async function drainNotices(api:Api,clock=Date.now()){
+ const rs=await request({key:"like."+NOTICE_PREFIX+"*",value:"like.pending:*",order:"value.asc,key.asc",limit:3});
+ for(const r of rs){const p=decodeNotice(r.value);if(!p||p.at>clock)continue;await deliverNotice(api,r.key,r.value,clock);}
+}
 export const managerMenu={keyboard:[[{text:"📦 Archivage"},{text:"📤 Publier"}],[{text:"📢 Campagnes"},{text:"📋 Mes listes"}],[{text:"📊 Activité"},{text:"⚙️ Outils"}],[{text:"🏠 Menu"}]],resize_keyboard:true,is_persistent:true};
 export async function bootstrapOwner(api:Api){
  const saved=await setting("manager_owner_id");
