@@ -231,7 +231,7 @@ async function categoryListMenu(api:Api,uid:number){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-const campaignEngine=createCampaignEngine({db,channels,listBy,lists,expiryEnabled:campaignExpiryEnabled,wake:(id:string)=>background(kick(id)),totals:campaignTotals,channelTotals:campaignChannelTotals,profileSnapshot:snapshotProfiles,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
+const campaignEngine=createCampaignEngine({db,channels,listBy,lists,expiryEnabled:campaignExpiryEnabled,wake:(id:string)=>background(kick(id)),totals:campaignTotals,channelTotals:campaignChannelTotals,profileSnapshot:snapshotProfiles,notify:durableNotice,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function selectedSourceLists(uid:number,config:R){
  const ids=publicationListIds(config),all=await lists(uid);
  return ids.map(id=>all.find(l=>l.id===id)).filter((l):l is R=>!!l);
@@ -974,6 +974,10 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   }
   if(!j.config.film_entry&&!j.config.source_list_ids&&!j.config.category_rule&&!publicationSnapshotStillAllowed(j.config,await listBy(j.owner_id,j.config.id),await channels(),j.owner_id))throw new Review("Liste ou destinations modifiées ; aucun nouvel envoi.");
   if(!await campaignEngine.allowed(j)){await updateJob(j,{state:j.cursor?"partial":"cancelled",stats:{...stats,notes:[...stats.notes,"Campagne suspendue, arrêtée ou destinations modifiées ; aucun nouvel envoi."]}});return;}
+  if(j.cursor===0&&!stats.campaign_id&&stats.phase==="publish"&&stats.scheduled_at&&Date.now()-Date.parse(stats.scheduled_at)>15*60000){
+   if((await db("receipts",{job_id:"eq."+j.id,limit:1})).length)throw new Review("Envois déjà enregistrés ; contrôle de reprise nécessaire.");
+   stats.phase="preflight";stats.schedule_late=true;throw new Review("Créneau dépassé de plus de 15 minutes ; reprogramme ce lot.");
+  }
   if(scheduledPreflightNeeded(j)){
    if((await db("receipts",{job_id:"eq."+j.id,limit:1})).length)throw new Review("Envois déjà enregistrés ; contrôle de reprise nécessaire.");
    stats={...stats,phase:"preflight",preflight_cursor:0,due_rechecked:true,auto_confirm:true};
@@ -1026,7 +1030,6 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  }
 }
 async function tick(api:Api,exact?:string){
- if(!exact)await drainNotices(api).catch(()=>console.warn("cinex_notice_drain_failed"));
  if(!await ready())return "held";
  const lock=await takeLease();if(!lock)return "busy";
  let next:string|undefined;
@@ -1044,6 +1047,7 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  const data=await req.json();if(data.job&&!/^[a-f0-9-]{36}$/.test(data.job))return response(400);
  background((async()=>{
   try{
+   if(!data.job)await drainNotices(api).catch(()=>console.warn("cinex_notice_drain_failed"));
    if(!data.job&&await drainArchive(api)){await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:"archive",state:"returned"})).catch(()=>{});return;}
    const status=await tick(api,data.job);if(!data.job)await legacyProofTick(api);
    await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:data.job?"publication":"scheduler",state:status})).catch(()=>{});
