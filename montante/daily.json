@@ -1,18 +1,58 @@
 {
-  "date": "2026-12-04",
-  "status": "no_pick",
-  "selection": null,
-  "reason": "no_qualified_real_quote",
+  "date": "2026-12-05",
+  "status": "selected",
+  "selection": {
+    "id": "bsd:603829",
+    "source_event_id": 603829,
+    "date": "2026-12-05",
+    "kickoff_utc": "2026-12-05T18:30:00+00:00",
+    "league": "Austrian Bundesliga",
+    "home_team": "SK Rapid Wien",
+    "away_team": "LASK",
+    "selection_key": "1X",
+    "market_label": "1X",
+    "market": "double_chance",
+    "odds": 1.364,
+    "odds_source": "bsd_consensus",
+    "bookmaker": "consensus",
+    "quote_updated_at": "2026-12-04T22:51:38+00:00",
+    "model_probability_percent": 86.0,
+    "conservative_probability_percent": 83.9,
+    "implied_probability_percent": 73.31,
+    "conservative_edge_points": 10.59,
+    "history_lower_bound_percent": 73.47,
+    "score": 0.713907,
+    "requires_manual_bookmaker_verification": true,
+    "not_a_placed_bet": true,
+    "selected_at_utc": "2026-12-05T00:19:43.046967+00:00",
+    "nim_review": {
+      "policy": "bsd-v2-montante-nim-review-v1",
+      "model": "nvidia/nemotron-3-ultra-550b-a55b",
+      "verdict": "approve",
+      "relative_risk": "low",
+      "risk_flags": [
+        "unavailable_lineups",
+        "unavailable_team_news"
+      ],
+      "reviewed_at_utc": "2026-12-05T00:19:43.046967+00:00",
+      "not_a_calibrated_probability": true
+    }
+  },
   "frozen": false,
   "policy": "bsd-v2-montante-daily-1",
-  "rejections": {
-    "non_bsd_or_combo_or_finished": 57,
-    "match_started": 2,
-    "wrong_day_or_too_late": 29
-  },
-  "eligible_count": 0,
+  "rejections": {},
+  "eligible_count": 1,
   "nim": {
-    "status": "not_called_no_baseline_pick",
-    "model": "nvidia/nemotron-3-ultra-550b-a55b"
+    "model": "nvidia/nemotron-3-ultra-550b-a55b",
+    "policy": "bsd-v2-montante-nim-review-v1",
+    "checked": 1,
+    "shortlisted": 1,
+    "reviewed": 1,
+    "approved": 1,
+    "status": "completed",
+    "limited_to_top_n_candidates": false,
+    "verdict_counts": {
+      "approve": 1
+    }
   }
 }
