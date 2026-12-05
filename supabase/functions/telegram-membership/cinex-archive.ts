@@ -272,19 +272,19 @@ export function registryManifestExtension(prior:Row,next:Row[]){
   return Array.isArray(old)&&old.length>0&&old.length<=next.length&&new Set(old.map(x=>String(x.chat)+":"+x.message)).size===old.length&&old.every(x=>next.some(y=>String(x.chat)===String(y.chat)&&x.message===y.message&&x.label===y.label));
  }catch{return false;}
 }
-export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
+export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false,deps={radarDb,checkBundleAccess}){
  const items=bundleManifest(records);
- await checkBundleAccess(api,items.map(x=>x.chat));
+ await deps.checkBundleAccess(api,items.map(x=>x.chat));
  const key=id(source.chat_id)+":"+id(poster.source_message)+(single?":video:"+id(records[0].source_message):"");
  const token=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
  const manifest=JSON.stringify(items);
- const read=async()=>(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
+ const read=async()=>(await deps.radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
  const prior=await read();
  if(prior&&registryManifestMatches(prior,manifest))return RADAR+prior.token;
  if(prior&&!registryManifestExtension(prior,items))throw new Review("Registre existant différent ou non autorisé ; aucune substitution.");
  try{
-  if(prior)await radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
-  else await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO NOTHING",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
+  if(prior)await deps.radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
+  else await deps.radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO NOTHING",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
  }
  catch(e){
   // Never repeat an ambiguous write. A timeout can follow a committed write.
@@ -1332,7 +1332,7 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
    const abandoned=stale[0];
    if(abandoned&&interruptedArchive(abandoned)&&await owner(api,abandoned.owner_id)){
     const reviewed=await cas(abandoned,archiveReviewPatch(abandoned));
-    if(reviewed)await send(api,reviewed.owner_id,"⚠️ Archivage interrompu. Reçus conservés ; consulte /statut_archivage. Aucun renvoi automatique.",managerMenu).catch(()=>{});
+    if(reviewed)await send(api,reviewed.owner_id,"⚠️ Archivage interrompu. Reçus conservés ; consulte /statut_archivage. Aucun renvoi automatique.",managerMenu,"archive:"+reviewed.batch_id+":interrupted:"+reviewed.revision).catch(()=>{});
     return !!reviewed;
    }
    const waiting=await db("sessions",{state:"eq.review","payload->>rights_ack":"eq.true",order:"updated_at.asc",limit:20});
