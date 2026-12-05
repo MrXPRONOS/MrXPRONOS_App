@@ -91,7 +91,7 @@ async function authorizeManualDelete(data:Row){
 export function guarded(api:Api,control={state,noteCooldown,pause:()=>setSetting("manager_paused","true")}):Api{
  return async(method,data)=>{
   if(method==="cinexDeleteArchivedOriginal"){
-   const st=await control.state();if(st.paused||st.cooldown>Date.now())throw new Hold("Retrait manuel suspendu.");
+   const st=await control.state();if(st.paused||st.deleteHeld||st.cooldown>Date.now())throw new Hold("Retrait manuel suspendu par le contrôle global.");
    if(!await authorizeManualDelete(data))throw new Hold("Preuves de retrait manuel insuffisantes.");
    method="deleteMessage";data={chat_id:data.chat_id,message_id:data.message_id};
    try{return await api(method,data);}catch(e){if(e instanceof TelegramFailure&&e.code===429){try{await control.noteCooldown(e.retryAfter);}catch{await control.pause().catch(()=>{});throw new CooldownUnconfirmed(e);}}throw e;}

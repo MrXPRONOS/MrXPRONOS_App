@@ -261,15 +261,39 @@ export async function checkBundleAccess(api:Api,chats:string[]){
   if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||m?.user?.id!==Number(config.radar_bot_id)||m.user.is_bot!==true||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
  }
 }
+export function registryManifestMatches(row:Row|undefined,manifest:string):boolean{
+ return !!row&&/^[A-Za-z0-9_-]{24}$/.test(row.token||"")&&row.status==="published"&&Number(row.rights_attested)===1&&row.items_json===manifest;
+}
+export function registryManifestExtension(prior:Row,next:Row[]){
+ if(!registryManifestMatches(prior,prior?.items_json)||!Array.isArray(next))return false;
+ try{
+  const old=JSON.parse(prior.items_json);
+  return Array.isArray(old)&&old.length>0&&old.length<=next.length&&new Set(old.map(x=>String(x.chat)+":"+x.message)).size===old.length&&old.every(x=>next.some(y=>String(x.chat)===String(y.chat)&&x.message===y.message&&x.label===y.label));
+ }catch{return false;}
+}
 export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
  const items=bundleManifest(records);
  await checkBundleAccess(api,items.map(x=>x.chat));
  const key=id(source.chat_id)+":"+id(poster.source_message)+(single?":video:"+id(records[0].source_message):"");
  const token=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
  const manifest=JSON.stringify(items);
- await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO UPDATE SET items_json=excluded.items_json,title=excluded.title,updated_at=CURRENT_TIMESTAMP WHERE cine_archive_bundles.status='published' AND cine_archive_bundles.rights_attested=1",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
- const row=(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
- if(!/^[A-Za-z0-9_-]{24}$/.test(row?.token||"")||row.status!=="published"||Number(row.rights_attested)!==1||row.items_json!==manifest)throw new Review("Ensemble CinéRadar non confirmé.");
+ const read=async()=>(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
+ const prior=await read();
+ if(prior&&registryManifestMatches(prior,manifest))return RADAR+prior.token;
+ if(prior&&!registryManifestExtension(prior,items))throw new Review("Registre existant différent ou non autorisé ; aucune substitution.");
+ try{
+  if(prior)await radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
+  else await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO NOTHING",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
+ }
+ catch(e){
+  if(e instanceof Review&&archiveRadarUnavailable(e.message))throw e;
+  // Never repeat an ambiguous INSERT. Accept only an exact readback.
+  const observed=await read().catch(()=>undefined);
+  if(observed&&registryManifestMatches(observed,manifest))return RADAR+observed.token;
+  throw new Review("Écriture CinéRadar incertaine ; contrôle manuel nécessaire.");
+ }
+ const row=await read();
+ if(!row||!registryManifestMatches(row,manifest))throw new Review("Ensemble CinéRadar non confirmé.");
  return RADAR+row.token;
 }
 export function archiveButtons(records:Row[],source:Row,poster:number,publicPost:boolean,rescue?:string,download?:string,cover?:number):Row[][]{
@@ -550,8 +574,11 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const covers=[...new Set(selected.map(x=>Number(x.archive_photo)))].filter(c=>(!pending.length&&!work.recovered?.length)||!eq(c,work.cover)),index=Number(work.index||0),cover=covers[index];
   if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
   const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
-  const markup=replaceArchiveMarkup(live.reply_markup||{inline_keyboard:[]},archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source),work.radar_url),selected);
-  if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
+  const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+dest.chat_id,message_id:"eq."+cover,limit:1}))[0];
+  const old=legacyPosterKeyboard(live,snapshot,p.unique);
+  if(!old)throw new Review("Clavier privé non relu ; aucun bouton modifié.");
+  const markup=replaceArchiveMarkup(old,archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source),work.radar_url),selected);
+  if(!preservesKeyboard(old,markup)){
    await save({...work,phase:"refresh_private_inflight"});
    let edit:Row;
    try{edit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover,reply_markup:markup});}
@@ -569,8 +596,10 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    const live=await probeMedia(api,uid,dest.chat_id,work.cover,p.unique,"poster",false);
    // Newly copied private covers were created without any keyboard; an earlier
    // uncertain edit is not accepted by the recovery predicate.
-   if(Array.isArray(live.reply_markup?.inline_keyboard))markup=replaceArchiveMarkup(live.reply_markup,buttons,selected);
-   else if(selected.some(r=>eq(r.archive_photo,work.cover)&&r.proof?.private_ready===true))throw new Review("Clavier privé existant non relu ; aucune modification.");
+   const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+dest.chat_id,message_id:"eq."+work.cover,limit:1}))[0];
+   const old=legacyPosterKeyboard(live,snapshot,p.unique);
+   if(!old)throw new Review("Clavier privé existant non relu ; aucune modification.");
+   markup=replaceArchiveMarkup(old,buttons,selected);
   }
   await save({...work,phase:"finish_inflight"});
   let edit:Row;
@@ -596,6 +625,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   const v=annotated.find((x:Row)=>eq(x.source_message,mid)),rec=selected.find(x=>eq(x.source_message,mid));
   const advance=async(deleted:boolean,note?:string)=>{await save({...work,index:n+1,removed:removed+(deleted?1:0),kept:kept+(deleted?0:1),notes:note?[...notes,note]:notes,delete_mid:null});};
   if(rec?.stage==="deleted"){await advance(true);return null;}
+  if(await setting("deletion_paused")!=="false"){await advance(false,"Original conservé : verrou global de suppression actif.");return null;}
   if(!v||!rec||rec.stage!=="saved"||rec.proof?.private_ready!==true||rec.source_unique!==v.unique||!sourceCheck.rights.remove){await advance(false,"Original conservé : droit de retrait ou preuve privée insuffisante.");return null;}
   const age=Date.now()-Number(v.original_date)*1000;
   if(!Number.isFinite(age)||age<0||age>=47.95*3600000){await advance(false,"Original conservé : délai Telegram de 48 heures dépassé ou date inconnue.");return null;}
@@ -638,10 +668,11 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }else{
   try{
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
-   const old=freshKeyboard(snapshot,p)?snapshot.markup:live.reply_markup||{inline_keyboard:[]};
+   const old=legacyPosterKeyboard(live,snapshot,p.unique);
+   if(!old)throw new Review("Clavier public non relu ; aucun bouton modifié.");
    const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source),work.radar_url,work.radar_cover);
    const markup=replaceArchiveMarkup(old,publicButtons,selected),urls=publicButtons.flat().map(b=>b.url);
-   if(!preservesKeyboard(live.reply_markup||{inline_keyboard:[]},markup)){
+   if(!preservesKeyboard(old,markup)){
     await save({...work,phase:"public_inflight"});
     let edit:Row;
     try{edit=await api("editMessageReplyMarkup",{chat_id:source.chat_id,message_id:p.source_message,reply_markup:markup});}
@@ -1314,6 +1345,10 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
   const n=await cas(s,{payload:{...s.payload,continuation:null}});
   if(!n)return false;
   next=await processBatch(api,n);
+  try{
+   const observed=next||await session(n.owner_id);
+   if(observed&&eq(observed.batch_id,n.batch_id))await db("settings",{on_conflict:"key"},"POST",{key:"cinex_last_archive_progress_v21",value:JSON.stringify({at:now(),state:observed.state,cursor:observed.payload?.cursor||0,phase:observed.payload?.work?.phase||null})},"resolution=merge-duplicates,return=minimal");
+  }catch{console.warn("cinex_archive_progress_telemetry_failed");}
  }finally{await releaseLease(lock);}
  if(next){
   const key=await setting("scheduler_key");if(!key)return true;

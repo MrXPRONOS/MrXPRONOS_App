@@ -102,11 +102,17 @@ export function parseFutureUtc(raw:string,clock=Date.now()){
  return iso;
 }
 export function canRescheduleJob(j:R,clock=Date.now()){
- return !j.stats?.campaign_id&&j.state==="queued"&&j.cursor===0&&j.stats?.phase==="publish"&&!!j.stats?.scheduled_at&&Date.parse(j.run_at)>clock&&!(j.stats?.completed||[]).length&&!(j.stats?.failed_tasks||[]).length;
+ if(j.stats?.campaign_id||j.cursor!==0||!Number.isFinite(Date.parse(j.stats?.scheduled_at||""))||(j.stats?.completed||[]).length||(j.stats?.failed_tasks||[]).length)return false;
+ return j.state==="queued"&&j.stats?.phase==="publish"&&Date.parse(j.run_at)>clock||
+        j.state==="queued"&&j.paused===true&&j.stats?.phase==="preflight_ready"||
+        j.state==="review"&&j.stats?.schedule_late===true&&j.stats?.phase==="preflight";
 }
 export function reschedulePatch(j:R,raw:string,clock=Date.now()){
  const at=parseFutureUtc(raw,clock);if(!at||!canRescheduleJob(j,clock))return null;
- return {run_at:at,stats:{...j.stats,scheduled_at:at}};
+ if(j.stats?.phase==="publish")return {run_at:at,stats:{...j.stats,scheduled_at:at,due_rechecked:false}};
+ // Any missed or unconfirmed time requires another explicit confirmation.
+ const stats={...j.stats,scheduled_at:at,phase:"preflight",preflight_cursor:0,due_rechecked:false,auto_confirm:false,schedule_late:false,notes:[]};
+ return {state:"queued",paused:false,run_at:new Date(clock).toISOString(),stats};
 }
 export function jobChannelSummary(targets:unknown,receipts:R[],inventory:R[]){
  if(!Array.isArray(targets))return [];
