@@ -340,3 +340,26 @@ export function validDraftSchedule(value:unknown,clock=Date.now()){
 export function verifiedPostingMember(member:R|undefined,botId:number,deleteNeeded=false){
  return !!member&&Number.isSafeInteger(botId)&&botId>0&&member.user?.id===botId&&member.user?.is_bot===true&&(member.status==="creator"||member.status==="administrator"&&member.can_post_messages===true&&(!deleteNeeded||member.can_delete_messages===true));
 }
+
+
+export function workspaceNavigation(publication:R|undefined,archive:R|undefined){
+ const pub=publication&&publication.state!=="idle",ar=archive&&(["collecting","choosing","running"].includes(archive.state)||archive.state==="review"&&(!!archive.payload?.work||!!archive.payload?.deferred?.length));
+ const rows:R[][]=[];
+ if(ar)rows.push([{text:"📦 Reprendre l’archivage",callback_data:"arc:status"}]);
+ if(pub)rows.push([{text:"📁 Reprendre le brouillon",callback_data:"pub:keepdraft"}]);
+ rows.push([{text:"📦 Archivage",callback_data:"arc:open"},{text:"📤 Publication",callback_data:"pub:publishmenu"}],[{text:"📢 Campagnes",callback_data:"pub:campaigns:0"},{text:"📋 Mes listes",callback_data:"pub:lists"}],[{text:"📊 Activité",callback_data:"pub:dashboard"},{text:"⚙️ Outils",callback_data:"pub:tools"}]);
+ return {rows,publicationActive:!!pub,archiveActive:!!ar};
+}
+export function interruptedArchive(s:R,clock=Date.now()){
+ const t=Date.parse(s.updated_at||"");
+ return s.state==="running"&&!s.payload?.continuation&&Number.isFinite(t)&&clock-t>=15*60000;
+}
+export function archiveReviewPatch(s:R){
+ const notes=Array.isArray(s.payload?.result?.notes)?s.payload.result.notes:[];
+ return {state:"review",payload:{...s.payload,continuation:null,result:{...s.payload?.result,notes:[...new Set([...notes,"Traitement interrompu : reçus à réconcilier. Aucun renvoi automatique."])]}}};
+}
+export function publicationSnapshotStillAllowed(config:R,base:R|undefined,inventory:R[],uid:number){
+ if(!base||base.active!==true||String(base.owner_id)!==String(uid)||String(config.id)!==String(base.id)||!Array.isArray(config.targets)||!config.targets.length||!Array.isArray(base.targets))return false;
+ const baseIds=new Set(base.targets.map(String)),extras=new Set(Array.isArray(config.explicit_extra_targets)?config.explicit_extra_targets.map(String):[]);
+ return new Set(config.targets.map(String)).size===config.targets.length&&config.targets.every((id:unknown)=>(baseIds.has(String(id))||extras.has(String(id)))&&inventory.some(c=>String(c.chat_id)===String(id)&&c.role==="distribution"));
+}
