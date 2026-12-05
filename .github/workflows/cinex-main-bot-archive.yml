@@ -4,12 +4,16 @@ on:
     paths:
       - 'supabase/functions/telegram-membership/**'
       - 'scripts/cinex_main_bot_archive_setup.py'
+      - 'scripts/cinex_compare_deployed_source.py'
+      - 'scripts/test_cinex_compare_deployed_source.py'
       - '.github/workflows/cinex-main-bot-archive.yml'
   push:
     branches: [main]
     paths:
       - 'supabase/functions/telegram-membership/**'
       - 'scripts/cinex_main_bot_archive_setup.py'
+      - 'scripts/cinex_compare_deployed_source.py'
+      - 'scripts/test_cinex_compare_deployed_source.py'
       - '.github/workflows/cinex-main-bot-archive.yml'
   workflow_dispatch:
 permissions:
@@ -29,6 +33,7 @@ jobs:
       - run: deno check supabase/functions/telegram-membership/index.ts supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts supabase/functions/telegram-membership/cinex-control.test.ts supabase/functions/telegram-membership/cinex-interactions.test.ts
       - run: deno test --allow-env supabase/functions/telegram-membership/cinex-archive.test.ts supabase/functions/telegram-membership/cinex-publish.test.ts supabase/functions/telegram-membership/cinex-control.test.ts supabase/functions/telegram-membership/cinex-interactions.test.ts
       - run: python3 -m py_compile scripts/cinex_main_bot_archive_setup.py telegram-film-relay/film_relay/manager_interlock.py telegram-film-relay/film_relay/ten_video_rotation.py telegram-film-relay/film_relay/public_video_retention.py telegram-film-relay/film_relay/legacy_archive_repair.py telegram-film-relay/film_relay/public_video_archive.py telegram-film-relay/scripts/cleanup_cinex_duplicates.py
+      - run: python3 scripts/test_cinex_compare_deployed_source.py
       - run: python3 -m unittest discover -s tests -p 'test_manager_interlock.py' -v
         working-directory: telegram-film-relay
       - uses: actions/setup-node@v4
@@ -64,7 +69,19 @@ jobs:
             printf 'CINEX_CF_API_TOKEN=%s\n' "$CINEX_CF_API_TOKEN" > "$secret_file"
             supabase secrets set --project-ref nhwafcpndlufzzxexikh --env-file "$secret_file" --yes
           fi
-      - name: Déployer le webhook existant avec le module CinéX
-        run: supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt --yes
+      - name: Déployer seulement si la source installée diffère
+        shell: bash
+        run: |
+          set -euo pipefail
+          remote_dir="$(mktemp -d)"
+          trap 'rm -rf -- "$remote_dir"' EXIT
+          # The readback is isolated; it cannot overwrite the checked-out code.
+          if (cd "$remote_dir" && supabase init >/dev/null && supabase functions download telegram-membership --project-ref nhwafcpndlufzzxexikh --use-api >/dev/null) &&
+             python3 scripts/cinex_compare_deployed_source.py supabase/functions/telegram-membership "$remote_dir/supabase/functions/telegram-membership" &&
+             python3 -c 'import json, os, urllib.request; req=urllib.request.Request("https://api.supabase.com/v1/projects/nhwafcpndlufzzxexikh/functions/telegram-membership",headers={"Authorization":"Bearer "+os.environ["SUPABASE_ACCESS_TOKEN"]}); data=json.load(urllib.request.urlopen(req,timeout=15)); assert data.get("status")=="ACTIVE" and data.get("verify_jwt") is False and str(data.get("entrypoint_path","")).endswith("/telegram-membership/index.ts")'; then
+            echo "Source installée identique ; aucun redéploiement nécessaire."
+          else
+            supabase functions deploy telegram-membership --project-ref nhwafcpndlufzzxexikh --no-verify-jwt --yes
+          fi
       - name: Vérifier le prévol puis activer les commandes et le webhook
         run: python3 scripts/cinex_main_bot_archive_setup.py
