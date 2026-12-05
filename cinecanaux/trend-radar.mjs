@@ -198,8 +198,11 @@ export async function ingestRadarPost(env,update){
  await env.DB.prepare("INSERT INTO radar_posts(chat_id,message_id,kind,username,caption,media_kind,posted_at) VALUES(?,?,?,?,?,?,?) ON CONFLICT(chat_id,message_id) DO UPDATE SET caption=excluded.caption,media_kind=excluded.media_kind,updated_at=CURRENT_TIMESTAMP").bind(id,post.message_id,selected.kind,selected.username,caption,mediaKind,timestamp).run();
  return {ignored:false,kind:selected.kind,matched:await matchStoredPost(env,{chat_id:id,message_id:post.message_id,kind:selected.kind,username:selected.username,caption,media_kind:mediaKind})};
 }
-async function matchStoredPost(env,post){
- const candidates=(await env.DB.prepare('SELECT id,kind,title,title_original,aliases,year FROM radar_titles WHERE kind=? ORDER BY last_seen_at DESC LIMIT 200').bind(post.kind).all()).results||[];
+async function radarCandidates(env,kind){
+ return (await env.DB.prepare('SELECT id,kind,title,title_original,aliases,year FROM radar_titles WHERE kind=? ORDER BY last_seen_at DESC LIMIT 200').bind(kind).all()).results||[];
+}
+async function matchStoredPost(env,post,snapshot=null){
+ const candidates=snapshot??await radarCandidates(env,post.kind);
  let matched=0;
  for(const title of candidates){
   const confidence=matchRadarTitle(post.caption,title);
@@ -213,7 +216,11 @@ async function matchStoredPost(env,post){
 export async function reconcileRadarPosts(env,limit=150){
  const posts=(await env.DB.prepare("SELECT chat_id,message_id,kind,username,caption,media_kind FROM radar_posts WHERE updated_at>=datetime('now','-90 days') ORDER BY updated_at DESC LIMIT ?").bind(Math.max(1,Math.min(200,limit))).all()).results||[];
  let matches=0;
- for(const post of posts)matches+=await matchStoredPost(env,post);
+ const candidatesByKind=new Map();
+ for(const post of posts){
+  if(!candidatesByKind.has(post.kind))candidatesByKind.set(post.kind,await radarCandidates(env,post.kind));
+  matches+=await matchStoredPost(env,post,candidatesByKind.get(post.kind));
+ }
  return {checked:posts.length,matches};
 }
 export async function radarFeed(env,kind='all',limit=24){

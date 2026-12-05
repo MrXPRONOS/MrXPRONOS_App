@@ -1,4 +1,4 @@
-import {cachedQuotaValue,dropQuotaValue} from "./quota-cache.mjs";
+import {cachedQuotaValue,dropQuotaValue,cachedPublicQuotaValue,invalidatePublicQuotaValue} from "./quota-cache.mjs";
 import {markD1Maintenance,maintenanceResponse} from "./quota-maintenance.mjs";
 // Cine Radar V2 — public channel directory, search, quality feedback, and link checks.
 // Requires cinecanaux/migrations/001_v2.sql. No media is copied or redistributed.
@@ -195,9 +195,14 @@ async function getCatalog(env,{query='',types='',sort='relevant',limit=60,offset
  LEFT JOIN owned_channel_quality q ON q.channel_id=c.id
  WHERE c.status='approved' AND COALESCE(m.listing_status,'listed')='listed'
  AND COALESCE(f.private_channel,0)=? ORDER BY c.updated_at DESC LIMIT 2500`;
- const pub=await cachedQuotaValue(env,"catalog",60000,()=>env.DB.prepare(catalogSql.replace("private_channel,0)=?","private_channel,0)=0")).all());
- const priv=await env.DB.prepare(catalogSql.replace("private_channel,0)=?","private_channel,0)=1")).all();
- const result={results:[...new Map([...(pub.results||[]),...(priv.results||[])].map(c=>[c.id,c])).values()].sort((a,b)=>String(b.cache_updated_at||"").localeCompare(String(a.cache_updated_at||""))||a.id-b.id).slice(0,2500)};
+ const pub=await cachedPublicQuotaValue(env,"catalog",60000,async()=>{
+  const data=await env.DB.prepare(catalogSql.replace("private_channel,0)=?","private_channel,0)=0")).all();
+  return {results:(data.results||[]).filter(c=>Number(c.private_channel)!==1&&linkUsername(c.link))};
+ });
+ // Private invitations remain live and never enter the shared edge snapshot.
+ const privateSql=catalogSql.replace("FROM channels c LEFT JOIN channel_profile_cache p ON p.channel_id=c.id","FROM owned_channel_features f CROSS JOIN channels c ON c.id=f.channel_id LEFT JOIN channel_profile_cache p ON p.channel_id=c.id").replace(" LEFT JOIN owned_channel_features f ON f.channel_id=c.id\n","").replace("COALESCE(f.private_channel,0)=?","f.private_channel=1");
+ const priv=await env.DB.prepare(privateSql).all();
+ const result={results:[...new Map([...(pub.results||[]),...(priv.results||[]).filter(c=>Number(c.private_channel)===1)].map(c=>[c.id,c])).values()].sort((a,b)=>String(b.cache_updated_at||"").localeCompare(String(a.cache_updated_at||""))||a.id-b.id).slice(0,2500)};
  const rows=(result.results||[]).filter(c=>validListingLink(c)&&(!selected.length||selected.includes(c.content_type)||String(c.tags||'').split(',').some(t=>selected.includes(t))));
  const ranked=rows.map(c=>({c,score:rank(c,groups)})).filter(x=>x.score!==null);
  if(sort==='rated')ranked.sort((a,b)=>(Number(b.c.review_count)>=3?Number(b.c.rating):0)-(Number(a.c.review_count)>=3?Number(a.c.rating):0)||b.score-a.score);
@@ -231,7 +236,7 @@ async function postReview(request,env,id,uid){
  // Comments containing links are held for moderation; ratings remain usable.
  const visibility=BAD_WORDS.some(w=>comment.toLowerCase().includes(w))?'held':'visible';
  await env.DB.prepare("INSERT INTO channel_reviews(channel_id,telegram_user_hash,rating,matches_description,comment,visibility) VALUES(?,?,?,?,?,?) ON CONFLICT(channel_id,telegram_user_hash) DO UPDATE SET rating=excluded.rating,matches_description=excluded.matches_description,comment=excluded.comment,visibility=excluded.visibility,updated_at=CURRENT_TIMESTAMP").bind(id,uid,rating,matches,comment,visibility).run();
- dropQuotaValue(env,"reviews:"+id);dropQuotaValue(env,"catalog");
+ dropQuotaValue(env,"reviews:"+id);await invalidatePublicQuotaValue(env,"catalog");
  return json({ok:true,moderation:visibility==='held'?'pending':'visible'});
 }
 async function postReport(request,env,id,uid){

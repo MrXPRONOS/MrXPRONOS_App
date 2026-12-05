@@ -98,13 +98,16 @@ async function recoverCompletedNotices(env,{full=false}={}){
  const since=full?cutover.value:(cutover.value>recent?cutover.value:recent);
  for(const [family,cfg] of Object.entries(FAMILIES)){
   const state=family==='classics'?'sent':'complete';
-  const sql="SELECT j.id FROM "+cfg.jobs+" j WHERE j.status=? AND j.created_at>=? "+
+  const recentBundles=family==="bundles"&&!full;
+  // Recent successful receipts catch late completions. Daily full recovery remains.
+  const sql=recentBundles?"SELECT DISTINCT j.id FROM cine_bundle_job_items i CROSS JOIN cine_bundle_jobs j ON j.id=i.job_id WHERE i.sent_at>=datetime('now','-2 hours') AND j.status=? AND j.created_at>=? AND NOT EXISTS (SELECT 1 FROM cine_expiry_notice_outbox n WHERE n.family=? AND n.job_id=j.id) ORDER BY j.id ASC LIMIT 10":
+   "SELECT j.id FROM "+cfg.jobs+" j WHERE j.status=? AND j.created_at>=? "+
    "AND NOT EXISTS (SELECT 1 FROM cine_expiry_notice_outbox n WHERE n.family=? AND n.job_id=j.id) "+
    "ORDER BY j.created_at ASC,j.id ASC LIMIT 10";
   // Each media family is independent: a partially installed/disabled
   // family must not block notices for other delivered videos.
   try{
-   const rows=(await env.DB.prepare(sql).bind(state,since,family).all()).results||[];
+   const rows=(await env.DB.prepare(sql).bind(state,recentBundles?cutover.value:since,family).all()).results||[];
    for(const row of rows)await queueExpiryNotice(env,family,row.id);
   }catch(e){console.warn('cine_expiry_notice_family_reconcile_skipped',family,String(e?.name||'error'))}
  }
