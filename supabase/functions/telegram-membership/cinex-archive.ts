@@ -261,7 +261,7 @@ export async function checkBundleAccess(api:Api,chats:string[]){
   if(!eq(c.id,chat)||c.type!=="channel"||c.username||c.has_protected_content||m?.user?.id!==Number(config.radar_bot_id)||m.user.is_bot!==true||!["member","administrator","creator"].includes(m?.status))throw new Review("CinéRadar doit être membre de la vidéothèque privée avant la publication des liens.");
  }
 }
-export function registryManifestMatches(row:Row|undefined,manifest:string){
+export function registryManifestMatches(row:Row|undefined,manifest:string):row is Row{
  return !!row&&/^[A-Za-z0-9_-]{24}$/.test(row.token||"")&&row.status==="published"&&Number(row.rights_attested)===1&&row.items_json===manifest;
 }
 export function registryManifestExtension(prior:Row,next:Row[]){
