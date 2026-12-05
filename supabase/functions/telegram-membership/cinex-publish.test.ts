@@ -110,6 +110,12 @@ Deno.test("rescheduling only permits future confirmed jobs without completed tas
  const clock=Date.parse("2026-12-02T00:00:00Z"),run_at="2026-12-03T08:00:00Z",j={state:"queued",cursor:0,run_at,stats:{phase:"publish",scheduled_at:run_at}};
  eq(canRescheduleJob(j,clock),true);
  eq(reschedulePatch(j,"2026-12-04 12:00",clock)?.run_at,"2026-12-04T12:00:00.000Z");
+ const pending={...j,paused:true,stats:{...j.stats,phase:"preflight_ready"}},late={...j,state:"review",stats:{...j.stats,phase:"preflight",schedule_late:true}};
+ for(const candidate of [pending,late]){
+  const patch=reschedulePatch(candidate,"2026-12-04 12:00",clock)!;
+  eq(patch.stats.scheduled_at,"2026-12-04T12:00:00.000Z");eq(patch.stats.phase,"preflight");eq(patch.stats.auto_confirm,false);eq(patch.state,"queued");
+ }
+ eq(canRescheduleJob({...late,stats:{...late.stats,schedule_late:false}},clock),false);
  for(const bad of [{...j,state:"running"},{...j,cursor:1},{...j,stats:{...j.stats,completed:[0]}},{...j,stats:{...j.stats,phase:"preflight_ready"}}])eq(reschedulePatch(bad,"2026-12-04 12:00",clock),null);
 });
 Deno.test("reports count confirmed receipts separately from uncertain and exclude private stock",()=>{
