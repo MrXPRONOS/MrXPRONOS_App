@@ -194,7 +194,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-05T04:10:33.191224+00:00"
+      "checked_at": "2026-12-05T04:40:05.356490+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -677,6 +677,42 @@
     "quality_score": 86
   },
   {
+    "slug": "90b6c4089c8afe48",
+    "title": "Lille-Auxerre : chaîne TV, streaming… À quelle heure et où suivre cette rencontre de la 13ème journée de Ligue 1 ?",
+    "summary": "Le LOSC accueille l'AJ Auxerre, ce samedi en fin d’après-midi, à l'occasion de la 13ème journée de Ligue 1. En perte de vitesse ces dernières semaines, les Dogues doivent vite retrouver le chemin du succès pour ne pas décrocher du wagon européen.",
+    "summary_short": "Le LOSC accueille l'AJ Auxerre, ce samedi en fin d’après-midi, à l'occasion de la 13ème journée de Ligue 1. En perte de vitesse ces dernières semaines, les Dogues doivent vite retrouver le chemin du succès pour ne pas décrocher du wagon européen.",
+    "content": "Le LOSC accueille l'AJ Auxerre, ce samedi en fin d’après-midi, à l'occasion de la 13ème journée de Ligue 1. En perte de vitesse ces dernières semaines, les Dogues doivent vite retrouver le chemin du succès pour ne pas décrocher du wagon européen. Les Bourguignons, actuellement relégables, auront eux également besoin de points pour s'éloigner de la zone rouge.",
+    "paragraphs": [
+      "Le LOSC accueille l'AJ Auxerre, ce samedi en fin d’après-midi, à l'occasion de la 13ème journée de Ligue 1. En perte de vitesse ces dernières semaines, les Dogues doivent vite retrouver le chemin du succès pour ne pas décrocher du wagon européen. Les Bourguignons, actuellement relégables, auront eux également besoin de points pour s'éloigner de la zone rouge."
+    ],
+    "key_points": [
+      "Le LOSC accueille l'AJ Auxerre, ce samedi en fin d’après-midi, à l'occasion de la 13ème journée de Ligue 1.",
+      "En perte de vitesse ces dernières semaines, les Dogues doivent vite retrouver le chemin du succès pour ne pas décrocher du wagon européen.",
+      "Les Bourguignons, actuellement relégables, auront eux également besoin de points pour s'éloigner de la zone rouge."
+    ],
+    "telegram_summary": "Le LOSC accueille l'AJ Auxerre, ce samedi en fin d’après-midi, à l'occasion de la 13ème journée de Ligue 1. En perte de vitesse ces dernières semaines, les Dogues doivent vite retrouver le chemin du succès pour ne pas décrocher du wagon européen.",
+    "link": "https://www.onzemondial.com/ligue-1/lille-auxerre-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-13eme-journee-de-ligue-1-1012368",
+    "source_url": "https://www.onzemondial.com/ligue-1/lille-auxerre-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-13eme-journee-de-ligue-1-1012368",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90b6c4089c8afe48",
+    "published": "2026-12-05T04:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012368/411881/1200-L-lille-auxerre-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-de-la-13me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012368/411881/1200-L-lille-auxerre-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-de-la-13me-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "87fe04afdf0ec97f",
     "title": "Chelsea-Liverpool : chaîne TV, streaming… À quelle heure et où suivre ce classique de la 14ème journée de Premier League ?",
     "summary": "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League. Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace.",
@@ -743,7 +779,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T04:10:33.191224+00:00"
+      "checked_at": "2026-12-05T04:40:05.356490+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -872,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T04:10:33.191224+00:00"
+      "checked_at": "2026-12-05T04:40:05.356490+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1717,7 +1753,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T04:10:33.191224+00:00"
+      "checked_at": "2026-12-05T04:40:05.356490+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1985,7 +2021,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T04:10:33.191224+00:00"
+      "checked_at": "2026-12-05T04:40:05.356490+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2200,39 +2236,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "da90e463afd3ad76",
-    "title": "Ligue 2 : Le MHSC tenu en échec par le FC Nantes et enchaîne un troisième match sans victoire (résumé)",
-    "summary": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
-    "summary_short": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
-    "content": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
-    "paragraphs": [
-      "Le résumé du match entre le MHSC et le FC Nantes (J14 L2)."
-    ],
-    "key_points": [
-      "Le résumé du match entre le MHSC et le FC Nantes (J14 L2)."
-    ],
-    "telegram_summary": "Le résumé du match entre le MHSC et le FC Nantes (J14 L2).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-mhsc-tenu-en-echec-par-le-fc-nantes-et-enchaine-un-troisieme-match-sans-victoire-resume-547972.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-mhsc-tenu-en-echec-par-le-fc-nantes-et-enchaine-un-troisieme-match-sans-victoire-resume-547972.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da90e463afd3ad76",
-    "published": "2026-12-04T20:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261204215407-7261.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261204215407-7261.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
