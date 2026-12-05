@@ -194,7 +194,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-05T00:10:22.019286+00:00"
+      "checked_at": "2026-12-05T00:40:10.501945+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -236,41 +236,6 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "6f1c5f01083dfb6e",
-    "title": "Toulouse - PSG : les compositions officielles",
-    "summary": "Le PSG se déplace sur la pelouse de Toulouse ce vendredi à 20h45 pour le compte de la 13e journée de Ligue 1, un match à suivre en direct commenté sur notre site. Actuellement premiers avec six points (…)",
-    "summary_short": "Le PSG se déplace sur la pelouse de Toulouse ce vendredi à 20h45 pour le compte de la 13e journée de Ligue 1, un match à suivre en direct commenté sur notre site. Actuellement premiers avec six points (…)",
-    "content": "Le PSG se déplace sur la pelouse de Toulouse ce vendredi à 20h45 pour le compte de la 13e journée de Ligue 1, un match à suivre en direct commenté sur notre site. Actuellement premiers avec six points (…)",
-    "paragraphs": [
-      "Le PSG se déplace sur la pelouse de Toulouse ce vendredi à 20h45 pour le compte de la 13e journée de Ligue 1, un match à suivre en direct commenté sur notre site. Actuellement premiers avec six points (…)"
-    ],
-    "key_points": [
-      "Le PSG se déplace sur la pelouse de Toulouse ce vendredi à 20h45 pour le compte de la 13e journée de Ligue 1, un match à suivre en direct commenté sur notre site.",
-      "Actuellement premiers avec six points (…)"
-    ],
-    "telegram_summary": "Le PSG se déplace sur la pelouse de Toulouse ce vendredi à 20h45 pour le compte de la 13e journée de Ligue 1, un match à suivre en direct commenté sur notre site. Actuellement premiers avec six points (…)",
-    "link": "https://www.footmercato.net/a1198925389829323438-toulouse-psg-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a1198925389829323438-toulouse-psg-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f1c5f01083dfb6e",
-    "published": "2026-12-04T19:02:25+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enrique-6ad8d14d5a14d.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "abba97e22ec13dc7",
@@ -712,6 +677,41 @@
     "quality_score": 86
   },
   {
+    "slug": "ec59e5e356584d9d",
+    "title": "PSG : plus personne ne peut arrêter la fusée Mika Godts !",
+    "summary": "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1. De quoi obtenir des compliments (…)",
+    "summary_short": "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1. De quoi obtenir des compliments (…)",
+    "content": "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1. De quoi obtenir des compliments (…)",
+    "paragraphs": [
+      "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1. De quoi obtenir des compliments (…)"
+    ],
+    "key_points": [
+      "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1.",
+      "De quoi obtenir des compliments (…)"
+    ],
+    "telegram_summary": "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1. De quoi obtenir des compliments (…)",
+    "link": "https://www.footmercato.net/a786863160998767054-psg-plus-personne-ne-peut-arreter-la-fusee-mika-godts",
+    "source_url": "https://www.footmercato.net/a786863160998767054-psg-plus-personne-ne-peut-arreter-la-fusee-mika-godts",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec59e5e356584d9d",
+    "published": "2026-12-05T00:12:23+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree540094-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree540094-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "116db755f60c6d42",
     "title": "MK Dons beat League One rivals Wycombe to reach FA Cup third round",
     "summary": "Ben Wiles and Aaron Collins score as MK Dons beat fellow League One side Wycombe Wanderers 2-0 in the second round of the FA Cup.",
@@ -797,7 +797,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T00:10:22.019286+00:00"
+      "checked_at": "2026-12-05T00:40:10.501945+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1283,6 +1283,40 @@
     "quality_score": 80
   },
   {
+    "slug": "82fd66023e89387d",
+    "title": "Ligue 1 : La LFP ne prendra pas de décision ce vendredi sur le sujet des droits TV",
+    "summary": "Rendez-vous lundi pour la suite du feuilleton !",
+    "summary_short": "Rendez-vous lundi pour la suite du feuilleton !",
+    "content": "Rendez-vous lundi pour la suite du feuilleton !",
+    "paragraphs": [
+      "Rendez-vous lundi pour la suite du feuilleton !"
+    ],
+    "key_points": [
+      "Rendez-vous lundi pour la suite du feuilleton !"
+    ],
+    "telegram_summary": "Rendez-vous lundi pour la suite du feuilleton !",
+    "link": "https://www.sofoot.com/breves/ligue-1-la-lfp-ne-prendra-pas-de-decision-ce-vendredi-sur-le-sujet-des-droits-tv",
+    "source_url": "https://www.sofoot.com/breves/ligue-1-la-lfp-ne-prendra-pas-de-decision-ce-vendredi-sur-le-sujet-des-droits-tv",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82fd66023e89387d",
+    "published": "2026-12-04T22:00:36+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03104001/15390628.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/03104001/15390628.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "de5b8d71593fbe4c",
     "title": "Saudi official Alalshikh to revive interest in Derby takeover",
     "summary": "Saudi Arabia government official Turki Alalshikh prepares to revive his interest in completing a takeover of Championship side Derby County.",
@@ -1487,40 +1521,6 @@
     "quality_score": 92
   },
   {
-    "slug": "82fd66023e89387d",
-    "title": "Ligue 1 : La LFP ne prendra pas de décision ce vendredi sur le sujet des droits TV",
-    "summary": "Toujours pas de fumée blanche. Les aficionados des droits TV espéraient connaître vendredi soir le nom du prochain diffuseur de…",
-    "summary_short": "Toujours pas de fumée blanche. Les aficionados des droits TV espéraient connaître vendredi soir le nom du prochain diffuseur de…",
-    "content": "Toujours pas de fumée blanche. Les aficionados des droits TV espéraient connaître vendredi soir le nom du prochain diffuseur de…",
-    "paragraphs": [
-      "Toujours pas de fumée blanche. Les aficionados des droits TV espéraient connaître vendredi soir le nom du prochain diffuseur de…"
-    ],
-    "key_points": [
-      "Les aficionados des droits TV espéraient connaître vendredi soir le nom du prochain diffuseur de…"
-    ],
-    "telegram_summary": "Toujours pas de fumée blanche. Les aficionados des droits TV espéraient connaître vendredi soir le nom du prochain diffuseur de…",
-    "link": "https://www.sofoot.com/breves/ligue-1-la-lfp-ne-prendra-pas-de-decision-ce-vendredi-sur-le-sujet-des-droits-tv",
-    "source_url": "https://www.sofoot.com/breves/ligue-1-la-lfp-ne-prendra-pas-de-decision-ce-vendredi-sur-le-sujet-des-droits-tv",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82fd66023e89387d",
-    "published": "2026-12-04T21:43:36+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04224225/4350675.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/04224225/4350675.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
     "slug": "b01b91d743a8e714",
     "title": "Droits TV : nouveau coup de théâtre à la LFP, le conseil d’administration reporté",
     "summary": "Alors que le football français attendait un verdict sur les futurs droits télévisés de la Ligue 1, la LFP a décidé de reporter son conseil d’administration à une date ultérieure.",
@@ -1642,7 +1642,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T00:10:22.019286+00:00"
+      "checked_at": "2026-12-05T00:40:10.501945+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1910,7 +1910,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T00:10:22.019286+00:00"
+      "checked_at": "2026-12-05T00:40:10.501945+00:00"
     },
     "quality_sources": [
       "So Foot",
