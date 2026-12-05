@@ -239,21 +239,43 @@ export function rankPublicationLists<T extends R>(ls:T[],usage:Map<string,R>,las
 
 // Infer only from explicit text/metadata; ambiguous or unlabelled media stays unknown.
 // A suggestion never modifies a selected destination or supplies a rights attestation.
+// Prefer explicit media type, then episode/part evidence. Do not let
+// repetitive filenames outvote contradictory works in a mixed batch.
+export function classifyContentCategory(item:R):string|null{
+ const text=fold(String(item.raw||"").slice(0,4096)+" "+String(item.name||"").slice(0,250)).replace(/[_]/g," ");
+ const anime=/\b(?:animes?|mangas?|animation|shonen|seinen)\b/.test(text);
+ const series=/\b(?:series?|saison\s*\d+|episodes?|s\d{1,2}[ ._-]*e\d{1,3}|k.drama)\b/.test(text);
+ const film=/\b(?:films?|cinema|movies?|long.metrage|saga)\b/.test(text);
+ const sport=/\b(?:football|matchs?|ligue\s+1|champions league|basketball|scores?|sport|pronos?)\b/.test(text);
+ const crypto=/\b(?:crypto(?:monnaies?)?|bitcoin|ethereum|usdt|blockchain|btc)\b/.test(text);
+ const candidates=[...(anime?["anime"]:series?["series"]:film?["films"]:[]),...(sport?["sport"]:[]),...(crypto?["crypto"]:[])];
+ // "film" and explicit series evidence without animation are conflicting.
+ if(film&&series&&!anime)return null;
+ return candidates.length===1?candidates[0]:null;
+}
 export function inferContentCategory(items:R[]){
- const scores:Record<string,number>={films:0,series:0,anime:0,sport:0,crypto:0};
- const rules:Record<string,RegExp>={
-  films:/\b(?:films?|cinema|movies?|long.metrage|saga)\b/,
-  series:/\b(?:series?|saison\s*\d+|episodes?|s\d{1,2}e\d{1,3}|k.drama)\b/,
-  anime:/\b(?:animes?|mangas?|animation|shonen|seinen)\b/,
-  sport:/\b(?:football|matchs?|ligue\s+1|champions league|basketball|scores?|sport|pronos?)\b/,
-  crypto:/\b(?:crypto(?:monnaies?)?|bitcoin|ethereum|usdt|blockchain|btc)\b/
- };
- for(const item of items.slice(0,160)){
-  const text=fold(String(item.raw||"").slice(0,4096)+" "+String(item.name||"").slice(0,250)).replace(/[_]/g," ");
-  for(const [key,re] of Object.entries(rules))if(re.test(text))scores[key]++;
- }
- const ranked=Object.entries(scores).sort((a,b)=>b[1]-a[1]);
- return ranked[0][1]>0&&ranked[0][1]>ranked[1][1]?ranked[0][0]:null;
+ const posters=items.filter(i=>i.kind==="poster");
+ // A caption with both anime and episode evidence is anime, not a tie.
+ const explicit=items.slice(0,160).map(classifyContentCategory).filter((x):x is string=>x!==null);
+ if(!explicit.length)return null;
+ const strong=posters.map(classifyContentCategory).filter((x):x is string=>x!==null);
+ if(new Set(strong).size>1)return null;
+ const unique=new Set(explicit);
+ if(unique.size===1)return explicit[0];
+ if(strong.length&&strong.every(x=>x==="anime")&&[...unique].every(x=>x==="anime"||x==="series"))return "anime";
+ return null;
+}
+export function suggestedContentLists<T extends R>(ls:T[],inventory:R[],health:Map<string,R>,category:string|null,owner:unknown){
+ const eligible=ls.filter(l=>l.active&&String(l.owner_id)===String(owner)&&Array.isArray(l.targets)&&l.targets.length>0&&l.targets.every((id:unknown)=>inventory.some(c=>String(c.chat_id)===String(id)&&c.role==="distribution"&&!["limited","inaccessible"].includes(health.get(String(id))?.status))));
+ return rankPublicationLists(eligible,new Map(),undefined,category||undefined,inventory);
+}
+export function canRestartPreflight(j:R,receipts:R[]){
+ return j.state==="running"&&j.cursor===0&&j.stats?.phase==="preflight"&&!j.paused&&receipts.length===0&&safePreflightCount(j.stats?.interrupted_preflight)<3;
+}
+function safePreflightCount(value:unknown){return value===undefined?0:typeof value==="number"&&Number.isInteger(value)&&value>=0?value:Infinity;}
+export function scheduledPreflightNeeded(j:R,clock=Date.now()){
+ const at=Date.parse(j.stats?.scheduled_at||"");
+ return j.cursor===0&&j.stats?.phase==="publish"&&!j.stats?.campaign_id&&!j.stats?.due_rechecked&&Number.isFinite(at)&&at<=clock&&!(j.stats?.completed||[]).length&&!(j.stats?.failed_tasks||[]).length;
 }
 export function suggestedDraftTargets(config:R,inventory:R[],health:Map<string,R>,category:string){
  // A suggestion within the already authorized scope. Never add destinations or
