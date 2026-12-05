@@ -7890,12 +7890,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 0,
+      "away_score": 1,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -7993,7 +7993,12 @@
       "generated_at": "2026-12-03T13:23:27.203385+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:604260",
@@ -8014,7 +8019,7 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
+      "status": "settlement_pending",
       "is_finished": false,
       "home_score": null,
       "away_score": null,
@@ -8117,7 +8122,14 @@
       "generated_at": "2026-12-04T00:06:40.909491+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_pending": true,
+      "settlement_checked_at": "2026-12-05T20:21:07.153132+00:00",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "pending": true,
+        "next_retry_after": "2026-12-06T00:21:07.153132+00:00"
+      }
     },
     {
       "id": "bsd:604266",
@@ -8138,12 +8150,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 3,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "1X",
         "label": "1X",
@@ -8241,7 +8253,12 @@
       "generated_at": "2026-12-04T00:06:40.909491+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:603195",
@@ -8262,12 +8279,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 2,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -8365,7 +8382,12 @@
       "generated_at": "2026-12-04T00:06:40.909491+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:604264",
@@ -8386,12 +8408,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 0,
+      "away_score": 1,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -8489,7 +8511,12 @@
       "generated_at": "2026-12-04T00:06:40.909491+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:654199",
@@ -8510,10 +8537,10 @@
       "badge": "BSD V2",
       "signal_tier": "PREMIUM",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 3,
+      "away_score": 1,
       "verified_prediction": false,
       "verified_double": false,
       "prediction": {
@@ -8640,7 +8667,12 @@
         "odds_updated_at": "2026-12-04T00:11:32.083000+00:00"
       },
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:654200",
@@ -8661,12 +8693,12 @@
       "badge": "BSD V2",
       "signal_tier": "QUALIFIE",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 2,
+      "away_score": 1,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "1X",
         "label": "1X",
@@ -8791,7 +8823,12 @@
         "odds_updated_at": "2026-12-04T00:05:08+00:00"
       },
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:211764",
@@ -8812,12 +8849,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 1,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "1X",
         "label": "1X",
@@ -8923,7 +8960,12 @@
       "generated_at": "2026-12-04T08:59:00.302208+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:649751",
@@ -8944,12 +8986,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 1,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -9047,7 +9089,12 @@
       "generated_at": "2026-12-04T00:06:40.909491+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-05T20:21:07.153132+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:603829",
@@ -15887,16 +15934,24 @@
       "bsd:211200:1X:2026-12-02T19:45:00+00:00",
       "bsd:209663:1X:2026-12-02T20:15:00+00:00",
       "bsd:7369:1X:2026-12-03T00:30:00+00:00",
-      "bsd:655556:1X:2026-12-03T18:00:00+00:00"
+      "bsd:655556:1X:2026-12-03T18:00:00+00:00",
+      "bsd:656550:UNDER_35:2026-12-05T13:00:00+00:00",
+      "bsd:604266:1X:2026-12-05T14:00:00+00:00",
+      "bsd:603195:UNDER_35:2026-12-05T15:00:00+00:00",
+      "bsd:604264:UNDER_35:2026-12-05T15:00:00+00:00",
+      "bsd:654199:UNDER_35:2026-12-05T15:00:00+00:00",
+      "bsd:654200:1X:2026-12-05T15:00:00+00:00",
+      "bsd:211764:1X:2026-12-05T15:30:00+00:00",
+      "bsd:649751:UNDER_35:2026-12-05T16:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
-        "n": 210,
-        "wins": 169,
-        "sum_pred": 170.27800000000013,
-        "penalty": 0.003117,
-        "hit_rate": 0.804762,
-        "average_predicted": 0.810848
+        "n": 213,
+        "wins": 172,
+        "sum_pred": 172.71000000000015,
+        "penalty": 0.001719,
+        "hit_rate": 0.807512,
+        "average_predicted": 0.810845
       },
       "BTTS_YES": {
         "n": 1,
@@ -15907,12 +15962,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 184,
-        "wins": 153,
-        "sum_pred": 146.07500000000007,
+        "n": 189,
+        "wins": 157,
+        "sum_pred": 150.11300000000008,
         "penalty": 0.0,
-        "hit_rate": 0.831522,
-        "average_predicted": 0.793886
+        "hit_rate": 0.830688,
+        "average_predicted": 0.794249
       },
       "OVER_15": {
         "n": 109,
@@ -15949,12 +16004,12 @@
     },
     "by_family": {
       "double_chance": {
-        "n": 222,
-        "wins": 176,
-        "sum_pred": 179.2590000000001,
-        "penalty": 0.007723,
-        "hit_rate": 0.792793,
-        "average_predicted": 0.807473
+        "n": 225,
+        "wins": 179,
+        "sum_pred": 181.69100000000012,
+        "penalty": 0.006332,
+        "hit_rate": 0.795556,
+        "average_predicted": 0.807516
       },
       "btts": {
         "n": 1,
@@ -15965,16 +16020,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 294,
-        "wins": 239,
-        "sum_pred": 231.62800000000001,
+        "n": 299,
+        "wins": 243,
+        "sum_pred": 235.66600000000003,
         "penalty": 0.0,
-        "hit_rate": 0.812925,
-        "average_predicted": 0.78785
+        "hit_rate": 0.812709,
+        "average_predicted": 0.788181
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-05T16:21:21.248335+00:00",
+    "last_added": 8,
+    "updated_at": "2026-12-05T20:21:07.153132+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -16332,12 +16387,12 @@
         "average_predicted": 0.8375
       },
       "CAF Champions League|UNDER_35": {
-        "n": 8,
-        "wins": 8,
-        "sum_pred": 6.546999999999999,
+        "n": 9,
+        "wins": 9,
+        "sum_pred": 7.3439999999999985,
         "penalty": 0.0,
         "hit_rate": 1.0,
-        "average_predicted": 0.818375
+        "average_predicted": 0.816
       },
       "Czech First League|1X": {
         "n": 3,
@@ -16348,12 +16403,12 @@
         "average_predicted": 0.812667
       },
       "Tunisian Ligue Professionnelle 1|UNDER_35": {
-        "n": 5,
-        "wins": 5,
-        "sum_pred": 4.078,
+        "n": 6,
+        "wins": 6,
+        "sum_pred": 4.886,
         "penalty": 0.0,
         "hit_rate": 1.0,
-        "average_predicted": 0.8156
+        "average_predicted": 0.814333
       },
       "League Two|UNDER_35": {
         "n": 4,
@@ -16364,12 +16419,12 @@
         "average_predicted": 0.79525
       },
       "Girabola|UNDER_35": {
-        "n": 7,
-        "wins": 6,
-        "sum_pred": 5.7010000000000005,
+        "n": 8,
+        "wins": 7,
+        "sum_pred": 6.513000000000001,
         "penalty": 0.0,
-        "hit_rate": 0.857143,
-        "average_predicted": 0.814429
+        "hit_rate": 0.875,
+        "average_predicted": 0.814125
       },
       "Taça de Portugal|1X": {
         "n": 6,
@@ -16388,12 +16443,12 @@
         "average_predicted": 0.806
       },
       "FA Cup|1X": {
-        "n": 9,
-        "wins": 6,
-        "sum_pred": 7.458999999999999,
+        "n": 10,
+        "wins": 7,
+        "sum_pred": 8.249999999999998,
         "penalty": 0.0,
-        "hit_rate": 0.666667,
-        "average_predicted": 0.828778
+        "hit_rate": 0.7,
+        "average_predicted": 0.825
       },
       "Scottish Premiership|UNDER_35": {
         "n": 1,
@@ -16820,12 +16875,12 @@
         "average_predicted": 0.807
       },
       "Campeonato de Portugal|UNDER_35": {
-        "n": 2,
-        "wins": 1,
-        "sum_pred": 1.593,
+        "n": 3,
+        "wins": 2,
+        "sum_pred": 2.384,
         "penalty": 0.0,
-        "hit_rate": 0.5,
-        "average_predicted": 0.7965
+        "hit_rate": 0.666667,
+        "average_predicted": 0.794667
       },
       "Nigeria Premier League|1X": {
         "n": 2,
@@ -16978,6 +17033,30 @@
         "penalty": 0.0,
         "hit_rate": 1.0,
         "average_predicted": 0.84
+      },
+      "Girabola|1X": {
+        "n": 1,
+        "wins": 1,
+        "sum_pred": 0.8109999999999999,
+        "penalty": 0.0,
+        "hit_rate": 1.0,
+        "average_predicted": 0.811
+      },
+      "FA Cup|UNDER_35": {
+        "n": 1,
+        "wins": 0,
+        "sum_pred": 0.83,
+        "penalty": 0.0,
+        "hit_rate": 0.0,
+        "average_predicted": 0.83
+      },
+      "Bulgarian First League|1X": {
+        "n": 1,
+        "wins": 1,
+        "sum_pred": 0.83,
+        "penalty": 0.0,
+        "hit_rate": 1.0,
+        "average_predicted": 0.83
       }
     }
   },
@@ -87546,14 +87625,14 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-05T16:21:21.248335+00:00",
-    "checked": 2,
-    "settled": 0,
-    "pending": 2,
-    "h4": 0,
+    "updated_at": "2026-12-05T20:21:07.153132+00:00",
+    "checked": 9,
+    "settled": 8,
+    "pending": 1,
+    "h4": 9,
     "h8": 0,
-    "fallback": 2,
-    "detail_hits": 2,
+    "fallback": 0,
+    "detail_hits": 0,
     "reconciled_finished": 0
   }
 }
