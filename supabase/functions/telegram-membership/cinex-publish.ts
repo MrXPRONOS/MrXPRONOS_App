@@ -665,7 +665,7 @@ async function systemHealthSnapshot(api:Api){
 }
 function systemHealthText(h:R){
  const label=(x:unknown)=>({ok:"OK",unknown:"Non confirmé",invalid:"Incohérent",limited:"Limité",degraded:"Dégradé",stale:"Inactif ou en retard",suspended:"Suspendu",no_sample:"Aucun ensemble à examiner"} as R)[String(x)]||"Non confirmé";
- return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur SQL : "+label(h.cron)+"\nDernier passage du worker : "+(h.worker?.at||"non observé")+"\nDernière progression publication : "+(h.publication?.at||"non observée")+" · "+(h.publication?.state||"—")+"\nDernière progression archivage : "+(h.archive?.at||"non observée")+" · "+(h.archive?.state||"—")+(h.dueSince?"\nLot dû depuis : "+h.dueSince:"")+(h.staleRunning?"\n⚠️ Lot en cours depuis plus de 15 min sans progression.":"")+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
+ return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur SQL : "+label(h.cron)+"\nDernier passage du worker : "+(h.worker?.at||"non observé")+" · "+(({held:"suspendu",busy:"occupé",returned:"passage terminé",interrupted:"interrompu"} as R)[h.worker?.state]||"état inconnu")+"\nDernière progression publication : "+(h.publication?.at||"non observée")+" · "+(h.publication?.state||"—")+"\nDernière progression archivage : "+(h.archive?.at||"non observée")+" · "+(h.archive?.state||"—")+(h.dueSince?"\nLot dû depuis : "+h.dueSince:"")+(h.staleRunning?"\n⚠️ Lot en cours depuis plus de 15 min sans progression.":"")+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
 }
 async function systemHealthTick(api:Api){
  if(!shouldRunDailyHealth(await setting(HEALTH_DAILY)))return;
@@ -1026,11 +1026,12 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
  }
 }
 async function tick(api:Api,exact?:string){
- if(!await ready())return;
- const lock=await takeLease();if(!lock)return;
+ if(!await ready())return "held";
+ const lock=await takeLease();if(!lock)return "busy";
  let next:string|undefined;
  try{if(!exact)try{await expireCampaignCopies(api);}catch{console.warn("cinex_campaign_expiry_deferred");}if(!exact)try{await campaignEngine.tick(api);}catch{console.warn("cinex_campaign_tick_deferred");}next=await tickInner(api,exact);if(!exact&&!next){let mutated=false;try{mutated=await mutationTick(api);}catch{console.warn("cinex_mutation_tick_deferred");}if(!mutated)try{await campaignEngine.reportTick(api);await scheduledChannelHealth(api);await systemHealthTick(api);}catch{console.warn("cinex_channel_health_deferred");}}}finally{await releaseLease(lock);}
  if(next)await kick(next);
+ return "returned";
 }
 function background(p:Promise<any>){const r=(globalThis as any).EdgeRuntime;if(r?.waitUntil)r.waitUntil(p.catch(()=>console.error("publication_background_interrupted")));else p.catch(()=>{});}
 async function schedulerKey(){return (await db("settings",{key:"eq.scheduler_key",limit:1}))[0]?.value;}
@@ -1043,8 +1044,8 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  background((async()=>{
   try{
    if(!data.job&&await drainArchive(api)){await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:"archive",state:"returned"})).catch(()=>{});return;}
-   await tick(api,data.job);if(!data.job)await legacyProofTick(api);
-   await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:data.job?"publication":"scheduler",state:"returned"})).catch(()=>{});
+   const status=await tick(api,data.job);if(!data.job)await legacyProofTick(api);
+   await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:data.job?"publication":"scheduler",state:status})).catch(()=>{});
   }catch(e){await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:"scheduler",state:"interrupted"})).catch(()=>{});throw e;}
  })());return response(200);}catch{return response(503);}
 }
