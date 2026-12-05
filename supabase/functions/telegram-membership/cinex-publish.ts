@@ -1040,7 +1040,12 @@ async function queueDraft(api:Api,uid:number,s:R,auto:boolean){const p=s.payload
    if((p.list.targets.length>=15||mixed)&&!p.mass_confirmed){s=await change(s,"preview",{...p,mass_confirmed:true});await say(api,uid,"⚠️ "+p.list.targets.length+" canaux destinataires."+ (mixed?" Certains ne sont pas classés cinéma.":"")+" Confirme expressément ces destinations.",kb([[btn("Confirmer tous ces canaux",action(s,auto?"quickconfirm":"confirm"))],[btn("Annuler","pub:cancel")]]));return true;}
    const all=await channels();for(const id of p.list.targets){const c=all.find(x=>eq(x.chat_id,id));if(!c||c.role!=="distribution")throw new Review("Destination non autorisée.");}
    if(p.list.mode==="smart"){const ar=all.find(x=>eq(x.chat_id,p.list.archive_chat));if(!ar||ar.role!=="archive")throw new Review("Vidéothèque invalide.");if(!all.some(x=>p.list.targets.some((id:any)=>eq(id,x.chat_id))&&x.username))throw new Review("Un canal public est nécessaire pour CineRadar.");}
-   const config=await snapshotProfiles(uid,p.list);assertContent(p.items,config);preflightTargets(config);
+   const config=await snapshotProfiles(uid,p.list);
+   if(!config.film_entry&&!config.source_list_ids&&!config.category_rule){
+    config.explicit_extra_targets=(Array.isArray(p.explicit_extra_targets)?p.explicit_extra_targets:[]).map(String).filter((id:string)=>config.targets.some((x:unknown)=>eq(x,id)));
+    if(!publicationSnapshotStillAllowed(config,base,inventory,uid))throw new Review("Destinations modifiées. Vérifie les destinataires de ce lot.");
+   }
+   assertContent(p.items,config);preflightTargets(config);
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
    const created=await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...config,...(bundleDraft(config)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
     if(created.length){
@@ -1602,7 +1607,12 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
     const targets=op==="draftdestok"?p.target_edit:p.list.targets;
     if(!targets?.length)throw new Review("Sélectionne au moins un canal.");
     const permitted=new Set((await draftDestinationInventory(s)).map(c=>String(c.chat_id)));if(targets.some((id:unknown)=>!permitted.has(String(id))))throw new Review("Destinations devenues indisponibles ; corrige la sélection.");
-    const list={...p.list,targets};if(list.film_entry&&!filmConfigAllowed(list,await listBy(uid,list.id),await channels(),uid))throw new Review("Destinations hors du profil cinéma.");if(list.source_list_ids&&!snapshotTargetsAllowed(list,await selectedSourceLists(uid,list),await channels(),uid))throw new Review("Destination hors des listes sélectionnées.");preflightTargets(list);const next:R={...p,list,mass_confirmed:false};delete next.target_edit;
+    const list={...p.list,targets};if(list.film_entry&&!filmConfigAllowed(list,await listBy(uid,list.id),await channels(),uid))throw new Review("Destinations hors du profil cinéma.");if(list.source_list_ids&&!snapshotTargetsAllowed(list,await selectedSourceLists(uid,list),await channels(),uid))throw new Review("Destination hors des listes sélectionnées.");preflightTargets(list);const next:R={...p,list,mass_confirmed:false};
+    if(op==="draftdestok"&&!list.film_entry&&!list.source_list_ids&&!list.category_rule){
+     const base=await listBy(uid,list.id);if(!base)throw new Review("Liste indisponible.");
+     next.explicit_extra_targets=targets.map(String).filter((id:string)=>!base.targets.some((x:unknown)=>eq(x,id)));
+    }
+    delete next.target_edit;
     s=await change(s,"preview",next,true);await preview(api,s);return true;
    }
   }
