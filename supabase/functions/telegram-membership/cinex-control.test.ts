@@ -213,3 +213,11 @@ Deno.test("manual withdrawal only on current authorized session, recent exact pr
  eq(manualDeleteProof(s,{...r,proof:{...r.proof,manual_delete:{...r.proof.manual_delete,source_date:(now-49*3600000)/1000}}},d,now),false);
  eq(manualDeleteProof(s,r,d,now+180000),false);
 });
+
+
+Deno.test("global deletion lock also blocks the manual archived-original route before any network or Telegram call",async()=>{
+ let called=false;
+ const api=guarded(async()=>{called=true;throw Error("must never send");},{state:async()=>({paused:false,deleteHeld:true,legacyHeld:false,cooldown:0}),noteCooldown:async()=>{},pause:async()=>{}});
+ let blocked=false;try{await api("cinexDeleteArchivedOriginal",{chat_id:"-1001000000001",message_id:1});}catch(e){blocked=e instanceof Hold;}
+ eq(blocked,true);eq(called,false);
+});
