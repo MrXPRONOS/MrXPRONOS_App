@@ -194,7 +194,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-05T03:40:04.119561+00:00"
+      "checked_at": "2026-12-05T04:10:33.191224+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -677,6 +677,81 @@
     "quality_score": 86
   },
   {
+    "slug": "87fe04afdf0ec97f",
+    "title": "Chelsea-Liverpool : chaîne TV, streaming… À quelle heure et où suivre ce classique de la 14ème journée de Premier League ?",
+    "summary": "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League. Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace.",
+    "summary_short": "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League. Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace.",
+    "content": "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League. Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace. En face, les Reds se sont emparés de la troisième marche du podium et affichent une dynamique nettement plus convaincante. Un classique anglais qui promet toujours sa dose de spectacle.",
+    "paragraphs": [
+      "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League. Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace. En face, les Reds se sont emparés de la troisième marche du podium et affichent une dynamique nettement plus convaincante.",
+      "Un classique anglais qui promet toujours sa dose de spectacle."
+    ],
+    "key_points": [
+      "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League.",
+      "Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace.",
+      "En face, les Reds se sont emparés de la troisième marche du podium et affichent une dynamique nettement plus convaincante.",
+      "Un classique anglais qui promet toujours sa dose de spectacle."
+    ],
+    "telegram_summary": "Chelsea accueille Liverpool ce samedi à 13h30, à Stamford Bridge, dans le cadre de la 14ème journée de Premier League. Positionnés à une décevante 8ème place, les Blues viennent de renouer avec la victoire au terme d'un scénario miraculeux face à Crystal Palace.",
+    "link": "https://www.onzemondial.com/premier-league/chelsea-liverpool-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-classique-de-la-14eme-journee-de-premier-league-1012982",
+    "source_url": "https://www.onzemondial.com/premier-league/chelsea-liverpool-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-classique-de-la-14eme-journee-de-premier-league-1012982",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87fe04afdf0ec97f",
+    "published": "2026-12-05T04:10:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012982/412038/1200-L-chelsea-liverpool-chane-tv-streaming-quelle-heure-et-o-suivre-ce-classique-de-la-14me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012982/412038/1200-L-chelsea-liverpool-chane-tv-streaming-quelle-heure-et-o-suivre-ce-classique-de-la-14me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666720",
+      "url": "https://www.espn.com/soccer/story/_/id/50666720/premier-league-reaction-results-man-united-lose",
+      "published": "2026-12-03T08:51:11Z",
+      "score": 0.235,
+      "matched_terms": [
+        "chelsea",
+        "league",
+        "liverpool",
+        "premier"
+      ],
+      "topics": [
+        "blog - the match"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Crystal Palace",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-05T04:10:33.191224+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "ec59e5e356584d9d",
     "title": "PSG : plus personne ne peut arrêter la fusée Mika Godts !",
     "summary": "Montant en puissance au fil des semaines, Mika Godts a encore livré une prestation aboutie ce vendredi face à Toulouse en ouverture de la 13e journée de Ligue 1. De quoi obtenir des compliments (…)",
@@ -797,7 +872,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T03:40:04.119561+00:00"
+      "checked_at": "2026-12-05T04:10:33.191224+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1642,7 +1717,7 @@
         "UEFA Women's Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T03:40:04.119561+00:00"
+      "checked_at": "2026-12-05T04:10:33.191224+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1910,7 +1985,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T03:40:04.119561+00:00"
+      "checked_at": "2026-12-05T04:10:33.191224+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2159,40 +2234,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "02382b058f851f0a",
-    "title": "Espanyol : prêté par le PSG, Gabriel Moscardo sort en larmes après une blessure au genou",
-    "summary": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
-    "summary_short": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
-    "content": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
-    "paragraphs": [
-      "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)"
-    ],
-    "key_points": [
-      "La soirée a viré au cauchemar pour Gabriel Moscardo.",
-      "Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)"
-    ],
-    "telegram_summary": "La soirée a viré au cauchemar pour Gabriel Moscardo. Le milieu de terrain brésilien, prêté par le Paris Saint-Germain à l’Espanyol Barcelone, a été contraint de quitter ses partenaires ce vendredi (…)",
-    "link": "https://www.footmercato.net/a496326596315623132-espanyol-prete-par-le-psg-gabriel-moscardo-sort-en-larmes-apres-une-blessure-au-genou",
-    "source_url": "https://www.footmercato.net/a496326596315623132-espanyol-prete-par-le-psg-gabriel-moscardo-sort-en-larmes-apres-une-blessure-au-genou",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02382b058f851f0a",
-    "published": "2026-12-04T20:51:47+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/moscardo-bresil.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/moscardo-bresil.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
