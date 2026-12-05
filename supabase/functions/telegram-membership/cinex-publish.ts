@@ -274,7 +274,7 @@ async function showLists(api:Api,uid:number,page=0,query=""){
 async function showDrafts(api:Api,uid:number,page=0){
  page=Math.min(10000,Math.max(0,Math.floor(page)||0));const size=10;
  const rows=await db("drafts",{owner_id:"eq."+uid,order:"created_at.desc,id.desc",offset:page*size,limit:size+1});
- await say(api,uid,"📁 Brouillons — page "+(page+1)+(rows.length?"":"\nAucun brouillon sauvegardé."),kb([...rows.slice(0,size).map(d=>[btn(shorten(String(d.payload?.list?.name||"Brouillon"),30)+" · "+(d.payload?.items?.length||0)+" messages","pub:draft:"+d.id)]),[...(page>0?[btn("◀","pub:drafts:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:drafts:"+(page+1))]:[]),btn("Retour","pub:lists")]]));
+ await say(api,uid,"📁 Brouillons — page "+(page+1)+(rows.length?"":"\nAucun brouillon sauvegardé."),kb([...rows.slice(0,size).map(d=>[btn(shorten(String(d.payload?.list?.name||d.payload?.name||"Brouillon"),30)+" · "+(d.payload?.items?.length||d.payload?.content_first_items?.length||0)+" messages","pub:draft:"+d.id)]),[...(page>0?[btn("◀","pub:drafts:"+(page-1))]:[]),...(rows.length>size?[btn("▶","pub:drafts:"+(page+1))]:[]),btn("Retour","pub:lists")]]));
 }
 async function draftDestinationInventory(s:R){
  const list=s.payload.list,all=await channels();
@@ -312,7 +312,7 @@ async function editPanel(api:Api,s:R){
  [btn("Nettoyage "+(p.clean?"✅":"❌"),action(s,"clean")),btn("Style "+(p.style?"✅":"❌"),action(s,"style"))],
  [btn("Signatures à retirer ("+normalizeSignatures(p.cleanup_signatures).length+")",action(s,"signatures"))],
  [btn("Silencieux "+(p.silent?"✅":"❌"),action(s,"silent"))],
- [btn("✅ Enregistrer",action(s,"save")),btn("Annuler","pub:cancel")]]));
+ ...(p.content_first_items?.length?[[btn("Sauver le brouillon avec les contenus",action(s,"savedraft"))]]:[]),[btn("✅ Enregistrer",action(s,"save")),btn("Annuler","pub:cancel")]]));
 }
 async function selectChannels(api:Api,s:R,page:number){
  const all=matchingDistributionChannels(await channels(),s.payload),size=12;
@@ -1276,11 +1276,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(s&&s.state!=="idle"){await say(api,uid,"Sauvegarde ou termine le brouillon actif avant de reprendre celui-ci.",kb([[btn("Brouillon actif","pub:keepdraft")]]));return true;}
    if(!s)s=await begin(uid,"idle",{});
    if(!await workspaceRpc("cinex_restore_draft_v16",{p_owner:uid,p_draft:d.id}))throw new Review("Brouillon ou session modifié.");
-   s=await getSession(uid);if(s.state==="smart_choose"){await contentListMenu(api,s);return true;}if(s.state==="smart_collect"){await say(api,uid,"Contenu repris. Continue ou choisis la destination.",kb([[btn("Choisir la destination",action(s,"cfdone"))],[btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;}await say(api,uid,"Brouillon repris. Tu peux ajouter des contenus ou prévisualiser.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;
+   s=await getSession(uid);if(s.state==="edit"){await editPanel(api,s);return true;}if(s.state==="smart_choose"){await contentListMenu(api,s);return true;}if(s.state==="smart_collect"){await say(api,uid,"Contenu repris. Continue ou choisis la destination.",kb([[btn("Choisir la destination",action(s,"cfdone"))],[btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;}await say(api,uid,"Brouillon repris. Tu peux ajouter des contenus ou prévisualiser.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;
   }
   if(draftAction[1]==="removedraft"){await say(api,uid,"Effacer seulement ce brouillon sauvegardé ?",kb([[btn("Confirmer","pub:deletedraft:"+d.id),btn("Retour","pub:draft:"+d.id)]]));return true;}
   if(draftAction[1]==="deletedraft"){await db("drafts",{owner_id:"eq."+uid,id:"eq."+d.id},"DELETE");await showDrafts(api,uid);return true;}
-  await say(api,uid,String(d.payload?.list?.name||"Brouillon")+" · "+(d.payload?.items?.length||0)+" contenus",kb([[btn("Reprendre","pub:restoredraft:"+d.id),btn("Effacer","pub:removedraft:"+d.id)],[btn("Retour","pub:drafts:0")]]));return true;
+  await say(api,uid,String(d.payload?.list?.name||d.payload?.name||"Brouillon")+" · "+(d.payload?.items?.length||d.payload?.content_first_items?.length||0)+" contenus",kb([[btn("Reprendre","pub:restoredraft:"+d.id),btn("Effacer","pub:removedraft:"+d.id)],[btn("Retour","pub:drafts:0")]]));return true;
  }
  const listFlag=String(raw).match(/^pub:(fav|lock|unlock):([a-f0-9-]{36}):([01])$/);
  if(listFlag){
@@ -1619,8 +1619,8 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    s=await change(s,"collect",{list:config,items:[],campaign_intent:!!p.campaign_intent},true);
    await say(api,uid,"✅ "+chosen.length+" listes · "+config.targets.length+" canaux uniques.\nEnvoie les contenus, puis termine.",kb([[btn("✅ Terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));return true;
   }
-  if(op==="savedraft"&&["collect","preview","schedule","draft_targets","smart_collect","smart_choose","mass_review"].includes(s.state)){
-   if(!(p.items||[]).length)throw new Review("Ajoute au moins un contenu.");
+  if(op==="savedraft"&&(["collect","preview","schedule","draft_targets","smart_collect","smart_choose","mass_review"].includes(s.state)||["edit","name","channel_search","signatures"].includes(s.state)&&p.content_first_items?.length)){
+   if(!(p.items||p.content_first_items||[]).length)throw new Review("Ajoute au moins un contenu.");
    await workspaceRpc("cinex_save_draft_v16",{p_owner:uid,p_nonce:s.nonce,p_revision:s.revision});await say(api,uid,"✅ Brouillon sauvegardé. Tu peux en commencer un autre.");await showDrafts(api,uid);return true;
   }
   if(op==="draftsuggest"&&s.state==="preview"){
