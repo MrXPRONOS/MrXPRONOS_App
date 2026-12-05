@@ -1,6 +1,6 @@
 import {stateLabel,missingArchiveLabels,archivePhaseLabel,interruptedArchive,archiveReviewPatch} from "./cinex-manager-ui.ts";
 import {cleanTextDetailed,remapFormatting,styledEntities,normalizeSignatures,mergeSourceSignatures} from "./cinex-text.ts";
-import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, TelegramFailure, classifyFailure } from "./cinex-control.ts";
+import { managerMenu, isOwner, ready, takeLease, releaseLease, setting, Hold, TelegramFailure, classifyFailure, durableNotice } from "./cinex-control.ts";
 // CinéX owner archive: Bot API only; subscriber downloads are delegated to CineRadar.
 type Row = Record<string, any>;
 type Api = (method: string, data: Row) => Promise<any>;
@@ -27,7 +27,8 @@ async function db(table:string, query:Row={}, method="GET", data?:any, prefer="r
  if(!r.ok)throw new Error("archive_db_"+r.status);
  return r.status===204?[]:rows(await r.json());
 }
-async function send(api:Api,owner:any,text:string,markup?:Row){
+async function send(api:Api,owner:any,text:string,markup?:Row,noticeKey?:string){
+ if(noticeKey)return durableNotice(api,noticeKey,Number(owner),text,markup);
  return await api("sendMessage",{chat_id:owner,text:text.slice(0,3900),disable_web_page_preview:true,...(markup?{reply_markup:markup}:{})});
 }
 let identityVerified=false;
@@ -271,25 +272,25 @@ export function registryManifestExtension(prior:Row,next:Row[]){
   return Array.isArray(old)&&old.length>0&&old.length<=next.length&&new Set(old.map(x=>String(x.chat)+":"+x.message)).size===old.length&&old.every(x=>next.some(y=>String(x.chat)===String(y.chat)&&x.message===y.message&&x.label===y.label));
  }catch{return false;}
 }
-export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false){
+export async function registerBundle(api:Api,source:Row,poster:Row,records:Row[],single=false,deps={radarDb,checkBundleAccess}){
  const items=bundleManifest(records);
- await checkBundleAccess(api,items.map(x=>x.chat));
+ await deps.checkBundleAccess(api,items.map(x=>x.chat));
  const key=id(source.chat_id)+":"+id(poster.source_message)+(single?":video:"+id(records[0].source_message):"");
  const token=btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(18)))).replace(/\+/g,"-").replace(/\//g,"_");
  const manifest=JSON.stringify(items);
- const read=async()=>(await radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
+ const read=async()=>(await deps.radarDb("SELECT token,items_json,status,rights_attested FROM cine_archive_bundles WHERE source_key=?",[key]))[0];
  const prior=await read();
  if(prior&&registryManifestMatches(prior,manifest))return RADAR+prior.token;
  if(prior&&!registryManifestExtension(prior,items))throw new Review("Registre existant différent ou non autorisé ; aucune substitution.");
  try{
-  if(prior)await radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
-  else await radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO NOTHING",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
+  if(prior)await deps.radarDb("UPDATE cine_archive_bundles SET items_json=?,updated_at=CURRENT_TIMESTAMP WHERE source_key=? AND token=? AND items_json=? AND status='published' AND rights_attested=1",[manifest,key,prior.token,prior.items_json]);
+  else await deps.radarDb("INSERT INTO cine_archive_bundles(token,source_key,title,items_json,rights_attested,status) VALUES(?,?,?,?,1,'published') ON CONFLICT(source_key) DO NOTHING",[token,key,first(poster.caption).slice(0,180)||"Archive CinéX",manifest]);
  }
  catch(e){
-  if(e instanceof Review&&archiveRadarUnavailable(e.message))throw e;
-  // Never repeat an ambiguous INSERT. Accept only an exact readback.
+  // Never repeat an ambiguous write. A timeout can follow a committed write.
   const observed=await read().catch(()=>undefined);
   if(observed&&registryManifestMatches(observed,manifest))return RADAR+observed.token;
+  if(e instanceof Review&&archiveRadarUnavailable(e.message))throw e;
   throw new Review("Écriture CinéRadar incertaine ; contrôle manuel nécessaire.");
  }
  const row=await read();
@@ -1029,7 +1030,7 @@ export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row
    const final=await d.cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
    if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final,d.clock())===null)){
     if(remaining)await d.cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
-    await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu);
+    await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu,"archive:"+s.batch_id+":final:"+final.revision).catch(()=>console.warn("cinex_archive_notice_not_persisted"));
    }return;
   }
   const g=plan.groups[i],source=(await d.routes()).find(x=>x.code===g.poster.category),dest=(await d.destinations()).find(x=>x.code===source?.destination_code);
@@ -1077,8 +1078,8 @@ export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row
   if(final){
    const auto=archiveAutomaticRetryAt(final,d.clock());
    if(auto!==null){
-    if(!Number(final.payload.radar_retry_count||0))await d.send(api,s.owner_id,"⏳ CinéRadar indisponible. Copies et originaux conservés ; reprise automatique toutes les 30 minutes lorsque le service revient. Aucun nouveau transfert nécessaire.",MENU).catch(()=>{});
-   }else await d.send(api,s.owner_id,stateText(final)+"\nLes copies confirmées sont conservées. Aucun renvoi incertain.",MENU).catch(()=>{});
+    if(!Number(final.payload.radar_retry_count||0))await d.send(api,s.owner_id,"⏳ CinéRadar indisponible. Copies et originaux conservés ; reprise automatique toutes les 30 minutes lorsque le service revient. Aucun nouveau transfert nécessaire.",MENU,"archive:"+s.batch_id+":radar_wait").catch(()=>{});
+   }else await d.send(api,s.owner_id,stateText(final)+"\nLes copies confirmées sont conservées. Aucun renvoi incertain.",MENU,"archive:"+s.batch_id+":review:"+final.revision).catch(()=>{});
   }
  }
 }
@@ -1331,7 +1332,7 @@ export async function drainArchive(api:Api,uid?:number):Promise<boolean>{
    const abandoned=stale[0];
    if(abandoned&&interruptedArchive(abandoned)&&await owner(api,abandoned.owner_id)){
     const reviewed=await cas(abandoned,archiveReviewPatch(abandoned));
-    if(reviewed)await send(api,reviewed.owner_id,"⚠️ Archivage interrompu. Reçus conservés ; consulte /statut_archivage. Aucun renvoi automatique.",managerMenu).catch(()=>{});
+    if(reviewed)await send(api,reviewed.owner_id,"⚠️ Archivage interrompu. Reçus conservés ; consulte /statut_archivage. Aucun renvoi automatique.",managerMenu,"archive:"+reviewed.batch_id+":interrupted:"+reviewed.revision).catch(()=>{});
     return !!reviewed;
    }
    const waiting=await db("sessions",{state:"eq.review","payload->>rights_ack":"eq.true",order:"updated_at.asc",limit:20});

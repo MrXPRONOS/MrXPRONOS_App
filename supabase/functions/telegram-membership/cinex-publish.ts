@@ -1,7 +1,7 @@
 import { fold, searchLists, paginate, stateLabel, theme, expectedRange, preflightTargets, shouldRunTask, confirmationAvailable, channelTheme, sortFavorites, changeTargets, copyPublication, themes, matchingDistributionChannels, mergeDistributionTargets, suggestedListName, parseFutureUtc, canRescheduleJob, reschedulePatch, jobChannelSummary, compactJobDashboard, combinePublicationLists, publicationListIds, snapshotTargetsAllowed, filmPublicationConfig, filmRouteCandidates, filmConfigAllowed, parseChannelProfile, cleanChannelProfile, channelProfileConfig, themeNames, categoryTargets, listUsage, rankPublicationLists, inferContentCategory, suggestedDraftTargets, nextUtcTime, schedulingChoices, archiveMediaDiagnostic, webhookHealth, schedulerHealth, bundleRegistryHealth, shouldRunDailyHealth, validDraftSchedule, verifiedPostingMember, suggestedContentLists, canRestartPreflight, scheduledPreflightNeeded, workspaceNavigation, publicationSnapshotStillAllowed } from "./cinex-manager-ui.ts";
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
-import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner } from "./cinex-control.ts";
+import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner, durableNotice, drainNotices } from "./cinex-control.ts";
 import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
@@ -231,7 +231,7 @@ async function categoryListMenu(api:Api,uid:number){
 const nonce=(s:R)=>s.nonce.slice(0,8);
 const action=(s:R,a:string,v="")=>"pub:"+nonce(s)+":"+a+(v?":"+v:"");
 const shorten=(s:string,n=40)=>[...s].slice(0,n).join("");
-const campaignEngine=createCampaignEngine({db,channels,listBy,lists,expiryEnabled:campaignExpiryEnabled,wake:(id:string)=>background(kick(id)),totals:campaignTotals,channelTotals:campaignChannelTotals,profileSnapshot:snapshotProfiles,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
+const campaignEngine=createCampaignEngine({db,channels,listBy,lists,expiryEnabled:campaignExpiryEnabled,wake:(id:string)=>background(kick(id)),totals:campaignTotals,channelTotals:campaignChannelTotals,profileSnapshot:snapshotProfiles,notify:durableNotice,previewItem:async(api,uid,item,config)=>sendItem(api,uid,item,config,simpleMarkup(item,config)),setting,takeLease,releaseLease,assertContent,preflightTargets,begin,change,say,btn,kb,action,Review});
 async function selectedSourceLists(uid:number,config:R){
  const ids=publicationListIds(config),all=await lists(uid);
  return ids.map(id=>all.find(l=>l.id===id)).filter((l):l is R=>!!l);
@@ -661,11 +661,14 @@ async function systemHealthSnapshot(api:Api){
  const telemetry:R={};for(const r of progress){try{telemetry[r.key]=JSON.parse(r.value);}catch{/* unknown */}}
  const queued=(await db("jobs",{state:"eq.queued",paused:"eq.false",run_at:"lte."+now(),order:"run_at.asc",limit:1}))[0];
  const running=(await db("jobs",{state:"eq.running",updated_at:"lt."+new Date(clock-15*60000).toISOString(),limit:1}))[0];
- return {checked_at:now(),webhook,radar,registry,downloads,worker:telemetry.cinex_last_worker_tick_v21||null,publication:telemetry.cinex_last_publication_progress_v21||null,archive:telemetry.cinex_last_archive_progress_v21||null,dueSince:queued?.run_at||null,staleRunning:!!running,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
+ const ownerId=Number(await setting("manager_owner_id")),archive=Number.isSafeInteger(ownerId)&&ownerId>0?await archiveWorkspace(ownerId):undefined;
+ const noticePending=await db("settings",{key:"like.cinex_notice_v22:*",value:"like.pending:*",select:"key",limit:101});
+ const noticeFailed=await db("settings",{key:"like.cinex_notice_v22:*",value:"like.failed:*",select:"key",limit:101});
+ return {checked_at:now(),webhook,radar,registry,downloads,worker:telemetry.cinex_last_worker_tick_v21||null,publication:telemetry.cinex_last_publication_progress_v21||null,archive:telemetry.cinex_last_archive_progress_v21||null,dueSince:queued?.run_at||null,staleRunning:!!running,archiveState:archive?.state||null,archiveCursor:archive?.payload?.cursor??null,noticePending:noticePending.length,noticeFailed:noticeFailed.length,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
 }
 function systemHealthText(h:R){
  const label=(x:unknown)=>({ok:"OK",unknown:"Non confirmé",invalid:"Incohérent",limited:"Limité",degraded:"Dégradé",stale:"Inactif ou en retard",suspended:"Suspendu",no_sample:"Aucun ensemble à examiner"} as R)[String(x)]||"Non confirmé";
- return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur SQL : "+label(h.cron)+"\nDernier passage du worker : "+(h.worker?.at||"non observé")+" · "+(({held:"suspendu",busy:"occupé",returned:"passage terminé",interrupted:"interrompu"} as R)[h.worker?.state]||"état inconnu")+"\nDernière progression publication : "+(h.publication?.at||"non observée")+" · "+(h.publication?.state||"—")+"\nDernière progression archivage : "+(h.archive?.at||"non observée")+" · "+(h.archive?.state||"—")+(h.dueSince?"\nLot dû depuis : "+h.dueSince:"")+(h.staleRunning?"\n⚠️ Lot en cours depuis plus de 15 min sans progression.":"")+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
+ return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur SQL : "+label(h.cron)+"\nDernier passage du worker : "+(h.worker?.at||"non observé")+" · "+(({held:"suspendu",busy:"occupé",returned:"passage terminé",interrupted:"interrompu"} as R)[h.worker?.state]||"état inconnu")+"\nDernière progression publication : "+(h.publication?.at||"non observée")+" · "+(h.publication?.state||"—")+(h.publication?" · "+(h.publication.phase||"—")+" · étape "+h.publication.cursor:"")+"\nDernière progression archivage : "+(h.archive?.at||"non observée")+" · "+(h.archive?.state||"—")+(h.archive?" · "+(h.archive.phase||"—")+" · étape "+h.archive.cursor:"")+"\nArchivage actuel : "+(h.archiveState||"aucun")+" · étape "+(h.archiveCursor??"—")+"\nNotifications privées : "+(h.noticePending>100?"100+":h.noticePending??"—")+" en attente · "+(h.noticeFailed>100?"100+":h.noticeFailed??"—")+" erreurs définitives"+(h.dueSince?"\nLot dû depuis : "+h.dueSince:"")+(h.staleRunning?"\n⚠️ Lot en cours depuis plus de 15 min sans progression.":"")+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
 }
 async function systemHealthTick(api:Api){
  if(!shouldRunDailyHealth(await setting(HEALTH_DAILY)))return;
@@ -955,7 +958,7 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   const receipts=await db("receipts",{job_id:"eq."+old.id,limit:1});
   const retry=canRestartPreflight(old,receipts);
   const changed=await db("jobs",{id:"eq."+old.id,state:"eq.running",cursor:"eq."+old.cursor,updated_at:"eq."+old.updated_at},"PATCH",{state:retry?"queued":"review",...(retry?{run_at:now(),stats:{...old.stats,interrupted_preflight:Number(old.stats?.interrupted_preflight||0)+1}}:{stats:{...old.stats,notes:[...(old.stats?.notes||[]),"Interruption détectée ; reçus conservés."]}}),updated_at:now()});
-  if(changed.length===1&&!retry&&await owner(api,old.owner_id))await say(api,old.owner_id,"⚠️ Lot interrompu ; aucun renvoi automatique.",kb([[btn("Voir le lot","pub:job:"+old.id)]])).catch(()=>console.warn("cinex_review_notice_uncertain"));
+  if(changed.length===1&&!retry&&await owner(api,old.owner_id))await durableNotice(api,"job:"+old.id+":interrupted:"+old.cursor,old.owner_id,"⚠️ Lot interrompu ; aucun renvoi automatique.",kb([[btn("Voir le lot","pub:job:"+old.id)]])).catch(()=>console.warn("cinex_review_notice_uncertain"));
  }
  await db("expiry",{state:"eq.running",updated_at:"lt."+new Date(Date.now()-15*60000).toISOString()},"PATCH",{state:"review",updated_at:now()});
  await expire(api);
@@ -974,6 +977,10 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   }
   if(!j.config.film_entry&&!j.config.source_list_ids&&!j.config.category_rule&&!publicationSnapshotStillAllowed(j.config,await listBy(j.owner_id,j.config.id),await channels(),j.owner_id))throw new Review("Liste ou destinations modifiées ; aucun nouvel envoi.");
   if(!await campaignEngine.allowed(j)){await updateJob(j,{state:j.cursor?"partial":"cancelled",stats:{...stats,notes:[...stats.notes,"Campagne suspendue, arrêtée ou destinations modifiées ; aucun nouvel envoi."]}});return;}
+  if(j.cursor===0&&!stats.campaign_id&&stats.phase==="publish"&&stats.scheduled_at&&Date.now()-Date.parse(stats.scheduled_at)>15*60000){
+   if((await db("receipts",{job_id:"eq."+j.id,limit:1})).length)throw new Review("Envois déjà enregistrés ; contrôle de reprise nécessaire.");
+   stats.phase="preflight";stats.schedule_late=true;throw new Review("Créneau dépassé de plus de 15 minutes ; reprogramme ce lot.");
+  }
   if(scheduledPreflightNeeded(j)){
    if((await db("receipts",{job_id:"eq."+j.id,limit:1})).length)throw new Review("Envois déjà enregistrés ; contrôle de reprise nécessaire.");
    stats={...stats,phase:"preflight",preflight_cursor:0,due_rechecked:true,auto_confirm:true};
@@ -996,13 +1003,13 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
     if((e instanceof RetryRead||!(e instanceof Review)&&classifyFailure(e)==="uncertain")&&await deferRead(j,stats,"preflight:"+idx))return;
     stats.notes.push(e instanceof Review?e.message:"Prévol indisponible.");
     await updateJob(j,{state:"review",stats});
-    if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats});else await say(api,j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
+    if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats});else await durableNotice(api,"job:"+j.id+":preflight_rejected:"+j.updated_at.replace(/[^a-z0-9]/gi,""),j.owner_id,"Prévol refusé. Aucune publication envoyée. "+stats.notes.at(-1),kb([[btn("Voir le détail","pub:job:"+j.id)]]));return;
    }
    if(stats.auto_confirm){if(stats.scheduled_at&&Date.now()-Date.parse(stats.scheduled_at)>15*60000){stats.schedule_late=true;throw new Review("Prévol terminé avec plus de 15 minutes de retard ; reprogramme ce lot.");}if(stats.scheduled_at&&!stats.due_rechecked&&Date.parse(stats.scheduled_at)<=Date.now()){stats.due_rechecked=true;stats.notes.push("Prévol terminé dans la tolérance de 15 minutes après l’horaire prévu.");}stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,run_at:stats.due_rechecked?now():stats.scheduled_at||now(),stats});if(!stats.scheduled_at||stats.due_rechecked)return j.id;return;}
    if(stats.campaign_id){stats.phase="publish";stats.preflight_at=now();await updateJob(j,{state:"queued",paused:false,stats});return j.id;}
    stats.phase="preflight_ready";stats.preflight_at=now();
    await updateJob(j,{state:"queued",paused:true,stats});
-   await say(api,j.owner_id,"✅ Prévol réussi : "+plan.length+" destinations vérifiées"+(j.config.mode==="smart"?", connexion CineRadar confirmée":"")+". Aucune diffusion n’a encore eu lieu.",kb([[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)],[btn("Annuler","pub:canceljob:"+j.id)]]));
+   await durableNotice(api,"job:"+j.id+":preflight_ready:"+j.updated_at.replace(/[^a-z0-9]/gi,""),j.owner_id,"✅ Prévol réussi : "+plan.length+" destinations vérifiées"+(j.config.mode==="smart"?", connexion CineRadar confirmée":"")+". Aucune diffusion n’a encore eu lieu.",kb([[btn("Confirmer la diffusion","pub:confirmjob:"+j.id)],[btn("Annuler","pub:canceljob:"+j.id)]])).catch(()=>console.warn("cinex_preflight_notice_not_persisted"));
    return;
   }
   if(stats.phase==="preflight_ready"){await updateJob(j,{state:"queued",paused:true,stats});return;}
@@ -1019,10 +1026,10 @@ async function tickInner(api:Api,exact?:string):Promise<string|undefined>{
   if(done)delete stats.retry_chat;
   await updateJob(j,{cursor:j.cursor+1,state:done?(stats.failed||stats.completed.length<ts.length?"partial":"complete"):"queued",stats});
    if(done&&stats.campaign_id)await campaignEngine.notice(api,{...j,state:stats.failed||stats.completed.length<ts.length?"partial":"complete",stats});
-   else if(done)await say(api,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
+   else if(done)await durableNotice(api,"job:"+j.id+":final:"+j.cursor,j.owner_id,"✅ Publication terminée\nÉtapes confirmées : "+(stats.ok||0)+"\nÉtapes à vérifier : "+(stats.failed||0)+(stats.notes.length?"\n"+stats.notes.slice(0,8).join("\n"):"")).catch(()=>console.warn("cinex_final_notice_uncertain"));
   else return j.id;
  }catch(e){const failure={...stats,notes:[...stats.notes,e instanceof Review?e.message:"Traitement interrompu. Reçus conservés."]};
-  try{await updateJob(j,{state:"review",stats:failure});if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats:failure});else if(await owner(api,j.owner_id))await say(api,j.owner_id,"⚠️ Publication arrêtée. Reçus conservés. "+failure.notes.at(-1),kb([[btn("Voir le lot","pub:job:"+j.id)]]));}catch{console.warn("cinex_job_review_not_confirmed");}
+  try{await updateJob(j,{state:"review",stats:failure});if(stats.campaign_id)await campaignEngine.notice(api,{...j,state:"review",stats:failure});else if(await owner(api,j.owner_id))await durableNotice(api,"job:"+j.id+":review:"+j.updated_at.replace(/[^a-z0-9]/gi,""),j.owner_id,"⚠️ Publication arrêtée. Reçus conservés. "+failure.notes.at(-1),kb([[btn("Voir le lot","pub:job:"+j.id)]]));}catch{console.warn("cinex_job_review_not_confirmed");}
  }
 }
 async function tick(api:Api,exact?:string){
@@ -1043,6 +1050,7 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  const data=await req.json();if(data.job&&!/^[a-f0-9-]{36}$/.test(data.job))return response(400);
  background((async()=>{
   try{
+   if(!data.job)await drainNotices(api).catch(()=>console.warn("cinex_notice_drain_failed"));
    if(!data.job&&await drainArchive(api)){await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:"archive",state:"returned"})).catch(()=>{});return;}
    const status=await tick(api,data.job);if(!data.job)await legacyProofTick(api);
    await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:data.job?"publication":"scheduler",state:status})).catch(()=>{});
@@ -1078,6 +1086,11 @@ async function queueDraft(api:Api,uid:number,s:R,auto:boolean,massConfirmed=fals
    await change(s,"idle",{},true);await say(api,uid,auto?"Vérification lancée. La diffusion autorisée démarrera automatiquement si tous les contrôles réussissent.":"Vérification de toutes les destinations lancée. Tu recevras la confirmation finale avant toute diffusion.",kb([[btn("Voir la progression","pub:job:"+s.nonce)]]));
    background(kick(s.nonce));return true;
 }
+async function showSchedule(api:Api,s:R){
+ const uid=s.owner_id,previous=(await db("settings",{key:"eq.last_schedule_time:"+uid,limit:1}))[0]?.value;
+ const choices=schedulingChoices(previous);
+ await say(api,uid,"🗓 Choisis le prochain créneau UTC (Togo), ou saisis une date AAAA-MM-JJ HH:MM.\nAucune diffusion avant validation.",kb([...choices.map(c=>[btn((c.time===previous?"🕘 ":"")+c.at.slice(0,10)+" · "+c.time,action(s,"scheduleat",c.at))]),[btn("Publication immédiate",action(s,"scheduleclear")),btn("Annuler","pub:cancel")]]));
+}
 async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];
  try{assertContent(items,l);}catch(e){
@@ -1105,7 +1118,17 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  // An archive or foreign callback is never text input to the publication wizard.
  if(cb&&!relevant&&raw!=="arc:open")return false;
- if(!cb&&!relevant&&current&&current.state!=="idle"&&["✅ Terminer et archiver","❌ Annuler","📦 Statut archivage"].includes(txt)&&!["collect","smart_collect"].includes(current.state)){if(!await owner(api,uid))return false;await say(api,uid,"Utilise les actions du brouillon, pas l’ancien clavier.",kb([[btn("Reprendre","pub:keepdraft"),btn("Annuler","pub:cancel")]]));return true;}
+ // Legacy reply keyboards and commands must never become wizard text.
+ if(!cb&&!relevant&&current&&current.state!=="idle"){
+  if(["📊 Statut","📦 Statut archivage","/statut_archivage"].includes(cmd))return false;
+  const collecting=["collect","smart_collect"].includes(current.state);
+  const cancel=["❌ Annuler","/annuler_archivage"].includes(cmd)||cmd==="/annuler"&&!["signatures","archive_signatures","expected_count","manual_labels","edit_text","channel_profile","mutation_text","campaign_name","campaign_schedule","reschedule"].includes(current.state);
+  const finish=["✅ Terminer et archiver","/terminer"].includes(cmd);
+  if(!collecting&&(cancel||finish||cmd.startsWith("/bouton "))){
+   if(!await owner(api,uid))return false;
+   await say(api,uid,cancel?"Abandonner le brouillon actuel ?":"Cette action est réservée à la collecte. Reprends la configuration.",kb(cancel?[[btn("Confirmer l’abandon",action(current,"discard")),btn("Conserver","pub:keepdraft")]]:[[btn("Reprendre","pub:keepdraft"),btn("Annuler","pub:cancel")]]));return true;
+  }
+ }
  if((["/archivage","📦 Archivage"].includes(cmd)&&!cb||raw==="arc:open")){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
  if(!relevant&&(!current||!["name","collect","smart_collect","schedule","reschedule","campaign_schedule","campaign_name","mutation_text","channel_profile","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m)&&!["collect","smart_collect"].includes(current.state))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
@@ -1277,7 +1300,8 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    if(s&&s.state!=="idle"){await say(api,uid,"Sauvegarde ou termine le brouillon actif avant de reprendre celui-ci.",kb([[btn("Brouillon actif","pub:keepdraft")]]));return true;}
    if(!s)s=await begin(uid,"idle",{});
    if(!await workspaceRpc("cinex_restore_draft_v16",{p_owner:uid,p_draft:d.id}))throw new Review("Brouillon ou session modifié.");
-   s=await getSession(uid);if(s.state==="edit"){await editPanel(api,s);return true;}if(s.state==="smart_choose"){await contentListMenu(api,s);return true;}if(s.state==="smart_collect"){await say(api,uid,"Contenu repris. Continue ou choisis la destination.",kb([[btn("Choisir la destination",action(s,"cfdone"))],[btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;}await say(api,uid,"Brouillon repris. Tu peux ajouter des contenus ou prévisualiser.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver de nouveau",action(s,"savedraft"))]]));return true;
+   // Restore using the same state-specific renderer as a live interrupted session.
+   return handlePublish({callback_query:{id:cb?.id,from:{id:uid},data:"pub:keepdraft",message:m}},api);
   }
   if(draftAction[1]==="removedraft"){await say(api,uid,"Effacer seulement ce brouillon sauvegardé ?",kb([[btn("Confirmer","pub:deletedraft:"+d.id),btn("Retour","pub:draft:"+d.id)]]));return true;}
   if(draftAction[1]==="deletedraft"){await db("drafts",{owner_id:"eq."+uid,id:"eq."+d.id},"DELETE");await showDrafts(api,uid);return true;}
@@ -1304,9 +1328,11 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(s?.state==="collect"){await say(api,uid,"Brouillon conservé. Continue ou prévisualise.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver le brouillon",action(s,"savedraft"))]]));return true;}
   if(s?.state==="draft_targets"){await draftTargets(api,s);return true;}
   if(s?.state==="edit"){await editPanel(api,s);return true;}
+  if(s?.state==="schedule"){await showSchedule(api,s);return true;}
   if(s?.state==="multi_lists"){await multiListMenu(api,s);return true;}
   if(s?.state==="category_review"){const p=s.payload;await say(api,uid,"Liste "+p.name+" · "+p.targets.length+" canaux. Choisis le mode de la liste.",kb([[btn("Créer fixe",action(s,"catcreate","fixed")),btn("Créer dynamique",action(s,"catcreate","dynamic"))],[btn("Annuler","pub:cancel")]]));return true;}
   if(s?.state==="campaign_review"){await campaignEngine.showReview(api,uid,s);return true;}
+  if(s&&await campaignEngine.resume(api,uid,s))return true;
   if(s?.state==="mutation_choose"){const p=s.payload;await say(api,uid,"Choisis le contenu à modifier.",kb([...p.keys.slice(0,10).map((key:string,i:number)=>[btn("Contenu "+key,action(s,"mutselect",String(i)))]),...(p.keys.length>10?[[btn("Suivants",action(s,"mutpage","1") )]]:[]),[btn("Annuler","pub:cancel")]]));return true;}
   if(s?.state==="mutation_review"){await say(api,uid,"Vérifie "+s.payload.entries.length+" copies confirmées. "+(s.payload.kind==="delete"?"Retrait de copies uniquement.":"Modification : "+String(s.payload.raw||"").slice(0,800)),kb([[btn("Confirmer",action(s,"mutok")),btn("Annuler","pub:cancel")]]));return true;}
   const prompts:R={name:"Envoie le nom de la liste (1 à 60 caractères).",schedule:"Envoie une date UTC AAAA-MM-JJ HH:MM.",reschedule:"Envoie la nouvelle date UTC AAAA-MM-JJ HH:MM.",campaign_schedule:"Envoie la fréquence et l’horaire de la campagne. Exemple : quotidien 08:00.",campaign_name:"Envoie le nouveau nom de la campagne.",mutation_text:"Envoie le nouveau texte à appliquer aux copies.",channel_profile:"Envoie style=oui|non|liste silence=oui|non|liste et éventuellement un pied de description.",edit_text:"Envoie le texte de remplacement.",channel_search:"Envoie le nom ou une partie du nom du canal.",list_search:"Envoie une partie du nom de la liste.",expected_count:"Envoie le nombre attendu d’épisodes (0 = inconnu).",signatures:"Envoie les signatures exactes, une par ligne ; - pour vider.",archive_signatures:"Envoie les signatures d’archive, une par ligne ; - pour vider.",manual_labels:"Envoie un libellé par fichier dans l’ordre : Film, Partie 1, S01E01…"};
@@ -1680,10 +1706,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="backpreview"&&s.state==="expected_count"){s=await change(s,"preview",p);await preview(api,s);return true;}
   if(op==="edittext"&&s.state==="preview"){if(!p.items.some((i:R)=>String(i.id)===v))throw new Review("Contenu introuvable.");await change(s,"edit_text",{...p,edit_id:v});await say(api,uid,"Envoie le nouveau texte (ou /annuler pour revenir).");return true;}
   if(op==="schedule"&&s.state==="preview"){
-   const previous=(await db("settings",{key:"eq.last_schedule_time:"+uid,limit:1}))[0]?.value;
-   const choices=schedulingChoices(previous);
-   s=await change(s,"schedule",p,true);
-   await say(api,uid,"🗓 Choisis le prochain créneau UTC (Togo), ou saisis une date AAAA-MM-JJ HH:MM.\nAucune diffusion avant validation.",kb([...choices.map(c=>[btn((c.time===previous?"🕘 ":"")+c.at.slice(0,10)+" · "+c.time,action(s,"scheduleat",c.at))]),[btn("Publication immédiate",action(s,"scheduleclear")),btn("Annuler","pub:cancel")]]));return true;
+   s=await change(s,"schedule",p,true);await showSchedule(api,s);return true;
   }
   if(op==="scheduleat"&&s.state==="schedule"){
    const at=parseFutureUtc(v.slice(0,16).replace("T"," "));

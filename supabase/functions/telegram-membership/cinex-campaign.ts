@@ -118,6 +118,7 @@ type Dependencies={
  lists?:(uid:number)=>Promise<R[]>; totals?:(uid:number,id:string|null,from:string|null,to:string|null)=>Promise<R>; profileSnapshot?:(uid:number,config:R)=>Promise<R>; wake?:(id:string)=>void; previewItem?:(api:Api,uid:number,item:R,config:R)=>Promise<any>; takeLease:()=>Promise<string|null>; releaseLease:(lease:string)=>Promise<any>;
  assertContent:(items:R[],config:R)=>void; preflightTargets:(config:R)=>unknown;
  begin:(uid:number,state:string,payload:R)=>Promise<R>; change:(s:R,state:string,payload:R,renew?:boolean)=>Promise<R>;
+ notify?:(api:Api,key:string,uid:number,text:string,markup?:R)=>Promise<any>;
  say:(api:Api,uid:number,text:string,markup?:R)=>Promise<any>; btn:(text:string,callback_data:string)=>R;
  kb:(rows:R[][])=>R; action:(s:R,op:string,v?:string)=>string; Review:new(message:string)=>Error;
 };
@@ -356,7 +357,8 @@ export function createCampaignEngine(d:Dependencies){
    const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,j.owner_id))return;
    const success=j.state==="complete"&&(await readReport(uid)).success===true;
    const msg=campaignNoticeText(j,success);if(!msg)return;
-   await say(api,uid,msg,kb([[btn("Voir le lot","pub:job:"+j.id)],[btn("Campagne","pub:campinfo:"+j.stats.campaign_id)]]));
+   const markup=kb([[btn("Voir le lot","pub:job:"+j.id)],[btn("Campagne","pub:campinfo:"+j.stats.campaign_id)]]);
+   if(d.notify)await d.notify(api,"campaign_job:"+j.id+":"+j.state,uid,msg,markup);else await say(api,uid,msg,markup);
   }catch{console.warn("cinex_campaign_notice_uncertain");}
  }
  async function markReview(c:R,reason:string,api?:Api){
@@ -364,7 +366,8 @@ export function createCampaignEngine(d:Dependencies){
   if(!api)return;
   try{
    const uid=Number(await setting("manager_owner_id"));if(!Number.isSafeInteger(uid)||uid<=0||!eq(uid,c.owner_id))return;
-   await say(api,uid,"⚠️ Campagne suspendue pour vérification\n"+cut(c.name,60)+"\n"+reason+"\nAucune nouvelle occurrence avant validation.",kb([[btn("Voir la campagne","pub:campinfo:"+c.id)]]));
+   const msg="⚠️ Campagne suspendue pour vérification\n"+cut(c.name,60)+"\n"+reason+"\nAucune nouvelle occurrence avant validation.",markup=kb([[btn("Voir la campagne","pub:campinfo:"+c.id)]]);
+   if(d.notify)await d.notify(api,"campaign_review:"+c.id+":"+String(c.updated_at||"").replace(/[^a-z0-9]/gi,""),uid,msg,markup);else await say(api,uid,msg,markup);
   }catch{console.warn("cinex_campaign_review_notice_uncertain");}
  }
  async function tick(api?:Api){
@@ -646,5 +649,11 @@ export function createCampaignEngine(d:Dependencies){
   }
   return false;
  }
- return {tick,allowed,start,textInput,showReview,confirm,handle,destinationAction,reportTick,notice};
+ async function resume(api:Api,uid:number,s:R){
+  if(s.state==="campaign_dest"){await destinations(api,uid,s,0);return true;}
+  if(s.state==="campaign_extra"){await say(api,uid,"Publier exceptionnellement maintenant dans "+s.payload.targets.length+" canaux ? Les horaires réguliers restent inchangés.",kb([[btn("Confirmer cet envoi",action(s,"campextraok"))],[btn("Annuler","pub:cancel")]]));return true;}
+  if(s.state==="campaign_schedule"){await say(api,uid,HELP,kb([[btn("Annuler","pub:cancel")]]));return true;}
+  return false;
+ }
+ return {tick,allowed,start,textInput,showReview,confirm,handle,destinationAction,reportTick,notice,resume};
 }
