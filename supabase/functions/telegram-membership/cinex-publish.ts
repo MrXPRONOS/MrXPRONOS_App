@@ -657,11 +657,15 @@ async function systemHealthSnapshot(api:Api){
  }catch{}
  const fresh=inventory.filter(c=>{const h=cached.get(String(c.chat_id)),t=Date.parse(h?.checked_at||"");return Number.isFinite(t)&&t<=clock&&clock-t<=24*3600000;});
  const insufficient=fresh.filter(c=>["limited","inaccessible"].includes(cached.get(String(c.chat_id))?.status)).length;
- return {checked_at:now(),webhook,radar,registry,downloads,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
+ const progress=await db("settings",{key:"in.(cinex_last_publication_progress_v21,cinex_last_archive_progress_v21,cinex_last_worker_tick_v21)"});
+ const telemetry:R={};for(const r of progress){try{telemetry[r.key]=JSON.parse(r.value);}catch{/* unknown */}}
+ const queued=(await db("jobs",{state:"eq.queued",paused:"eq.false",run_at:"lte."+now(),order:"run_at.asc",limit:1}))[0];
+ const running=(await db("jobs",{state:"eq.running",updated_at:"lt."+new Date(clock-15*60000).toISOString(),limit:1}))[0];
+ return {checked_at:now(),webhook,radar,registry,downloads,worker:telemetry.cinex_last_worker_tick_v21||null,publication:telemetry.cinex_last_publication_progress_v21||null,archive:telemetry.cinex_last_archive_progress_v21||null,dueSince:queued?.run_at||null,staleRunning:!!running,cron:schedulerHealth(await setting("cinex_scheduler_heartbeat_v2"),clock),total:inventory.length,fresh:fresh.length,insufficient,paused:ctl.paused,deleteHeld:ctl.deleteHeld,cooldown:ctl.cooldown>clock};
 }
 function systemHealthText(h:R){
  const label=(x:unknown)=>({ok:"OK",unknown:"Non confirmé",invalid:"Incohérent",limited:"Limité",degraded:"Dégradé",stale:"Inactif ou en retard",suspended:"Suspendu",no_sample:"Aucun ensemble à examiner"} as R)[String(x)]||"Non confirmé";
- return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur : "+label(h.cron)+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
+ return "🩺 État technique CinéX\nContrôlé : "+String(h.checked_at||"").slice(0,16).replace("T"," ")+" UTC\nWebhook principal : "+label(h.webhook)+"\nPlanificateur SQL : "+label(h.cron)+"\nDernier passage du worker : "+(h.worker?.at||"non observé")+"\nDernière progression publication : "+(h.publication?.at||"non observée")+" · "+(h.publication?.state||"—")+"\nDernière progression archivage : "+(h.archive?.at||"non observée")+" · "+(h.archive?.state||"—")+(h.dueSince?"\nLot dû depuis : "+h.dueSince:"")+(h.staleRunning?"\n⚠️ Lot en cours depuis plus de 15 min sans progression.":"")+"\nCinéRadar : "+label(h.radar)+"\nRegistre (un échantillon, pas un téléchargement) : "+label(h.registry)+(h.downloads?"\nTéléchargements groupés sur 24 h : "+h.downloads.requests+" demandes acceptées, "+h.downloads.complete+" lots terminés, "+h.downloads.delivered+" fichiers livrés (pas les clics bruts).":"\nStatistiques CinéRadar non confirmées.")+"\nCanaux contrôlés depuis moins de 24 h : "+h.fresh+"/"+h.total+" · droits insuffisants : "+h.insufficient+"\nPublications : "+(h.paused?"suspendues":"autorisées")+" · retraits : "+(h.deleteHeld?"suspendus":"sous contrôle")+"\nQuota Telegram : "+(h.cooldown?"délai actif":"normal")+"\nAucun téléchargement, envoi public ou retrait n’est effectué par ce diagnostic.";
 }
 async function systemHealthTick(api:Api){
  if(!shouldRunDailyHealth(await setting(HEALTH_DAILY)))return;
@@ -876,7 +880,13 @@ async function processTask(api:Api,j:R,t:R){
   await db("expiry",{on_conflict:"chat_id,message_id"},"POST",{job_id:j.id,chat_id:t.chat,message_id:rr.message_id,archive_chat:l.archive_chat,archive_message:videos[n].message_id,poster_message:pp.message_id,sent_at:new Date(sent).toISOString(),due_at:new Date(sent+l.hours*3600000).toISOString()},"resolution=ignore-duplicates,return=minimal");
  }
 }
-async function updateJob(j:R,data:R){const r=await db("jobs",{id:"eq."+j.id,state:"eq.running",cursor:"eq."+j.cursor},"PATCH",{...data,updated_at:now()});if(r.length!==1)throw new Review("Lot modifié pendant traitement.");return r[0];}
+async function updateJob(j:R,data:R){
+ const r=await db("jobs",{id:"eq."+j.id,state:"eq.running",cursor:"eq."+j.cursor},"PATCH",{...data,updated_at:now()});
+ if(r.length!==1)throw new Review("Lot modifié pendant traitement.");
+ // Best-effort monitoring never changes the committed job outcome.
+ await saveHealthSetting("cinex_last_publication_progress_v21",JSON.stringify({at:now(),state:r[0].state,cursor:r[0].cursor,phase:r[0].stats?.phase||"unknown"})).catch(()=>console.warn("cinex_progress_telemetry_failed"));
+ return r[0];
+}
 // Historical temporary publications may be withdrawn only after direct readback
 // of the public video, poster, private archive and registered delivery stock.
 export function legacyExpiryPlan(job:R|undefined,r:R,proofs:R[],inventory:R[],clock=Date.now()){
@@ -1030,7 +1040,13 @@ export async function publishTick(req:Request,api:Api):Promise<Response|null>{
  const response=(status:number)=>new Response(JSON.stringify({ok:status===200}),{status,headers:{"Content-Type":"application/json"}});
  try{const key=await schedulerKey();if(!key||provided!==key||req.method!=="POST")return response(401);
  const data=await req.json();if(data.job&&!/^[a-f0-9-]{36}$/.test(data.job))return response(400);
- background((async()=>{if(!data.job&&await drainArchive(api))return;await tick(api,data.job);if(!data.job)await legacyProofTick(api);})());return response(200);}catch{return response(503);}
+ background((async()=>{
+  try{
+   if(!data.job&&await drainArchive(api)){await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:"archive",state:"returned"})).catch(()=>{});return;}
+   await tick(api,data.job);if(!data.job)await legacyProofTick(api);
+   await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:data.job?"publication":"scheduler",state:"returned"})).catch(()=>{});
+  }catch(e){await saveHealthSetting("cinex_last_worker_tick_v21",JSON.stringify({at:now(),kind:"scheduler",state:"interrupted"})).catch(()=>{});throw e;}
+ })());return response(200);}catch{return response(503);}
 }
 async function queueDraft(api:Api,uid:number,s:R,auto:boolean,massConfirmed=false){const p=s.payload;
    if(!validDraftSchedule(p.run_at)){await say(api,uid,"La date du brouillon a expiré ou est invalide. Choisis un nouvel horaire ou explicitement la publication immédiate.",kb([[btn("Reprogrammer",action(s,"schedule"))],[btn("Annuler","pub:cancel")]]));return true;}
