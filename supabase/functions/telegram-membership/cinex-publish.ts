@@ -771,7 +771,15 @@ async function processBundleTask(api:Api,j:R,t:R,all:R[],c:R){
   const origin=buttons.find(row=>row[0]?.text==="📢 Canal d’origine");if(origin)origin[0]={text:"📢 Canal principal",url:"https://t.me/"+String(publicSource.username).replace(/^@/,""),style:"primary"};
   const markup=kb(buttons),reserved=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+prefix+"poster",stage:"eq.confirmed","proof->>bundle_edit_inflight":"is.null"},"PATCH",{proof:{...cover.proof,bundle_edit_inflight:true}});
   if(reserved.length!==1)throw new Review("Réservation des boutons non confirmée.");
-  const edited=await api("editMessageReplyMarkup",{chat_id:l.archive_chat,message_id:cover.message_id,reply_markup:markup});
+  let edited:R;
+  try{edited=await api("editMessageReplyMarkup",{chat_id:l.archive_chat,message_id:cover.message_id,reply_markup:markup});}
+  catch(e){
+   if(["rate_limit","rejected","hold"].includes(classifyFailure(e))){
+    const cleared=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+prefix+"poster",stage:"eq.confirmed","proof->>bundle_edit_inflight":"eq.true"},"PATCH",{proof:cover.proof});
+    if(cleared.length!==1)throw new Review("Réservation privée non réconciliée.");
+   }
+   throw e;
+  }
   verifyMessage(edited,poster,l.archive_chat,markup,l);if(!eq(edited.message_id,cover.message_id))throw new Review("Affiche privée différente.");
   const saved=await db("receipts",{job_id:"eq."+j.id,chat_id:"eq."+l.archive_chat,item_key:"eq."+prefix+"poster",stage:"eq.confirmed"},"PATCH",{proof:{...cover.proof,bundle:dl,buttons:true,urls:buttons.flat().map(b=>b.url)}});
   if(saved.length!==1)throw new Review("Preuve des boutons privés non enregistrée.");return;
@@ -1062,7 +1070,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  const raw=cb?.data||({"📤 Publier":"pub:lists","📋 Mes listes":"pub:lists","➕ Créer une liste":"pub:new","🕘 Historique":"pub:history","/publier":"pub:lists","/listes":"pub:lists","/creer_liste":"pub:new","/historique":"pub:history","/brouillons":"pub:drafts:0","📁 Brouillons":"pub:drafts:0","📅 Programmations":"pub:active:0","/programmations":"pub:active:0","/calendrier":"pub:calendar:0","/canaux":"pub:inventory:0","/liste_rapide":"pub:quicknew","/tableau":"pub:dashboard","/publication_rapide":"pub:quickpublish","/publication_intelligente":"pub:contentfirst","/campagnes":"pub:campaigns:0","📢 Campagnes":"pub:campaigns:0","/films":"pub:filmchoose:0","🎬 Publier des films":"pub:filmchoose:0","⚙️ Contrôle":"pub:control","/controle":"pub:control","/suspendre":"pub:pause","/reprendre":"pub:resume","/menu":"pub:menu","/start":"pub:menu"} as R)[cmd]||"";
  const relevant=String(raw).startsWith("pub:");const current=await getSession(uid);
  if(["/archivage","📦 Archivage"].includes(cmd)&&!cb){if(current&&current.state!=="idle"&&await owner(api,uid)){await say(api,uid,"Un brouillon de publication est actif. Annule-le explicitement ou termine-le.",kb([[btn("Annuler le brouillon","pub:cancel")]]));return true;}return false;}
- if(!relevant&&(!current||!["name","collect","smart_collect","schedule","reschedule","campaign_schedule","campaign_name","mutation_text","channel_profile","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m)&&current.state!=="collect")))return false;
+ if(!relevant&&(!current||!["name","collect","smart_collect","schedule","reschedule","campaign_schedule","campaign_name","mutation_text","channel_profile","edit_text","channel_search","list_search","expected_count","signatures","archive_signatures","manual_labels"].includes(current.state)||(!m.text&&!classify(m)&&!["collect","smart_collect"].includes(current.state))))return false;
  if(!relevant&&cmd.startsWith("/")&&!["/terminer","/annuler","/annuler_archivage"].includes(cmd)&&!cmd.startsWith("/bouton "))return false;
  if(!await owner(api,uid))return false;
  if(["pub:control","pub:pause","pub:resume"].includes(String(raw))){
@@ -1682,7 +1690,8 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   const i=normalizedItem(m);if(!i){await say(api,uid,archiveMediaDiagnostic(m,false)||"Message non pris en charge.");return true;}
   const items=s.payload.items||[];if(items.some((x:R)=>x.id===i.id))return true;
   if(items.length>=160){await say(api,uid,"160 messages maximum. Termine le lot.");return true;}
-  await change(s,"smart_collect",{...s.payload,items:[...items,i]});return true;
+  s=await change(s,"smart_collect",{...s.payload,items:[...items,i]});
+  if(!items.length)await say(api,uid,"Contenu reçu. Continue ou choisis la destination.",kb([[btn("✅ Choisir la destination",action(s,"cfdone"))],[btn("Annuler","pub:cancel")]]));return true;
  }
  if(s.state==="collect"&&!cb){
   if(cmd==="/annuler"||cmd==="/annuler_archivage"){await say(api,uid,"Abandonner le brouillon ?",kb([[btn("Confirmer",action(s,"discard")),btn("Conserver","pub:keepdraft")]]));return true;}
