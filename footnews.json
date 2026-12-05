@@ -125,7 +125,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -188,7 +188,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -320,7 +320,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -381,7 +381,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -928,6 +928,40 @@
     "quality_score": 83
   },
   {
+    "slug": "3f0d14e7e8b128fc",
+    "title": "Le mea culpa d’une joueuse néerlandaise sur ses propos racistes",
+    "summary": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
+    "summary_short": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
+    "content": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
+    "paragraphs": [
+      "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…"
+    ],
+    "key_points": [
+      "La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…"
+    ],
+    "telegram_summary": "Faute avouée, à moitié pardonnée ? La sélection féminine des Pays-Bas fait face à une polémique concernant trois de ses…",
+    "link": "https://www.sofoot.com/breves/le-mea-culpa-dune-joueuse-neerlandaise-sur-ses-propos-racistes",
+    "source_url": "https://www.sofoot.com/breves/le-mea-culpa-dune-joueuse-neerlandaise-sur-ses-propos-racistes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f0d14e7e8b128fc",
+    "published": "2026-12-05T20:51:35+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05214927/10631236.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05214927/10631236.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "1f19091e8d7ee2a7",
     "title": "Espanyol : saison terminée pour Gabriel Moscardo",
     "summary": "Le verdict est tombé pour Gabriel Moscardo. Contraint de quitter ses partenaires à la 33e minute de la rencontre entre Alavés et l’Espanyol Barcelone, ce vendredi soir au stade de Mendizorrotza, le (…)",
@@ -995,6 +1029,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "a0bcdaf65ad9fe8a",
+    "title": "PSG : terrible nouvelle pour Gabriel Moscardo, prêté à l'Espanyol Barcelone",
+    "summary": "Gabriel Moscardo, actuellement prêté par le PSG à l'Espanyol Barcelone, a appris une très mauvaise nouvelle.",
+    "summary_short": "Gabriel Moscardo, actuellement prêté par le PSG à l'Espanyol Barcelone, a appris une très mauvaise nouvelle.",
+    "content": "Gabriel Moscardo, actuellement prêté par le PSG à l'Espanyol Barcelone, a appris une très mauvaise nouvelle.",
+    "paragraphs": [
+      "Gabriel Moscardo, actuellement prêté par le PSG à l'Espanyol Barcelone, a appris une très mauvaise nouvelle."
+    ],
+    "key_points": [
+      "Gabriel Moscardo, actuellement prêté par le PSG à l'Espanyol Barcelone, a appris une très mauvaise nouvelle."
+    ],
+    "telegram_summary": "Gabriel Moscardo, actuellement prêté par le PSG à l'Espanyol Barcelone, a appris une très mauvaise nouvelle.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-terrible-nouvelle-pour-gabriel-moscardo-prete-a-lespanyol-barcelone-1013452",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-terrible-nouvelle-pour-gabriel-moscardo-prete-a-lespanyol-barcelone-1013452",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0bcdaf65ad9fe8a",
+    "published": "2026-12-05T20:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013452/412153/1200-L-psg-terrible-nouvelle-pour-gabriel-moscardo-prt-l-espanyol-barcelone.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013452/412153/1200-L-psg-terrible-nouvelle-pour-gabriel-moscardo-prt-l-espanyol-barcelone.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "fd30e1167ad62f55",
@@ -1083,7 +1151,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1448,7 +1516,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1717,7 +1785,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
+      "checked_at": "2026-12-05T20:53:20.124641+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2203,101 +2271,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1eb333b8ea459434",
-    "title": "Premier League : Aston Villa revient des enfers face à Crystal Palace avant d'affronter le PSG en Ligue des Champions",
-    "summary": "Le résumé du match entre Aston Villa et Crystal Palace (3-3), disputé ce samedi 5 décembre pour le compte de la 14e journée de Premier League.",
-    "summary_short": "Le résumé du match entre Aston Villa et Crystal Palace (3-3), disputé ce samedi 5 décembre pour le compte de la 14e journée de Premier League.",
-    "content": "Le résumé du match entre Aston Villa et Crystal Palace (3-3), disputé ce samedi 5 décembre pour le compte de la 14e journée de Premier League.",
-    "paragraphs": [
-      "Le résumé du match entre Aston Villa et Crystal Palace (3-3), disputé ce samedi 5 décembre pour le compte de la 14e journée de Premier League."
-    ],
-    "key_points": [
-      "Le résumé du match entre Aston Villa et Crystal Palace (3-3), disputé ce samedi 5 décembre pour le compte de la 14e journée de Premier League."
-    ],
-    "telegram_summary": "Le résumé du match entre Aston Villa et Crystal Palace (3-3), disputé ce samedi 5 décembre pour le compte de la 14e journée de Premier League.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-aston-villa-revient-des-enfers-face-a-crystal-palace-avant-d-affronter-le-psg-en-ligue-des-champions-548070.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-aston-villa-revient-des-enfers-face-a-crystal-palace-avant-d-affronter-le-psg-en-ligue-des-champions-548070.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1eb333b8ea459434",
-    "published": "2026-12-05T18:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261205194121-8668.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261205194121-8668.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2623d7156069efbc",
-    "title": "Premier League : Manchester United retrouve la victoire après un après-midi fou contre Coventry",
-    "summary": "Heureusement que le bus a fini par passer.",
-    "summary_short": "Heureusement que le bus a fini par passer.",
-    "content": "Heureusement que le bus a fini par passer.",
-    "paragraphs": [
-      "Heureusement que le bus a fini par passer."
-    ],
-    "key_points": [
-      "Heureusement que le bus a fini par passer."
-    ],
-    "telegram_summary": "Heureusement que le bus a fini par passer.",
-    "link": "https://www.sofoot.com/breves/premier-league-manchester-united-retrouve-la-victoire-apres-un-apres-midi-fou-contre-coventry",
-    "source_url": "https://www.sofoot.com/breves/premier-league-manchester-united-retrouve-la-victoire-apres-un-apres-midi-fou-contre-coventry",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2623d7156069efbc",
-    "published": "2026-12-05T18:37:35+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05182751/15499020.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05182751/15499020.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677506",
-      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "published": "2026-12-05T18:38:45Z",
-      "score": 0.214,
-      "matched_terms": [
-        "league",
-        "premier",
-        "united"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Chelsea",
-        "Liverpool",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-05T20:40:20.798259+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
