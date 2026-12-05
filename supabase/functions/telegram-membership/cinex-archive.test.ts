@@ -425,3 +425,20 @@ Deno.test("registry readback can certify only the same authorized manifest; exte
  equal(registryManifestExtension(prior,[{...items[0],message:5}]),false);
  equal(registryManifestExtension({...prior,items_json:"malformed"},items),false);
 });
+
+import {registerBundle} from "./cinex-archive.ts";
+Deno.test("registry write lost response: exact readback succeeds without a second write",async()=>{
+ const records=[{destination_chat:"-1001000000001",archive_video:2,label:"Film"}];
+ const source={chat_id:"-1001000000002"},poster={source_message:1,caption:"Fixture"};
+ for(const mode of ["committed","different","absent"]){
+  let writes=0,reads=0;let observed:Record<string,any>|undefined;
+  const deps={checkBundleAccess:async()=>{},radarDb:async(sql:string,params:any[]=[])=>{
+   if(sql.startsWith("SELECT")){reads++;return observed?[observed]:[];}
+   writes++;
+   if(mode!=="absent")observed={token:params[0],status:"published",rights_attested:1,items_json:mode==="committed"?params[3]:"[]"};
+   throw Error("response lost after write");
+  }};
+  let result:string|undefined;try{result=await registerBundle(async()=>{throw Error("No Telegram");},source,poster,records,false,deps);}catch{}
+  equal(writes,1);equal(reads,2);equal(!!result,mode==="committed");
+ }
+});
