@@ -1,5 +1,73 @@
 [
   {
+    "slug": "4d1eb5ed150d902c",
+    "title": "Ligue 1 : LOSC - AJ Auxerre : les compos officielles",
+    "summary": "Les compositions officielles du match entre le LOSC et L'AJ Auxerre (J13 L1).",
+    "summary_short": "Les compositions officielles du match entre le LOSC et L'AJ Auxerre (J13 L1).",
+    "content": "Les compositions officielles du match entre le LOSC et L'AJ Auxerre (J13 L1).",
+    "paragraphs": [
+      "Les compositions officielles du match entre le LOSC et L'AJ Auxerre (J13 L1)."
+    ],
+    "key_points": [
+      "Les compositions officielles du match entre le LOSC et L'AJ Auxerre (J13 L1)."
+    ],
+    "telegram_summary": "Les compositions officielles du match entre le LOSC et L'AJ Auxerre (J13 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-losc-aj-auxerre-les-compos-officielles-548042.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-losc-aj-auxerre-les-compos-officielles-548042.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d1eb5ed150d902c",
+    "published": "2026-12-05T15:23:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261121221859-2530.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261121221859-2530.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "8a0c5f436df76c0c",
+    "title": "Ligue 2 : Dunkerque signe une remontada spectaculaire face au Red Star",
+    "summary": "Mené de deux longueurs à la mi-temps, l'USL Dunkerque a complètement renversé le Red Star FC (3-2) lors de la 14e journée de Ligue 2, enchaînant ainsi une deuxième victoire consécutive pour se hisser à la sixième place.",
+    "summary_short": "Mené de deux longueurs à la mi-temps, l'USL Dunkerque a complètement renversé le Red Star FC (3-2) lors de la 14e journée de Ligue 2, enchaînant ainsi une deuxième victoire consécutive pour se hisser à la sixième place.",
+    "content": "Mené de deux longueurs à la mi-temps, l'USL Dunkerque a complètement renversé le Red Star FC (3-2) lors de la 14e journée de Ligue 2, enchaînant ainsi une deuxième victoire consécutive pour se hisser à la sixième place.",
+    "paragraphs": [
+      "Mené de deux longueurs à la mi-temps, l'USL Dunkerque a complètement renversé le Red Star FC (3-2) lors de la 14e journée de Ligue 2, enchaînant ainsi une deuxième victoire consécutive pour se hisser à la sixième place."
+    ],
+    "key_points": [
+      "Mené de deux longueurs à la mi-temps, l'USL Dunkerque a complètement renversé le Red Star FC (3-2) lors de la 14e journée de Ligue 2, enchaînant ainsi une deuxième victoire consécutive pour se hisser à la sixième place."
+    ],
+    "telegram_summary": "Mené de deux longueurs à la mi-temps, l'USL Dunkerque a complètement renversé le Red Star FC (3-2) lors de la 14e journée de Ligue 2, enchaînant ainsi une deuxième victoire consécutive pour se hisser à la sixième place.",
+    "link": "https://www.onzemondial.com/ligue-2/ligue-2-dunkerque-signe-une-remontada-spectaculaire-face-au-red-star-1013378",
+    "source_url": "https://www.onzemondial.com/ligue-2/ligue-2-dunkerque-signe-une-remontada-spectaculaire-face-au-red-star-1013378",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a0c5f436df76c0c",
+    "published": "2026-12-05T15:04:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013378/412134/1200-L-ligue-2-dunkerque-signe-une-remontada-spectaculaire-face-au-red-star.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013378/412134/1200-L-ligue-2-dunkerque-signe-une-remontada-spectaculaire-face-au-red-star.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "774893588ac783e1",
     "title": "La Corogne : le nouveau but de Pierre-Emerick Aubameyang en Liga",
     "summary": "Avec déjà 6 buts en 8 titularisations avant le coup d’envoi, l’ancien Marseillais a remis ça ce samedi. Opposé au Racing de Santander, il a signé le but du 2-1 pour donner la victoire à La Corogne, (…)",
@@ -55,7 +123,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -235,68 +303,6 @@
     "quality_score": 92
   },
   {
-    "slug": "8020248223e99826",
-    "title": "Chelsea - Liverpool : les compositions officielles",
-    "summary": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
-    "summary_short": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
-    "content": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
-    "paragraphs": [
-      "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)"
-    ],
-    "key_points": [
-      "C’est l’un des chocs de cette 14e journée de Premier League !",
-      "À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes."
-    ],
-    "telegram_summary": "C’est l’un des chocs de cette 14e journée de Premier League ! À 13h30, les Blues de Chelsea reçoivent les Reds de Liverpool dans un duel de prétendants aux places européennes. Les Londoniens sont (…)",
-    "link": "https://www.footmercato.net/a5126448082372470693-chelsea-liverpool-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a5126448082372470693-chelsea-liverpool-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8020248223e99826",
-    "published": "2026-12-05T11:34:42+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xabi-alonso-2526-689b456eec0e1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xabi-alonso-2526-689b456eec0e1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677506",
-      "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "published": "2026-12-05T13:34:50Z",
-      "score": 0.2,
-      "matched_terms": [
-        "chelsea",
-        "liverpool"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Chelsea",
-        "Liverpool",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-05T13:39:59.971609+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 97
-  },
-  {
     "slug": "9f49cbfd5ca5c446",
     "title": "Mercato : Kang-in Lee revient sur son départ du PSG et révèle l'importance de Diego Simeone dans sa décision",
     "summary": "Dans les colonnes d'AS, Kang-in Lee s'est exprimé sur son départ du PSG pour rejoindre l'Atlético de Madrid.",
@@ -397,83 +403,11 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "74505fb0ed58dc5c",
-    "title": "Barcelone-Celta Vigo : les compositions probables de cette rencontre de la 15ème journée de Liga",
-    "summary": "Le FC Barcelone retrouve le Spotify Camp Nou ce samedi soir avec la réception du Celta Vigo, pour le compte de la 15ème journée de Liga. Après avoir pris le dessus sur l'Atlético Madrid (2-1) lors de leur dernière sortie, les Blaugrana souhaitent poursuivre leur marche en avant et conforter leur fauteuil de leader.",
-    "summary_short": "Le FC Barcelone retrouve le Spotify Camp Nou ce samedi soir avec la réception du Celta Vigo, pour le compte de la 15ème journée de Liga. Après avoir pris le dessus sur l'Atlético Madrid (2-1) lors de leur dernière sortie, les Blaugrana souhaitent poursuivre leur marche en avant et conforter leur fauteuil de leader.",
-    "content": "Le FC Barcelone retrouve le Spotify Camp Nou ce samedi soir avec la réception du Celta Vigo, pour le compte de la 15ème journée de Liga. Après avoir pris le dessus sur l'Atlético Madrid (2-1) lors de leur dernière sortie, les Blaugrana souhaitent poursuivre leur marche en avant et conforter leur fauteuil de leader. En face, la tâche s'annonce particulièrement délicate pour les Galiciens, qui peinent à retrouver le chemin de la victoire et occupent une modeste 15ème place. Voici les compositions probables des deux équipes avant cette confrontation.",
-    "paragraphs": [
-      "Le FC Barcelone retrouve le Spotify Camp Nou ce samedi soir avec la réception du Celta Vigo, pour le compte de la 15ème journée de Liga. Après avoir pris le dessus sur l'Atlético Madrid (2-1) lors de leur dernière sortie, les Blaugrana souhaitent poursuivre leur marche en avant et conforter leur fauteuil de leader. En face, la tâche s'annonce particulièrement délicate pour les Galiciens, qui peinent à retrouver le chemin de la victoire et occupent une modeste 15ème place.",
-      "Voici les compositions probables des deux équipes avant cette confrontation."
-    ],
-    "key_points": [
-      "Le FC Barcelone retrouve le Spotify Camp Nou ce samedi soir avec la réception du Celta Vigo, pour le compte de la 15ème journée de Liga.",
-      "Après avoir pris le dessus sur l'Atlético Madrid (2-1) lors de leur dernière sortie, les Blaugrana souhaitent poursuivre leur marche en avant et conforter leur fauteuil de leader.",
-      "En face, la tâche s'annonce particulièrement délicate pour les Galiciens, qui peinent à retrouver le chemin de la victoire et occupent une modeste 15ème place.",
-      "Voici les compositions probables des deux équipes avant cette confrontation."
-    ],
-    "telegram_summary": "Le FC Barcelone retrouve le Spotify Camp Nou ce samedi soir avec la réception du Celta Vigo, pour le compte de la 15ème journée de Liga. Après avoir pris le dessus sur l'Atlético Madrid (2-1) lors de leur dernière sortie, les Blaugrana souhaitent poursuivre leur marche en avant et conforter leur fauteuil de leader.",
-    "link": "https://www.onzemondial.com/liga/barcelone-celta-vigo-les-compositions-probables-de-cette-rencontre-de-la-15eme-journee-de-liga-1012991",
-    "source_url": "https://www.onzemondial.com/liga/barcelone-celta-vigo-les-compositions-probables-de-cette-rencontre-de-la-15eme-journee-de-liga-1012991",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74505fb0ed58dc5c",
-    "published": "2026-12-05T09:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012991/412041/1200-L-barcelone-celta-vigo-les-compositions-probables-de-cette-rencontre-de-la-15me-journe-de-liga.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012991/412041/1200-L-barcelone-celta-vigo-les-compositions-probables-de-cette-rencontre-de-la-15me-journe-de-liga.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "12a634aa1677b3e3",
-    "title": "PSG : Luis Enrique encense Illia Zabarnyi et revient sur sa période d'adaptation à Paris",
-    "summary": "En conférence de presse, Luis Enrique a encensé Illia Zabarnyi.",
-    "summary_short": "En conférence de presse, Luis Enrique a encensé Illia Zabarnyi.",
-    "content": "En conférence de presse, Luis Enrique a encensé Illia Zabarnyi.",
-    "paragraphs": [
-      "En conférence de presse, Luis Enrique a encensé Illia Zabarnyi."
-    ],
-    "key_points": [
-      "En conférence de presse, Luis Enrique a encensé Illia Zabarnyi."
-    ],
-    "telegram_summary": "En conférence de presse, Luis Enrique a encensé Illia Zabarnyi.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-encense-illia-zabarnyi-et-revient-sur-sa-periode-d-adaptation-a-paris-548010.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-encense-illia-zabarnyi-et-revient-sur-sa-periode-d-adaptation-a-paris-548010.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12a634aa1677b3e3",
-    "published": "2026-12-05T08:48:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261126111218-3888.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261126111218-3888.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
     ],
     "quality_score": 88
   },
@@ -950,8 +884,144 @@
     "quality_score": 83
   },
   {
+    "slug": "38d873cb4d8c99e9",
+    "title": "Liga : prêté par Rennes, Yassir Zabiri marche sur les traces de Ronaldo et Bellingham !",
+    "summary": "À seulement 21 ans, Yassir Zabiri affole les compteurs en Liga avec 12 buts en 14 rencontres, égalant ainsi les débuts de Cristiano Ronaldo et Jude Bellingham au Real Madrid.",
+    "summary_short": "À seulement 21 ans, Yassir Zabiri affole les compteurs en Liga avec 12 buts en 14 rencontres, égalant ainsi les débuts de Cristiano Ronaldo et Jude Bellingham au Real Madrid.",
+    "content": "À seulement 21 ans, Yassir Zabiri affole les compteurs en Liga avec 12 buts en 14 rencontres, égalant ainsi les débuts de Cristiano Ronaldo et Jude Bellingham au Real Madrid.",
+    "paragraphs": [
+      "À seulement 21 ans, Yassir Zabiri affole les compteurs en Liga avec 12 buts en 14 rencontres, égalant ainsi les débuts de Cristiano Ronaldo et Jude Bellingham au Real Madrid."
+    ],
+    "key_points": [
+      "À seulement 21 ans, Yassir Zabiri affole les compteurs en Liga avec 12 buts en 14 rencontres, égalant ainsi les débuts de Cristiano Ronaldo et Jude Bellingham au Real Madrid."
+    ],
+    "telegram_summary": "À seulement 21 ans, Yassir Zabiri affole les compteurs en Liga avec 12 buts en 14 rencontres, égalant ainsi les débuts de Cristiano Ronaldo et Jude Bellingham au Real Madrid.",
+    "link": "https://www.onzemondial.com/liga/liga-prete-par-rennes-yassir-zabiri-marche-sur-les-traces-de-ronaldo-et-bellingham-1013341",
+    "source_url": "https://www.onzemondial.com/liga/liga-prete-par-rennes-yassir-zabiri-marche-sur-les-traces-de-ronaldo-et-bellingham-1013341",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38d873cb4d8c99e9",
+    "published": "2026-12-05T15:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013341/412124/1200-L-liga-prt-par-rennes-yassir-zabiri-marche-sur-les-traces-de-ronaldo-et-bellingham.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013341/412124/1200-L-liga-prt-par-rennes-yassir-zabiri-marche-sur-les-traces-de-ronaldo-et-bellingham.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d7624fa410da4388",
+    "title": "OM : après les incidents face au Levski Sofia, les supporters passent à l’action !",
+    "summary": "Après les incidents survenus lors de la rencontre entre l’OM et le Levski Sofia, les groupes de supporters marseillais ont décidé de faire front commun contre le racisme dans les stades.",
+    "summary_short": "Après les incidents survenus lors de la rencontre entre l’OM et le Levski Sofia, les groupes de supporters marseillais ont décidé de faire front commun contre le racisme dans les stades.",
+    "content": "Après les incidents survenus lors de la rencontre entre l’OM et le Levski Sofia, les groupes de supporters marseillais ont décidé de faire front commun contre le racisme dans les stades. À travers un (…)",
+    "paragraphs": [
+      "Après les incidents survenus lors de la rencontre entre l’OM et le Levski Sofia, les groupes de supporters marseillais ont décidé de faire front commun contre le racisme dans les stades. À travers un (…)"
+    ],
+    "key_points": [
+      "Après les incidents survenus lors de la rencontre entre l’OM et le Levski Sofia, les groupes de supporters marseillais ont décidé de faire front commun contre le racisme dans les stades."
+    ],
+    "telegram_summary": "Après les incidents survenus lors de la rencontre entre l’OM et le Levski Sofia, les groupes de supporters marseillais ont décidé de faire front commun contre le racisme dans les stades.",
+    "link": "https://www.footmercato.net/a5156198176401070057-om-apres-les-incidents-face-au-levski-sofia-les-supporters-passent-a-laction",
+    "source_url": "https://www.footmercato.net/a5156198176401070057-om-apres-les-incidents-face-au-levski-sofia-les-supporters-passent-a-laction",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7624fa410da4388",
+    "published": "2026-12-05T15:13:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813404-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813404-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "952bcb0018ba7206",
+    "title": "Chelsea's 'most complete' performance of season - Alonso",
+    "summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+    "summary_short": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+    "content": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+    "paragraphs": [
+      "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season."
+    ],
+    "key_points": [
+      "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season."
+    ],
+    "telegram_summary": "Chelsea manager Xabi Alonso says his sides 3-0 victory over Liverpool was their \"most complete performance\" of the season.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqdj1nvx84mjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=952bcb0018ba7206",
+    "published": "2026-12-05T15:12:29+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b6c/live/6b001a10-f0bd-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8b6c/live/6b001a10-f0bd-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "88104d08d40ab96f",
+    "title": "Manchester United : Des supporters des Red Devils bloquent le car des joueurs avant le match face à Coventry, la rencontre retardée !",
+    "summary": "Des supporters de Manchester United ont provoqué un véritable chaos devant le centre d'entraînement de Carrington, empêchant les joueurs de rejoindre Old Trafford.",
+    "summary_short": "Des supporters de Manchester United ont provoqué un véritable chaos devant le centre d'entraînement de Carrington, empêchant les joueurs de rejoindre Old Trafford.",
+    "content": "Des supporters de Manchester United ont provoqué un véritable chaos devant le centre d'entraînement de Carrington, empêchant les joueurs de rejoindre Old Trafford.",
+    "paragraphs": [
+      "Des supporters de Manchester United ont provoqué un véritable chaos devant le centre d'entraînement de Carrington, empêchant les joueurs de rejoindre Old Trafford."
+    ],
+    "key_points": [
+      "Des supporters de Manchester United ont provoqué un véritable chaos devant le centre d'entraînement de Carrington, empêchant les joueurs de rejoindre Old Trafford."
+    ],
+    "telegram_summary": "Des supporters de Manchester United ont provoqué un véritable chaos devant le centre d'entraînement de Carrington, empêchant les joueurs de rejoindre Old Trafford.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-united-des-supporters-des-red-devils-bloquent-le-car-des-joueurs-avant-le-match-face-a-coventry-la-rencontre-retardee-548040.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-united-des-supporters-des-red-devils-bloquent-le-car-des-joueurs-avant-le-match-face-a-coventry-la-rencontre-retardee-548040.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88104d08d40ab96f",
+    "published": "2026-12-05T15:11:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250311114915-6092.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250311114915-6092.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "82249b773714b950",
-    "title": "First-half performance not at expected 'standards' - Iraola",
+    "title": "First-half display not at expected 'standards' - Iraola",
     "summary": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
     "summary_short": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
     "content": "Liverpool manager Andoni Iraola admits his side's performance in the first half was not up to the \"standards\" expected after they lost 3-0 against Chelsea at Stamford Bridge.",
@@ -1017,6 +1087,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "3787b98b5f4bf338",
+    "title": "Liverpool : carton rouge, zéro tir cadré… le match cauchemardesque de Barcola face à Chelsea",
+    "summary": "Expulsé à Stamford Bridge et impuissant face à Chelsea, Bradley Barcola a vécu un nouveau match cauchemardesque avec Liverpool.",
+    "summary_short": "Expulsé à Stamford Bridge et impuissant face à Chelsea, Bradley Barcola a vécu un nouveau match cauchemardesque avec Liverpool.",
+    "content": "Expulsé à Stamford Bridge et impuissant face à Chelsea, Bradley Barcola a vécu un nouveau match cauchemardesque avec Liverpool.",
+    "paragraphs": [
+      "Expulsé à Stamford Bridge et impuissant face à Chelsea, Bradley Barcola a vécu un nouveau match cauchemardesque avec Liverpool."
+    ],
+    "key_points": [
+      "Expulsé à Stamford Bridge et impuissant face à Chelsea, Bradley Barcola a vécu un nouveau match cauchemardesque avec Liverpool."
+    ],
+    "telegram_summary": "Expulsé à Stamford Bridge et impuissant face à Chelsea, Bradley Barcola a vécu un nouveau match cauchemardesque avec Liverpool.",
+    "link": "https://www.onzemondial.com/premier-league/liverpool-carton-rouge-zero-tir-cadre-le-match-cauchemardesque-de-barcola-face-a-chelsea-1013373",
+    "source_url": "https://www.onzemondial.com/premier-league/liverpool-carton-rouge-zero-tir-cadre-le-match-cauchemardesque-de-barcola-face-a-chelsea-1013373",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3787b98b5f4bf338",
+    "published": "2026-12-05T15:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013373/412132/1200-L-liverpool-carton-rouge-zro-tir-cadr-le-match-cauchemardesque-de-barcola-face-chelsea.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013373/412132/1200-L-liverpool-carton-rouge-zro-tir-cadr-le-match-cauchemardesque-de-barcola-face-chelsea.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "87e5aeb7df9a4218",
@@ -1174,7 +1278,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1249,7 +1353,7 @@
       "source": "ESPN News API",
       "article_id": "50677506",
       "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "published": "2026-12-05T15:01:52Z",
+      "published": "2026-12-05T15:23:13Z",
       "score": 0.25,
       "matched_terms": [
         "league",
@@ -1270,7 +1374,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1334,7 +1438,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1441,7 +1545,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1512,7 +1616,7 @@
         "English Premier League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1522,7 +1626,7 @@
   },
   {
     "slug": "cf7af5cd0d036177",
-    "title": "Le coup d'envoi de Manchester United-Coventry reporté après une manifestation de supporters ayant bloqué la route du bus mancunien",
+    "title": "Le coup d'envoi de Manchester United-Coventry retardé à cause d'une manifestation de supporters ayant bloqué la route du bus mancunien",
     "summary": "Avant-derniers de Premier League et actuellement relégables, les Red Devils font face à de vives contestations.",
     "summary_short": "Avant-derniers de Premier League et actuellement relégables, les Red Devils font face à de vives contestations.",
     "content": "Avant-derniers de Premier League et actuellement relégables, les Red Devils font face à de vives contestations.",
@@ -1604,7 +1708,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1968,7 +2072,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2062,7 +2166,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2171,7 +2275,7 @@
       "source": "ESPN News API",
       "article_id": "50677506",
       "url": "https://www.espn.com/soccer/story/_/id/50677506/premier-league-live-updates-chelsea-liverpool-manchester-united",
-      "published": "2026-12-05T15:01:52Z",
+      "published": "2026-12-05T15:23:13Z",
       "score": 0.25,
       "matched_terms": [
         "league",
@@ -2192,7 +2296,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-05T15:10:23.765579+00:00"
+      "checked_at": "2026-12-05T15:39:59.243605+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2303,142 +2407,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "6cf88660c0aee7e9",
-    "title": "Hugh Jackman s’apprête à investir dans un club anglais",
-    "summary": "Une nouvelle star d’Hollywood pourrait prochainement débarquer dans le paysage du football anglais. Après Ryan Reynolds et Rob McElhenney, devenus propriétaires de Wrexham, c’est au tour de Hugh (…)",
-    "summary_short": "Une nouvelle star d’Hollywood pourrait prochainement débarquer dans le paysage du football anglais. Après Ryan Reynolds et Rob McElhenney, devenus propriétaires de Wrexham, c’est au tour de Hugh (…)",
-    "content": "Une nouvelle star d’Hollywood pourrait prochainement débarquer dans le paysage du football anglais. Après Ryan Reynolds et Rob McElhenney, devenus propriétaires de Wrexham, c’est au tour de Hugh (…)",
-    "paragraphs": [
-      "Une nouvelle star d’Hollywood pourrait prochainement débarquer dans le paysage du football anglais. Après Ryan Reynolds et Rob McElhenney, devenus propriétaires de Wrexham, c’est au tour de Hugh (…)"
-    ],
-    "key_points": [
-      "Une nouvelle star d’Hollywood pourrait prochainement débarquer dans le paysage du football anglais.",
-      "Après Ryan Reynolds et Rob McElhenney, devenus propriétaires de Wrexham, c’est au tour de Hugh (…)"
-    ],
-    "telegram_summary": "Une nouvelle star d’Hollywood pourrait prochainement débarquer dans le paysage du football anglais. Après Ryan Reynolds et Rob McElhenney, devenus propriétaires de Wrexham, c’est au tour de Hugh (…)",
-    "link": "https://www.footmercato.net/a9035165494472348479-hugh-jackman-sapprete-a-investir-dans-un-club-anglais",
-    "source_url": "https://www.footmercato.net/a9035165494472348479-hugh-jackman-sapprete-a-investir-dans-un-club-anglais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6cf88660c0aee7e9",
-    "published": "2026-12-05T11:46:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumthree341471.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumthree341471.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4ff88b3ffa125ba9",
-    "title": "Burn extends Newcastle deal until summer of 2028",
-    "summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
-    "summary_short": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
-    "content": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
-    "paragraphs": [
-      "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028."
-    ],
-    "key_points": [
-      "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028."
-    ],
-    "telegram_summary": "Newcastle United captain Dan Burn signs a new contract with the club until the summer of 2028.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwzr50y6yj8do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ff88b3ffa125ba9",
-    "published": "2026-12-05T11:41:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b23a/live/8ec96110-f09d-11f1-b498-15026952acad.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b23a/live/8ec96110-f09d-11f1-b498-15026952acad.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "8f29714ef8946111",
-    "title": "Rennes : fumée blanche, le staff de Walid Regragui se précise, un homme bien connu du club en adjoint",
-    "summary": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
-    "summary_short": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
-    "content": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
-    "paragraphs": [
-      "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise."
-    ],
-    "key_points": [
-      "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise."
-    ],
-    "telegram_summary": "Alors que le Stade Rennais se cherche encore un entraîneur, Walid Regragui semble tenir la corde pour succéder à Franck Haise.",
-    "link": "https://www.onzemondial.com/ligue-1/rennes-fumee-blanche-le-staff-de-walid-regragui-se-precise-un-homme-bien-connu-du-club-en-adjoint-1013337",
-    "source_url": "https://www.onzemondial.com/ligue-1/rennes-fumee-blanche-le-staff-de-walid-regragui-se-precise-un-homme-bien-connu-du-club-en-adjoint-1013337",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f29714ef8946111",
-    "published": "2026-12-05T11:24:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013337/412122/1200-L-rennes-fume-blanche-le-staff-de-walid-regragui-se-prcise-un-homme-bien-connu-du-club-en-adjoint.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013337/412122/1200-L-rennes-fume-blanche-le-staff-de-walid-regragui-se-prcise-un-homme-bien-connu-du-club-en-adjoint.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "17cc5917184d4859",
-    "title": "Droits TV : Daniel Riolo tranche en faveur de Disney+ et met en garde la LFP contre un nouveau fiasco",
-    "summary": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
-    "summary_short": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
-    "content": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
-    "paragraphs": [
-      "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France."
-    ],
-    "key_points": [
-      "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France."
-    ],
-    "telegram_summary": "Sur les ondes de RMC, Daniel Riolo a donné son avis concernant les droits télé du championnat de France.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-daniel-riolo-tranche-en-faveur-de-disney-et-met-en-garde-la-lfp-contre-un-nouveau-fiasco-548028.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-daniel-riolo-tranche-en-faveur-de-disney-et-met-en-garde-la-lfp-contre-un-nouveau-fiasco-548028.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17cc5917184d4859",
-    "published": "2026-12-05T11:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143947-4547.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143947-4547.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
