@@ -145,7 +145,7 @@ Deno.test("campaign occurrence identity and rotations are deterministic",async()
  eq(campaignItems(items,"random",1,slot),campaignItems(items,"random",100,slot));
 });
 Deno.test("campaign slots ignore stale runs and snapshot targets never expand silently",()=>{
- const clock=Date.parse("2026-12-02T08:10:00Z"),c={status:"active",rights_ack:true,next_at:"2026-12-02T08:00:00Z"};
+ const clock=Date.parse("2026-12-02T08:10:00Z"),c={status:"active",rights_ack:true,next_at:"2026-12-02T08:00:00Z",schedule:parseCampaignSchedule("quotidien 08:00",clock-3600000)!};
  eq(campaignSlot(c,clock),"due");eq(campaignSlot(c,clock+6*60000),"missed");eq(campaignSlot({...c,status:"paused"},clock),"inactive");
  const config={id:"list",mode:"simple",owner_id:1,targets:[inventory[0].chat_id]},l={...config,active:true,targets:inventory.slice(0,2).map(x=>x.chat_id)};
  eq(campaignTargetsValid(config,l,inventory),true);
@@ -641,4 +641,24 @@ Deno.test("scheduled one-off jobs require a fresh due preflight before first sen
  eq(scheduledPreflightNeeded(j,clock),true);
  for(const bad of [{...j,cursor:1},{...j,stats:{...j.stats,due_rechecked:true}},{...j,stats:{...j.stats,campaign_id:"x"}},{...j,stats:{...j.stats,completed:[0]}},{...j,stats:{...j.stats,failed_tasks:[0]}},{...j,stats:{...j.stats,scheduled_at:"invalid"}}])eq(scheduledPreflightNeeded(bad,clock),false);
  eq(scheduledPreflightNeeded(j,clock-1),false);
+});
+
+import {validCampaignSchedule,campaignJobConflict} from "./cinex-campaign.ts";
+Deno.test("malformed recurring schedules fail closed, including excessive frequency and unknown rotation",()=>{
+ const clock=Date.parse("2026-12-05T00:00:00Z"),s=parseCampaignSchedule("quotidien 08:00,18:00",clock)!;
+ eq(validCampaignSchedule(s),true);
+ for(const bad of [{...s,times:["08:00","08:10"]},{...s,times:["08:00","08:00"]},{...s,times:["00:15","23:45"]},{...s,rotation:"unknown"},{...s,frequency:"weekly",days:[1,7]},{...s,end:"2026-12-04"},{...s,visibilityHours:48}]){eq(validCampaignSchedule(bad as any),false);eq(nextCampaignOccurrence(bad as any,clock),null);}
+ eq(campaignSlot({status:"active",rights_ack:false,next_at:"2026-12-05T08:00:00Z",schedule:s},clock),"invalid");
+});
+Deno.test("campaigns on shared channels block adjacent slots and outstanding jobs, not unrelated channels",()=>{
+ const clock=Date.parse("2026-12-05T08:00:00Z"),slot=new Date(clock).toISOString();
+ const a={id:"a",status:"active",target_ids:["x"],schedule:parseCampaignSchedule("quotidien 08:00",clock-3600000)!};
+ const b={...a,id:"b",schedule:parseCampaignSchedule("quotidien 08:10",clock-3600000)!};
+ eq(campaignConflict(a,b,clock-3600000),true);
+ eq(campaignConflict(a,{...b,schedule:parseCampaignSchedule("quotidien 08:15",clock-3600000)!},clock-3600000),false);
+ const job={state:"running",stats:{campaign_id:"b",campaign_slot:new Date(clock-86400000).toISOString()},config:{targets:["x"]}};
+ eq(campaignJobConflict({targets:["x"]},job,slot,clock),true);
+ eq(campaignJobConflict({targets:["y"]},job,slot,clock),false);
+ eq(campaignJobConflict({targets:["x"]},{...job,state:"cancelled"},slot,clock),false);
+ eq(campaignJobConflict({targets:["x"]},{...job,state:"complete",stats:{...job.stats,campaign_slot:new Date(clock-10*60000).toISOString()}},slot,clock),true);
 });
