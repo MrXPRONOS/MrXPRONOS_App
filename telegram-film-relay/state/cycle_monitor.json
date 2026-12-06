@@ -1,18 +1,18 @@
 {
-  "last_run_id": "47623092580",
-  "last_checked": "2026-12-06T08:39:30.345814+00:00",
+  "last_run_id": "47697918997",
+  "last_checked": "2026-12-06T20:32:33.091597+00:00",
   "status": "category_failed",
   "verification": "failed",
   "verified_posts": 0,
   "empty_streak": 0,
   "alert": true,
   "outcomes": {
-    "films": "success",
+    "films": "failure",
     "series": "failure",
-    "desir": "success",
-    "comedie": "success",
-    "anime": "failure",
-    "action": "failure"
+    "desir": "skipped",
+    "comedie": "skipped",
+    "anime": "skipped",
+    "action": "skipped"
   },
   "catalogues": {
     "series": {
