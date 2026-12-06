@@ -2,7 +2,7 @@ import { fold, searchLists, paginate, stateLabel, theme, expectedRange, prefligh
 import { cleanText, cleanTextDetailed, remapFormatting, styledEntities, normalizeSignatures, extractMetadata } from "./cinex-text.ts";
 export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner, durableNotice, drainNotices } from "./cinex-control.ts";
-import { labelsFor, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
+import { historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
 import { createRelayEngine, validRelayItem, relaySourceMatches } from "./cinex-relay.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
@@ -324,7 +324,7 @@ async function selectChannels(api:Api,s:R,page:number){
  await say(api,s.owner_id,"Canaux : "+selected.size+" sélectionnés\nPage "+(page+1)+"/"+Math.max(1,Math.ceil(all.length/size)),kb([...opts,[btn("◀",action(s,"channels",String(Math.max(0,page-1)))),btn("▶",action(s,"channels",String(page+1)))],[btn("🔍 Rechercher",action(s,"search")),btn("Thème",action(s,"theme")),btn("Visibilité",action(s,"visibility"))],[btn("Tout sélectionner ("+all.length+")",action(s,"bulkadd",String(page))),btn("Retirer les résultats",action(s,"bulkremove",String(page)))],[btn("Effacer les filtres",action(s,"clearsearch"))],[btn("Vider la sélection",action(s,"none"))],[btn("✅ Valider",action(s,"back"))]]));
 }
 function classify(m:R){
- if(m.photo?.length){const f=m.photo.at(-1);return {kind:"poster",file:f.file_id,unique:f.file_unique_id};}
+ const cover=media(m);if(cover?.kind==="poster")return cover.media_type==="document"?{...cover,method:"sendDocument"}:cover;
  const other=["animation","audio","video_note"].find(k=>!!m[k]);
  if(other){const f=media(m);if(!f)return null;return {...f,kind:"video",method:other==="animation"?"sendAnimation":other==="audio"?"sendAudio":"sendVideoNote"};}
  if(m.video||m.document){if(!media(m))return null;const f=m.video||m.document;const video=!!m.video||String(f.mime_type||"").startsWith("video/")||/\.(mp4|mkv|avi|mov|webm|m4v)$/i.test(f.file_name||"");
@@ -353,7 +353,7 @@ function assertContent(items:R[],l:R){
  for(const i of items)content(i,l,i.kind==="text"?4096:1024);
  if(l.channel_profiles){for(const id of l.targets){const profile=channelProfileConfig(l,id);for(const i of bundleDraft(l)?smartGroups(items,true).map(g=>g.poster):items)content(i,profile,i.kind==="text"?4096:1024);}}
 }
-export function group(items:R[],ordered=false){
+export function group(items:R[],ordered=true){
  const groups:R[]=[];let current:R|null=null;
  for(const i of [...items].sort((a,b)=>a.id-b.id)){
   if(i.kind==="poster"){current={poster:i,videos:[]};groups.push(current);}
@@ -374,18 +374,24 @@ export function assignDraftLabels(items:R[],posterId:string,raw:string){
  const manual_labels=labels.map((l,i)=>({label:l.label,unique:g.videos[i].unique,message:g.videos[i].id}));
  return items.map(i=>String(i.id)===posterId?{...i,manual_labels}:i);
 }
-export function smartGroups(items:R[],ordered=false):R[]{
- const gs=group(items,ordered);
- return gs.map(g=>{
-  if(!g.videos.length||g.videos.length>40)throw new Review("Une affiche doit avoir de 1 à 40 vidéos.");
-  let ids;
-  try{
-   ids=ordered?sequentialArchiveLabels(draftArchiveGroup(g)):labelsFor(draftArchiveGroup(g));
-  }catch(e){throw new Review(e instanceof Error?e.message:"Association affiche/vidéo incertaine.");}
-  const pairs=g.videos.map((v:R,i:number)=>({...v,verified_label:ids[i].label,verified_kind:ids[i].kind}));
-  if(!ordered)pairs.sort((a:R,b:R)=>String(a.verified_label).localeCompare(String(b.verified_label),"fr",{numeric:true}));
-  return {...g,videos:pairs};
+// Owner-selected groups always follow the input order, independent of duration,
+// inferred category, captions, filenames or optional numbering.
+export function smartGroups(items:R[],_ordered=true):R[]{
+ return group(items,true).map(g=>{
+  if(!g.videos.length||g.videos.length>40)throw new Review("Ajoute de 1 à 40 fichiers après chaque affiche.");
+  const ids=sequentialArchiveLabels(draftArchiveGroup(g));
+  return {...g,videos:g.videos.map((v:R,i:number)=>({...v,verified_label:ids[i].label,verified_kind:ids[i].kind}))};
  });
+}
+// Old non-permanent jobs may already have receipts keyed by the former sorted
+// task order. Only reproduce that order where it was valid; no title rejection.
+function existingLegacyGroups(items:R[]):R[]{
+ try{return group(items,false).map(g=>{
+  const ids=historicalPublicationLabels(draftArchiveGroup(g));
+  const pairs=g.videos.map((v:R,i:number)=>({...v,verified_label:ids[i].label,verified_kind:ids[i].kind}));
+  pairs.sort((a:R,b:R)=>String(a.verified_label).localeCompare(String(b.verified_label),"fr",{numeric:true}));
+  return {...g,videos:pairs};
+ });}catch{return smartGroups(items);}
 }
 export function missingNumbers(labels:string[]){
  const groups=new Map<string,number[]>();
@@ -414,7 +420,7 @@ async function sendItem(api:Api,chat:any,i:R,l:R,markup?:R){
   if(!c.text)throw new Review("Texte vide après nettoyage.");
   return api("sendMessage",{chat_id:chat,text:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{entities:c.entities}),disable_web_page_preview:true,disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
  }
- const method=i.kind==="poster"?"sendPhoto":i.method||"sendDocument",params:Record<string,string>={sendPhoto:"photo",sendVideo:"video",sendDocument:"document",sendAnimation:"animation",sendAudio:"audio",sendVideoNote:"video_note"};
+ const method=i.kind==="poster"?(i.media_type==="document"?"sendDocument":"sendPhoto"):i.method||"sendDocument",params:Record<string,string>={sendPhoto:"photo",sendVideo:"video",sendDocument:"document",sendAnimation:"animation",sendAudio:"audio",sendVideoNote:"video_note"};
  const param=params[method];if(!param||!i.file)throw new Review("Type de fichier non autorisé.");
  if(method==="sendVideoNote"&&c.text)throw new Review("Une note vidéo ne peut pas contenir de description.");
  return api(method,{chat_id:chat,[param]:i.file,...(method==="sendVideoNote"?{}:{caption:c.text,...(c.parse_mode?{parse_mode:c.parse_mode}:{caption_entities:c.entities})}),disable_notification:l.silent,...(markup?{reply_markup:markup}:{})});
@@ -432,7 +438,7 @@ export function verifyMessage(m:R,i:R,chat:any,markup?:R,l?:R){
  if(l){const expected=content(i,l,i.kind==="text"?4096:1024);const visible=expected.parse_mode?expected.text.replace(/<\/?(?:b|i|blockquote)>/g,"").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&amp;/g,"&"):expected.text;
  const actual=String(i.kind==="text"?m?.text??"":m?.caption??"");if(actual.replace(/\s+/g," ").trim()!==visible.replace(/\s+/g," ").trim())throw new Review("Texte Telegram différent du contenu validé.");}
  if(!m?.message_id||!eq(m.chat?.id,chat))throw new Review("Reçu Telegram non confirmé.");
- if(i.kind==="poster"&&!m.photo?.some((p:R)=>p.file_unique_id===i.unique))throw new Review("Affiche copiée non identique.");
+ if(i.kind==="poster"&&(!posterMatches(m,i.unique)||i.media_type==="document"&&m.document?.file_unique_id!==i.unique))throw new Review("Affiche copiée non identique.");
  if(["video","document"].includes(i.kind)){const f=i.method==="sendAnimation"?m.animation:i.method==="sendAudio"?m.audio:i.method==="sendVideoNote"?m.video_note:i.method==="sendVideo"?m.video:i.method==="sendDocument"?m.document:m.video||m.document;if(f?.file_unique_id!==i.unique||(i.size&&f.file_size!==i.size))throw new Review("Fichier copié non identique.");}
  if(markup){if(!verifiedUrlButtons(markup,m.reply_markup))throw new Review("Boutons, ordre ou couleurs non confirmés.");}
 }
@@ -708,7 +714,7 @@ export function tasks(j:R){
  const l=j.config,items=j.items;
  if(l.mode==="simple")return l.targets.flatMap((chat:any)=>items.map((item:R)=>({chat,kind:"simple",items:[item]})));
  const grouped=j.config.bundle_v2===true;
- const groups=smartGroups(items,grouped);
+ const groups=!grouped&&l.sequential_v1!==true?existingLegacyGroups(items):smartGroups(items);
  return groups.flatMap((g:R,i:number)=>[
   {kind:"archive_cover",g,i,chat:l.archive_chat},
   ...g.videos.map((_:R,n:number)=>({kind:"archive_video",g,i,n,chat:l.archive_chat})),
@@ -1084,7 +1090,7 @@ async function queueDraft(api:Api,uid:number,s:R,auto:boolean,massConfirmed=fals
    }
    assertContent(p.items,config);preflightTargets(config);
    // Session nonce doubles as job UUID: duplicate callback cannot create another job.
-   const created=await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...config,...(bundleDraft(config)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
+   const created=await db("jobs",{on_conflict:"id"},"POST",{id:s.nonce,owner_id:uid,list_id:p.list.id,config:{...config,...(config.mode==="smart"?{sequential_v1:true}:{}),...(bundleDraft(config)?{bundle_v2:true}:{})},items:p.items,state:"queued",run_at:now(),stats:{phase:"preflight",preflight_cursor:0,scheduled_at:p.run_at||null,...(auto?{auto_confirm:true}:{})}},"resolution=ignore-duplicates,return=representation");
     if(created.length){
      await recordListUsage(uid,config);
      if(p.run_at&&/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:00\.000Z$/.test(p.run_at))try{await db("settings",{on_conflict:"key"},"POST",{key:"last_schedule_time:"+uid,value:p.run_at.slice(11,16)},"resolution=merge-duplicates,return=minimal");}catch{console.warn("cinex_last_schedule_not_saved");}
@@ -1101,7 +1107,7 @@ async function preview(api:Api,s:R){
  const l=s.payload.list,items=s.payload.items||[];
  try{assertContent(items,l);}catch(e){
   if(!(e instanceof Review))throw e;
-  await say(api,s.owner_id,"⚠️ Diffusion bloquée jusqu’à correction : "+e.message+"\nTu peux examiner chaque contenu, corriger sa description ou confirmer manuellement les associations. Aucun envoi n’a eu lieu.",kb([...(items.length?[[btn("Examiner les contenus",action(s,"inspect","0"))]]:[]),...(l.mode==="smart"&&items.some((i:R)=>i.kind==="poster")?[[btn("Associations manuelles",action(s,"manualgroups","0"))]]:[]),[btn("Ajouter des contenus",action(s,"resume"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("Annuler","pub:cancel")]]));return;
+  await say(api,s.owner_id,"⚠️ Diffusion bloquée jusqu’à correction : "+e.message+"\nTu peux ajouter les fichiers manquants ou retirer un contenu. Aucun envoi n’a eu lieu.",kb([...(items.length?[[btn("Examiner les contenus",action(s,"inspect","0"))]]:[]),[btn("Ajouter des contenus",action(s,"resume"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("Annuler","pub:cancel")]]));return;
  }
  if(s.payload.relay_card_id&&items.length===1&&items[0].relay_source){
   const i=items[0],all=await channels(),names=all.filter(c=>l.targets.some((id:unknown)=>eq(id,c.chat_id))).map(c=>c.title);
@@ -1342,7 +1348,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(s?.state==="preview"){await preview(api,s);return true;}
   if(s?.state==="smart_choose"){await contentListMenu(api,s);return true;}
   if(s?.state==="smart_collect"){await say(api,uid,"Contenu conservé. Continue ou choisis la destination.",kb([[btn("Choisir la destination",action(s,"cfdone"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("Annuler","pub:cancel")]]));return true;}
-  if(s?.state==="collect"){await say(api,uid,"Brouillon conservé. Continue ou prévisualise.",kb([[btn("Prévisualiser",action(s,"finish")),btn("Sauver le brouillon",action(s,"savedraft"))]]));return true;}
+  if(s?.state==="collect"){await say(api,uid,"Brouillon conservé. Continue ou termine.",kb([...(bundleDraft(s.payload.list)?[[btn("✅ Terminer et publier (droits confirmés)",action(s,"fastdone"))]]:[]),[btn("Prévisualiser",action(s,"finish")),btn("Sauver le brouillon",action(s,"savedraft"))],[btn("Annuler","pub:cancel")]]));return true;}
   if(s?.state==="draft_targets"){await draftTargets(api,s);return true;}
   if(s?.state==="edit"){await editPanel(api,s);return true;}
   if(s?.state==="schedule"){await showSchedule(api,s);return true;}
@@ -1695,24 +1701,24 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
    }
   }
   if(op==="discard"&&s.state!=="idle"){await change(s,"idle",{},true);await say(api,uid,"Brouillon abandonné.");await showLists(api,uid);return true;}
-  if(op==="fastdone"&&s.state==="collect"&&p.fast_film===true&&p.list.film_entry===true){
+  if(op==="fastdone"&&s.state==="collect"&&bundleDraft(p.list)){
    try{assertContent(p.items||[],p.list);}catch{ s=await change(s,"preview",p);await preview(api,s);return true; }
    return queueDraft(api,uid,s,true);
   }
   if(op==="finish"&&s.state==="collect"){if(p.campaign_intent){await campaignEngine.start(api,s);return true;}s=await change(s,"preview",p);await preview(api,s);return true;}
   if(op==="campaignstart"&&["preview","campaign_review"].includes(s.state)){await campaignEngine.start(api,s);return true;}
   if(op==="campaignok"&&s.state==="campaign_review"){await campaignEngine.confirm(api,uid,s);return true;}
-  if(op==="resume"&&s.state==="preview"){s=await change(s,"collect",p);await say(api,uid,"Tu peux ajouter du contenu.",kb([[btn("Prévisualiser",action(s,"finish"))]]));return true;}
+  if(op==="resume"&&s.state==="preview"){s=await change(s,"collect",p);await say(api,uid,"Tu peux ajouter du contenu.",kb([...(bundleDraft(p.list)?[[btn("✅ Terminer et publier (droits confirmés)",action(s,"fastdone"))]]:[]),[btn("Prévisualiser",action(s,"finish"))],[btn("Sauver le brouillon",action(s,"savedraft")),btn("Annuler","pub:cancel")]]));return true;}
   if(["draftclean","draftstyle"].includes(op)&&s.state==="preview"){const k=op==="draftclean"?"clean":"style";s=await change(s,"preview",{...p,list:{...p.list,[k]:!p.list[k]},mass_confirmed:false});await preview(api,s);return true;}
   if(op==="inspect"&&s.state==="preview"&&p.relay_card_id){const item=p.items[0];if(!validRelayItem(item,p.list))throw new Review("Fiche de relais invalide.");await sendItem(api,uid,item,p.list,simpleMarkup(item,p.list));await preview(api,s);return true;}
    if(op==="inspect"&&s.state==="preview"){const ix=Math.max(0,Math.min(p.items.length-1,Number(v)||0)),item=p.items[ix];await say(api,uid,"Contenu "+(ix+1)+"/"+p.items.length,kb([[btn("◀",action(s,"inspect",String(Math.max(0,ix-1)))),btn("▶",action(s,"inspect",String(Math.min(p.items.length-1,ix+1))))],[btn("Retirer ce contenu",action(s,"removeitem",String(item.id))),btn("Modifier son texte",action(s,"edittext",String(item.id)))],...(p.list.mode==="smart"&&item.kind==="poster"?[[btn("Nombre attendu d’épisodes/parties",action(s,"expected",String(item.id)))],[btn("Associer manuellement",action(s,"manualgroup",String(item.id)))]]:[]),[btn("Retour à l’aperçu",action(s,"preview"))]]));await sendItem(api,uid,item,p.list,item.custom_buttons?.length?kb(item.custom_buttons.map((b:R)=>[b])):undefined);return true;}
   if(op==="manualgroups"&&s.state==="preview"&&p.list.mode==="smart"){
-   let gs:R[];try{gs=group(p.items,bundleDraft(p.list));}catch(e){await say(api,uid,e instanceof Review?e.message:"Ordre des contenus invalide.",kb([[btn("Retour",action(s,"preview"))]]));return true;}
+   let gs:R[];try{gs=group(p.items,true);}catch(e){await say(api,uid,e instanceof Review?e.message:"Ordre des contenus invalide.",kb([[btn("Retour",action(s,"preview"))]]));return true;}
    const pg=paginate(gs,Number(v)||0,10);
    await say(api,uid,"Choisis l’affiche dont tu as vérifié toutes les vidéos.",kb([...pg.rows.map(g=>[btn(shorten(g.poster.raw||"Affiche",45)+" · "+g.videos.length+" vidéo(s)",action(s,"manualgroup",String(g.poster.id)))]),[...(pg.page>0?[btn("◀",action(s,"manualgroups",String(pg.page-1)))]:[]),...(pg.page+1<pg.pages?[btn("▶",action(s,"manualgroups",String(pg.page+1)))]:[]),btn("Retour",action(s,"preview"))]]));return true;
   }
   if(op==="manualgroup"&&s.state==="preview"&&p.list.mode==="smart"){
-   const g=group(p.items,bundleDraft(p.list)).find(x=>String(x.poster.id)===v);if(!g||!g.videos.length)throw new Review("Ajoute les vidéos de cette affiche.");
+   const g=group(p.items,true).find(x=>String(x.poster.id)===v);if(!g||!g.videos.length)throw new Review("Ajoute les vidéos de cette affiche.");
    const lines=g.videos.map((x:R,i:number)=>(i+1)+". "+shorten(x.raw?.split("\n")[0]||x.name||"Sans titre",70));
    s=await change(s,"manual_labels",{...p,manual_id:v},true);
    await say(api,uid,"Affiche : "+shorten(g.poster.raw||"Sans titre",100)+"\n"+lines.join("\n")+"\nAprès vérification, envoie un libellé par vidéo dans cet ordre : Film, ou Partie 1, Partie 2, ou S01E01, S01E02. /annuler pour revenir.",kb([[btn("Retour",action(s,"manualback"))]]));return true;
@@ -1742,7 +1748,7 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
   if(op==="signatures"){await change(s,"signatures",p);await say(api,uid,"Signatures actuelles : "+(normalizeSignatures(p.cleanup_signatures).join("\n")||"aucune")+"\nEnvoie une signature exacte par ligne ; - pour vider ; /annuler pour conserver. Les crédits restent protégés.");return true;}
   if(op==="name"){await change(s,"name",p);await say(api,uid,"Envoie le nouveau nom.");return true;}
   if(op==="type"){await say(api,uid,"Choisis le type de liste",kb([[btn("Simple",action(s,"mode","simple"))],[btn("Intelligente",action(s,"mode","smart"))]]));return true;}
-  if(op==="mode"&&["simple","smart"].includes(v)){if(p.campaign_create&&v!=="simple")throw new Review("Les campagnes utilisent une liste simple.");s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.content_first_items?null:p.hours||24):null});await editPanel(api,s);return true;}
+  if(op==="mode"&&["simple","smart"].includes(v)){if(p.campaign_create&&v!=="simple")throw new Review("Les campagnes utilisent une liste simple.");s=await change(s,"edit",{...p,mode:v,clean:v==="smart",style:v==="smart",archive_chat:v==="simple"?null:p.archive_chat,hours:v==="smart"?(p.mode==="smart"?p.hours||null:null):null});await editPanel(api,s);return true;}
   if(op==="autoname"){
    const name=suggestedListName(p.targets,await channels(),await lists(uid));s=await change(s,"edit",{...p,name});await editPanel(api,s);return true;
   }
@@ -1823,13 +1829,13 @@ export async function handlePublish(update:R,api:Api):Promise<boolean>{
  if(s.state==="collect"&&!cb){
   if(cmd==="/annuler"||cmd==="/annuler_archivage"||txt==="❌ Annuler"){await say(api,uid,"Abandonner le brouillon ?",kb([[btn("Confirmer",action(s,"discard")),btn("Conserver","pub:keepdraft")]]));return true;}
   if(cmd.startsWith("/bouton ")){const parts=cmd.slice(8).split("|").map(x=>x.trim());if(parts.length!==2||!parts[0]||parts[0].length>60||!/^https:\/\/[^\s]+$/.test(parts[1]))throw new Review("Format : /bouton Nom | https://adresse");const items=s.payload.items||[];if(s.payload.list.mode!=="simple"||!items.length)throw new Review("Ajoute un contenu dans une liste simple avant le bouton.");const i=items[items.length-1],buttons=i.custom_buttons||[];if(buttons.length>=8)throw new Review("Maximum 8 boutons personnalisés.");await change(s,"collect",{...s.payload,items:[...items.slice(0,-1),{...i,custom_buttons:[...buttons,{text:parts[0],url:parts[1]}]}]});await say(api,uid,"Bouton ajouté au dernier message.");return true;}
-  if(cmd==="/terminer"||txt==="✅ Terminer et archiver"){if(s.payload.campaign_intent){await campaignEngine.start(api,s);return true;}s=await change(s,"preview",s.payload);await preview(api,s);return true;}
+  if(cmd==="/terminer"||txt==="✅ Terminer et archiver"){if(s.payload.campaign_intent){await campaignEngine.start(api,s);return true;}if(bundleDraft(s.payload.list)){try{assertContent(s.payload.items||[],s.payload.list);}catch{s=await change(s,"preview",s.payload);await preview(api,s);return true;}return queueDraft(api,uid,s,true);}s=await change(s,"preview",s.payload);await preview(api,s);return true;}
   if(cmd.startsWith("/"))return false;
   const i=normalizedItem(m);if(!i){await say(api,uid,archiveMediaDiagnostic(m,false)||"Message non pris en charge.");return true;}
   const items=s.payload.items||[];if(items.some((x:R)=>x.id===i.id))return true;
   if(items.length>=160){await say(api,uid,"160 messages maximum par lot. Termine ou annule.");return true;}
   s=await change(s,"collect",{...s.payload,items:[...items,i]});
-  if(items.length===0)await say(api,uid,"Contenu reçu. Continue ou termine.",kb(s.payload.fast_film?[[btn("✅ Terminer et publier (droits confirmés)",action(s,"fastdone"))],[btn("Aperçu facultatif",action(s,"finish")),btn("Annuler","pub:cancel")]]:[[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));
+  if(items.length===0)await say(api,uid,"Contenu reçu. Continue ou termine.",kb(bundleDraft(s.payload.list)?[[btn("✅ Terminer et publier (droits confirmés)",action(s,"fastdone"))],[btn("Aperçu facultatif",action(s,"finish")),btn("Annuler","pub:cancel")]]:[[btn("✅ Prévisualiser / terminer",action(s,"finish"))],[btn("Annuler","pub:cancel")]]));
   return true;
  }
  return false;
