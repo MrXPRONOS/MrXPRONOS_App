@@ -1,14 +1,14 @@
-import { groupItems, labelsFor } from "./cinex-archive.ts";
+import { groupItems, labelsFor, historicalPublicationLabels, posterMatches, imageDocument } from "./cinex-archive.ts";
 function equal(a:unknown,b:unknown){if(JSON.stringify(a)!==JSON.stringify(b))throw Error(JSON.stringify({actual:a,expected:b}));}
 function item(n:number,kind:string,caption:string,chat="-1001000000001",name=""){return {owner_message:n,source_message:n,source_chat:chat,unique:"u"+n,kind,caption,name};}
 function fails(f:()=>unknown){let error=false;try{f();}catch{error=true;}if(!error)throw Error("expected rejection");}
-Deno.test("single film, exact title",()=>{const p=item(1,"poster","Le Voyageur"),v=item(2,"video","Le Voyageur");equal(labelsFor({poster:p,videos:[v]}).map(x=>x.label),["Film"]);});
-Deno.test("one unpinned cover, five film parts, no range required",()=>{const p=item(1,"poster","Saga Voyage");const vs=Array.from({length:5},(_,i)=>item(i+2,"video","Saga Voyage "+(i+1)));equal(labelsFor({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4","Partie 5"]);});
-Deno.test("range 1 to 5",()=>{const p=item(1,"poster","Saga Voyage 1 à 5");equal(labelsFor({poster:p,videos:[item(2,"video","Saga Voyage 1"),item(3,"video","Saga Voyage 5")]}).map(x=>x.label),["Partie 1","Partie 5"]);});
-Deno.test("season episodes",()=>{const p=item(1,"poster","Le Voyageur Saison 1");equal(labelsFor({poster:p,videos:[item(2,"video","Le Voyageur S01E01"),item(3,"video","Le Voyageur Episode 2")]}).map(x=>x.label),["S01E01","S01E02"]);});
+Deno.test("single film, exact title",()=>{const p=item(1,"poster","Le Voyageur"),v=item(2,"video","Le Voyageur");equal(historicalPublicationLabels({poster:p,videos:[v]}).map(x=>x.label),["Film"]);});
+Deno.test("one unpinned cover, five film parts, no range required",()=>{const p=item(1,"poster","Saga Voyage");const vs=Array.from({length:5},(_,i)=>item(i+2,"video","Saga Voyage "+(i+1)));equal(historicalPublicationLabels({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4","Partie 5"]);});
+Deno.test("range 1 to 5",()=>{const p=item(1,"poster","Saga Voyage 1 à 5");equal(historicalPublicationLabels({poster:p,videos:[item(2,"video","Saga Voyage 1"),item(3,"video","Saga Voyage 5")]}).map(x=>x.label),["Partie 1","Partie 5"]);});
+Deno.test("season episodes",()=>{const p=item(1,"poster","Le Voyageur Saison 1");equal(historicalPublicationLabels({poster:p,videos:[item(2,"video","Le Voyageur S01E01"),item(3,"video","Le Voyageur Episode 2")]}).map(x=>x.label),["S01E01","S01E02"]);});
 Deno.test("never mix sources or duplicate forward",()=>{const a=item(1,"poster","A"),b=item(2,"video","A"),c=item(3,"video","C","-1001000000002"),d=item(4,"poster","D"),e=item(5,"video","D");const plan=groupItems([e,b,a,c,d,b]);equal(plan.groups.map(g=>g.videos.length),[1,1]);equal(plan.orphans.length,1);});
-Deno.test("ambiguous groups are rejected",()=>{const p=item(1,"poster","Le Voyageur");fails(()=>labelsFor({poster:p,videos:[item(2,"video","Autre film")]}));fails(()=>labelsFor({poster:p,videos:[item(2,"video","Le Voyageur"),item(3,"video","Le Voyageur")]}));fails(()=>labelsFor({poster:p,videos:[item(2,"video","Le Voyageur Partie 1"),item(3,"video","Le Voyageur Partie 1")]}));});
-Deno.test("owner selection permits unnamed adjacent single file",()=>{equal(labelsFor({poster:item(1,"poster","Le Voyageur"),videos:[item(2,"video","")]}).map(x=>x.label),["Film"]);});
+Deno.test("ambiguous groups are rejected",()=>{const p=item(1,"poster","Le Voyageur");fails(()=>historicalPublicationLabels({poster:p,videos:[item(2,"video","Autre film")]}));fails(()=>historicalPublicationLabels({poster:p,videos:[item(2,"video","Le Voyageur"),item(3,"video","Le Voyageur")]}));fails(()=>historicalPublicationLabels({poster:p,videos:[item(2,"video","Le Voyageur Partie 1"),item(3,"video","Le Voyageur Partie 1")]}));});
+Deno.test("owner selection permits unnamed adjacent single file",()=>{equal(historicalPublicationLabels({poster:item(1,"poster","Le Voyageur"),videos:[item(2,"video","")]}).map(x=>x.label),["Film"]);});
 
 import {archivePermissions,manualArchiveLabels} from "./cinex-archive.ts";
 import {missingArchiveLabels} from "./cinex-manager-ui.ts";
@@ -24,8 +24,8 @@ Deno.test("manual association is bound to exact video identities and labels",()=
  fails(()=>manualArchiveLabels(g,"Film"));fails(()=>manualArchiveLabels(g,"Partie 1,Partie 1"));
  fails(()=>manualArchiveLabels({poster:p,videos:[vs[0],{...vs[1],source_chat:"-1001000000002"}]},"Partie 1, Partie 2"));
  const manual_labels=vs.map((v,i)=>({unique:v.unique,message:v.source_message,label:"Partie "+(i+1)}));
- equal(labelsFor({poster:{...p,manual_labels},videos:vs}).map(x=>x.label),["Partie 1","Partie 2"]);
- fails(()=>labelsFor({poster:{...p,manual_labels},videos:vs.slice().reverse()}));
+ equal(historicalPublicationLabels({poster:{...p,manual_labels},videos:vs}).map(x=>x.label),["Partie 1","Partie 2"]);
+ fails(()=>historicalPublicationLabels({poster:{...p,manual_labels},videos:vs.slice().reverse()}));
 });
 Deno.test("missing numbers across seasons without assumed season lengths",()=>{
  equal(missingArchiveLabels(["S01E01","S01E03","S02E02","S02E04"]),["S01E02","S02E03"]);
@@ -51,15 +51,15 @@ Deno.test("existing duplicate URLs and all original labels are preserved",()=>{
 });
 
 Deno.test("FR language tag and timestamp filename do not block an exact caption",()=>{
- equal(labelsFor({poster:item(1,"poster","EXEMPLE"),videos:[item(2,"video","EXEMPLE FR","-1001000000001","video_2026-04-20_20-36-25_7630943496601337896.mp4")]}).map(x=>x.label),["Film"]);
+ equal(historicalPublicationLabels({poster:item(1,"poster","EXEMPLE"),videos:[item(2,"video","EXEMPLE FR","-1001000000001","video_2026-04-20_20-36-25_7630943496601337896.mp4")]}).map(x=>x.label),["Film"]);
 });
 Deno.test("explicit chapter range and corroborated release filenames",()=>{
  const p=item(1,"poster","SAGA EXEMPLE : CHAPITRE 1- 5");
  const vs=Array.from({length:5},(_,i)=>item(i+2,"video","","-1001000000001","Saga.Exemple.Chap."+(i+1)+" Release.Club.avi"));
- equal(labelsFor({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4","Partie 5"]);
- fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Other.Movie.Chap.5 Release.Club.avi"}]}));
- fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.6 Release.Club.avi"}]}));
- fails(()=>labelsFor({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.5 Different.Club.avi"}]}));
+ equal(historicalPublicationLabels({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3","Partie 4","Partie 5"]);
+ fails(()=>historicalPublicationLabels({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Other.Movie.Chap.5 Release.Club.avi"}]}));
+ fails(()=>historicalPublicationLabels({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.6 Release.Club.avi"}]}));
+ fails(()=>historicalPublicationLabels({poster:p,videos:[...vs.slice(0,4),{...vs[4],name:"Saga.Exemple.Chap.5 Different.Club.avi"}]}));
 });
 
 import {sequentialArchiveLabels,archiveButtons,replaceArchiveMarkup,exactProbe} from "./cinex-archive.ts";
@@ -469,4 +469,21 @@ Deno.test("blocked archive always exposes new lot and safe continuation",()=>{
  equal(actions({...base,state:"collecting"}),["arc:finish:aaaaaaaa","arc:stop:aaaaaaaa"]);
  equal(actions({...base,state:"complete"}),["arc:open"]);
  equal(actions({...base,state:"partial"}),["arc:new:aaaaaaaa"]);
+});
+
+Deno.test("all new archive paths accept blank covers and unrelated filenames without manual association",()=>{
+ const p=item(1,"poster",""),vs=[item(2,"video","Wrong title"),item(3,"video","","-1001000000001","random_file.mp4"),item(4,"video","Different")];
+ equal(labelsFor({poster:p,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3"]);
+ equal(labelsFor({poster:p,videos:[vs[0]]}).map(x=>x.label),["Film"]);
+ const stale={...p,manual_labels:[{unique:"old",message:2,label:"Film"}]};
+ equal(labelsFor({poster:stale,videos:vs}).map(x=>x.label),["Partie 1","Partie 2","Partie 3"]);
+});
+Deno.test("raster image sent as a document is a cover without caption, executable stays rejected",()=>{
+ const doc={document:{file_id:"f",file_unique_id:"cover",file_name:"affiche.png",mime_type:"image/png"}};
+ equal(imageDocument(doc),true);equal(media(doc)?.kind,"poster");equal(media(doc)?.media_type,"document");
+ equal(posterMatches(doc,"cover"),true);equal(posterMatches(doc,"other"),false);
+ equal(media({document:{...doc.document,file_name:"evil.exe"}}),null);
+ equal(media({document:{...doc.document,file_name:"file.mp4",mime_type:"video/mp4"}})?.kind,"video");
+ const items=[{...item(1,"poster",""),...media(doc)},{...item(2,"video","unrelated"),unique:"video"}];
+ equal(groupItems(items).groups.map(g=>g.videos.length),[1]);
 });
