@@ -668,7 +668,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   try{
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
    const old=archivePosterKeyboard(live,snapshot,p.unique);
-   if(!Array.isArray(live.reply_markup?.inline_keyboard)&&!Array.isArray(snapshot?.markup?.inline_keyboard))notes.push("Boutons historiques indisponibles : nouveaux boutons d’archive appliqués.");
+   if(!Array.isArray(live.reply_markup?.inline_keyboard)&&!(snapshot?.photo_unique===p.unique&&Array.isArray(snapshot?.markup?.inline_keyboard)))notes.push("Boutons historiques indisponibles : nouveaux boutons d’archive appliqués.");
    const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source),work.radar_url,work.radar_cover);
    const markup=replaceArchiveMarkup(old,publicButtons,selected),urls=publicButtons.flat().map(b=>b.url);
    if(!preservesKeyboard(old,markup)){
@@ -1035,7 +1035,7 @@ export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row
     return n;
    }
    const remaining=Array.isArray(current.payload.deferred)?current.payload.deferred.length:0;
-   const final=await d.cas(current,{state:remaining?"review":result.notes.some((n:string)=>!n.startsWith("Original conservé : verrou global de suppression actif."))?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
+   const final=await d.cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
    if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final,d.clock())===null)){
     if(remaining)await d.cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
     await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu,"archive:"+s.batch_id+":final:"+final.revision).catch(()=>console.warn("cinex_archive_notice_not_persisted"));
