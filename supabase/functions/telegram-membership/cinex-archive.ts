@@ -121,7 +121,8 @@ export function manualArchiveLabels(group:Row,raw:string):{kind:string,label:str
  if(new Set(out.map(x=>x.label)).size!==out.length||new Set(out.map(x=>x.kind)).size!==1||(out.length>1&&out[0].kind==="film"))throw new Review("Libellés dupliqués ou types mélangés.");
  return out;
 }
-export function labelsFor(group:Row):{kind:string,label:string}[]{
+// Historical task order compatibility only: never used to validate a new owner-selected group.
+export function historicalPublicationLabels(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
  if(p.manual_labels&&Array.isArray(p.manual_labels)){if(p.manual_labels.length!==vs.length||p.manual_labels.some((x:Row,i:number)=>x.unique!==vs[i].unique||!eq(x.message,vs[i].source_message)))throw new Review("La composition du lot a changé ; nouvelle confirmation requise.");return manualArchiveLabels(group,p.manual_labels.map((x:Row)=>x.label).join(","));}
  if(!vs.length)throw new Review("Aucun fichier associé à cette affiche. Vérifie les fichiers transférés.");
@@ -176,7 +177,10 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
 // Titles are hints for numbering, never a reason to reject the association.
 export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
- if(p.manual_labels&&Array.isArray(p.manual_labels))return labelsFor(group);
+ // An optional numbering override is not a second association confirmation.
+ if(Array.isArray(p.manual_labels)&&p.manual_labels.length===vs.length&&p.manual_labels.every((x:Row,i:number)=>x.unique===vs[i].unique&&eq(x.message,vs[i].source_message))){
+  try{return manualArchiveLabels(group,p.manual_labels.map((x:Row)=>x.label).join(","));}catch{/* Stale or invalid numbering: use the owner's send order. */}
+ }
  if(!vs.length)throw new Review("Aucun fichier associé à cette affiche. Vérifie les fichiers transférés.");
  if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 fichiers.");
  if(new Set(vs.map(v=>v.unique)).size!==vs.length||vs.some(v=>!v.unique||!eq(v.source_chat,p.source_chat)))throw new Review("Fichier dupliqué ou canal d’origine différent.");
@@ -205,6 +209,8 @@ export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
   return {kind:series?"episode":"part",label};
  });
 }
+// Public entry point for all new owner-selected associations.
+export function labelsFor(group:Row){return sequentialArchiveLabels(group);}
 export function archivePermissions(member:Row){
  const admin=["administrator","creator"].includes(member?.status),creator=member?.status==="creator";
  return {admin,post:admin&&(creator||member.can_post_messages===true),edit:admin&&(creator||member.can_edit_messages===true),remove:admin&&(creator||member.can_delete_messages===true)};
