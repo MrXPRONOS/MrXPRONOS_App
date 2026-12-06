@@ -12,7 +12,7 @@ type Deps={
 const uuid=(v:unknown)=>/^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/.test(String(v));
 const chatId=(v:unknown)=>/^-100[0-9]{6,}$/.test(String(v))&&Number.isSafeInteger(Number(v));
 const mid=(v:unknown)=>Number.isSafeInteger(Number(v))&&Number(v)>0&&/^[0-9]+$/.test(String(v));
-const handle=(v:unknown)=>/^[a-zA-Z][a-zA-Z0-9_]{3,31}$/.test(String(v));
+const validHandle=(v:unknown)=>/^[a-zA-Z][a-zA-Z0-9_]{3,31}$/.test(String(v));
 const cut=(v:unknown,n:number)=>[...String(v??"")].slice(0,n).join("");
 const eq=(a:unknown,b:unknown)=>String(a)===String(b);
 const key=(uid:number,id="")=>"relay_card_v1:"+uid+":"+id;
@@ -28,7 +28,7 @@ export function parseRelayLink(raw:unknown):R|null{
 export function relaySourceUrl(source:R):string|null{
  if(!chatId(source?.chat_id)||!mid(source?.message_id))return null;
  if(source.username!==null&&source.username!==undefined&&source.username!==""){
-  if(!handle(source.username))return null;
+  if(!validHandle(source.username))return null;
   return "https://t.me/"+String(source.username).toLowerCase()+"/"+source.message_id;
  }
  return "https://t.me/c/"+String(source.chat_id).slice(4)+"/"+source.message_id;
@@ -90,7 +90,7 @@ export function createRelayEngine(d:Deps){
   const known=ref.chat_id?all.find(c=>eq(c.chat_id,ref.chat_id)):all.find(c=>String(c.username||"").replace(/^@/,"").toLowerCase()===ref.username);
   if(!known||p.source_chat&&!selected||selected&&!eq(selected.chat_id,known.chat_id))reject("Le message ne correspond pas au canal source autorisé.");
   const info=await api("getChat",{chat_id:known.chat_id});
-  if(info?.type!=="channel"||!eq(info.id,known.chat_id)||info.username&&!handle(info.username)||ref.username&&String(info.username||"").toLowerCase()!==ref.username)reject("Le canal source ou son adresse a changé.");
+  if(info?.type!=="channel"||!eq(info.id,known.chat_id)||info.username&&!validHandle(info.username)||ref.username&&String(info.username||"").toLowerCase()!==ref.username)reject("Le canal source ou son adresse a changé.");
   const source={chat_id:String(known.chat_id),username:info.username?String(info.username).toLowerCase():null,message_id:Number(ref.message_id),title:cut(info.title||known.title,120),proof:forward?"forward":"link"};
   if(!relaySourceUrl(source))reject("Lien source invalide.");
   s=await next(s,"relay_button",{...p,card:{...p.card,source}});await resume(api,s);
