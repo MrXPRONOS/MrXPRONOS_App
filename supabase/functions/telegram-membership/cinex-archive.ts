@@ -576,8 +576,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
   const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
   const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+dest.chat_id,message_id:"eq."+cover,limit:1}))[0];
-  const old=legacyPosterKeyboard(live,snapshot,p.unique);
-  if(!old)throw new Review("Clavier privé non relu ; aucun bouton modifié.");
+  const old=archivePosterKeyboard(live,snapshot,p.unique);
   const markup=replaceArchiveMarkup(old,archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source),work.radar_url),selected);
   if(!preservesKeyboard(old,markup)){
    await save({...work,phase:"refresh_private_inflight"});
@@ -598,8 +597,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    // Newly copied private covers were created without any keyboard; an earlier
    // uncertain edit is not accepted by the recovery predicate.
    const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+dest.chat_id,message_id:"eq."+work.cover,limit:1}))[0];
-   const old=legacyPosterKeyboard(live,snapshot,p.unique);
-   if(!old)throw new Review("Clavier privé existant non relu ; aucune modification.");
+   const old=archivePosterKeyboard(live,snapshot,p.unique);
    markup=replaceArchiveMarkup(old,buttons,selected);
   }
   await save({...work,phase:"finish_inflight"});
@@ -669,8 +667,8 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }else{
   try{
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
-   const old=legacyPosterKeyboard(live,snapshot,p.unique);
-   if(!old)throw new Review("Clavier public non relu ; aucun bouton modifié.");
+   const old=archivePosterKeyboard(live,snapshot,p.unique);
+   if(!Array.isArray(live.reply_markup?.inline_keyboard)&&!Array.isArray(snapshot?.markup?.inline_keyboard))notes.push("Boutons historiques indisponibles : nouveaux boutons d’archive appliqués.");
    const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source),work.radar_url,work.radar_cover);
    const markup=replaceArchiveMarkup(old,publicButtons,selected),urls=publicButtons.flat().map(b=>b.url);
    if(!preservesKeyboard(old,markup)){
@@ -725,6 +723,16 @@ export function sameLegacyManifest(plan:Row,expected:Row,actual:Row|undefined){
  if(!actual||actual.token!==expected.token)return false;
  const before=matchLegacyManifest(plan,expected),after=matchLegacyManifest(plan,actual);
  return !!before&&!!after&&JSON.stringify(before.map(r=>r.archive_video))===JSON.stringify(after.map(r=>r.archive_video));
+}
+// During an owner-confirmed archive, never require a five-minute keyboard
+// observation. Telegram forwards may omit buttons. Prefer live markup, then
+// the last exact-photo snapshot without an age limit, then the archive buttons.
+// The owner explicitly accepts replacement if historical markup is unavailable.
+// Exact media/receipt checks and the deletion interlock remain unchanged.
+export function archivePosterKeyboard(live:Row,snapshot:Row|undefined,unique:string){
+ if(Array.isArray(live.reply_markup?.inline_keyboard))return live.reply_markup;
+ if(snapshot?.photo_unique===unique&&Array.isArray(snapshot.markup?.inline_keyboard))return snapshot.markup;
+ return {inline_keyboard:[]};
 }
 export function legacyPosterKeyboard(live:Row,snapshot:Row|undefined,unique:string){
  // A forward can omit the original keyboard. No empty fallback for history.
@@ -1027,7 +1035,7 @@ export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row
     return n;
    }
    const remaining=Array.isArray(current.payload.deferred)?current.payload.deferred.length:0;
-   const final=await d.cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
+   const final=await d.cas(current,{state:remaining?"review":result.notes.some((n:string)=>!n.startsWith("Original conservé : verrou global de suppression actif."))?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
    if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final,d.clock())===null)){
     if(remaining)await d.cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
     await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu,"archive:"+s.batch_id+":final:"+final.revision).catch(()=>console.warn("cinex_archive_notice_not_persisted"));
@@ -1199,7 +1207,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
   else await db("sessions",{},"POST",n);
-  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\nPour indiquer le nombre attendu, utilise /episodes 8 après une affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les vidéos qui suivent une affiche lui sont associées dans l’ordre. Le bot vérifie les copies et ajoute les boutons à l’affiche originale ; il ne retire que les vidéos vérifiées que Telegram autorise à supprimer (moins de 48 h). Les contrôles peuvent créer de brefs transferts silencieux dans cette conversation.",MENU);
+  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\nPour indiquer le nombre attendu, utilise /episodes 8 après une affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les vidéos qui suivent une affiche lui sont associées dans l’ordre. Le bot vérifie les copies et ajoute les boutons à l’affiche originale ; il ne retire que les vidéos vérifiées que Telegram autorise à supprimer (moins de 48 h). Les boutons connus sont conservés. Si Telegram ne les restitue pas, les boutons d’archive les remplacent. Les contrôles peuvent créer de brefs transferts silencieux dans cette conversation.",MENU);
   return true;
  }
  if(/^\/episodes(?:\s|$)/.test(action)&&!cb){
