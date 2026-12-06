@@ -54,7 +54,7 @@ export function createRelayEngine(d:Deps){
  const {db,channels,lists,listBy,begin,change,say,btn,kb,preview,Review}=d;
  const home="pub:relay:home:0",back=()=>btn("Mes relais",home),cancel=()=>btn("Annuler","pub:cancel");
  const action=(s:R,op:string,v="")=>"pub:relay:"+s.nonce.slice(0,8)+":"+op+(v?":"+v:"");
- const reject=(msg:string):never=>{throw new Review(msg);};
+ const reject:(msg:string)=>never=(msg:string):never=>{throw new Review(msg);};
  const idle=(s:R|undefined)=>{if(s&&s.state!=="idle")reject("Un brouillon est actif. Reprends-le ou annule-le explicitement.");};
  const next=(s:R,state:string,payload:R)=>change(s,state,payload,true);
  async function read(uid:number,id:string){
@@ -74,7 +74,7 @@ export function createRelayEngine(d:Deps){
   ]));
  }
  async function photo(api:Api,uid:number,c:R){
-  await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,reply_markup:kb([[btn(c.button,relaySourceUrl(c.source)!)].map(b=>({text:b.text,url:b.callback_data}))])});
+  await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,reply_markup:{inline_keyboard:[[{text:c.button,url:relaySourceUrl(c.source)}]]}});
  }
  async function detail(api:Api,uid:number,c:R){
   await say(api,uid,"🔗 "+c.name+"\nSource : "+c.source.title+"\n"+relaySourceUrl(c.source)+"\nBouton : "+c.button+"\n"+(c.source.username?"Lien public.":"Lien privé : réservé aux membres du canal source.")+"\n"+(c.source.proof==="link"?"Lien fourni par toi ; Telegram ne permet pas au bot de lire arbitrairement le message.":"Référence issue d’un message transféré.")+"\nFiche sauvegardée, réutilisable à tout moment.",kb([[btn("👁 Aperçu privé","pub:relay:see:"+c.id)],[btn("📤 Diffuser / programmer","pub:relay:use:"+c.id)],[btn("Dupliquer et modifier","pub:relay:clone:"+c.id)],[back()]]));
@@ -85,7 +85,7 @@ export function createRelayEngine(d:Deps){
  }
  async function acceptSource(api:Api,s:R,m:R){
   const p=s.payload,forward=m.forward_origin?.type==="channel"?{chat_id:String(m.forward_origin.chat?.id),message_id:m.forward_origin.message_id}:null;
-  const ref=forward||parseRelayLink(m.text);if(!ref||!mid(ref.message_id))reject("Transfère le message depuis le canal ou colle son lien exact https://t.me/canal/123 (ou t.me/c/…/123).");
+  const ref:R|null=forward||parseRelayLink(m.text);if(!ref||!mid(ref.message_id))reject("Transfère le message depuis le canal ou colle son lien exact https://t.me/canal/123 (ou t.me/c/…/123).");
   const all=relayEligible(await channels()),selected=all.find(c=>eq(c.chat_id,p.source_chat));
   const known=ref.chat_id?all.find(c=>eq(c.chat_id,ref.chat_id)):all.find(c=>String(c.username||"").replace(/^@/,"").toLowerCase()===ref.username);
   if(!known||p.source_chat&&!selected||selected&&!eq(selected.chat_id,known.chat_id))reject("Le message ne correspond pas au canal source autorisé.");
