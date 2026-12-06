@@ -714,8 +714,8 @@ Deno.test("all intelligent paths use send order with blank photo, image document
  eq(q.kind,"poster");eq(q.method,"sendDocument");
  for(const mode of [true,false])eq(smartGroups(items,mode).map(g=>[g.poster.unique,g.videos.map((i:Record<string,any>)=>i.unique)]),[["p1",["v1","v2"]],["p2",["v3"]]]);
  const l={mode:"smart",archive_chat:"-1001000000001",targets:["-1001000000002"],sequential_v1:true};
- for(const bundle_v2 of [true,false])eq(tasks({config:{...l,bundle_v2},items}).filter(t=>t.kind==="archive_video").map(t=>t.g.videos[t.n].unique),["v1","v2","v3"]);
+ for(const bundle_v2 of [true,false])eq(tasks({config:{...l,bundle_v2},items}).filter((t:Record<string,any>)=>t.kind==="archive_video").map((t:Record<string,any>)=>t.g.videos[t.n].unique),["v1","v2","v3"]);
  // Legacy job whose old title validation rejected the input can now be planned.
- eq(tasks({config:{...l,sequential_v1:false,bundle_v2:false},items}).filter(t=>t.kind==="archive_video").length,3);
+ eq(tasks({config:{...l,sequential_v1:false,bundle_v2:false},items}).filter((t:Record<string,any>)=>t.kind==="archive_video").length,3);
  verifyMessage({message_id:10,chat:{id:l.archive_chat},document:{file_unique_id:"p2",mime_type:"image/jpeg",file_name:"cover.jpg"}},q,l.archive_chat);
 });
