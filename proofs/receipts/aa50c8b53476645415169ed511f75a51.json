@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-360bd18d7010d376:1X",
+    "recorded_at_utc": "2026-12-06T19:24:44+00:00",
+    "kickoff_utc": "2026-12-08T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Rivers United",
+      "away_team": "Doma United FC",
+      "league": "Nigeria Premier League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "f590aac70c465463ccfd323e449dae82a7207fb89d571ce008b0a54ffb7daaba"
+}

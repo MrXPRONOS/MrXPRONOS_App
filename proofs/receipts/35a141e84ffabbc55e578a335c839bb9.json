@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-51a402c868acd15d:UNDER_35",
+    "recorded_at_utc": "2026-12-06T19:24:44+00:00",
+    "kickoff_utc": "2026-12-08T14:30:00+00:00",
+    "fixture": {
+      "home_team": "CD Lunda Sul",
+      "away_team": "Primeiro de Agosto",
+      "league": "Angolan Girabola League"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "c902ba5f25edf099f5eeed3b51edb0c30a2db08919413fb64b41ebe5e927ea6d"
+}

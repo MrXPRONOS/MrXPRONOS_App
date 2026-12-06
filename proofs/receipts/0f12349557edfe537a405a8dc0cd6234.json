@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-4eae7fe0c57baeed:1X",
+    "recorded_at_utc": "2026-12-06T19:24:44+00:00",
+    "kickoff_utc": "2026-12-08T17:45:00+00:00",
+    "fixture": {
+      "home_team": "Viking FK",
+      "away_team": "Feyenoord",
+      "league": "UEFA Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.2,
+      "odds": 1.504,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "5029d60a8f1356c6872c6067eddb0de7e288969a0524345495acc4b15a96c771"
+}

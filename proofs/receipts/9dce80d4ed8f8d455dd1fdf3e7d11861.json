@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-5eacc28d274933c0:UNDER_35",
+    "recorded_at_utc": "2026-12-06T19:24:44+00:00",
+    "kickoff_utc": "2026-12-06T23:30:00+00:00",
+    "fixture": {
+      "home_team": "Once Caldas",
+      "away_team": "Independiente Santa Fe",
+      "league": "Categoría Primera A"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.3,
+      "odds": 1.323,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "dd7743bff9042856996d8e18c09b0a3a0ad18ffd1182add8a2bfc81ee27391aa"
+}
