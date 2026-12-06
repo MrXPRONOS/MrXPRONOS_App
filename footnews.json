@@ -1,5 +1,72 @@
 [
   {
+    "slug": "3bb588bbb7979392",
+    "title": "Tottenham-Arsenal : chaîne TV, streaming… À quelle heure et où suivre le North London Derby en Premier League ?",
+    "summary": "La Premier League nous offre l'un de ses rendez-vous de la saison ce dimanche avec le derby du nord de Londres entre Tottenham et Arsenal. Les deux rivaux se retrouvent en fin d’après-midi pour une confrontation toujours particulière.",
+    "summary_short": "La Premier League nous offre l'un de ses rendez-vous de la saison ce dimanche avec le derby du nord de Londres entre Tottenham et Arsenal. Les deux rivaux se retrouvent en fin d’après-midi pour une confrontation toujours particulière.",
+    "content": "La Premier League nous offre l'un de ses rendez-vous de la saison ce dimanche avec le derby du nord de Londres entre Tottenham et Arsenal. Les deux rivaux se retrouvent en fin d’après-midi pour une confrontation toujours particulière. 8èmes, les Spurs semblent aller mieux depuis quelques semaines. En face, Arsenal, toujours leader, reste sur trois matchs sans victoire. Les deux formations ont concédé un match nul dans la semaine.",
+    "paragraphs": [
+      "La Premier League nous offre l'un de ses rendez-vous de la saison ce dimanche avec le derby du nord de Londres entre Tottenham et Arsenal. Les deux rivaux se retrouvent en fin d’après-midi pour une confrontation toujours particulière. 8èmes, les Spurs semblent aller mieux depuis quelques semaines.",
+      "En face, Arsenal, toujours leader, reste sur trois matchs sans victoire. Les deux formations ont concédé un match nul dans la semaine."
+    ],
+    "key_points": [
+      "La Premier League nous offre l'un de ses rendez-vous de la saison ce dimanche avec le derby du nord de Londres entre Tottenham et Arsenal.",
+      "Les deux rivaux se retrouvent en fin d’après-midi pour une confrontation toujours particulière.",
+      "8èmes, les Spurs semblent aller mieux depuis quelques semaines.",
+      "En face, Arsenal, toujours leader, reste sur trois matchs sans victoire."
+    ],
+    "telegram_summary": "La Premier League nous offre l'un de ses rendez-vous de la saison ce dimanche avec le derby du nord de Londres entre Tottenham et Arsenal. Les deux rivaux se retrouvent en fin d’après-midi pour une confrontation toujours particulière.",
+    "link": "https://www.onzemondial.com/premier-league/tottenham-arsenal-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-north-london-derby-en-premier-league-1013233",
+    "source_url": "https://www.onzemondial.com/premier-league/tottenham-arsenal-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-north-london-derby-en-premier-league-1013233",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3bb588bbb7979392",
+    "published": "2026-12-06T04:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013233/412097/1200-L-tottenham-arsenal-chane-tv-streaming-quelle-heure-et-o-suivre-le-north-london-derby-en-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013233/412097/1200-L-tottenham-arsenal-chane-tv-streaming-quelle-heure-et-o-suivre-le-north-london-derby-en-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50663565",
+      "url": "https://www.espn.com/soccer/story/_/id/50663565/arsenal-tottenham-hotspur-north-london-derby",
+      "published": "2026-12-04T08:44:30Z",
+      "score": 0.294,
+      "matched_terms": [
+        "arsenal",
+        "derby",
+        "london",
+        "north",
+        "tottenham"
+      ],
+      "topics": [
+        "blog - the toe poke"
+      ],
+      "teams": [
+        "Arsenal",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "41a95d7c31f2a407",
     "title": "Lens : l'habitude de courir derrière le score",
     "summary": "Nouvelle contreperformance pour Lens, qui s'est incliné à domicile face au Havre (0-1) ce samedi en Ligue 1. Cette défaite accentue les failles défens......",
@@ -729,7 +796,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T04:10:11.347995+00:00"
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -961,7 +1028,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T04:10:11.347995+00:00"
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1021,7 +1088,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T04:10:11.347995+00:00"
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1215,7 +1282,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T04:10:11.347995+00:00"
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1751,7 +1818,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T04:10:11.347995+00:00"
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1950,7 +2017,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T04:10:11.347995+00:00"
+      "checked_at": "2026-12-06T04:40:22.729708+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2197,39 +2264,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "9377a3f53c682feb",
-    "title": "Ligue 1 : Les notes de AS Monaco - Angers SCO : Monaco arrache la victoire et monte sur le podium",
-    "summary": "L'AS Monaco a arraché la victoire face à Angers SCO (2-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "summary_short": "L'AS Monaco a arraché la victoire face à Angers SCO (2-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "content": "L'AS Monaco a arraché la victoire face à Angers SCO (2-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "paragraphs": [
-      "L'AS Monaco a arraché la victoire face à Angers SCO (2-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1."
-    ],
-    "key_points": [
-      "L'AS Monaco a arraché la victoire face à Angers SCO (2-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1."
-    ],
-    "telegram_summary": "L'AS Monaco a arraché la victoire face à Angers SCO (2-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-as-monaco-angers-sco-monaco-arrache-la-victoire-et-monte-sur-le-podium-548083.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-as-monaco-angers-sco-monaco-arrache-la-victoire-et-monte-sur-le-podium-548083.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9377a3f53c682feb",
-    "published": "2026-12-05T21:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261205224228-8774.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261205224228-8774.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
