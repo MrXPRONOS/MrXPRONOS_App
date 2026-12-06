@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-6be156354f13d111:1X",
+    "recorded_at_utc": "2026-12-06T00:15:44+00:00",
+    "kickoff_utc": "2026-12-07T19:30:00+00:00",
+    "fixture": {
+      "home_team": "Guiseley AFC",
+      "away_team": "Notts County",
+      "league": "FA Cup"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.8,
+      "odds": 2.484,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "b75dc0db0c83d5015d80341079201f87619127d7c97a7b3eb26dbb6b668669f7"
+}
