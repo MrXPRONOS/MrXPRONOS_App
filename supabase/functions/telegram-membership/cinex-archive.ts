@@ -66,8 +66,19 @@ async function ensureArchiveRoutes(api:Api,sources:Row[],codes:Set<string>){
 const BLOCKED_FILE_EXT=/\.(exe|msi|msp|apk|apks|xapk|bat|cmd|com|scr|dll|ps1|vbs|vbe|js|jse|wsf|wsh|hta|sh|bash|jar|appimage|deb|rpm|dmg|pkg|lnk|reg|pif|cpl|sys|iso)$/i;
 const BLOCKED_MIME=new Set(["application/x-msdownload","application/x-msdos-program","application/x-dosexec","application/x-executable","application/x-sharedlib","application/x-msi","application/vnd.android.package-archive","application/x-shellscript","application/javascript","text/javascript","application/java-archive","application/x-apple-diskimage"]);
 const normalizedMime=(v:Row)=>String(v.mime_type||"").split(";")[0].trim().toLowerCase();
+// Photos and ordinary raster images sent as files are both covers.
+export function imageDocument(m:Row):boolean{
+ const d=m?.document;if(!d)return false;
+ const mime=normalizedMime(d),name=String(d.file_name||"").trim();
+ if(BLOCKED_FILE_EXT.test(name)||BLOCKED_MIME.has(mime))return false;
+ return /^image\/(?:jpeg|jpg|png|webp|bmp|tiff|avif|heic|heif)$/.test(mime)||(!mime||mime==="application/octet-stream")&&/\.(?:jpe?g|png|webp|bmp|tiff?|avif|heic|heif)$/i.test(name);
+}
+export function posterMatches(m:Row,unique:unknown){
+ return !!unique&&(m?.photo?.some((p:Row)=>p.file_unique_id===unique)||imageDocument(m)&&m.document.file_unique_id===unique);
+}
 export function media(m:Row):Row|null{
  if(m.photo?.length){const p=m.photo[m.photo.length-1];return {kind:"poster",unique:p.file_unique_id,file:p.file_id};}
+ if(imageDocument(m)){const p=m.document;return {kind:"poster",unique:p.file_unique_id,file:p.file_id,media_type:"document",name:p.file_name||"",size:p.file_size||0};}
  const mediaType=["video","animation","document","audio","video_note"].find(k=>!!m[k]);
  if(!mediaType)return null;
  const v=m[mediaType],mime=normalizedMime(v),name=String(v.file_name||"").trim();
@@ -121,7 +132,8 @@ export function manualArchiveLabels(group:Row,raw:string):{kind:string,label:str
  if(new Set(out.map(x=>x.label)).size!==out.length||new Set(out.map(x=>x.kind)).size!==1||(out.length>1&&out[0].kind==="film"))throw new Review("Libellés dupliqués ou types mélangés.");
  return out;
 }
-export function labelsFor(group:Row):{kind:string,label:string}[]{
+// Historical task order compatibility only: never used to validate a new owner-selected group.
+export function historicalPublicationLabels(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
  if(p.manual_labels&&Array.isArray(p.manual_labels)){if(p.manual_labels.length!==vs.length||p.manual_labels.some((x:Row,i:number)=>x.unique!==vs[i].unique||!eq(x.message,vs[i].source_message)))throw new Review("La composition du lot a changé ; nouvelle confirmation requise.");return manualArchiveLabels(group,p.manual_labels.map((x:Row)=>x.label).join(","));}
  if(!vs.length)throw new Review("Aucun fichier associé à cette affiche. Vérifie les fichiers transférés.");
@@ -176,7 +188,10 @@ export function labelsFor(group:Row):{kind:string,label:string}[]{
 // Titles are hints for numbering, never a reason to reject the association.
 export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
  const p=group.poster,vs=group.videos as Row[];
- if(p.manual_labels&&Array.isArray(p.manual_labels))return labelsFor(group);
+ // An optional numbering override is not a second association confirmation.
+ if(Array.isArray(p.manual_labels)&&p.manual_labels.length===vs.length&&p.manual_labels.every((x:Row,i:number)=>x.unique===vs[i].unique&&eq(x.message,vs[i].source_message))){
+  try{return manualArchiveLabels(group,p.manual_labels.map((x:Row)=>x.label).join(","));}catch{/* Stale or invalid numbering: use the owner's send order. */}
+ }
  if(!vs.length)throw new Review("Aucun fichier associé à cette affiche. Vérifie les fichiers transférés.");
  if(vs.length>40)throw new Review("Une affiche peut avoir au maximum 40 fichiers.");
  if(new Set(vs.map(v=>v.unique)).size!==vs.length||vs.some(v=>!v.unique||!eq(v.source_chat,p.source_chat)))throw new Review("Fichier dupliqué ou canal d’origine différent.");
@@ -205,6 +220,8 @@ export function sequentialArchiveLabels(group:Row):{kind:string,label:string}[]{
   return {kind:series?"episode":"part",label};
  });
 }
+// Public entry point for all new owner-selected associations.
+export function labelsFor(group:Row){return sequentialArchiveLabels(group);}
 export function archivePermissions(member:Row){
  const admin=["administrator","creator"].includes(member?.status),creator=member?.status==="creator";
  return {admin,post:admin&&(creator||member.can_post_messages===true),edit:admin&&(creator||member.can_edit_messages===true),remove:admin&&(creator||member.can_delete_messages===true)};
@@ -514,9 +531,9 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  if(work.phase==="cover"){
   await save({...work,phase:"cover_inflight"});
   let cover:Row;
-  try{cover=await api("sendPhoto",{chat_id:dest.chat_id,photo:p.file,...privateCaption(p.caption,p.entities,signatures),disable_notification:true});}
+  try{const doc=p.media_type==="document";cover=await api(doc?"sendDocument":"sendPhoto",{chat_id:dest.chat_id,[doc?"document":"photo"]:p.file,...privateCaption(p.caption,p.entities,signatures),disable_notification:true});}
   catch(e){if(definite(e))await save({...work,phase:"cover"});throw e;}
-  if(!eq(cover.chat?.id,dest.chat_id)||!cover.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!cover.message_id)throw new Review("Copie de l’affiche non confirmée.");
+  if(!eq(cover.chat?.id,dest.chat_id)||!posterMatches(cover,p.unique)||!cover.message_id)throw new Review("Copie de l’affiche non confirmée.");
   await save({...work,phase:"video",cover:cover.message_id,index:0});return null;
  }
  if(work.phase==="video"){
@@ -583,7 +600,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    let edit:Row;
    try{edit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:cover,reply_markup:markup});}
    catch(e){if(definite(e))await save({...work,phase:"refresh_private"});throw e;}
-   if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,cover)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Actualisation de l’affiche privée non confirmée.");
+   if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,cover)||!posterMatches(edit,p.unique)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Actualisation de l’affiche privée non confirmée.");
    await rememberKeyboard(edit).catch(()=>console.warn("cinex_private_keyboard_snapshot_failed"));
   }
   await save({...work,phase:"refresh_private",index:index+1});return null;
@@ -604,7 +621,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   let edit:Row;
   try{edit=await api("editMessageReplyMarkup",{chat_id:dest.chat_id,message_id:work.cover,reply_markup:markup});}
   catch(e){if(definite(e))await save({...work,phase:"finish"});throw e;}
-  if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,work.cover)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Boutons privés non confirmés.");
+  if(!eq(edit?.chat?.id,dest.chat_id)||!eq(edit?.message_id,work.cover)||!posterMatches(edit,p.unique)||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Boutons privés non confirmés.");
   await rememberKeyboard(edit).catch(()=>console.warn("cinex_private_keyboard_snapshot_failed"));
   await save({...work,phase:"confirm",index:0,private_urls:urls});return null;
  }
@@ -676,7 +693,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
     let edit:Row;
     try{edit=await api("editMessageReplyMarkup",{chat_id:source.chat_id,message_id:p.source_message,reply_markup:markup});}
     catch(e){if(definite(e))await save({...work,phase:"public"});throw e;}
-    if(!eq(edit?.chat?.id,source.chat_id)||!eq(edit?.message_id,p.source_message)||!edit?.photo?.some((x:Row)=>x.file_unique_id===p.unique)||String(edit.caption||"")!==String(live.caption||"")||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Affiche originale ou boutons non confirmés.");
+    if(!eq(edit?.chat?.id,source.chat_id)||!eq(edit?.message_id,p.source_message)||!posterMatches(edit,p.unique)||String(edit.caption||"")!==String(live.caption||"")||!hasUrls(edit,urls)||!preservesKeyboard(edit.reply_markup,markup))throw new Review("Affiche originale ou boutons non confirmés.");
     await rememberKeyboard(edit);
    }
    const recoveredCount=(work.recovered||[]).length;
@@ -1123,7 +1140,7 @@ async function serveDownload(api:Api,m:Row,key:string){
 }
 export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const post=update.channel_post||update.edited_channel_post;
- if(post?.chat?.type==="channel"&&post.photo?.length){
+ if(post?.chat?.type==="channel"&&media(post)?.kind==="poster"){
   if((await routes()).some(r=>eq(r.chat_id,post.chat.id))||(await destinations()).some(r=>eq(r.chat_id,post.chat.id))){
    await rememberKeyboard(post);
   }

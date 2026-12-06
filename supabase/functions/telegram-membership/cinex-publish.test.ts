@@ -32,13 +32,13 @@ Deno.test("separate synopsis allowed, unrelated or protected types rejected",()=
 });
 
 import {assignDraftLabels,smartGroups} from "./cinex-publish.ts";
-Deno.test("ambiguous intelligent draft is reviewable, not automatically published",()=>{
+Deno.test("owner-selected intelligent draft automatically associates unrelated titles and keeps optional numbering",()=>{
  const p={id:1,kind:"poster",raw:"Saga"},v={id:2,kind:"video",unique:"u1",raw:"Generic file"},w={id:3,kind:"video",unique:"u2",raw:"Different title"};
  const items=[p,v,w];
- fails(()=>smartGroups(items));
+ eq(smartGroups(items).map(g=>g.videos.map((x:Record<string,any>)=>x.verified_label)),[["Partie 1","Partie 2"]]);
  const assigned=assignDraftLabels(items,"1","Partie 1,Partie 2");
  eq(smartGroups(assigned)[0].videos.map((x:Record<string,any>)=>x.verified_label),["Partie 1","Partie 2"]);
- fails(()=>smartGroups([assigned[0],{...v,unique:"other"},w]));
+ eq(smartGroups([assigned[0],{...v,unique:"other"},w])[0].videos.map((x:Record<string,any>)=>x.verified_label),["Partie 1","Partie 2"]);
  fails(()=>assignDraftLabels(items,"1","Partie 1,Partie 1"));
  fails(()=>assignDraftLabels(items,"1","Film"));
  eq(p.raw,"Saga");
@@ -256,7 +256,7 @@ Deno.test("campaign library and preview never bypass the owner session",async()=
  eq(sends,[uid,uid]);
 });
 
-import {normalizedItem,bundleDraft,tasks,verifiedBundleRecords} from "./cinex-publish.ts";
+import {normalizedItem,bundleDraft,tasks,verifiedBundleRecords,verifyMessage} from "./cinex-publish.ts";
 Deno.test("permanent publication recognizes generic archives, rejects executables, preserves explicit transfer order",()=>{
  const p=normalizedItem({message_id:1,photo:[{file_id:"p",file_unique_id:"poster"}],caption:"Saga"});
  const a=normalizedItem({message_id:2,document:{file_id:"f1",file_unique_id:"u1",file_name:"film.zip",mime_type:"application/zip",file_size:123}});
@@ -702,4 +702,20 @@ Deno.test("ordinary publication snapshots cannot send after a destination or lis
  eq(publicationSnapshotStillAllowed(config,base,[{chat_id:"a",role:"protected"}],42),false);
  eq(publicationSnapshotStillAllowed({...config,targets:["a","c"],explicit_extra_targets:["c"]},base,[...all,{chat_id:"c",role:"distribution"}],42),true);
  eq(publicationSnapshotStillAllowed({...config,targets:["a","c"]},base,[...all,{chat_id:"c",role:"distribution"}],42),false);
+});
+
+Deno.test("all intelligent paths use send order with blank photo, image document and unrelated video metadata",()=>{
+ const p=normalizedItem({message_id:1,photo:[{file_id:"f1",file_unique_id:"p1"}]})!;
+ const v=normalizedItem({message_id:2,video:{file_id:"f2",file_unique_id:"v1"},caption:"Completely unrelated"})!;
+ const d=normalizedItem({message_id:3,document:{file_id:"f3",file_unique_id:"v2",file_name:"generic.bin"}})!;
+ const q=normalizedItem({message_id:4,document:{file_id:"f4",file_unique_id:"p2",mime_type:"image/jpeg",file_name:"cover.jpg"}})!;
+ const w=normalizedItem({message_id:5,video:{file_id:"f5",file_unique_id:"v3"}})!;
+ const items=[q,d,w,p,v];
+ eq(q.kind,"poster");eq(q.method,"sendDocument");
+ for(const mode of [true,false])eq(smartGroups(items,mode).map(g=>[g.poster.unique,g.videos.map((i:Record<string,any>)=>i.unique)]),[["p1",["v1","v2"]],["p2",["v3"]]]);
+ const l={mode:"smart",archive_chat:"-1001000000001",targets:["-1001000000002"],sequential_v1:true};
+ for(const bundle_v2 of [true,false])eq(tasks({config:{...l,bundle_v2},items}).filter((t:Record<string,any>)=>t.kind==="archive_video").map((t:Record<string,any>)=>t.g.videos[t.n].unique),["v1","v2","v3"]);
+ // Legacy job whose old title validation rejected the input can now be planned.
+ eq(tasks({config:{...l,sequential_v1:false,bundle_v2:false},items}).filter((t:Record<string,any>)=>t.kind==="archive_video").length,3);
+ verifyMessage({message_id:10,chat:{id:l.archive_chat},document:{file_unique_id:"p2",mime_type:"image/jpeg",file_name:"cover.jpg"}},q,l.archive_chat);
 });

@@ -125,6 +125,32 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   await click(":campaignok");eq(row.state,"idle");
   const campaign=[...cards].find(([k])=>k.startsWith("campaign_meta:"));if(!campaign)throw Error("campaign not saved");
   eq(JSON.parse(campaign[1]).schedule.times,["08:00","18:00"]);eq([...cards.keys()].filter(k=>k.startsWith("relay_card_v1:")).length,1);
+  // A normal smart list is now as easy as the film fast path, no title matching.
+  const smartId="22222222-2222-4222-8222-222222222222",privateId="-1002000000000";
+  inventory.push({chat_id:privateId,role:"archive",title:"Private",username:""});
+  const smart={...list,id:smartId,mode:"smart",name:"Films permanent",targets:[inventory[0].chat_id],archive_chat:privateId,hours:null};
+  listRows.push(smart);
+  row={owner_id:uid,nonce,revision:0,state:"collect",payload:{list:smart,items:[]}};
+  const dm=(message:R)=>({message:{...msg("").message,...message}});
+  await handlePublish(dm({message_id:601,photo:[{file_id:"photo1",file_unique_id:"poster1"}]}),api);
+  await handlePublish(dm({message_id:602,video:{file_id:"video1",file_unique_id:"vid1"},caption:"A different title"}),api);
+  await handlePublish(dm({message_id:603,document:{file_id:"doc1",file_unique_id:"vid2",file_name:"random.bin"}}),api);
+  await handlePublish(dm({message_id:604,document:{file_id:"photo2",file_unique_id:"poster2",file_name:"affiche.png",mime_type:"image/png"}}),api);
+  await handlePublish(dm({message_id:605,video:{file_id:"video2",file_unique_id:"vid3"}}),api);
+  eq(row.payload.items.map((i:R)=>i.kind),["poster","video","document","poster","video"]);
+  await handlePublish(cb("pub:keepdraft"),api);
+  const beforeSmart=inserts;
+  await click(":fastdone");eq(row.state,"idle");eq(inserts,beforeSmart+1);
+  eq(jobs.at(-1)!.config.sequential_v1,true);eq(jobs.at(-1)!.config.bundle_v2,true);eq(jobs.at(-1)!.stats.auto_confirm,true);
+  eq(jobs.at(-1)!.items.length,5);
+  // Existing 24-hour draft: choose permanent for this batch, keep list unchanged.
+  const temporary={...smart,hours:24};listRows[listRows.findIndex(l=>l.id===smartId)]=temporary;
+  row={owner_id:uid,nonce,revision:0,state:"preview",payload:{list:temporary,items:jobs.at(-1)!.items}};
+  await handlePublish(cb("pub:keepdraft"),api);
+  await click(":makepermanent");eq(row.state,"preview");eq(row.payload.list.hours,null);
+  eq(listRows.find(l=>l.id===smartId)?.hours,24);
+  await click(":quickconfirm");eq(row.state,"idle");eq(jobs.at(-1)!.config.bundle_v2,true);
+
   // Race between initial check and begin(): active row must not be replaced.
   row={owner_id:uid,nonce,revision:0,state:"idle",payload:{}};
   let reads=0;const previous=globalThis.fetch;

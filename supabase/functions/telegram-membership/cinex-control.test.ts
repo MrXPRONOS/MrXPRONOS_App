@@ -20,15 +20,16 @@ Deno.test("only definite Telegram rejection can be retried without ambiguity",()
  eq(classifyFailure(new TelegramFailure("sendVideo",500)),"uncertain");
  eq(classifyFailure(new Error("timeout")),"uncertain");eq(classifyFailure(new Hold("pause")),"hold");
 });
-Deno.test("smart media validates identity and sorts episodes",()=>{
+Deno.test("smart media keeps owner send order even when episode numbers are not sorted",()=>{
  const items=[{id:1,kind:"poster",raw:"Le Voyageur Saison 1"},{id:2,kind:"video",unique:"u2",raw:"Le Voyageur S01E03"},{id:3,kind:"video",unique:"u1",raw:"Le Voyageur S01E01"}];
- const g=smartGroups(items);eq(g[0].videos.map((v:Record<string,unknown>)=>v.verified_label),["S01E01","S01E03"]);
+ const g=smartGroups(items);eq(g[0].videos.map((v:Record<string,unknown>)=>v.verified_label),["S01E03","S01E01"]);
  eq(missingNumbers(["S01E01","S01E03"]),["S01E02"]);
 });
-Deno.test("wrong film or repeated episode rejected before publication",()=>{
+Deno.test("unrelated title or repeated textual number never blocks owner grouping; duplicate files still rejected",()=>{
  const p={id:1,kind:"poster",raw:"Le Voyageur"};
- fails(()=>smartGroups([p,{id:2,kind:"video",unique:"u1",raw:"Autre film"}]));
- fails(()=>smartGroups([p,{id:2,kind:"video",unique:"u1",raw:"Le Voyageur Partie 1"},{id:3,kind:"video",unique:"u2",raw:"Le Voyageur Partie 1"}]));
+ eq(smartGroups([p,{id:2,kind:"video",unique:"u1",raw:"Autre film"}])[0].videos[0].verified_label,"Film");
+ eq(smartGroups([p,{id:2,kind:"video",unique:"u1",raw:"Le Voyageur Partie 1"},{id:3,kind:"video",unique:"u2",raw:"Le Voyageur Partie 1"}])[0].videos.map((v:Record<string,unknown>)=>v.verified_label),["Partie 1","Partie 2"]);
+ fails(()=>smartGroups([p,{id:2,kind:"video",unique:"u1"},{id:3,kind:"video",unique:"u1"}]));
 });
 
 import { cleanText,remapFormatting } from "./cinex-text.ts";
