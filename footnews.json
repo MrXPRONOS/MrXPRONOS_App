@@ -96,7 +96,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -243,42 +243,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "8c8d432e5991ebb6",
-    "title": "Le Havre crée la sensation à Lens, Monaco arrache la victoire, le PFC frustré, Lorient frappe fort à Strasbourg",
-    "summary": "Le Multiplex de la 13e journée de Ligue 1 a eu lieu ce samedi. Stupeur à Bollaert où Lens a perdu face au Havre (0-1) tandis le Paris FC a concédé le nul à domicile contre Le Mans (0-0).",
-    "summary_short": "Le Multiplex de la 13e journée de Ligue 1 a eu lieu ce samedi. Stupeur à Bollaert où Lens a perdu face au Havre (0-1) tandis le Paris FC a concédé le nul à domicile contre Le Mans (0-0).",
-    "content": "Le Multiplex de la 13e journée de Ligue 1 a eu lieu ce samedi. Stupeur à Bollaert où Lens a perdu face au Havre (0-1) tandis le Paris FC a concédé le nul à domicile contre Le Mans (0-0). Enfin, Lorient et Monaco ont battu Strasbourg et Angers.",
-    "paragraphs": [
-      "Le Multiplex de la 13e journée de Ligue 1 a eu lieu ce samedi. Stupeur à Bollaert où Lens a perdu face au Havre (0-1) tandis le Paris FC a concédé le nul à domicile contre Le Mans (0-0). Enfin, Lorient et Monaco ont battu Strasbourg et Angers."
-    ],
-    "key_points": [
-      "Le Multiplex de la 13e journée de Ligue 1 a eu lieu ce samedi.",
-      "Stupeur à Bollaert où Lens a perdu face au Havre (0-1) tandis le Paris FC a concédé le nul à domicile contre Le Mans (0-0).",
-      "Enfin, Lorient et Monaco ont battu Strasbourg et Angers."
-    ],
-    "telegram_summary": "Le Multiplex de la 13e journée de Ligue 1 a eu lieu ce samedi. Stupeur à Bollaert où Lens a perdu face au Havre (0-1) tandis le Paris FC a concédé le nul à domicile contre Le Mans (0-0).",
-    "link": "https://www.onzemondial.com/ligue-1/le-havre-cree-la-sensation-a-lens-monaco-arrache-la-victoire-le-pfc-frustre-lorient-frappe-fort-a-strasbourg-1013457",
-    "source_url": "https://www.onzemondial.com/ligue-1/le-havre-cree-la-sensation-a-lens-monaco-arrache-la-victoire-le-pfc-frustre-lorient-frappe-fort-a-strasbourg-1013457",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c8d432e5991ebb6",
-    "published": "2026-12-05T21:41:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013457/412154/1200-L-le-havre-cre-la-sensation-lens-monaco-arrache-la-victoire-le-pfc-frustr-lorient-frappe-fort-strasbourg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013457/412154/1200-L-le-havre-cre-la-sensation-lens-monaco-arrache-la-victoire-le-pfc-frustr-lorient-frappe-fort-strasbourg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "976e0dec7544921f",
@@ -646,6 +610,74 @@
     "quality_score": 83
   },
   {
+    "slug": "7a8dce401d62561c",
+    "title": "Match ce soir : Le programme TV foot du jour (06/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-06-12-2026-548104.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-06-12-2026-548104.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a8dce401d62561c",
+    "published": "2026-12-06T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e40296498ef0e9c0",
+    "title": "OM : bonne nouvelle avant la DNCG, 14 M€ arrivent dans les caisses grâce à Balerdi !",
+    "summary": "Leonardo Balerdi pourrait rapporter gros à l'OM dans les prochains jours.",
+    "summary_short": "Leonardo Balerdi pourrait rapporter gros à l'OM dans les prochains jours.",
+    "content": "Leonardo Balerdi pourrait rapporter gros à l'OM dans les prochains jours.",
+    "paragraphs": [
+      "Leonardo Balerdi pourrait rapporter gros à l'OM dans les prochains jours."
+    ],
+    "key_points": [
+      "Leonardo Balerdi pourrait rapporter gros à l'OM dans les prochains jours."
+    ],
+    "telegram_summary": "Leonardo Balerdi pourrait rapporter gros à l'OM dans les prochains jours.",
+    "link": "https://www.onzemondial.com/ligue-1/om-bonne-nouvelle-avant-la-dncg-14-me-arrivent-dans-les-caisses-grace-a-balerdi-1013354",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-bonne-nouvelle-avant-la-dncg-14-me-arrivent-dans-les-caisses-grace-a-balerdi-1013354",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e40296498ef0e9c0",
+    "published": "2026-12-06T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013354/412128/1200-L-om-bonne-nouvelle-avant-la-dncg-14-m-arrivent-dans-les-caisses-grce-balerdi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013354/412128/1200-L-om-bonne-nouvelle-avant-la-dncg-14-m-arrivent-dans-les-caisses-grce-balerdi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "99d30ba68422a4b8",
     "title": "OM-Nice : chaîne TV, streaming… À quelle heure et où suivre le derby du Sud-Est en clôture de la 13ème journée de Ligue 1 ?",
     "summary": "L'Olympique de Marseille et l'OGC Nice se retrouvent ce dimanche soir pour l'une des principales affiches de cette 13ème journée de Ligue 1. Au stade Vélodrome, les deux formations azuréenne et provençale se disputeront des points précieux dans la course aux places européennes.",
@@ -980,7 +1012,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1212,7 +1244,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1272,7 +1304,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1466,7 +1498,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2002,7 +2034,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2201,7 +2233,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T05:40:07.892276+00:00"
+      "checked_at": "2026-12-06T06:10:02.766819+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2243,39 +2275,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "da0734f01123153a",
-    "title": "AS Monaco : L'énorme soulagement de Sadibou Sané après la victoire face à Angers SCO",
-    "summary": "La réaction de Sadibou Sané au micro de Ligue 1+.",
-    "summary_short": "La réaction de Sadibou Sané au micro de Ligue 1+.",
-    "content": "La réaction de Sadibou Sané au micro de Ligue 1+.",
-    "paragraphs": [
-      "La réaction de Sadibou Sané au micro de Ligue 1+."
-    ],
-    "key_points": [
-      "La réaction de Sadibou Sané au micro de Ligue 1+."
-    ],
-    "telegram_summary": "La réaction de Sadibou Sané au micro de Ligue 1+.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-l-enorme-soulagement-de-sadibou-sane-apres-la-victoire-face-a-angers-sco-548085.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-l-enorme-soulagement-de-sadibou-sane-apres-la-victoire-face-a-angers-sco-548085.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da0734f01123153a",
-    "published": "2026-12-05T21:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129213519-5676.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129213519-5676.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
