@@ -430,6 +430,7 @@ export function createCampaignEngine(d:Dependencies){
   if(s.state!=="campaign_schedule")return false;
   if(txt==="/annuler"){await change(s,"idle",{},true);await say(api,uid,"Campagne non modifiée.");return true;}
   const schedule=parseCampaignSchedule(txt);
+  if(schedule&&s.payload.items?.some((i:R)=>i.relay_source)&&(schedule.dynamicTargets||schedule.visibilityHours)){await say(api,uid,"Les relais utilisent uniquement les destinations fixes validées et une durée permanente. Exemple : quotidien 08:00,18:00.");return true;}
   if(!schedule){await say(api,uid,"Horaire invalide.\n"+HELP);return true;}
   if(schedule.visibilityHours&&(!d.expiryEnabled||!await d.expiryEnabled())){await say(api,uid,"La suppression sécurisée est suspendue. Choisis duree=permanente ou conserve ton brouillon ; aucun envoi temporaire ne sera activé.");return true;}
   if(schedule.rotation!=="fixed"&&s.payload.items.length<2)throw new Review("Rotation : ajoute au moins deux messages publicitaires autonomes.");

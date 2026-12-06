@@ -19,6 +19,7 @@ COMMANDS = [
     {"command":"tableau","description":"Tableau de bord des publications"},
     {"command":"creer_liste","description":"Créer une liste de diffusion"},
     {"command":"publier","description":"Publier dans une liste"},
+    {"command":"relais","description":"Créer et réutiliser des affiches vers un message original"},
     {"command":"historique","description":"Historique des publications"},
     {"command":"programmations","description":"Publications actives et programmées"},
     {"command":"calendrier","description":"Calendrier des échéances"},

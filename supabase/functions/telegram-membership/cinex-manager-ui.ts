@@ -353,7 +353,7 @@ export function workspaceNavigation(publication:R|undefined,archive:R|undefined)
  const rows:R[][]=[];
  if(ar)rows.push([{text:"📦 Reprendre l’archivage",callback_data:"arc:status"}]);
  if(pub)rows.push([{text:"📁 Reprendre le brouillon",callback_data:"pub:keepdraft"}]);
- rows.push([{text:"📦 Archivage",callback_data:"arc:open"},{text:"📤 Publication",callback_data:"pub:publishmenu"}],[{text:"📢 Campagnes",callback_data:"pub:campaigns:0"},{text:"📋 Mes listes",callback_data:"pub:lists"}],[{text:"📊 Activité",callback_data:"pub:dashboard"},{text:"⚙️ Outils",callback_data:"pub:tools"}]);
+ rows.push([{text:"🔗 Mes relais",callback_data:"pub:relay:home:0"}],[{text:"📦 Archivage",callback_data:"arc:open"},{text:"📤 Publication",callback_data:"pub:publishmenu"}],[{text:"📢 Campagnes",callback_data:"pub:campaigns:0"},{text:"📋 Mes listes",callback_data:"pub:lists"}],[{text:"📊 Activité",callback_data:"pub:dashboard"},{text:"⚙️ Outils",callback_data:"pub:tools"}]);
  return {rows,publicationActive:!!pub,archiveActive:!!ar};
 }
 export function interruptedArchive(s:R,clock=Date.now()){

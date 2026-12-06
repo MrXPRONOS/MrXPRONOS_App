@@ -9,7 +9,8 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
  const list={id,owner_id:uid,active:true,mode:"simple",name:"Fixture",targets:inventory.map(x=>x.chat_id),clean:false,style:false,silent:false};
  let row:R|undefined={owner_id:uid,nonce,revision:0,state:"preview",payload:{list,items:[{id:1,kind:"text",raw:"Fixture autorisée",entities:[]}]}};
  let inserts=0,patches=0;
- const messages:R[]=[],outbox=new Map<string,string>();
+ const messages:R[]=[],outbox=new Map<string,string>(),cards=new Map<string,string>(),listRows:R[]=[list],jobs:R[]=[],photos:R[]=[];
+ cards.set('manager_lease',JSON.stringify({token:'',until:0}));
  const eq=(a:unknown,b:unknown)=>{if(JSON.stringify(a)!==JSON.stringify(b))throw Error(JSON.stringify({a,b}));};
  const response=(x:unknown)=>new Response(JSON.stringify(x),{status:200,headers:{"Content-Type":"application/json"}});
  globalThis.fetch=async(input,init)=>{
@@ -32,12 +33,19 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
     outbox.set(key,body.value);return response([{key,value:body.value}]);
    }
    if(method==="GET"&&k.startsWith("like.cinex_notice_v22:"))return response([...outbox].filter(([,v])=>v.startsWith("pending:")).map(([key,value])=>({key,value})));
-   if(method==="POST")return response([]);
+   if(method==="GET"&&k.startsWith("eq.")){const key=k.slice(3);return response(cards.has(key)?[{key,value:cards.get(key)}]:[]);}
+   if(method==="GET"&&k.startsWith("like.")){const prefix=k.slice(5,-1);return response([...cards].filter(([key])=>key.startsWith(prefix)).map(([key,value])=>({key,value})));}
+   if(method==="PATCH"&&k.startsWith("eq.")){const key=k.slice(3);if(u.searchParams.has("value")&&u.searchParams.get("value")!=="eq."+cards.get(key))return response([]);cards.set(key,body.value);return response([{key,value:body.value}]);}
+   if(method==="POST"){const rows=Array.isArray(body)?body:[body];const written=[];for(const x of rows){if(!x?.key)continue;if(String(init?.headers&&new Headers(init.headers).get("Prefer")).includes("ignore-duplicates")&&cards.has(x.key))continue;cards.set(x.key,x.value);written.push(x);}return response(written);}
    return response([]);
   }
-  if(table==="cinex_publish_lists")return response([list]);
+  if(table==="cinex_publish_lists"){
+   if(method==="POST"){if(listRows.some(x=>x.id===body.id))return response([]);const added={...body,active:true};listRows.push(added);return response([added]);}
+   const wanted=u.searchParams.get("id");return response(wanted?listRows.filter(l=>"eq."+l.id===wanted):listRows);
+  }
   if(table==="cinex_publish_channels")return response(inventory);
-  if(table==="cinex_publish_jobs"&&method==="POST"){inserts++;return response([body]);}
+  if(table==="cinex_publish_jobs"&&method==="POST"){inserts++;jobs.push(body);return response([body]);}
+  if(table==="cinex_publish_jobs"&&method==="GET")return response([]);
   throw Error("Unhandled mock "+method+" "+u.pathname);
  };
  try{
@@ -46,6 +54,8 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
    if(method==="getMe")return {id:8586885516,username:"mrxpronos_canal_bot"};
    if(method==="sendMessage"){messages.push(data);return {message_id:100};}
    if(method==="answerCallbackQuery")return true;
+   if(method==="getChat"){const x=inventory.find(x=>String(x.chat_id)===String(data.chat_id));if(!x)throw Error("Unknown chat");return {...x,id:x.chat_id,type:"channel"};}
+   if(method==="sendPhoto"){eq(data.chat_id,uid);photos.push(data);return {message_id:101};}
    throw Error("Unexpected Telegram operation "+method);
   };
   const cb=(data:string,text="ancien menu")=>({callback_query:{id:"fixture",from:{id:uid},data,message:{chat:{type:"private",id:uid},text}}});
@@ -84,6 +94,37 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   if(!outbox.get("cinex_notice_v22:fixture")?.startsWith("sent:"))throw Error("receipt not persisted");
   await durableNotice(noticeApi,"fixture",uid,"Duplicate");eq(attempts,2);
   await durableNotice(noticeApi,"foreign",uid+1,"Do not leak");eq(attempts,2);
+  // Full reusable relay flow; all Telegram writes in this test stay in the owner DM.
+  row={owner_id:uid,nonce,revision:0,state:"idle",payload:{}};
+  const click=async(suffix:string)=>{const b=messages.at(-1)!.reply_markup.inline_keyboard.flat().find((b:R)=>String(b.callback_data||"").endsWith(suffix));if(!b)throw Error("Button missing: "+suffix);await handlePublish(cb(b.callback_data),api);};
+  await handlePublish(msg("/relais"),api);await click(":new");eq(row.state,"relay_source");
+  await click(":source:"+inventory[0].chat_id);eq(row.state,"relay_link");
+  let bad=false;try{await handlePublish(msg("https://t.me/films1/45"),api);}catch{bad=true;}eq(bad,true);eq(row.state,"relay_link");
+  await handlePublish({message:{...msg("").message,forward_origin:{type:"channel",chat:{id:inventory[0].chat_id},message_id:45}}},api);eq(row.state,"relay_button");
+  await handlePublish(msg("Lire la suite"),api);eq(row.state,"relay_caption");
+  await handlePublish(msg("Une information importante"),api);eq(row.state,"relay_photo");
+  await handlePublish({message:{...msg("").message,photo:[{file_id:"fixture-photo",file_unique_id:"fixture-unique"}]}},api);eq(row.state,"relay_name");
+  await handlePublish(msg("Annonce importante"),api);eq(row.state,"relay_review");
+  await handlePublish(cb("pub:keepdraft"),api);await click(":preview");
+  eq(photos.at(-1)!.reply_markup.inline_keyboard,[[{text:"Lire la suite",url:"https://t.me/films0/45"}]]);
+  const saveButton=messages.at(-1)!.reply_markup.inline_keyboard.flat().find((b:R)=>String(b.callback_data).endsWith(":save")).callback_data;
+  await handlePublish(cb(saveButton),api);eq(row.state,"idle");
+  const cardKeys=[...cards.keys()].filter(k=>k.startsWith("relay_card_v1:"));eq(cardKeys.length,1);
+  const card=JSON.parse(cards.get(cardKeys[0])!);eq(card.source.proof,"forward");eq(card.caption,"Une information importante");
+  await handlePublish(cb(saveButton),api);eq([...cards.keys()].filter(k=>k.startsWith("relay_card_v1:")).length,1);
+  const select=async()=>{await handlePublish(cb("pub:relay:use:"+card.id),api);eq(row!.state,"relay_targets");
+   if(messages.at(-1)!.reply_markup.inline_keyboard.flat().some((b:R)=>String(b.callback_data||"").includes(":toggle:"+inventory[0].chat_id+",")))throw Error("source offered as target");
+   await click(":toggle:"+inventory[1].chat_id+",0");await click(":done");eq(row!.state,"preview");eq(row!.payload.list.targets,[inventory[1].chat_id]);};
+  await select();await click(":quickconfirm");eq(row.state,"idle");eq(jobs.at(-1)!.items[0].custom_buttons,[[{text:"Lire la suite",url:"https://t.me/films0/45"}]][0]);
+  await select();await click(":schedule");eq(row.state,"schedule");
+  const future=new Date(Date.now()+7200000).toISOString().slice(0,16).replace("T"," ");
+  await handlePublish(msg(future),api);eq(row.state,"preview");await click(":quickconfirm");eq(row.state,"idle");eq(jobs.at(-1)!.stats.scheduled_at,future.replace(" ","T")+":00.000Z");
+  await select();await click(":campaignstart");eq(row.state,"campaign_schedule");
+  await handlePublish(msg("quotidien 08:00,18:00 destinations=dynamiques"),api);eq(row.state,"campaign_schedule");
+  await handlePublish(msg("quotidien 08:00,18:00"),api);eq(row.state,"campaign_review");eq(row.payload.schedule.times,["08:00","18:00"]);
+  await click(":campaignok");eq(row.state,"idle");
+  const campaign=[...cards].find(([k])=>k.startsWith("campaign_meta:"));if(!campaign)throw Error("campaign not saved");
+  eq(JSON.parse(campaign[1]).schedule.times,["08:00","18:00"]);eq([...cards.keys()].filter(k=>k.startsWith("relay_card_v1:")).length,1);
   // Race between initial check and begin(): active row must not be replaced.
   row={owner_id:uid,nonce,revision:0,state:"idle",payload:{}};
   let reads=0;const previous=globalThis.fetch;
