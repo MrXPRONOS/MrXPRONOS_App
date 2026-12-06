@@ -1,5 +1,75 @@
 [
   {
+    "slug": "aac1a63c173e4d86",
+    "title": "OL : Gomes Rodriguez, Himbert, les jeunes ont pris le pouvoir",
+    "summary": "Devant rebondir après une défaite contre Monaco (3-1), l’Olympique Lyonnais a parfaitement réagi contre Troyes. Les Gones ont pu compter sur leurs jeunes pour briller.La dernière semaine a été (…)",
+    "summary_short": "Devant rebondir après une défaite contre Monaco (3-1), l’Olympique Lyonnais a parfaitement réagi contre Troyes. Les Gones ont pu compter sur leurs jeunes pour briller.La dernière semaine a été (…)",
+    "content": "Devant rebondir après une défaite contre Monaco (3-1), l’Olympique Lyonnais a parfaitement réagi contre Troyes. Les Gones ont pu compter sur leurs jeunes pour briller.La dernière semaine a été (…)",
+    "paragraphs": [
+      "Devant rebondir après une défaite contre Monaco (3-1), l’Olympique Lyonnais a parfaitement réagi contre Troyes. Les Gones ont pu compter sur leurs jeunes pour briller.La dernière semaine a été (…)"
+    ],
+    "key_points": [
+      "Devant rebondir après une défaite contre Monaco (3-1), l’Olympique Lyonnais a parfaitement réagi contre Troyes.",
+      "Les Gones ont pu compter sur leurs jeunes pour briller.La dernière semaine a été (…)"
+    ],
+    "telegram_summary": "Devant rebondir après une défaite contre Monaco (3-1), l’Olympique Lyonnais a parfaitement réagi contre Troyes. Les Gones ont pu compter sur leurs jeunes pour briller.La dernière semaine a été (…)",
+    "link": "https://www.footmercato.net/a514175528654579230-ol-gomes-rodriguez-himbert-les-jeunes-ont-pris-le-pouvoir",
+    "source_url": "https://www.footmercato.net/a514175528654579230-ol-gomes-rodriguez-himbert-les-jeunes-ont-pris-le-pouvoir",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aac1a63c173e4d86",
+    "published": "2026-12-06T19:36:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten032255.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten032255.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "58952dfb3226abac",
+    "title": "«Il est en concurrence avec le fils du coach», Samir Nasri défend Rayan Cherki",
+    "summary": "Les dernières semaines ont été compliquées pour Rayan Cherki. Malgré un bon début de saison (8 buts et 3 passes décisives en 19 matches), le milieu offensif français subit un déclassement.",
+    "summary_short": "Les dernières semaines ont été compliquées pour Rayan Cherki. Malgré un bon début de saison (8 buts et 3 passes décisives en 19 matches), le milieu offensif français subit un déclassement.",
+    "content": "Les dernières semaines ont été compliquées pour Rayan Cherki. Malgré un bon début de saison (8 buts et 3 passes décisives en 19 matches), le milieu offensif français subit un déclassement. Écarté du (…)",
+    "paragraphs": [
+      "Les dernières semaines ont été compliquées pour Rayan Cherki. Malgré un bon début de saison (8 buts et 3 passes décisives en 19 matches), le milieu offensif français subit un déclassement. Écarté du (…)"
+    ],
+    "key_points": [
+      "Les dernières semaines ont été compliquées pour Rayan Cherki.",
+      "Malgré un bon début de saison (8 buts et 3 passes décisives en 19 matches), le milieu offensif français subit un déclassement."
+    ],
+    "telegram_summary": "Les dernières semaines ont été compliquées pour Rayan Cherki. Malgré un bon début de saison (8 buts et 3 passes décisives en 19 matches), le milieu offensif français subit un déclassement.",
+    "link": "https://www.footmercato.net/a3699727512073959344-il-est-en-concurrence-avec-le-fils-du-coach-samir-nasri-defend-rayan-cherki",
+    "source_url": "https://www.footmercato.net/a3699727512073959344-il-est-en-concurrence-avec-le-fils-du-coach-samir-nasri-defend-rayan-cherki",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58952dfb3226abac",
+    "published": "2026-12-06T19:21:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cherki2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cherki2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "3ccb4cef681c54cd",
     "title": "FIFA : Mikaël Silvestre et El-Hadji Diouf rejoignent l’équipe de Phillipe Diallo",
     "summary": "La campagne de Philippe Diallo pour la présidence de la FIFA se structure. Le président de la FFF a annoncé que Kenny Jean-Marie allait prendre la direction de son équipe électorale.",
@@ -66,36 +136,67 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50696491",
-      "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
-      "published": "2026-12-05T23:15:17Z",
-      "score": 0.2,
+      "article_id": "50704964",
+      "url": "https://www.espn.com/video/clip/_/id/50704964/did-tottenham-deserve-win-north-london-derby",
+      "published": "2026-12-06T19:16:59Z",
+      "score": 0.25,
       "matched_terms": [
-        "arsenal",
+        "derby",
         "tottenham"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
         "Arsenal",
         "Tottenham Hotspur"
       ],
-      "athletes": [
-        "Antonín Kinsky"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
+      "checked_at": "2026-12-06T19:40:09.570187+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "d1354ca3d31b032d",
+    "title": "OM - Nice : les compositions officielles",
+    "summary": "Ce dimanche, on dispute la treizième journée de la Ligue 1 avec un duel entre l’Olympique de Marseille et l’OGC Nice. À domicile, les Phocéens s’articulent dans un 4-2-3-1 avec Jeffrey de Lange dans (…)",
+    "summary_short": "Ce dimanche, on dispute la treizième journée de la Ligue 1 avec un duel entre l’Olympique de Marseille et l’OGC Nice. À domicile, les Phocéens s’articulent dans un 4-2-3-1 avec Jeffrey de Lange dans (…)",
+    "content": "Ce dimanche, on dispute la treizième journée de la Ligue 1 avec un duel entre l’Olympique de Marseille et l’OGC Nice. À domicile, les Phocéens s’articulent dans un 4-2-3-1 avec Jeffrey de Lange dans (…)",
+    "paragraphs": [
+      "Ce dimanche, on dispute la treizième journée de la Ligue 1 avec un duel entre l’Olympique de Marseille et l’OGC Nice. À domicile, les Phocéens s’articulent dans un 4-2-3-1 avec Jeffrey de Lange dans (…)"
+    ],
+    "key_points": [
+      "Ce dimanche, on dispute la treizième journée de la Ligue 1 avec un duel entre l’Olympique de Marseille et l’OGC Nice.",
+      "À domicile, les Phocéens s’articulent dans un 4-2-3-1 avec Jeffrey de Lange dans (…)"
+    ],
+    "telegram_summary": "Ce dimanche, on dispute la treizième journée de la Ligue 1 avec un duel entre l’Olympique de Marseille et l’OGC Nice. À domicile, les Phocéens s’articulent dans un 4-2-3-1 avec Jeffrey de Lange dans (…)",
+    "link": "https://www.footmercato.net/a517173218463318326-om-nice-les-compositions-officielles",
+    "source_url": "https://www.footmercato.net/a517173218463318326-om-nice-les-compositions-officielles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d1354ca3d31b032d",
+    "published": "2026-12-06T18:55:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/newcompoprobable-6b153e2e58a2b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/newcompoprobable-6b153e2e58a2b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "bb8a8ac85c7f83fd",
@@ -151,7 +252,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
+      "checked_at": "2026-12-06T19:40:09.570187+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -332,69 +433,6 @@
     "quality_score": 88
   },
   {
-    "slug": "343bafa8bdd17371",
-    "title": "Tottenham - Arsenal : les compositions officielles",
-    "summary": "Ce dimanche, on dispute la quatorzième journée de la Premier League 2026/2027 avec un derby du Nord de Londres entre Tottenham et Arsenal. À domicile, les Spurs s’articulent dans un 4-2-3-1 avec (…)",
-    "summary_short": "Ce dimanche, on dispute la quatorzième journée de la Premier League 2026/2027 avec un derby du Nord de Londres entre Tottenham et Arsenal. À domicile, les Spurs s’articulent dans un 4-2-3-1 avec (…)",
-    "content": "Ce dimanche, on dispute la quatorzième journée de la Premier League 2026/2027 avec un derby du Nord de Londres entre Tottenham et Arsenal. À domicile, les Spurs s’articulent dans un 4-2-3-1 avec (…)",
-    "paragraphs": [
-      "Ce dimanche, on dispute la quatorzième journée de la Premier League 2026/2027 avec un derby du Nord de Londres entre Tottenham et Arsenal. À domicile, les Spurs s’articulent dans un 4-2-3-1 avec (…)"
-    ],
-    "key_points": [
-      "Ce dimanche, on dispute la quatorzième journée de la Premier League 2026/2027 avec un derby du Nord de Londres entre Tottenham et Arsenal.",
-      "À domicile, les Spurs s’articulent dans un 4-2-3-1 avec (…)"
-    ],
-    "telegram_summary": "Ce dimanche, on dispute la quatorzième journée de la Premier League 2026/2027 avec un derby du Nord de Londres entre Tottenham et Arsenal. À domicile, les Spurs s’articulent dans un 4-2-3-1 avec (…)",
-    "link": "https://www.footmercato.net/a9074009608498493692-tottenham-arsenal-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a9074009608498493692-tottenham-arsenal-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=343bafa8bdd17371",
-    "published": "2026-12-06T16:13:55+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50696491",
-      "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
-      "published": "2026-12-05T23:15:17Z",
-      "score": 0.222,
-      "matched_terms": [
-        "arsenal",
-        "tottenham"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [
-        "Antonín Kinsky"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "2c72b22211c6dcb5",
     "title": "FC Barcelone : Pedri souffre d’une légère blessure et est forfait contre Manchester City",
     "summary": "Le joyau au repos ? Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…",
@@ -518,7 +556,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
+      "checked_at": "2026-12-06T19:40:09.570187+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -743,6 +781,276 @@
     "quality_score": 83
   },
   {
+    "slug": "2388f58e864d888a",
+    "title": "Arsenal performance 'incredible' but team must 'improve' - Arteta",
+    "summary": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+    "summary_short": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+    "content": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+    "paragraphs": [
+      "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points."
+    ],
+    "key_points": [
+      "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points."
+    ],
+    "telegram_summary": "Arsenal manager Mikel Arteta praises his sides \"incredible\" performance after their 1-1 draw away to Tottenham extends their lead at the top of the Premier League to four points.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c37021pv1eglo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2388f58e864d888a",
+    "published": "2026-12-06T19:30:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e70a/live/d8bcc0f0-f1a6-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e70a/live/d8bcc0f0-f1a6-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "fe30def0bc3e663d",
+    "title": "En direct : Marseille-Nice",
+    "summary": "Nice peut-il dépantalonner l'OM ?",
+    "summary_short": "Nice peut-il dépantalonner l'OM ?",
+    "content": "Nice peut-il dépantalonner l'OM ?",
+    "paragraphs": [
+      "Nice peut-il dépantalonner l'OM ?"
+    ],
+    "key_points": [],
+    "telegram_summary": "Nice peut-il dépantalonner l'OM ?",
+    "link": "https://www.sofoot.com/articles/en-direct-marseille-nice-2026-12",
+    "source_url": "https://www.sofoot.com/articles/en-direct-marseille-nice-2026-12",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe30def0bc3e663d",
+    "published": "2026-12-06T19:30:20+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06194304/13721862.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06194304/13721862.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "ac2f9e7afde25576",
+    "title": "Qualifs Euro 2028 : L’ensemble des groupes de qualifications dévoilés",
+    "summary": "Les jeux sont faits. L’ensemble des groupes de qualification de la zone UEFA pour l’Euro 2028 ont été dévoilé ce…",
+    "summary_short": "Les jeux sont faits. L’ensemble des groupes de qualification de la zone UEFA pour l’Euro 2028 ont été dévoilé ce…",
+    "content": "Les jeux sont faits. L’ensemble des groupes de qualification de la zone UEFA pour l’Euro 2028 ont été dévoilé ce…",
+    "paragraphs": [
+      "Les jeux sont faits. L’ensemble des groupes de qualification de la zone UEFA pour l’Euro 2028 ont été dévoilé ce…"
+    ],
+    "key_points": [
+      "L’ensemble des groupes de qualification de la zone UEFA pour l’Euro 2028 ont été dévoilé ce…"
+    ],
+    "telegram_summary": "Les jeux sont faits. L’ensemble des groupes de qualification de la zone UEFA pour l’Euro 2028 ont été dévoilé ce…",
+    "link": "https://www.sofoot.com/breves/qualifs-euro-2028-lensemble-des-groupes-de-qualifications-devoiles",
+    "source_url": "https://www.sofoot.com/breves/qualifs-euro-2028-lensemble-des-groupes-de-qualifications-devoiles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac2f9e7afde25576",
+    "published": "2026-12-06T19:29:33+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06202836/15517267.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06202836/15517267.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "dd93da5ac50046b6",
+    "title": "'Brainless and unprofessional' - Dedic sorry for 154 seconds of madness",
+    "summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle United player came on as a substitute - and conceded a penalty before being sent off.",
+    "summary_short": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle United player came on as a substitute - and conceded a penalty before being sent off.",
+    "content": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle United player came on as a substitute - and conceded a penalty before being sent off.",
+    "paragraphs": [
+      "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle United player came on as a substitute - and conceded a penalty before being sent off."
+    ],
+    "key_points": [
+      "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle United player came on as a substitute - and conceded a penalty before being sent off."
+    ],
+    "telegram_summary": "Amar Dedic endured a nightmare first Tyne-Wear derby after the Newcastle United player came on as a substitute - and conceded a penalty before being sent off.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c94gndrd8dmzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd93da5ac50046b6",
+    "published": "2026-12-06T19:26:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71b3/live/b2517b80-f19d-11f1-83d1-754153def42c.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/71b3/live/b2517b80-f19d-11f1-83d1-754153def42c.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "3537158bc3a33d79",
+    "title": "O'Neill content with NI's Euro 2028 qualifying group",
+    "summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+    "summary_short": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+    "content": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+    "paragraphs": [
+      "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal."
+    ],
+    "key_points": [
+      "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal."
+    ],
+    "telegram_summary": "Northern Ireland boss Michael O'Neill says he is \"relatively pleased\" with their five-team Euro 2028 qualifying group that will contain either Netherlands or Portugal.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqp864n998eko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3537158bc3a33d79",
+    "published": "2026-12-06T19:25:38+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0a7/live/0f9461c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0a7/live/0f9461c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "db9f249d1187ce52",
+    "title": "Rennes 9e, une attaque au niveau du PSG et la défense au niveau du Havre, l'incroyable statistique !",
+    "summary": "Le Stade Rennais s'est relancé en championnat grâce à une attaque de feu, définitivement l'une des meilleures de France.",
+    "summary_short": "Le Stade Rennais s'est relancé en championnat grâce à une attaque de feu, définitivement l'une des meilleures de France.",
+    "content": "Le Stade Rennais s'est relancé en championnat grâce à une attaque de feu, définitivement l'une des meilleures de France.",
+    "paragraphs": [
+      "Le Stade Rennais s'est relancé en championnat grâce à une attaque de feu, définitivement l'une des meilleures de France."
+    ],
+    "key_points": [
+      "Le Stade Rennais s'est relancé en championnat grâce à une attaque de feu, définitivement l'une des meilleures de France."
+    ],
+    "telegram_summary": "Le Stade Rennais s'est relancé en championnat grâce à une attaque de feu, définitivement l'une des meilleures de France.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-9e-une-attaque-au-niveau-du-psg-et-la-defense-au-niveau-du-havre-lincroyable-statistique-1013639",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-9e-une-attaque-au-niveau-du-psg-et-la-defense-au-niveau-du-havre-lincroyable-statistique-1013639",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db9f249d1187ce52",
+    "published": "2026-12-06T19:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013639/412197/1200-L-rennes-9e-une-attaque-au-niveau-du-psg-et-la-dfense-au-niveau-du-havre-l-incroyable-statistique.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013639/412197/1200-L-rennes-9e-une-attaque-au-niveau-du-psg-et-la-dfense-au-niveau-du-havre-l-incroyable-statistique.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "8adad559b78e21d2",
+    "title": "Man City spent £420m on players after learning of charges verdict",
+    "summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+    "summary_short": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+    "content": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+    "paragraphs": [
+      "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show."
+    ],
+    "key_points": [
+      "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show."
+    ],
+    "telegram_summary": "Manchester City completed the signing of five players worth £420m in the summer after being sent a draft verdict of the Premier League charges against them, new documents show.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cxlyldv7dmj7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8adad559b78e21d2",
+    "published": "2026-12-06T19:23:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baea/live/8721e450-f1a1-11f1-b840-d5fc1d3f36fd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/baea/live/8721e450-f1a1-11f1-b840-d5fc1d3f36fd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "b4a2aec2b650f1d7",
+    "title": "OM : Le geste fort de Stéphane Richard aux côtés des supporters pour dénoncer le racisme avant le derby face à Nice",
+    "summary": "D'après les informations de RMC Sport, Stéphane Richard et une partie des dirigeants olympiens ont participé à une marche contre le racisme.",
+    "summary_short": "D'après les informations de RMC Sport, Stéphane Richard et une partie des dirigeants olympiens ont participé à une marche contre le racisme.",
+    "content": "D'après les informations de RMC Sport, Stéphane Richard et une partie des dirigeants olympiens ont participé à une marche contre le racisme.",
+    "paragraphs": [
+      "D'après les informations de RMC Sport, Stéphane Richard et une partie des dirigeants olympiens ont participé à une marche contre le racisme."
+    ],
+    "key_points": [
+      "D'après les informations de RMC Sport, Stéphane Richard et une partie des dirigeants olympiens ont participé à une marche contre le racisme."
+    ],
+    "telegram_summary": "D'après les informations de RMC Sport, Stéphane Richard et une partie des dirigeants olympiens ont participé à une marche contre le racisme.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-geste-fort-de-stephane-richard-aux-cotes-des-supporters-pour-denoncer-le-racisme-avant-le-derby-face-a-nice-548187.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-geste-fort-de-stephane-richard-aux-cotes-des-supporters-pour-denoncer-le-racisme-avant-le-derby-face-a-nice-548187.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4a2aec2b650f1d7",
+    "published": "2026-12-06T19:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114250-6632.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114250-6632.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "cf738f50f03283c3",
     "title": "Sweden or Serbia? England learn Euro 2028 qualifying opponents",
     "summary": "England will face Sweden, Romania and Belarus in Group E of their Euro 2028 qualifying group if they beat Norway in the Nations League quarter-finals in March.",
@@ -912,7 +1220,7 @@
   },
   {
     "slug": "845a16bca8a38ce3",
-    "title": "The detail behind the deception in Man City 'sham' deals - over 958 pages",
+    "title": "The powerful figures and detail behind Man City deception - over 958 pages",
     "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
     "summary_short": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
     "content": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
@@ -998,7 +1306,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
+      "checked_at": "2026-12-06T19:40:09.570187+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1299,7 +1607,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
+      "checked_at": "2026-12-06T19:40:09.570187+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1362,7 +1670,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
+      "checked_at": "2026-12-06T19:40:09.570187+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1915,394 +2223,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "c78b796c29628081",
-    "title": "Liga : À dix après l'expulsion grossière d'Aurélien Tchouaméni, le Real Madrid arrache le nul sur la pelouse de l'Athletic Bilbao (résumé)",
-    "summary": "Le résumé du match entre l'Athletic Bilbao et le Real Madrid (1-1, J15 Liga).",
-    "summary_short": "Le résumé du match entre l'Athletic Bilbao et le Real Madrid (1-1, J15 Liga).",
-    "content": "Le résumé du match entre l'Athletic Bilbao et le Real Madrid (1-1, J15 Liga).",
-    "paragraphs": [
-      "Le résumé du match entre l'Athletic Bilbao et le Real Madrid (1-1, J15 Liga)."
-    ],
-    "key_points": [
-      "Le résumé du match entre l'Athletic Bilbao et le Real Madrid (1-1, J15 Liga)."
-    ],
-    "telegram_summary": "Le résumé du match entre l'Athletic Bilbao et le Real Madrid (1-1, J15 Liga).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-a-dix-apres-l-expulsion-grossiere-d-aurelien-tchouameni-le-real-madrid-arrache-le-nul-sur-la-pelouse-de-l-athletic-bilbao-resume-548167.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-a-dix-apres-l-expulsion-grossiere-d-aurelien-tchouameni-le-real-madrid-arrache-le-nul-sur-la-pelouse-de-l-athletic-bilbao-resume-548167.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c78b796c29628081",
-    "published": "2026-12-06T17:26:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261010233641-1785.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261010233641-1785.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.2,
-      "matched_terms": [
-        "athletic",
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "5650ca98b98ab84f",
-    "title": "Liga : En infériorité numérique pendant une heure, le Real Madrid concède le nul face à l’Athletic Club Bilbao et laisse le FC Barcelone prendre le large en tête du classement",
-    "summary": "Athletic Club 1-1 Real Madrid",
-    "summary_short": "Athletic Club 1-1 Real Madrid",
-    "content": "Athletic Club 1-1 Real Madrid",
-    "paragraphs": [
-      "Athletic Club 1-1 Real Madrid"
-    ],
-    "key_points": [],
-    "telegram_summary": "Athletic Club 1-1 Real Madrid",
-    "link": "https://www.sofoot.com/breves/liga-en-inferiorite-numerique-pendant-une-heure-le-real-madrid-concede-le-nul-face-a-lathletic-club-bilbao-et-laisse-le-fc-barcelone-prendre-le-large-en-tete-du-classement",
-    "source_url": "https://www.sofoot.com/breves/liga-en-inferiorite-numerique-pendant-une-heure-le-real-madrid-concede-le-nul-face-a-lathletic-club-bilbao-et-laisse-le-fc-barcelone-prendre-le-large-en-tete-du-classement",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5650ca98b98ab84f",
-    "published": "2026-12-06T17:17:44+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06181638/15516897.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06181638/15516897.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "5eed8dfe88fed46a",
-    "title": "'There is a lot of anger' - Jaissle on 'unacceptable' penalty decision",
-    "summary": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
-    "summary_short": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
-    "content": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
-    "paragraphs": [
-      "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\"."
-    ],
-    "key_points": [
-      "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\"."
-    ],
-    "telegram_summary": "Newcastle United head coach Matthias Jaissle reacts to his side's 1-0 defeat by Sunderland in the Tyne–Wear derby, insisting that the decision to award the Black Cats a penalty after Amar Dedic's challenge on Wilson Isidor was \"unacceptable\".",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cv98xjz829neo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5eed8dfe88fed46a",
-    "published": "2026-12-06T17:13:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a24/live/9bc9bf20-f194-11f1-a094-5fdc692f3e33.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a24/live/9bc9bf20-f194-11f1-a094-5fdc692f3e33.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "097ea3ef3ad680f7",
-    "title": "À 10 après l'expulsion de Tchouaméni, le Real Madrid ramène un nul de Bilbao",
-    "summary": "Dans un match compliqué face à l'Athletic Club, le Real Madrid s'en sort en ramenant le point du nul en infériorité numérique.",
-    "summary_short": "Dans un match compliqué face à l'Athletic Club, le Real Madrid s'en sort en ramenant le point du nul en infériorité numérique.",
-    "content": "Dans un match compliqué face à l'Athletic Club, le Real Madrid s'en sort en ramenant le point du nul en infériorité numérique.",
-    "paragraphs": [
-      "Dans un match compliqué face à l'Athletic Club, le Real Madrid s'en sort en ramenant le point du nul en infériorité numérique."
-    ],
-    "key_points": [
-      "Dans un match compliqué face à l'Athletic Club, le Real Madrid s'en sort en ramenant le point du nul en infériorité numérique."
-    ],
-    "telegram_summary": "Dans un match compliqué face à l'Athletic Club, le Real Madrid s'en sort en ramenant le point du nul en infériorité numérique.",
-    "link": "https://www.onzemondial.com/liga/a-10-apres-lexpulsion-de-tchouameni-le-real-madrid-ramene-un-nul-de-bilbao-1013624",
-    "source_url": "https://www.onzemondial.com/liga/a-10-apres-lexpulsion-de-tchouameni-le-real-madrid-ramene-un-nul-de-bilbao-1013624",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=097ea3ef3ad680f7",
-    "published": "2026-12-06T17:13:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013624/412194/1200-L--10-aprs-l-expulsion-de-tchouamni-le-real-madrid-ramne-un-nul-de-bilbao.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013624/412194/1200-L--10-aprs-l-expulsion-de-tchouamni-le-real-madrid-ramne-un-nul-de-bilbao.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.2,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-06T19:13:43.527952+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1b838b8b44f34e69",
-    "title": "VIDÉO-Rennes : le bijou incroyable de Lepaul qui dépasse Mbappé en 2026 !",
-    "summary": "Esteban Lepaul permet à Rennes de respirer face à Brest avec un bijou !",
-    "summary_short": "Esteban Lepaul permet à Rennes de respirer face à Brest avec un bijou !",
-    "content": "Esteban Lepaul permet à Rennes de respirer face à Brest avec un bijou !",
-    "paragraphs": [
-      "Esteban Lepaul permet à Rennes de respirer face à Brest avec un bijou !"
-    ],
-    "key_points": [
-      "Esteban Lepaul permet à Rennes de respirer face à Brest avec un bijou !"
-    ],
-    "telegram_summary": "Esteban Lepaul permet à Rennes de respirer face à Brest avec un bijou !",
-    "link": "https://www.onzemondial.com/ligue-1/video-rennes-le-bijou-incroyable-de-lepaul-qui-depasse-mbappe-en-2026-1013620",
-    "source_url": "https://www.onzemondial.com/ligue-1/video-rennes-le-bijou-incroyable-de-lepaul-qui-depasse-mbappe-en-2026-1013620",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b838b8b44f34e69",
-    "published": "2026-12-06T17:05:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013620/412193/1200-L-vido-rennes-le-bijou-incroyable-de-lepaul-qui-dpasse-mbapp-en-2026.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013620/412193/1200-L-vido-rennes-le-bijou-incroyable-de-lepaul-qui-dpasse-mbapp-en-2026.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "aac2942ad7e95531",
-    "title": "Palmer criticism 'ridiculous' says team-mate Rogers",
-    "summary": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
-    "summary_short": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
-    "content": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
-    "paragraphs": [
-      "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\"."
-    ],
-    "key_points": [
-      "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\"."
-    ],
-    "telegram_summary": "Morgan Rogers says critics of his Chelsea team-mate Cole Palmer \"don't know what they're talking about\".",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj62pd236rk9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aac2942ad7e95531",
-    "published": "2026-12-06T17:00:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a410/live/4b15f7e0-f173-11f1-b77b-cf755c7e0b43.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a410/live/4b15f7e0-f173-11f1-b77b-cf755c7e0b43.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "9b298709ce74cda7",
-    "title": "Hulmes and Roefs made 'the difference' in 'crucial' derby - Le Bris",
-    "summary": "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\".",
-    "summary_short": "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\".",
-    "content": "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\".",
-    "paragraphs": [
-      "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\"."
-    ],
-    "key_points": [
-      "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\"."
-    ],
-    "telegram_summary": "Sunderland head coach Regis Le Bris praises his sides \"mentality\" in their 0-1 win against Newcastle in the Tyne-Wear derby, singling out goalkeeper Robin Roefs and full-back Trai Hume for having made \"the difference\".",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqx2ep92rvrko?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b298709ce74cda7",
-    "published": "2026-12-06T16:59:41+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cfb/live/bb73e550-f192-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7cfb/live/bb73e550-f192-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "c0ecb47cb483921e",
-    "title": "Barça : verdict médical définitif pour Pedri, la galère pour Flick !",
-    "summary": "Le Barça va devoir se passer de Pedri pour les prochains matchs et Flick pourrait même devoir patienter jusqu'en 2027 pour retrouver son maître à jouer.",
-    "summary_short": "Le Barça va devoir se passer de Pedri pour les prochains matchs et Flick pourrait même devoir patienter jusqu'en 2027 pour retrouver son maître à jouer.",
-    "content": "Le Barça va devoir se passer de Pedri pour les prochains matchs et Flick pourrait même devoir patienter jusqu'en 2027 pour retrouver son maître à jouer.",
-    "paragraphs": [
-      "Le Barça va devoir se passer de Pedri pour les prochains matchs et Flick pourrait même devoir patienter jusqu'en 2027 pour retrouver son maître à jouer."
-    ],
-    "key_points": [
-      "Le Barça va devoir se passer de Pedri pour les prochains matchs et Flick pourrait même devoir patienter jusqu'en 2027 pour retrouver son maître à jouer."
-    ],
-    "telegram_summary": "Le Barça va devoir se passer de Pedri pour les prochains matchs et Flick pourrait même devoir patienter jusqu'en 2027 pour retrouver son maître à jouer.",
-    "link": "https://www.onzemondial.com/liga/barca-verdict-medical-definitif-pour-pedri-la-galere-pour-flick-1013591",
-    "source_url": "https://www.onzemondial.com/liga/barca-verdict-medical-definitif-pour-pedri-la-galere-pour-flick-1013591",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c0ecb47cb483921e",
-    "published": "2026-12-06T16:54:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013591/412186/1200-L-bara-verdict-mdical-dfinitif-pour-pedri-la-galre-pour-flick.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013591/412186/1200-L-bara-verdict-mdical-dfinitif-pour-pedri-la-galre-pour-flick.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "98a131be9ac1525a",
-    "title": "Genoa : Hamed Junior Traoré régale avec un magnifique coup franc",
-    "summary": "Prêté par l’Olympique de Marseille au Genoa, Hamed Junior Traoré s’est illustré de fort belle manière ce dimanche à l’occasion de la réception du Torino en Serie A. Alors que les visiteurs avaient (…)",
-    "summary_short": "Prêté par l’Olympique de Marseille au Genoa, Hamed Junior Traoré s’est illustré de fort belle manière ce dimanche à l’occasion de la réception du Torino en Serie A. Alors que les visiteurs avaient (…)",
-    "content": "Prêté par l’Olympique de Marseille au Genoa, Hamed Junior Traoré s’est illustré de fort belle manière ce dimanche à l’occasion de la réception du Torino en Serie A. Alors que les visiteurs avaient (…)",
-    "paragraphs": [
-      "Prêté par l’Olympique de Marseille au Genoa, Hamed Junior Traoré s’est illustré de fort belle manière ce dimanche à l’occasion de la réception du Torino en Serie A. Alors que les visiteurs avaient (…)"
-    ],
-    "key_points": [
-      "Prêté par l’Olympique de Marseille au Genoa, Hamed Junior Traoré s’est illustré de fort belle manière ce dimanche à l’occasion de la réception du Torino en Serie A.",
-      "Alors que les visiteurs avaient (…)"
-    ],
-    "telegram_summary": "Prêté par l’Olympique de Marseille au Genoa, Hamed Junior Traoré s’est illustré de fort belle manière ce dimanche à l’occasion de la réception du Torino en Serie A. Alors que les visiteurs avaient (…)",
-    "link": "https://www.footmercato.net/a8172883444412884694-genoa-hamed-junior-traore-regale-avec-un-magnifique-coup-franc",
-    "source_url": "https://www.footmercato.net/a8172883444412884694-genoa-hamed-junior-traore-regale-avec-un-magnifique-coup-franc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=98a131be9ac1525a",
-    "published": "2026-12-06T16:45:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamed-jr.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamed-jr.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "89c7d7edb2a2088f",
-    "title": "Euro 2028 : le tirage au sort complet des qualifications, joli programme pour la France",
-    "summary": "Le tirage au sort des qualifications pour l’Euro 2028 a livré son verdict. La majorité des nations engagées connaissent désormais leurs futurs adversaires sur la route de la phase finale.L’Euro 2028 (…)",
-    "summary_short": "Le tirage au sort des qualifications pour l’Euro 2028 a livré son verdict. La majorité des nations engagées connaissent désormais leurs futurs adversaires sur la route de la phase finale.L’Euro 2028 (…)",
-    "content": "Le tirage au sort des qualifications pour l’Euro 2028 a livré son verdict. La majorité des nations engagées connaissent désormais leurs futurs adversaires sur la route de la phase finale.L’Euro 2028 (…)",
-    "paragraphs": [
-      "Le tirage au sort des qualifications pour l’Euro 2028 a livré son verdict. La majorité des nations engagées connaissent désormais leurs futurs adversaires sur la route de la phase finale.L’Euro 2028 (…)"
-    ],
-    "key_points": [
-      "Le tirage au sort des qualifications pour l’Euro 2028 a livré son verdict.",
-      "La majorité des nations engagées connaissent désormais leurs futurs adversaires sur la route de la phase finale.L’Euro 2028 (…)"
-    ],
-    "telegram_summary": "Le tirage au sort des qualifications pour l’Euro 2028 a livré son verdict. La majorité des nations engagées connaissent désormais leurs futurs adversaires sur la route de la phase finale.L’Euro 2028 (…)",
-    "link": "https://www.footmercato.net/a2235682152868968543-euro-2028-le-tirage-au-sort-complet-des-qualifications-joli-programme-pour-la-france",
-    "source_url": "https://www.footmercato.net/a2235682152868968543-euro-2028-le-tirage-au-sort-complet-des-qualifications-joli-programme-pour-la-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89c7d7edb2a2088f",
-    "published": "2026-12-06T16:45:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesthree444493.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesthree444493.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
