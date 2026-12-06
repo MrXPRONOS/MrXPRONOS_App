@@ -230,7 +230,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T11:10:16.736395+00:00"
+      "checked_at": "2026-12-06T11:40:12.078361+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -450,40 +450,6 @@
     "quality_score": 88
   },
   {
-    "slug": "d917da7108ba8bf5",
-    "title": "Rennes : Florian Maurice revient sur son départ et tacle Julien Stéphan",
-    "summary": "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe. Pour lui, le (…)",
-    "summary_short": "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe. Pour lui, le (…)",
-    "content": "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe. Pour lui, le (…)",
-    "paragraphs": [
-      "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe. Pour lui, le (…)"
-    ],
-    "key_points": [
-      "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe."
-    ],
-    "telegram_summary": "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe. Pour lui, le (…)",
-    "link": "https://www.footmercato.net/a1012005671929879666-rennes-florian-maurice-revient-sur-son-depart-et-tacle-julien-stephan",
-    "source_url": "https://www.footmercato.net/a1012005671929879666-rennes-florian-maurice-revient-sur-son-depart-et-tacle-julien-stephan",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d917da7108ba8bf5",
-    "published": "2026-12-06T07:29:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florian-maurice-rennes.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florian-maurice-rennes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "c3a8b92dd617cb0c",
     "title": "Barça : énorme inquiétude pour Pedri, il termine le match contre le Celta Vigo blessé",
     "summary": "Pedri a terminé la rencontre contre le Celta Vigo touché. Le Barça s'inquiète pour l'Espagnol.",
@@ -572,7 +538,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T11:10:16.736395+00:00"
+      "checked_at": "2026-12-06T11:40:12.078361+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -939,6 +905,105 @@
     "quality_score": 90
   },
   {
+    "slug": "56ffaf4956041e05",
+    "title": "Premier League : Andoni Iraola critique le geste de Bradley Barcola",
+    "summary": "« J’pète les plombs » dans le prochain Spotify Wrapped de Bradley Barcola ? . Liverpool n’a pas trouvé la…",
+    "summary_short": "« J’pète les plombs » dans le prochain Spotify Wrapped de Bradley Barcola ? . Liverpool n’a pas trouvé la…",
+    "content": "« J’pète les plombs » dans le prochain Spotify Wrapped de Bradley Barcola ? . Liverpool n’a pas trouvé la…",
+    "paragraphs": [
+      "« J’pète les plombs » dans le prochain Spotify Wrapped de Bradley Barcola ? . Liverpool n’a pas trouvé la…"
+    ],
+    "key_points": [
+      "« J’pète les plombs » dans le prochain Spotify Wrapped de Bradley Barcola ? ."
+    ],
+    "telegram_summary": "« J’pète les plombs » dans le prochain Spotify Wrapped de Bradley Barcola ? . Liverpool n’a pas trouvé la…",
+    "link": "https://www.sofoot.com/breves/premier-league-andoni-iraola-critique-le-geste-de-bradley-barcola",
+    "source_url": "https://www.sofoot.com/breves/premier-league-andoni-iraola-critique-le-geste-de-bradley-barcola",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56ffaf4956041e05",
+    "published": "2026-12-06T11:34:57+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06121922/15495313.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06121922/15495313.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "49637958",
+      "url": "https://www.espn.com/soccer/story/_/id/49637958/arteta-alonso-iraola-tiny-basque-club-shaped-premier-league-top-bosses",
+      "published": "2026-12-04T08:28:15Z",
+      "score": 0.214,
+      "matched_terms": [
+        "iraola",
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Aston Villa",
+        "Chelsea",
+        "Liverpool",
+        "Real Sociedad"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Carabao Cup",
+        "English Premier League",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-06T11:40:12.078361+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "f335d750a7f8e3e0",
+    "title": "La déclaration d’amour d’Amine Harit pour l’OM",
+    "summary": "Arrivé à l’OM en 2021 en provenance de Schalke, Amine Harit fait aujourd’hui partie des \"dinosaures\" du vestiaire. L’international marocain (24 sélections, 1 but) a disputé 122 matchs sous (…)",
+    "summary_short": "Arrivé à l’OM en 2021 en provenance de Schalke, Amine Harit fait aujourd’hui partie des \"dinosaures\" du vestiaire. L’international marocain (24 sélections, 1 but) a disputé 122 matchs sous (…)",
+    "content": "Arrivé à l’OM en 2021 en provenance de Schalke, Amine Harit fait aujourd’hui partie des \"dinosaures\" du vestiaire. L’international marocain (24 sélections, 1 but) a disputé 122 matchs sous (…)",
+    "paragraphs": [
+      "Arrivé à l’OM en 2021 en provenance de Schalke, Amine Harit fait aujourd’hui partie des \"dinosaures\" du vestiaire. L’international marocain (24 sélections, 1 but) a disputé 122 matchs sous (…)"
+    ],
+    "key_points": [
+      "Arrivé à l’OM en 2021 en provenance de Schalke, Amine Harit fait aujourd’hui partie des \"dinosaures\" du vestiaire.",
+      "L’international marocain (24 sélections, 1 but) a disputé 122 matchs sous (…)"
+    ],
+    "telegram_summary": "Arrivé à l’OM en 2021 en provenance de Schalke, Amine Harit fait aujourd’hui partie des \"dinosaures\" du vestiaire. L’international marocain (24 sélections, 1 but) a disputé 122 matchs sous (…)",
+    "link": "https://www.footmercato.net/a5672311371422738437-la-declaration-damour-damine-harit-pour-lom",
+    "source_url": "https://www.footmercato.net/a5672311371422738437-la-declaration-damour-damine-harit-pour-lom",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f335d750a7f8e3e0",
+    "published": "2026-12-06T11:24:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo767150.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo767150.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "1a8a21f3812033c4",
     "title": "Nice : Elye Wahi n’a plus aucune rancœur envers l’OM",
     "summary": "À quelques heures de retrouver le Vélodrome ce dimanche soir à 20h45 pour le derby face à l’Olympique de Marseille, Elye Wahi affiche une sérénité totale sur son passé phocéen au micro de Téléfoot. (…)",
@@ -971,6 +1036,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "39d6f8850cf52cc8",
+    "title": "OGC Nice : Fumigènes, chants... la belle communion entre les joueurs et les fans avant le derby contre l'OM (vidéo)",
+    "summary": "Les supporters niçois étaient présents ce matin au centre d'entraînement de l'OGC Nice pour communier avec les joueurs avant le derby face à l'OM.",
+    "summary_short": "Les supporters niçois étaient présents ce matin au centre d'entraînement de l'OGC Nice pour communier avec les joueurs avant le derby face à l'OM.",
+    "content": "Les supporters niçois étaient présents ce matin au centre d'entraînement de l'OGC Nice pour communier avec les joueurs avant le derby face à l'OM.",
+    "paragraphs": [
+      "Les supporters niçois étaient présents ce matin au centre d'entraînement de l'OGC Nice pour communier avec les joueurs avant le derby face à l'OM."
+    ],
+    "key_points": [
+      "Les supporters niçois étaient présents ce matin au centre d'entraînement de l'OGC Nice pour communier avec les joueurs avant le derby face à l'OM."
+    ],
+    "telegram_summary": "Les supporters niçois étaient présents ce matin au centre d'entraînement de l'OGC Nice pour communier avec les joueurs avant le derby face à l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-fumigenes-chants-la-belle-communion-entre-les-joueurs-et-les-fans-avant-le-derby-contre-l-om-video-548137.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-fumigenes-chants-la-belle-communion-entre-les-joueurs-et-les-fans-avant-le-derby-contre-l-om-video-548137.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39d6f8850cf52cc8",
+    "published": "2026-12-06T11:08:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250929153725-2651.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250929153725-2651.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "b2086e03d228cc01",
@@ -1161,7 +1260,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T11:10:16.736395+00:00"
+      "checked_at": "2026-12-06T11:40:12.078361+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1528,7 +1627,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T11:10:16.736395+00:00"
+      "checked_at": "2026-12-06T11:40:12.078361+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1962,7 +2061,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T11:10:16.736395+00:00"
+      "checked_at": "2026-12-06T11:40:12.078361+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2140,73 +2239,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "95f8de5dbdea359a",
-    "title": "Wales feel the pain at someone else's party",
-    "summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-    "summary_short": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-    "content": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-    "paragraphs": [
-      "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway."
-    ],
-    "key_points": [
-      "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway."
-    ],
-    "telegram_summary": "Two years after making history in Dublin, Wales are back facing the pain of missing out after a Women's World Cup play-off thrashing in Norway.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq4gnjvmw2r2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=95f8de5dbdea359a",
-    "published": "2026-12-06T08:22:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fc2/live/41064ce0-f147-11f1-8083-ab8aa3acf894.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8fc2/live/41064ce0-f147-11f1-8083-ab8aa3acf894.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "f3d09e8e9b77ed06",
-    "title": "How Republic of Ireland went from 'getting it wrong' to World Cup",
-    "summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
-    "summary_short": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
-    "content": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
-    "paragraphs": [
-      "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off."
-    ],
-    "key_points": [
-      "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off."
-    ],
-    "telegram_summary": "Republic of Ireland manager Carla Ward and captain Katie McCabe reflect on leading the Irish to a second successive World Cup after a 3-0 aggregate win against Poland in their play-off.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvg25j4g0jwo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3d09e8e9b77ed06",
-    "published": "2026-12-06T08:16:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cc87/live/1470bfe0-f105-11f1-881a-0f11ae8a8f1e.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
