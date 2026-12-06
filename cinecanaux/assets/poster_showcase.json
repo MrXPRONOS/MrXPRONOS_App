@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "SampleAPIs + TVmaze",
-  "updated_at": "2026-11-22T12:41:01.714102+00:00",
+  "updated_at": "2026-12-06T13:47:44.567090+00:00",
   "notice": "Images originales de fiches films/séries pour l'ambiance visuelle. Leur présence ne garantit pas la disponibilité dans un canal Telegram.",
   "items": [
     {
@@ -73,6 +73,55 @@
       "type": "films",
       "poster": "https://m.media-amazon.com/images/M/MV5BZTY3YjYxZGQtMTM2YS00ZmYwLWFlM2QtOWFlMTU1NTAyZDQ2XkEyXkFqcGdeQXVyNTgyNTA4MjM@._V1_SX300.jpg",
       "tmdb": "https://www.imdb.com/title/tt0024216/"
+    },
+    {
+      "id": "animes-tt3606756",
+      "title": "Incredibles 2",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTEzNzY0OTg0NTdeQTJeQWpwZ15BbWU4MDU3OTg3MjUz._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt3606756/"
+    },
+    {
+      "id": "animes-tt0029583",
+      "title": "Snow White and the Seven Dwarfs",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTQwMzE2Mzc4M15BMl5BanBnXkFtZTcwMTE4NTc1Nw@@._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt0029583/"
+    },
+    {
+      "id": "animes-tt2948356",
+      "title": "Zootopia",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BOTMyMjEyNzIzMV5BMl5BanBnXkFtZTgwNzIyNjU0NzE@._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt2948356/"
+    },
+    {
+      "id": "animes-tt0120363",
+      "title": "Toy Story 2",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMWM5ZDcxMTYtNTEyNS00MDRkLWI3YTItNThmMGExMWY4NDIwXkEyXkFqcGdeQXVyNjUwNzk3NDc@._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt0120363/"
+    },
+    {
+      "id": "animes-tt1049413",
+      "title": "Up",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTk3NDE2NzI4NF5BMl5BanBnXkFtZTgwNzE1MzEyMTE@._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt1049413/"
+    },
+    {
+      "id": "animes-tt0435761",
+      "title": "Toy Story 3",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BMTgxOTY4Mjc0MF5BMl5BanBnXkFtZTcwNTA4MDQyMw@@._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt0435761/"
+    },
+    {
+      "id": "animes-tt0266543",
+      "title": "Finding Nemo",
+      "type": "animes",
+      "poster": "https://m.media-amazon.com/images/M/MV5BZTAzNWZlNmUtZDEzYi00ZjA5LWIwYjEtZGM1NWE1MjE4YWRhXkEyXkFqcGdeQXVyNjU0OTQ0OTY@._V1_SX300.jpg",
+      "tmdb": "https://www.imdb.com/title/tt0266543/"
     },
     {
       "id": "series-50701",
@@ -150,13 +199,6 @@
       "type": "animes",
       "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/632/1582290.jpg",
       "tmdb": "https://www.tvmaze.com/shows/919/attack-on-titan"
-    },
-    {
-      "id": "animes-495",
-      "title": "Naruto",
-      "type": "animes",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/3/9744.jpg",
-      "tmdb": "https://www.tvmaze.com/shows/495/naruto"
     }
   ]
 }
