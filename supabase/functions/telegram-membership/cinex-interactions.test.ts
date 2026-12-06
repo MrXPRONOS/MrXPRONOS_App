@@ -143,6 +143,14 @@ Deno.test("V2.1 publication interactions: distinct mass confirmation, foreign ca
   await click(":fastdone");eq(row.state,"idle");eq(inserts,beforeSmart+1);
   eq(jobs.at(-1)!.config.sequential_v1,true);eq(jobs.at(-1)!.config.bundle_v2,true);eq(jobs.at(-1)!.stats.auto_confirm,true);
   eq(jobs.at(-1)!.items.length,5);
+  // Existing 24-hour draft: choose permanent for this batch, keep list unchanged.
+  const temporary={...smart,hours:24};listRows[listRows.findIndex(l=>l.id===smartId)]=temporary;
+  row={owner_id:uid,nonce,revision:0,state:"preview",payload:{list:temporary,items:jobs.at(-1)!.items}};
+  await handlePublish(cb("pub:keepdraft"),api);
+  await click(":makepermanent");eq(row.state,"preview");eq(row.payload.list.hours,null);
+  eq(listRows.find(l=>l.id===smartId)?.hours,24);
+  await click(":quickconfirm");eq(row.state,"idle");eq(jobs.at(-1)!.config.bundle_v2,true);
+
   // Race between initial check and begin(): active row must not be replaced.
   row={owner_id:uid,nonce,revision:0,state:"idle",payload:{}};
   let reads=0;const previous=globalThis.fetch;
