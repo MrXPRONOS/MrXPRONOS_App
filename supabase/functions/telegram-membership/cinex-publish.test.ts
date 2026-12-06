@@ -256,7 +256,7 @@ Deno.test("campaign library and preview never bypass the owner session",async()=
  eq(sends,[uid,uid]);
 });
 
-import {normalizedItem,bundleDraft,tasks,verifiedBundleRecords} from "./cinex-publish.ts";
+import {normalizedItem,bundleDraft,tasks,verifiedBundleRecords,verifyMessage} from "./cinex-publish.ts";
 Deno.test("permanent publication recognizes generic archives, rejects executables, preserves explicit transfer order",()=>{
  const p=normalizedItem({message_id:1,photo:[{file_id:"p",file_unique_id:"poster"}],caption:"Saga"});
  const a=normalizedItem({message_id:2,document:{file_id:"f1",file_unique_id:"u1",file_name:"film.zip",mime_type:"application/zip",file_size:123}});
