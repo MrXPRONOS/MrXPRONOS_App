@@ -1,5 +1,73 @@
 [
   {
+    "slug": "b8cd24191fa9b2c2",
+    "title": "Mercato OM : Igor Paixão livre de nouvelles révélations sur son départ avorté et le rôle clé de Stéphane Richard et Bruno Genesio",
+    "summary": "Igor Paixão est revenu dans une interview accordée à Ligue 1+ sur le dernier mercato estival et la possibilité de quitter l'OM à ce moment-là.",
+    "summary_short": "Igor Paixão est revenu dans une interview accordée à Ligue 1+ sur le dernier mercato estival et la possibilité de quitter l'OM à ce moment-là.",
+    "content": "Igor Paixão est revenu dans une interview accordée à Ligue 1+ sur le dernier mercato estival et la possibilité de quitter l'OM à ce moment-là.",
+    "paragraphs": [
+      "Igor Paixão est revenu dans une interview accordée à Ligue 1+ sur le dernier mercato estival et la possibilité de quitter l'OM à ce moment-là."
+    ],
+    "key_points": [
+      "Igor Paixão est revenu dans une interview accordée à Ligue 1+ sur le dernier mercato estival et la possibilité de quitter l'OM à ce moment-là."
+    ],
+    "telegram_summary": "Igor Paixão est revenu dans une interview accordée à Ligue 1+ sur le dernier mercato estival et la possibilité de quitter l'OM à ce moment-là.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-igor-paixao-livre-de-nouvelles-revelations-sur-son-depart-avorte-et-le-role-cle-de-stephane-richard-et-bruno-genesio-548109.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-igor-paixao-livre-de-nouvelles-revelations-sur-son-depart-avorte-et-le-role-cle-de-stephane-richard-et-bruno-genesio-548109.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8cd24191fa9b2c2",
+    "published": "2026-12-06T07:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251121223111-6722.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251121223111-6722.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c375359951c75312",
+    "title": "Ligue 1 : ESTAC Troyes - OL : les compos probables",
+    "summary": "Découvrez les compositions probables du match entre l'ESTAC Troyes et l'Olympique Lyonnais (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "summary_short": "Découvrez les compositions probables du match entre l'ESTAC Troyes et l'Olympique Lyonnais (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "content": "Découvrez les compositions probables du match entre l'ESTAC Troyes et l'Olympique Lyonnais (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du match entre l'ESTAC Troyes et l'Olympique Lyonnais (J13 Ligue 1), prévu ce dimanche 6 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du match entre l'ESTAC Troyes et l'Olympique Lyonnais (J13 Ligue 1), prévu ce dimanche 6 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du match entre l'ESTAC Troyes et l'Olympique Lyonnais (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-estac-troyes-ol-les-compos-probables-548108.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-estac-troyes-ol-les-compos-probables-548108.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c375359951c75312",
+    "published": "2026-12-06T07:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20260916234640-9626.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20260916234640-9626.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "d917da7108ba8bf5",
     "title": "Rennes : Florian Maurice revient sur son départ et tacle Julien Stéphan",
     "summary": "Désormais directeur sportif de Troyes après ses passages à Rennes et à Nice, Florian Maurice est revenu globalement sur son rôle au sein d’un club dans un entretien pour L’Equipe. Pour lui, le (…)",
@@ -122,7 +190,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -296,7 +364,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -737,6 +805,206 @@
     "quality_score": 83
   },
   {
+    "slug": "9677b1a7bb8ae4f2",
+    "title": "Ligue 1 : Stade Rennais - Stade Brestois : les compos probables du derby",
+    "summary": "Découvrez les compositions probables du derby entre le Stade Rennais et le Stade Brestois (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "summary_short": "Découvrez les compositions probables du derby entre le Stade Rennais et le Stade Brestois (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "content": "Découvrez les compositions probables du derby entre le Stade Rennais et le Stade Brestois (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du derby entre le Stade Rennais et le Stade Brestois (J13 Ligue 1), prévu ce dimanche 6 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du derby entre le Stade Rennais et le Stade Brestois (J13 Ligue 1), prévu ce dimanche 6 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du derby entre le Stade Rennais et le Stade Brestois (J13 Ligue 1), prévu ce dimanche 6 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-stade-rennais-stade-brestois-les-compos-probables-du-derby-548112.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-stade-rennais-stade-brestois-les-compos-probables-du-derby-548112.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9677b1a7bb8ae4f2",
+    "published": "2026-12-06T08:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261015225338-9899.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261015225338-9899.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e94ef4c66b23f476",
+    "title": "Droits TV : ça se précise enfin pour le futur diffuseur de la Ligue 1 !",
+    "summary": "Dans le bouillant dossier des droits TV, la plateforme américaine Disney+, qui a augmenté son offre, aurait désormais une nette longueur d’avance sur beIN Sports. La LFP attend toutefois un dernier (…)",
+    "summary_short": "Dans le bouillant dossier des droits TV, la plateforme américaine Disney+, qui a augmenté son offre, aurait désormais une nette longueur d’avance sur beIN Sports. La LFP attend toutefois un dernier (…)",
+    "content": "Dans le bouillant dossier des droits TV, la plateforme américaine Disney+, qui a augmenté son offre, aurait désormais une nette longueur d’avance sur beIN Sports. La LFP attend toutefois un dernier (…)",
+    "paragraphs": [
+      "Dans le bouillant dossier des droits TV, la plateforme américaine Disney+, qui a augmenté son offre, aurait désormais une nette longueur d’avance sur beIN Sports. La LFP attend toutefois un dernier (…)"
+    ],
+    "key_points": [
+      "Dans le bouillant dossier des droits TV, la plateforme américaine Disney+, qui a augmenté son offre, aurait désormais une nette longueur d’avance sur beIN Sports.",
+      "La LFP attend toutefois un dernier (…)"
+    ],
+    "telegram_summary": "Dans le bouillant dossier des droits TV, la plateforme américaine Disney+, qui a augmenté son offre, aurait désormais une nette longueur d’avance sur beIN Sports. La LFP attend toutefois un dernier (…)",
+    "link": "https://www.footmercato.net/a3222239110074852342-droits-tv-ca-se-precise-enfin-pour-le-futur-diffuseur-de-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a3222239110074852342-droits-tv-ca-se-precise-enfin-pour-le-futur-diffuseur-de-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e94ef4c66b23f476",
+    "published": "2026-12-06T07:58:35+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "37ec42ecf57410fe",
+    "title": "Lens : la stat' défensive absolument terrible des Lensois, Digard est inquiet",
+    "summary": "Le RC Lens affiche des chiffres très alarmants défensivement.",
+    "summary_short": "Le RC Lens affiche des chiffres très alarmants défensivement.",
+    "content": "Le RC Lens affiche des chiffres très alarmants défensivement.",
+    "paragraphs": [
+      "Le RC Lens affiche des chiffres très alarmants défensivement."
+    ],
+    "key_points": [
+      "Le RC Lens affiche des chiffres très alarmants défensivement."
+    ],
+    "telegram_summary": "Le RC Lens affiche des chiffres très alarmants défensivement.",
+    "link": "https://www.onzemondial.com/ligue-1/lens-la-stat-defensive-absolument-terrible-des-lensois-digard-est-inquiet-1013490",
+    "source_url": "https://www.onzemondial.com/ligue-1/lens-la-stat-defensive-absolument-terrible-des-lensois-digard-est-inquiet-1013490",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37ec42ecf57410fe",
+    "published": "2026-12-06T07:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013490/412162/1200-L-lens-la-stat-dfensive-absolument-terrible-des-lensois-digard-est-inquiet.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013490/412162/1200-L-lens-la-stat-dfensive-absolument-terrible-des-lensois-digard-est-inquiet.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9d6bf0ba3eea0698",
+    "title": "How Kinsky became Tottenham's 'warrior' goalkeeper",
+    "summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+    "summary_short": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+    "content": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+    "paragraphs": [
+      "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him."
+    ],
+    "key_points": [
+      "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him."
+    ],
+    "telegram_summary": "As he prepares to face Arsenal in the north London derby, Tottenham goalkeeper Antonin Kinsky is looking forward - not back - after putting the lowest moment of his career behind him.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cv36g4g9r1pxo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d6bf0ba3eea0698",
+    "published": "2026-12-06T07:45:34+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/961f/live/af5a9be0-efeb-11f1-94e8-f5fc2bd6120d.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/961f/live/af5a9be0-efeb-11f1-94e8-f5fc2bd6120d.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50696491",
+      "url": "https://www.espn.com/soccer/story/_/id/50696491/antonin-kinsky-tottenham-arsenal",
+      "published": "2026-12-05T23:15:17Z",
+      "score": 0.2,
+      "matched_terms": [
+        "kinsky",
+        "tottenham"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [
+        "Antonín Kinsky"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "f97b6062a3389734",
+    "title": "Didier Digard règle ses comptes avec le nouveau président du HAC !",
+    "summary": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
+    "summary_short": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
+    "content": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
+    "paragraphs": [
+      "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)"
+    ],
+    "key_points": [
+      "La pilule ne passe toujours pas pour Didier Digard.",
+      "Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)"
+    ],
+    "telegram_summary": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
+    "link": "https://www.footmercato.net/a3676846414696651819-didier-digard-regle-ses-comptes-avec-le-nouveau-president-du-hac",
+    "source_url": "https://www.footmercato.net/a3676846414696651819-didier-digard-regle-ses-comptes-avec-le-nouveau-president-du-hac",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f97b6062a3389734",
+    "published": "2026-12-06T07:41:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "77f04e74dff17f6b",
     "title": "RC Lens : Didier Digard règle ses comptes avec la direction du Havre AC et dénonce les conditions de son éviction",
     "summary": "En conférence de presse après la défaite du RC Lens face au Havre AC, Didier Digard s'en est pris à ses anciens dirigeants du HAC.",
@@ -894,7 +1162,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1289,40 +1557,6 @@
     "quality_score": 80
   },
   {
-    "slug": "a06e6f6611ee6cff",
-    "title": "Did protest delay help Man Utd 'play angry' against Coventry?",
-    "summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-    "summary_short": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-    "content": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-    "paragraphs": [
-      "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground."
-    ],
-    "key_points": [
-      "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground."
-    ],
-    "telegram_summary": "Match of the Day's Joe Hart and Jermain Defoe discuss how Manchester United \"played angry\" in their 3-1 win over Coventry City, delayed after a protest at United Carrington training ground.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cjp3v223ggwxo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a06e6f6611ee6cff",
-    "published": "2026-12-05T23:55:17+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca20/live/66eedc20-f100-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca20/live/66eedc20-f100-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "a260459dd398b944",
     "title": "The lowest-quality title race in years? Man City and Co stumble again",
     "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
@@ -1373,7 +1607,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1605,7 +1839,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1665,7 +1899,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1859,7 +2093,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T07:40:04.768271+00:00"
+      "checked_at": "2026-12-06T08:10:05.579933+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2073,210 +2307,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "f54c33090e3ab933",
-    "title": "OL : le groupe à Troyes avec une cascade d’absences",
-    "summary": "L’Olympique Lyonnais se déplace ce dimanche sur la pelouse de l’ESTAC Troyes, à l’occasion de la 13e journée de Ligue 1. Pour cette rencontre programmée à 15 heures au Stade de l’Aube, Carlos Vicens a (…)",
-    "summary_short": "L’Olympique Lyonnais se déplace ce dimanche sur la pelouse de l’ESTAC Troyes, à l’occasion de la 13e journée de Ligue 1. Pour cette rencontre programmée à 15 heures au Stade de l’Aube, Carlos Vicens a (…)",
-    "content": "L’Olympique Lyonnais se déplace ce dimanche sur la pelouse de l’ESTAC Troyes, à l’occasion de la 13e journée de Ligue 1. Pour cette rencontre programmée à 15 heures au Stade de l’Aube, Carlos Vicens a (…)",
-    "paragraphs": [
-      "L’Olympique Lyonnais se déplace ce dimanche sur la pelouse de l’ESTAC Troyes, à l’occasion de la 13e journée de Ligue 1. Pour cette rencontre programmée à 15 heures au Stade de l’Aube, Carlos Vicens a (…)"
-    ],
-    "key_points": [
-      "L’Olympique Lyonnais se déplace ce dimanche sur la pelouse de l’ESTAC Troyes, à l’occasion de la 13e journée de Ligue 1.",
-      "Pour cette rencontre programmée à 15 heures au Stade de l’Aube, Carlos Vicens a (…)"
-    ],
-    "telegram_summary": "L’Olympique Lyonnais se déplace ce dimanche sur la pelouse de l’ESTAC Troyes, à l’occasion de la 13e journée de Ligue 1. Pour cette rencontre programmée à 15 heures au Stade de l’Aube, Carlos Vicens a (…)",
-    "link": "https://www.footmercato.net/a8683570767459729218-ol-le-groupe-a-troyes-avec-une-cascade-dabsences",
-    "source_url": "https://www.footmercato.net/a8683570767459729218-ol-le-groupe-a-troyes-avec-une-cascade-dabsences",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f54c33090e3ab933",
-    "published": "2026-12-05T22:28:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo795331-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo795331-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "7d14692b7c66837d",
-    "title": "AS Monaco : Filipe Luis analyse le succès renversant de l'ASM face à Angers SCO",
-    "summary": "La réaction de Filipe Luis, entraîneur de l'AS Monaco, après la victoire face à Angers SCO (2-1, J13 L1).",
-    "summary_short": "La réaction de Filipe Luis, entraîneur de l'AS Monaco, après la victoire face à Angers SCO (2-1, J13 L1).",
-    "content": "La réaction de Filipe Luis, entraîneur de l'AS Monaco, après la victoire face à Angers SCO (2-1, J13 L1).",
-    "paragraphs": [
-      "La réaction de Filipe Luis, entraîneur de l'AS Monaco, après la victoire face à Angers SCO (2-1, J13 L1)."
-    ],
-    "key_points": [
-      "La réaction de Filipe Luis, entraîneur de l'AS Monaco, après la victoire face à Angers SCO (2-1, J13 L1)."
-    ],
-    "telegram_summary": "La réaction de Filipe Luis, entraîneur de l'AS Monaco, après la victoire face à Angers SCO (2-1, J13 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-analyse-le-succes-renversant-de-l-asm-face-a-angers-sco-548093.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-analyse-le-succes-renversant-de-l-asm-face-a-angers-sco-548093.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7d14692b7c66837d",
-    "published": "2026-12-05T22:24:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164102-4171.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164102-4171.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9418cc40a353eeba",
-    "title": "RC Lens : Didier Digard donne les raisons de la défaite lensoise face au Havre AC",
-    "summary": "La réaction de Didier Digard, coach du RC Lens, après la défaite des Lensois face au Havre AC (0-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "summary_short": "La réaction de Didier Digard, coach du RC Lens, après la défaite des Lensois face au Havre AC (0-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "content": "La réaction de Didier Digard, coach du RC Lens, après la défaite des Lensois face au Havre AC (0-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "paragraphs": [
-      "La réaction de Didier Digard, coach du RC Lens, après la défaite des Lensois face au Havre AC (0-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1."
-    ],
-    "key_points": [
-      "La réaction de Didier Digard, coach du RC Lens, après la défaite des Lensois face au Havre AC (0-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1."
-    ],
-    "telegram_summary": "La réaction de Didier Digard, coach du RC Lens, après la défaite des Lensois face au Havre AC (0-1), ce samedi 5 décembre, pour le compte de la 13e journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-donne-les-raisons-de-la-defaite-lensoise-face-au-havre-ac-548092.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-donne-les-raisons-de-la-defaite-lensoise-face-au-havre-ac-548092.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9418cc40a353eeba",
-    "published": "2026-12-05T22:19:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092848-3736.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092848-3736.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1c4623015e666c65",
-    "title": "Le Barça se promène encore face à Vigo",
-    "summary": "FC Barcelone 4-1 Celta de Vigo",
-    "summary_short": "FC Barcelone 4-1 Celta de Vigo",
-    "content": "FC Barcelone 4-1 Celta de Vigo",
-    "paragraphs": [
-      "FC Barcelone 4-1 Celta de Vigo"
-    ],
-    "key_points": [],
-    "telegram_summary": "FC Barcelone 4-1 Celta de Vigo",
-    "link": "https://www.sofoot.com/breves/le-barca-se-promene-encore-face-a-vigo",
-    "source_url": "https://www.sofoot.com/breves/le-barca-se-promene-encore-face-a-vigo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c4623015e666c65",
-    "published": "2026-12-05T22:15:48+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05231441/15483131.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/05231441/15483131.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "f479b6f5791a0559",
-    "title": "Lens : l’inquiétante statistique défensive lensoise",
-    "summary": "Battu ce samedi soir à domicile par Le Havre (0-1), le RC Lens a une nouvelle fois affiché ses difficultés défensives. Avec ce nouveau revers, le club artésien enchaîne désormais un dix-huitième match (…)",
-    "summary_short": "Battu ce samedi soir à domicile par Le Havre (0-1), le RC Lens a une nouvelle fois affiché ses difficultés défensives. Avec ce nouveau revers, le club artésien enchaîne désormais un dix-huitième match (…)",
-    "content": "Battu ce samedi soir à domicile par Le Havre (0-1), le RC Lens a une nouvelle fois affiché ses difficultés défensives. Avec ce nouveau revers, le club artésien enchaîne désormais un dix-huitième match (…)",
-    "paragraphs": [
-      "Battu ce samedi soir à domicile par Le Havre (0-1), le RC Lens a une nouvelle fois affiché ses difficultés défensives. Avec ce nouveau revers, le club artésien enchaîne désormais un dix-huitième match (…)"
-    ],
-    "key_points": [
-      "Battu ce samedi soir à domicile par Le Havre (0-1), le RC Lens a une nouvelle fois affiché ses difficultés défensives.",
-      "Avec ce nouveau revers, le club artésien enchaîne désormais un dix-huitième match (…)"
-    ],
-    "telegram_summary": "Battu ce samedi soir à domicile par Le Havre (0-1), le RC Lens a une nouvelle fois affiché ses difficultés défensives. Avec ce nouveau revers, le club artésien enchaîne désormais un dix-huitième match (…)",
-    "link": "https://www.footmercato.net/a8795984206150904590-lens-linquietante-statistique-defensive-des-sang-et-or",
-    "source_url": "https://www.footmercato.net/a8795984206150904590-lens-linquietante-statistique-defensive-des-sang-et-or",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f479b6f5791a0559",
-    "published": "2026-12-05T22:09:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/risser-rc-lens.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/risser-rc-lens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f58f8d45f25d27fb",
-    "title": "France - Maroc (F) : les Bleus surclassent les Lionnes de l'Atlas !",
-    "summary": "L'équipe de France s'est amusée ce samedi soir contre le Maroc (4-0). Les Bleues finissent parfaitement l'année alors que 2027 s'annonce chargée avec la Coupe du monde en ligne de mire.",
-    "summary_short": "L'équipe de France s'est amusée ce samedi soir contre le Maroc (4-0). Les Bleues finissent parfaitement l'année alors que 2027 s'annonce chargée avec la Coupe du monde en ligne de mire.",
-    "content": "L'équipe de France s'est amusée ce samedi soir contre le Maroc (4-0). Les Bleues finissent parfaitement l'année alors que 2027 s'annonce chargée avec la Coupe du monde en ligne de mire.",
-    "paragraphs": [
-      "L'équipe de France s'est amusée ce samedi soir contre le Maroc (4-0). Les Bleues finissent parfaitement l'année alors que 2027 s'annonce chargée avec la Coupe du monde en ligne de mire."
-    ],
-    "key_points": [
-      "L'équipe de France s'est amusée ce samedi soir contre le Maroc (4-0).",
-      "Les Bleues finissent parfaitement l'année alors que 2027 s'annonce chargée avec la Coupe du monde en ligne de mire."
-    ],
-    "telegram_summary": "L'équipe de France s'est amusée ce samedi soir contre le Maroc (4-0). Les Bleues finissent parfaitement l'année alors que 2027 s'annonce chargée avec la Coupe du monde en ligne de mire.",
-    "link": "https://www.onzemondial.com/equipe-de-france/france-maroc-f-les-bleus-surclassent-les-lionnes-de-latlas-1013473",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/france-maroc-f-les-bleus-surclassent-les-lionnes-de-latlas-1013473",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f58f8d45f25d27fb",
-    "published": "2026-12-05T22:08:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013473/412158/1200-L-france-maroc-f-les-bleus-surclassent-les-lionnes-de-l-atlas.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013473/412158/1200-L-france-maroc-f-les-bleus-surclassent-les-lionnes-de-l-atlas.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
