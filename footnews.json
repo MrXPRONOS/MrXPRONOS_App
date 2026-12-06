@@ -131,7 +131,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T06:40:11.930041+00:00"
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -607,6 +607,138 @@
     "quality_score": 83
   },
   {
+    "slug": "f50cc49768070823",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cv2d91jn5y9jo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f50cc49768070823",
+    "published": "2026-12-06T06:57:35+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "3031d34a2332bb3c",
+    "title": "Liga : Athletic Bilbao - Real Madrid : les compos probables",
+    "summary": "Les compos probables du match entre l'Athletic Bilbao et le Real Madrid (J15 Liga).",
+    "summary_short": "Les compos probables du match entre l'Athletic Bilbao et le Real Madrid (J15 Liga).",
+    "content": "Les compos probables du match entre l'Athletic Bilbao et le Real Madrid (J15 Liga).",
+    "paragraphs": [
+      "Les compos probables du match entre l'Athletic Bilbao et le Real Madrid (J15 Liga)."
+    ],
+    "key_points": [
+      "Les compos probables du match entre l'Athletic Bilbao et le Real Madrid (J15 Liga)."
+    ],
+    "telegram_summary": "Les compos probables du match entre l'Athletic Bilbao et le Real Madrid (J15 Liga).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-athletic-bilbao-real-madrid-les-compos-probables-548051.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-athletic-bilbao-real-madrid-les-compos-probables-548051.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3031d34a2332bb3c",
+    "published": "2026-12-06T06:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2024/une/liga-20241204222924-7402.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2024/une/liga-20241204222924-7402.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50666582",
+      "url": "https://www.espn.com/video/clip/_/id/50666582/real-sociedad-vs-real-madrid-game-highlights",
+      "published": "2026-12-02T20:00:40Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Real Madrid",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Antonio Rüdiger",
+        "Arda Güler",
+        "Eduardo Camavinga",
+        "Jon Martín",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "1064c50d36d0a44b",
+    "title": "Ligue 1 : OM - OGC Nice : les prédictions d'Opta",
+    "summary": "En clôture de la 13ème journée de Ligue 1, l'Olympique de Marseille va accueillir l'OGC Nice ce dimanche soir (20h45) au Vélodrome.",
+    "summary_short": "En clôture de la 13ème journée de Ligue 1, l'Olympique de Marseille va accueillir l'OGC Nice ce dimanche soir (20h45) au Vélodrome.",
+    "content": "En clôture de la 13ème journée de Ligue 1, l'Olympique de Marseille va accueillir l'OGC Nice ce dimanche soir (20h45) au Vélodrome.",
+    "paragraphs": [
+      "En clôture de la 13ème journée de Ligue 1, l'Olympique de Marseille va accueillir l'OGC Nice ce dimanche soir (20h45) au Vélodrome."
+    ],
+    "key_points": [
+      "En clôture de la 13ème journée de Ligue 1, l'Olympique de Marseille va accueillir l'OGC Nice ce dimanche soir (20h45) au Vélodrome."
+    ],
+    "telegram_summary": "En clôture de la 13ème journée de Ligue 1, l'Olympique de Marseille va accueillir l'OGC Nice ce dimanche soir (20h45) au Vélodrome.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-les-predictions-d-opta-547933.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-les-predictions-d-opta-547933.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1064c50d36d0a44b",
+    "published": "2026-12-06T06:45:00+00:00",
+    "image": "https://s1.dmcdn.net/v/hUsVs1h4jFIThJwe2/x480",
+    "source_image": "https://s1.dmcdn.net/v/hUsVs1h4jFIThJwe2/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "becc235a54ee97a4",
     "title": "Premier League : Tottenham - Arsenal : les prédictions d'Opta",
     "summary": "Arsenal se déplace à Tottenham, ce dimanche, pour y défier son rival londonien en Premier League.",
@@ -763,8 +895,8 @@
     "source_url": "https://www.onzemondial.com/ligue-1/om-nice-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-derby-du-sud-est-en-cloture-de-la-13eme-journee-de-ligue-1-1012434",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=99d30ba68422a4b8",
     "published": "2026-12-06T05:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012434/411899/1200-L-om-nice-chane-tv-streaming-quelle-heure-et-o-suivre-le-derby-du-sud-est-en-clture-de-la-13me-journe-de-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012434/411899/1200-L-om-nice-chane-tv-streaming-quelle-heure-et-o-suivre-le-derby-du-sud-est-en-clture-de-la-13me-journe-de-ligue-1.jpg",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012434/411899/1200-L-om-nice-chane-tv-streaming-quelle-heure-et-o-suivre-le-derby-du-sud-est-en-clture-de-la-13me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012434/411899/1200-L-om-nice-chane-tv-streaming-quelle-heure-et-o-suivre-le-derby-du-sud-est-en-clture-de-la-13me-journe-de-ligue-1.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -905,8 +1037,8 @@
     "source_url": "https://www.onzemondial.com/ligue-1/troyes-ol-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-rendez-vous-de-la-13eme-journee-de-ligue-1-1012408",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbea779480294a96",
     "published": "2026-12-06T05:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/11/photo_article/1012408/411892/1200-L-troyes-ol-chane-tv-streaming-quelle-heure-et-o-suivre-ce-rendez-vous-de-la-13me-journe-de-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/11/photo_article/1012408/411892/1200-L-troyes-ol-chane-tv-streaming-quelle-heure-et-o-suivre-ce-rendez-vous-de-la-13me-journe-de-ligue-1.jpg",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012408/411892/1200-L-troyes-ol-chane-tv-streaming-quelle-heure-et-o-suivre-ce-rendez-vous-de-la-13me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012408/411892/1200-L-troyes-ol-chane-tv-streaming-quelle-heure-et-o-suivre-ce-rendez-vous-de-la-13me-journe-de-ligue-1.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -957,40 +1089,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "ddc39a014bae5995",
-    "title": "Barrow through to FA Cup third round after dramatic penalty shoot-out",
-    "summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-    "summary_short": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-    "content": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-    "paragraphs": [
-      "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers."
-    ],
-    "key_points": [
-      "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers."
-    ],
-    "telegram_summary": "Innes Cameron scores the decisive penalty as Barrow become the first non-league side into the FA Cup third round after a dramatic win over National League rivals Kidderminster Harriers.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/crkgvy7xvxxpo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ddc39a014bae5995",
-    "published": "2026-12-06T00:41:29+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fea/live/cb8f8c40-f10c-11f1-a094-5fdc692f3e33.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fea/live/cb8f8c40-f10c-11f1-a094-5fdc692f3e33.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "a06e6f6611ee6cff",
@@ -1077,7 +1175,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T06:40:11.930041+00:00"
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1309,7 +1407,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T06:40:11.930041+00:00"
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1369,7 +1467,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T06:40:11.930041+00:00"
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1563,7 +1661,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T06:40:11.930041+00:00"
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2099,7 +2197,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T06:40:11.930041+00:00"
+      "checked_at": "2026-12-06T07:10:03.670182+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2176,73 +2274,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "c1c222d5edc38d77",
-    "title": "Rennes : \"Ça me fout les boules\" ... La colère de Tambouret, qui monte au créneau pour défendre l'un de ses joueurs",
-    "summary": "Sébastien Tambouret, le coach intérimaire du Stade rennais, n'a pas manqué de monter au créneau en conférence de presse pour défendre fermement l'un de ses joueurs.",
-    "summary_short": "Sébastien Tambouret, le coach intérimaire du Stade rennais, n'a pas manqué de monter au créneau en conférence de presse pour défendre fermement l'un de ses joueurs.",
-    "content": "Sébastien Tambouret, le coach intérimaire du Stade rennais, n'a pas manqué de monter au créneau en conférence de presse pour défendre fermement l'un de ses joueurs.",
-    "paragraphs": [
-      "Sébastien Tambouret, le coach intérimaire du Stade rennais, n'a pas manqué de monter au créneau en conférence de presse pour défendre fermement l'un de ses joueurs."
-    ],
-    "key_points": [
-      "Sébastien Tambouret, le coach intérimaire du Stade rennais, n'a pas manqué de monter au créneau en conférence de presse pour défendre fermement l'un de ses joueurs."
-    ],
-    "telegram_summary": "Sébastien Tambouret, le coach intérimaire du Stade rennais, n'a pas manqué de monter au créneau en conférence de presse pour défendre fermement l'un de ses joueurs.",
-    "link": "https://www.onzemondial.com/ligue-1/rennes-ca-me-fout-les-boules-la-colere-de-tambouret-qui-monte-au-creneau-pour-defendre-lun-de-ses-joueurs-1013428",
-    "source_url": "https://www.onzemondial.com/ligue-1/rennes-ca-me-fout-les-boules-la-colere-de-tambouret-qui-monte-au-creneau-pour-defendre-lun-de-ses-joueurs-1013428",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1c222d5edc38d77",
-    "published": "2026-12-05T22:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013428/412146/1200-L-rennes-a-me-fout-les-boules-la-colre-de-tambouret-qui-monte-au-crneau-pour-dfendre-l-un-de-ses-joueurs.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013428/412146/1200-L-rennes-a-me-fout-les-boules-la-colre-de-tambouret-qui-monte-au-crneau-pour-dfendre-l-un-de-ses-joueurs.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "b942d75d0c99d526",
-    "title": "Anderson shines as Igor Thiago gets reward - player ratings for Brentford v Man City",
-    "summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-    "summary_short": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-    "content": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-    "paragraphs": [
-      "How Brentford and Manchester City's players rated in their 1-1 Premier League draw."
-    ],
-    "key_points": [
-      "How Brentford and Manchester City's players rated in their 1-1 Premier League draw."
-    ],
-    "telegram_summary": "How Brentford and Manchester City's players rated in their 1-1 Premier League draw.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm2kl89ge30eo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b942d75d0c99d526",
-    "published": "2026-12-05T21:58:18+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ee63/live/c1a33f60-f0ee-11f1-bf3d-334a97efb5ce.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
