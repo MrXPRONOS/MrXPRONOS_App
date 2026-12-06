@@ -17,7 +17,7 @@ import requests
 from telegram_test_guard import TestChannelGuardError, validate_test_channel
 
 EXPECTED_CHANNEL = "@predict_mrxp"
-POSTER = Path("assets/marketing/telegram-ebook-2026-11/affiche-promo-1938-fcfa.jpg")
+POSTER = Path("assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg")
 URL_EXTRACT = "https://mr-xpronos.myficsell.com/njtp54yjw"
 URL_GUIDE = "https://mr-xpronos.myficsell.com/favxph7ge"
 
@@ -27,7 +27,7 @@ CAPTION = (
     "<blockquote>📘 <i>Découvre 10 méthodes concrètes pour le monétiser.</i></blockquote>\n"
     "📈 Apprends à <b>attirer des abonnés</b> et à développer ton activité.\n"
     "🎁 <i>Inclus : plan de 30 jours + bonus Canal Manager X.</i>\n"
-    "👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>1 938 FCFA</b> !"
+    "👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>900 FCFA</b> !"
 )
 
 BUTTONS = {"inline_keyboard": [

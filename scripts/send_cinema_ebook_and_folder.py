@@ -23,7 +23,7 @@ from pathlib import Path
 import requests
 
 ROOT = Path(__file__).resolve().parents[1]
-EBOOK_IMAGE = ROOT / 'assets/marketing/telegram-ebook-2026-11/affiche-promo-1938-fcfa.jpg'
+EBOOK_IMAGE = ROOT / 'assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg'
 FOLDER_IMAGE = ROOT / 'assets/telegram/mrxpronos_f_folder_promo.jpg'
 FOLDER_VIDEO = ROOT / 'assets/telegram/mrxpronos_f_folder_promo.mp4'
 BOT_ID = 8586885516
@@ -50,7 +50,7 @@ EBOOK_CAPTION = (
     '<blockquote>📘 <i>Découvre 10 méthodes concrètes pour le monétiser.</i></blockquote>\n'
     '📈 Apprends à <b>attirer des abonnés</b> et à développer ton activité.\n'
     '🎁 <i>Inclus : plan de 30 jours + bonus Canal Manager X.</i>\n'
-    '👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>1 938 FCFA</b> !'
+    '👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>900 FCFA</b> !'
 )
 FOLDER_BUTTONS = {'inline_keyboard': [[{'text': '📥 AJOUTER LE DOSSIER', 'url': FOLDER_LINK, 'style': 'primary'}]]}
 EBOOK_BUTTONS = {'inline_keyboard': [

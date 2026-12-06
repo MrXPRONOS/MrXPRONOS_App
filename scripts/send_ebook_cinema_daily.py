@@ -25,7 +25,7 @@ from send_folder_promo_daily import (
 from telegram_admin_cinema_catalog import classify_channel
 
 ROOT = Path(__file__).resolve().parents[1]
-PHOTO = ROOT / "assets/marketing/telegram-ebook-2026-11/affiche-promo-1938-fcfa.jpg"
+PHOTO = ROOT / "assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg"
 PREVIEW_URL = "https://mr-xpronos.myficsell.com/njtp54yjw"
 GUIDE_URL = "https://mr-xpronos.myficsell.com/favxph7ge"
 CAPTION = (
@@ -33,7 +33,7 @@ CAPTION = (
     "<blockquote>📘 <i>Découvre 10 méthodes concrètes pour le monétiser.</i></blockquote>\n"
     "📈 Apprends à <b>attirer des abonnés</b> et à développer ton activité.\n"
     "🎁 <i>Inclus : plan de 30 jours + bonus Canal Manager X.</i>\n"
-    "👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>1 938 FCFA</b> !"
+    "👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>900 FCFA</b> !"
 )
 BUTTONS = {"inline_keyboard": [
     [{"text": "Voir l’extrait du PDF", "url": PREVIEW_URL, "style": "primary"}],

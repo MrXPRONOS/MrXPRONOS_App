@@ -38,7 +38,7 @@ jobs:
             scripts/publish_ebook_campaign_test.py
             scripts/send_telegram_folder_promo_test.py
             scripts/telegram_test_guard.py
-            assets/marketing/telegram-ebook-2026-11/affiche-promo-1938-fcfa.jpg
+            assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg
             assets/telegram/mrxpronos_f_folder_promo.jpg
             assets/telegram/mrxpronos_f_folder_promo.mp4
           sparse-checkout-cone-mode: false
