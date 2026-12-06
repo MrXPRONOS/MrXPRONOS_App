@@ -127,7 +127,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T10:42:35.074473+00:00"
+      "checked_at": "2026-12-06T10:49:17.536375+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -469,7 +469,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T10:42:35.074473+00:00"
+      "checked_at": "2026-12-06T10:49:17.536375+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -874,6 +874,67 @@
     "quality_score": 90
   },
   {
+    "slug": "1d7020c9c3ac4130",
+    "title": "Real Madrid : José Mourinho répond aux piques de Deco",
+    "summary": "La riposte. L’affaire Negreira ne passe pas du côté du Barça et de Deco, qui lance des attaques au Real…",
+    "summary_short": "La riposte. L’affaire Negreira ne passe pas du côté du Barça et de Deco, qui lance des attaques au Real…",
+    "content": "La riposte. L’affaire Negreira ne passe pas du côté du Barça et de Deco, qui lance des attaques au Real…",
+    "paragraphs": [
+      "La riposte. L’affaire Negreira ne passe pas du côté du Barça et de Deco, qui lance des attaques au Real…"
+    ],
+    "key_points": [
+      "L’affaire Negreira ne passe pas du côté du Barça et de Deco, qui lance des attaques au Real…"
+    ],
+    "telegram_summary": "La riposte. L’affaire Negreira ne passe pas du côté du Barça et de Deco, qui lance des attaques au Real…",
+    "link": "https://www.sofoot.com/breves/real-madrid-jose-mourinho-repond-aux-piques-de-deco",
+    "source_url": "https://www.sofoot.com/breves/real-madrid-jose-mourinho-repond-aux-piques-de-deco",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d7020c9c3ac4130",
+    "published": "2026-12-06T10:42:43+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06112659/15499333.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06112659/15499333.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50673839",
+      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
+      "published": "2026-12-03T10:46:25Z",
+      "score": 0.308,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-06T10:49:17.536375+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "2ded23bc8f0da58c",
     "title": "OM : La nouvelle sortie puissante d'Amine Harit sur l'OM",
     "summary": "Dans une interview accordée au Canal Football Club, Amine Harit a fait une nouvelle déclaration d'amour à l'Olympique de Marseille.",
@@ -1232,7 +1293,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T10:42:35.074473+00:00"
+      "checked_at": "2026-12-06T10:49:17.536375+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1666,7 +1727,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T10:42:35.074473+00:00"
+      "checked_at": "2026-12-06T10:49:17.536375+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2172,47 +2233,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T10:42:35.074473+00:00"
+      "checked_at": "2026-12-06T10:49:17.536375+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "f97b6062a3389734",
-    "title": "Didier Digard règle ses comptes avec le nouveau président du HAC !",
-    "summary": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
-    "summary_short": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
-    "content": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
-    "paragraphs": [
-      "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)"
-    ],
-    "key_points": [
-      "La pilule ne passe toujours pas pour Didier Digard.",
-      "Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)"
-    ],
-    "telegram_summary": "La pilule ne passe toujours pas pour Didier Digard. Écarté de son poste d’entraîneur du Havre fin octobre, le technicien français a profité de la rencontre entre Lens et le HAC pour revenir sur les (…)",
-    "link": "https://www.footmercato.net/a3676846414696651819-didier-digard-regle-ses-comptes-avec-le-nouveau-president-du-hac",
-    "source_url": "https://www.footmercato.net/a3676846414696651819-didier-digard-regle-ses-comptes-avec-le-nouveau-president-du-hac",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f97b6062a3389734",
-    "published": "2026-12-06T07:41:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
