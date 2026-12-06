@@ -189,7 +189,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T20:40:19.488288+00:00"
+      "checked_at": "2026-12-06T21:10:07.200175+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -286,7 +286,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T20:40:19.488288+00:00"
+      "checked_at": "2026-12-06T21:10:07.200175+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -361,75 +361,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "47d10f22c7f1a30b",
-    "title": "Liga : réduit à dix, le Real Madrid laisse filer des points à Bilbao et voit le Barça prendre le large",
-    "summary": "Réduit à 10 après l’expulsion précoce d’Aurélien Tchouameni, le Real Madrid a dû se contenter d’un match nul face à Bilbao ce dimanche (1-1). Les Madrilènes laissent le Barça s’envoler au classement (…)",
-    "summary_short": "Réduit à 10 après l’expulsion précoce d’Aurélien Tchouameni, le Real Madrid a dû se contenter d’un match nul face à Bilbao ce dimanche (1-1). Les Madrilènes laissent le Barça s’envoler au classement (…)",
-    "content": "Réduit à 10 après l’expulsion précoce d’Aurélien Tchouameni, le Real Madrid a dû se contenter d’un match nul face à Bilbao ce dimanche (1-1). Les Madrilènes laissent le Barça s’envoler au classement (…)",
-    "paragraphs": [
-      "Réduit à 10 après l’expulsion précoce d’Aurélien Tchouameni, le Real Madrid a dû se contenter d’un match nul face à Bilbao ce dimanche (1-1). Les Madrilènes laissent le Barça s’envoler au classement (…)"
-    ],
-    "key_points": [
-      "Réduit à 10 après l’expulsion précoce d’Aurélien Tchouameni, le Real Madrid a dû se contenter d’un match nul face à Bilbao ce dimanche (1-1).",
-      "Les Madrilènes laissent le Barça s’envoler au classement (…)"
-    ],
-    "telegram_summary": "Réduit à 10 après l’expulsion précoce d’Aurélien Tchouameni, le Real Madrid a dû se contenter d’un match nul face à Bilbao ce dimanche (1-1). Les Madrilènes laissent le Barça s’envoler au classement (…)",
-    "link": "https://www.footmercato.net/a3827428676128087248-liga-reduit-a-dix-le-real-madrid-laisse-filer-des-points-a-bilbao-et-voit-le-barca-prendre-le-large",
-    "source_url": "https://www.footmercato.net/a3827428676128087248-liga-reduit-a-dix-le-real-madrid-laisse-filer-des-points-a-bilbao-et-voit-le-barca-prendre-le-large",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=47d10f22c7f1a30b",
-    "published": "2026-12-06T17:12:54+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine510568-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine510568-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "2c72b22211c6dcb5",
-    "title": "FC Barcelone : Pedri souffre d’une légère blessure et est forfait contre Manchester City",
-    "summary": "Le joyau au repos ? Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…",
-    "summary_short": "Le joyau au repos ? Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…",
-    "content": "Le joyau au repos ? Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…",
-    "paragraphs": [
-      "Le joyau au repos ? Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…"
-    ],
-    "key_points": [
-      "Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…"
-    ],
-    "telegram_summary": "Le joyau au repos ? Touché lors de la dernière victoire du Barça face au Celta de Vigo, Pedri manquera…",
-    "link": "https://www.sofoot.com/breves/fc-barcelone-pedri-souffre-dune-legere-blessure-et-est-forfait-contre-manchester-city",
-    "source_url": "https://www.sofoot.com/breves/fc-barcelone-pedri-souffre-dune-legere-blessure-et-est-forfait-contre-manchester-city",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c72b22211c6dcb5",
-    "published": "2026-12-06T13:57:00+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06144156/15483130.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06144156/15483130.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   },
   {
     "slug": "d623ca8042bf5363",
@@ -521,7 +452,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T20:40:19.488288+00:00"
+      "checked_at": "2026-12-06T21:10:07.200175+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -746,6 +677,177 @@
     "quality_score": 83
   },
   {
+    "slug": "bcca7231b7a407ec",
+    "title": "Bundesliga : Avant de recevoir le LOSC en LDC, le VfB Stuttgart en prend cinq face au SV Elversberg !",
+    "summary": "Le résumé du match entre le SV Elversberg et le VfB Stuttgart (5-2, J12 Bundesliga), disputé ce dimanche 6 décembre.",
+    "summary_short": "Le résumé du match entre le SV Elversberg et le VfB Stuttgart (5-2, J12 Bundesliga), disputé ce dimanche 6 décembre.",
+    "content": "Le résumé du match entre le SV Elversberg et le VfB Stuttgart (5-2, J12 Bundesliga), disputé ce dimanche 6 décembre.",
+    "paragraphs": [
+      "Le résumé du match entre le SV Elversberg et le VfB Stuttgart (5-2, J12 Bundesliga), disputé ce dimanche 6 décembre."
+    ],
+    "key_points": [
+      "Le résumé du match entre le SV Elversberg et le VfB Stuttgart (5-2, J12 Bundesliga), disputé ce dimanche 6 décembre."
+    ],
+    "telegram_summary": "Le résumé du match entre le SV Elversberg et le VfB Stuttgart (5-2, J12 Bundesliga), disputé ce dimanche 6 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-bundesliga-avant-de-recevoir-le-losc-en-ldc-le-vfb-stuttgart-en-prend-cinq-face-au-sv-elversberg-548200.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bundesliga-avant-de-recevoir-le-losc-en-ldc-le-vfb-stuttgart-en-prend-cinq-face-au-sv-elversberg-548200.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bcca7231b7a407ec",
+    "published": "2026-12-06T21:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261206214910-5699.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261206214910-5699.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "58a1f31167d1c5dd",
+    "title": "OM : on sait ce que Stéphane Richard a dit aux supporters marseillais",
+    "summary": "Stéphane Richard a profité d’une réunion organisée vendredi soir au centre d’entraînement Robert-Louis-Dreyfus pour échanger avec les leaders des groupes de supporters de l’OM. Le président (…)",
+    "summary_short": "Stéphane Richard a profité d’une réunion organisée vendredi soir au centre d’entraînement Robert-Louis-Dreyfus pour échanger avec les leaders des groupes de supporters de l’OM. Le président (…)",
+    "content": "Stéphane Richard a profité d’une réunion organisée vendredi soir au centre d’entraînement Robert-Louis-Dreyfus pour échanger avec les leaders des groupes de supporters de l’OM. Le président (…)",
+    "paragraphs": [
+      "Stéphane Richard a profité d’une réunion organisée vendredi soir au centre d’entraînement Robert-Louis-Dreyfus pour échanger avec les leaders des groupes de supporters de l’OM. Le président (…)"
+    ],
+    "key_points": [
+      "Stéphane Richard a profité d’une réunion organisée vendredi soir au centre d’entraînement Robert-Louis-Dreyfus pour échanger avec les leaders des groupes de supporters de l’OM."
+    ],
+    "telegram_summary": "Stéphane Richard a profité d’une réunion organisée vendredi soir au centre d’entraînement Robert-Louis-Dreyfus pour échanger avec les leaders des groupes de supporters de l’OM. Le président (…)",
+    "link": "https://www.footmercato.net/a6739908368744502084-om-on-sait-ce-que-stephane-richard-a-dit-aux-supporters-marseillais",
+    "source_url": "https://www.footmercato.net/a6739908368744502084-om-on-sait-ce-que-stephane-richard-a-dit-aux-supporters-marseillais",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58a1f31167d1c5dd",
+    "published": "2026-12-06T21:02:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stephane-richard-69d8cedef34fa.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stephane-richard-69d8cedef34fa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e04ea80781c26dd8",
+    "title": "OM : Le message fort de Stéphane Richard sur la lutte contre le racisme et la mobilisation des supporters marseillais",
+    "summary": "Dans une interview accordée à La Provence, Stéphane Richard s'est exprimé concernant les mobilisations des supporters olympiens et la lutte contre le racisme.",
+    "summary_short": "Dans une interview accordée à La Provence, Stéphane Richard s'est exprimé concernant les mobilisations des supporters olympiens et la lutte contre le racisme.",
+    "content": "Dans une interview accordée à La Provence, Stéphane Richard s'est exprimé concernant les mobilisations des supporters olympiens et la lutte contre le racisme.",
+    "paragraphs": [
+      "Dans une interview accordée à La Provence, Stéphane Richard s'est exprimé concernant les mobilisations des supporters olympiens et la lutte contre le racisme."
+    ],
+    "key_points": [
+      "Dans une interview accordée à La Provence, Stéphane Richard s'est exprimé concernant les mobilisations des supporters olympiens et la lutte contre le racisme."
+    ],
+    "telegram_summary": "Dans une interview accordée à La Provence, Stéphane Richard s'est exprimé concernant les mobilisations des supporters olympiens et la lutte contre le racisme.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-message-fort-de-stephane-richard-sur-la-lutte-contre-le-racisme-et-la-mobilisation-des-supporters-marseillais-548199.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-message-fort-de-stephane-richard-sur-la-lutte-contre-le-racisme-et-la-mobilisation-des-supporters-marseillais-548199.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e04ea80781c26dd8",
+    "published": "2026-12-06T20:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260410092208-4631.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260410092208-4631.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "615a8e1ed734a57d",
+    "title": "Ligue 1 : Certains dirigeants de l’Olympique de Marseille ont défilé avec les supporters marseillais lors d’une marche contre le racisme en amont de OM-Nice",
+    "summary": "Après les mots, les actes. En amont de la rencontre face à l’OGC Nice ce dimanche soir, les supporters marseillais…",
+    "summary_short": "Après les mots, les actes. En amont de la rencontre face à l’OGC Nice ce dimanche soir, les supporters marseillais…",
+    "content": "Après les mots, les actes. En amont de la rencontre face à l’OGC Nice ce dimanche soir, les supporters marseillais…",
+    "paragraphs": [
+      "Après les mots, les actes. En amont de la rencontre face à l’OGC Nice ce dimanche soir, les supporters marseillais…"
+    ],
+    "key_points": [
+      "En amont de la rencontre face à l’OGC Nice ce dimanche soir, les supporters marseillais…"
+    ],
+    "telegram_summary": "Après les mots, les actes. En amont de la rencontre face à l’OGC Nice ce dimanche soir, les supporters marseillais…",
+    "link": "https://www.sofoot.com/breves/ligue-1-certains-dirigeants-de-lolympique-de-marseille-ont-defile-avec-les-supporters-marseillais-lors-dune-marche-contre-le-racisme-en-amont-de-om-nice",
+    "source_url": "https://www.sofoot.com/breves/ligue-1-certains-dirigeants-de-lolympique-de-marseille-ont-defile-avec-les-supporters-marseillais-lors-dune-marche-contre-le-racisme-en-amont-de-om-nice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=615a8e1ed734a57d",
+    "published": "2026-12-06T20:46:14+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06214424/15518194.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06214424/15518194.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "a297ef8805202090",
+    "title": "OM : le Vélodrome s’en prend à l’UEFA contre Nice !",
+    "summary": "Le Collectif Ultras Marseille (CU84) a poursuivi sa contestation de l’UEFA dans les tribunes du Vélodrome avant la rencontre face à l’OGC Nice. Une nouvelle banderole a été déployée avec un message (…)",
+    "summary_short": "Le Collectif Ultras Marseille (CU84) a poursuivi sa contestation de l’UEFA dans les tribunes du Vélodrome avant la rencontre face à l’OGC Nice. Une nouvelle banderole a été déployée avec un message (…)",
+    "content": "Le Collectif Ultras Marseille (CU84) a poursuivi sa contestation de l’UEFA dans les tribunes du Vélodrome avant la rencontre face à l’OGC Nice. Une nouvelle banderole a été déployée avec un message (…)",
+    "paragraphs": [
+      "Le Collectif Ultras Marseille (CU84) a poursuivi sa contestation de l’UEFA dans les tribunes du Vélodrome avant la rencontre face à l’OGC Nice. Une nouvelle banderole a été déployée avec un message (…)"
+    ],
+    "key_points": [
+      "Le Collectif Ultras Marseille (CU84) a poursuivi sa contestation de l’UEFA dans les tribunes du Vélodrome avant la rencontre face à l’OGC Nice.",
+      "Une nouvelle banderole a été déployée avec un message (…)"
+    ],
+    "telegram_summary": "Le Collectif Ultras Marseille (CU84) a poursuivi sa contestation de l’UEFA dans les tribunes du Vélodrome avant la rencontre face à l’OGC Nice. Une nouvelle banderole a été déployée avec un message (…)",
+    "link": "https://www.footmercato.net/a5364774020687422155-om-le-velodrome-sen-prend-a-luefa-contre-nice",
+    "source_url": "https://www.footmercato.net/a5364774020687422155-om-le-velodrome-sen-prend-a-luefa-contre-nice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a297ef8805202090",
+    "published": "2026-12-06T20:41:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "8ea46b24da5c4b5f",
     "title": "OM : Les supporters marseillais déploient des banderoles fortes contre le racisme et ciblent l'UEFA",
     "summary": "Les supporters marseillais ont brandi plusieurs banderoles contre le racisme au Vélodrome.",
@@ -867,7 +969,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T20:40:19.488288+00:00"
+      "checked_at": "2026-12-06T21:10:07.200175+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1168,7 +1270,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T20:40:19.488288+00:00"
+      "checked_at": "2026-12-06T21:10:07.200175+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1235,7 +1337,7 @@
       "BBC Sport",
       "ESPN"
     ],
-    "quality_score": 93
+    "quality_score": 90
   },
   {
     "slug": "fe99930226119ea7",
@@ -1965,8 +2067,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=845a16bca8a38ce3",
     "published": "2026-12-06T18:46:09+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f976/live/91a1d6c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f976/live/91a1d6c0-f1a0-11f1-b840-d5fc1d3f36fd.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1fe/live/03b2f6a0-f1b9-11f1-99b6-a35a62fa4264.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -2036,7 +2138,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T20:40:19.488288+00:00"
+      "checked_at": "2026-12-06T21:10:07.200175+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2146,107 +2248,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "78290bfb1922b9b9",
-    "title": "Tonali's all-action display but no Havertz threat - Tottenham v Arsenal ratings",
-    "summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
-    "summary_short": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
-    "content": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
-    "paragraphs": [
-      "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw."
-    ],
-    "key_points": [
-      "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw."
-    ],
-    "telegram_summary": "How Tottenham and Arsenal's players rated in their 1-1 Premier League draw.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c893reykwez5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=78290bfb1922b9b9",
-    "published": "2026-12-06T18:29:57+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4308/live/632a7120-f1b0-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4308/live/632a7120-f1b0-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "24f763ecc2df5656",
-    "title": "Luton score four in FA Cup win over Fylde",
-    "summary": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
-    "summary_short": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
-    "content": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
-    "paragraphs": [
-      "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde."
-    ],
-    "key_points": [
-      "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde."
-    ],
-    "telegram_summary": "Jack Wilshere's Luton Town reach the FA Cup third round with a 4-2 victory over National League side Fylde.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c3vg2nxv9djgo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24f763ecc2df5656",
-    "published": "2026-12-06T18:26:09+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebcd/live/13961f70-f196-11f1-99b6-a35a62fa4264.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ebcd/live/13961f70-f196-11f1-99b6-a35a62fa4264.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "288ab5b8df2e1faf",
-    "title": "Real Madrid : \"La VAR aurait continué de boire son petit café\", Mourinho allume l'arbitrage après le nul",
-    "summary": "José Mourinho était encore une fois remonté après le match nul du Real Madrid à Bilbao, en pointant du doigt les choix de la VAR.",
-    "summary_short": "José Mourinho était encore une fois remonté après le match nul du Real Madrid à Bilbao, en pointant du doigt les choix de la VAR.",
-    "content": "José Mourinho était encore une fois remonté après le match nul du Real Madrid à Bilbao, en pointant du doigt les choix de la VAR.",
-    "paragraphs": [
-      "José Mourinho était encore une fois remonté après le match nul du Real Madrid à Bilbao, en pointant du doigt les choix de la VAR."
-    ],
-    "key_points": [
-      "José Mourinho était encore une fois remonté après le match nul du Real Madrid à Bilbao, en pointant du doigt les choix de la VAR."
-    ],
-    "telegram_summary": "José Mourinho était encore une fois remonté après le match nul du Real Madrid à Bilbao, en pointant du doigt les choix de la VAR.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-la-var-aurait-continue-de-boire-son-petit-cafe-mourinho-allume-larbitrage-apres-le-nul-1013629",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-la-var-aurait-continue-de-boire-son-petit-cafe-mourinho-allume-larbitrage-apres-le-nul-1013629",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=288ab5b8df2e1faf",
-    "published": "2026-12-06T18:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013629/412195/1200-L-real-madrid-la-var-aurait-continu-de-boire-son-petit-caf-mourinho-allume-l-arbitrage-aprs-le-nul.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013629/412195/1200-L-real-madrid-la-var-aurait-continu-de-boire-son-petit-caf-mourinho-allume-l-arbitrage-aprs-le-nul.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
