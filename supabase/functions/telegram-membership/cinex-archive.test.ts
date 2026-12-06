@@ -458,3 +458,15 @@ Deno.test("owner-authorized archiving never blocks on old or missing keyboard sn
  equal(replaceArchiveMarkup(archivePosterKeyboard({},snapshot,"p"),additional,[]).inline_keyboard,[...known.inline_keyboard,...additional]);
  equal(replaceArchiveMarkup(archivePosterKeyboard({},undefined,"p"),additional,[]).inline_keyboard,additional);
 });
+
+import {archiveReviewActions} from "./cinex-archive.ts";
+Deno.test("blocked archive always exposes new lot and safe continuation",()=>{
+ const base={batch_id:"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",revision:2672,state:"review",payload:{rights_ack:true,deferred:[{kind:"manual",work:{phase:"public",radar_url:"known"},attempts:1}]}};
+ const actions=(s:Record<string,any>)=>archiveReviewActions(s).flat().map(b=>b.callback_data);
+ equal(actions(base),["arc:continue:aaaaaaaa","arc:new:aaaaaaaa"]);
+ equal(actions({...base,payload:{rights_ack:true,work:{phase:"public_inflight"}}}),["arc:new:aaaaaaaa"]);
+ equal(actions({...base,state:"running"}),[]);
+ equal(actions({...base,state:"collecting"}),["arc:finish:aaaaaaaa","arc:stop:aaaaaaaa"]);
+ equal(actions({...base,state:"complete"}),["arc:open"]);
+ equal(actions({...base,state:"partial"}),["arc:new:aaaaaaaa"]);
+});
