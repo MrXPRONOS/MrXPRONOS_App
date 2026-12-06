@@ -576,8 +576,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
   if(cover===undefined){await save({...work,phase:"public",index:0});return null;}
   const live=await probeMedia(api,uid,dest.chat_id,cover,p.unique,"poster",false);
   const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+dest.chat_id,message_id:"eq."+cover,limit:1}))[0];
-  const old=legacyPosterKeyboard(live,snapshot,p.unique);
-  if(!old)throw new Review("Clavier privé non relu ; aucun bouton modifié.");
+  const old=archivePosterKeyboard(live,snapshot,p.unique);
   const markup=replaceArchiveMarkup(old,archiveButtons(selected,source,p.source_message,false,await verifiedRescue(api,source),work.radar_url),selected);
   if(!preservesKeyboard(old,markup)){
    await save({...work,phase:"refresh_private_inflight"});
@@ -598,8 +597,7 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
    // Newly copied private covers were created without any keyboard; an earlier
    // uncertain edit is not accepted by the recovery predicate.
    const snapshot=(await db("keyboard_snapshots",{chat_id:"eq."+dest.chat_id,message_id:"eq."+work.cover,limit:1}))[0];
-   const old=legacyPosterKeyboard(live,snapshot,p.unique);
-   if(!old)throw new Review("Clavier privé existant non relu ; aucune modification.");
+   const old=archivePosterKeyboard(live,snapshot,p.unique);
    markup=replaceArchiveMarkup(old,buttons,selected);
   }
   await save({...work,phase:"finish_inflight"});
@@ -669,8 +667,8 @@ async function archiveGroupStep(api:Api,source:Row,dest:Row,group:Row,batch:stri
  }else{
   try{
    const live=await probeMedia(api,uid,source.chat_id,p.source_message,p.unique,"poster",true);
-   const old=legacyPosterKeyboard(live,snapshot,p.unique);
-   if(!old)throw new Review("Clavier public non relu ; aucun bouton modifié.");
+   const old=archivePosterKeyboard(live,snapshot,p.unique);
+   if(!Array.isArray(live.reply_markup?.inline_keyboard)&&!(snapshot?.photo_unique===p.unique&&Array.isArray(snapshot?.markup?.inline_keyboard)))notes.push("Boutons historiques indisponibles : nouveaux boutons d’archive appliqués.");
    const publicButtons=archiveButtons(selected,source,p.source_message,true,await verifiedRescue(api,source),work.radar_url,work.radar_cover);
    const markup=replaceArchiveMarkup(old,publicButtons,selected),urls=publicButtons.flat().map(b=>b.url);
    if(!preservesKeyboard(old,markup)){
@@ -725,6 +723,16 @@ export function sameLegacyManifest(plan:Row,expected:Row,actual:Row|undefined){
  if(!actual||actual.token!==expected.token)return false;
  const before=matchLegacyManifest(plan,expected),after=matchLegacyManifest(plan,actual);
  return !!before&&!!after&&JSON.stringify(before.map(r=>r.archive_video))===JSON.stringify(after.map(r=>r.archive_video));
+}
+// During an owner-confirmed archive, never require a five-minute keyboard
+// observation. Telegram forwards may omit buttons. Prefer live markup, then
+// the last exact-photo snapshot without an age limit, then the archive buttons.
+// The owner explicitly accepts replacement if historical markup is unavailable.
+// Exact media/receipt checks and the deletion interlock remain unchanged.
+export function archivePosterKeyboard(live:Row,snapshot:Row|undefined,unique:string){
+ if(Array.isArray(live.reply_markup?.inline_keyboard))return live.reply_markup;
+ if(snapshot?.photo_unique===unique&&Array.isArray(snapshot.markup?.inline_keyboard))return snapshot.markup;
+ return {inline_keyboard:[]};
 }
 export function legacyPosterKeyboard(live:Row,snapshot:Row|undefined,unique:string){
  // A forward can omit the original keyboard. No empty fallback for history.
@@ -944,6 +952,22 @@ export function archiveBatchFinished(s:Row|undefined){
  const p=s.payload||{},g=groupItems(p.items||[]),count=g.groups.reduce((n,x)=>n+x.videos.length,0);
  return count>0&&g.orphans.length===0&&Number(p.cursor)>=g.groups.length&&Number(p.result?.saved||0)+Number(p.result?.already||0)===count;
 }
+export function archiveReviewActions(s:Row|undefined){
+ const buttons:Row[][]=[];
+ if(!s)return [[{text:"📦 Nouveau lot",callback_data:"arc:open"}]];
+ if(s.state==="review"||s.state==="partial"){
+  if(s.state==="review"&&s.payload?.rights_ack===true&&
+   (s.payload.work?archivePhaseRetryable(s.payload.work):(s.payload.deferred||[]).some((x:Row)=>x.kind==="manual"?!!x.work&&archivePhaseRetryable(x.work):safeRadarCheckpoint(x.work))))
+   buttons.push([{text:"▶️ Continuer l’archivage",callback_data:"arc:continue:"+s.batch_id.slice(0,8)}]);
+  buttons.push([{text:"🆕 Arrêter ce lot et en ouvrir un nouveau",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]);
+ }else if(s.state==="collecting"){
+  buttons.push([{text:"✅ Terminer et archiver",callback_data:"arc:finish:"+s.batch_id.slice(0,8)}],[{text:"❌ Annuler le lot",callback_data:"arc:stop:"+s.batch_id.slice(0,8)}]);
+ }else if(["complete","cancelled"].includes(s.state))buttons.push([{text:"🆕 Nouveau lot",callback_data:"arc:open"}]);
+ return buttons;
+}
+function archiveStatusMarkup(s:Row|undefined){
+ return {inline_keyboard:[...archiveReviewActions(s),[{text:"Actualiser",callback_data:"arc:status"},{text:"Journal",callback_data:"arc:journal:0"}],[{text:"Accueil",callback_data:"pub:menu"}]]};
+}
 function stateText(s:Row){
  if(!s)return "Aucun lot. Utilise /archivage.";
  const items=s.payload?.items||[],r=s.payload?.result||{},groups=groupItems(items).groups,w=s.payload?.work;
@@ -1030,7 +1054,7 @@ export async function processBatch(api:Api,s:Row,d=archiveBatchDeps):Promise<Row
    const final=await d.cas(current,{state:remaining?"review":result.notes.length||result.kept?"partial":"complete",payload:{...current.payload,result,work:null,radar_resume:false,continuation:null}});
    if(final&&(!remaining||!current.payload.deferred_notice_sent||archiveAutomaticRetryAt(final,d.clock())===null)){
     if(remaining)await d.cas(final,{payload:{...final.payload,deferred_notice_sent:true}});
-    await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),remaining?MENU:managerMenu,"archive:"+s.batch_id+":final:"+final.revision).catch(()=>console.warn("cinex_archive_notice_not_persisted"));
+    await d.send(api,s.owner_id,(remaining?(archiveAutomaticRetryAt(final,d.clock())!==null?"⏳ Copies conservées — reprise automatique en attente.":"⚠️ Copies conservées — vérification nécessaire avant reprise."):"✅ Traitement terminé.")+"\n"+stateText(final),archiveStatusMarkup(final),"archive:"+s.batch_id+":final:"+final.revision).catch(()=>console.warn("cinex_archive_notice_not_persisted"));
    }return;
   }
   const g=plan.groups[i],source=(await d.routes()).find(x=>x.code===g.poster.category),dest=(await d.destinations()).find(x=>x.code===source?.destination_code);
@@ -1113,7 +1137,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
  const download=/^\/start(?:@[A-Za-z0-9_]+)?\s+arc_([a-f0-9]{32})$/i.exec(txt);
  if(download&&!cb)return serveDownload(api,m,download[1]);
  const command=txt.replace(/^(\/[a-z_]+)@[A-Za-z0-9_]+(?=\s|$)/i,"$1");
- const action=(cb?.data==="arc:open"?"/archivage":cb?.data)||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage","/annuler":"/annuler_archivage"} as Row)[command]||command;
+ let action=(cb?.data==="arc:open"?"/archivage":cb?.data)||({"📦 Archivage":"/archivage","📊 Statut":"/statut_archivage","✅ Terminer et archiver":"/terminer","❌ Annuler":"/annuler_archivage","/annuler":"/annuler_archivage"} as Row)[command]||command;
  const known=/^\/(?:start|menu|archivage|terminer|statut_archivage|annuler_archivage|droits_archivage|reprendre_archivage|journal_archivage|signatures_source|actualiser_archives|audit_archives)$/.test(action)||String(action).startsWith("arc:")||/^\/(?:episodes|associer|signature_source)(?:\s|$)/.test(action);
  const f=media(m),unsupported=cb?null:unsupportedArchiveMedia(m);
  if(!known&&!f&&!unsupported)return false;
@@ -1124,6 +1148,11 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   try{await api("editMessageReplyMarkup",{chat_id:uid,message_id:m.message_id,reply_markup:{inline_keyboard:[]}});}catch{/* old message may already be cleared */}
  }
  let s=await session(uid);
+ if(/^arc:(continue|finish|stop):[a-f0-9]{8}$/.test(action)){
+  const [,op,tag]=action.split(":");
+  if(!s||s.batch_id.slice(0,8)!==tag||op==="continue"&&s.state!=="review"||op==="finish"&&s.state!=="collecting"||op==="stop"&&s.state!=="collecting"){await send(api,uid,"Ce menu a expiré.",archiveStatusMarkup(s));return true;}
+  action=op==="stop"?"/annuler_archivage":"/terminer";
+ }
  if(action==="arc:proofqueue"||action==="arc:proofstatus"){try{if(action==="arc:proofstatus")await send(api,uid,legacyQueueText(parseLegacyProofQueue(await setting(LEGACY_QUEUE))),MENU);else if(active(s)||s?.payload?.work||s?.payload?.deferred?.length)throw new Review("Termine le lot actif avant ce contrôle.");else await startLegacyProofQueue(api,uid);}catch(e){await send(api,uid,e instanceof Review?e.message:"Vérification indisponible ; aucun envoi.",MENU);}return true;}
  if(action==="/audit_archives"||/^arc:auditpage:\d+$/.test(String(action))){try{if(active(s))throw new Review("Termine le lot d’archivage avant cet audit.");await legacyAuditMenu(api,uid,Number(String(action).split(":")[2])||0);}catch(e){await send(api,uid,e instanceof Review?e.message:"Audit indisponible ; aucune modification.",MENU);}return true;}
  if(action==="/actualiser_archives"||/^arc:oldpage:\d+$/.test(String(action))||/^arc:old(?:apply)?:-100\d+:\d+$/.test(String(action))){
@@ -1185,21 +1214,36 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   await send(api,uid,"🔎 Droits d’archivage (lecture seule)\n"+lines.join("\n\n")+(relevant.length>3?"\nTrois sources affichées.":"")+"\nLe retrait des originaux reste suspendu.",MENU);return true;
  }
  if(["/start","/menu"].includes(action)){await send(api,uid,"🎬 CINÉX — MENU PRINCIPAL\n📦 Archivage : transfère une affiche puis le ou les fichiers associés.\nTermine le lot pour le traiter.",MENU);return true;}
- if(String(action).startsWith("arc:new:")){
-  if(s?.payload?.deferred?.length||s?.payload?.work){await send(api,uid,"Lot conservé : une finalisation ou une écriture incertaine reste à contrôler.",MENU);return true;}
-  if(!s||!["partial","review"].includes(s.state)||String(action).split(":")[2]!==s.batch_id.slice(0,8)){await send(api,uid,"Menu expiré.",MENU);return true;}
-  const n=await cas(s,{batch_id:crypto.randomUUID(),state:"collecting",payload:{items:[],opened:m.message_id,result:{},rights_ack:false}});
-  if(n)await send(api,uid,"Nouveau lot ouvert. Transfère chaque affiche puis ses fichiers (vidéos ou documents) dont tu possèdes les droits. Les archives sont conservées telles quelles.",MENU);return true;
+ if(/^arc:new(?:ok)?:/.test(action)){
+  const [,op,tag,rev]=action.split(":");
+  if(!s||!["partial","review"].includes(s.state)||s.batch_id.slice(0,8)!==tag){await send(api,uid,"Ce menu a expiré.",archiveStatusMarkup(s));return true;}
+  if(op==="new"){
+   await send(api,uid,"Arrêter ce lot et commencer un nouveau ? Les copies, reçus, liens et le dossier de reprise seront conservés. Les boutons non finalisés resteront en attente ; aucune suppression ni relance automatique.",{inline_keyboard:[[{text:"✅ Confirmer le nouveau lot",callback_data:"arc:newok:"+tag+":"+s.revision}],[{text:"↩ Conserver le lot",callback_data:"arc:status"}]]});return true;
+  }
+  if(String(s.revision)!==rev){await send(api,uid,"Le lot a changé. Actualise son état.",archiveStatusMarkup(s));return true;}
+  const lock=await takeLease();if(!lock){await send(api,uid,"Traitement en cours. Réessaie après son arrêt.",archiveStatusMarkup(s));return true;}
+  try{
+   const current=await session(uid);
+   if(!current||current.batch_id!==s.batch_id||current.revision!==s.revision||!["partial","review"].includes(current.state)){await send(api,uid,"Le lot a changé. Actualise son état.",archiveStatusMarkup(current));return true;}
+   const key="cinex_closed_archive:"+uid+":"+current.batch_id+":"+current.revision,value=JSON.stringify(current);
+   const written=await db("settings",{on_conflict:"key"},"POST",{key,value},"resolution=ignore-duplicates,return=representation");
+   const stored=written[0]||(await db("settings",{key:"eq."+key,limit:1}))[0];
+   if(stored?.value!==value)throw new Review("Sauvegarde du lot non confirmée ; aucun remplacement.");
+   const n=await cas(current,{batch_id:crypto.randomUUID(),state:"collecting",payload:{items:[],opened:m.message_id,result:{},rights_ack:false}});
+   if(!n)throw new Review("Le lot a changé ; aucun remplacement.");
+   await send(api,uid,"✅ Ancien lot conservé. Nouveau lot ouvert : envoie une affiche puis ses vidéos.",MENU);
+  }finally{await releaseLease(lock);}
+  return true;
  }
  if(action==="/archivage"){
-  if(active(s)){await send(api,uid,stateText(s),MENU);if(s.state==="choosing")await nextChoice(api,s);return true;}
-  if(s?.state==="review"&&(archiveAutomaticRetryAt(s)!==null||s.payload.deferred?.length||s.payload.work)){await send(api,uid,"Lot conservé. "+(archiveAutomaticRetryAt(s)!==null?"Finalisation CinéRadar en attente.":"Consulte /statut_archivage ; aucun nouveau transfert nécessaire."),MENU);return true;}
-  if((s?.state==="partial"||s?.state==="review")&&!archiveBatchFinished(s)){await send(api,uid,"Ton ancien lot est conservé. Termine et archive pour reprendre une étape sûre, ou ouvre un nouveau lot.",{inline_keyboard:[[{text:"Nouveau lot",callback_data:"arc:new:"+s.batch_id.slice(0,8)}]]});return true;}
+  if(active(s)){await send(api,uid,stateText(s),archiveStatusMarkup(s));if(s.state==="choosing")await nextChoice(api,s);return true;}
+  if(s?.state==="review"&&(archiveAutomaticRetryAt(s)!==null||s.payload.deferred?.length||s.payload.work)){await send(api,uid,"Lot conservé. Aucun nouveau transfert nécessaire. Choisis de continuer ou de commencer un nouveau lot.\n"+stateText(s),archiveStatusMarkup(s));return true;}
+  if((s?.state==="partial"||s?.state==="review")&&!archiveBatchFinished(s)){await send(api,uid,"Ton ancien lot est conservé. Choisis une action.",archiveStatusMarkup(s));return true;}
   const payload={items:[],opened:m.message_id,result:{},rights_ack:false};
   const n={owner_id:uid,batch_id:crypto.randomUUID(),state:"collecting",payload,revision:0,updated_at:now()};
   if(s){const ok=await cas(s,n);if(!ok)throw new Review("session_conflict");}
   else await db("sessions",{},"POST",n);
-  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\nPour indiquer le nombre attendu, utilise /episodes 8 après une affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les vidéos qui suivent une affiche lui sont associées dans l’ordre. Le bot vérifie les copies et ajoute les boutons à l’affiche originale ; il ne retire que les vidéos vérifiées que Telegram autorise à supprimer (moins de 48 h). Les contrôles peuvent créer de brefs transferts silencieux dans cette conversation.",MENU);
+  await send(api,uid,"📦 Mode archivage ouvert. Transfère les messages ORIGINAUX : affiche, puis vidéo(s), puis nouvelle affiche.\nPour indiquer le nombre attendu, utilise /episodes 8 après une affiche.\n✅ Terminer et archiver confirme que tu as les droits sur les médias. Les vidéos qui suivent une affiche lui sont associées dans l’ordre. Le bot vérifie les copies et ajoute les boutons à l’affiche originale ; il ne retire que les vidéos vérifiées que Telegram autorise à supprimer (moins de 48 h). Les boutons connus sont conservés. Si Telegram ne les restitue pas, les boutons d’archive les remplacent. Les contrôles peuvent créer de brefs transferts silencieux dans cette conversation.",MENU);
   return true;
  }
  if(/^\/episodes(?:\s|$)/.test(action)&&!cb){
@@ -1254,9 +1298,10 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
    if(lock)try{const fresh=await session(uid);if(fresh&&interruptedArchive(fresh))s=await cas(fresh,archiveReviewPatch(fresh))||fresh;}finally{await releaseLease(lock);}
   }
   const waiting=s&&archiveAutomaticRetryAt(s)!==null;
-  await send(api,uid,stateText(s)+(waiting?"\nReprise automatique en attente de CinéRadar.":""),{inline_keyboard:[...(s?.state==="collecting"?[[{text:"Continuer les transferts, puis /terminer",callback_data:"arc:open"}]]:[]),...(s?.state==="review"?[[{text:"Consulter les droits",callback_data:"arc:rights"}]]:[]),[{text:"Actualiser",callback_data:"arc:status"},{text:"Journal",callback_data:"arc:journal:0"}],[{text:"Audit des anciennes archives",callback_data:"arc:auditpage:0"}],[{text:"Accueil",callback_data:"pub:menu"}]]});if(s?.state==="choosing")await nextChoice(api,s);return true;
+  await send(api,uid,stateText(s)+(waiting?"\nReprise automatique en attente de CinéRadar.":""),archiveStatusMarkup(s));if(s?.state==="choosing")await nextChoice(api,s);return true;
  }
  if(action==="/annuler_archivage"){
+  if(s&&["review","partial"].includes(s.state)){await send(api,uid,"Tu peux arrêter ce lot sans effacer les fichiers ni les reçus.",archiveStatusMarkup(s));return true;}
   if(s&&["collecting","choosing"].includes(s.state)){
    await send(api,uid,"Abandonner ce lot d’archivage ? Aucun message des canaux ne sera supprimé.",{inline_keyboard:[[{text:"Confirmer",callback_data:"arc:cancel:"+s.batch_id.slice(0,8)},{text:"Conserver",callback_data:"arc:keep:"+s.batch_id.slice(0,8)}]]});return true;
   }
@@ -1280,7 +1325,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
    const n=await cas(s,{state:"running",payload:{...s.payload,continuation:crypto.randomUUID()}});
    if(n)await launch(api,n);return true;
   }
-  if(s?.state!=="collecting"){await send(api,uid,stateText(s),MENU);return true;}
+  if(s?.state!=="collecting"){await send(api,uid,stateText(s),archiveStatusMarkup(s));return true;}
   await closeBatch(api,s);return true;
  }
  if(String(action).startsWith("arc:dest:")){
@@ -1299,6 +1344,7 @@ export async function handleArchive(update:Row,api:Api):Promise<boolean>{
   if(rest.length)await nextChoice(api,n);else await launch(api,n);
   return true;
  }
+ if(f&&!cb&&s?.state==="review"){await send(api,uid,"Un lot est conservé. Continue-le ou ouvre un nouveau lot ; ce transfert n’a pas été ajouté.",archiveStatusMarkup(s));return true;}
  if(f&&!cb&&s?.state==="collecting"){
   if(m.message_id<=s.payload.opened)return true;
   const o=m.forward_origin;

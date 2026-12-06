@@ -168,7 +168,7 @@ Deno.test("ZIP without extension still requires exact verified forwarding origin
 });
 
 
-import {legacyPosterPlan,matchLegacyManifest,legacyPosterKeyboard} from "./cinex-archive.ts";
+import {legacyPosterPlan,matchLegacyManifest,legacyPosterKeyboard,archivePosterKeyboard} from "./cinex-archive.ts";
 Deno.test("legacy poster plan rejects uncertain, duplicate and cross-library historical receipts",()=>{
  const chat="-1001000000001",dest="-1001000000002";
  const r={source_chat:chat,source_poster:1,destination_chat:dest,source_message:2,source_unique:"v1",archive_video:10,archive_photo:9,stage:"saved",token:"old",label:"Partie 1",proof:{private_ready:true,photo_unique:"poster"}};
@@ -441,4 +441,32 @@ Deno.test("registry write lost response: exact readback succeeds without a secon
   let result:string|undefined;try{result=await registerBundle(async()=>{throw Error("No Telegram");},source,poster,records,false,deps);}catch{}
   equal(writes,1);equal(reads,2);equal(!!result,mode==="committed");
  }
+});
+
+Deno.test("owner-authorized archiving never blocks on old or missing keyboard snapshots",()=>{
+ const known={inline_keyboard:[[{text:"Original",url:"https://example.org"}]]};
+ const fresh={inline_keyboard:[[{text:"Actual",url:"https://example.net"}]]};
+ const empty={inline_keyboard:[]};
+ const snapshot={photo_unique:"p",markup:known,observed_at:"2000-01-01T00:00:00Z"};
+ equal(archivePosterKeyboard({},snapshot,"p"),known);
+ equal(archivePosterKeyboard({reply_markup:fresh},snapshot,"p"),fresh);
+ equal(archivePosterKeyboard({reply_markup:empty},snapshot,"p"),empty);
+ equal(archivePosterKeyboard({},undefined,"p"),empty);
+ equal(archivePosterKeyboard({},snapshot,"different"),empty);
+ equal(archivePosterKeyboard({},{...snapshot,markup:empty},"p"),empty);
+ const additional=[[{text:"Télécharger",url:"https://t.me/CineRadarFr_Bot?start=d_fixture"}]];
+ equal(replaceArchiveMarkup(archivePosterKeyboard({},snapshot,"p"),additional,[]).inline_keyboard,[...known.inline_keyboard,...additional]);
+ equal(replaceArchiveMarkup(archivePosterKeyboard({},undefined,"p"),additional,[]).inline_keyboard,additional);
+});
+
+import {archiveReviewActions} from "./cinex-archive.ts";
+Deno.test("blocked archive always exposes new lot and safe continuation",()=>{
+ const base={batch_id:"aaaaaaaa-aaaa-4aaa-8aaa-aaaaaaaaaaaa",revision:2672,state:"review",payload:{rights_ack:true,deferred:[{kind:"manual",work:{phase:"public",radar_url:"known"},attempts:1}]}};
+ const actions=(s:Record<string,any>)=>archiveReviewActions(s).flat().map(b=>b.callback_data);
+ equal(actions(base),["arc:continue:aaaaaaaa","arc:new:aaaaaaaa"]);
+ equal(actions({...base,payload:{rights_ack:true,work:{phase:"public_inflight"}}}),["arc:new:aaaaaaaa"]);
+ equal(actions({...base,state:"running"}),[]);
+ equal(actions({...base,state:"collecting"}),["arc:finish:aaaaaaaa","arc:stop:aaaaaaaa"]);
+ equal(actions({...base,state:"complete"}),["arc:open"]);
+ equal(actions({...base,state:"partial"}),["arc:new:aaaaaaaa"]);
 });
