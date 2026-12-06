@@ -679,7 +679,7 @@ Deno.test("per-channel reports distinguish confirmed, pending, uncertain and uns
 
 import {workspaceNavigation,interruptedArchive,archiveReviewPatch,publicationSnapshotStillAllowed} from "./cinex-manager-ui.ts";
 Deno.test("workspace navigation preserves active work and exposes only explicit choices",()=>{
- const empty=workspaceNavigation(undefined,undefined);eq(empty.rows.length,3);eq(empty.archiveActive,false);eq(empty.publicationActive,false);
+ const empty=workspaceNavigation(undefined,undefined);eq(empty.rows.length,4);eq(empty.rows[0][0].callback_data,"pub:relay:home:0");eq(empty.archiveActive,false);eq(empty.publicationActive,false);
  const active=workspaceNavigation({state:"smart_collect"},{state:"review",payload:{deferred:[{}]}});
  eq(active.rows[0][0].callback_data,"arc:status");eq(active.rows[1][0].callback_data,"pub:keepdraft");
  eq(workspaceNavigation({state:"idle"},{state:"complete",payload:{}}).rows,empty.rows);
