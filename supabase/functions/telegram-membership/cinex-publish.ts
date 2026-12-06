@@ -379,7 +379,7 @@ export function assignDraftLabels(items:R[],posterId:string,raw:string){
 export function smartGroups(items:R[],_ordered=true):R[]{
  return group(items,true).map(g=>{
   if(!g.videos.length||g.videos.length>40)throw new Review("Ajoute de 1 à 40 fichiers après chaque affiche.");
-  const ids=sequentialArchiveLabels(draftArchiveGroup(g));
+  let ids;try{ids=sequentialArchiveLabels(draftArchiveGroup(g));}catch(e){throw new Review(e instanceof Error?e.message:"Fichiers invalides.");}
   return {...g,videos:g.videos.map((v:R,i:number)=>({...v,verified_label:ids[i].label,verified_kind:ids[i].kind}))};
  });
 }
