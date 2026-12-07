@@ -295,7 +295,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -441,41 +441,6 @@
     "quality_score": 92
   },
   {
-    "slug": "e941af45a82dba3e",
-    "title": "L’OGC Nice est fou de rage après le but polémique de Pierre-Emile Højbjerg !",
-    "summary": "Battu dans les dernières secondes au Vélodrome (1-0), dimanche soir, l’OGC Nice a vivement contesté la validation du but de Pierre-Emile Højbjerg. Les Aiglons n’ont pas digéré la décision arbitrale, (…)",
-    "summary_short": "Battu dans les dernières secondes au Vélodrome (1-0), dimanche soir, l’OGC Nice a vivement contesté la validation du but de Pierre-Emile Højbjerg. Les Aiglons n’ont pas digéré la décision arbitrale, (…)",
-    "content": "Battu dans les dernières secondes au Vélodrome (1-0), dimanche soir, l’OGC Nice a vivement contesté la validation du but de Pierre-Emile Højbjerg. Les Aiglons n’ont pas digéré la décision arbitrale, (…)",
-    "paragraphs": [
-      "Battu dans les dernières secondes au Vélodrome (1-0), dimanche soir, l’OGC Nice a vivement contesté la validation du but de Pierre-Emile Højbjerg. Les Aiglons n’ont pas digéré la décision arbitrale, (…)"
-    ],
-    "key_points": [
-      "Battu dans les dernières secondes au Vélodrome (1-0), dimanche soir, l’OGC Nice a vivement contesté la validation du but de Pierre-Emile Højbjerg.",
-      "Les Aiglons n’ont pas digéré la décision arbitrale, (…)"
-    ],
-    "telegram_summary": "Battu dans les dernières secondes au Vélodrome (1-0), dimanche soir, l’OGC Nice a vivement contesté la validation du but de Pierre-Emile Højbjerg. Les Aiglons n’ont pas digéré la décision arbitrale, (…)",
-    "link": "https://www.footmercato.net/a232337722598648056-logc-nice-est-fou-de-rage-apres-le-but-polemique-de-pierre-emile-hojbjerg",
-    "source_url": "https://www.footmercato.net/a232337722598648056-logc-nice-est-fou-de-rage-apres-le-but-polemique-de-pierre-emile-hojbjerg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e941af45a82dba3e",
-    "published": "2026-12-07T07:07:55+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hojbjerg-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hojbjerg-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "75b4fc4548f59055",
     "title": "Atletico : Koke n'arrive pas à y croire",
     "summary": "Abattu après l'incroyable défaite à domicile contre le Betis Séville (5-6) ce dimanche en Liga, Koke (34 ans, 13 matchs en......",
@@ -537,40 +502,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1d81ac8e9c123678",
-    "title": "OM : \"Un de nos matches les plus aboutis\", l'analyse de Bruno Genesio après le succès de l'OM face à l'OGC Nice",
-    "summary": "De passage au micro de Ligue 1+, après la victoire tardive mais cruciale de l'OM face à l'OGC Nice (1-0, J13 Ligue 1), ce dimanche 6 décembre, Bruno Genesio a parlé de \"match abouti\" pour son équipe…",
-    "summary_short": "De passage au micro de Ligue 1+, après la victoire tardive mais cruciale de l'OM face à l'OGC Nice (1-0, J13 Ligue 1), ce dimanche 6 décembre, Bruno Genesio a parlé de \"match abouti\" pour son équipe…",
-    "content": "De passage au micro de Ligue 1+, après la victoire tardive mais cruciale de l'OM face à l'OGC Nice (1-0, J13 Ligue 1), ce dimanche 6 décembre, Bruno Genesio a parlé de \"match abouti\" pour son équipe…",
-    "paragraphs": [
-      "De passage au micro de Ligue 1+, après la victoire tardive mais cruciale de l'OM face à l'OGC Nice (1-0, J13 Ligue 1), ce dimanche 6 décembre, Bruno Genesio a parlé de \"match abouti\" pour son équipe…"
-    ],
-    "key_points": [
-      "De passage au micro de Ligue 1+, après la victoire tardive mais cruciale de l'OM face à l'OGC Nice (1-0, J13 Ligue 1), ce dimanche 6 décembre, Bruno Genesio a parlé de \"match abouti\" pour son équipe…"
-    ],
-    "telegram_summary": "De passage au micro de Ligue 1+, après la victoire tardive mais cruciale de l'OM face à l'OGC Nice (1-0, J13 Ligue 1), ce dimanche 6 décembre, Bruno Genesio a parlé de \"match abouti\" pour son équipe…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-un-de-nos-matches-les-plus-aboutis-l-analyse-de-bruno-genesio-apres-le-succes-de-l-om-face-a-l-ogc-nice-548212.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-un-de-nos-matches-les-plus-aboutis-l-analyse-de-bruno-genesio-apres-le-succes-de-l-om-face-a-l-ogc-nice-548212.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d81ac8e9c123678",
-    "published": "2026-12-06T22:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113621-4407.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113621-4407.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
@@ -665,7 +596,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -763,7 +694,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -912,6 +843,74 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "18a8f109bcae1d90",
+    "title": "Liga : record historique battu par l’Atlético de Madrid",
+    "summary": "L’affiche de Liga entre l’Atlético de Madrid et le Betis Séville a offert un spectacle totalement irréel hier soir au Metropolitano, conclu sur une victoire renversante des Andalous dans les ultimes (…)",
+    "summary_short": "L’affiche de Liga entre l’Atlético de Madrid et le Betis Séville a offert un spectacle totalement irréel hier soir au Metropolitano, conclu sur une victoire renversante des Andalous dans les ultimes (…)",
+    "content": "L’affiche de Liga entre l’Atlético de Madrid et le Betis Séville a offert un spectacle totalement irréel hier soir au Metropolitano, conclu sur une victoire renversante des Andalous dans les ultimes (…)",
+    "paragraphs": [
+      "L’affiche de Liga entre l’Atlético de Madrid et le Betis Séville a offert un spectacle totalement irréel hier soir au Metropolitano, conclu sur une victoire renversante des Andalous dans les ultimes (…)"
+    ],
+    "key_points": [
+      "L’affiche de Liga entre l’Atlético de Madrid et le Betis Séville a offert un spectacle totalement irréel hier soir au Metropolitano, conclu sur une victoire renversante des Andalous dans les ultimes (…)"
+    ],
+    "telegram_summary": "L’affiche de Liga entre l’Atlético de Madrid et le Betis Séville a offert un spectacle totalement irréel hier soir au Metropolitano, conclu sur une victoire renversante des Andalous dans les ultimes (…)",
+    "link": "https://www.footmercato.net/a4365802793099464914-liga-record-historique-battu-par-latletico-de-madrid",
+    "source_url": "https://www.footmercato.net/a4365802793099464914-liga-record-historique-battu-par-latletico-de-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=18a8f109bcae1d90",
+    "published": "2026-12-07T10:32:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218815-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten218815-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "77108caeec8ebed9",
+    "title": "Ligue 1 : OM - OGC Nice : la LFP ouvre une procédure disciplinaire suite à la vidéo raciste publiée par un salarié de l'OGC Nice",
+    "summary": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
+    "summary_short": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
+    "content": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
+    "paragraphs": [
+      "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice."
+    ],
+    "key_points": [
+      "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice."
+    ],
+    "telegram_summary": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-lfp-ouvre-une-procedure-disciplinaire-suite-a-la-video-raciste-publiee-par-un-salarie-de-l-ogc-nice-548261.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-lfp-ouvre-une-procedure-disciplinaire-suite-a-la-video-raciste-publiee-par-un-salarie-de-l-ogc-nice-548261.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77108caeec8ebed9",
+    "published": "2026-12-07T10:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207095110-7312.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207095110-7312.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "821cb2bf981e1ed2",
@@ -1342,7 +1341,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1436,7 +1435,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1770,7 +1769,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2208,7 +2207,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:29:48.891748+00:00"
+      "checked_at": "2026-12-07T10:40:12.858551+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
