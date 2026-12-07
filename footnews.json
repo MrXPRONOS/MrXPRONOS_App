@@ -55,7 +55,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -120,7 +120,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -323,7 +323,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -482,7 +482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -921,7 +921,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1019,7 +1019,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1097,8 +1097,42 @@
     "quality_score": 82
   },
   {
+    "slug": "e0f15487c538587b",
+    "title": "Notts County hold off Guiseley fightback to reach FA Cup third round",
+    "summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
+    "summary_short": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
+    "content": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
+    "paragraphs": [
+      "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round."
+    ],
+    "key_points": [
+      "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round."
+    ],
+    "telegram_summary": "Seventh-tier Guiseley score two second-half penalties in five minutes but were unable to overturn a 3-0 deficit as League One Notts County win 4-2 to reach the FA Cup third round.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cr742vw2j3lko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0f15487c538587b",
+    "published": "2026-12-07T23:21:30+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0838/live/68d803d0-f287-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "2754bdde828d40e6",
-    "title": "Somali ref to oversee Conference League fixture",
+    "title": "Somali ref denied World Cup duty is given Conference League game",
     "summary": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
     "summary_short": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
     "content": "Somali referee Omar Artan is appointed to officiate in the Conference League in a historic moment for European club football.",
@@ -1248,7 +1282,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1757,7 +1791,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1993,7 +2027,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2189,7 +2223,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2283,7 +2317,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:10:04.292265+00:00"
+      "checked_at": "2026-12-07T23:40:00.989150+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2358,40 +2392,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "ff21c1bd20550dba",
-    "title": "Achraf Hakimi va investir dans plusieurs marques au Maroc",
-    "summary": "Achraf Hakimi se lance dans le monde des affaires au Maroc. Le capitaine des Lions de l’Atlas est devenu actionnaire de One Retail, filiale du groupe H&S Invest Holding, qui détient les droits de (…)",
-    "summary_short": "Achraf Hakimi se lance dans le monde des affaires au Maroc. Le capitaine des Lions de l’Atlas est devenu actionnaire de One Retail, filiale du groupe H&S Invest Holding, qui détient les droits de (…)",
-    "content": "Achraf Hakimi se lance dans le monde des affaires au Maroc. Le capitaine des Lions de l’Atlas est devenu actionnaire de One Retail, filiale du groupe H&S Invest Holding, qui détient les droits de (…)",
-    "paragraphs": [
-      "Achraf Hakimi se lance dans le monde des affaires au Maroc. Le capitaine des Lions de l’Atlas est devenu actionnaire de One Retail, filiale du groupe H&S Invest Holding, qui détient les droits de (…)"
-    ],
-    "key_points": [
-      "Achraf Hakimi se lance dans le monde des affaires au Maroc.",
-      "Le capitaine des Lions de l’Atlas est devenu actionnaire de One Retail, filiale du groupe H&S Invest Holding, qui détient les droits de (…)"
-    ],
-    "telegram_summary": "Achraf Hakimi se lance dans le monde des affaires au Maroc. Le capitaine des Lions de l’Atlas est devenu actionnaire de One Retail, filiale du groupe H&S Invest Holding, qui détient les droits de (…)",
-    "link": "https://www.footmercato.net/a8087430589616325908-achraf-hakimi-va-investir-dans-plusieurs-marques-au-maroc",
-    "source_url": "https://www.footmercato.net/a8087430589616325908-achraf-hakimi-va-investir-dans-plusieurs-marques-au-maroc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff21c1bd20550dba",
-    "published": "2026-12-07T18:23:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ashraf-hakimi-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ashraf-hakimi-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
