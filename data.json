@@ -8960,12 +8960,12 @@
       "badge": "BSD V2",
       "signal_tier": "PREMIUM",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 0,
+      "away_score": 1,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -9088,6 +9088,11 @@
         "odds": 1.323,
         "odds_source": "pinnwire",
         "odds_updated_at": "2026-12-06T19:21:20.653138+00:00"
+      },
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-07T04:21:12.608540+00:00",
+        "pending": false
       }
     },
     {
@@ -9109,12 +9114,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 4,
+      "away_score": 2,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "1X",
         "label": "1X",
@@ -9220,7 +9225,12 @@
       "generated_at": "2026-12-05T00:06:56.036949+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-06T19:17:24.191960+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-07T04:21:12.608540+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:654197",
@@ -10985,16 +10995,18 @@
       "bsd:649547:1X:2026-12-06T15:45:00+00:00",
       "bsd:649336:UNDER_35:2026-12-06T16:00:00+00:00",
       "bsd:655574:UNDER_35:2026-12-06T16:00:00+00:00",
-      "bsd:656569:1X:2026-12-06T22:00:00+00:00"
+      "bsd:656569:1X:2026-12-06T22:00:00+00:00",
+      "bsd:656573:UNDER_35:2026-12-06T23:30:00+00:00",
+      "bsd:656636:1X:2026-12-06T23:30:00+00:00"
     ],
     "by_selection": {
       "1X": {
-        "n": 222,
-        "wins": 178,
-        "sum_pred": 180.19500000000016,
-        "penalty": 0.005201,
-        "hit_rate": 0.801802,
-        "average_predicted": 0.811689
+        "n": 223,
+        "wins": 179,
+        "sum_pred": 181.01200000000017,
+        "penalty": 0.004757,
+        "hit_rate": 0.802691,
+        "average_predicted": 0.811713
       },
       "BTTS_YES": {
         "n": 1,
@@ -11005,12 +11017,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 199,
-        "wins": 166,
-        "sum_pred": 158.18900000000008,
+        "n": 200,
+        "wins": 167,
+        "sum_pred": 159.01200000000009,
         "penalty": 0.0,
-        "hit_rate": 0.834171,
-        "average_predicted": 0.79492
+        "hit_rate": 0.835,
+        "average_predicted": 0.79506
       },
       "OVER_15": {
         "n": 109,
@@ -11047,12 +11059,12 @@
     },
     "by_family": {
       "double_chance": {
-        "n": 235,
-        "wins": 186,
-        "sum_pred": 189.97800000000012,
-        "penalty": 0.009145,
-        "hit_rate": 0.791489,
-        "average_predicted": 0.808417
+        "n": 236,
+        "wins": 187,
+        "sum_pred": 190.79500000000013,
+        "penalty": 0.008704,
+        "hit_rate": 0.792373,
+        "average_predicted": 0.808453
       },
       "btts": {
         "n": 1,
@@ -11063,16 +11075,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 309,
-        "wins": 252,
-        "sum_pred": 243.74200000000002,
+        "n": 310,
+        "wins": 253,
+        "sum_pred": 244.56500000000003,
         "penalty": 0.0,
-        "hit_rate": 0.815534,
-        "average_predicted": 0.788809
+        "hit_rate": 0.816129,
+        "average_predicted": 0.788919
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-07T00:21:20.696633+00:00",
+    "last_added": 2,
+    "updated_at": "2026-12-07T04:21:12.608540+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -11582,12 +11594,12 @@
         "average_predicted": 0.845
       },
       "Categoría Primera A|UNDER_35": {
-        "n": 6,
-        "wins": 4,
-        "sum_pred": 4.774,
+        "n": 7,
+        "wins": 5,
+        "sum_pred": 5.5969999999999995,
         "penalty": 0.0,
-        "hit_rate": 0.666667,
-        "average_predicted": 0.795667
+        "hit_rate": 0.714286,
+        "average_predicted": 0.799571
       },
       "Japanese J1 League|1X": {
         "n": 5,
@@ -11686,12 +11698,12 @@
         "average_predicted": 0.79425
       },
       "United States Major League Soccer|1X": {
-        "n": 6,
-        "wins": 3,
-        "sum_pred": 4.869999999999999,
+        "n": 7,
+        "wins": 4,
+        "sum_pred": 5.686999999999999,
         "penalty": 0.0,
-        "hit_rate": 0.5,
-        "average_predicted": 0.811667
+        "hit_rate": 0.571429,
+        "average_predicted": 0.812429
       },
       "Liga 3|UNDER_35": {
         "n": 2,
@@ -36535,14 +36547,14 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-07T00:21:20.696633+00:00",
-    "checked": 3,
-    "settled": 0,
-    "pending": 3,
-    "h4": 0,
+    "updated_at": "2026-12-07T04:21:12.608540+00:00",
+    "checked": 2,
+    "settled": 2,
+    "pending": 0,
+    "h4": 2,
     "h8": 0,
-    "fallback": 3,
-    "detail_hits": 3,
+    "fallback": 0,
+    "detail_hits": 0,
     "reconciled_finished": 0
   }
 }
