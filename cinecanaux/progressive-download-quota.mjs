@@ -15,7 +15,13 @@ const channelId=x=>/^-100[0-9]{6,}$/.test(String(x||''));
 const active=env=>String(env.CINEX_PROGRESSIVE_QUOTA||'')==='1';
 export const quotaEnabled=active;
 export function budget(used,partner,origin){return used<1?1:!partner?1:used<5?5:origin?7:5;}
-export function originRef(ref){const value=String(ref||'').trim();return LIBRARIES[value]||(publicHandle(value)||channelId(value)?value:null);}
+export function originRef(ref){
+ const value=String(ref||'').trim();
+ if(LIBRARIES[value])return LIBRARIES[value];
+ if(channelId(value)||publicHandle(value))return value;
+ if(/^[A-Za-z][A-Za-z0-9_]{3,31}$/.test(value))return '@'+value;
+ return null;
+}
 export function quotaFilter(env,family,alias){
  if(!active(env))return '';
  if(!TABLES[family]||!['j','d'].includes(alias))throw Error('quota_family_invalid');
@@ -52,7 +58,7 @@ async function publicOrigin(env,ref){
  if(publicHandle(mapped))return mapped;
  for(const token of new Set([env.CANAL_BOT_TOKEN,env.TELEGRAM_TOKEN].filter(Boolean))){
   const chat=await tg(token,'getChat',{chat_id:mapped});
-  if(chat?.type==='channel'&&String(chat.id)===mapped&&publicHandle('@'+chat.username))return '@'+chat.username;
+  if(chat?.type==='channel'&&String(chat.id)===mapped&&typeof chat.username==='string'&&publicHandle('@'+chat.username))return '@'+chat.username;
  }
  return null;
 }
@@ -83,7 +89,8 @@ async function reserveInternal(env,{family,job,part=0,chat,origin,now=Date.now()
  const key=family+':'+job+':'+part;
  // Only reservations in the rolling hour count. Ambiguous sends conservatively
  // occupy a slot until it expires; definite rejections release their slot.
- const stats=await env.DB.prepare("SELECT COUNT(*) n,MIN(created_ms) oldest FROM cine_download_slots WHERE telegram_chat_id=? AND created_ms>?").bind(chat,now-WINDOW).first();
+ const stats=await env.DB.prepare("SELECT COUNT(*) n,MIN(created_ms) oldest,(SELECT until_ms FROM cine_download_wait WHERE family=? AND job_id=?) blocked FROM cine_download_slots WHERE telegram_chat_id=? AND created_ms>?").bind(family,job,chat,now-WINDOW).first();
+ if(Number(stats?.blocked||0)>now){await env.DB.prepare("UPDATE "+TABLES[family]+" SET status='queued',lock_until=NULL WHERE id=? AND status='sending'").bind(job).run();return false;}
  const used=Number(stats?.n||0),until=Math.max(now+1000,Number(stats?.oldest||now)+WINDOW);
  let partner=false,source=false,handle=null,reason='limit';
  if(used>=1&&used<7){
