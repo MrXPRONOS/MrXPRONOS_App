@@ -34,12 +34,20 @@ async function deferRead(j:R,stats:R,key:string){
  retries[key]=n+1;stats.read_retries=retries;
  await updateJob(j,{state:"queued",run_at:new Date(Date.now()+delay*1000).toISOString(),stats});return true;
 }
+// PostgREST returns HTTP 201 with an empty body for successful minimal inserts.
+export async function publicationDbRows(r:Response,prefer:string):Promise<R[]>{
+ if(!r.ok)throw Error("publish_db_"+r.status);
+ if(r.status===204||prefer.split(",").some(x=>x.trim()==="return=minimal"))return [];
+ const rows=await r.json();
+ if(!Array.isArray(rows))throw Error("publish_db_invalid_rows");
+ return rows;
+}
 async function db(t:string,q:R={},method="GET",data?:any,prefer="return=representation"):Promise<R[]>{
  if(!TABLES.has(t)||!URL||!KEY)throw Error("publish_db_unavailable");
  const u=new URLSearchParams();for(const [k,v] of Object.entries(q))u.set(k,String(v));
  const r=await fetch(URL+"/rest/v1/"+(t==="events"?"cinex_manager_events":"cinex_publish_"+t)+"?"+u,{method,headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json",Prefer:prefer},body:data===undefined?undefined:JSON.stringify(data),signal:AbortSignal.timeout(10000)});
  if(!r.ok)throw Error("publish_db_"+r.status);
- return r.status===204?[]:await r.json();
+ return await publicationDbRows(r,prefer);
 }
 async function workspaceRpc(name:"cinex_save_draft_v16"|"cinex_restore_draft_v16"|"cinex_backup_lists_v18"|"cinex_restore_list_copy_v18",body:R){
  const res=await fetch(URL+"/rest/v1/rpc/"+name,{method:"POST",headers:{apikey:KEY,Authorization:"Bearer "+KEY,"Content-Type":"application/json"},body:JSON.stringify(body),signal:AbortSignal.timeout(10000)});
