@@ -1,5 +1,96 @@
 [
   {
+    "slug": "f42762d580538ea2",
+    "title": "Mercato Nice : L'OGC Nice annonce une signature (officiel)",
+    "summary": "L'OGC Nice a annoncé la signature du premier contrat professionnel d'Andria Svanidze.",
+    "summary_short": "L'OGC Nice a annoncé la signature du premier contrat professionnel d'Andria Svanidze.",
+    "content": "L'OGC Nice a annoncé la signature du premier contrat professionnel d'Andria Svanidze.",
+    "paragraphs": [
+      "L'OGC Nice a annoncé la signature du premier contrat professionnel d'Andria Svanidze."
+    ],
+    "key_points": [
+      "L'OGC Nice a annoncé la signature du premier contrat professionnel d'Andria Svanidze."
+    ],
+    "telegram_summary": "L'OGC Nice a annoncé la signature du premier contrat professionnel d'Andria Svanidze.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-officiel-548329.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-officiel-548329.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f42762d580538ea2",
+    "published": "2026-12-07T19:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220630152213-8113.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220630152213-8113.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b724462c71d54698",
+    "title": "PSG : Nuno Mendes : \"Luis Enrique a changé ma vision des latéraux\"",
+    "summary": "Présent en conférence de presse à Birmingham avant d'affronter Aston Villa, ce mardi soir, en Ligue des Champions (J6), Nuno Mendes (24 ans), le défenseur latéral gauche du Paris Saint-Germain, a…",
+    "summary_short": "Présent en conférence de presse à Birmingham avant d'affronter Aston Villa, ce mardi soir, en Ligue des Champions (J6), Nuno Mendes (24 ans), le défenseur latéral gauche du Paris Saint-Germain, a…",
+    "content": "Présent en conférence de presse à Birmingham avant d'affronter Aston Villa, ce mardi soir, en Ligue des Champions (J6), Nuno Mendes (24 ans), le défenseur latéral gauche du Paris Saint-Germain, a…",
+    "paragraphs": [
+      "Présent en conférence de presse à Birmingham avant d'affronter Aston Villa, ce mardi soir, en Ligue des Champions (J6), Nuno Mendes (24 ans), le défenseur latéral gauche du Paris Saint-Germain, a…"
+    ],
+    "key_points": [
+      "Présent en conférence de presse à Birmingham avant d'affronter Aston Villa, ce mardi soir, en Ligue des Champions (J6), Nuno Mendes (24 ans), le défenseur latéral gauche du Paris Saint-Germain, a…"
+    ],
+    "telegram_summary": "Présent en conférence de presse à Birmingham avant d'affronter Aston Villa, ce mardi soir, en Ligue des Champions (J6), Nuno Mendes (24 ans), le défenseur latéral gauche du Paris Saint-Germain, a…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-luis-enrique-a-change-ma-vision-des-lateraux-548327.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-luis-enrique-a-change-ma-vision-des-lateraux-548327.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b724462c71d54698",
+    "published": "2026-12-07T19:30:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hbP2A1h5mQePfJBcH/x480",
+    "source_image": "https://s2.dmcdn.net/v/hbP2A1h5mQePfJBcH/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "d7fc6c734fffb25c",
     "title": "Droits TV : certains dirigeants ont fait part de leur colère",
     "summary": "Le conseil d’administration de la LFP s’est déroulé sans véritable avancée sur le plan financier. Aucun chiffre précis concernant les nouvelles offres de Disney+ et beIN Sports n’a été communiqué aux (…)",
@@ -187,7 +278,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -418,7 +509,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -720,7 +811,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -818,7 +909,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -965,6 +1056,75 @@
     "quality_score": 85
   },
   {
+    "slug": "fde688129c4254d5",
+    "title": "Aston Villa-PSG : le match de la dernière chance pour Lucas Digne ?",
+    "summary": "Alors que Lucas Digne va retrouver ses anciens coéquipiers d'Aston Villa ce mardi en Ligue des champions, le Français est dos au mur au PSG.",
+    "summary_short": "Alors que Lucas Digne va retrouver ses anciens coéquipiers d'Aston Villa ce mardi en Ligue des champions, le Français est dos au mur au PSG.",
+    "content": "Alors que Lucas Digne va retrouver ses anciens coéquipiers d'Aston Villa ce mardi en Ligue des champions, le Français est dos au mur au PSG.",
+    "paragraphs": [
+      "Alors que Lucas Digne va retrouver ses anciens coéquipiers d'Aston Villa ce mardi en Ligue des champions, le Français est dos au mur au PSG."
+    ],
+    "key_points": [
+      "Alors que Lucas Digne va retrouver ses anciens coéquipiers d'Aston Villa ce mardi en Ligue des champions, le Français est dos au mur au PSG."
+    ],
+    "telegram_summary": "Alors que Lucas Digne va retrouver ses anciens coéquipiers d'Aston Villa ce mardi en Ligue des champions, le Français est dos au mur au PSG.",
+    "link": "https://www.onzemondial.com/france/aston-villa-psg-le-match-de-la-derniere-chance-pour-lucas-digne-1013851",
+    "source_url": "https://www.onzemondial.com/france/aston-villa-psg-le-match-de-la-derniere-chance-pour-lucas-digne-1013851",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fde688129c4254d5",
+    "published": "2026-12-07T19:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013851/412246/1200-L-aston-villa-psg-le-match-de-la-dernire-chance-pour-lucas-digne.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013851/412246/1200-L-aston-villa-psg-le-match-de-la-dernire-chance-pour-lucas-digne.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5a8b0cf4ec7dea50",
+    "title": "Des dirigeants de Manchester City risquent d’être exclus du monde du football",
+    "summary": "Ça se gâte vraiment pour Manchester City et ses dirigeants. Alors que le club anglais attend de connaître les sanctions liées à la fraude à plus d’un milliard d’euros dénoncée par la Premier League, (…)",
+    "summary_short": "Ça se gâte vraiment pour Manchester City et ses dirigeants. Alors que le club anglais attend de connaître les sanctions liées à la fraude à plus d’un milliard d’euros dénoncée par la Premier League, (…)",
+    "content": "Ça se gâte vraiment pour Manchester City et ses dirigeants. Alors que le club anglais attend de connaître les sanctions liées à la fraude à plus d’un milliard d’euros dénoncée par la Premier League, (…)",
+    "paragraphs": [
+      "Ça se gâte vraiment pour Manchester City et ses dirigeants. Alors que le club anglais attend de connaître les sanctions liées à la fraude à plus d’un milliard d’euros dénoncée par la Premier League, (…)"
+    ],
+    "key_points": [
+      "Ça se gâte vraiment pour Manchester City et ses dirigeants.",
+      "Alors que le club anglais attend de connaître les sanctions liées à la fraude à plus d’un milliard d’euros dénoncée par la Premier League, (…)"
+    ],
+    "telegram_summary": "Ça se gâte vraiment pour Manchester City et ses dirigeants. Alors que le club anglais attend de connaître les sanctions liées à la fraude à plus d’un milliard d’euros dénoncée par la Premier League, (…)",
+    "link": "https://www.footmercato.net/a2971629026173861380-des-dirigeants-de-manchester-city-risquent-detre-exclus-du-monde-du-football",
+    "source_url": "https://www.footmercato.net/a2971629026173861380-des-dirigeants-de-manchester-city-risquent-detre-exclus-du-monde-du-football",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a8b0cf4ec7dea50",
+    "published": "2026-12-07T19:55:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/etihadstadium-uefachampionsleague-2122.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/etihadstadium-uefachampionsleague-2122.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "15ef852e7b28a452",
     "title": "Man Utd drawn away to Chelsea in FA Cup third round",
     "summary": "Manchester United drawn away to Chelsea in the third round of the FA Cup - one of six all-Premier League ties.",
@@ -1088,7 +1248,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1284,7 +1444,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1378,7 +1538,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1643,7 +1803,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1709,7 +1869,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1944,7 +2104,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2008,7 +2168,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2083,71 +2243,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7be0f9a3300613a7",
-    "title": "Aston Villa : Unai Emery craint le PSG",
-    "summary": "Ancien entraîneur du Paris Saint-Germain qu’il a dirigé entre 2016 et 2018, Unai Emery retrouve ce mardi le club francilien avec son équipe d’Aston Villa. Le coach de la formation de Birmingham (…)",
-    "summary_short": "Ancien entraîneur du Paris Saint-Germain qu’il a dirigé entre 2016 et 2018, Unai Emery retrouve ce mardi le club francilien avec son équipe d’Aston Villa. Le coach de la formation de Birmingham (…)",
-    "content": "Ancien entraîneur du Paris Saint-Germain qu’il a dirigé entre 2016 et 2018, Unai Emery retrouve ce mardi le club francilien avec son équipe d’Aston Villa. Le coach de la formation de Birmingham (…)",
-    "paragraphs": [
-      "Ancien entraîneur du Paris Saint-Germain qu’il a dirigé entre 2016 et 2018, Unai Emery retrouve ce mardi le club francilien avec son équipe d’Aston Villa. Le coach de la formation de Birmingham (…)"
-    ],
-    "key_points": [
-      "Ancien entraîneur du Paris Saint-Germain qu’il a dirigé entre 2016 et 2018, Unai Emery retrouve ce mardi le club francilien avec son équipe d’Aston Villa.",
-      "Le coach de la formation de Birmingham (…)"
-    ],
-    "telegram_summary": "Ancien entraîneur du Paris Saint-Germain qu’il a dirigé entre 2016 et 2018, Unai Emery retrouve ce mardi le club francilien avec son équipe d’Aston Villa. Le coach de la formation de Birmingham (…)",
-    "link": "https://www.footmercato.net/a2151312579870000382-aston-villa-unai-emery-craint-le-psg",
-    "source_url": "https://www.footmercato.net/a2151312579870000382-aston-villa-unai-emery-craint-le-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7be0f9a3300613a7",
-    "published": "2026-12-07T16:26:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine260780-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine260780-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50591453",
-      "url": "https://www.espn.com/soccer/story/_/id/50591453/alejandro-garnacho-aston-villa-unai-emery",
-      "published": "2026-11-25T10:20:53Z",
-      "score": 0.4,
-      "matched_terms": [
-        "aston",
-        "emery",
-        "unai",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Galatasaray"
-      ],
-      "athletes": [
-        "Alejandro Garnacho"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "1216c8b8066285d5",
@@ -2306,139 +2401,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
+      "checked_at": "2026-12-07T20:10:51.608921+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "3d14f07aec8e5151",
-    "title": "Droits TV L1 : beIN Sports et Disney+ ont envoyé une nouvelle offre !",
-    "summary": "A la lutte pour acquérir les droits TV de la Ligue 1 sur la période 2027-2032, beIN Sports et Disney+ ont revu leurs offres à la ...",
-    "summary_short": "A la lutte pour acquérir les droits TV de la Ligue 1 sur la période 2027-2032, beIN Sports et Disney+ ont revu leurs offres à la ...",
-    "content": "A la lutte pour acquérir les droits TV de la Ligue 1 sur la période 2027-2032, beIN Sports et Disney+ ont revu leurs offres à la ...",
-    "paragraphs": [
-      "A la lutte pour acquérir les droits TV de la Ligue 1 sur la période 2027-2032, beIN Sports et Disney+ ont revu leurs offres à la ..."
-    ],
-    "key_points": [
-      "A la lutte pour acquérir les droits TV de la Ligue 1 sur la période 2027-2032, beIN Sports et Disney+ ont revu leurs offres à la ..."
-    ],
-    "telegram_summary": "A la lutte pour acquérir les droits TV de la Ligue 1 sur la période 2027-2032, beIN Sports et Disney+ ont revu leurs offres à la ...",
-    "link": "https://m.maxifoot.fr/football/article-66791.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66791.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d14f07aec8e5151",
-    "published": "2026-12-07T15:49:56+00:00",
-    "image": "https://photo.maxifoot.fr/camera-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/camera-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "75b5837d912a418c",
-    "title": "Bayern Munich : Vincent Kompany : \"Je n'ai même pas encore eu le temps d'acheter les cadeaux de Noël\"",
-    "summary": "Avant le match de Ligue des Champions entre le Bayern Munich et le Slavia Prague (mardi, 21 heures), Vincent Kompany a été interrogé sur la situation de Joshua Kimmich, suspendu pour les derniers…",
-    "summary_short": "Avant le match de Ligue des Champions entre le Bayern Munich et le Slavia Prague (mardi, 21 heures), Vincent Kompany a été interrogé sur la situation de Joshua Kimmich, suspendu pour les derniers…",
-    "content": "Avant le match de Ligue des Champions entre le Bayern Munich et le Slavia Prague (mardi, 21 heures), Vincent Kompany a été interrogé sur la situation de Joshua Kimmich, suspendu pour les derniers…",
-    "paragraphs": [
-      "Avant le match de Ligue des Champions entre le Bayern Munich et le Slavia Prague (mardi, 21 heures), Vincent Kompany a été interrogé sur la situation de Joshua Kimmich, suspendu pour les derniers…"
-    ],
-    "key_points": [
-      "Avant le match de Ligue des Champions entre le Bayern Munich et le Slavia Prague (mardi, 21 heures), Vincent Kompany a été interrogé sur la situation de Joshua Kimmich, suspendu pour les derniers…"
-    ],
-    "telegram_summary": "Avant le match de Ligue des Champions entre le Bayern Munich et le Slavia Prague (mardi, 21 heures), Vincent Kompany a été interrogé sur la situation de Joshua Kimmich, suspendu pour les derniers…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-bayern-munich-vincent-kompany-je-n-ai-meme-pas-encore-eu-le-temps-d-acheter-les-cadeaux-de-noel-548298.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bayern-munich-vincent-kompany-je-n-ai-meme-pas-encore-eu-le-temps-d-acheter-les-cadeaux-de-noel-548298.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75b5837d912a418c",
-    "published": "2026-12-07T15:35:00+00:00",
-    "image": "https://s2.dmcdn.net/v/haq_U1h5jB8aiqL-E/x480",
-    "source_image": "https://s2.dmcdn.net/v/haq_U1h5jB8aiqL-E/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50312241",
-      "url": "https://www.espn.com/soccer/story/_/id/50312241/bayern-munich-vincent-kompany-hospital-discharged",
-      "published": "2026-10-29T01:01:52Z",
-      "score": 0.308,
-      "matched_terms": [
-        "bayern",
-        "kompany",
-        "munich",
-        "vincent"
-      ],
-      "topics": [],
-      "teams": [
-        "Bayern Munich"
-      ],
-      "athletes": [],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T19:40:21.914098+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "accc8587447bd522",
-    "title": "OL : blacklisté par Fonseca, un joueur renaît de ses cendres avec Vicens",
-    "summary": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "summary_short": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "content": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "paragraphs": [
-      "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens."
-    ],
-    "key_points": [
-      "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens."
-    ],
-    "telegram_summary": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-1013775",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-1013775",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=accc8587447bd522",
-    "published": "2026-12-07T15:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013775/412228/1200-L-ol-blacklist-par-fonseca-un-joueur-renat-de-ses-cendres-avec-vicens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013775/412228/1200-L-ol-blacklist-par-fonseca-un-joueur-renat-de-ses-cendres-avec-vicens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
