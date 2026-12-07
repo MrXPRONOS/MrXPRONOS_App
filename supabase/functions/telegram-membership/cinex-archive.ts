@@ -25,7 +25,7 @@ async function db(table:string, query:Row={}, method="GET", data?:any, prefer="r
  for(const [k,v] of Object.entries(query))u.searchParams.set(k,String(v));
  const r=await fetch(u,{method,headers:{apikey:DB_KEY,Authorization:"Bearer "+DB_KEY,"Content-Type":"application/json",Prefer:prefer},body:data===undefined?undefined:JSON.stringify(data),signal:AbortSignal.timeout(9000)});
  if(!r.ok)throw new Error("archive_db_"+r.status);
- return r.status===204?[]:rows(await r.json());
+ return r.status===204||prefer.split(',').some(x=>x.trim()==='return=minimal')?[]:rows(await r.json());
 }
 async function send(api:Api,owner:any,text:string,markup?:Row,noticeKey?:string){
  if(noticeKey)return durableNotice(api,noticeKey,Number(owner),text,markup);

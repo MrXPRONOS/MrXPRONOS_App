@@ -719,3 +719,15 @@ Deno.test("all intelligent paths use send order with blank photo, image document
  eq(tasks({config:{...l,sequential_v1:false,bundle_v2:false},items}).filter((t:Record<string,any>)=>t.kind==="archive_video").length,3);
  verifyMessage({message_id:10,chat:{id:l.archive_chat},document:{file_unique_id:"p2",mime_type:"image/jpeg",file_name:"cover.jpg"}},q,l.archive_chat);
 });
+
+import {publicationDbRows} from "./cinex-publish.ts";
+Deno.test("successful minimal PostgREST insert returns 201 with no body and must not interrupt confirmed publication",async()=>{
+ for(const status of [200,201,204]){
+  eq(await publicationDbRows(new Response(null,{status}),"resolution=ignore-duplicates,return=minimal"),[]);
+ }
+ eq(await publicationDbRows(new Response('[{"stage":"confirmed"}]',{status:201}),"return=representation"),[{stage:"confirmed"}]);
+ for(const status of [400,409,503]){
+  let failed=false;try{await publicationDbRows(new Response(null,{status}),"return=minimal");}catch{failed=true;}eq(failed,true);
+ }
+ let missing=false;try{await publicationDbRows(new Response(null,{status:201}),"return=representation");}catch{missing=true;}eq(missing,true);
+});
