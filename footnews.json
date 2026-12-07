@@ -57,7 +57,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -216,7 +216,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -412,7 +412,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -608,7 +608,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -677,40 +677,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Officiel",
     "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "19d1a16bef692d23",
-    "title": "FC Barcelone : Hansi Flick sur la blessure de Pedri : \"Les joueurs doivent me dire honnêtement ce qu'ils sentent\"",
-    "summary": "Hansi Flick, l'entraîneur de Barcelone, revient sur le coup dur subi par Pedri à nouveau blessé et indisponible pour le duel face à Arsenal.",
-    "summary_short": "Hansi Flick, l'entraîneur de Barcelone, revient sur le coup dur subi par Pedri à nouveau blessé et indisponible pour le duel face à Arsenal.",
-    "content": "Hansi Flick, l'entraîneur de Barcelone, revient sur le coup dur subi par Pedri à nouveau blessé et indisponible pour le duel face à Arsenal.",
-    "paragraphs": [
-      "Hansi Flick, l'entraîneur de Barcelone, revient sur le coup dur subi par Pedri à nouveau blessé et indisponible pour le duel face à Arsenal."
-    ],
-    "key_points": [
-      "Hansi Flick, l'entraîneur de Barcelone, revient sur le coup dur subi par Pedri à nouveau blessé et indisponible pour le duel face à Arsenal."
-    ],
-    "telegram_summary": "Hansi Flick, l'entraîneur de Barcelone, revient sur le coup dur subi par Pedri à nouveau blessé et indisponible pour le duel face à Arsenal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-hansi-flick-sur-la-blessure-de-pedri-les-joueurs-doivent-me-dire-honnetement-ce-qu-ils-sentent-548295.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-hansi-flick-sur-la-blessure-de-pedri-les-joueurs-doivent-me-dire-honnetement-ce-qu-ils-sentent-548295.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=19d1a16bef692d23",
-    "published": "2026-12-07T15:50:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hausc1h5jQESJAP1e/x480",
-    "source_image": "https://s1.dmcdn.net/v/hausc1h5jQESJAP1e/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -841,7 +807,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -939,7 +905,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1015,6 +981,143 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "68bfd4eb20a7d2d2",
+    "title": "PSG : Ousmane Dembélé à gauche, Senny Mayulu préféré à Ferran Torres : les dernières tendances sur la compo de départ du PSG face à Aston Villa",
+    "summary": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "summary_short": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "content": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "paragraphs": [
+      "La compo probable du PSG pour le match face à Aston Villa (J6 LDC)."
+    ],
+    "key_points": [
+      "La compo probable du PSG pour le match face à Aston Villa (J6 LDC)."
+    ],
+    "telegram_summary": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-gauche-senny-mayulu-prefere-a-ferran-torres-les-dernieres-tendances-sur-la-compo-de-depart-du-psg-face-a-aston-villa-548339.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-gauche-senny-mayulu-prefere-a-ferran-torres-les-dernieres-tendances-sur-la-compo-de-depart-du-psg-face-a-aston-villa-548339.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68bfd4eb20a7d2d2",
+    "published": "2026-12-07T21:24:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250416100905-3422.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250416100905-3422.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1a6fa9cdd95321de",
+    "title": "Liga : scènes de chaos entre les ultras de Séville et de Malaga avant le match",
+    "summary": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
+    "summary_short": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
+    "content": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
+    "paragraphs": [
+      "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)"
+    ],
+    "key_points": [
+      "La violence a une nouvelle fois terni l’actualité du football espagnol.",
+      "Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)"
+    ],
+    "telegram_summary": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
+    "link": "https://www.footmercato.net/a2830064859573991677-liga-scenes-de-chaos-entre-les-ultras-de-seville-et-de-malaga-avant-le-match",
+    "source_url": "https://www.footmercato.net/a2830064859573991677-liga-scenes-de-chaos-entre-les-ultras-de-seville-et-de-malaga-avant-le-match",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a6fa9cdd95321de",
+    "published": "2026-12-07T21:17:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stade-sanchez-pizjuan.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stade-sanchez-pizjuan.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "48cf963166a3a299",
+    "title": "Haaland wants to join Barcelona - Tuesday's gossip",
+    "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+    "summary_short": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+    "content": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+    "paragraphs": [
+      "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more."
+    ],
+    "key_points": [
+      "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more."
+    ],
+    "telegram_summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48cf963166a3a299",
+    "published": "2026-12-07T21:16:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "9fcf135597fd809c",
+    "title": "ASSE : le club annonce la disparition de Georges Polny",
+    "summary": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
+    "summary_short": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
+    "content": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
+    "paragraphs": [
+      "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026."
+    ],
+    "key_points": [
+      "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026."
+    ],
+    "telegram_summary": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
+    "link": "https://www.onzemondial.com/ligue-1/asse-le-club-annonce-la-disparition-de-georges-polny-1013874",
+    "source_url": "https://www.onzemondial.com/ligue-1/asse-le-club-annonce-la-disparition-de-georges-polny-1013874",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9fcf135597fd809c",
+    "published": "2026-12-07T21:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013874/412254/1200-L-asse-le-club-annonce-la-disparition-de-georges-polny.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013874/412254/1200-L-asse-le-club-annonce-la-disparition-de-georges-polny.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "7eed0cb1846c20f5",
@@ -1141,7 +1244,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1377,7 +1480,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1573,7 +1676,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1667,7 +1770,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1932,7 +2035,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1998,7 +2101,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -2145,41 +2248,6 @@
     "quality_score": 92
   },
   {
-    "slug": "a9bed7e3d3319aa9",
-    "title": "Monaco : pourquoi le club a décidé de passer une nuit supplémentaire en Angleterre",
-    "summary": "L’AS Monaco a décidé d’adapter son programme de la semaine en raison de son calendrier particulièrement chargé. Après son déplacement en Angleterre jeudi pour affronter Brighton lors de la cinquième (…)",
-    "summary_short": "L’AS Monaco a décidé d’adapter son programme de la semaine en raison de son calendrier particulièrement chargé. Après son déplacement en Angleterre jeudi pour affronter Brighton lors de la cinquième (…)",
-    "content": "L’AS Monaco a décidé d’adapter son programme de la semaine en raison de son calendrier particulièrement chargé. Après son déplacement en Angleterre jeudi pour affronter Brighton lors de la cinquième (…)",
-    "paragraphs": [
-      "L’AS Monaco a décidé d’adapter son programme de la semaine en raison de son calendrier particulièrement chargé. Après son déplacement en Angleterre jeudi pour affronter Brighton lors de la cinquième (…)"
-    ],
-    "key_points": [
-      "L’AS Monaco a décidé d’adapter son programme de la semaine en raison de son calendrier particulièrement chargé.",
-      "Après son déplacement en Angleterre jeudi pour affronter Brighton lors de la cinquième (…)"
-    ],
-    "telegram_summary": "L’AS Monaco a décidé d’adapter son programme de la semaine en raison de son calendrier particulièrement chargé. Après son déplacement en Angleterre jeudi pour affronter Brighton lors de la cinquième (…)",
-    "link": "https://www.footmercato.net/a6548328325819930850-monaco-va-etre-bloque-une-nuit-en-angleterre",
-    "source_url": "https://www.footmercato.net/a6548328325819930850-monaco-va-etre-bloque-une-nuit-en-angleterre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9bed7e3d3319aa9",
-    "published": "2026-12-07T17:12:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/filipe-luis-monaco.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/filipe-luis-monaco.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "ec944da2c2e8ab56",
     "title": "Mercato Manchester City : Enzo Maresca : \"Erling Haaland est très heureux de rester avec nous\"",
     "summary": "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais.",
@@ -2233,7 +2301,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2297,7 +2365,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T21:10:46.862511+00:00"
+      "checked_at": "2026-12-07T21:40:10.750469+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2367,74 +2435,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1216c8b8066285d5",
-    "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois, une enquête ouverte par le parquet de Marseille",
-    "summary": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
-    "summary_short": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
-    "content": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
-    "paragraphs": [
-      "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille."
-    ],
-    "key_points": [
-      "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodro"
-    ],
-    "telegram_summary": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
-    "link": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1216c8b8066285d5",
-    "published": "2026-12-07T16:21:38+00:00",
-    "image": "https://www.franceinfo.fr/pictures/UFG-0kgS2vqi1wFCYAm4KDhiaXk/0x0:4708x2648/432x243/filters:format(jpg)/2026/12/07/6b16405068983267523337.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/UFG-0kgS2vqi1wFCYAm4KDhiaXk/0x0:4708x2648/432x243/filters:format(jpg)/2026/12/07/6b16405068983267523337.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "773ab5149e357ca2",
-    "title": "Aston Villa-PSG : une victoire des Parisiens suffirait-elle à assurer la qualification dans le top 8 ?",
-    "summary": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "summary_short": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "content": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "paragraphs": [
-      "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions."
-    ],
-    "key_points": [
-      "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions."
-    ],
-    "telegram_summary": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-a-assurer-la-qualification-dans-le-top-8-1013761",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-a-assurer-la-qualification-dans-le-top-8-1013761",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=773ab5149e357ca2",
-    "published": "2026-12-07T16:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013761/412225/1200-L-aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-assurer-la-qualification-dans-le-top-8.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013761/412225/1200-L-aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-assurer-la-qualification-dans-le-top-8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
