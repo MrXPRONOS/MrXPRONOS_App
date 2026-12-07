@@ -403,7 +403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T00:10:30.864063+00:00"
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -673,7 +673,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T00:10:30.864063+00:00"
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -771,7 +771,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T00:10:30.864063+00:00"
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -996,6 +996,134 @@
     "quality_score": 83
   },
   {
+    "slug": "eaeb48535cfe51b2",
+    "title": "Are we finally seeing the best of De Zerbi's Spurs?",
+    "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+    "summary_short": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+    "content": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+    "paragraphs": [
+      "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal."
+    ],
+    "key_points": [
+      "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal."
+    ],
+    "telegram_summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/crvg20e9pjnzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eaeb48535cfe51b2",
+    "published": "2026-12-07T00:03:40+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbf/live/09926770-f1cf-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d2dd9aed90f258fb",
+    "title": "Were Sunderland 'lucky' with penalty decisions?",
+    "summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+    "summary_short": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+    "content": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+    "paragraphs": [
+      "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle."
+    ],
+    "key_points": [
+      "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle."
+    ],
+    "telegram_summary": "Danny Murphy analyses penalty major incidents during Sunderland's win over Newcastle United following protests from manager Matthias Jaissle.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c539g3vmpxzzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2dd9aed90f258fb",
+    "published": "2026-12-07T00:03:34+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57f/live/f7954d30-f1ce-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f57f/live/f7954d30-f1ce-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "2d30ff4f562930de",
+    "title": "Can anyone catch Arsenal in Premier League title race?",
+    "summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+    "summary_short": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+    "content": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+    "paragraphs": [
+      "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form."
+    ],
+    "key_points": [
+      "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form."
+    ],
+    "telegram_summary": "Danny Murphy and Toby Alderweireld discuss whether the Premier League title is \"Arsenal's to lose\" this season, with other teams unable to take advantage of their slip in form.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqx2edx53p8mo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d30ff4f562930de",
+    "published": "2026-12-06T23:45:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d02c/live/76bbf2c0-f1cb-11f1-99b6-a35a62fa4264.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50696658",
+      "url": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
+      "published": "2026-12-05T23:17:05Z",
+      "score": 0.4,
+      "matched_terms": [
+        "league",
+        "premier",
+        "race",
+        "title"
+      ],
+      "topics": [],
+      "teams": [
+        "Brentford",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
     "slug": "c6f6cf2d7fe3fe0c",
     "title": "Ligue 1 : proche d’un départ l’été, Pierre-Emile Højbjerg, sauveur de Marseille contre Nice",
     "summary": "Avec une célébration torse nu, ça faisait longtemps.",
@@ -1079,7 +1207,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T00:10:30.864063+00:00"
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1511,7 +1639,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T00:10:30.864063+00:00"
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1678,7 +1806,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T00:10:30.864063+00:00"
+      "checked_at": "2026-12-07T00:40:08.710761+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2126,107 +2254,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "842f6a8a6892fa7e",
-    "title": "L'OM arrache la victoire face à Nice avec un missile de d'Hojbjerg !",
-    "summary": "Au terme d'une rencontre peu emballant, l'Olympique de Marseille s'en sort face à l'OGC Nice !",
-    "summary_short": "Au terme d'une rencontre peu emballant, l'Olympique de Marseille s'en sort face à l'OGC Nice !",
-    "content": "Au terme d'une rencontre peu emballant, l'Olympique de Marseille s'en sort face à l'OGC Nice !",
-    "paragraphs": [
-      "Au terme d'une rencontre peu emballant, l'Olympique de Marseille s'en sort face à l'OGC Nice !"
-    ],
-    "key_points": [
-      "Au terme d'une rencontre peu emballant, l'Olympique de Marseille s'en sort face à l'OGC Nice !"
-    ],
-    "telegram_summary": "Au terme d'une rencontre peu emballant, l'Olympique de Marseille s'en sort face à l'OGC Nice !",
-    "link": "https://www.onzemondial.com/ligue-1/lom-arrache-la-victoire-face-a-nice-avec-un-missile-de-dhojbjerg-1013675",
-    "source_url": "https://www.onzemondial.com/ligue-1/lom-arrache-la-victoire-face-a-nice-avec-un-missile-de-dhojbjerg-1013675",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=842f6a8a6892fa7e",
-    "published": "2026-12-06T21:42:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013675/412204/1200-L-l-om-arrache-la-victoire-face-nice-avec-un-missile-de-d-hojbjerg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013675/412204/1200-L-l-om-arrache-la-victoire-face-nice-avec-un-missile-de-d-hojbjerg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "56cfad5f1da35d3e",
-    "title": "Ligue 1 : Les notes de OM - OGC Nice : Marseille arrache la victoire et s'empare de la 2e place !",
-    "summary": "L'Olympique de Marseille a arraché la victoire face à l'OGC Nice (1-0), ce dimanche 6 décembre en clôture de la 13e journée de Ligue 1.",
-    "summary_short": "L'Olympique de Marseille a arraché la victoire face à l'OGC Nice (1-0), ce dimanche 6 décembre en clôture de la 13e journée de Ligue 1.",
-    "content": "L'Olympique de Marseille a arraché la victoire face à l'OGC Nice (1-0), ce dimanche 6 décembre en clôture de la 13e journée de Ligue 1.",
-    "paragraphs": [
-      "L'Olympique de Marseille a arraché la victoire face à l'OGC Nice (1-0), ce dimanche 6 décembre en clôture de la 13e journée de Ligue 1."
-    ],
-    "key_points": [
-      "L'Olympique de Marseille a arraché la victoire face à l'OGC Nice (1-0), ce dimanche 6 décembre en clôture de la 13e journée de Ligue 1."
-    ],
-    "telegram_summary": "L'Olympique de Marseille a arraché la victoire face à l'OGC Nice (1-0), ce dimanche 6 décembre en clôture de la 13e journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-om-ogc-nice-marseille-arrache-la-victoire-et-s-empare-de-la-2e-place-548204.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-om-ogc-nice-marseille-arrache-la-victoire-et-s-empare-de-la-2e-place-548204.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56cfad5f1da35d3e",
-    "published": "2026-12-06T21:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206215504-7532.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206215504-7532.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "97fe6c17317dd16c",
-    "title": "VIDÉO/OM-Nice : le missile incroyable d'Hojbjerg à la dernière seconde pour offrir la victoire !",
-    "summary": "Découvrez le but sublime de Pierre-Emile Hojbjerg pour offrir la victoire à l'OM face à Nice !",
-    "summary_short": "Découvrez le but sublime de Pierre-Emile Hojbjerg pour offrir la victoire à l'OM face à Nice !",
-    "content": "Découvrez le but sublime de Pierre-Emile Hojbjerg pour offrir la victoire à l'OM face à Nice !",
-    "paragraphs": [
-      "Découvrez le but sublime de Pierre-Emile Hojbjerg pour offrir la victoire à l'OM face à Nice !"
-    ],
-    "key_points": [
-      "Découvrez le but sublime de Pierre-Emile Hojbjerg pour offrir la victoire à l'OM face à Nice !"
-    ],
-    "telegram_summary": "Découvrez le but sublime de Pierre-Emile Hojbjerg pour offrir la victoire à l'OM face à Nice !",
-    "link": "https://www.onzemondial.com/ligue-1/video-om-nice-le-missile-incroyable-dhojbjerg-a-la-derniere-seconde-pour-offrir-la-victoire-1013672",
-    "source_url": "https://www.onzemondial.com/ligue-1/video-om-nice-le-missile-incroyable-dhojbjerg-a-la-derniere-seconde-pour-offrir-la-victoire-1013672",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97fe6c17317dd16c",
-    "published": "2026-12-06T21:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013672/412203/1200-L-vido-om-nice-le-missile-incroyable-d-hojbjerg-la-dernire-seconde-pour-offrir-la-victoire.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013672/412203/1200-L-vido-om-nice-le-missile-incroyable-d-hojbjerg-la-dernire-seconde-pour-offrir-la-victoire.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
