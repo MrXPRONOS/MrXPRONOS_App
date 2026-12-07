@@ -1,3 +1,4 @@
+import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 import {delivery44Enabled,remoteCopyMessage} from './delivery44-client.mjs';
 import {queueExpiryNotice,processExpiryNotices} from './expiry-notice-outbox.mjs';
@@ -219,8 +220,8 @@ export async function handleSeriesStart(env,update){
    "SELECT id FROM cine_series_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') AND status IN ('queued','sending','complete','needs_review') ORDER BY id DESC LIMIT 1"
   ).bind(chat,token).first();
   if(recentSame)return {handled:true,accepted:true,duplicate:true};
-  const recent=await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_series_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(chat).first();
-  if(Number(recent?.n||0)>=2){await notify(env,chat,'Trop de demandes récentes. Réessaie plus tard.');return {handled:true,accepted:false}}
+  const recent=quotaEnabled(env)?null:await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_series_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(chat).first();
+  if(!quotaEnabled(env)&&Number(recent?.n||0)>=2){await notify(env,chat,'Trop de demandes récentes. Réessaie plus tard.');return {handled:true,accepted:false}}
   // Atomic D1 gate: independent Telegram updates cannot both pass the
   // earlier SELECT when users tap twice at nearly the same instant.
   const inserted=await env.DB.prepare(
@@ -247,7 +248,7 @@ export async function processSeriesQueue(env,{limit=5,updateId=null,repairStale=
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_series_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_series_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_series_jobs WHERE status='needs_review')").run();
  const batch=(await env.DB.prepare(
-  "SELECT j.id,j.telegram_chat_id,c.title AS series_title,p.chat_id AS source_chat_id FROM cine_series_jobs j JOIN cine_series_publications p ON p.token=j.token JOIN cine_series_channels c ON c.chat_id=p.chat_id WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND p.state='published' AND c.enabled=1 AND c.rights_attested=1 AND (c.radar_access='verified' OR NOT EXISTS("+
+  "SELECT j.id,j.telegram_chat_id,c.title AS series_title,p.chat_id AS source_chat_id FROM cine_series_jobs j JOIN cine_series_publications p ON p.token=j.token JOIN cine_series_channels c ON c.chat_id=p.chat_id WHERE j.status='queued'"+quotaFilter(env,'series','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND p.state='published' AND c.enabled=1 AND c.rights_attested=1 AND (c.radar_access='verified' OR NOT EXISTS("+
   "SELECT 1 FROM cine_series_job_items x WHERE x.job_id=j.id AND x.source_chat_id=p.chat_id"+
   ")) ORDER BY j.created_at,j.id LIMIT 2"
  ).all()).results||[];
@@ -273,6 +274,7 @@ export async function processSeriesQueue(env,{limit=5,updateId=null,repairStale=
    if(still?.value!=='1')return {processed,errors,disabled:true};
    const claimed=await env.DB.prepare("UPDATE cine_series_jobs SET status='sending',lock_until=datetime('now','+4 minutes') WHERE id=? AND status='queued'").bind(job.id).run();
    if(Number(claimed.meta?.changes)!==1)break;
+   if(!await reserveDownload(env,{family:'series',job:job.id,part:item.ordinal,chat:job.telegram_chat_id,origin:job.source_chat_id}))break;
    await env.DB.prepare("UPDATE cine_series_job_items SET state='sending' WHERE job_id=? AND ordinal=? AND state='queued'").bind(job.id,item.ordinal).run();
    let answer;
    try{
@@ -283,6 +285,7 @@ export async function processSeriesQueue(env,{limit=5,updateId=null,repairStale=
       : await telegram(env,'copyMessage',payload);
    }
    catch{await env.DB.prepare("UPDATE cine_series_job_items SET state='needs_review' WHERE job_id=? AND ordinal=?").bind(job.id,item.ordinal).run();await env.DB.prepare("UPDATE cine_series_jobs SET status='needs_review' WHERE id=?").bind(job.id).run();errors++;break}
+   await settleDownload(env,'series',job.id,item.ordinal,answer);
    if(!answer.ok){
     if(answer.code===429&&answer.retry_after>0){
      await env.DB.prepare("UPDATE cine_series_job_items SET state='queued' WHERE job_id=? AND ordinal=?").bind(job.id,item.ordinal).run();
