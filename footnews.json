@@ -403,7 +403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -673,7 +673,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -771,7 +771,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -996,6 +996,110 @@
     "quality_score": 83
   },
   {
+    "slug": "1f251d6bd14e948c",
+    "title": "PSG : Fabian Ruiz incertain pour le déplacement à Aston Villa",
+    "summary": "L’incertitude demeure autour de Fabian Ruiz à deux jours du déplacement du PSG sur la pelouse d’Aston Villa, mardi soir en Ligue des Champions. Selon L’Equipe, le milieu espagnol, ménagé vendredi (…)",
+    "summary_short": "L’incertitude demeure autour de Fabian Ruiz à deux jours du déplacement du PSG sur la pelouse d’Aston Villa, mardi soir en Ligue des Champions. Selon L’Equipe, le milieu espagnol, ménagé vendredi (…)",
+    "content": "L’incertitude demeure autour de Fabian Ruiz à deux jours du déplacement du PSG sur la pelouse d’Aston Villa, mardi soir en Ligue des Champions. Selon L’Equipe, le milieu espagnol, ménagé vendredi (…)",
+    "paragraphs": [
+      "L’incertitude demeure autour de Fabian Ruiz à deux jours du déplacement du PSG sur la pelouse d’Aston Villa, mardi soir en Ligue des Champions. Selon L’Equipe, le milieu espagnol, ménagé vendredi (…)"
+    ],
+    "key_points": [
+      "L’incertitude demeure autour de Fabian Ruiz à deux jours du déplacement du PSG sur la pelouse d’Aston Villa, mardi soir en Ligue des Champions.",
+      "Selon L’Equipe, le milieu espagnol, ménagé vendredi (…)"
+    ],
+    "telegram_summary": "L’incertitude demeure autour de Fabian Ruiz à deux jours du déplacement du PSG sur la pelouse d’Aston Villa, mardi soir en Ligue des Champions. Selon L’Equipe, le milieu espagnol, ménagé vendredi (…)",
+    "link": "https://www.footmercato.net/a5147016866326011328-psg-fabian-ruiz-incertain-pour-le-deplacement-a-aston-villa",
+    "source_url": "https://www.footmercato.net/a5147016866326011328-psg-fabian-ruiz-incertain-pour-le-deplacement-a-aston-villa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f251d6bd14e948c",
+    "published": "2026-12-07T06:32:37+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight109833.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight109833.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "32ed9bb81bc32aa4",
+    "title": "ASSE : \"Faire mieux\", le petit coup de gueule de Breum après le nul contre Nancy",
+    "summary": "Après le match nul 0-0 de l'ASSE face à l'ASNL, Jakom Breum a affiché sa frustration suite à cette rencontre compliquée dans le Chaudron.",
+    "summary_short": "Après le match nul 0-0 de l'ASSE face à l'ASNL, Jakom Breum a affiché sa frustration suite à cette rencontre compliquée dans le Chaudron.",
+    "content": "Après le match nul 0-0 de l'ASSE face à l'ASNL, Jakom Breum a affiché sa frustration suite à cette rencontre compliquée dans le Chaudron.",
+    "paragraphs": [
+      "Après le match nul 0-0 de l'ASSE face à l'ASNL, Jakom Breum a affiché sa frustration suite à cette rencontre compliquée dans le Chaudron."
+    ],
+    "key_points": [
+      "Après le match nul 0-0 de l'ASSE face à l'ASNL, Jakom Breum a affiché sa frustration suite à cette rencontre compliquée dans le Chaudron."
+    ],
+    "telegram_summary": "Après le match nul 0-0 de l'ASSE face à l'ASNL, Jakom Breum a affiché sa frustration suite à cette rencontre compliquée dans le Chaudron.",
+    "link": "https://www.onzemondial.com/ligue-2/asse-faire-mieux-le-petit-coup-de-gueule-de-breum-apres-le-nul-contre-nancy-1013616",
+    "source_url": "https://www.onzemondial.com/ligue-2/asse-faire-mieux-le-petit-coup-de-gueule-de-breum-apres-le-nul-contre-nancy-1013616",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=32ed9bb81bc32aa4",
+    "published": "2026-12-07T06:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013616/412192/1200-L-asse-faire-mieux-le-petit-coup-de-gueule-de-breum-aprs-le-nul-contre-nancy.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013616/412192/1200-L-asse-faire-mieux-le-petit-coup-de-gueule-de-breum-aprs-le-nul-contre-nancy.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "36ada9dfeb5d0272",
+    "title": "Ligue 1 : Marseille nouveau dauphin de Paris après sa victoire face à Nice",
+    "summary": "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison. Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’).",
+    "summary_short": "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison. Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’).",
+    "content": "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison. Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’).",
+    "paragraphs": [
+      "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison. Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’)."
+    ],
+    "key_points": [
+      "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison.",
+      "Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’)."
+    ],
+    "telegram_summary": "L’OM s’est imposé face à Nice (1-0) et prend la 2e place du classement pour la première fois cette saison. Pierre-Emile Højbjerg a délivré l’OM à la toute dernière seconde d’une frappe splendide (90+4’).",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261207-ligue-1-marseille-nouveau-dauphin-de-paris-apr%C3%A8s-sa-victoire-face-%C3%A0-nice",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261207-ligue-1-marseille-nouveau-dauphin-de-paris-apr%C3%A8s-sa-victoire-face-%C3%A0-nice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36ada9dfeb5d0272",
+    "published": "2026-12-07T06:20:12+00:00",
+    "image": "https://s.france24.com/media/display/1a732632-f1f3-11f1-a2bc-6f4f4903fd92/w:1024/p:16x9/om-1-3.jpg",
+    "source_image": "https://s.france24.com/media/display/1a732632-f1f3-11f1-a2bc-6f4f4903fd92/w:1024/p:16x9/om-1-3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "1ed60048ea0f69b9",
     "title": "Foot ce soir : Le programme TV complet des matchs du jour (07/12/2026)",
     "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
@@ -1117,7 +1221,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1246,7 +1350,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1374,7 +1478,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1466,7 +1570,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1898,7 +2002,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2065,7 +2169,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T06:10:12.401810+00:00"
+      "checked_at": "2026-12-07T06:40:19.112942+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2203,108 +2307,6 @@
     "category": "Blessures",
     "category_emoji": "🚑",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "bc3bbd3c5a5f4683",
-    "title": "Ligue 1 : l'OM grimpe à la deuxième place en battant Nice dans le temps additionnel",
-    "summary": "Il a fallu attendre la 90e + 4pour que Pierre-Emile Hojbjerg nettoie la lucarne de Yévhann Diouf, dimanche.",
-    "summary_short": "Il a fallu attendre la 90e + 4pour que Pierre-Emile Hojbjerg nettoie la lucarne de Yévhann Diouf, dimanche.",
-    "content": "Il a fallu attendre la 90e + 4pour que Pierre-Emile Hojbjerg nettoie la lucarne de Yévhann Diouf, dimanche.",
-    "paragraphs": [
-      "Il a fallu attendre la 90e + 4pour que Pierre-Emile Hojbjerg nettoie la lucarne de Yévhann Diouf, dimanche."
-    ],
-    "key_points": [
-      "Il a fallu attendre la 90e + 4pour que Pierre-Emile Hojbjerg nettoie la lucarne de Yévhann Diouf, dimanche."
-    ],
-    "telegram_summary": "Il a fallu attendre la 90e + 4pour que Pierre-Emile Hojbjerg nettoie la lucarne de Yévhann Diouf, dimanche.",
-    "link": "https://www.franceinfo.fr/sports/foot/om/ligue-1-l-om-grimpe-a-la-deuxieme-place-en-battant-nice-dans-le-temps-additionnel_8317527.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/om/ligue-1-l-om-grimpe-a-la-deuxieme-place-en-battant-nice-dans-le-temps-additionnel_8317527.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bc3bbd3c5a5f4683",
-    "published": "2026-12-06T21:58:56+00:00",
-    "image": "https://www.franceinfo.fr/pictures/04bu9PvYTt1qyZ8epWyfEzyuWYQ/0x0:3847x2163/432x243/filters:format(jpg)/2026/12/06/6b15d98af1028751245573.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/04bu9PvYTt1qyZ8epWyfEzyuWYQ/0x0:3847x2163/432x243/filters:format(jpg)/2026/12/06/6b15d98af1028751245573.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "4ffe214726897391",
-    "title": "OM : la réaction de Aguerd après la folle victoire face à Nice",
-    "summary": "Au terme d’un scénario complètement fou face à Nice (1-0), l’Olympique de Marseille a arraché la victoire dans les dernières secondes grâce à une frappe exceptionnelle de Pierre-Emile Højbjerg.",
-    "summary_short": "Au terme d’un scénario complètement fou face à Nice (1-0), l’Olympique de Marseille a arraché la victoire dans les dernières secondes grâce à une frappe exceptionnelle de Pierre-Emile Højbjerg.",
-    "content": "Au terme d’un scénario complètement fou face à Nice (1-0), l’Olympique de Marseille a arraché la victoire dans les dernières secondes grâce à une frappe exceptionnelle de Pierre-Emile Højbjerg. Un (…)",
-    "paragraphs": [
-      "Au terme d’un scénario complètement fou face à Nice (1-0), l’Olympique de Marseille a arraché la victoire dans les dernières secondes grâce à une frappe exceptionnelle de Pierre-Emile Højbjerg. Un (…)"
-    ],
-    "key_points": [
-      "Au terme d’un scénario complètement fou face à Nice (1-0), l’Olympique de Marseille a arraché la victoire dans les dernières secondes grâce à une frappe exceptionnelle de Pierre-Emile Højbjerg."
-    ],
-    "telegram_summary": "Au terme d’un scénario complètement fou face à Nice (1-0), l’Olympique de Marseille a arraché la victoire dans les dernières secondes grâce à une frappe exceptionnelle de Pierre-Emile Højbjerg.",
-    "link": "https://www.footmercato.net/a8714728723461146297-om-la-reaction-de-aguerd-apres-la-folle-victoire-face-a-nice",
-    "source_url": "https://www.footmercato.net/a8714728723461146297-om-la-reaction-de-aguerd-apres-la-folle-victoire-face-a-nice",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ffe214726897391",
-    "published": "2026-12-06T21:58:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aguerd-om-691edca53e584.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aguerd-om-691edca53e584.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "0a678e40f02cbb97",
-    "title": "OM-Nice : Aguerd déterminé pour l'OL à une semaine de l'Olympico !",
-    "summary": "Après le choc de clôture de la 13e journée entre l'Olympique de Marseille et l'OGC Nice, découvrez la réaction de Nayef Aguerd.",
-    "summary_short": "Après le choc de clôture de la 13e journée entre l'Olympique de Marseille et l'OGC Nice, découvrez la réaction de Nayef Aguerd.",
-    "content": "Après le choc de clôture de la 13e journée entre l'Olympique de Marseille et l'OGC Nice, découvrez la réaction de Nayef Aguerd.",
-    "paragraphs": [
-      "Après le choc de clôture de la 13e journée entre l'Olympique de Marseille et l'OGC Nice, découvrez la réaction de Nayef Aguerd."
-    ],
-    "key_points": [
-      "Après le choc de clôture de la 13e journée entre l'Olympique de Marseille et l'OGC Nice, découvrez la réaction de Nayef Aguerd."
-    ],
-    "telegram_summary": "Après le choc de clôture de la 13e journée entre l'Olympique de Marseille et l'OGC Nice, découvrez la réaction de Nayef Aguerd.",
-    "link": "https://www.onzemondial.com/ligue-1/om-nice-aguerd-determine-pour-l-ol-a-une-semaine-de-l-olympico-1013664",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-nice-aguerd-determine-pour-l-ol-a-une-semaine-de-l-olympico-1013664",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a678e40f02cbb97",
-    "published": "2026-12-06T21:55:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013664/412202/1200-L-om-nice-aguerd-dtermin-pour-l-ol-une-semaine-de-l-olympico.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013664/412202/1200-L-om-nice-aguerd-dtermin-pour-l-ol-une-semaine-de-l-olympico.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
