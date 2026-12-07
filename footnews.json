@@ -259,7 +259,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -357,7 +357,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -435,6 +435,41 @@
     "quality_score": 82
   },
   {
+    "slug": "77258c506e015c39",
+    "title": "CAF Awards 2026 : le Maroc rafle la mise",
+    "summary": "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos.",
+    "summary_short": "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos.",
+    "content": "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos. Les choix du jury sont-ils incontestables ?",
+    "paragraphs": [
+      "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos. Les choix du jury sont-ils incontestables ?"
+    ],
+    "key_points": [
+      "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes.",
+      "Les choix du jury sont-ils incontestables ?"
+    ],
+    "telegram_summary": "Le défenseur marocain du PSG, Achraf Hakimi, a conservé son titre de meilleur joueur africain de l'année, tandis que la Malawite Temwa Chawinga a été sacrée chez les femmes. Retour sur le palmarès de Lagos.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/caf%C3%A9-des-sports/20261204-caf-awards-2026-maroc-rafle-mise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77258c506e015c39",
+    "published": "2026-12-04T20:31:54+00:00",
+    "image": "https://s.france24.com/media/display/131693d4-f021-11f1-965a-6f4f4903fd92/w:1024/p:16x9/capture-14fcf7a2.jpg",
+    "source_image": "https://s.france24.com/media/display/131693d4-f021-11f1-965a-6f4f4903fd92/w:1024/p:16x9/capture-14fcf7a2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "abba97e22ec13dc7",
     "title": "Le Café des Sports : CAF Awards 2026: le Maroc rafle la mise !",
     "summary": "Le Café des Sports – vendredi 4 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
@@ -473,8 +508,139 @@
     "quality_score": 86
   },
   {
+    "slug": "0a1e5bebbe42ce26",
+    "title": "Pochettino criticises Premier League over Yoro injury",
+    "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+    "summary_short": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+    "content": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+    "paragraphs": [
+      "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
+    ],
+    "key_points": [
+      "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
+    ],
+    "telegram_summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a1e5bebbe42ce26",
+    "published": "2026-12-07T15:37:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50713322",
+      "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
+      "published": "2026-12-07T15:03:48Z",
+      "score": 0.333,
+      "matched_terms": [
+        "injury",
+        "league",
+        "premier",
+        "yoro"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [
+        "Leny Yoro"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "accc8587447bd522",
+    "title": "OL : blacklisté par Fonseca, un joueur renaît de ses cendres avec Vicens",
+    "summary": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
+    "summary_short": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
+    "content": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
+    "paragraphs": [
+      "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens."
+    ],
+    "key_points": [
+      "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens."
+    ],
+    "telegram_summary": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-1013775",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-1013775",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=accc8587447bd522",
+    "published": "2026-12-07T15:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013775/412228/1200-L-ol-blacklist-par-fonseca-un-joueur-renat-de-ses-cendres-avec-vicens.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013775/412228/1200-L-ol-blacklist-par-fonseca-un-joueur-renat-de-ses-cendres-avec-vicens.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "fa6607d0383a19d0",
+    "title": "Barça : la sortie forte d’Hansi Flick sur Pedri",
+    "summary": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
+    "summary_short": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
+    "content": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
+    "paragraphs": [
+      "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)"
+    ],
+    "key_points": [
+      "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)"
+    ],
+    "telegram_summary": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
+    "link": "https://www.footmercato.net/a124229382902263912-barca-la-sortie-forte-dhansi-flick-sur-pedri",
+    "source_url": "https://www.footmercato.net/a124229382902263912-barca-la-sortie-forte-dhansi-flick-sur-pedri",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa6607d0383a19d0",
+    "published": "2026-12-07T15:26:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-u.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-u.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "005b1c54b5c9cb57",
-    "title": "Maresca 'did not speak' about Man City charges when joining",
+    "title": "Maresca 'did not speak' about charges when joining Man City",
     "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
     "summary_short": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
     "content": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
@@ -542,6 +708,74 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "032eb09e6fcbe7e3",
+    "title": "LDC : Les cotes et pronostics de Aston Villa - PSG : notre analyse complète",
+    "summary": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Aston Villa et le Paris Saint-Germain.",
+    "summary_short": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Aston Villa et le Paris Saint-Germain.",
+    "content": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Aston Villa et le Paris Saint-Germain.",
+    "paragraphs": [
+      "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Aston Villa et le Paris Saint-Germain."
+    ],
+    "key_points": [
+      "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Aston Villa et le Paris Saint-Germain."
+    ],
+    "telegram_summary": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Aston Villa et le Paris Saint-Germain.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-cotes-et-pronostics-de-aston-villa-psg-notre-analyse-complete-548291.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-cotes-et-pronostics-de-aston-villa-psg-notre-analyse-complete-548291.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=032eb09e6fcbe7e3",
+    "published": "2026-12-07T15:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014213010-6414.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014213010-6414.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2e3a174662bf5d67",
+    "title": "Droits TV : Ce que les clubs français pourraient toucher grâce aux droits TV de Disney +",
+    "summary": "Découvrez ce que devraient toucher les clubs français en cas de signature avec Disney+.",
+    "summary_short": "Découvrez ce que devraient toucher les clubs français en cas de signature avec Disney+.",
+    "content": "Découvrez ce que devraient toucher les clubs français en cas de signature avec Disney+.",
+    "paragraphs": [
+      "Découvrez ce que devraient toucher les clubs français en cas de signature avec Disney+."
+    ],
+    "key_points": [
+      "Découvrez ce que devraient toucher les clubs français en cas de signature avec Disney+."
+    ],
+    "telegram_summary": "Découvrez ce que devraient toucher les clubs français en cas de signature avec Disney+.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-ce-que-les-clubs-francais-pourraient-toucher-grace-aux-droits-tv-de-disney-548292.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-ce-que-les-clubs-francais-pourraient-toucher-grace-aux-droits-tv-de-disney-548292.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e3a174662bf5d67",
+    "published": "2026-12-07T14:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250819093008-1918.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250819093008-1918.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "8a1db3bc8395e904",
@@ -954,7 +1188,7 @@
       "source": "ESPN News API",
       "article_id": "50713419",
       "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
-      "published": "2026-12-07T14:33:43Z",
+      "published": "2026-12-07T15:10:11Z",
       "score": 0.2,
       "matched_terms": [
         "city",
@@ -972,7 +1206,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1325,70 +1559,6 @@
     "quality_score": 80
   },
   {
-    "slug": "0a1e5bebbe42ce26",
-    "title": "Man Utd blame Premier League for Yoro injury",
-    "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "summary_short": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "content": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "paragraphs": [
-      "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
-    ],
-    "key_points": [
-      "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
-    ],
-    "telegram_summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a1e5bebbe42ce26",
-    "published": "2026-12-07T12:55:40+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50713322",
-      "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
-      "published": "2026-12-07T15:03:48Z",
-      "score": 0.5,
-      "matched_terms": [
-        "blame",
-        "injury",
-        "league",
-        "premier",
-        "yoro"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [
-        "Leny Yoro"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "33f45de053473ccb",
     "title": "Norwich : Philippe Clement en arrêt maladie !",
     "summary": "Inquiétude autour de Philippe Clement. Sur le banc de Norwich depuis novembre 2025 après avoir dirigé l’AS Monaco entre 2022 et 2023, le technicien belge est contraint de mettre sa mission entre (…)",
@@ -1548,7 +1718,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1648,7 +1818,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1850,7 +2020,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T15:10:22.354570+00:00"
+      "checked_at": "2026-12-07T15:41:01.312072+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1963,40 +2133,6 @@
     "quality_score": 80
   },
   {
-    "slug": "9251f33a1f347ecf",
-    "title": "OM : Højbjerg, suivez le guide !",
-    "summary": "Dimanche, Pierre-Emile Højbjerg a inscrit le but de la victoire en faveur de l'Olympique de Marseille face à l'OGC Nice (1-0), e...",
-    "summary_short": "Dimanche, Pierre-Emile Højbjerg a inscrit le but de la victoire en faveur de l'Olympique de Marseille face à l'OGC Nice (1-0), e...",
-    "content": "Dimanche, Pierre-Emile Højbjerg a inscrit le but de la victoire en faveur de l'Olympique de Marseille face à l'OGC Nice (1-0), e...",
-    "paragraphs": [
-      "Dimanche, Pierre-Emile Højbjerg a inscrit le but de la victoire en faveur de l'Olympique de Marseille face à l'OGC Nice (1-0), e..."
-    ],
-    "key_points": [
-      "Dimanche, Pierre-Emile Højbjerg a inscrit le but de la victoire en faveur de l'Olympique de Marseille face à l'OGC Nice (1-0), e..."
-    ],
-    "telegram_summary": "Dimanche, Pierre-Emile Højbjerg a inscrit le but de la victoire en faveur de l'Olympique de Marseille face à l'OGC Nice (1-0), e...",
-    "link": "https://m.maxifoot.fr/football/article-66788.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66788.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9251f33a1f347ecf",
-    "published": "2026-12-07T11:17:47+00:00",
-    "image": "https://photo.maxifoot.fr/hojbjerg-joie-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/hojbjerg-joie-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "d6f767e72aed1316",
     "title": "PSG : Le groupe du PSG pour le déplacement à Aston Villa, avec 3 absents",
     "summary": "Découvrez le groupe du PSG pour affronter Aston Villa.",
@@ -2099,41 +2235,6 @@
     "quality_score": 88
   },
   {
-    "slug": "03c663003c657cdc",
-    "title": "Højbjerg, Aguerd, Gouiri… le retour en force des patrons de l’OM",
-    "summary": "Longtemps attendus, les cadres de l’Olympique de Marseille retrouvent progressivement leur meilleur niveau. De la solidité retrouvée de Nayef Aguerd à l’influence grandissante de Pierre-Emile (…)",
-    "summary_short": "Longtemps attendus, les cadres de l’Olympique de Marseille retrouvent progressivement leur meilleur niveau. De la solidité retrouvée de Nayef Aguerd à l’influence grandissante de Pierre-Emile (…)",
-    "content": "Longtemps attendus, les cadres de l’Olympique de Marseille retrouvent progressivement leur meilleur niveau. De la solidité retrouvée de Nayef Aguerd à l’influence grandissante de Pierre-Emile (…)",
-    "paragraphs": [
-      "Longtemps attendus, les cadres de l’Olympique de Marseille retrouvent progressivement leur meilleur niveau. De la solidité retrouvée de Nayef Aguerd à l’influence grandissante de Pierre-Emile (…)"
-    ],
-    "key_points": [
-      "Longtemps attendus, les cadres de l’Olympique de Marseille retrouvent progressivement leur meilleur niveau.",
-      "De la solidité retrouvée de Nayef Aguerd à l’influence grandissante de Pierre-Emile (…)"
-    ],
-    "telegram_summary": "Longtemps attendus, les cadres de l’Olympique de Marseille retrouvent progressivement leur meilleur niveau. De la solidité retrouvée de Nayef Aguerd à l’influence grandissante de Pierre-Emile (…)",
-    "link": "https://www.footmercato.net/a2134337818296631603-hojbjerg-aguerd-gouiri-le-retour-en-force-des-patrons-de-lom",
-    "source_url": "https://www.footmercato.net/a2134337818296631603-hojbjerg-aguerd-gouiri-le-retour-en-force-des-patrons-de-lom",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=03c663003c657cdc",
-    "published": "2026-12-07T11:01:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hojbjerg-6964be3b120b8.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hojbjerg-6964be3b120b8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "5090aa4ee7a2d90e",
     "title": "PSG : Le PSG annonce un forfait de plus pour le déplacement à Aston Villa",
     "summary": "Fabian Ruiz ne devrait pas être du voyage à Birmingham pour affronter Aston Villa.",
@@ -2161,108 +2262,6 @@
     "category": "Blessures",
     "category_emoji": "🚑",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "537f193965afdde2",
-    "title": "Aston Villa - PSG : le verdict vient de tomber pour Fabián Ruiz !",
-    "summary": "Forfait pour le choc à Toulouse ce week-end, Fabian Ruiz était incertain pour le choc de Ligue des Champions face à Aston Villa, et une première réponse vient de tomber.",
-    "summary_short": "Forfait pour le choc à Toulouse ce week-end, Fabian Ruiz était incertain pour le choc de Ligue des Champions face à Aston Villa, et une première réponse vient de tomber.",
-    "content": "Forfait pour le choc à Toulouse ce week-end, Fabian Ruiz était incertain pour le choc de Ligue des Champions face à Aston Villa, et une première réponse vient de tomber.",
-    "paragraphs": [
-      "Forfait pour le choc à Toulouse ce week-end, Fabian Ruiz était incertain pour le choc de Ligue des Champions face à Aston Villa, et une première réponse vient de tomber."
-    ],
-    "key_points": [
-      "Forfait pour le choc à Toulouse ce week-end, Fabian Ruiz était incertain pour le choc de Ligue des Champions face à Aston Villa, et une première réponse vient de tomber."
-    ],
-    "telegram_summary": "Forfait pour le choc à Toulouse ce week-end, Fabian Ruiz était incertain pour le choc de Ligue des Champions face à Aston Villa, et une première réponse vient de tomber.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-verdict-vient-de-tomber-pour-fabian-ruiz-1013731",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-verdict-vient-de-tomber-pour-fabian-ruiz-1013731",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=537f193965afdde2",
-    "published": "2026-12-07T10:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013731/412217/1200-L-aston-villa-psg-le-verdict-vient-de-tomber-pour-fabin-ruiz.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013731/412217/1200-L-aston-villa-psg-le-verdict-vient-de-tomber-pour-fabin-ruiz.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5a9cfa2f5c1fd735",
-    "title": "OM-Nice : le dégoût de Maupay, ex-Niçois, face au racisme d'un salarié du Gym",
-    "summary": "Alors que l'affaire prend un tournant judiciaire, Neal Maupay, l'attaquant de l'Olympique de Marseille formé à Nice, a dénoncé les propos racistes d'un employé du Gym.",
-    "summary_short": "Alors que l'affaire prend un tournant judiciaire, Neal Maupay, l'attaquant de l'Olympique de Marseille formé à Nice, a dénoncé les propos racistes d'un employé du Gym.",
-    "content": "Alors que l'affaire prend un tournant judiciaire, Neal Maupay, l'attaquant de l'Olympique de Marseille formé à Nice, a dénoncé les propos racistes d'un employé du Gym.",
-    "paragraphs": [
-      "Alors que l'affaire prend un tournant judiciaire, Neal Maupay, l'attaquant de l'Olympique de Marseille formé à Nice, a dénoncé les propos racistes d'un employé du Gym."
-    ],
-    "key_points": [
-      "Alors que l'affaire prend un tournant judiciaire, Neal Maupay, l'attaquant de l'Olympique de Marseille formé à Nice, a dénoncé les propos racistes d'un employé du Gym."
-    ],
-    "telegram_summary": "Alors que l'affaire prend un tournant judiciaire, Neal Maupay, l'attaquant de l'Olympique de Marseille formé à Nice, a dénoncé les propos racistes d'un employé du Gym.",
-    "link": "https://www.onzemondial.com/ligue-1/om-nice-le-degout-de-maupay-ex-nicois-face-au-racisme-dun-salarie-du-gym-1013725",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-nice-le-degout-de-maupay-ex-nicois-face-au-racisme-dun-salarie-du-gym-1013725",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a9cfa2f5c1fd735",
-    "published": "2026-12-07T10:34:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013725/412216/1200-L-om-nice-le-dgot-de-maupay-ex-niois-face-au-racisme-d-un-salari-du-gym.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013725/412216/1200-L-om-nice-le-dgot-de-maupay-ex-niois-face-au-racisme-d-un-salari-du-gym.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "77108caeec8ebed9",
-    "title": "Ligue 1 : OM - OGC Nice : la LFP ouvre une procédure disciplinaire suite à la vidéo raciste publiée par un salarié de l'OGC Nice",
-    "summary": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
-    "summary_short": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
-    "content": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
-    "paragraphs": [
-      "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice."
-    ],
-    "key_points": [
-      "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice."
-    ],
-    "telegram_summary": "La LFP a publié un communiqué suite à la vidéo à caractère raciste publiée par deux Niçois, dont un salarié de l'OGC Nice.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-lfp-ouvre-une-procedure-disciplinaire-suite-a-la-video-raciste-publiee-par-un-salarie-de-l-ogc-nice-548261.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-lfp-ouvre-une-procedure-disciplinaire-suite-a-la-video-raciste-publiee-par-un-salarie-de-l-ogc-nice-548261.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77108caeec8ebed9",
-    "published": "2026-12-07T10:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207095110-7312.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207095110-7312.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
