@@ -403,7 +403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -673,7 +673,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -771,7 +771,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -996,6 +996,74 @@
     "quality_score": 83
   },
   {
+    "slug": "1ed60048ea0f69b9",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (07/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-07-12-2026-548226.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-07-12-2026-548226.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ed60048ea0f69b9",
+    "published": "2026-12-07T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2eca69bc0dad7b24",
+    "title": "OM-Nice : \"Notre match le plus abouti\", Genesio dévoile la grosse progression de son équipe",
+    "summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a pris la parole après le choc du soir face à l'OGC Nice.",
+    "summary_short": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a pris la parole après le choc du soir face à l'OGC Nice.",
+    "content": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a pris la parole après le choc du soir face à l'OGC Nice.",
+    "paragraphs": [
+      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a pris la parole après le choc du soir face à l'OGC Nice."
+    ],
+    "key_points": [
+      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a pris la parole après le choc du soir face à l'OGC Nice."
+    ],
+    "telegram_summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a pris la parole après le choc du soir face à l'OGC Nice.",
+    "link": "https://www.onzemondial.com/ligue-1/om-nice-notre-match-le-plus-abouti-genesio-devoile-la-plus-grosse-progression-de-son-equipe-1013644",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-nice-notre-match-le-plus-abouti-genesio-devoile-la-plus-grosse-progression-de-son-equipe-1013644",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2eca69bc0dad7b24",
+    "published": "2026-12-07T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013644/412198/1200-L-om-nice-notre-match-le-plus-abouti-genesio-dvoile-la-grosse-progression-de-son-quipe.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013644/412198/1200-L-om-nice-notre-match-le-plus-abouti-genesio-dvoile-la-grosse-progression-de-son-quipe.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "f5de9d8340b84734",
     "title": "Barça : la déclaration d'amour de Flick à Raphinha",
     "summary": "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha.",
@@ -1049,7 +1117,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1178,7 +1246,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1306,7 +1374,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1398,7 +1466,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1830,7 +1898,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1997,7 +2065,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+      "checked_at": "2026-12-07T06:10:12.401810+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2242,73 +2310,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7d7ad04d7df57727",
-    "title": "OM : Nayef Aguerd avoue son immense bonheur après la victoire arrachée sur le fil par l'OM face à l'OGC Nice",
-    "summary": "Après la victoire arrachée par l'OM face à l'OGC Nice (1-0), ce dimanche 6 décembre, en clôture de la 13ème journée de Ligue 1, Nayef Aguerd s'est exprimé au micro de Ligue 1+.",
-    "summary_short": "Après la victoire arrachée par l'OM face à l'OGC Nice (1-0), ce dimanche 6 décembre, en clôture de la 13ème journée de Ligue 1, Nayef Aguerd s'est exprimé au micro de Ligue 1+.",
-    "content": "Après la victoire arrachée par l'OM face à l'OGC Nice (1-0), ce dimanche 6 décembre, en clôture de la 13ème journée de Ligue 1, Nayef Aguerd s'est exprimé au micro de Ligue 1+.",
-    "paragraphs": [
-      "Après la victoire arrachée par l'OM face à l'OGC Nice (1-0), ce dimanche 6 décembre, en clôture de la 13ème journée de Ligue 1, Nayef Aguerd s'est exprimé au micro de Ligue 1+."
-    ],
-    "key_points": [
-      "Après la victoire arrachée par l'OM face à l'OGC Nice (1-0), ce dimanche 6 décembre, en clôture de la 13ème journée de Ligue 1, Nayef Aguerd s'est exprimé au micro de Ligue 1+."
-    ],
-    "telegram_summary": "Après la victoire arrachée par l'OM face à l'OGC Nice (1-0), ce dimanche 6 décembre, en clôture de la 13ème journée de Ligue 1, Nayef Aguerd s'est exprimé au micro de Ligue 1+.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-nayef-aguerd-avoue-son-immense-bonheur-apres-la-victoire-arrachee-sur-le-fil-par-l-om-face-a-l-ogc-nice-548205.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-nayef-aguerd-avoue-son-immense-bonheur-apres-la-victoire-arrachee-sur-le-fil-par-l-om-face-a-l-ogc-nice-548205.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7d7ad04d7df57727",
-    "published": "2026-12-06T21:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251105112923-1505.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251105112923-1505.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9896d21248b6723f",
-    "title": "Un missile d'Højbjerg propulse l'OM à la 2e place ! - Débrief et NOTES des joueurs (OM 1-0 OGCN)",
-    "summary": "Au bout du suspense, l'Olympique de Marseille a pris le meilleur sur l'OGC Nice (1-0) ce dimanche au Vélodrome lors de la 13e journ&eac...",
-    "summary_short": "Au bout du suspense, l'Olympique de Marseille a pris le meilleur sur l'OGC Nice (1-0) ce dimanche au Vélodrome lors de la 13e journ&eac...",
-    "content": "Au bout du suspense, l'Olympique de Marseille a pris le meilleur sur l'OGC Nice (1-0) ce dimanche au Vélodrome lors de la 13e journ&eac...",
-    "paragraphs": [
-      "Au bout du suspense, l'Olympique de Marseille a pris le meilleur sur l'OGC Nice (1-0) ce dimanche au Vélodrome lors de la 13e journ&eac..."
-    ],
-    "key_points": [
-      "Au bout du suspense, l'Olympique de Marseille a pris le meilleur sur l'OGC Nice (1-0) ce dimanche au Vélodrome lors de la 13e journ&eac..."
-    ],
-    "telegram_summary": "Au bout du suspense, l'Olympique de Marseille a pris le meilleur sur l'OGC Nice (1-0) ce dimanche au Vélodrome lors de la 13e journ&eac...",
-    "link": "https://m.maxifoot.fr/football/article-66783.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66783.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9896d21248b6723f",
-    "published": "2026-12-06T21:49:02+00:00",
-    "image": "https://photo.maxifoot.fr/marseille-h-jbjerg-121.jpg",
-    "source_image": "https://photo.maxifoot.fr/marseille-h-jbjerg-121.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   }
 ]
