@@ -1,5 +1,70 @@
 [
   {
+    "slug": "21cb2e85f89a7606",
+    "title": "Aston Villa : Ibrahim Mbaye répond à 50% des attentes d’Unai Emery",
+    "summary": "Recruté cet été par Aston Villa contre un chèque de 55 millions d’euros, Ibrahim Mbaye a débarqué en provenance du Paris Saint-Germain. L’ailier sénégalais continue d’apprendre et affiche 1 but et 5 (…)",
+    "summary_short": "Recruté cet été par Aston Villa contre un chèque de 55 millions d’euros, Ibrahim Mbaye a débarqué en provenance du Paris Saint-Germain. L’ailier sénégalais continue d’apprendre et affiche 1 but et 5 (…)",
+    "content": "Recruté cet été par Aston Villa contre un chèque de 55 millions d’euros, Ibrahim Mbaye a débarqué en provenance du Paris Saint-Germain. L’ailier sénégalais continue d’apprendre et affiche 1 but et 5 (…)",
+    "paragraphs": [
+      "Recruté cet été par Aston Villa contre un chèque de 55 millions d’euros, Ibrahim Mbaye a débarqué en provenance du Paris Saint-Germain. L’ailier sénégalais continue d’apprendre et affiche 1 but et 5 (…)"
+    ],
+    "key_points": [
+      "Recruté cet été par Aston Villa contre un chèque de 55 millions d’euros, Ibrahim Mbaye a débarqué en provenance du Paris Saint-Germain.",
+      "L’ailier sénégalais continue d’apprendre et affiche 1 but et 5 (…)"
+    ],
+    "telegram_summary": "Recruté cet été par Aston Villa contre un chèque de 55 millions d’euros, Ibrahim Mbaye a débarqué en provenance du Paris Saint-Germain. L’ailier sénégalais continue d’apprendre et affiche 1 but et 5 (…)",
+    "link": "https://www.footmercato.net/a2292371183714660647-aston-villa-ibrahim-mbaye-repond-a-50-des-attentes-dunai-emery",
+    "source_url": "https://www.footmercato.net/a2292371183714660647-aston-villa-ibrahim-mbaye-repond-a-50-des-attentes-dunai-emery",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21cb2e85f89a7606",
+    "published": "2026-12-07T22:13:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735874.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735874.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.25,
+      "matched_terms": [
+        "aston",
+        "ibrahim",
+        "mbaye",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "d99fc61d60410c4f",
     "title": "Barça : Flick sermonne Pedri et les autres",
     "summary": "Agacé par les blessures à répétition, Hansi Flick a haussé le ton en conférence de presse. L'entraîneur du FC Barcelone soupçonne ses joueurs de ne pas se montrer honnêtes sur leur état physique....",
@@ -128,7 +193,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -155,8 +220,8 @@
     "published": "2026-12-07T20:38:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260805081754-6607.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260805081754-6607.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -194,7 +259,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -289,8 +354,8 @@
     "published": "2026-12-07T19:45:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220630152213-8113.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220630152213-8113.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -353,7 +418,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -549,7 +614,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -576,8 +641,8 @@
     "published": "2026-12-07T17:36:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250711193333-7366.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250711193333-7366.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -644,8 +709,8 @@
     "published": "2026-12-07T17:24:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164312-9506.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164312-9506.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -726,40 +791,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "f1eeea909eaf692f",
-    "title": "Mercato MHSC : Une nouvelle jeune pépite montpelliéraine signe professionnel (officiel)",
-    "summary": "Le MHSC a annoncé, ce lundi 7 décembre, la signature du premier contrat professionnel d'Hichem Abderrebi.",
-    "summary_short": "Le MHSC a annoncé, ce lundi 7 décembre, la signature du premier contrat professionnel d'Hichem Abderrebi.",
-    "content": "Le MHSC a annoncé, ce lundi 7 décembre, la signature du premier contrat professionnel d'Hichem Abderrebi.",
-    "paragraphs": [
-      "Le MHSC a annoncé, ce lundi 7 décembre, la signature du premier contrat professionnel d'Hichem Abderrebi."
-    ],
-    "key_points": [
-      "Le MHSC a annoncé, ce lundi 7 décembre, la signature du premier contrat professionnel d'Hichem Abderrebi."
-    ],
-    "telegram_summary": "Le MHSC a annoncé, ce lundi 7 décembre, la signature du premier contrat professionnel d'Hichem Abderrebi.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-mhsc-une-nouvelle-jeune-pepite-montpellieraine-signe-professionnel-officiel-548302.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-mhsc-une-nouvelle-jeune-pepite-montpellieraine-signe-professionnel-officiel-548302.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1eeea909eaf692f",
-    "published": "2026-12-07T16:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261207172731-7958.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261207172731-7958.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "6c68c5b0e7a82b37",
@@ -884,7 +915,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -982,7 +1013,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1026,6 +1057,199 @@
     "quality_score": 86
   },
   {
+    "slug": "e615b09a30118168",
+    "title": "Les supporters de l'OM appellent à un rassemblement contre le racisme avant le match face à Nice, dimanche",
+    "summary": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
+    "summary_short": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
+    "content": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
+    "paragraphs": [
+      "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes."
+    ],
+    "key_points": [
+      "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares"
+    ],
+    "telegram_summary": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
+    "link": "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e615b09a30118168",
+    "published": "2026-12-05T16:02:00+00:00",
+    "image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "843342d757d9033a",
+    "title": "Mercato PSG : Luis Enrique sur le mercato : \"On reste ouvert\"",
+    "summary": "Avant d'affronter Aston Villa à Birmingham, Luis Enrique a été interrogé sur le mercato d'hiver et la position de l'entraîneur du PSG ne change pas.",
+    "summary_short": "Avant d'affronter Aston Villa à Birmingham, Luis Enrique a été interrogé sur le mercato d'hiver et la position de l'entraîneur du PSG ne change pas.",
+    "content": "Avant d'affronter Aston Villa à Birmingham, Luis Enrique a été interrogé sur le mercato d'hiver et la position de l'entraîneur du PSG ne change pas.",
+    "paragraphs": [
+      "Avant d'affronter Aston Villa à Birmingham, Luis Enrique a été interrogé sur le mercato d'hiver et la position de l'entraîneur du PSG ne change pas."
+    ],
+    "key_points": [
+      "Avant d'affronter Aston Villa à Birmingham, Luis Enrique a été interrogé sur le mercato d'hiver et la position de l'entraîneur du PSG ne change pas."
+    ],
+    "telegram_summary": "Avant d'affronter Aston Villa à Birmingham, Luis Enrique a été interrogé sur le mercato d'hiver et la position de l'entraîneur du PSG ne change pas.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-sur-le-mercato-on-reste-ouvert-548338.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-sur-le-mercato-on-reste-ouvert-548338.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=843342d757d9033a",
+    "published": "2026-12-07T22:30:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hbVWg1h5ngBrpFEoX/x480",
+    "source_image": "https://s2.dmcdn.net/v/hbVWg1h5ngBrpFEoX/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.286,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "fd07ba4647d3d637",
+    "title": "Algérie : le record fou battu par Belaïli !",
+    "summary": "Le joueur de l'Espérance de Tunis a battu hier un record sur le continent africain lors de la victoire de son équipe face à Nouadhibou (1-3).",
+    "summary_short": "Le joueur de l'Espérance de Tunis a battu hier un record sur le continent africain lors de la victoire de son équipe face à Nouadhibou (1-3).",
+    "content": "Le joueur de l'Espérance de Tunis a battu hier un record sur le continent africain lors de la victoire de son équipe face à Nouadhibou (1-3).",
+    "paragraphs": [
+      "Le joueur de l'Espérance de Tunis a battu hier un record sur le continent africain lors de la victoire de son équipe face à Nouadhibou (1-3)."
+    ],
+    "key_points": [
+      "Le joueur de l'Espérance de Tunis a battu hier un record sur le continent africain lors de la victoire de son équipe face à Nouadhibou (1-3)."
+    ],
+    "telegram_summary": "Le joueur de l'Espérance de Tunis a battu hier un record sur le continent africain lors de la victoire de son équipe face à Nouadhibou (1-3).",
+    "link": "https://www.onzemondial.com/can/algerie-le-record-fou-battu-par-belaili-1013825",
+    "source_url": "https://www.onzemondial.com/can/algerie-le-record-fou-battu-par-belaili-1013825",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd07ba4647d3d637",
+    "published": "2026-12-07T22:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013825/412240/1200-L-algrie-le-record-fou-battu-par-belali.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013825/412240/1200-L-algrie-le-record-fou-battu-par-belali.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3c6406dc223c781d",
+    "title": "Ligue 1 : OM - OGC Nice : la défense lunaire des deux \"supporters\" niçois auteurs de la vidéo raciste",
+    "summary": "Les deux supporters de l'OGC Nice, soupçonnés d'injures publiques à caractère raciste et interpellés après le match face à l'OM (1-0, J13 L1), auraient plaidé \"l'humour\".",
+    "summary_short": "Les deux supporters de l'OGC Nice, soupçonnés d'injures publiques à caractère raciste et interpellés après le match face à l'OM (1-0, J13 L1), auraient plaidé \"l'humour\".",
+    "content": "Les deux supporters de l'OGC Nice, soupçonnés d'injures publiques à caractère raciste et interpellés après le match face à l'OM (1-0, J13 L1), auraient plaidé \"l'humour\".",
+    "paragraphs": [
+      "Les deux supporters de l'OGC Nice, soupçonnés d'injures publiques à caractère raciste et interpellés après le match face à l'OM (1-0, J13 L1), auraient plaidé \"l'humour\"."
+    ],
+    "key_points": [
+      "Les deux supporters de l'OGC Nice, soupçonnés d'injures publiques à caractère raciste et interpellés après le match face à l'OM (1-0, J13 L1), auraient plaidé \"l'humour\"."
+    ],
+    "telegram_summary": "Les deux supporters de l'OGC Nice, soupçonnés d'injures publiques à caractère raciste et interpellés après le match face à l'OM (1-0, J13 L1), auraient plaidé \"l'humour\".",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-defense-lunaire-des-deux-supporters-nicois-auteurs-de-la-video-raciste-548343.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-defense-lunaire-des-deux-supporters-nicois-auteurs-de-la-video-raciste-548343.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c6406dc223c781d",
+    "published": "2026-12-07T22:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143959-3077.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143959-3077.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "beae89c8a39084da",
+    "title": "La stat' folle de Salah qui rejoint un cercle très fermé !",
+    "summary": "L'attaquant égyptien a accompli un exploit que très peu de joueurs ont accompli dans l'histoire du football.",
+    "summary_short": "L'attaquant égyptien a accompli un exploit que très peu de joueurs ont accompli dans l'histoire du football.",
+    "content": "L'attaquant égyptien a accompli un exploit que très peu de joueurs ont accompli dans l'histoire du football.",
+    "paragraphs": [
+      "L'attaquant égyptien a accompli un exploit que très peu de joueurs ont accompli dans l'histoire du football."
+    ],
+    "key_points": [
+      "L'attaquant égyptien a accompli un exploit que très peu de joueurs ont accompli dans l'histoire du football."
+    ],
+    "telegram_summary": "L'attaquant égyptien a accompli un exploit que très peu de joueurs ont accompli dans l'histoire du football.",
+    "link": "https://www.onzemondial.com/autres-championnats/la-stat-folle-de-salah-qui-rejoint-un-cercle-tres-ferme-1013880",
+    "source_url": "https://www.onzemondial.com/autres-championnats/la-stat-folle-de-salah-qui-rejoint-un-cercle-tres-ferme-1013880",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=beae89c8a39084da",
+    "published": "2026-12-07T22:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013880/412256/1200-L-la-stat-folle-de-salah-qui-rejoint-un-cercle-trs-ferm.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013880/412256/1200-L-la-stat-folle-de-salah-qui-rejoint-un-cercle-trs-ferm.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "d20831c5a151e3f6",
     "title": "OM-Nice : les deux hommes de la vidéo raciste du Vélodrome risquent 1 an de prison !",
     "summary": "Interpellés après la diffusion d’une vidéo aux propos racistes tournée en marge d’OM-Nice, Frédéric Braquet et Patrick Vallauri vont passer une deuxième nuit en garde à vue. Les deux hommes, qui ont (…)",
@@ -1061,7 +1285,7 @@
   },
   {
     "slug": "574f505193de0d4f",
-    "title": "Thiago Silva a obtenu son diplôme d’entraîneur UEFA A",
+    "title": "Fluminense : Thiago Silva a obtenu son diplôme d’entraîneur UEFA A",
     "summary": "À 42 ans, Thiago Silva commence à préparer la suite de sa carrière. L’ancien défenseur du PSG et de Chelsea vient de franchir une nouvelle étape dans son projet de reconversion en obtenant sa licence (…)",
     "summary_short": "À 42 ans, Thiago Silva commence à préparer la suite de sa carrière. L’ancien défenseur du PSG et de Chelsea vient de franchir une nouvelle étape dans son projet de reconversion en obtenant sa licence (…)",
     "content": "À 42 ans, Thiago Silva commence à préparer la suite de sa carrière. L’ancien défenseur du PSG et de Chelsea vient de franchir une nouvelle étape dans son projet de reconversion en obtenant sa licence (…)",
@@ -1093,6 +1317,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "c9405effc669d132",
+    "title": "Ligue 2 : Le Stade de Reims se relance sur la pelouse du Rodez AF et se rapproche du podium !",
+    "summary": "Le résumé du match entre le Rodez AF et le Stade de Reims (0-1, J14 L2).",
+    "summary_short": "Le résumé du match entre le Rodez AF et le Stade de Reims (0-1, J14 L2).",
+    "content": "Le résumé du match entre le Rodez AF et le Stade de Reims (0-1, J14 L2).",
+    "paragraphs": [
+      "Le résumé du match entre le Rodez AF et le Stade de Reims (0-1, J14 L2)."
+    ],
+    "key_points": [
+      "Le résumé du match entre le Rodez AF et le Stade de Reims (0-1, J14 L2)."
+    ],
+    "telegram_summary": "Le résumé du match entre le Rodez AF et le Stade de Reims (0-1, J14 L2).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-stade-de-reims-se-relance-sur-la-pelouse-du-rodez-af-et-se-rapproche-du-podium-548341.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-stade-de-reims-se-relance-sur-la-pelouse-du-rodez-af-et-se-rapproche-du-podium-548341.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9405effc669d132",
+    "published": "2026-12-07T21:41:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240204170924-5620.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240204170924-5620.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "d323137172cb32bf",
@@ -1127,6 +1385,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "68bfd4eb20a7d2d2",
+    "title": "PSG : Ousmane Dembélé à gauche, Senny Mayulu préféré à Ferran Torres : les dernières tendances sur la compo de départ du PSG face à Aston Villa",
+    "summary": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "summary_short": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "content": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "paragraphs": [
+      "La compo probable du PSG pour le match face à Aston Villa (J6 LDC)."
+    ],
+    "key_points": [
+      "La compo probable du PSG pour le match face à Aston Villa (J6 LDC)."
+    ],
+    "telegram_summary": "La compo probable du PSG pour le match face à Aston Villa (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-gauche-senny-mayulu-prefere-a-ferran-torres-les-dernieres-tendances-sur-la-compo-de-depart-du-psg-face-a-aston-villa-548339.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-gauche-senny-mayulu-prefere-a-ferran-torres-les-dernieres-tendances-sur-la-compo-de-depart-du-psg-face-a-aston-villa-548339.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68bfd4eb20a7d2d2",
+    "published": "2026-12-07T21:24:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250416100905-3422.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250416100905-3422.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "1a6fa9cdd95321de",
@@ -1230,6 +1522,139 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "7eed0cb1846c20f5",
+    "title": "RC Lens : Un gros retour dans le groupe et dans le onze de départ du RCL face au FK Bodø/Glimt",
+    "summary": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
+    "summary_short": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
+    "content": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
+    "paragraphs": [
+      "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt."
+    ],
+    "key_points": [
+      "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt."
+    ],
+    "telegram_summary": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-un-gros-retour-dans-le-groupe-et-dans-le-onze-de-depart-du-rcl-face-au-fk-bodo-glimt-548334.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-un-gros-retour-dans-le-groupe-et-dans-le-onze-de-depart-du-rcl-face-au-fk-bodo-glimt-548334.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eed0cb1846c20f5",
+    "published": "2026-12-07T20:52:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "532aa1374d2eef43",
+    "title": "L'OM porte plainte après des propos racistes tenus par deux hommes avant le match Marseille-Nice",
+    "summary": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
+    "summary_short": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
+    "content": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
+    "paragraphs": [
+      "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions."
+    ],
+    "key_points": [
+      "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre.",
+      "Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions."
+    ],
+    "telegram_summary": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
+    "link": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=532aa1374d2eef43",
+    "published": "2026-12-07T20:35:12+00:00",
+    "image": "https://www.franceinfo.fr/pictures/HXCN6v3ZzzcOEjcYBMgSqkNtzME/0x22:947x554/432x243/filters:format(jpg)/2026/12/07/6b17187a5e81a760285402.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/HXCN6v3ZzzcOEjcYBMgSqkNtzME/0x22:947x554/432x243/filters:format(jpg)/2026/12/07/6b17187a5e81a760285402.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "e584ee2ffe59b83c",
+    "title": "PSG : Luis Enrique affiche une ambition claire pour le match face à Aston Villa",
+    "summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur le match à venir face à Aston Villa (J6 LDC).",
+    "summary_short": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur le match à venir face à Aston Villa (J6 LDC).",
+    "content": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur le match à venir face à Aston Villa (J6 LDC).",
+    "paragraphs": [
+      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur le match à venir face à Aston Villa (J6 LDC)."
+    ],
+    "key_points": [
+      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur le match à venir face à Aston Villa (J6 LDC)."
+    ],
+    "telegram_summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur le match à venir face à Aston Villa (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-affiche-une-ambition-claire-pour-le-match-face-a-aston-villa-548332.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-affiche-une-ambition-claire-pour-le-match-face-a-aston-villa-548332.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e584ee2ffe59b83c",
+    "published": "2026-12-07T20:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135725-8454.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135725-8454.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.235,
+      "matched_terms": [
+        "aston",
+        "enrique",
+        "luis",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "4072477b82e28462",
@@ -1459,13 +1884,47 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "6f5baa45a388b17e",
+    "title": "Droits TV : Disney+ ou beIN SPORTS pour la Ligue 1 ? La LFP refuse (pour l'instant) de trancher !",
+    "summary": "Il faudra encore patienter avant de connaître le choix de la LFP concernant le prochain diffuseur de la Ligue 1 pour la période 2027-2032.",
+    "summary_short": "Il faudra encore patienter avant de connaître le choix de la LFP concernant le prochain diffuseur de la Ligue 1 pour la période 2027-2032.",
+    "content": "Il faudra encore patienter avant de connaître le choix de la LFP concernant le prochain diffuseur de la Ligue 1 pour la période 2027-2032.",
+    "paragraphs": [
+      "Il faudra encore patienter avant de connaître le choix de la LFP concernant le prochain diffuseur de la Ligue 1 pour la période 2027-2032."
+    ],
+    "key_points": [
+      "Il faudra encore patienter avant de connaître le choix de la LFP concernant le prochain diffuseur de la Ligue 1 pour la période 2027-2032."
+    ],
+    "telegram_summary": "Il faudra encore patienter avant de connaître le choix de la LFP concernant le prochain diffuseur de la Ligue 1 pour la période 2027-2032.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-disney-ou-bein-sports-pour-la-ligue-1-la-lfp-refuse-pour-l-instant-de-trancher-548325.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-disney-ou-bein-sports-pour-la-ligue-1-la-lfp-refuse-pour-l-instant-de-trancher-548325.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f5baa45a388b17e",
+    "published": "2026-12-07T18:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240912174005-4762.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240912174005-4762.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "e1882b4e210dc01c",
@@ -1621,7 +2080,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1715,11 +2174,45 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
+      "checked_at": "2026-12-07T22:40:06.278200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4a1e3507423ff8d9",
+    "title": "PSG : Nuno Mendes est déjà sous le charme de cette recrue estivale !",
+    "summary": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
+    "summary_short": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
+    "content": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
+    "paragraphs": [
+      "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale."
+    ],
+    "key_points": [
+      "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale."
+    ],
+    "telegram_summary": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-est-deja-sous-le-charme-de-cette-recrue-estivale-548318.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-est-deja-sous-le-charme-de-cette-recrue-estivale-548318.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a1e3507423ff8d9",
+    "published": "2026-12-07T18:24:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250711193328-2535.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250711193328-2535.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
     ],
     "quality_score": 88
   },
@@ -1828,6 +2321,40 @@
     "quality_score": 92
   },
   {
+    "slug": "466ecc54b313c246",
+    "title": "PSG : Luis Enrique lâche ses vérités sur la situation compliquée de Lucas Digne",
+    "summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur Lucas Digne, son défenseur latéral gauche français.",
+    "summary_short": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur Lucas Digne, son défenseur latéral gauche français.",
+    "content": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur Lucas Digne, son défenseur latéral gauche français.",
+    "paragraphs": [
+      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur Lucas Digne, son défenseur latéral gauche français."
+    ],
+    "key_points": [
+      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur Lucas Digne, son défenseur latéral gauche français."
+    ],
+    "telegram_summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur Lucas Digne, son défenseur latéral gauche français.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-lache-ses-verites-sur-la-situation-compliquee-de-lucas-digne-548317.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-lache-ses-verites-sur-la-situation-compliquee-de-lucas-digne-548317.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=466ecc54b313c246",
+    "published": "2026-12-07T17:58:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831090355-3168.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831090355-3168.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "0c858261aa1133ef",
     "title": "Droits TV : la réunion tant attendue a officiellement débuté à la LFP",
     "summary": "Le conseil d’administration de la LFP vient tout juste de débuter ce lundi à 18h30. Une réunion particulièrement attendue alors que la Ligue doit déterminer la stratégie à adopter pour l’attribution (…)",
@@ -1861,585 +2388,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "0f177429d47f50ca",
-    "title": "PSG : Luis Enrique fait une grande annonce pour Lucas Digne",
-    "summary": "À la veille du choc face à Aston Villa en Ligue des Champions, Luis Enrique a été interrogé sur la situation de Lucas Digne. L’entraîneur du PSG a tenu à défendre le latéral français et a donné des (…)",
-    "summary_short": "À la veille du choc face à Aston Villa en Ligue des Champions, Luis Enrique a été interrogé sur la situation de Lucas Digne. L’entraîneur du PSG a tenu à défendre le latéral français et a donné des (…)",
-    "content": "À la veille du choc face à Aston Villa en Ligue des Champions, Luis Enrique a été interrogé sur la situation de Lucas Digne. L’entraîneur du PSG a tenu à défendre le latéral français et a donné des (…)",
-    "paragraphs": [
-      "À la veille du choc face à Aston Villa en Ligue des Champions, Luis Enrique a été interrogé sur la situation de Lucas Digne. L’entraîneur du PSG a tenu à défendre le latéral français et a donné des (…)"
-    ],
-    "key_points": [
-      "À la veille du choc face à Aston Villa en Ligue des Champions, Luis Enrique a été interrogé sur la situation de Lucas Digne.",
-      "L’entraîneur du PSG a tenu à défendre le latéral français et a donné des (…)"
-    ],
-    "telegram_summary": "À la veille du choc face à Aston Villa en Ligue des Champions, Luis Enrique a été interrogé sur la situation de Lucas Digne. L’entraîneur du PSG a tenu à défendre le latéral français et a donné des (…)",
-    "link": "https://www.footmercato.net/a3979888149941505193-psg-luis-enrique-fait-une-grande-annonce-pour-lucas-digne",
-    "source_url": "https://www.footmercato.net/a3979888149941505193-psg-luis-enrique-fait-une-grande-annonce-pour-lucas-digne",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f177429d47f50ca",
-    "published": "2026-12-07T17:44:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo692558-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo692558-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "e046920ba7ab0c86",
-    "title": "Liga: le Real et l'Atlético perdent du terrain sur le FC Barcelone",
-    "summary": "Au sommaire : la disparition de Robert Nouzaret, l'OM qui retrouve le sourire, le Real Madrid qui perd des points, l'Atlético battu par le Betis au cours d'un match fou. Rediffusion à 22h10 à Paris / 21h10 TU.",
-    "summary_short": "Au sommaire : la disparition de Robert Nouzaret, l'OM qui retrouve le sourire, le Real Madrid qui perd des points, l'Atlético battu par le Betis au cours d'un match fou. Rediffusion à 22h10 à Paris / 21h10 TU.",
-    "content": "Au sommaire : la disparition de Robert Nouzaret, l'OM qui retrouve le sourire, le Real Madrid qui perd des points, l'Atlético battu par le Betis au cours d'un match fou. Rediffusion à 22h10 à Paris / 21h10 TU.",
-    "paragraphs": [
-      "Au sommaire : la disparition de Robert Nouzaret, l'OM qui retrouve le sourire, le Real Madrid qui perd des points, l'Atlético battu par le Betis au cours d'un match fou. Rediffusion à 22h10 à Paris / 21h10 TU."
-    ],
-    "key_points": [
-      "Au sommaire : la disparition de Robert Nouzaret, l'OM qui retrouve le sourire, le Real Madrid qui perd des points, l'Atlético battu par le Betis au cours d'un match fou.",
-      "Rediffusion à 22h10 à Paris / 21h10 TU."
-    ],
-    "telegram_summary": "Au sommaire : la disparition de Robert Nouzaret, l'OM qui retrouve le sourire, le Real Madrid qui perd des points, l'Atlético battu par le Betis au cours d'un match fou. Rediffusion à 22h10 à Paris / 21h10 TU.",
-    "link": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261207-liga-le-real-et-l-atl%C3%A9tico-perdent-du-terrain-sur-le-fc-barcelone",
-    "source_url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261207-liga-le-real-et-l-atl%C3%A9tico-perdent-du-terrain-sur-le-fc-barcelone",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e046920ba7ab0c86",
-    "published": "2026-12-07T17:35:48+00:00",
-    "image": "https://s.rfi.fr/media/display/486d3ee4-f264-11f1-a197-dbc46eed09f8/w:1024/p:16x9/AP26339787026251.jpg",
-    "source_image": "https://s.rfi.fr/media/display/486d3ee4-f264-11f1-a197-dbc46eed09f8/w:1024/p:16x9/AP26339787026251.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50707481",
-      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
-      "published": "2026-12-06T22:26:44Z",
-      "score": 0.2,
-      "matched_terms": [
-        "atletico",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Atlético Madrid",
-        "Real Betis"
-      ],
-      "athletes": [
-        "Abde Ezzalzouli",
-        "Giuliano Simeone",
-        "Isco",
-        "Marc Pubill",
-        "Nelson Deossa",
-        "Troy Parrott"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
-    },
-    "quality_sources": [
-      "RFI",
-      "ESPN"
-    ],
-    "quality_score": 94
-  },
-  {
-    "slug": "0ea86d092b770566",
-    "title": "Aston Villa-PSG : \"Mika est un grand joueur\", Nuno Mendes prend la défense de Godts",
-    "summary": "Nuno Mendes était présent en conférence de presse à la veille du choc en C1 contre Aston Villa et a glissé un mot pour Mika Godts.",
-    "summary_short": "Nuno Mendes était présent en conférence de presse à la veille du choc en C1 contre Aston Villa et a glissé un mot pour Mika Godts.",
-    "content": "Nuno Mendes était présent en conférence de presse à la veille du choc en C1 contre Aston Villa et a glissé un mot pour Mika Godts.",
-    "paragraphs": [
-      "Nuno Mendes était présent en conférence de presse à la veille du choc en C1 contre Aston Villa et a glissé un mot pour Mika Godts."
-    ],
-    "key_points": [
-      "Nuno Mendes était présent en conférence de presse à la veille du choc en C1 contre Aston Villa et a glissé un mot pour Mika Godts."
-    ],
-    "telegram_summary": "Nuno Mendes était présent en conférence de presse à la veille du choc en C1 contre Aston Villa et a glissé un mot pour Mika Godts.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-mika-est-un-grand-joueur-nuno-mendes-prend-la-defense-de-godts-1013860",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-mika-est-un-grand-joueur-nuno-mendes-prend-la-defense-de-godts-1013860",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ea86d092b770566",
-    "published": "2026-12-07T17:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013860/412251/1200-L-aston-villa-psg-mika-est-un-grand-joueur-nuno-mendes-prend-la-dfense-de-godts.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013860/412251/1200-L-aston-villa-psg-mika-est-un-grand-joueur-nuno-mendes-prend-la-dfense-de-godts.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ec944da2c2e8ab56",
-    "title": "Mercato Manchester City : Enzo Maresca : \"Erling Haaland est très heureux de rester avec nous\"",
-    "summary": "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais.",
-    "summary_short": "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais.",
-    "content": "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais.",
-    "paragraphs": [
-      "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais."
-    ],
-    "key_points": [
-      "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais."
-    ],
-    "telegram_summary": "L'entraîneur de Manchester City, Enzo Maresca, réagit à l'intérêt du FC Barcelone pour Erling Haaland et assure que l'attaquant norvégien est très heureux au sein du club anglais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-enzo-maresca-erling-haaland-est-tres-heureux-de-rester-avec-nous-548309.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-manchester-city-enzo-maresca-erling-haaland-est-tres-heureux-de-rester-avec-nous-548309.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec944da2c2e8ab56",
-    "published": "2026-12-07T17:05:00+00:00",
-    "image": "https://s2.dmcdn.net/v/ha_DQ1h5j_ztM63Kg/x480",
-    "source_image": "https://s2.dmcdn.net/v/ha_DQ1h5j_ztM63Kg/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50714460",
-      "url": "https://www.espn.com/soccer/story/_/id/50714460/enzo-maresca-reiterates-trust-man-city-hierarchy",
-      "published": "2026-12-07T15:35:59Z",
-      "score": 0.231,
-      "matched_terms": [
-        "city",
-        "enzo",
-        "maresca"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [
-        "Marc Guéhi"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "0427515d59ce1acb",
-    "title": "Norwich boss Clement to take medical leave from club",
-    "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "summary_short": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "content": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "paragraphs": [
-      "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
-    ],
-    "key_points": [
-      "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
-    ],
-    "telegram_summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0427515d59ce1acb",
-    "published": "2026-12-07T16:34:55+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "b3385507aec9e143",
-    "title": "Barça-Manchester City : Raphinha-Haaland, le duel qui fait saliver Rodri",
-    "summary": "À la veille du choc entre le Barça et Manchester City, Rodri s'est montré particulièrement élogieux envers Raphinha et Erling Haaland.",
-    "summary_short": "À la veille du choc entre le Barça et Manchester City, Rodri s'est montré particulièrement élogieux envers Raphinha et Erling Haaland.",
-    "content": "À la veille du choc entre le Barça et Manchester City, Rodri s'est montré particulièrement élogieux envers Raphinha et Erling Haaland.",
-    "paragraphs": [
-      "À la veille du choc entre le Barça et Manchester City, Rodri s'est montré particulièrement élogieux envers Raphinha et Erling Haaland."
-    ],
-    "key_points": [
-      "À la veille du choc entre le Barça et Manchester City, Rodri s'est montré particulièrement élogieux envers Raphinha et Erling Haaland."
-    ],
-    "telegram_summary": "À la veille du choc entre le Barça et Manchester City, Rodri s'est montré particulièrement élogieux envers Raphinha et Erling Haaland.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/barca-manchester-city-raphinha-haaland-le-duel-qui-fait-saliver-rodri-1013772",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/barca-manchester-city-raphinha-haaland-le-duel-qui-fait-saliver-rodri-1013772",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b3385507aec9e143",
-    "published": "2026-12-07T16:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013772/412227/1200-L-bara-manchester-city-raphinha-haaland-le-duel-qui-fait-saliver-rodri.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013772/412227/1200-L-bara-manchester-city-raphinha-haaland-le-duel-qui-fait-saliver-rodri.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "773ab5149e357ca2",
-    "title": "Aston Villa-PSG : une victoire des Parisiens suffirait-elle à assurer la qualification dans le top 8 ?",
-    "summary": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "summary_short": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "content": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "paragraphs": [
-      "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions."
-    ],
-    "key_points": [
-      "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions."
-    ],
-    "telegram_summary": "Une victoire du PSG contre Aston Villa pourrait bien emmener les hommes de Luis Enrique déjà au prochain tour de Ligue des champions.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-a-assurer-la-qualification-dans-le-top-8-1013761",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-a-assurer-la-qualification-dans-le-top-8-1013761",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=773ab5149e357ca2",
-    "published": "2026-12-07T16:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013761/412225/1200-L-aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-assurer-la-qualification-dans-le-top-8.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013761/412225/1200-L-aston-villa-psg-une-victoire-des-parisiens-suffirait-elle-assurer-la-qualification-dans-le-top-8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "0a1e5bebbe42ce26",
-    "title": "Pochettino criticises Premier League over Yoro injury",
-    "summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "summary_short": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "content": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "paragraphs": [
-      "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
-    ],
-    "key_points": [
-      "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro."
-    ],
-    "telegram_summary": "Manchester United believe the Premier League's refusal to allow them more time to warm-up before the delayed clash with Coventry was to blame for the muscle injury suffered by Leny Yoro.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw5y1vjy4r52o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a1e5bebbe42ce26",
-    "published": "2026-12-07T15:56:57+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc4c/live/e8495120-f23a-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50713322",
-      "url": "https://www.espn.com/soccer/story/_/id/50713322/leny-yoro-man-united-injury",
-      "published": "2026-12-07T15:03:48Z",
-      "score": 0.333,
-      "matched_terms": [
-        "injury",
-        "league",
-        "premier",
-        "yoro"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [
-        "Leny Yoro"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "accc8587447bd522",
-    "title": "OL : blacklisté par Fonseca, un joueur renaît de ses cendres avec Vicens",
-    "summary": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "summary_short": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "content": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "paragraphs": [
-      "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens."
-    ],
-    "key_points": [
-      "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens."
-    ],
-    "telegram_summary": "Buteur contre Troyes ce dimanche avec l'OL, Alejandro Gomes Rodriguez est en train de se faire une place au sein de l'effectif de Carlos Vicens.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-1013775",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-blackliste-par-fonseca-un-joueur-renait-de-ses-cendres-avec-vicens-1013775",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=accc8587447bd522",
-    "published": "2026-12-07T15:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013775/412228/1200-L-ol-blacklist-par-fonseca-un-joueur-renat-de-ses-cendres-avec-vicens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013775/412228/1200-L-ol-blacklist-par-fonseca-un-joueur-renat-de-ses-cendres-avec-vicens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "005b1c54b5c9cb57",
-    "title": "Maresca 'did not speak' about charges when joining Man City",
-    "summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
-    "summary_short": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
-    "content": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
-    "paragraphs": [
-      "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge."
-    ],
-    "key_points": [
-      "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge."
-    ],
-    "telegram_summary": "Manchester City manager Enzo Maresca says he \"did not speak\" to the club about its financial charges when he replaced Pep Guardiola and \"fully trusts\" those in charge.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c39w9qx4ydpzo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=005b1c54b5c9cb57",
-    "published": "2026-12-07T15:07:05+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90d/live/e66984e0-f24b-11f1-9dd6-fbf6818d6ef3.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d90d/live/e66984e0-f24b-11f1-9dd6-fbf6818d6ef3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "8a1db3bc8395e904",
-    "title": "Coupe du monde U17 : l'équipe de France vient à bout du Japon et se qualifie pour le dernier carré !",
-    "summary": "L'équipe de France U17 est en demi-finale de la Coupe du monde U17 !",
-    "summary_short": "L'équipe de France U17 est en demi-finale de la Coupe du monde U17 !",
-    "content": "L'équipe de France U17 est en demi-finale de la Coupe du monde U17 !",
-    "paragraphs": [
-      "L'équipe de France U17 est en demi-finale de la Coupe du monde U17 !"
-    ],
-    "key_points": [
-      "L'équipe de France U17 est en demi-finale de la Coupe du monde U17 !"
-    ],
-    "telegram_summary": "L'équipe de France U17 est en demi-finale de la Coupe du monde U17 !",
-    "link": "https://www.onzemondial.com/equipe-de-france/coupe-du-monde-u17-lequipe-de-france-vient-a-bout-du-japon-et-se-qualifie-pour-le-dernier-carre-1013795",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/coupe-du-monde-u17-lequipe-de-france-vient-a-bout-du-japon-et-se-qualifie-pour-le-dernier-carre-1013795",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a1db3bc8395e904",
-    "published": "2026-12-07T14:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013795/412233/1200-L-coupe-du-monde-u17-l-quipe-de-france-vient-bout-du-japon-et-se-qualifie-pour-le-dernier-carr.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013795/412233/1200-L-coupe-du-monde-u17-l-quipe-de-france-vient-bout-du-japon-et-se-qualifie-pour-le-dernier-carr.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "aead3bcb85c1f161",
-    "title": "England to host Nations League finals if Three Lions beat Norway",
-    "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "summary_short": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "content": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "paragraphs": [
-      "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March."
-    ],
-    "key_points": [
-      "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March."
-    ],
-    "telegram_summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aead3bcb85c1f161",
-    "published": "2026-12-07T14:26:13+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "05324a58b2a2d492",
-    "title": "Who are the Man City officials in 'sham' funding 'circle of trust'?",
-    "summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
-    "summary_short": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
-    "content": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
-    "paragraphs": [
-      "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches."
-    ],
-    "key_points": [
-      "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches."
-    ],
-    "telegram_summary": "BBC Sport looks at the nine Manchester City officials who the independent commission found played a central role in the club's financial breaches.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6pv9x1yzwlzo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=05324a58b2a2d492",
-    "published": "2026-12-07T13:57:30+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3184/live/752dbdc0-f230-11f1-9783-c7064e7ae82a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3184/live/752dbdc0-f230-11f1-9783-c7064e7ae82a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50713419",
-      "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
-      "published": "2026-12-07T15:10:11Z",
-      "score": 0.2,
-      "matched_terms": [
-        "city",
-        "officials"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T22:10:28.169673+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
