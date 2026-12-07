@@ -27,7 +27,7 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-          sparse-checkout: campaigns/yas/pack
+          sparse-checkout: campaigns/yas
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
@@ -39,6 +39,7 @@ jobs:
           echo "d1a59f0cb0a9939964ec0bdd195d8352e2615a1cec7479da794fde23977bbfa0  $RUNNER_TEMP/yas.zip" | sha256sum -c -
           unzip -t "$RUNNER_TEMP/yas.zip"
           unzip -q "$RUNNER_TEMP/yas.zip" 'campaigns/yas/*' -d "$RUNNER_TEMP/yas-release"
+          cp campaigns/yas/publish.py "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py"
           python "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py" --dry-run
       - name: Publier sur @mrxpronosfr
         if: ${{ !inputs.dry_run }}
