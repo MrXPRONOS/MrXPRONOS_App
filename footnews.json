@@ -396,7 +396,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
+      "checked_at": "2026-12-07T13:40:16.136912+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -494,7 +494,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
+      "checked_at": "2026-12-07T13:40:16.136912+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -645,6 +645,144 @@
     "quality_score": 86
   },
   {
+    "slug": "eb1911dfba492e1e",
+    "title": "Affaire : six suspects interpellés dans un projet d'enlèvement de Mbappé",
+    "summary": "L'attaquant français Kylian Mbappé figurait parmi les cibles d'un projet d'enlèvement visant plusieurs personnes fort...",
+    "summary_short": "L'attaquant français Kylian Mbappé figurait parmi les cibles d'un projet d'enlèvement visant plusieurs personnes fort...",
+    "content": "L'attaquant français Kylian Mbappé figurait parmi les cibles d'un projet d'enlèvement visant plusieurs personnes fort...",
+    "paragraphs": [
+      "L'attaquant français Kylian Mbappé figurait parmi les cibles d'un projet d'enlèvement visant plusieurs personnes fort..."
+    ],
+    "key_points": [
+      "L'attaquant français Kylian Mbappé figurait parmi les cibles d'un projet d'enlèvement visant plusieurs personnes fort..."
+    ],
+    "telegram_summary": "L'attaquant français Kylian Mbappé figurait parmi les cibles d'un projet d'enlèvement visant plusieurs personnes fort...",
+    "link": "https://m.maxifoot.fr/football/article-66790.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66790.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb1911dfba492e1e",
+    "published": "2026-12-07T13:36:17+00:00",
+    "image": "https://photo.maxifoot.fr/mbappe-real-madrid-671.jpg",
+    "source_image": "https://photo.maxifoot.fr/mbappe-real-madrid-671.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "1c44add8cd2341b5",
+    "title": "Minibus du club de foot, quand faut-il changer l’embrayage ?",
+    "summary": "Dans un club de football, le minibus est indispensable pour les déplacements. Pouvant transporter plusieurs joueurs à la fois, il évite de mobiliser plusieurs conducteurs et des voitures personnelles.",
+    "summary_short": "Dans un club de football, le minibus est indispensable pour les déplacements. Pouvant transporter plusieurs joueurs à la fois, il évite de mobiliser plusieurs conducteurs et des voitures personnelles.",
+    "content": "Dans un club de football, le minibus est indispensable pour les déplacements. Pouvant transporter plusieurs joueurs à la fois, il évite de mobiliser plusieurs conducteurs et des voitures personnelles.",
+    "paragraphs": [
+      "Dans un club de football, le minibus est indispensable pour les déplacements. Pouvant transporter plusieurs joueurs à la fois, il évite de mobiliser plusieurs conducteurs et des voitures personnelles."
+    ],
+    "key_points": [
+      "Dans un club de football, le minibus est indispensable pour les déplacements.",
+      "Pouvant transporter plusieurs joueurs à la fois, il évite de mobiliser plusieurs conducteurs et des voitures personnelles."
+    ],
+    "telegram_summary": "Dans un club de football, le minibus est indispensable pour les déplacements. Pouvant transporter plusieurs joueurs à la fois, il évite de mobiliser plusieurs conducteurs et des voitures personnelles.",
+    "link": "https://www.onzemondial.com/vestiaire/minibus-du-club-de-foot--quand-faut-il-changer-l-embrayage--1013782",
+    "source_url": "https://www.onzemondial.com/vestiaire/minibus-du-club-de-foot--quand-faut-il-changer-l-embrayage--1013782",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c44add8cd2341b5",
+    "published": "2026-12-07T13:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013782/412230/1200-L-.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013782/412230/1200-L-.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "201ae9c06bf7c705",
+    "title": "Droits TV de la Ligue 1 : beIN Sports revoit son offre à la hausse, une proposition XXL qui fait trembler Disney+",
+    "summary": "Alors que les négociations entre toutes les parties se poursuivent en interne, les droits TV de la Ligue 1 connaissent un nouveau rebondissement.",
+    "summary_short": "Alors que les négociations entre toutes les parties se poursuivent en interne, les droits TV de la Ligue 1 connaissent un nouveau rebondissement.",
+    "content": "Alors que les négociations entre toutes les parties se poursuivent en interne, les droits TV de la Ligue 1 connaissent un nouveau rebondissement.",
+    "paragraphs": [
+      "Alors que les négociations entre toutes les parties se poursuivent en interne, les droits TV de la Ligue 1 connaissent un nouveau rebondissement."
+    ],
+    "key_points": [
+      "Alors que les négociations entre toutes les parties se poursuivent en interne, les droits TV de la Ligue 1 connaissent un nouveau rebondissement."
+    ],
+    "telegram_summary": "Alors que les négociations entre toutes les parties se poursuivent en interne, les droits TV de la Ligue 1 connaissent un nouveau rebondissement.",
+    "link": "https://www.onzemondial.com/ligue-1/droits-tv-de-la-ligue-1-bein-sports-revoit-son-offre-la-hausse-une-proposition-xxl-qui-fait-trembler-disney-1013780",
+    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-de-la-ligue-1-bein-sports-revoit-son-offre-la-hausse-une-proposition-xxl-qui-fait-trembler-disney-1013780",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=201ae9c06bf7c705",
+    "published": "2026-12-07T13:17:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013780/412229/1200-L-droits-tv-de-la-ligue-1-bein-sports-revoit-son-offre-la-hausse-une-proposition-xxl-qui-fait-trembler-disneyplus.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013780/412229/1200-L-droits-tv-de-la-ligue-1-bein-sports-revoit-son-offre-la-hausse-une-proposition-xxl-qui-fait-trembler-disneyplus.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "118ba6f6142c4a3a",
+    "title": "AC Milan : ça sent la fin d’année pour Adrien Rabiot",
+    "summary": "Mauvaise nouvelle pour l’AC Milan et Adrien Rabiot. Sorti sur blessure à la 68e minute de la rencontre face à Parme, le milieu de terrain français souffre d’une déchirure aux ischio-jambiers de la (…)",
+    "summary_short": "Mauvaise nouvelle pour l’AC Milan et Adrien Rabiot. Sorti sur blessure à la 68e minute de la rencontre face à Parme, le milieu de terrain français souffre d’une déchirure aux ischio-jambiers de la (…)",
+    "content": "Mauvaise nouvelle pour l’AC Milan et Adrien Rabiot. Sorti sur blessure à la 68e minute de la rencontre face à Parme, le milieu de terrain français souffre d’une déchirure aux ischio-jambiers de la (…)",
+    "paragraphs": [
+      "Mauvaise nouvelle pour l’AC Milan et Adrien Rabiot. Sorti sur blessure à la 68e minute de la rencontre face à Parme, le milieu de terrain français souffre d’une déchirure aux ischio-jambiers de la (…)"
+    ],
+    "key_points": [
+      "Mauvaise nouvelle pour l’AC Milan et Adrien Rabiot.",
+      "Sorti sur blessure à la 68e minute de la rencontre face à Parme, le milieu de terrain français souffre d’une déchirure aux ischio-jambiers de la (…)"
+    ],
+    "telegram_summary": "Mauvaise nouvelle pour l’AC Milan et Adrien Rabiot. Sorti sur blessure à la 68e minute de la rencontre face à Parme, le milieu de terrain français souffre d’une déchirure aux ischio-jambiers de la (…)",
+    "link": "https://www.footmercato.net/a4328840764603467088-ac-milan-ca-sent-la-fin-dannee-pour-adrien-rabiot",
+    "source_url": "https://www.footmercato.net/a4328840764603467088-ac-milan-ca-sent-la-fin-dannee-pour-adrien-rabiot",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=118ba6f6142c4a3a",
+    "published": "2026-12-07T13:11:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/adrien-rabiot-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/adrien-rabiot-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "cbe29093b694e4fa",
     "title": "Droits TV : beIN Sports revoit son offre à la hausse pour arracher la Ligue 1 à Disney+ !",
     "summary": "La bataille pour les droits TV de la Ligue 1 prend une nouvelle dimension ! Face à Disney+, beIN Sports a considérablement revu son offre à la hausse, se rapprochant des 280 millions d’euros proposés (…)",
@@ -662,8 +800,8 @@
     "source_url": "https://www.footmercato.net/a5692386911523170585-droits-tv-bein-sports-revoit-son-offre-a-la-hausse-pour-arracher-la-ligue-1-a-disney",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cbe29093b694e4fa",
     "published": "2026-12-07T13:05:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
@@ -837,7 +975,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
+      "checked_at": "2026-12-07T13:40:16.136912+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1005,7 +1143,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
+      "checked_at": "2026-12-07T13:40:16.136912+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1071,7 +1209,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
+      "checked_at": "2026-12-07T13:40:16.136912+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1307,7 +1445,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
+      "checked_at": "2026-12-07T13:40:16.136912+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2035,41 +2173,6 @@
     "quality_score": 85
   },
   {
-    "slug": "7c6b7c09791d16f1",
-    "title": "Les nouvelles révélations hallucinantes sur le projet d’enlèvement de Kylian Mbappé",
-    "summary": "Il y a quelques mois, un certain Clément L. projetait d’enlever Kylian Mbappé. Ce lundi, Le Parisien a publié de nouvelles révélations sordides sur cette affaire qui fait froid dans le dos.",
-    "summary_short": "Il y a quelques mois, un certain Clément L. projetait d’enlever Kylian Mbappé. Ce lundi, Le Parisien a publié de nouvelles révélations sordides sur cette affaire qui fait froid dans le dos.",
-    "content": "Il y a quelques mois, un certain Clément L. projetait d’enlever Kylian Mbappé. Ce lundi, Le Parisien a publié de nouvelles révélations sordides sur cette affaire qui fait froid dans le dos. Kylian (…)",
-    "paragraphs": [
-      "Il y a quelques mois, un certain Clément L. projetait d’enlever Kylian Mbappé. Ce lundi, Le Parisien a publié de nouvelles révélations sordides sur cette affaire qui fait froid dans le dos. Kylian (…)"
-    ],
-    "key_points": [
-      "Il y a quelques mois, un certain Clément L. projetait d’enlever Kylian Mbappé.",
-      "Ce lundi, Le Parisien a publié de nouvelles révélations sordides sur cette affaire qui fait froid dans le dos."
-    ],
-    "telegram_summary": "Il y a quelques mois, un certain Clément L. projetait d’enlever Kylian Mbappé. Ce lundi, Le Parisien a publié de nouvelles révélations sordides sur cette affaire qui fait froid dans le dos.",
-    "link": "https://www.footmercato.net/a6380927908663464796-les-nouvelles-revelations-hallucinantes-sur-le-projet-denlevement-de-kylian-mbappe",
-    "source_url": "https://www.footmercato.net/a6380927908663464796-les-nouvelles-revelations-hallucinantes-sur-le-projet-denlevement-de-kylian-mbappe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c6b7c09791d16f1",
-    "published": "2026-12-07T09:56:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "1216c8b8066285d5",
     "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois",
     "summary": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
@@ -2136,135 +2239,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "8d3fb1907a0b7c4e",
-    "title": "Real Madrid : Projet d'enlèvement de Kylian Mbappé : six jeunes adolescents arrêtés par la police",
-    "summary": "Kylian Mbappé aurait été au coeur d'un projet d'enlèvement et six suspects ont été interpellés.",
-    "summary_short": "Kylian Mbappé aurait été au coeur d'un projet d'enlèvement et six suspects ont été interpellés.",
-    "content": "Kylian Mbappé aurait été au coeur d'un projet d'enlèvement et six suspects ont été interpellés.",
-    "paragraphs": [
-      "Kylian Mbappé aurait été au coeur d'un projet d'enlèvement et six suspects ont été interpellés."
-    ],
-    "key_points": [
-      "Kylian Mbappé aurait été au coeur d'un projet d'enlèvement et six suspects ont été interpellés."
-    ],
-    "telegram_summary": "Kylian Mbappé aurait été au coeur d'un projet d'enlèvement et six suspects ont été interpellés.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-projet-d-enlevement-de-kylian-mbappe-six-jeunes-adolescents-arretes-par-la-police-548237.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-projet-d-enlevement-de-kylian-mbappe-six-jeunes-adolescents-arretes-par-la-police-548237.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8d3fb1907a0b7c4e",
-    "published": "2026-12-07T09:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261107224924-5354.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261107224924-5354.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50703987",
-      "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe",
-      "published": "2026-12-06T17:55:56Z",
-      "score": 0.214,
-      "matched_terms": [
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "France",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T13:10:04.711623+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "f401ff077cd46011",
-    "title": "OGC Nice : Éric Ciotti sort du silence et condamne les propos racistes d'un salarié de l'OGC Nice",
-    "summary": "Le maire de Nice, Éric Ciotti, a vivement réagi à la polémique raciste survenue en marge de la rencontre entre l'OM et l'OGC Nice (1-0).",
-    "summary_short": "Le maire de Nice, Éric Ciotti, a vivement réagi à la polémique raciste survenue en marge de la rencontre entre l'OM et l'OGC Nice (1-0).",
-    "content": "Le maire de Nice, Éric Ciotti, a vivement réagi à la polémique raciste survenue en marge de la rencontre entre l'OM et l'OGC Nice (1-0).",
-    "paragraphs": [
-      "Le maire de Nice, Éric Ciotti, a vivement réagi à la polémique raciste survenue en marge de la rencontre entre l'OM et l'OGC Nice (1-0)."
-    ],
-    "key_points": [
-      "Le maire de Nice, Éric Ciotti, a vivement réagi à la polémique raciste survenue en marge de la rencontre entre l'OM et l'OGC Nice (1-0)."
-    ],
-    "telegram_summary": "Le maire de Nice, Éric Ciotti, a vivement réagi à la polémique raciste survenue en marge de la rencontre entre l'OM et l'OGC Nice (1-0).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-eric-ciotti-sort-du-silence-et-condamne-les-propos-racistes-d-un-salarie-de-l-ogc-nice-548235.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-eric-ciotti-sort-du-silence-et-condamne-les-propos-racistes-d-un-salarie-de-l-ogc-nice-548235.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f401ff077cd46011",
-    "published": "2026-12-07T09:27:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207102526-2763.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207102526-2763.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "0ed1fa8ff4bc9656",
-    "title": "The no pros - the EFL managers bucking the trend",
-    "summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
-    "summary_short": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
-    "content": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
-    "paragraphs": [
-      "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers"
-    ],
-    "key_points": [
-      "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers"
-    ],
-    "telegram_summary": "BBC Sport highlights some of the head coaches in the EFL who are having success despite not having professional playing careers",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck9d79l63e0yo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ed1fa8ff4bc9656",
-    "published": "2026-12-07T09:13:26+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f286/live/143e5fc0-ed98-11f1-a094-5fdc692f3e33.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f286/live/143e5fc0-ed98-11f1-a094-5fdc692f3e33.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
