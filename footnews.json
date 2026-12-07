@@ -403,7 +403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -673,7 +673,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -771,7 +771,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -996,6 +996,101 @@
     "quality_score": 83
   },
   {
+    "slug": "387fcfeeb94a7330",
+    "title": "Ligue 1 : Estéban Lepaul, double buteur contre Brest avec Rennes, a des gestes d’attaquant pur",
+    "summary": "Jean-Pierre Papin ? Pedro Miguel Pauleta ? Non, Estéban Lepaul.",
+    "summary_short": "Jean-Pierre Papin ? Pedro Miguel Pauleta ? Non, Estéban Lepaul.",
+    "content": "Jean-Pierre Papin ? Pedro Miguel Pauleta ? Non, Estéban Lepaul.",
+    "paragraphs": [
+      "Jean-Pierre Papin ? Pedro Miguel Pauleta ? Non, Estéban Lepaul."
+    ],
+    "key_points": [],
+    "telegram_summary": "Jean-Pierre Papin ? Pedro Miguel Pauleta ? Non, Estéban Lepaul.",
+    "link": "https://www.sofoot.com/articles/ligue-1-esteban-lepaul-double-buteur-contre-brest-avec-rennes-a-des-gestes-dattaquant-pur",
+    "source_url": "https://www.sofoot.com/articles/ligue-1-esteban-lepaul-double-buteur-contre-brest-avec-rennes-a-des-gestes-dattaquant-pur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=387fcfeeb94a7330",
+    "published": "2026-12-07T05:00:44+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06233644/15517398.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06233644/15517398.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "7f110d0d3d26d42d",
+    "title": "Manchester City : Rayan Cherki, le droit à l’erreur",
+    "summary": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
+    "summary_short": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
+    "content": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
+    "paragraphs": [
+      "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot."
+    ],
+    "key_points": [
+      "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot."
+    ],
+    "telegram_summary": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
+    "link": "https://www.sofoot.com/articles/manchester-city-rayan-cherki-le-droit-a-lerreur",
+    "source_url": "https://www.sofoot.com/articles/manchester-city-rayan-cherki-le-droit-a-lerreur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7f110d0d3d26d42d",
+    "published": "2026-12-07T05:00:07+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06134237/15504954.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06134237/15504954.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50586567",
+      "url": "https://www.espn.com/soccer/story/_/id/50586567/rayan-cherki-man-city-goal-napoli-champions-league",
+      "published": "2026-11-24T23:52:03Z",
+      "score": 0.231,
+      "matched_terms": [
+        "cherki",
+        "city",
+        "rayan"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City",
+        "Napoli"
+      ],
+      "athletes": [
+        "Rayan Cherki"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "eaeb48535cfe51b2",
     "title": "Are we finally seeing the best of De Zerbi's Spurs?",
     "summary": "Match of the Day's Danny Murphy speaks on how impressive Tottenham Hotspur played against Arsenal.",
@@ -1115,7 +1210,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1207,7 +1302,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1639,7 +1734,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1806,7 +1901,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T04:40:09.535459+00:00"
+      "checked_at": "2026-12-07T05:10:10.195435+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2185,74 +2280,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "318bd0fd799b362b",
-    "title": "OM-Nice : Hojbjerg enflamme le Vélodrome, Hein transparent les Tops et les Flops !",
-    "summary": "Découvrez les Tops et les Flops du choc de clôture de cette 13e journée de Ligue 1 entre l'OM et l'OGC Nice.",
-    "summary_short": "Découvrez les Tops et les Flops du choc de clôture de cette 13e journée de Ligue 1 entre l'OM et l'OGC Nice.",
-    "content": "Découvrez les Tops et les Flops du choc de clôture de cette 13e journée de Ligue 1 entre l'OM et l'OGC Nice.",
-    "paragraphs": [
-      "Découvrez les Tops et les Flops du choc de clôture de cette 13e journée de Ligue 1 entre l'OM et l'OGC Nice."
-    ],
-    "key_points": [
-      "Découvrez les Tops et les Flops du choc de clôture de cette 13e journée de Ligue 1 entre l'OM et l'OGC Nice."
-    ],
-    "telegram_summary": "Découvrez les Tops et les Flops du choc de clôture de cette 13e journée de Ligue 1 entre l'OM et l'OGC Nice.",
-    "link": "https://www.onzemondial.com/ligue-1/om-nice-les-tops-et-les-flops-1013652",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-nice-les-tops-et-les-flops-1013652",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=318bd0fd799b362b",
-    "published": "2026-12-06T21:43:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013652/412200/1200-L-om-nice-hojberg-porte-les-siens-hein-transparent-les-tops-et-les-flops.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013652/412200/1200-L-om-nice-hojberg-porte-les-siens-hein-transparent-les-tops-et-les-flops.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8bd983f028a1279a",
-    "title": "Ligue 1 : grâce à un bijou surpuissant de Højbjerg, l’OM fait chuter Nice sur le fil",
-    "summary": "L’Olympique de Marseille recevait l’OGC Nice ce dimanche au stade Vélodrome, dans le cadre de la 13e journée de Ligue 1. Classé 6ème au coup d’envoi, l’OM voulait confirmer sa bonne dynamique après sa (…)",
-    "summary_short": "L’Olympique de Marseille recevait l’OGC Nice ce dimanche au stade Vélodrome, dans le cadre de la 13e journée de Ligue 1. Classé 6ème au coup d’envoi, l’OM voulait confirmer sa bonne dynamique après sa (…)",
-    "content": "L’Olympique de Marseille recevait l’OGC Nice ce dimanche au stade Vélodrome, dans le cadre de la 13e journée de Ligue 1. Classé 6ème au coup d’envoi, l’OM voulait confirmer sa bonne dynamique après sa (…)",
-    "paragraphs": [
-      "L’Olympique de Marseille recevait l’OGC Nice ce dimanche au stade Vélodrome, dans le cadre de la 13e journée de Ligue 1. Classé 6ème au coup d’envoi, l’OM voulait confirmer sa bonne dynamique après sa (…)"
-    ],
-    "key_points": [
-      "L’Olympique de Marseille recevait l’OGC Nice ce dimanche au stade Vélodrome, dans le cadre de la 13e journée de Ligue 1.",
-      "Classé 6ème au coup d’envoi, l’OM voulait confirmer sa bonne dynamique après sa (…)"
-    ],
-    "telegram_summary": "L’Olympique de Marseille recevait l’OGC Nice ce dimanche au stade Vélodrome, dans le cadre de la 13e journée de Ligue 1. Classé 6ème au coup d’envoi, l’OM voulait confirmer sa bonne dynamique après sa (…)",
-    "link": "https://www.footmercato.net/a2272025388286611733-ligue-1-grace-a-un-bijou-surpuissant-de-hojbjerg-lom-fait-chuter-nice-sur-le-fil",
-    "source_url": "https://www.footmercato.net/a2272025388286611733-ligue-1-grace-a-un-bijou-surpuissant-de-hojbjerg-lom-fait-chuter-nice-sur-le-fil",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8bd983f028a1279a",
-    "published": "2026-12-06T21:42:13+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825788-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825788-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
