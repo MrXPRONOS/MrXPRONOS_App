@@ -1,0 +1,48 @@
+name: Publication Yas App manuelle
+on:
+  workflow_dispatch:
+    inputs:
+      from_step:
+        description: "1 = tout, 2 = tutoriel puis PDF, 3 = PDF uniquement"
+        required: true
+        default: '1'
+        type: choice
+        options: ['1', '2', '3']
+      dry_run:
+        description: "Vérifier sans envoyer sur Telegram"
+        required: true
+        default: false
+        type: boolean
+permissions:
+  contents: read
+concurrency:
+  group: yas-publication-mrxpronosfr
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: campaigns/yas/pack
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install 'requests>=2.32,<3'
+      - name: Restaurer et vérifier le pack
+        run: |
+          set -euo pipefail
+          cat campaigns/yas/pack/part-* > "$RUNNER_TEMP/yas.zip"
+          echo "d1a59f0cb0a9939964ec0bdd195d8352e2615a1cec7479da794fde23977bbfa0  $RUNNER_TEMP/yas.zip" | sha256sum -c -
+          unzip -t "$RUNNER_TEMP/yas.zip"
+          unzip -q "$RUNNER_TEMP/yas.zip" 'campaigns/yas/*' -d "$RUNNER_TEMP/yas-release"
+          python "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py" --dry-run
+      - name: Publier sur @mrxpronosfr
+        if: ${{ !inputs.dry_run }}
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          FROM_STEP: ${{ inputs.from_step }}
+        run: python "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py" --from-step "$FROM_STEP"
