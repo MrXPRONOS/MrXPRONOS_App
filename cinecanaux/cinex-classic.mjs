@@ -1,3 +1,4 @@
+import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {sourceFromPrivateStock} from './private-stock.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 // CinéX classic films: safe private Telegram copies from verified library media.
@@ -42,8 +43,8 @@ export async function handleClassicDeliveryStart(env,update){
   "SELECT id FROM cine_classic_deliveries WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') AND status IN ('queued','sending','sent','needs_review') ORDER BY id DESC LIMIT 1"
  ).bind(msg.chat.id,token).first();
  if(recentSame)return {handled:true,accepted:true,duplicate:true};
- const count=await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_classic_deliveries WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(msg.chat.id).first();
- if(Number(count?.n||0)>=4){
+ const count=quotaEnabled(env)?null:await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_classic_deliveries WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(msg.chat.id).first();
+ if(!quotaEnabled(env)&&Number(count?.n||0)>=4){
   await telegram(env,'sendMessage',{chat_id:msg.chat.id,text:'Trop de téléchargements récents. Réessaie plus tard.'}).catch(()=>{});
   return {handled:true,accepted:false};
  }
@@ -64,13 +65,13 @@ export async function processClassicDeliveryQueue(env,{limit=3,updateId=null,rep
  // Expired leases are ambiguous: Telegram may have sent despite a lost response.
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_classic_deliveries SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  const rows=await env.DB.prepare(
-  "SELECT d.id,d.telegram_chat_id,l.title,l.source_chat_id,l.source_message_id,"+
+  "SELECT d.id,d.telegram_chat_id,l.title,l.source_chat_id,l.source_message_id,l.public_handle,"+
   "CASE WHEN a.user_id IS NOT NULL THEN v.owner_chat_id END AS owner_chat_id,"+
   "CASE WHEN a.user_id IS NOT NULL THEN v.owner_message_id END AS owner_message_id "+
   "FROM cine_classic_deliveries d JOIN cine_classic_links l ON l.token=d.token "+
   "LEFT JOIN cine_owner_vault v ON v.source_chat_id=l.source_chat_id AND v.source_message_id=l.source_message_id AND v.status='stored' "+
   "LEFT JOIN admin_users a ON a.role='owner' AND a.user_id=v.owner_chat_id "+
-  "WHERE d.status='queued'"+(Number.isSafeInteger(updateId)?" AND d.telegram_update_id="+updateId:"")+" AND l.status='published' ORDER BY d.id LIMIT ?"
+  "WHERE d.status='queued'"+quotaFilter(env,'classics','d')+(Number.isSafeInteger(updateId)?" AND d.telegram_update_id="+updateId:"")+" AND l.status='published' ORDER BY d.id LIMIT ?"
  ).bind(Math.min(5,Math.max(1,Number(limit)||3))).all();
  let processed=0,errors=0;
  for(const row of rows.results||[]){
@@ -82,6 +83,7 @@ export async function processClassicDeliveryQueue(env,{limit=3,updateId=null,rep
   const sendMessageId=stock.fromStock?stock.messageId:(ownerCopy?Number(row.owner_message_id):row.source_message_id);
   const lock=await env.DB.prepare("UPDATE cine_classic_deliveries SET status='sending',lock_until=datetime('now','+3 minutes'),updated_at=CURRENT_TIMESTAMP WHERE id=? AND status='queued'").bind(row.id).run();
   if(Number(lock.meta?.changes||0)!==1)continue;
+   if(!await reserveDownload(env,{family:'classics',job:row.id,part:0,chat:row.telegram_chat_id,origin:row.public_handle}))continue;
   let response;
   try{
    const payload={
@@ -94,7 +96,8 @@ export async function processClassicDeliveryQueue(env,{limit=3,updateId=null,rep
   }catch{
    await env.DB.prepare("UPDATE cine_classic_deliveries SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(row.id).run();errors++;continue;
   }
-  const id=Number(response?.result?.message_id||0);
+  await settleDownload(env,'classics',row.id,0,response);
+   const id=Number(response?.result?.message_id||0);
   if(!response.ok||!Number.isSafeInteger(id)||id<=0){
    if(response.error_code===429&&response.retry_after>0){
     await env.DB.prepare("UPDATE cine_classic_deliveries SET status='queued',lock_until=NULL,updated_at=CURRENT_TIMESTAMP WHERE id=?").bind(row.id).run();

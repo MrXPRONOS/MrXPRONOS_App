@@ -1,3 +1,4 @@
+import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 import {queueExpiryNotice,processExpiryNotices} from './expiry-notice-outbox.mjs';
 import {deletionDecision} from './cinex-expiry.mjs';
@@ -36,7 +37,7 @@ export async function handleBundleStart(env,update){
   const row=await env.DB.prepare("SELECT items_json FROM cine_archive_bundles WHERE token=? AND rights_attested=1 AND status='published'").bind(token).first(),items=parseBundle(row?.items_json);
   if(!items){await notify(env,chat,'Cet ensemble est indisponible.');return {handled:true,accepted:false};}
   // Job and all items are inserted in a single transactional D1 batch; no partial job.
-  const stmts=[env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_jobs(token,telegram_chat_id,telegram_update_id,planned_items) SELECT ?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes')) AND (SELECT COUNT(*) FROM cine_bundle_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour'))<2").bind(token,chat,update.update_id,items.length,chat,token,chat),
+  const stmts=[env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_jobs(token,telegram_chat_id,telegram_update_id,planned_items) SELECT ?,?,?,? WHERE NOT EXISTS (SELECT 1 FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes'))"+(quotaEnabled(env)?"":" AND (SELECT COUNT(*) FROM cine_bundle_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour'))<2")).bind(token,chat,update.update_id,items.length,chat,token,...(quotaEnabled(env)?[]:[chat])),
    env.DB.prepare("INSERT OR IGNORE INTO cine_bundle_job_items(job_id,ordinal,source_chat_id,source_message_id) SELECT j.id,CAST(x.key AS INTEGER)+1,json_extract(x.value,'$.chat'),json_extract(x.value,'$.message') FROM cine_bundle_jobs j,json_each(?) x WHERE j.telegram_update_id=? AND j.telegram_chat_id=? AND j.token=? AND j.status='queued' AND j.planned_items=? AND NOT EXISTS (SELECT 1 FROM cine_bundle_job_items i WHERE i.job_id=j.id)").bind(JSON.stringify(items),update.update_id,chat,token,items.length)];
   const out=await env.DB.batch(stmts);
   if(Number(out[0]?.meta?.changes||0)!==1){const existing=await env.DB.prepare("SELECT id FROM cine_bundle_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') LIMIT 1").bind(chat,token).first();if(!existing)await notify(env,chat,'Limite de téléchargements atteinte.');return {handled:true,accepted:false,duplicate:!!existing};}
@@ -47,7 +48,7 @@ export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=
  if(!env?.DB||!env?.TELEGRAM_TOKEN||!await enabled(env))return {processed:0,disabled:true};
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE status='sending' AND lock_until<CURRENT_TIMESTAMP").run();
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_bundle_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_bundle_jobs WHERE status='needs_review')").run();
- const jobs=(await env.DB.prepare("SELECT j.id,j.telegram_chat_id,j.token,j.planned_items,b.items_json FROM cine_bundle_jobs j JOIN cine_archive_bundles b ON b.token=j.token WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND b.status='published' AND b.rights_attested=1 ORDER BY j.id LIMIT 2").all()).results||[];
+ const jobs=(await env.DB.prepare("SELECT j.id,j.telegram_chat_id,j.token,j.planned_items,b.items_json,b.source_key FROM cine_bundle_jobs j JOIN cine_archive_bundles b ON b.token=j.token WHERE j.status='queued'"+quotaFilter(env,'bundles','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND b.status='published' AND b.rights_attested=1 ORDER BY j.id LIMIT 2").all()).results||[];
  let processed=0,errors=0;
  for(const j of jobs){
   const items=(await env.DB.prepare("SELECT ordinal,source_chat_id,source_message_id,state FROM cine_bundle_job_items WHERE job_id=? ORDER BY ordinal").bind(j.id).all()).results||[];
@@ -58,9 +59,11 @@ export async function processBundleQueue(env,{limit=8,updateId=null,repairStale=
    if(!await enabled(env))return {processed,errors};
    const claim=await env.DB.prepare("UPDATE cine_bundle_jobs SET status='sending',lock_until=datetime('now','+4 minutes') WHERE id=? AND status='queued' AND not_before<=CURRENT_TIMESTAMP AND EXISTS(SELECT 1 FROM cine_bundle_job_items i WHERE i.job_id=cine_bundle_jobs.id AND i.ordinal=? AND i.state='queued' AND NOT EXISTS(SELECT 1 FROM cine_bundle_job_items prev WHERE prev.job_id=i.job_id AND prev.ordinal<i.ordinal AND prev.state!='sent')) AND EXISTS(SELECT 1 FROM cine_archive_bundles b WHERE b.token=cine_bundle_jobs.token AND b.status='published' AND b.rights_attested=1 AND EXISTS(SELECT 1 FROM json_each(b.items_json) x WHERE json_extract(x.value,'$.chat')=? AND json_extract(x.value,'$.message')=?))").bind(j.id,item.ordinal,String(item.source_chat_id),Number(item.source_message_id)).run();
    if(Number(claim.meta?.changes||0)!==1)break;
+   if(!await reserveDownload(env,{family:'bundles',job:j.id,part:item.ordinal,chat:j.telegram_chat_id,origin:String(j.source_key||'').split(':')[0]}))break;
    const locked=await env.DB.prepare("UPDATE cine_bundle_job_items SET state='sending' WHERE job_id=? AND ordinal=? AND state='queued'").bind(j.id,item.ordinal).run();
    if(Number(locked.meta?.changes||0)!==1){await env.DB.prepare("UPDATE cine_bundle_jobs SET status='needs_review' WHERE id=?").bind(j.id).run();break;}
    let answer;try{answer=await telegram(env,'copyMessage',{chat_id:j.telegram_chat_id,from_chat_id:item.source_chat_id,message_id:item.source_message_id,protect_content:false,reply_markup:{inline_keyboard:[[{text:'💾 Comment enregistrer',callback_data:'cinex:save_help'}]]}})}catch{}
+   await settleDownload(env,'bundles',j.id,item.ordinal,answer);
    const delivered=Number(answer?.result?.message_id);
    if(answer?.ok&&validId(delivered)){
     await env.DB.batch([env.DB.prepare("UPDATE cine_bundle_job_items SET state='sent',delivered_message_id=?,sent_at=CURRENT_TIMESTAMP,delete_after=datetime('now','+12 hours'),delete_retry_at=datetime('now','+12 hours') WHERE job_id=? AND ordinal=? AND state='sending'").bind(delivered,j.id,item.ordinal),env.DB.prepare("UPDATE cine_bundle_jobs SET delivered_items=delivered_items+1,status=CASE WHEN delivered_items+1=planned_items THEN 'complete' ELSE 'queued' END,lock_until=NULL WHERE id=? AND status='sending'").bind(j.id)]);

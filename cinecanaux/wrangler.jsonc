@@ -23,6 +23,7 @@
   "vars": {
     "CINE_QUOTA_EDGE_CACHE": "production-v1",
     "CINE_DELIVERY44_ENABLED": "1",
-    "CINEX_MANUAL_INBOX_ENABLED": "true"
+    "CINEX_MANUAL_INBOX_ENABLED": "true",
+    "CINEX_PROGRESSIVE_QUOTA": "1"
   }
 }

@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {DatabaseSync} from 'node:sqlite';
 import {readFileSync} from 'node:fs';
 import {parseBundle,handleBundleStart,processBundleQueue,cleanupBundleCopies} from '../archive-bundles.mjs';
+import {resumeDownload} from '../progressive-download-quota.mjs';
 const TOKEN='abcdefghijklmnopqrstuvwx',CHANNEL='-1001234567890';
 const items=Array.from({length:5},(_,i)=>({chat:CHANNEL,message:101+i,label:'Partie '+(i+1)}));
 function fixture(){
@@ -82,5 +83,35 @@ test('one-file download uses the same queue and private expiry',async()=>{
   db.exec("UPDATE cine_bundle_job_items SET sent_at=datetime('now','-13 hours'),delete_after=datetime('now','-1 hour'),delete_retry_at=datetime('now','-1 hour')");
   assert.equal((await cleanupBundleCopies(env)).deleted,1);
   assert.deepEqual(calls.find(x=>x.method==='deleteMessage').body,{chat_id:321,message_id:901});
+ }finally{globalThis.fetch=old;db.close()}
+});
+
+test('active progressive policy sends only the free video, resumes remaining ordered bundle after verified subscription',async()=>{
+ const {db,env}=fixture(),old=globalThis.fetch,calls=[];let next=900,joined=false;
+ env.CINEX_PROGRESSIVE_QUOTA='1';
+ db.exec(readFileSync(new URL('../migrations/20261207_progressive_download_quota.sql',import.meta.url),'utf8'));
+ db.prepare("UPDATE cine_archive_bundles SET source_key=?").run('-1003921647496:99');
+ globalThis.fetch=async(url,opt)=>{
+  const method=String(url).split('/').at(-1),body=JSON.parse(opt.body);calls.push({method,body});
+  if(method==='getMe')return Response.json({ok:true,result:{id:123}});
+  if(method==='getChatMember')return Response.json({ok:true,result:{status:body.user_id===123?'administrator':joined?'member':'left'}});
+  return Response.json({ok:true,result:{message_id:next++}});
+ };
+ try{
+  assert.equal((await handleBundleStart(env,request())).accepted,true);
+  assert.equal((await processBundleQueue(env)).processed,1);
+  assert.equal(db.prepare("SELECT delivered_items FROM cine_bundle_jobs").get().delivered_items,1);
+  assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_download_wait").get().n,1);
+  const prompt=calls.find(x=>x.method==='sendMessage'&&x.body.text.includes('téléchargement gratuit'));
+  assert.ok(prompt);assert.equal(prompt.body.reply_markup.inline_keyboard[0][0].url,'https://t.me/mrxpronosfr');
+  assert.equal((await processBundleQueue(env)).processed,0);
+  joined=true;
+  await new Promise(resolve=>setTimeout(resolve,1100));
+  const cb={callback_query:{id:'1',data:prompt.body.reply_markup.inline_keyboard.at(-1)[0].callback_data,from:{id:321},message:{chat:{type:'private',id:321}}}};
+  assert.equal(await resumeDownload(env,cb,{bundles:processBundleQueue}),true);
+  assert.equal(db.prepare("SELECT status FROM cine_bundle_jobs").get().status,'complete');
+  assert.deepEqual(calls.filter(x=>x.method==='copyMessage').map(x=>x.body.message_id),[101,102,103,104,105]);
+  assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_download_slots").get().n,5);
+  assert.equal(db.prepare("SELECT COUNT(*) n FROM cine_bundle_job_items WHERE delete_after=datetime(sent_at,'+12 hours')").get().n,5);
  }finally{globalThis.fetch=old;db.close()}
 });

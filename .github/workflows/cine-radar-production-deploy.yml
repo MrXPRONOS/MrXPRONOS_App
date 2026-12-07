@@ -28,6 +28,55 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - name: Verify the partner channel can be checked by a known bot (read only)
+        shell: bash
+        env:
+          MRXPRONOS_CANAL_BOT_TOKEN: ${{ secrets.MRXPRONOS_CANAL_BOT_TOKEN }}
+          PARTNERSHIP_BOT_TOKEN: ${{ secrets.PARTNERSHIP_BOT_TOKEN }}
+          CINE_RADAR_BOT_TOKEN: ${{ secrets.CINE_RADAR_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          CINEX_BOT_TOKEN: ${{ secrets.CINEX_BOT_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import json, os, time
+          from urllib.request import Request, urlopen
+          def api(token, method, args):
+              data=json.dumps(args).encode()
+              req=Request("https://api.telegram.org/bot"+token+"/"+method,data=data,headers={"Content-Type":"application/json"})
+              try:
+                  with urlopen(req,timeout=8) as response:
+                      body=json.load(response)
+                      return body.get("result") if body.get("ok") else None
+              except Exception:
+                  return None
+          candidates=[]
+          for key in ("MRXPRONOS_CANAL_BOT_TOKEN","PARTNERSHIP_BOT_TOKEN","CINE_RADAR_BOT_TOKEN","TELEGRAM_BOT_TOKEN","CINEX_BOT_TOKEN"):
+              token=os.environ.get(key,"").strip()
+              if not token or token in candidates: continue
+              me=api(token,"getMe",{})
+              if me and str(me.get("username","")).lower() in ("mrxpronos_canal_bot","cineradarfr_bot"):
+                  candidates.append(token)
+          channels=["@mrxpronosfr","@CineXFilms_vf","@seriesvf_cinex","@CineXAnimeFR","@filmsaction2026vf","@CineXComediefr","@CineXDesirfr"]
+          result={}
+          for channel in channels:
+              result[channel]=False
+              for token in candidates:
+                  me=api(token,"getMe",{})
+                  if not me: continue
+                  member=api(token,"getChatMember",{"chat_id":channel,"user_id":me["id"]})
+                  if member and member.get("status") in ("administrator","creator"):
+                      result[channel]=True
+                      break
+          print("DOWNLOAD_MEMBERSHIP_PREFLIGHT",json.dumps(result))
+          if not result["@mrxpronosfr"]: raise SystemExit("Partner channel membership cannot be verified; refusing activation")
+          PY
+      - name: Apply additive progressive download quota schema before activating
+        shell: bash
+        working-directory: cinecanaux
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN || secrets.CF_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: '9c86118191b804d91b5f5b2c89114999'
+        run: npx --yes wrangler@4.165.0 d1 execute cinecanaux-directory --remote --config wrangler.jsonc --file migrations/20261207_progressive_download_quota.sql
       - name: Deploy Worker with Wrangler 4 (supports wrangler.jsonc)
         shell: bash
         working-directory: cinecanaux

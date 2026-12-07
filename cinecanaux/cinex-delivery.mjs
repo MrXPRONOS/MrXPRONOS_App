@@ -1,3 +1,4 @@
+import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {sourceFromPrivateStock} from './private-stock.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 import {delivery44Enabled,remoteCopyMessage} from './delivery44-client.mjs';
@@ -76,8 +77,8 @@ export async function handleDeliveryStart(env,update){
    "SELECT id FROM cine_delivery_jobs WHERE telegram_chat_id=? AND token=? AND created_at>=datetime('now','-10 minutes') AND status IN ('queued','sending','complete','needs_review') ORDER BY id DESC LIMIT 1"
   ).bind(chat,token).first();
   if(recentSame)return {handled:true,accepted:true,duplicate:true};
-  const recent=await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_delivery_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(chat).first();
-  if(Number(recent?.n||0)>=4){await say(env,chat,'Trop de demandes récentes. Réessaie plus tard.');return {handled:true,accepted:false};}
+  const recent=quotaEnabled(env)?null:await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_delivery_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(chat).first();
+  if(!quotaEnabled(env)&&Number(recent?.n||0)>=4){await say(env,chat,'Trop de demandes récentes. Réessaie plus tard.');return {handled:true,accepted:false};}
   // The existence pre-check above is advisory only: a second webhook can race
   // it. The single INSERT/SELECT statement is an atomic D1 duplicate guard.
   const inserted=await env.DB.prepare(
@@ -119,7 +120,7 @@ export async function processDeliveryQueue(env,{limit=4,updateId=null,repairStal
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_delivery_jobs SET status='needs_review',updated_at=CURRENT_TIMESTAMP WHERE status='sending' AND lock_until<datetime('now')").run();
  if(repairStale&&updateId===null)await env.DB.prepare("UPDATE cine_delivery_job_items SET state='needs_review' WHERE state='sending' AND job_id IN (SELECT id FROM cine_delivery_jobs WHERE status='needs_review')").run();
  const candidates=await env.DB.prepare(
-  "SELECT j.id,j.telegram_chat_id,j.token,l.category,l.title_key,l.season_key,t.display_title,b.private_chat_id FROM cine_delivery_jobs j JOIN cine_delivery_links l ON l.token=j.token JOIN cine_delivery_titles t ON t.title_key=l.title_key JOIN cine_delivery_libraries b ON b.category=l.category LEFT JOIN cine_delivery_season_evidence e ON e.category=l.category AND e.title_key=l.title_key AND e.season_key=l.season_key AND e.observed_at=b.last_scanned_at WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND l.enabled=1 AND t.rights_attested=1 AND b.bot_access='verified' AND b.rights_attested=1 AND (l.season_key=0 OR e.expected_episodes=j.planned_items) ORDER BY j.created_at,j.id LIMIT ?"
+  "SELECT j.id,j.telegram_chat_id,j.token,l.category,l.title_key,l.season_key,t.display_title,b.private_chat_id,b.public_handle FROM cine_delivery_jobs j JOIN cine_delivery_links l ON l.token=j.token JOIN cine_delivery_titles t ON t.title_key=l.title_key JOIN cine_delivery_libraries b ON b.category=l.category LEFT JOIN cine_delivery_season_evidence e ON e.category=l.category AND e.title_key=l.title_key AND e.season_key=l.season_key AND e.observed_at=b.last_scanned_at WHERE j.status='queued'"+quotaFilter(env,'libraries','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND l.enabled=1 AND t.rights_attested=1 AND b.bot_access='verified' AND b.rights_attested=1 AND (l.season_key=0 OR e.expected_episodes=j.planned_items) ORDER BY j.created_at,j.id LIMIT ?"
  ).bind(Math.min(4,Math.max(1,Number(limit)||2))).all();
  let processed=0,errors=0;
  for(const job of candidates.results||[]){
@@ -156,6 +157,7 @@ export async function processDeliveryQueue(env,{limit=4,updateId=null,repairStal
   // Short lease makes concurrent cron workers mutually exclusive.
   const lock=await env.DB.prepare("UPDATE cine_delivery_jobs SET status='sending',lock_until=datetime('now','+4 minutes'),updated_at=CURRENT_TIMESTAMP WHERE id=? AND status='queued'").bind(job.id).run();
   if(Number(lock.meta?.changes||0)!==1)break;
+   if(!await reserveDownload(env,{family:'libraries',job:job.id,part:pending.ordinal,chat:job.telegram_chat_id,origin:job.public_handle}))break;
   await env.DB.prepare("UPDATE cine_delivery_job_items SET state='sending',attempts=attempts+1 WHERE job_id=? AND ordinal=? AND state='queued'").bind(job.id,pending.ordinal).run();
   let response;
   try{
@@ -172,7 +174,8 @@ export async function processDeliveryQueue(env,{limit=4,updateId=null,repairStal
    await env.DB.prepare("UPDATE cine_delivery_job_items SET state='needs_review' WHERE job_id=? AND ordinal=?").bind(job.id,pending.ordinal).run();
    errors++;break;
   }
-  if(!response.ok){
+  await settleDownload(env,'libraries',job.id,pending.ordinal,response);
+   if(!response.ok){
    if(response.error_code===429&&response.retry_after>0){
     await env.DB.batch([
      env.DB.prepare("UPDATE cine_delivery_jobs SET status='queued',not_before=datetime('now',?),updated_at=CURRENT_TIMESTAMP WHERE id=?").bind('+'+Math.min(3600,Math.max(5,response.retry_after))+' seconds',job.id),

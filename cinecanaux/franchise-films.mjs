@@ -1,3 +1,4 @@
+import {quotaEnabled,quotaFilter,reserveDownload,settleDownload} from './progressive-download-quota.mjs';
 import {sourceFromPrivateStock} from './private-stock.mjs';
 import {guardTelegramMethod,noteTelegramFloodWait} from './telegram-global-quota.mjs';
 import {delivery44Enabled,remoteCopyMessage} from './delivery44-client.mjs';
@@ -236,8 +237,8 @@ export async function handleFranchiseDownloadStart(env,update){
   "SELECT id FROM cine_franchise_jobs WHERE telegram_chat_id=? AND slug=? AND created_at>=datetime('now','-10 minutes') AND status IN ('queued','sending','complete','needs_review') ORDER BY id DESC LIMIT 1"
  ).bind(chat,row.slug).first();
  if(recentSame)return {handled:true,accepted:true,duplicate:true};
- const recent=await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_franchise_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(chat).first();
- if(Number(recent?.n||0)>=2){await notify(env,chat,'Trop de demandes récentes. Réessaie plus tard.');return {handled:true,accepted:false}}
+ const recent=quotaEnabled(env)?null:await env.DB.prepare("SELECT COUNT(*) AS n FROM cine_franchise_jobs WHERE telegram_chat_id=? AND created_at>=datetime('now','-1 hour')").bind(chat).first();
+ if(!quotaEnabled(env)&&Number(recent?.n||0)>=2){await notify(env,chat,'Trop de demandes récentes. Réessaie plus tard.');return {handled:true,accepted:false}}
  // Enforce the same 10-minute duplicate window atomically inside SQLite/D1.
  const inserted=await env.DB.prepare(
   "INSERT OR IGNORE INTO cine_franchise_jobs(slug,telegram_update_id,telegram_chat_id,planned_items) "+
@@ -268,7 +269,7 @@ export async function processFranchiseQueue(env,{limit=2,updateId=null,repairSta
  const rows=(await env.DB.prepare(
   "SELECT j.id,j.slug,j.telegram_chat_id,c.title AS franchise_title,c.source_chat_id AS original_chat "+
   "FROM cine_franchise_jobs j JOIN cine_franchise_catalog c ON c.slug=j.slug "+
-  "WHERE j.status='queued'"+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND c.rights_attested=1 "+
+  "WHERE j.status='queued'"+quotaFilter(env,'franchise','j')+(Number.isSafeInteger(updateId)?" AND j.telegram_update_id="+updateId:"")+" AND j.not_before<=CURRENT_TIMESTAMP AND c.rights_attested=1 "+
   "AND (c.status='published' OR (c.status='draft' AND EXISTS(SELECT 1 FROM admin_users a WHERE a.user_id=j.telegram_chat_id AND a.role='owner'))) "+
   "ORDER BY j.id LIMIT 2"
  ).all()).results||[];
@@ -301,6 +302,7 @@ export async function processFranchiseQueue(env,{limit=2,updateId=null,repairSta
     "UPDATE cine_franchise_jobs SET status='sending',lock_until=datetime('now','+3 minutes') WHERE id=? AND status='queued'"
    ).bind(job.id).run();
    if(Number(lock.meta?.changes||0)!==1)break;
+   if(!await reserveDownload(env,{family:'franchise',job:job.id,part:item.part,chat:job.telegram_chat_id,origin:job.original_chat}))break;
    await env.DB.prepare("UPDATE cine_franchise_job_items SET state='sending' WHERE job_id=? AND part=? AND state='queued'").bind(job.id,item.part).run();
    let answer;
    try{const stock=await sourceFromPrivateStock(env,item.source_chat_id,item.source_message_id);
@@ -315,6 +317,7 @@ export async function processFranchiseQueue(env,{limit=2,updateId=null,repairSta
     await env.DB.prepare("UPDATE cine_franchise_jobs SET status='needs_review' WHERE id=?").bind(job.id).run();
     errors++;break;
    }
+   await settleDownload(env,'franchise',job.id,item.part,answer);
    const receipt=Number(answer?.result?.message_id);
    if(!answer.ok||!isId(receipt)){
     if(answer.code===429&&answer.retry>0){
