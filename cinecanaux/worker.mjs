@@ -1,3 +1,4 @@
+import {resumeDownload,pruneDownloadQuota,quotaEnabled} from './progressive-download-quota.mjs';
 import {serveChannelAvatar} from "./channel-avatar.mjs";
 import {pruneTelegramQuota} from "./telegram-global-quota.mjs";
 import {markD1Maintenance,d1MaintenanceActive,maintenanceResponse,telegramMaintenanceReply} from "./quota-maintenance.mjs";
@@ -130,6 +131,7 @@ async function receiveTelegram(request,env,ctx){
    const result=await ingestOwnerForward(env,update.message);
    if(result.handled){await telegram(env,"sendMessage",{chat_id:update.message.chat.id,text:result.stored?"✅ Affiche enregistrée pour À l’affiche.":"⚠️ "+result.reason});return Response.json({ok:true});}
   }
+  if(await resumeDownload(env,update,{classics:processClassicDeliveryQueue,libraries:processDeliveryQueue,series:processSeriesQueue,bundles:processBundleQueue,franchise:processFranchiseQueue},ctx))return Response.json({ok:true});
   if(await handleSaveHelp(env,update))return Response.json({ok:true});
   const ffCommand=await handleFranchiseOwnerCommand(env,update);
   if(ffCommand.handled)return Response.json({ok:true});
@@ -561,6 +563,7 @@ export default {
   else if(controller.cron==="0 3 * * *"){
    ctx.waitUntil(runLoggedJob(env,'link_check',()=>checkDailyLinks(env,10)));
    ctx.waitUntil(purgeOldPublicEventBuckets(env).catch(e=>console.warn('cine_public_limits_expiry_failed',String(e?.name||'error'))));
+    ctx.waitUntil(pruneDownloadQuota(env).catch(()=>console.warn('cine_download_quota_prune_failed')));
     ctx.waitUntil(pruneTelegramQuota(env).catch(e=>console.warn('cine_telegram_quota_prune_failed',String(e?.name||'error'))));
    ctx.waitUntil(pruneFinalizedCineReceipts(env).catch(e=>console.warn('cine_receipt_retention_failed',String(e?.name||'error'))));
   }
