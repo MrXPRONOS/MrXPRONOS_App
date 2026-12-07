@@ -396,7 +396,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T12:10:17.554184+00:00"
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -494,7 +494,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T12:10:17.554184+00:00"
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -556,8 +556,8 @@
     "published": "2026-12-05T16:02:00+00:00",
     "image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "Franceinfo",
     "source_priority": 82,
     "source_region": "international",
@@ -645,6 +645,239 @@
     "quality_score": 86
   },
   {
+    "slug": "7eb9d0b1a4a93c6a",
+    "title": "Naples a déjà trouvé le remplaçant de Massimiliano Allegri",
+    "summary": "Sur la sellette depuis des semaines, Massimiliano Allegri est plus que jamais en danger. Selon la presse italienne, son éviction est imminente et son remplaçant est déjà trouvé. La saison de Naples (…)",
+    "summary_short": "Sur la sellette depuis des semaines, Massimiliano Allegri est plus que jamais en danger. Selon la presse italienne, son éviction est imminente et son remplaçant est déjà trouvé. La saison de Naples (…)",
+    "content": "Sur la sellette depuis des semaines, Massimiliano Allegri est plus que jamais en danger. Selon la presse italienne, son éviction est imminente et son remplaçant est déjà trouvé. La saison de Naples (…)",
+    "paragraphs": [
+      "Sur la sellette depuis des semaines, Massimiliano Allegri est plus que jamais en danger. Selon la presse italienne, son éviction est imminente et son remplaçant est déjà trouvé. La saison de Naples (…)"
+    ],
+    "key_points": [
+      "Sur la sellette depuis des semaines, Massimiliano Allegri est plus que jamais en danger.",
+      "Selon la presse italienne, son éviction est imminente et son remplaçant est déjà trouvé."
+    ],
+    "telegram_summary": "Sur la sellette depuis des semaines, Massimiliano Allegri est plus que jamais en danger. Selon la presse italienne, son éviction est imminente et son remplaçant est déjà trouvé. La saison de Naples (…)",
+    "link": "https://www.footmercato.net/a4373798698586440786-naples-a-deja-trouve-le-remplacant-de-massimiliano-allegri",
+    "source_url": "https://www.footmercato.net/a4373798698586440786-naples-a-deja-trouve-le-remplacant-de-massimiliano-allegri",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eb9d0b1a4a93c6a",
+    "published": "2026-12-07T12:32:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coach-serie-a.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coach-serie-a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "26e4126479689244",
+    "title": "Atlético Madrid – Betis Seville : le match de fou que vous avez sans doute loupé",
+    "summary": "Branchez-vous Liga.",
+    "summary_short": "Branchez-vous Liga.",
+    "content": "Branchez-vous Liga.",
+    "paragraphs": [
+      "Branchez-vous Liga."
+    ],
+    "key_points": [],
+    "telegram_summary": "Branchez-vous Liga.",
+    "link": "https://www.sofoot.com/articles/atletico-madrid-betis-seville-le-match-de-fou-que-vous-avez-sans-doute-loupe",
+    "source_url": "https://www.sofoot.com/articles/atletico-madrid-betis-seville-le-match-de-fou-que-vous-avez-sans-doute-loupe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=26e4126479689244",
+    "published": "2026-12-07T12:30:54+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/07132336/ICONSPORT_381432_0088-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/07132336/ICONSPORT_381432_0088-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "blur-contain",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50707481",
+      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
+      "published": "2026-12-06T22:26:44Z",
+      "score": 0.231,
+      "matched_terms": [
+        "atletico",
+        "betis",
+        "madrid"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Real Betis"
+      ],
+      "athletes": [
+        "Abde Ezzalzouli",
+        "Giuliano Simeone",
+        "Isco",
+        "Marc Pubill",
+        "Nelson Deossa",
+        "Troy Parrott"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "8c70377615c2b559",
+    "title": "Liga : le gros troll du Real Betis à l’Atlético de Madrid après le 6-5",
+    "summary": "Encore sous l’euphorie de sa victoire renversante arrachée dans les ultimes secondes sur la pelouse de l’Atlético de Madrid au terme d’un scénario complètement fou (5-6) hier soir en Liga, le Betis (…)",
+    "summary_short": "Encore sous l’euphorie de sa victoire renversante arrachée dans les ultimes secondes sur la pelouse de l’Atlético de Madrid au terme d’un scénario complètement fou (5-6) hier soir en Liga, le Betis (…)",
+    "content": "Encore sous l’euphorie de sa victoire renversante arrachée dans les ultimes secondes sur la pelouse de l’Atlético de Madrid au terme d’un scénario complètement fou (5-6) hier soir en Liga, le Betis (…)",
+    "paragraphs": [
+      "Encore sous l’euphorie de sa victoire renversante arrachée dans les ultimes secondes sur la pelouse de l’Atlético de Madrid au terme d’un scénario complètement fou (5-6) hier soir en Liga, le Betis (…)"
+    ],
+    "key_points": [
+      "Encore sous l’euphorie de sa victoire renversante arrachée dans les ultimes secondes sur la pelouse de l’Atlético de Madrid au terme d’un scénario complètement fou (5-6) hier soir en Liga, le Betis (…)"
+    ],
+    "telegram_summary": "Encore sous l’euphorie de sa victoire renversante arrachée dans les ultimes secondes sur la pelouse de l’Atlético de Madrid au terme d’un scénario complètement fou (5-6) hier soir en Liga, le Betis (…)",
+    "link": "https://www.footmercato.net/a4542956824456899634-liga-le-gros-troll-du-real-betis-a-latletico-de-madrid-apres-le-6-5",
+    "source_url": "https://www.footmercato.net/a4542956824456899634-liga-le-gros-troll-du-real-betis-a-latletico-de-madrid-apres-le-6-5",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c70377615c2b559",
+    "published": "2026-12-07T12:29:49+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine318925.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine318925.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50707481",
+      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
+      "published": "2026-12-06T22:26:44Z",
+      "score": 0.273,
+      "matched_terms": [
+        "betis",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Real Betis"
+      ],
+      "athletes": [
+        "Abde Ezzalzouli",
+        "Giuliano Simeone",
+        "Isco",
+        "Marc Pubill",
+        "Nelson Deossa",
+        "Troy Parrott"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "9850c40b6971063c",
+    "title": "300 000 € le siège, 700 M€ visés, la stratégie folle du Barça pour rentabiliser le Camp Nou",
+    "summary": "Le Barça évolue dans un Camp Nou en travaux mais les recettes généras par les sièges VIP offrent aux Catalans un avenir radieux sur le plan financier.",
+    "summary_short": "Le Barça évolue dans un Camp Nou en travaux mais les recettes généras par les sièges VIP offrent aux Catalans un avenir radieux sur le plan financier.",
+    "content": "Le Barça évolue dans un Camp Nou en travaux mais les recettes généras par les sièges VIP offrent aux Catalans un avenir radieux sur le plan financier.",
+    "paragraphs": [
+      "Le Barça évolue dans un Camp Nou en travaux mais les recettes généras par les sièges VIP offrent aux Catalans un avenir radieux sur le plan financier."
+    ],
+    "key_points": [
+      "Le Barça évolue dans un Camp Nou en travaux mais les recettes généras par les sièges VIP offrent aux Catalans un avenir radieux sur le plan financier."
+    ],
+    "telegram_summary": "Le Barça évolue dans un Camp Nou en travaux mais les recettes généras par les sièges VIP offrent aux Catalans un avenir radieux sur le plan financier.",
+    "link": "https://www.onzemondial.com/liga/300-000-e-le-siege-700-me-vises-la-strategie-folle-du-barca-pour-rentabiliser-le-camp-nou-1013755",
+    "source_url": "https://www.onzemondial.com/liga/300-000-e-le-siege-700-me-vises-la-strategie-folle-du-barca-pour-rentabiliser-le-camp-nou-1013755",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9850c40b6971063c",
+    "published": "2026-12-07T12:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013755/412222/1200-L-300-000-le-sige-700-m-viss-la-stratgie-folle-du-bara-pour-rentabiliser-le-camp-nou.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013755/412222/1200-L-300-000-le-sige-700-m-viss-la-stratgie-folle-du-bara-pour-rentabiliser-le-camp-nou.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "6c28dd5033fe639c",
+    "title": "Propos racistes au Vélodrome : l'OM porte plainte, la Ligue de football professionnel va ouvrir une procédure disciplinaire",
+    "summary": "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux.",
+    "summary_short": "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux.",
+    "content": "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux.",
+    "paragraphs": [
+      "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux."
+    ],
+    "key_points": [
+      "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux."
+    ],
+    "telegram_summary": "Deux membres de la délégation de l'OGC Nice, présents au stade Vélodrome dimanche soir, ont tenus des \"propos à caractère manifestement raciste\" dans une vidéo qui circule sur les réseaux sociaux.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/propos-racistes-au-velodrome-l-om-porte-plainte-la-ligue-de-football-professionnel-va-ouvrir-une-procedure-disciplinaire_8318301.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c28dd5033fe639c",
+    "published": "2026-12-07T12:15:32+00:00",
+    "image": "https://www.franceinfo.fr/pictures/s91ma49RYTgB5VN2UWoNLKXc7NA/0x594:5711x3807/432x243/filters:format(jpg)/2026/12/07/6b16a33c441a1128585394.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/s91ma49RYTgB5VN2UWoNLKXc7NA/0x594:5711x3807/432x243/filters:format(jpg)/2026/12/07/6b16a33c441a1128585394.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
     "slug": "a6de676766f6018f",
     "title": "Ciblé par le PSG, Antonio Nusa fait des révélations sur son avenir",
     "summary": "Ailier du RB Leipzig, Antonio Nusa (21 ans) réalise une saison solide avec le club allemand. Auteur de 10 buts et 9 passes décisives en 20 rencontres, le Norvégien est en train de passer un cap.",
@@ -680,6 +913,40 @@
     "quality_score": 92
   },
   {
+    "slug": "b945ba195decbdb7",
+    "title": "Pickford fined £86k for careless driving in Lamborghini",
+    "summary": "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention.",
+    "summary_short": "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention.",
+    "content": "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention.",
+    "paragraphs": [
+      "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention."
+    ],
+    "key_points": [
+      "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention."
+    ],
+    "telegram_summary": "Everton and England goalkeeper Jordan Pickford has admitted driving without due care and attention.",
+    "link": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckq5v9q8ldwvo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b945ba195decbdb7",
+    "published": "2026-12-07T12:04:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a389/live/ef301b70-f232-11f1-9cef-c73695e27e64.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a389/live/ef301b70-f232-11f1-9cef-c73695e27e64.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "a544d7ac14c9f28a",
     "title": "Barça : un nouveau défenseur au mercato, la décision radicale de Deco",
     "summary": "Malgré un secteur défensif pas épargné par les blessures depuis le début de la saison, Deco aurait pris sa décision pour le mercato hivernal.",
@@ -712,6 +979,71 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "339782541dfdbdc1",
+    "title": "Liga : Atletico-Betis, un match surnaturel pour l'histoire !",
+    "summary": "Dimanche, l'Atletico Madrid et le Betis ont produit l'un des plus grands matchs de l'histoire de la Liga. Les Sévillans l'ont e...",
+    "summary_short": "Dimanche, l'Atletico Madrid et le Betis ont produit l'un des plus grands matchs de l'histoire de la Liga. Les Sévillans l'ont e...",
+    "content": "Dimanche, l'Atletico Madrid et le Betis ont produit l'un des plus grands matchs de l'histoire de la Liga. Les Sévillans l'ont e...",
+    "paragraphs": [
+      "Dimanche, l'Atletico Madrid et le Betis ont produit l'un des plus grands matchs de l'histoire de la Liga. Les Sévillans l'ont e..."
+    ],
+    "key_points": [
+      "Dimanche, l'Atletico Madrid et le Betis ont produit l'un des plus grands matchs de l'histoire de la Liga."
+    ],
+    "telegram_summary": "Dimanche, l'Atletico Madrid et le Betis ont produit l'un des plus grands matchs de l'histoire de la Liga. Les Sévillans l'ont e...",
+    "link": "https://m.maxifoot.fr/football/article-66789.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66789.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=339782541dfdbdc1",
+    "published": "2026-12-07T11:59:16+00:00",
+    "image": "https://photo.maxifoot.fr/betis-seville-joie-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/betis-seville-joie-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50707481",
+      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
+      "published": "2026-12-06T22:26:44Z",
+      "score": 0.2,
+      "matched_terms": [
+        "atletico",
+        "betis"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Real Betis"
+      ],
+      "athletes": [
+        "Abde Ezzalzouli",
+        "Giuliano Simeone",
+        "Isco",
+        "Marc Pubill",
+        "Nelson Deossa",
+        "Troy Parrott"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "71e5f6207f941992",
@@ -1657,7 +1989,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T12:10:17.554184+00:00"
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1751,47 +2083,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T12:10:17.554184+00:00"
+      "checked_at": "2026-12-07T12:40:20.855270+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "e76cd068dc6d96d6",
-    "title": "Le rapport qui fait trembler Manchester City, la situation troublante de Lucas Digne au PSG",
-    "summary": "Manchester City accablé par un rapport explosif, Lucas Digne en plein déclassement au PSG, Madrid ne digère pas l’expulsion de Tchouaméni, retrouvez dans votre revue de presse Foot Mercato les (…)",
-    "summary_short": "Manchester City accablé par un rapport explosif, Lucas Digne en plein déclassement au PSG, Madrid ne digère pas l’expulsion de Tchouaméni, retrouvez dans votre revue de presse Foot Mercato les (…)",
-    "content": "Manchester City accablé par un rapport explosif, Lucas Digne en plein déclassement au PSG, Madrid ne digère pas l’expulsion de Tchouaméni, retrouvez dans votre revue de presse Foot Mercato les (…)",
-    "paragraphs": [
-      "Manchester City accablé par un rapport explosif, Lucas Digne en plein déclassement au PSG, Madrid ne digère pas l’expulsion de Tchouaméni, retrouvez dans votre revue de presse Foot Mercato les (…)"
-    ],
-    "key_points": [
-      "Manchester City accablé par un rapport explosif, Lucas Digne en plein déclassement au PSG, Madrid ne digère pas l’expulsion de Tchouaméni, retrouvez dans votre revue de presse Foot Mercato les (…)"
-    ],
-    "telegram_summary": "Manchester City accablé par un rapport explosif, Lucas Digne en plein déclassement au PSG, Madrid ne digère pas l’expulsion de Tchouaméni, retrouvez dans votre revue de presse Foot Mercato les (…)",
-    "link": "https://www.footmercato.net/a1508585690357236263-le-rapport-qui-fait-trembler-manchester-city-la-situation-troublante-de-lucas-digne-au-psg",
-    "source_url": "https://www.footmercato.net/a1508585690357236263-le-rapport-qui-fait-trembler-manchester-city-la-situation-troublante-de-lucas-digne-au-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e76cd068dc6d96d6",
-    "published": "2026-12-07T09:16:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b165ce185196.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b165ce185196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "0ed1fa8ff4bc9656",
@@ -1862,41 +2160,6 @@
     "quality_score": 88
   },
   {
-    "slug": "197fd37471122ff1",
-    "title": "Droits TV : un dénouement prévu en fin d’après-midi pour la Ligue 1 ?",
-    "summary": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Alors que le conseil d’administration exceptionnel de la LFP, initialement programmé vendredi soir, avait finalement été reporté faute de (…)",
-    "summary_short": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Alors que le conseil d’administration exceptionnel de la LFP, initialement programmé vendredi soir, avait finalement été reporté faute de (…)",
-    "content": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Alors que le conseil d’administration exceptionnel de la LFP, initialement programmé vendredi soir, avait finalement été reporté faute de (…)",
-    "paragraphs": [
-      "Le feuilleton des droits TV de la Ligue 1 se poursuit. Alors que le conseil d’administration exceptionnel de la LFP, initialement programmé vendredi soir, avait finalement été reporté faute de (…)"
-    ],
-    "key_points": [
-      "Le feuilleton des droits TV de la Ligue 1 se poursuit.",
-      "Alors que le conseil d’administration exceptionnel de la LFP, initialement programmé vendredi soir, avait finalement été reporté faute de (…)"
-    ],
-    "telegram_summary": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Alors que le conseil d’administration exceptionnel de la LFP, initialement programmé vendredi soir, avait finalement été reporté faute de (…)",
-    "link": "https://www.footmercato.net/a2559944260693642649-droits-tv-un-denouement-prevu-en-fin-dapres-midi-pour-la-ligue-1",
-    "source_url": "https://www.footmercato.net/a2559944260693642649-droits-tv-un-denouement-prevu-en-fin-dapres-midi-pour-la-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=197fd37471122ff1",
-    "published": "2026-12-07T08:56:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "3f34fdc2c015d5ac",
     "title": "OM : Genesio fait déjà aussi bien que Tudor et talonne De Zerbi et Sampaoli",
     "summary": "Malgré un début de saison cauchemar, Bruno Genesio réalise un des meilleurs démarrages de l'ère McCourt à Marseille !",
@@ -1929,40 +2192,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "87a354ac6820d709",
-    "title": "Mercato - PSG : Digne a déjà pris sa décision pour janvier",
-    "summary": "Arrivé l'été dernier dans la capitale, Lucas Digne joue peu sous les ordres de Luis Enrique au Paris Saint-Germain. Un d&eacu...",
-    "summary_short": "Arrivé l'été dernier dans la capitale, Lucas Digne joue peu sous les ordres de Luis Enrique au Paris Saint-Germain. Un d&eacu...",
-    "content": "Arrivé l'été dernier dans la capitale, Lucas Digne joue peu sous les ordres de Luis Enrique au Paris Saint-Germain. Un d&eacu...",
-    "paragraphs": [
-      "Arrivé l'été dernier dans la capitale, Lucas Digne joue peu sous les ordres de Luis Enrique au Paris Saint-Germain. Un d&eacu..."
-    ],
-    "key_points": [
-      "Arrivé l'été dernier dans la capitale, Lucas Digne joue peu sous les ordres de Luis Enrique au Paris Saint-Germain."
-    ],
-    "telegram_summary": "Arrivé l'été dernier dans la capitale, Lucas Digne joue peu sous les ordres de Luis Enrique au Paris Saint-Germain. Un d&eacu...",
-    "link": "https://m.maxifoot.fr/football/article-66786.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66786.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87a354ac6820d709",
-    "published": "2026-12-07T08:47:15+00:00",
-    "image": "https://photo.maxifoot.fr/digne-paris-sg-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/digne-paris-sg-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "dd0a94fde8bfc215",
@@ -2031,168 +2260,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "727cb9601d3cead8",
-    "title": "Real Madrid : pourquoi le pari risqué de José Mourinho avec Mbappé inquiète avant Arsenal",
-    "summary": "José Mourinho a-t-il trop joué avec le feu en faisant rentrer de façon précoce Kylian Mbappé contre l'Athletic Club avant Arsenal ?",
-    "summary_short": "José Mourinho a-t-il trop joué avec le feu en faisant rentrer de façon précoce Kylian Mbappé contre l'Athletic Club avant Arsenal ?",
-    "content": "José Mourinho a-t-il trop joué avec le feu en faisant rentrer de façon précoce Kylian Mbappé contre l'Athletic Club avant Arsenal ?",
-    "paragraphs": [
-      "José Mourinho a-t-il trop joué avec le feu en faisant rentrer de façon précoce Kylian Mbappé contre l'Athletic Club avant Arsenal ?"
-    ],
-    "key_points": [
-      "José Mourinho a-t-il trop joué avec le feu en faisant rentrer de façon précoce Kylian Mbappé contre l'Athletic Club avant Arsenal ?"
-    ],
-    "telegram_summary": "José Mourinho a-t-il trop joué avec le feu en faisant rentrer de façon précoce Kylian Mbappé contre l'Athletic Club avant Arsenal ?",
-    "link": "https://www.onzemondial.com/liga/real-madrid-pourquoi-le-pari-risque-de-jose-mourinho-avec-mbappe-inquiete-avant-arsenal-1013696",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-pourquoi-le-pari-risque-de-jose-mourinho-avec-mbappe-inquiete-avant-arsenal-1013696",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=727cb9601d3cead8",
-    "published": "2026-12-07T08:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013696/412210/1200-L-real-madrid-pourquoi-le-pari-risqu-de-jos-mourinho-avec-mbapp-inquite-avant-arsenal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013696/412210/1200-L-real-madrid-pourquoi-le-pari-risqu-de-jos-mourinho-avec-mbapp-inquite-avant-arsenal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50673839",
-      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
-      "published": "2026-12-03T10:46:25Z",
-      "score": 0.235,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T12:10:17.554184+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f73570393b64994f",
-    "title": "OM : L'image folle d'Igor Paixão, chambrant la défense niçoise sur le but de Pierre-Emile Højbjerg",
-    "summary": "Igor Paixão a été aperçu en train de chambrer les défenseurs Niçois sur le but de Pierre-Emile Højbjerg dans les derniers instants de OM - OGC Nice (1-0).",
-    "summary_short": "Igor Paixão a été aperçu en train de chambrer les défenseurs Niçois sur le but de Pierre-Emile Højbjerg dans les derniers instants de OM - OGC Nice (1-0).",
-    "content": "Igor Paixão a été aperçu en train de chambrer les défenseurs Niçois sur le but de Pierre-Emile Højbjerg dans les derniers instants de OM - OGC Nice (1-0).",
-    "paragraphs": [
-      "Igor Paixão a été aperçu en train de chambrer les défenseurs Niçois sur le but de Pierre-Emile Højbjerg dans les derniers instants de OM - OGC Nice (1-0)."
-    ],
-    "key_points": [
-      "Igor Paixão a été aperçu en train de chambrer les défenseurs Niçois sur le but de Pierre-Emile Højbjerg dans les derniers instants de OM - OGC Nice (1-0)."
-    ],
-    "telegram_summary": "Igor Paixão a été aperçu en train de chambrer les défenseurs Niçois sur le but de Pierre-Emile Højbjerg dans les derniers instants de OM - OGC Nice (1-0).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-l-image-folle-d-igor-paixao-chambrant-la-defense-nicoise-sur-le-but-de-pierre-emile-hojbjerg-548227.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-image-folle-d-igor-paixao-chambrant-la-defense-nicoise-sur-le-but-de-pierre-emile-hojbjerg-548227.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f73570393b64994f",
-    "published": "2026-12-07T08:16:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025182725-7887.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025182725-7887.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "db30ee1a9df6a932",
-    "title": "Un projet d'enlèvement contre Kylian Mbappé déjoué, les révélations glaçantes de l'enquête",
-    "summary": "Plusieurs interpellations ont eu lieu en banlieue parisienne concernant un projet d'enlèvement de Kylian Mbappé.",
-    "summary_short": "Plusieurs interpellations ont eu lieu en banlieue parisienne concernant un projet d'enlèvement de Kylian Mbappé.",
-    "content": "Plusieurs interpellations ont eu lieu en banlieue parisienne concernant un projet d'enlèvement de Kylian Mbappé.",
-    "paragraphs": [
-      "Plusieurs interpellations ont eu lieu en banlieue parisienne concernant un projet d'enlèvement de Kylian Mbappé."
-    ],
-    "key_points": [
-      "Plusieurs interpellations ont eu lieu en banlieue parisienne concernant un projet d'enlèvement de Kylian Mbappé."
-    ],
-    "telegram_summary": "Plusieurs interpellations ont eu lieu en banlieue parisienne concernant un projet d'enlèvement de Kylian Mbappé.",
-    "link": "https://www.onzemondial.com/equipe-de-france/un-projet-denlevement-contre-kylian-mbappe-dejoue-les-revelations-glacantes-de-lenquete-1013706",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/un-projet-denlevement-contre-kylian-mbappe-dejoue-les-revelations-glacantes-de-lenquete-1013706",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db30ee1a9df6a932",
-    "published": "2026-12-07T07:23:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013706/412212/1200-L-un-projet-d-enlvement-contre-kylian-mbapp-djou-les-rvlations-glaantes-de-l-enqute.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013706/412212/1200-L-un-projet-d-enlvement-contre-kylian-mbapp-djou-les-rvlations-glaantes-de-l-enqute.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "38d1d97be3b4f1d5",
-    "title": "PODCAST. Bolloré jugé pour corruption, gouvernement en Israël et Philippe Diallo lance sa campagne : ça dit quoi ce 7 décembre ?",
-    "summary": "Ce lundi 7 décembre, Vincent Bolloré est jugé dans l'affaire des ports africains, Gadi Eisenkot est prêt à présenter un gouvernement en Israël et le président de la Fédération française de football est officiellement dans la course pour prendre la tête de la FIFA.",
-    "summary_short": "Ce lundi 7 décembre, Vincent Bolloré est jugé dans l'affaire des ports africains, Gadi Eisenkot est prêt à présenter un gouvernement en Israël et le président de la Fédération française de football est officiellement dans la course pour prendre la tête de la FIFA.",
-    "content": "Ce lundi 7 décembre, Vincent Bolloré est jugé dans l'affaire des ports africains, Gadi Eisenkot est prêt à présenter un gouvernement en Israël et le président de la Fédération française de football est officiellement dans la course pour prendre la tête de la FIFA.",
-    "paragraphs": [
-      "Ce lundi 7 décembre, Vincent Bolloré est jugé dans l'affaire des ports africains, Gadi Eisenkot est prêt à présenter un gouvernement en Israël et le président de la Fédération française de football est officiellement dans la course pour prendre la tête de la FIFA."
-    ],
-    "key_points": [
-      "Ce lundi 7 décembre, Vincent Bolloré est jugé dans l'affaire des ports africains, Gadi Eisenkot est prêt à présenter un gouvernement en Israël et le président de la Fédération française de football est officiellement dans la course pour prendre la tête de la F"
-    ],
-    "telegram_summary": "Ce lundi 7 décembre, Vincent Bolloré est jugé dans l'affaire des ports africains, Gadi Eisenkot est prêt à présenter un gouvernement en Israël et le président de la Fédération française de football est officiellement dans la course pour prendre la tête de la FIFA.",
-    "link": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-bollore-juge-pour-corruption-gouvernement-en-israel-et-philippe-diallo-lance-sa-campagne-ca-dit-quoi-ce-7-decembre_8307618.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/replay-radio/ca-dit-quoi/podcast-bollore-juge-pour-corruption-gouvernement-en-israel-et-philippe-diallo-lance-sa-campagne-ca-dit-quoi-ce-7-decembre_8307618.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38d1d97be3b4f1d5",
-    "published": "2026-12-07T07:06:37+00:00",
-    "image": "https://www.franceinfo.fr/pictures/GrRoBXNbPUH-5mHfKXI7n9rr3tA/0x153:3064x1876/432x243/filters:format(jpg)/2023/11/17/000-1455i8-65579ba227b2f737911610.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/GrRoBXNbPUH-5mHfKXI7n9rr3tA/0x153:3064x1876/432x243/filters:format(jpg)/2023/11/17/000-1455i8-65579ba227b2f737911610.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
