@@ -403,7 +403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -673,7 +673,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -771,7 +771,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -996,6 +996,102 @@
     "quality_score": 83
   },
   {
+    "slug": "f5de9d8340b84734",
+    "title": "Barça : la déclaration d'amour de Flick à Raphinha",
+    "summary": "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha.",
+    "summary_short": "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha.",
+    "content": "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha.",
+    "paragraphs": [
+      "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha."
+    ],
+    "key_points": [
+      "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha."
+    ],
+    "telegram_summary": "Le FC Barcelone s'est largement imposé sur sa pelouse face à Vigo (4-&) grâce notamment à un nouveau doublé de Raphinha.",
+    "link": "https://www.onzemondial.com/liga/barca-la-declaration-damour-de-flick-a-raphinha-1013546",
+    "source_url": "https://www.onzemondial.com/liga/barca-la-declaration-damour-de-flick-a-raphinha-1013546",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5de9d8340b84734",
+    "published": "2026-12-07T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013546/412176/1200-L-bara-la-dclaration-d-amour-de-flick-raphinha.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013546/412176/1200-L-bara-la-dclaration-d-amour-de-flick-raphinha.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50634597",
+      "url": "https://www.espn.com/soccer/story/_/id/50634597/flick-awe-raphinha-third-hat-trick-barcelona",
+      "published": "2026-11-29T18:34:51Z",
+      "score": 0.333,
+      "matched_terms": [
+        "barca",
+        "flick",
+        "raphinha"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Barcelona"
+      ],
+      "athletes": [
+        "Raphinha"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1216c8b8066285d5",
+    "title": "L'OM et l'OGC Nice condamnent des propos racistes d'un membre du club niçois",
+    "summary": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
+    "summary_short": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
+    "content": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
+    "paragraphs": [
+      "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille."
+    ],
+    "key_points": [
+      "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodro"
+    ],
+    "telegram_summary": "Dans une vidéo relayée sur les réseaux sociaux, on entend deux hommes, dont Frédéric Braquet, référent supporters de l'OGC Nice, tenir des propos tels que \"ça pue\" ou \"ça sent le sarrasin\" avant le match qui a opposé les deux équipes, dimanche au stade Vélodrome à Marseille.",
+    "link": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/societe/racisme/l-om-et-l-ogc-nice-condamnent-des-propos-racistes-d-un-membre-du-club-nicois_8317641.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1216c8b8066285d5",
+    "published": "2026-12-07T05:15:51+00:00",
+    "image": "https://www.franceinfo.fr/pictures/UFG-0kgS2vqi1wFCYAm4KDhiaXk/0x0:4708x2648/432x243/filters:format(jpg)/2026/12/07/6b16405068983267523337.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/UFG-0kgS2vqi1wFCYAm4KDhiaXk/0x0:4708x2648/432x243/filters:format(jpg)/2026/12/07/6b16405068983267523337.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
     "slug": "387fcfeeb94a7330",
     "title": "Ligue 1 : Estéban Lepaul, double buteur contre Brest avec Rennes, a des gestes d’attaquant pur",
     "summary": "Jean-Pierre Papin ? Pedro Miguel Pauleta ? Non, Estéban Lepaul.",
@@ -1082,7 +1178,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1210,7 +1306,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1302,7 +1398,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1734,7 +1830,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1901,7 +1997,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T05:10:10.195435+00:00"
+      "checked_at": "2026-12-07T05:40:21.397766+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2214,71 +2310,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "b057995899e1f528",
-    "title": "Ligue 1 : l’OM s’en sort au bout du temps additionnel face à l’OGC Nice",
-    "summary": "La définition de sauver les meubles.",
-    "summary_short": "La définition de sauver les meubles.",
-    "content": "La définition de sauver les meubles.",
-    "paragraphs": [
-      "La définition de sauver les meubles."
-    ],
-    "key_points": [
-      "La définition de sauver les meubles."
-    ],
-    "telegram_summary": "La définition de sauver les meubles.",
-    "link": "https://www.sofoot.com/articles/ligue-1-lom-sen-sort-au-bout-du-temps-additionnel-face-a-logc-nice",
-    "source_url": "https://www.sofoot.com/articles/ligue-1-lom-sen-sort-au-bout-du-temps-additionnel-face-a-logc-nice",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b057995899e1f528",
-    "published": "2026-12-06T21:45:12+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06213433/15518836.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06213433/15518836.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "fe30def0bc3e663d",
-    "title": "En direct : Marseille-Nice",
-    "summary": "Nice peut-il dépantalonner l'OM ?",
-    "summary_short": "Nice peut-il dépantalonner l'OM ?",
-    "content": "Nice peut-il dépantalonner l'OM ?",
-    "paragraphs": [
-      "Nice peut-il dépantalonner l'OM ?"
-    ],
-    "key_points": [],
-    "telegram_summary": "Nice peut-il dépantalonner l'OM ?",
-    "link": "https://www.sofoot.com/articles/en-direct-marseille-nice-2026-12",
-    "source_url": "https://www.sofoot.com/articles/en-direct-marseille-nice-2026-12",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe30def0bc3e663d",
-    "published": "2026-12-06T21:45:00+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06213329/15518632.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06213329/15518632.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
