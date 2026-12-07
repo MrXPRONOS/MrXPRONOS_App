@@ -83,7 +83,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -314,7 +314,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -482,7 +482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -557,41 +557,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "14302634d1a0f2fa",
-    "title": "Le FC Barcelone répond à José Mourinho",
-    "summary": "Régulièrement attaqué par José Mourinho, le FC Barcelone ne veut pas donner plus de crédit que ça au coach du rival merengue. Extraits. Plus une journée de Liga ne se passe sans que José Mourinho ne (…)",
-    "summary_short": "Régulièrement attaqué par José Mourinho, le FC Barcelone ne veut pas donner plus de crédit que ça au coach du rival merengue. Extraits. Plus une journée de Liga ne se passe sans que José Mourinho ne (…)",
-    "content": "Régulièrement attaqué par José Mourinho, le FC Barcelone ne veut pas donner plus de crédit que ça au coach du rival merengue. Extraits. Plus une journée de Liga ne se passe sans que José Mourinho ne (…)",
-    "paragraphs": [
-      "Régulièrement attaqué par José Mourinho, le FC Barcelone ne veut pas donner plus de crédit que ça au coach du rival merengue. Extraits. Plus une journée de Liga ne se passe sans que José Mourinho ne (…)"
-    ],
-    "key_points": [
-      "Régulièrement attaqué par José Mourinho, le FC Barcelone ne veut pas donner plus de crédit que ça au coach du rival merengue.",
-      "Plus une journée de Liga ne se passe sans que José Mourinho ne (…)"
-    ],
-    "telegram_summary": "Régulièrement attaqué par José Mourinho, le FC Barcelone ne veut pas donner plus de crédit que ça au coach du rival merengue. Extraits. Plus une journée de Liga ne se passe sans que José Mourinho ne (…)",
-    "link": "https://www.footmercato.net/a4059292777818382497-le-fc-barcelone-repond-a-jose-mourinho",
-    "source_url": "https://www.footmercato.net/a4059292777818382497-le-fc-barcelone-repond-a-jose-mourinho",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14302634d1a0f2fa",
-    "published": "2026-12-07T15:03:16+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodri-6ad0fbaf26502.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodri-6ad0fbaf26502.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "6c68c5b0e7a82b37",
@@ -716,7 +681,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -814,7 +779,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -927,6 +892,237 @@
     "quality_score": 83
   },
   {
+    "slug": "dcafc5d50eb1207a",
+    "title": "Monday Night Club: Weekend review, FA Cup draw & Hibs-Rangers",
+    "summary": "Alistair Bruce-Ball and guests debate the weekend's football.",
+    "summary_short": "Alistair Bruce-Ball and guests debate the weekend's football.",
+    "content": "Alistair Bruce-Ball and guests debate the weekend's football.",
+    "paragraphs": [
+      "Alistair Bruce-Ball and guests debate the weekend's football."
+    ],
+    "key_points": [
+      "Alistair Bruce-Ball and guests debate the weekend's football."
+    ],
+    "telegram_summary": "Alistair Bruce-Ball and guests debate the weekend's football.",
+    "link": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sounds/play/live:bbc_radio_five_live?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dcafc5d50eb1207a",
+    "published": "2026-12-07T21:00:00+00:00",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m7np58.jpg",
+    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m7np58.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "6f5baa45a388b17e",
+    "title": "Droits TV : Disney+ ou beIN SPORTS pour la Ligue 1 ? La LFP refuse (pour l'instant) de trancher !",
+    "summary": "La Ligue de Football Professionnel (LFP) joue la montre ! Malgré de nouvelles offres revues à la hausse de Disney+ et beIN SPORTS, l'instance a décidé, lors d'un conseil d'administration réuni ce…",
+    "summary_short": "La Ligue de Football Professionnel (LFP) joue la montre ! Malgré de nouvelles offres revues à la hausse de Disney+ et beIN SPORTS, l'instance a décidé, lors d'un conseil d'administration réuni ce…",
+    "content": "La Ligue de Football Professionnel (LFP) joue la montre ! Malgré de nouvelles offres revues à la hausse de Disney+ et beIN SPORTS, l'instance a décidé, lors d'un conseil d'administration réuni ce…",
+    "paragraphs": [
+      "La Ligue de Football Professionnel (LFP) joue la montre ! Malgré de nouvelles offres revues à la hausse de Disney+ et beIN SPORTS, l'instance a décidé, lors d'un conseil d'administration réuni ce…"
+    ],
+    "key_points": [
+      "La Ligue de Football Professionnel (LFP) joue la montre !",
+      "Malgré de nouvelles offres revues à la hausse de Disney+ et beIN SPORTS, l'instance a décidé, lors d'un conseil d'administration réuni ce…"
+    ],
+    "telegram_summary": "La Ligue de Football Professionnel (LFP) joue la montre ! Malgré de nouvelles offres revues à la hausse de Disney+ et beIN SPORTS, l'instance a décidé, lors d'un conseil d'administration réuni ce…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-disney-ou-bein-sports-pour-la-ligue-1-la-lfp-refuse-pour-l-instant-de-trancher-548325.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-disney-ou-bein-sports-pour-la-ligue-1-la-lfp-refuse-pour-l-instant-de-trancher-548325.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f5baa45a388b17e",
+    "published": "2026-12-07T18:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240912174005-4762.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240912174005-4762.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e1882b4e210dc01c",
+    "title": "Manchester City : Rayan Cherki incertain face au Barça",
+    "summary": "Peu épargné par les critiques et les choix de son entraîneur Enzo Maresca, Rayan Cherki fait partie du groupe de Manchester City pour le choc de Ligue des Champions face au FC Barcelone.",
+    "summary_short": "Peu épargné par les critiques et les choix de son entraîneur Enzo Maresca, Rayan Cherki fait partie du groupe de Manchester City pour le choc de Ligue des Champions face au FC Barcelone.",
+    "content": "Peu épargné par les critiques et les choix de son entraîneur Enzo Maresca, Rayan Cherki fait partie du groupe de Manchester City pour le choc de Ligue des Champions face au FC Barcelone. Mais (…)",
+    "paragraphs": [
+      "Peu épargné par les critiques et les choix de son entraîneur Enzo Maresca, Rayan Cherki fait partie du groupe de Manchester City pour le choc de Ligue des Champions face au FC Barcelone. Mais (…)"
+    ],
+    "key_points": [
+      "Peu épargné par les critiques et les choix de son entraîneur Enzo Maresca, Rayan Cherki fait partie du groupe de Manchester City pour le choc de Ligue des Champions face au FC Barcelone."
+    ],
+    "telegram_summary": "Peu épargné par les critiques et les choix de son entraîneur Enzo Maresca, Rayan Cherki fait partie du groupe de Manchester City pour le choc de Ligue des Champions face au FC Barcelone.",
+    "link": "https://www.footmercato.net/a6675079037762242418-manchester-city-rayan-cherki-incertain-face-au-barca",
+    "source_url": "https://www.footmercato.net/a6675079037762242418-manchester-city-rayan-cherki-incertain-face-au-barca",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1882b4e210dc01c",
+    "published": "2026-12-07T18:55:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine484995-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "6b5c009b55ffe6b4",
+    "title": "OM-Nice : la défense complètement lunaire des deux hommes de la vidéo raciste",
+    "summary": "La défense avancée par les deux hommes interpellés après la diffusion de la vidéo raciste tournée en marge d’OM-Nice risque de faire réagir. Toujours en garde à vue, Frédéric Braquet, référent des (…)",
+    "summary_short": "La défense avancée par les deux hommes interpellés après la diffusion de la vidéo raciste tournée en marge d’OM-Nice risque de faire réagir. Toujours en garde à vue, Frédéric Braquet, référent des (…)",
+    "content": "La défense avancée par les deux hommes interpellés après la diffusion de la vidéo raciste tournée en marge d’OM-Nice risque de faire réagir. Toujours en garde à vue, Frédéric Braquet, référent des (…)",
+    "paragraphs": [
+      "La défense avancée par les deux hommes interpellés après la diffusion de la vidéo raciste tournée en marge d’OM-Nice risque de faire réagir. Toujours en garde à vue, Frédéric Braquet, référent des (…)"
+    ],
+    "key_points": [
+      "La défense avancée par les deux hommes interpellés après la diffusion de la vidéo raciste tournée en marge d’OM-Nice risque de faire réagir.",
+      "Toujours en garde à vue, Frédéric Braquet, référent des (…)"
+    ],
+    "telegram_summary": "La défense avancée par les deux hommes interpellés après la diffusion de la vidéo raciste tournée en marge d’OM-Nice risque de faire réagir. Toujours en garde à vue, Frédéric Braquet, référent des (…)",
+    "link": "https://www.footmercato.net/a4070060489341559400-om-nice-la-defense-completement-lunaire-des-deux-hommes-de-la-video-raciste",
+    "source_url": "https://www.footmercato.net/a4070060489341559400-om-nice-la-defense-completement-lunaire-des-deux-hommes-de-la-video-raciste",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b5c009b55ffe6b4",
+    "published": "2026-12-07T18:41:50+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo999286-1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo999286-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e84bd0e40744fbe4",
+    "title": "Droits TV de Ligue 1 : il va falloir patienter, Disney+ et beIN Sports n’ont pas trouvé d’accord",
+    "summary": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
+    "summary_short": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
+    "content": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
+    "paragraphs": [
+      "Rien ne sert de courir, mais il faudrait quand même accélérer."
+    ],
+    "key_points": [
+      "Rien ne sert de courir, mais il faudrait quand même accélérer."
+    ],
+    "telegram_summary": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
+    "link": "https://www.sofoot.com/breves/droits-tv-de-ligue-1-il-va-falloir-patienter-disney-et-bein-sports-nont-pas-trouve-daccord",
+    "source_url": "https://www.sofoot.com/breves/droits-tv-de-ligue-1-il-va-falloir-patienter-disney-et-bein-sports-nont-pas-trouve-daccord",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e84bd0e40744fbe4",
+    "published": "2026-12-07T18:40:53+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/07/28210235/ICONSPORT_259996_0136-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/07/28210235/ICONSPORT_259996_0136-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "d7b4d63b7410b1b7",
+    "title": "The unexpected and surprising details in the 958-page Man City document",
+    "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+    "summary_short": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+    "content": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+    "paragraphs": [
+      "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
+    ],
+    "key_points": [
+      "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
+    ],
+    "telegram_summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7b4d63b7410b1b7",
+    "published": "2026-12-07T18:37:10+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2538/live/75119ab0-f266-11f1-96a0-edd3735fea89.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2538/live/75119ab0-f266-11f1-96a0-edd3735fea89.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50712517",
+      "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
+      "published": "2026-12-07T10:09:10Z",
+      "score": 0.222,
+      "matched_terms": [
+        "city",
+        "page"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
     "slug": "a687c146e295e399",
     "title": "Droits TV : la LFP n’arrive pas à trancher entre beIN Sports et Disney+ !",
     "summary": "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1. La LFP ne tranchera donc pas ce lundi soir (…)",
@@ -1012,7 +1208,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1277,7 +1473,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1343,7 +1539,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1578,7 +1774,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1642,7 +1838,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1775,7 +1971,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1850,40 +2046,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "cc05081330dc5e8b",
-    "title": "Wales memories led Coleman to shock Lithuania role",
-    "summary": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
-    "summary_short": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
-    "content": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
-    "paragraphs": [
-      "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management."
-    ],
-    "key_points": [
-      "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management."
-    ],
-    "telegram_summary": "New Lithuania boss Chris Coleman says fond memories of his Wales tenure spurred his return to international management.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm93ren7vdx4o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc05081330dc5e8b",
-    "published": "2026-12-07T16:02:00+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc68/live/38c2bd60-f22e-11f1-9783-c7064e7ae82a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fc68/live/38c2bd60-f22e-11f1-9783-c7064e7ae82a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "13d49111b06658cc",
@@ -1974,7 +2136,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2101,7 +2263,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T18:40:10.281329+00:00"
+      "checked_at": "2026-12-07T19:10:09.816850+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2142,40 +2304,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "fa6607d0383a19d0",
-    "title": "Barça : la sortie forte d’Hansi Flick sur Pedri",
-    "summary": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
-    "summary_short": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
-    "content": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
-    "paragraphs": [
-      "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)"
-    ],
-    "key_points": [
-      "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)"
-    ],
-    "telegram_summary": "Alors que le FC Barcelone s’apprête à défier Manchester City en Ligue des Champions, le club catalan traverse une période délicate marquée par une série de blessures frappant ses cadres majeurs, dont (…)",
-    "link": "https://www.footmercato.net/a124229382902263912-barca-la-sortie-forte-dhansi-flick-sur-pedri",
-    "source_url": "https://www.footmercato.net/a124229382902263912-barca-la-sortie-forte-dhansi-flick-sur-pedri",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa6607d0383a19d0",
-    "published": "2026-12-07T15:26:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-u.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-u.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "005b1c54b5c9cb57",
@@ -2312,107 +2440,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "59bbb830e34aea12",
-    "title": "Équipe de France : la France accueillera le final four de la Ligue des nations à une condition !",
-    "summary": "La France pourrait accueillir le final four de la Ligue des nations 2027, mais doit encore attendre son choc contre l'Espagne...",
-    "summary_short": "La France pourrait accueillir le final four de la Ligue des nations 2027, mais doit encore attendre son choc contre l'Espagne...",
-    "content": "La France pourrait accueillir le final four de la Ligue des nations 2027, mais doit encore attendre son choc contre l'Espagne...",
-    "paragraphs": [
-      "La France pourrait accueillir le final four de la Ligue des nations 2027, mais doit encore attendre son choc contre l'Espagne..."
-    ],
-    "key_points": [
-      "La France pourrait accueillir le final four de la Ligue des nations 2027, mais doit encore attendre son choc contre l'Espagne..."
-    ],
-    "telegram_summary": "La France pourrait accueillir le final four de la Ligue des nations 2027, mais doit encore attendre son choc contre l'Espagne...",
-    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-la-france-accueillera-le-final-four-de-la-ligue-des-nations-a-une-condition-1013793",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-la-france-accueillera-le-final-four-de-la-ligue-des-nations-a-une-condition-1013793",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=59bbb830e34aea12",
-    "published": "2026-12-07T14:55:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013793/412232/1200-L-quipe-de-france-la-france-accueillera-le-final-four-de-la-ligue-des-nations-une-condition.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013793/412232/1200-L-quipe-de-france-la-france-accueillera-le-final-four-de-la-ligue-des-nations-une-condition.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "77be1fde647093cb",
-    "title": "Droits TV : Disney+ contre attaque face à beIN avec des arguments imbattables ?",
-    "summary": "Alors que Disney+ a revu son offre financière à la hausse, la plateforme américaine mise également sur sa puissance de diffusion pour séduire la LFP et prendre définitivement l'avantage sur beIN Sports.",
-    "summary_short": "Alors que Disney+ a revu son offre financière à la hausse, la plateforme américaine mise également sur sa puissance de diffusion pour séduire la LFP et prendre définitivement l'avantage sur beIN Sports.",
-    "content": "Alors que Disney+ a revu son offre financière à la hausse, la plateforme américaine mise également sur sa puissance de diffusion pour séduire la LFP et prendre définitivement l'avantage sur beIN Sports.",
-    "paragraphs": [
-      "Alors que Disney+ a revu son offre financière à la hausse, la plateforme américaine mise également sur sa puissance de diffusion pour séduire la LFP et prendre définitivement l'avantage sur beIN Sports."
-    ],
-    "key_points": [
-      "Alors que Disney+ a revu son offre financière à la hausse, la plateforme américaine mise également sur sa puissance de diffusion pour séduire la LFP et prendre définitivement l'avantage sur beIN Sports."
-    ],
-    "telegram_summary": "Alors que Disney+ a revu son offre financière à la hausse, la plateforme américaine mise également sur sa puissance de diffusion pour séduire la LFP et prendre définitivement l'avantage sur beIN Sports.",
-    "link": "https://www.onzemondial.com/ligue-1/droits-tv-disney-contre-attaque-face-a-bein-avec-des-arguments-imbattables-1013788",
-    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-disney-contre-attaque-face-a-bein-avec-des-arguments-imbattables-1013788",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77be1fde647093cb",
-    "published": "2026-12-07T14:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013788/412231/1200-L-droits-tv-disneyplus-contre-attaque-face-bein-avec-des-arguments-imbattables.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013788/412231/1200-L-droits-tv-disneyplus-contre-attaque-face-bein-avec-des-arguments-imbattables.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "aead3bcb85c1f161",
-    "title": "England to host Nations League finals if Three Lions beat Norway",
-    "summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "summary_short": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "content": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "paragraphs": [
-      "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March."
-    ],
-    "key_points": [
-      "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March."
-    ],
-    "telegram_summary": "England will host next summer's Nations League finals - but only if the Three Lions beat Norway in their quarter-final in March.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6y801rvn7l1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aead3bcb85c1f161",
-    "published": "2026-12-07T14:26:13+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c4be/live/78830210-f216-11f1-aa37-a9310bdd8731.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
