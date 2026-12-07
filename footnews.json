@@ -403,7 +403,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T23:40:19.880872+00:00"
+      "checked_at": "2026-12-07T00:10:30.864063+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -673,7 +673,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T23:40:19.880872+00:00"
+      "checked_at": "2026-12-07T00:10:30.864063+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -771,7 +771,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T23:40:19.880872+00:00"
+      "checked_at": "2026-12-07T00:10:30.864063+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -996,6 +996,40 @@
     "quality_score": 83
   },
   {
+    "slug": "c6f6cf2d7fe3fe0c",
+    "title": "Ligue 1 : proche d’un départ l’été, Pierre-Emile Højbjerg, sauveur de Marseille contre Nice",
+    "summary": "Avec une célébration torse nu, ça faisait longtemps.",
+    "summary_short": "Avec une célébration torse nu, ça faisait longtemps.",
+    "content": "Avec une célébration torse nu, ça faisait longtemps.",
+    "paragraphs": [
+      "Avec une célébration torse nu, ça faisait longtemps."
+    ],
+    "key_points": [
+      "Avec une célébration torse nu, ça faisait longtemps."
+    ],
+    "telegram_summary": "Avec une célébration torse nu, ça faisait longtemps.",
+    "link": "https://www.sofoot.com/articles/ligue-1-proche-dun-depart-lete-pierre-emile-hojbjerg-sauveur-de-marseille-contre-nice",
+    "source_url": "https://www.sofoot.com/articles/ligue-1-proche-dun-depart-lete-pierre-emile-hojbjerg-sauveur-de-marseille-contre-nice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6f6cf2d7fe3fe0c",
+    "published": "2026-12-06T23:30:04+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06230228/ICONSPORT_381422_0164-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06230228/ICONSPORT_381422_0164-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
     "slug": "80f8a255c8bd8353",
     "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
     "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
@@ -1045,7 +1079,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T23:40:19.880872+00:00"
+      "checked_at": "2026-12-07T00:10:30.864063+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1409,8 +1443,8 @@
     "source_url": "https://www.sofoot.com/articles/ligue-1-les-notes-de-marseille-nice",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84eff0bf5bc63d47",
     "published": "2026-12-06T22:32:54+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06231016/15520027.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06231016/15520027.jpg",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/07003802/15520394.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/07003802/15520394.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "So Foot",
@@ -1477,7 +1511,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T23:40:19.880872+00:00"
+      "checked_at": "2026-12-07T00:10:30.864063+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1644,7 +1678,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-06T23:40:19.880872+00:00"
+      "checked_at": "2026-12-07T00:10:30.864063+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2194,39 +2228,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "f29c0dccabe8a217",
-    "title": "OM : Une députée saisit le procureur de la République après les propos à caractère raciste d'un employé de l'OGC Nice",
-    "summary": "Un employé de l'OGC Nice a proféré des injures racistes à l'encontre des supporters marseillais.",
-    "summary_short": "Un employé de l'OGC Nice a proféré des injures racistes à l'encontre des supporters marseillais.",
-    "content": "Un employé de l'OGC Nice a proféré des injures racistes à l'encontre des supporters marseillais.",
-    "paragraphs": [
-      "Un employé de l'OGC Nice a proféré des injures racistes à l'encontre des supporters marseillais."
-    ],
-    "key_points": [
-      "Un employé de l'OGC Nice a proféré des injures racistes à l'encontre des supporters marseillais."
-    ],
-    "telegram_summary": "Un employé de l'OGC Nice a proféré des injures racistes à l'encontre des supporters marseillais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-une-deputee-saisit-le-procureur-de-la-republique-apres-les-propos-a-caractere-raciste-d-un-employe-de-l-ogc-nice-548203.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-une-deputee-saisit-le-procureur-de-la-republique-apres-les-propos-a-caractere-raciste-d-un-employe-de-l-ogc-nice-548203.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f29c0dccabe8a217",
-    "published": "2026-12-06T21:38:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220651-3310.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220651-3310.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
