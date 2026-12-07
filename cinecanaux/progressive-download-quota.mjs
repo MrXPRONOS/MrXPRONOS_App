@@ -71,13 +71,13 @@ async function notice(env,chat,family,job,reason,origin,minutes){
 async function pause(env,family,job,chat,reason,origin,until,now){
  // Store the wait before releasing the queue lease. No repeated cron notices
  // until the next slot, or an authenticated user explicitly asks to resume.
- const shown=await notice(env,chat,family,job,reason,origin,Math.max(1,Math.ceil((until-now)/60000)));
- const retry=shown?until:Math.min(until,now+60000);
- await env.DB.prepare("INSERT INTO cine_download_wait(family,job_id,telegram_chat_id,until_ms) VALUES(?,?,?,?) ON CONFLICT(family,job_id) DO UPDATE SET until_ms=excluded.until_ms").bind(family,job,chat,retry).run();
+ await env.DB.prepare("INSERT INTO cine_download_wait(family,job_id,telegram_chat_id,until_ms) VALUES(?,?,?,?) ON CONFLICT(family,job_id) DO UPDATE SET until_ms=excluded.until_ms").bind(family,job,chat,until).run();
  await env.DB.prepare("UPDATE "+TABLES[family]+" SET status='queued',lock_until=NULL WHERE id=? AND status='sending'").bind(job).run();
+ const shown=await notice(env,chat,family,job,reason,origin,Math.max(1,Math.ceil((until-now)/60000))).catch(()=>false);
+ if(!shown)await env.DB.prepare("UPDATE cine_download_wait SET until_ms=? WHERE family=? AND job_id=? AND until_ms=?").bind(Math.min(until,now+60000),family,job,until).run();
  return false;
 }
-export async function reserveDownload(env,{family,job,part=0,chat,origin,now=Date.now()}){
+async function reserveInternal(env,{family,job,part=0,chat,origin,now=Date.now()}){
  if(!active(env))return true;
  if(!TABLES[family]||!userId(job)||!userId(chat)||!Number.isSafeInteger(Number(part)))throw Error('quota_identity_invalid');
  const key=family+':'+job+':'+part;
@@ -102,15 +102,24 @@ export async function reserveDownload(env,{family,job,part=0,chat,origin,now=Dat
  if(used>=cap)return pause(env,family,job,chat,reason,handle,until,now);
  const slot=await env.DB.prepare("INSERT INTO cine_download_slots(slot_key,telegram_chat_id,created_ms) SELECT ?,?,? WHERE (SELECT COUNT(*) FROM cine_download_slots WHERE telegram_chat_id=? AND created_ms>?)<? ON CONFLICT(slot_key) DO UPDATE SET created_ms=excluded.created_ms WHERE cine_download_slots.created_ms<=? RETURNING slot_key").bind(key,chat,now,chat,now-WINDOW,cap,now-WINDOW).first();
  if(!slot)return pause(env,family,job,chat,'unavailable',null,now+10000,now);
- await env.DB.prepare("DELETE FROM cine_download_wait WHERE family=? AND job_id=?").bind(family,job).run();
  return true;
+}
+export async function reserveDownload(env,request){
+ try{return await reserveInternal(env,request);}
+ catch(e){
+  // No Telegram call happened. Release the claim, never classify it as an
+  // uncertain media transmission. A reserved slot may expire conservatively.
+  const table=TABLES[request.family];
+  if(table)await env.DB.prepare("UPDATE "+table+" SET status='queued',lock_until=NULL WHERE id=? AND status='sending'").bind(request.job).run().catch(()=>{});
+  throw e;
+ }
 }
 export async function settleDownload(env,family,job,part,answer){
  if(!active(env))return;
  const code=Number(answer?.error_code||answer?.code||0);
  // Only a definitive refusal is safe to release. Timeouts and 5xx are ambiguous.
  if(answer?.ok===false&&[400,401,403,404,429].includes(code)){
-  await env.DB.prepare("DELETE FROM cine_download_slots WHERE slot_key=?").bind(family+':'+job+':'+part).run();
+  await env.DB.prepare("DELETE FROM cine_download_slots WHERE slot_key=?").bind(family+':'+job+':'+part).run().catch(()=>console.warn("cine_quota_release_unconfirmed"));
  }
 }
 export async function resumeDownload(env,update,processors,ctx){
