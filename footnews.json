@@ -295,7 +295,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -578,40 +578,6 @@
     "quality_score": 88
   },
   {
-    "slug": "a2523b35320b92df",
-    "title": "OGC Nice : Axel Witsel conteste l'arbitrage et fustige l'attitude de ses coéquipiers sur le but victorieux de l'OM",
-    "summary": "Axel Witsel s'est exprimé avec colère après la défaite sur la pelouse de l'OM.",
-    "summary_short": "Axel Witsel s'est exprimé avec colère après la défaite sur la pelouse de l'OM.",
-    "content": "Axel Witsel s'est exprimé avec colère après la défaite sur la pelouse de l'OM.",
-    "paragraphs": [
-      "Axel Witsel s'est exprimé avec colère après la défaite sur la pelouse de l'OM."
-    ],
-    "key_points": [
-      "Axel Witsel s'est exprimé avec colère après la défaite sur la pelouse de l'OM."
-    ],
-    "telegram_summary": "Axel Witsel s'est exprimé avec colère après la défaite sur la pelouse de l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-axel-witsel-conteste-l-arbitrage-et-fustige-l-attitude-de-ses-coequipiers-sur-le-but-victorieux-de-l-om-548209.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-axel-witsel-conteste-l-arbitrage-et-fustige-l-attitude-de-ses-coequipiers-sur-le-but-victorieux-de-l-om-548209.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2523b35320b92df",
-    "published": "2026-12-06T22:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260912222657-7303.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260912222657-7303.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "bdf6366536c2f80d",
     "title": "L’international tchadien Sindou Yéo est mort en plein match",
     "summary": "Le joueur de football Sindou Yéo, international tchadien, est décédé ce dimanche 6 décembre en plein match lors d’une rencontre de troisième division marocaine avec son équipe du Raja Beni Mellal qui affrontait le Chabab Houara.",
@@ -699,7 +665,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -797,7 +763,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -946,6 +912,142 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "821cb2bf981e1ed2",
+    "title": "PSG : Le PSG peut rafler de nombreuses distinctions aux Globe Soccer Awards !",
+    "summary": "Le PSG sera particulièrement bien représenté aux Globe Soccer Awards 2026.",
+    "summary_short": "Le PSG sera particulièrement bien représenté aux Globe Soccer Awards 2026.",
+    "content": "Le PSG sera particulièrement bien représenté aux Globe Soccer Awards 2026.",
+    "paragraphs": [
+      "Le PSG sera particulièrement bien représenté aux Globe Soccer Awards 2026."
+    ],
+    "key_points": [
+      "Le PSG sera particulièrement bien représenté aux Globe Soccer Awards 2026."
+    ],
+    "telegram_summary": "Le PSG sera particulièrement bien représenté aux Globe Soccer Awards 2026.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-psg-peut-rafler-de-nombreuses-distinctions-aux-globe-soccer-awards-548258.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-psg-peut-rafler-de-nombreuses-distinctions-aux-globe-soccer-awards-548258.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=821cb2bf981e1ed2",
+    "published": "2026-12-07T10:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220717-3649.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220717-3649.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "459a5117073b34dc",
+    "title": "Ligue 1 : L'équipe-type de la 13ème journée de L1",
+    "summary": "Retrouvez l'équipe-type de la 13ème journée de Ligue 1.",
+    "summary_short": "Retrouvez l'équipe-type de la 13ème journée de Ligue 1.",
+    "content": "Retrouvez l'équipe-type de la 13ème journée de Ligue 1.",
+    "paragraphs": [
+      "Retrouvez l'équipe-type de la 13ème journée de Ligue 1."
+    ],
+    "key_points": [
+      "Retrouvez l'équipe-type de la 13ème journée de Ligue 1."
+    ],
+    "telegram_summary": "Retrouvez l'équipe-type de la 13ème journée de Ligue 1.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-l-equipe-type-de-la-13eme-journee-de-l1-548257.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-l-equipe-type-de-la-13eme-journee-de-l1-548257.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=459a5117073b34dc",
+    "published": "2026-12-07T10:23:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207105522-5251.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207105522-5251.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0427515d59ce1acb",
+    "title": "Norwich boss Clement to take medical leave from club",
+    "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+    "summary_short": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+    "content": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+    "paragraphs": [
+      "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
+    ],
+    "key_points": [
+      "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
+    ],
+    "telegram_summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0427515d59ce1acb",
+    "published": "2026-12-07T10:19:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d15dc5954ea8190c",
+    "title": "La LFP condamne les propos racistes proférés lors d’OM-Nice",
+    "summary": "Ce dimanche soir, le duel méditerranéen entre l’Olympique de Marseille et l’OGC Nice a tourné à l’avantage des Phocéens (1-0) dans les derniers instants avec un but de Pierre-Emile Hojbjerg.",
+    "summary_short": "Ce dimanche soir, le duel méditerranéen entre l’Olympique de Marseille et l’OGC Nice a tourné à l’avantage des Phocéens (1-0) dans les derniers instants avec un but de Pierre-Emile Hojbjerg.",
+    "content": "Ce dimanche soir, le duel méditerranéen entre l’Olympique de Marseille et l’OGC Nice a tourné à l’avantage des Phocéens (1-0) dans les derniers instants avec un but de Pierre-Emile Hojbjerg. Un but (…)",
+    "paragraphs": [
+      "Ce dimanche soir, le duel méditerranéen entre l’Olympique de Marseille et l’OGC Nice a tourné à l’avantage des Phocéens (1-0) dans les derniers instants avec un but de Pierre-Emile Hojbjerg. Un but (…)"
+    ],
+    "key_points": [
+      "Ce dimanche soir, le duel méditerranéen entre l’Olympique de Marseille et l’OGC Nice a tourné à l’avantage des Phocéens (1-0) dans les derniers instants avec un but de Pierre-Emile Hojbjerg."
+    ],
+    "telegram_summary": "Ce dimanche soir, le duel méditerranéen entre l’Olympique de Marseille et l’OGC Nice a tourné à l’avantage des Phocéens (1-0) dans les derniers instants avec un but de Pierre-Emile Hojbjerg.",
+    "link": "https://www.footmercato.net/a7119460336319071905-la-lfp-condamne-les-propos-racistes-proferes-lors-dom-nice",
+    "source_url": "https://www.footmercato.net/a7119460336319071905-la-lfp-condamne-les-propos-racistes-proferes-lors-dom-nice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d15dc5954ea8190c",
+    "published": "2026-12-07T10:10:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825790-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825790-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "22535857f1659024",
@@ -1119,40 +1221,6 @@
     "quality_score": 82
   },
   {
-    "slug": "0427515d59ce1acb",
-    "title": "Norwich boss Clement to take medical leave from club",
-    "summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "summary_short": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "content": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "paragraphs": [
-      "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
-    ],
-    "key_points": [
-      "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced."
-    ],
-    "telegram_summary": "Norwich City boss Philippe Clement will take a \"period of medical leave\" from his role as head coach, the Championship club have announced.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60qj9pdzlqeo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0427515d59ce1acb",
-    "published": "2026-12-07T09:38:54+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/593a/live/e8794b80-f21e-11f1-805c-8fbfca3a3de6.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "06e663d1cce52440",
     "title": "Le chanteur Renaud compte dédier une chanson à Kylian Mbappé",
     "summary": "Invité de l’émission Sept à huit sur TF1 à l’occasion de la sortie de son album Renaud et ses invités, le chanteur de 74 ans a de nouveau affiché sa fascination pour Kylian Mbappé en confiant vouloir (…)",
@@ -1274,7 +1342,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1368,7 +1436,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1702,7 +1770,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1846,41 +1914,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7ed60cd8b8452fec",
-    "title": "OM : le gros chambrage de Paixão envers Diouf et Ndayishimiye après le but d’Højbjerg",
-    "summary": "Dimanche soir, la joie marseillaise a rapidement laissé place à la frustration niçoise au coup de sifflet final. Après le but exceptionnel de Pierre-Emile Højbjerg dans le temps additionnel, Igor (…)",
-    "summary_short": "Dimanche soir, la joie marseillaise a rapidement laissé place à la frustration niçoise au coup de sifflet final. Après le but exceptionnel de Pierre-Emile Højbjerg dans le temps additionnel, Igor (…)",
-    "content": "Dimanche soir, la joie marseillaise a rapidement laissé place à la frustration niçoise au coup de sifflet final. Après le but exceptionnel de Pierre-Emile Højbjerg dans le temps additionnel, Igor (…)",
-    "paragraphs": [
-      "Dimanche soir, la joie marseillaise a rapidement laissé place à la frustration niçoise au coup de sifflet final. Après le but exceptionnel de Pierre-Emile Højbjerg dans le temps additionnel, Igor (…)"
-    ],
-    "key_points": [
-      "Dimanche soir, la joie marseillaise a rapidement laissé place à la frustration niçoise au coup de sifflet final.",
-      "Après le but exceptionnel de Pierre-Emile Højbjerg dans le temps additionnel, Igor (…)"
-    ],
-    "telegram_summary": "Dimanche soir, la joie marseillaise a rapidement laissé place à la frustration niçoise au coup de sifflet final. Après le but exceptionnel de Pierre-Emile Højbjerg dans le temps additionnel, Igor (…)",
-    "link": "https://www.footmercato.net/a6865590552328232398-om-le-gros-chambrage-de-paixao-envers-diouf-et-ndayishimiye-apres-le-but-dhojbjerg",
-    "source_url": "https://www.footmercato.net/a6865590552328232398-om-le-gros-chambrage-de-paixao-envers-diouf-et-ndayishimiye-apres-le-but-dhojbjerg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7ed60cd8b8452fec",
-    "published": "2026-12-07T07:07:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825788-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825788-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "38d1d97be3b4f1d5",
@@ -2175,7 +2208,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
+      "checked_at": "2026-12-07T10:29:48.891748+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2214,68 +2247,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "7f110d0d3d26d42d",
-    "title": "Manchester City : Rayan Cherki, le droit à l’erreur",
-    "summary": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
-    "summary_short": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
-    "content": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
-    "paragraphs": [
-      "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot."
-    ],
-    "key_points": [
-      "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot."
-    ],
-    "telegram_summary": "Non, Rayan Cherki n’est pas le nouvel enfant terrible du foot.",
-    "link": "https://www.sofoot.com/articles/manchester-city-rayan-cherki-le-droit-a-lerreur",
-    "source_url": "https://www.sofoot.com/articles/manchester-city-rayan-cherki-le-droit-a-lerreur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7f110d0d3d26d42d",
-    "published": "2026-12-07T05:00:07+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06134237/15504954.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/06134237/15504954.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50586567",
-      "url": "https://www.espn.com/soccer/story/_/id/50586567/rayan-cherki-man-city-goal-napoli-champions-league",
-      "published": "2026-11-24T23:52:03Z",
-      "score": 0.231,
-      "matched_terms": [
-        "cherki",
-        "city",
-        "rayan"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City",
-        "Napoli"
-      ],
-      "athletes": [
-        "Rayan Cherki"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-07T10:10:06.146536+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
