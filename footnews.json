@@ -1,5 +1,71 @@
 [
   {
+    "slug": "4d84b83f228b6102",
+    "title": "Mercato - Real Madrid : Vinicius à nouveau associé à Arsenal, pourquoi doit-il saisir l'opportunité ?",
+    "summary": "Vinicius Jr fait à nouveau l'actualité dans la rubrique des transferts avec un Arsenal qui serait toujours intéressé à l'idée de s'attacher ses services. Pourquoi doit-il saisir l'opportunité ?",
+    "summary_short": "Vinicius Jr fait à nouveau l'actualité dans la rubrique des transferts avec un Arsenal qui serait toujours intéressé à l'idée de s'attacher ses services. Pourquoi doit-il saisir l'opportunité ?",
+    "content": "Vinicius Jr fait à nouveau l'actualité dans la rubrique des transferts avec un Arsenal qui serait toujours intéressé à l'idée de s'attacher ses services. Pourquoi doit-il saisir l'opportunité ?",
+    "paragraphs": [
+      "Vinicius Jr fait à nouveau l'actualité dans la rubrique des transferts avec un Arsenal qui serait toujours intéressé à l'idée de s'attacher ses services. Pourquoi doit-il saisir l'opportunité ?"
+    ],
+    "key_points": [
+      "Vinicius Jr fait à nouveau l'actualité dans la rubrique des transferts avec un Arsenal qui serait toujours intéressé à l'idée de s'attacher ses services.",
+      "Pourquoi doit-il saisir l'opportunité ?"
+    ],
+    "telegram_summary": "Vinicius Jr fait à nouveau l'actualité dans la rubrique des transferts avec un Arsenal qui serait toujours intéressé à l'idée de s'attacher ses services. Pourquoi doit-il saisir l'opportunité ?",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-vinicius-a-nouveau-associe-a-arsenal-pourquoi-doit-il-saisir-lopportunite-1013995",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-vinicius-a-nouveau-associe-a-arsenal-pourquoi-doit-il-saisir-lopportunite-1013995",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d84b83f228b6102",
+    "published": "2026-12-08T17:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013995/412283/1200-L-mercato-real-madrid-vinicius-nouveau-associ-arsenal-pourquoi-doit-il-saisir-l-opportunit.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013995/412283/1200-L-mercato-real-madrid-vinicius-nouveau-associ-arsenal-pourquoi-doit-il-saisir-l-opportunit.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50720518",
+      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
+      "published": "2026-12-08T12:03:08Z",
+      "score": 0.308,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "real",
+        "vinicius"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "4e34312f24490dbd",
     "title": "VfB Stuttgart : Bilel El Khanouss avant le match face au LOSC : \"C'est nous contre tous\"",
     "summary": "Bilel El Khanouss, présent en conférence de presse avant le match face à Lille en Ligue des Champions, assure que Stuttgart a les moyens de se relever, après une large défaite sur la pelouse…",
@@ -123,7 +189,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -133,7 +199,7 @@
   },
   {
     "slug": "fb971ec383316f19",
-    "title": "Athletic Bilbao : Edin Terzić climatise définitivement le PSG pour Nico Williams",
+    "title": "L’Athletic Bilbao climatise définitivement le PSG pour Nico Williams",
     "summary": "Alors que le PSG suivait Nico Williams pour renforcer son attaque cet hiver, Edin Terzić a fermement écarté l’hypothèse d’un départ de l’ailier espagnol de l’Athletic Bilbao.Le Paris Saint-Germain (…)",
     "summary_short": "Alors que le PSG suivait Nico Williams pour renforcer son attaque cet hiver, Edin Terzić a fermement écarté l’hypothèse d’un départ de l’ailier espagnol de l’Athletic Bilbao.Le Paris Saint-Germain (…)",
     "content": "Alors que le PSG suivait Nico Williams pour renforcer son attaque cet hiver, Edin Terzić a fermement écarté l’hypothèse d’un départ de l’ailier espagnol de l’Athletic Bilbao.Le Paris Saint-Germain (…)",
@@ -218,7 +284,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -388,82 +454,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "4ae904fbc3ebcf2c",
-    "title": "Naples dément un départ imminent de Massimiliano Allegri",
-    "summary": "Naples dément fermement les rumeurs d’un départ acté dès mercredi pour Massimiliano Allegri. Selon SportMediaset, le club a qualifié de « fake news » les informations évoquant une réunion post-Bruges, (…)",
-    "summary_short": "Naples dément fermement les rumeurs d’un départ acté dès mercredi pour Massimiliano Allegri. Selon SportMediaset, le club a qualifié de « fake news » les informations évoquant une réunion post-Bruges, (…)",
-    "content": "Naples dément fermement les rumeurs d’un départ acté dès mercredi pour Massimiliano Allegri. Selon SportMediaset, le club a qualifié de « fake news » les informations évoquant une réunion post-Bruges, (…)",
-    "paragraphs": [
-      "Naples dément fermement les rumeurs d’un départ acté dès mercredi pour Massimiliano Allegri. Selon SportMediaset, le club a qualifié de « fake news » les informations évoquant une réunion post-Bruges, (…)"
-    ],
-    "key_points": [
-      "Naples dément fermement les rumeurs d’un départ acté dès mercredi pour Massimiliano Allegri.",
-      "Selon SportMediaset, le club a qualifié de « fake news » les informations évoquant une réunion post-Bruges, (…)"
-    ],
-    "telegram_summary": "Naples dément fermement les rumeurs d’un départ acté dès mercredi pour Massimiliano Allegri. Selon SportMediaset, le club a qualifié de « fake news » les informations évoquant une réunion post-Bruges, (…)",
-    "link": "https://www.footmercato.net/a204520400035564524-naples-dement-un-depart-imminent-de-massimiliano-allegri",
-    "source_url": "https://www.footmercato.net/a204520400035564524-naples-dement-un-depart-imminent-de-massimiliano-allegri",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ae904fbc3ebcf2c",
-    "published": "2026-12-08T13:13:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/allegri-2425.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/allegri-2425.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c3880003c97eb44b",
-    "title": "Le PSG va trancher ce mardi pour son mercato hivernal",
-    "summary": "Alors que le PSG se déplace ce mardi sur la pelouse d’Aston Villa en Ligue des Champions (21h), le club parisien veut aussi profiter de ce déplacement périlleux pour jauger la nécessité de recruter ou (…)",
-    "summary_short": "Alors que le PSG se déplace ce mardi sur la pelouse d’Aston Villa en Ligue des Champions (21h), le club parisien veut aussi profiter de ce déplacement périlleux pour jauger la nécessité de recruter ou (…)",
-    "content": "Alors que le PSG se déplace ce mardi sur la pelouse d’Aston Villa en Ligue des Champions (21h), le club parisien veut aussi profiter de ce déplacement périlleux pour jauger la nécessité de recruter ou (…)",
-    "paragraphs": [
-      "Alors que le PSG se déplace ce mardi sur la pelouse d’Aston Villa en Ligue des Champions (21h), le club parisien veut aussi profiter de ce déplacement périlleux pour jauger la nécessité de recruter ou (…)"
-    ],
-    "key_points": [
-      "Alors que le PSG se déplace ce mardi sur la pelouse d’Aston Villa en Ligue des Champions (21h), le club parisien veut aussi profiter de ce déplacement périlleux pour jauger la nécessité de recruter ou (…)"
-    ],
-    "telegram_summary": "Alors que le PSG se déplace ce mardi sur la pelouse d’Aston Villa en Ligue des Champions (21h), le club parisien veut aussi profiter de ce déplacement périlleux pour jauger la nécessité de recruter ou (…)",
-    "link": "https://www.footmercato.net/a4458305642223084233-le-psg-va-trancher-ce-mardi-pour-son-mercato-hivernal",
-    "source_url": "https://www.footmercato.net/a4458305642223084233-le-psg-va-trancher-ce-mardi-pour-son-mercato-hivernal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3880003c97eb44b",
-    "published": "2026-12-08T13:08:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "b1d3ce030ef72799",
@@ -494,41 +491,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "6004f09486d30720",
-    "title": "Droits TV : le montant proposé par beIN Sports pour la Ligue 1 connu ?",
-    "summary": "La bataille entre Disney+ et beIN Sports pour la Ligue 1 fait toujours autant rage. Le montant offert par la deuxième chaîne nommée serait désormais connu. Le suspense reste entier.",
-    "summary_short": "La bataille entre Disney+ et beIN Sports pour la Ligue 1 fait toujours autant rage. Le montant offert par la deuxième chaîne nommée serait désormais connu. Le suspense reste entier.",
-    "content": "La bataille entre Disney+ et beIN Sports pour la Ligue 1 fait toujours autant rage. Le montant offert par la deuxième chaîne nommée serait désormais connu. Le suspense reste entier.",
-    "paragraphs": [
-      "La bataille entre Disney+ et beIN Sports pour la Ligue 1 fait toujours autant rage. Le montant offert par la deuxième chaîne nommée serait désormais connu. Le suspense reste entier."
-    ],
-    "key_points": [
-      "La bataille entre Disney+ et beIN Sports pour la Ligue 1 fait toujours autant rage.",
-      "Le montant offert par la deuxième chaîne nommée serait désormais connu."
-    ],
-    "telegram_summary": "La bataille entre Disney+ et beIN Sports pour la Ligue 1 fait toujours autant rage. Le montant offert par la deuxième chaîne nommée serait désormais connu. Le suspense reste entier.",
-    "link": "https://www.onzemondial.com/ligue-1/droits-tv-le-montant-propose-par-bein-sports-pour-la-ligue-1-connu-1013912",
-    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-le-montant-propose-par-bein-sports-pour-la-ligue-1-connu-1013912",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6004f09486d30720",
-    "published": "2026-12-08T11:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013912/412265/1200-L-droits-tv-le-montant-propos-par-bein-sports-pour-la-ligue-1-connu.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013912/412265/1200-L-droits-tv-le-montant-propos-par-bein-sports-pour-la-ligue-1-connu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
@@ -730,7 +692,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -828,7 +790,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -837,39 +799,202 @@
     "quality_score": 94
   },
   {
-    "slug": "976e0dec7544921f",
-    "title": "Football: les joueurs de Manchester United bloqués au centre d’entraînement par leurs supporters, la rencontre face à Coventry retardée",
-    "summary": "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement de Carrington.",
-    "summary_short": "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement de Carrington.",
-    "content": "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement de Carrington. Une scène surréaliste qui plonge le club dans une crise encore plus profonde.",
+    "slug": "9f699b03b2b6c9ff",
+    "title": "Bodo/Glimt redoute Florian Thauvin",
+    "summary": "Le RC Lens n’a pas terrorisé grand-monde en Ligue des Champions cette saison, hormis le Slavia Prague, rare équipe à être derrière les Sang-et-Or au classement de la phase de ligue.",
+    "summary_short": "Le RC Lens n’a pas terrorisé grand-monde en Ligue des Champions cette saison, hormis le Slavia Prague, rare équipe à être derrière les Sang-et-Or au classement de la phase de ligue.",
+    "content": "Le RC Lens n’a pas terrorisé grand-monde en Ligue des Champions cette saison, hormis le Slavia Prague, rare équipe à être derrière les Sang-et-Or au classement de la phase de ligue. Pourtant, (…)",
     "paragraphs": [
-      "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement de Carrington. Une scène surréaliste qui plonge le club dans une crise encore plus profonde."
+      "Le RC Lens n’a pas terrorisé grand-monde en Ligue des Champions cette saison, hormis le Slavia Prague, rare équipe à être derrière les Sang-et-Or au classement de la phase de ligue. Pourtant, (…)"
     ],
     "key_points": [
-      "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement",
-      "Une scène surréaliste qui plonge le club dans une crise encore plus profonde."
+      "Le RC Lens n’a pas terrorisé grand-monde en Ligue des Champions cette saison, hormis le Slavia Prague, rare équipe à être derrière les Sang-et-Or au classement de la phase de ligue."
     ],
-    "telegram_summary": "Alors que Manchester United devait disputer son match de championnat face à Coventry ce samedi 5 décembre à Old Trafford, le coup d’envoi a été retardé en raison de la colère des supporters mancuniens qui ont bloqué le car des joueurs au centre d’entraînement de Carrington.",
-    "link": "https://www.rfi.fr/fr/sports/20261205-football-les-joueurs-de-manchester-united-bloqu%C3%A9s-au-centre-d-entra%C3%AEnement-par-leurs-supporters-la-rencontre-face-%C3%A0-coventry-retard%C3%A9",
-    "source_url": "https://www.rfi.fr/fr/sports/20261205-football-les-joueurs-de-manchester-united-bloqu%C3%A9s-au-centre-d-entra%C3%AEnement-par-leurs-supporters-la-rencontre-face-%C3%A0-coventry-retard%C3%A9",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=976e0dec7544921f",
-    "published": "2026-12-05T17:02:36+00:00",
-    "image": "https://s.rfi.fr/media/display/a28a9b62-f0cd-11f1-afac-39135063a4e7/w:1024/p:16x9/AP26339521035471.jpg",
-    "source_image": "https://s.rfi.fr/media/display/a28a9b62-f0cd-11f1-afac-39135063a4e7/w:1024/p:16x9/AP26339521035471.jpg",
+    "telegram_summary": "Le RC Lens n’a pas terrorisé grand-monde en Ligue des Champions cette saison, hormis le Slavia Prague, rare équipe à être derrière les Sang-et-Or au classement de la phase de ligue.",
+    "link": "https://www.footmercato.net/a786591107272774601-bodo-glimt-redoute-florian-thauvin",
+    "source_url": "https://www.footmercato.net/a786591107272774601-bodo-glimt-redoute-florian-thauvin",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f699b03b2b6c9ff",
+    "published": "2026-12-08T17:07:50+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo774941-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo774941-1920x1080.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "RFI"
+      "Foot Mercato"
     ],
-    "quality_score": 86
+    "quality_score": 92
+  },
+  {
+    "slug": "2b881d5d93dd646d",
+    "title": "LOSC : Davide Ancelotti fait le point sur son effectif avant le match de LDC face au VfB Stuttgart",
+    "summary": "Le point sur l'effectif du LOSC avant le match face au VfB Stuttgart (J6 LDC).",
+    "summary_short": "Le point sur l'effectif du LOSC avant le match face au VfB Stuttgart (J6 LDC).",
+    "content": "Le point sur l'effectif du LOSC avant le match face au VfB Stuttgart (J6 LDC).",
+    "paragraphs": [
+      "Le point sur l'effectif du LOSC avant le match face au VfB Stuttgart (J6 LDC)."
+    ],
+    "key_points": [
+      "Le point sur l'effectif du LOSC avant le match face au VfB Stuttgart (J6 LDC)."
+    ],
+    "telegram_summary": "Le point sur l'effectif du LOSC avant le match face au VfB Stuttgart (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-fait-le-point-sur-son-effectif-avant-le-match-de-ldc-face-au-vfb-stuttgart-548411.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-fait-le-point-sur-son-effectif-avant-le-match-de-ldc-face-au-vfb-stuttgart-548411.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2b881d5d93dd646d",
+    "published": "2026-12-08T17:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164047-3712.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164047-3712.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "285c1e0c11a5c8a4",
+    "title": "Les Émirats arabes unis sont prêts à tout perdre pour bloquer la vente de Manchester City",
+    "summary": "Menacé d’une possible vente forcée, Manchester City pourrait voir son modèle de propriété bouleversé. Ses propriétaires émiratis chercheraient plusieurs solutions pour conserver leur influence sur le (…)",
+    "summary_short": "Menacé d’une possible vente forcée, Manchester City pourrait voir son modèle de propriété bouleversé. Ses propriétaires émiratis chercheraient plusieurs solutions pour conserver leur influence sur le (…)",
+    "content": "Menacé d’une possible vente forcée, Manchester City pourrait voir son modèle de propriété bouleversé. Ses propriétaires émiratis chercheraient plusieurs solutions pour conserver leur influence sur le (…)",
+    "paragraphs": [
+      "Menacé d’une possible vente forcée, Manchester City pourrait voir son modèle de propriété bouleversé. Ses propriétaires émiratis chercheraient plusieurs solutions pour conserver leur influence sur le (…)"
+    ],
+    "key_points": [
+      "Menacé d’une possible vente forcée, Manchester City pourrait voir son modèle de propriété bouleversé.",
+      "Ses propriétaires émiratis chercheraient plusieurs solutions pour conserver leur influence sur le (…)"
+    ],
+    "telegram_summary": "Menacé d’une possible vente forcée, Manchester City pourrait voir son modèle de propriété bouleversé. Ses propriétaires émiratis chercheraient plusieurs solutions pour conserver leur influence sur le (…)",
+    "link": "https://www.footmercato.net/a8483690518373435675-les-emirats-arabes-unis-sont-prets-a-tout-perdre-pour-bloquer-la-vente-de-manchester-city",
+    "source_url": "https://www.footmercato.net/a8483690518373435675-les-emirats-arabes-unis-sont-prets-a-tout-perdre-pour-bloquer-la-vente-de-manchester-city",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=285c1e0c11a5c8a4",
+    "published": "2026-12-08T17:02:20+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/scheich-mansour-bin-zayid-al-nahyan.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/scheich-mansour-bin-zayid-al-nahyan.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "3f1f136d1bc32ad6",
+    "title": "Man Utd fan group rules out protest before Leipzig game",
+    "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+    "summary_short": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+    "content": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+    "paragraphs": [
+      "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest."
+    ],
+    "key_points": [
+      "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest."
+    ],
+    "telegram_summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f1f136d1bc32ad6",
+    "published": "2026-12-08T16:59:05+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50721399",
+      "url": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig",
+      "published": "2026-12-08T12:43:15Z",
+      "score": 0.667,
+      "matched_terms": [
+        "game",
+        "group",
+        "leipzig",
+        "protest"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "22668c0f25bf8046",
+    "title": "OGC Nice : Laurent Abergel franchit une nouvelle étape dans sa rééducation",
+    "summary": "Laurent Abergel, le milieu de terrain de l'OGC Nice, a repris la course.",
+    "summary_short": "Laurent Abergel, le milieu de terrain de l'OGC Nice, a repris la course.",
+    "content": "Laurent Abergel, le milieu de terrain de l'OGC Nice, a repris la course.",
+    "paragraphs": [
+      "Laurent Abergel, le milieu de terrain de l'OGC Nice, a repris la course."
+    ],
+    "key_points": [
+      "Laurent Abergel, le milieu de terrain de l'OGC Nice, a repris la course."
+    ],
+    "telegram_summary": "Laurent Abergel, le milieu de terrain de l'OGC Nice, a repris la course.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-laurent-abergel-franchit-une-nouvelle-etape-dans-sa-reeducation-548408.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-laurent-abergel-franchit-une-nouvelle-etape-dans-sa-reeducation-548408.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=22668c0f25bf8046",
+    "published": "2026-12-08T16:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260207205340-1778.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260207205340-1778.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "0dc329d3ac546353",
@@ -1166,7 +1291,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1669,7 +1794,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1871,7 +1996,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2139,7 +2264,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
+      "checked_at": "2026-12-08T17:10:19.082700+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2180,67 +2305,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "3f1f136d1bc32ad6",
-    "title": "Man Utd fan group rules out protest before Leipzig game",
-    "summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-    "summary_short": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-    "content": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-    "paragraphs": [
-      "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest."
-    ],
-    "key_points": [
-      "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest."
-    ],
-    "telegram_summary": "Manchester United supporters' group RetroReds1878 said they will not demonstrate at the club's Carrington training ground on Tuesday evening but will continue to campaign against the club's ownership through peaceful protest.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cjg46pz317nro?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f1f136d1bc32ad6",
-    "published": "2026-12-08T13:07:35+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f916/live/dbed9590-f306-11f1-b77b-4144a083dc41.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50721399",
-      "url": "https://www.espn.com/soccer/story/_/id/50721399/man-united-fan-group-protest-leipzig",
-      "published": "2026-12-08T12:43:15Z",
-      "score": 0.667,
-      "matched_terms": [
-        "game",
-        "group",
-        "leipzig",
-        "protest"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T16:41:19.665318+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "c719c9feae83f9a0",
@@ -2309,39 +2373,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "533240cd4eae669a",
-    "title": "Ligue des champions : ancien de Manchester City, Rodri peut-il permettre au FC Barcelone de passer un cap en Ligue des champions ?",
-    "summary": "Ou faut-il sauver le soldat Rodri ?",
-    "summary_short": "Ou faut-il sauver le soldat Rodri ?",
-    "content": "Ou faut-il sauver le soldat Rodri ?",
-    "paragraphs": [
-      "Ou faut-il sauver le soldat Rodri ?"
-    ],
-    "key_points": [
-      "Ou faut-il sauver le soldat Rodri ?"
-    ],
-    "telegram_summary": "Ou faut-il sauver le soldat Rodri ?",
-    "link": "https://www.sofoot.com/articles/ligue-des-champions-ancien-de-manchester-city-rodri-peut-il-permettre-au-fc-barcelone-de-passer-un-cap-en-ligue-des-champions",
-    "source_url": "https://www.sofoot.com/articles/ligue-des-champions-ancien-de-manchester-city-rodri-peut-il-permettre-au-fc-barcelone-de-passer-un-cap-en-ligue-des-champions",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=533240cd4eae669a",
-    "published": "2026-12-08T12:30:58+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08105543/15513364.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08105543/15513364.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
