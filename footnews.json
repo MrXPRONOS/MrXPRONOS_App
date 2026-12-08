@@ -55,7 +55,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -120,7 +120,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -323,7 +323,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -482,7 +482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -921,7 +921,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1019,7 +1019,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1095,6 +1095,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "7616ea8136b1ce45",
+    "title": "The best goals from round two of the FA Cup",
+    "summary": "Watch the best goals from round two of the FA Cup.",
+    "summary_short": "Watch the best goals from round two of the FA Cup.",
+    "content": "Watch the best goals from round two of the FA Cup.",
+    "paragraphs": [
+      "Watch the best goals from round two of the FA Cup."
+    ],
+    "key_points": [
+      "Watch the best goals from round two of the FA Cup."
+    ],
+    "telegram_summary": "Watch the best goals from round two of the FA Cup.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cw0740zv05x4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7616ea8136b1ce45",
+    "published": "2026-12-07T23:59:39+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63c0/live/45f29690-f1ca-11f1-a094-5fdc692f3e33.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/63c0/live/45f29690-f1ca-11f1-a094-5fdc692f3e33.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "cb5a5c83edbfefc9",
@@ -1350,7 +1384,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1859,7 +1893,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2095,7 +2129,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2291,7 +2325,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
+      "checked_at": "2026-12-08T00:10:25.502564+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2333,64 +2367,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "0f716a11335399d0",
-    "title": "Real Madrid : Mbappé toujours incertain, Konaté de retour… le point sur les absents avant Arsenal",
-    "summary": "À quelques jours du choc face à Arsenal en Ligue des champions, le Real Madrid doit composer avec plusieurs incertitudes, notamment autour de Kylian Mbappé, tandis qu'Ibrahima Konaté se rapproche d'un retour.",
-    "summary_short": "À quelques jours du choc face à Arsenal en Ligue des champions, le Real Madrid doit composer avec plusieurs incertitudes, notamment autour de Kylian Mbappé, tandis qu'Ibrahima Konaté se rapproche d'un retour.",
-    "content": "À quelques jours du choc face à Arsenal en Ligue des champions, le Real Madrid doit composer avec plusieurs incertitudes, notamment autour de Kylian Mbappé, tandis qu'Ibrahima Konaté se rapproche d'un retour.",
-    "paragraphs": [
-      "À quelques jours du choc face à Arsenal en Ligue des champions, le Real Madrid doit composer avec plusieurs incertitudes, notamment autour de Kylian Mbappé, tandis qu'Ibrahima Konaté se rapproche d'un retour."
-    ],
-    "key_points": [
-      "À quelques jours du choc face à Arsenal en Ligue des champions, le Real Madrid doit composer avec plusieurs incertitudes, notamment autour de Kylian Mbappé, tandis qu'Ibrahima Konaté se rapproche d'un retour."
-    ],
-    "telegram_summary": "À quelques jours du choc face à Arsenal en Ligue des champions, le Real Madrid doit composer avec plusieurs incertitudes, notamment autour de Kylian Mbappé, tandis qu'Ibrahima Konaté se rapproche d'un retour.",
-    "link": "https://www.onzemondial.com/real-madrid-mbappe-toujours-incertain-konate-de-retour-le-point-sur-les-absents-avant-arsenal-1013783",
-    "source_url": "https://www.onzemondial.com/real-madrid-mbappe-toujours-incertain-konate-de-retour-le-point-sur-les-absents-avant-arsenal-1013783",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f716a11335399d0",
-    "published": "2026-12-07T18:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013783/412234/1200-L-real-madrid-mbapp-toujours-incertain-konat-de-retour-le-point-sur-les-absents-avant-arsenal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013783/412234/1200-L-real-madrid-mbapp-toujours-incertain-konat-de-retour-le-point-sur-les-absents-avant-arsenal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "point",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T00:00:36.055891+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
