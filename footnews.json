@@ -1,5 +1,140 @@
 [
   {
+    "slug": "535d369fb1c0d4ed",
+    "title": "Nice : les deux auteurs des propos racistes au Vélodrome écartés du club",
+    "summary": "L’OGC Nice a annoncé ce mardi matin le départ de Frédéric Braquet, référent supporters du club, et de Patrick Vallauri, dirigeant d’une société de sécurité privée. Les deux hommes étaient à l’origine (…)",
+    "summary_short": "L’OGC Nice a annoncé ce mardi matin le départ de Frédéric Braquet, référent supporters du club, et de Patrick Vallauri, dirigeant d’une société de sécurité privée. Les deux hommes étaient à l’origine (…)",
+    "content": "L’OGC Nice a annoncé ce mardi matin le départ de Frédéric Braquet, référent supporters du club, et de Patrick Vallauri, dirigeant d’une société de sécurité privée. Les deux hommes étaient à l’origine (…)",
+    "paragraphs": [
+      "L’OGC Nice a annoncé ce mardi matin le départ de Frédéric Braquet, référent supporters du club, et de Patrick Vallauri, dirigeant d’une société de sécurité privée. Les deux hommes étaient à l’origine (…)"
+    ],
+    "key_points": [
+      "L’OGC Nice a annoncé ce mardi matin le départ de Frédéric Braquet, référent supporters du club, et de Patrick Vallauri, dirigeant d’une société de sécurité privée.",
+      "Les deux hommes étaient à l’origine (…)"
+    ],
+    "telegram_summary": "L’OGC Nice a annoncé ce mardi matin le départ de Frédéric Braquet, référent supporters du club, et de Patrick Vallauri, dirigeant d’une société de sécurité privée. Les deux hommes étaient à l’origine (…)",
+    "link": "https://www.footmercato.net/a346622452010778728-nice-les-deux-auteurs-des-propos-racistes-au-velodrome-ecartes-du-club",
+    "source_url": "https://www.footmercato.net/a346622452010778728-nice-les-deux-auteurs-des-propos-racistes-au-velodrome-ecartes-du-club",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=535d369fb1c0d4ed",
+    "published": "2026-12-08T10:33:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nice-65169d6ea47f4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nice-65169d6ea47f4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ce43630933288bb0",
+    "title": "Arsenal annonce la prolongation de Declan Rice",
+    "summary": "Là où la presse britannique évoquait ces derniers jours un accord jusqu’en 2031, Arsenal vient de mettre fin au suspense en officialisant la prolongation de Declan Rice. Et selon la BBC Sport, ce bail (…)",
+    "summary_short": "Là où la presse britannique évoquait ces derniers jours un accord jusqu’en 2031, Arsenal vient de mettre fin au suspense en officialisant la prolongation de Declan Rice. Et selon la BBC Sport, ce bail (…)",
+    "content": "Là où la presse britannique évoquait ces derniers jours un accord jusqu’en 2031, Arsenal vient de mettre fin au suspense en officialisant la prolongation de Declan Rice. Et selon la BBC Sport, ce bail (…)",
+    "paragraphs": [
+      "Là où la presse britannique évoquait ces derniers jours un accord jusqu’en 2031, Arsenal vient de mettre fin au suspense en officialisant la prolongation de Declan Rice. Et selon la BBC Sport, ce bail (…)"
+    ],
+    "key_points": [
+      "Là où la presse britannique évoquait ces derniers jours un accord jusqu’en 2031, Arsenal vient de mettre fin au suspense en officialisant la prolongation de Declan Rice."
+    ],
+    "telegram_summary": "Là où la presse britannique évoquait ces derniers jours un accord jusqu’en 2031, Arsenal vient de mettre fin au suspense en officialisant la prolongation de Declan Rice. Et selon la BBC Sport, ce bail (…)",
+    "link": "https://www.footmercato.net/a4176677617721196745-arsenal-annonce-la-prolongation-de-declan-rice",
+    "source_url": "https://www.footmercato.net/a4176677617721196745-arsenal-annonce-la-prolongation-de-declan-rice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce43630933288bb0",
+    "published": "2026-12-08T10:20:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/declan-rice-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/declan-rice-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50712363",
+      "url": "https://www.espn.com/soccer/story/_/id/50712363/arsenal-declan-rice-premier-league-season-hardest",
+      "published": "2026-12-07T10:47:01Z",
+      "score": 0.3,
+      "matched_terms": [
+        "arsenal",
+        "declan",
+        "rice"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal"
+      ],
+      "athletes": [
+        "Declan Rice"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "2c6843f77f327adc",
+    "title": "Saluts fascistes, \"Mussolini\" : nouveau dérapage des ultras de la Lazio",
+    "summary": "“Mussolini”, le bras tendu : voilà comment des supporters de la Lazio ont célébré un but de Romano Floriani Mussolini, dimanche 6 décembre au Stadio Olimpico à Rome. Ce buteur de l’équipe est l’arrière petit-fils du dictateur fasciste Benito Mussolini.",
+    "summary_short": "“Mussolini”, le bras tendu : voilà comment des supporters de la Lazio ont célébré un but de Romano Floriani Mussolini, dimanche 6 décembre au Stadio Olimpico à Rome. Ce buteur de l’équipe est l’arrière petit-fils du dictateur fasciste Benito Mussolini.",
+    "content": "“Mussolini”, le bras tendu : voilà comment des supporters de la Lazio ont célébré un but de Romano Floriani Mussolini, dimanche 6 décembre au Stadio Olimpico à Rome. Ce buteur de l’équipe est l’arrière petit-fils du dictateur fasciste Benito Mussolini. Le joueur avait pourtant pris soin de n’inscrire que son prénom sur son flocage pour éviter toute référence polémique. Un nouveau dérapage antisémite des ultras de la Lazio qui n’en sont pas à leur premier acte antisémite et racist",
+    "paragraphs": [
+      "“Mussolini”, le bras tendu : voilà comment des supporters de la Lazio ont célébré un but de Romano Floriani Mussolini, dimanche 6 décembre au Stadio Olimpico à Rome. Ce buteur de l’équipe est l’arrière petit-fils du dictateur fasciste Benito Mussolini. Le joueur avait pourtant pris soin de n’inscrire que son prénom sur son flocage pour éviter toute référence polémique.",
+      "Un nouveau dérapage antisémite des ultras de la Lazio qui n’en sont pas à leur premier acte antisémite et racist"
+    ],
+    "key_points": [
+      "“Mussolini”, le bras tendu : voilà comment des supporters de la Lazio ont célébré un but de Romano Floriani Mussolini, dimanche 6 décembre au Stadio Olimpico à Rome.",
+      "Ce buteur de l’équipe est l’arrière petit-fils du dictateur fasciste Benito Mussolini.",
+      "Le joueur avait pourtant pris soin de n’inscrire que son prénom sur son flocage pour éviter toute référence polémique.",
+      "Un nouveau dérapage antisémite des ultras de la Lazio qui n’en sont pas à leur premier acte antisémite et racist"
+    ],
+    "telegram_summary": "“Mussolini”, le bras tendu : voilà comment des supporters de la Lazio ont célébré un but de Romano Floriani Mussolini, dimanche 6 décembre au Stadio Olimpico à Rome. Ce buteur de l’équipe est l’arrière petit-fils du dictateur fasciste Benito Mussolini.",
+    "link": "https://www.franceinfo.fr/sports/foot/saluts-fascistes-mussolini-nouveau-derapage-des-ultras-de-la-lazio_8319795.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/saluts-fascistes-mussolini-nouveau-derapage-des-ultras-de-la-lazio_8319795.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c6843f77f327adc",
+    "published": "2026-12-08T10:05:10+00:00",
+    "image": "https://www.franceinfo.fr/pictures/J29Im_LAz33EsR70IwTG8NpRbZc/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/08/6b17d621dc462029998828.png",
+    "source_image": "https://www.franceinfo.fr/pictures/J29Im_LAz33EsR70IwTG8NpRbZc/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/08/6b17d621dc462029998828.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
     "slug": "bee4a5519a613378",
     "title": "FC Barcelone-Manchester City : les compositions probables de ce choc de la 6ème journée de Ligue des champions",
     "summary": "Le Spotify Camp Nou accueille une affiche de prestige ce mardi soir. Le FC Barcelone reçoit Manchester City pour la 6ème journée de la phase de ligue de Ligue des champions. Les Catalans peuvent consolider leur position dans le Top 4 et se rapprocher ainsi d'une qualification directe pour les huitièmes de finale.",
@@ -128,7 +263,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -329,7 +464,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -563,7 +698,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -661,7 +796,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -739,6 +874,40 @@
     "quality_score": 82
   },
   {
+    "slug": "bd3faaa10a83fcb4",
+    "title": "OGC Nice : Le club se sépare des deux auteurs de la vidéo raciste tournée au Vélodrome (officiel)",
+    "summary": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
+    "summary_short": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
+    "content": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
+    "paragraphs": [
+      "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée."
+    ],
+    "key_points": [
+      "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée."
+    ],
+    "telegram_summary": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-548371.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-548371.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd3faaa10a83fcb4",
+    "published": "2026-12-08T10:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220651-3310.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220651-3310.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "fe28f64bcb49bc99",
     "title": "OM : Jérôme Rothen et Christophe Dugarry scandalisés par la vidéo raciste tournée au Vélodrome",
     "summary": "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club.",
@@ -805,6 +974,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "7748b47b98a43707",
+    "title": "Nice vire les deux personnes accusées d'injures racistes contre l'OM",
+    "summary": "L'OGC Nice a publié un communiqué ce mardi matin contre les deux personnes accusées d'injures racistes dimanche soir au Vélodrome contre l'Olympique de Marseille (1-0).",
+    "summary_short": "L'OGC Nice a publié un communiqué ce mardi matin contre les deux personnes accusées d'injures racistes dimanche soir au Vélodrome contre l'Olympique de Marseille (1-0).",
+    "content": "L'OGC Nice a publié un communiqué ce mardi matin contre les deux personnes accusées d'injures racistes dimanche soir au Vélodrome contre l'Olympique de Marseille (1-0).",
+    "paragraphs": [
+      "L'OGC Nice a publié un communiqué ce mardi matin contre les deux personnes accusées d'injures racistes dimanche soir au Vélodrome contre l'Olympique de Marseille (1-0)."
+    ],
+    "key_points": [
+      "L'OGC Nice a publié un communiqué ce mardi matin contre les deux personnes accusées d'injures racistes dimanche soir au Vélodrome contre l'Olympique de Marseille (1-0)."
+    ],
+    "telegram_summary": "L'OGC Nice a publié un communiqué ce mardi matin contre les deux personnes accusées d'injures racistes dimanche soir au Vélodrome contre l'Olympique de Marseille (1-0).",
+    "link": "https://www.onzemondial.com/ligue-1/nice-vire-les-deux-personnes-accusees-dinjures-racistes-contre-lom-1013926",
+    "source_url": "https://www.onzemondial.com/ligue-1/nice-vire-les-deux-personnes-accusees-dinjures-racistes-contre-lom-1013926",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7748b47b98a43707",
+    "published": "2026-12-08T10:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013926/412268/1200-L-nice-vire-les-deux-personnes-accuses-d-injures-racistes-contre-l-om.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013926/412268/1200-L-nice-vire-les-deux-personnes-accuses-d-injures-racistes-contre-l-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "b6cdbd4115621a2f",
@@ -1099,7 +1302,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1328,7 +1531,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1841,7 +2044,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2007,7 +2210,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T10:09:59.699040+00:00"
+      "checked_at": "2026-12-08T10:40:06.445731+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2117,178 +2320,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "a6cf4f6ad0f41790",
-    "title": "Droits TV : nouveau conseil d’administration prévu ce mardi",
-    "summary": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Après une nouvelle réunion infructueuse lundi, la LFP ne compte pas en rester là. Selon les dernières informations de RMC, un nouveau conseil (…)",
-    "summary_short": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Après une nouvelle réunion infructueuse lundi, la LFP ne compte pas en rester là. Selon les dernières informations de RMC, un nouveau conseil (…)",
-    "content": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Après une nouvelle réunion infructueuse lundi, la LFP ne compte pas en rester là. Selon les dernières informations de RMC, un nouveau conseil (…)",
-    "paragraphs": [
-      "Le feuilleton des droits TV de la Ligue 1 se poursuit. Après une nouvelle réunion infructueuse lundi, la LFP ne compte pas en rester là. Selon les dernières informations de RMC, un nouveau conseil (…)"
-    ],
-    "key_points": [
-      "Le feuilleton des droits TV de la Ligue 1 se poursuit.",
-      "Après une nouvelle réunion infructueuse lundi, la LFP ne compte pas en rester là.",
-      "Selon les dernières informations de RMC, un nouveau conseil (…)"
-    ],
-    "telegram_summary": "Le feuilleton des droits TV de la Ligue 1 se poursuit. Après une nouvelle réunion infructueuse lundi, la LFP ne compte pas en rester là. Selon les dernières informations de RMC, un nouveau conseil (…)",
-    "link": "https://www.footmercato.net/a174916626398940041-droits-tv-enfin-un-denouement-ce-mardi",
-    "source_url": "https://www.footmercato.net/a174916626398940041-droits-tv-enfin-un-denouement-ce-mardi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a6cf4f6ad0f41790",
-    "published": "2026-12-08T06:54:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "08027a5b37231e2c",
-    "title": "Pochettino's attacking tactics need time but early signs impressive",
-    "summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "summary_short": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "content": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "paragraphs": [
-      "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?"
-    ],
-    "key_points": [
-      "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?"
-    ],
-    "telegram_summary": "Manchester United's Premier League win against Coventry was their best performance under Mauricio Pochettino - so what did he do differently?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwj3k78d4pepo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08027a5b37231e2c",
-    "published": "2026-12-08T06:50:32+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5beb/live/b45d6f80-f24a-11f1-9dd6-fbf6818d6ef3.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5beb/live/b45d6f80-f24a-11f1-9dd6-fbf6818d6ef3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "038e05f5960a4263",
-    "title": "LDC : Aston Villa - PSG : les prédictions d'Opta",
-    "summary": "Le PSG retrouve Aston Villa lors de la 6ème journée de phase régulière de Ligue des Champions ce mardi soir.",
-    "summary_short": "Le PSG retrouve Aston Villa lors de la 6ème journée de phase régulière de Ligue des Champions ce mardi soir.",
-    "content": "Le PSG retrouve Aston Villa lors de la 6ème journée de phase régulière de Ligue des Champions ce mardi soir.",
-    "paragraphs": [
-      "Le PSG retrouve Aston Villa lors de la 6ème journée de phase régulière de Ligue des Champions ce mardi soir."
-    ],
-    "key_points": [
-      "Le PSG retrouve Aston Villa lors de la 6ème journée de phase régulière de Ligue des Champions ce mardi soir."
-    ],
-    "telegram_summary": "Le PSG retrouve Aston Villa lors de la 6ème journée de phase régulière de Ligue des Champions ce mardi soir.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-les-predictions-d-opta-548162.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-les-predictions-d-opta-548162.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=038e05f5960a4263",
-    "published": "2026-12-08T06:45:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hYln21h5OqNUz4smm/x480",
-    "source_image": "https://s1.dmcdn.net/v/hYln21h5OqNUz4smm/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "84c08b4f0a865b67",
-    "title": "Manchester City : les recrues estivales sont heureuses",
-    "summary": "L’été dernier, Manchester City a dépensé 526 M€ pour recruter Ayyoub Bouaddi, Enzo Fernández, Elliot Anderson, Iliman Ndiaye ou encore Allan. Mais depuis que le club a été officiellement accusé par la (…)",
-    "summary_short": "L’été dernier, Manchester City a dépensé 526 M€ pour recruter Ayyoub Bouaddi, Enzo Fernández, Elliot Anderson, Iliman Ndiaye ou encore Allan. Mais depuis que le club a été officiellement accusé par la (…)",
-    "content": "L’été dernier, Manchester City a dépensé 526 M€ pour recruter Ayyoub Bouaddi, Enzo Fernández, Elliot Anderson, Iliman Ndiaye ou encore Allan. Mais depuis que le club a été officiellement accusé par la (…)",
-    "paragraphs": [
-      "L’été dernier, Manchester City a dépensé 526 M€ pour recruter Ayyoub Bouaddi, Enzo Fernández, Elliot Anderson, Iliman Ndiaye ou encore Allan. Mais depuis que le club a été officiellement accusé par la (…)"
-    ],
-    "key_points": [
-      "L’été dernier, Manchester City a dépensé 526 M€ pour recruter Ayyoub Bouaddi, Enzo Fernández, Elliot Anderson, Iliman Ndiaye ou encore Allan.",
-      "Mais depuis que le club a été officiellement accusé par la (…)"
-    ],
-    "telegram_summary": "L’été dernier, Manchester City a dépensé 526 M€ pour recruter Ayyoub Bouaddi, Enzo Fernández, Elliot Anderson, Iliman Ndiaye ou encore Allan. Mais depuis que le club a été officiellement accusé par la (…)",
-    "link": "https://www.footmercato.net/a1370831113570378699-manchester-city-les-recrues-estivales-sont-heureuses",
-    "source_url": "https://www.footmercato.net/a1370831113570378699-manchester-city-les-recrues-estivales-sont-heureuses",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84c08b4f0a865b67",
-    "published": "2026-12-08T06:40:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enzo-maresca-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enzo-maresca-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9257481939a99a99",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx2egldd042o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9257481939a99a99",
-    "published": "2026-12-08T06:35:17+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
