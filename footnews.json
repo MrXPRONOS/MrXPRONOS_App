@@ -55,7 +55,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -120,7 +120,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -323,7 +323,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -482,7 +482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -921,7 +921,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1019,7 +1019,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1095,6 +1095,110 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "ae500343a2084e77",
+    "title": "Zaïre-Emery, Mayulu, Zabarnyi, Godts… les nouveaux leaders d’un PSG bricolé attendus de pied ferme contre Aston Villa en Ligue des champions",
+    "summary": "Paris doit se trouver de nouveaux cadres.",
+    "summary_short": "Paris doit se trouver de nouveaux cadres.",
+    "content": "Paris doit se trouver de nouveaux cadres.",
+    "paragraphs": [
+      "Paris doit se trouver de nouveaux cadres."
+    ],
+    "key_points": [
+      "Paris doit se trouver de nouveaux cadres."
+    ],
+    "telegram_summary": "Paris doit se trouver de nouveaux cadres.",
+    "link": "https://www.sofoot.com/articles/zaire-emery-mayulu-zabarnyi-godts-les-nouveaux-leaders-dun-psg-bricole-attendus-de-pied-ferme-contre-aston-villa-en-ligue-des-champions",
+    "source_url": "https://www.sofoot.com/articles/zaire-emery-mayulu-zabarnyi-godts-les-nouveaux-leaders-dun-psg-bricole-attendus-de-pied-ferme-contre-aston-villa-en-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ae500343a2084e77",
+    "published": "2026-12-08T05:00:38+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/07190725/ICONSPORT_381188_0196-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/07190725/ICONSPORT_381188_0196-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "a82f03cc7ef51415",
+    "title": "Senny Mayulu, l’éclosion d’un Titi qui tombe à pic pour le PSG avant d'affronter Aston Villa en Ligue des champions",
+    "summary": "A 20 ans, le natif du Blanc-Mesnil brille avec les doubles champions d'Europe, qui affrontent Aston Villa, mardi, en Ligue des champions.",
+    "summary_short": "A 20 ans, le natif du Blanc-Mesnil brille avec les doubles champions d'Europe, qui affrontent Aston Villa, mardi, en Ligue des champions.",
+    "content": "A 20 ans, le natif du Blanc-Mesnil brille avec les doubles champions d'Europe, qui affrontent Aston Villa, mardi, en Ligue des champions.",
+    "paragraphs": [
+      "A 20 ans, le natif du Blanc-Mesnil brille avec les doubles champions d'Europe, qui affrontent Aston Villa, mardi, en Ligue des champions."
+    ],
+    "key_points": [
+      "A 20 ans, le natif du Blanc-Mesnil brille avec les doubles champions d'Europe, qui affrontent Aston Villa, mardi, en Ligue des champions."
+    ],
+    "telegram_summary": "A 20 ans, le natif du Blanc-Mesnil brille avec les doubles champions d'Europe, qui affrontent Aston Villa, mardi, en Ligue des champions.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/senny-mayulu-l-eclosion-d-un-titi-qui-tombe-a-pic-pour-le-psg-avant-d-affronter-aston-villa-en-ligue-des-champions_8318448.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/senny-mayulu-l-eclosion-d-un-titi-qui-tombe-a-pic-pour-le-psg-avant-d-affronter-aston-villa-en-ligue-des-champions_8318448.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a82f03cc7ef51415",
+    "published": "2026-12-08T05:00:01+00:00",
+    "image": "https://www.franceinfo.fr/pictures/886PmgSHaLVR2d6TsfHUUpCOLFg/0x0:4320x2430/432x243/filters:format(jpg)/2026/12/07/6b16c256711c1584233299.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/886PmgSHaLVR2d6TsfHUUpCOLFg/0x0:4320x2430/432x243/filters:format(jpg)/2026/12/07/6b16c256711c1584233299.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "608787a3b1cbe8cf",
+    "title": "Aston Villa-PSG : chaîne TV, streaming… À quelle heure et où suivre le 6ème rendez-vous européen des Parisiens ?",
+    "summary": "Le Paris Saint-Germain retrouve ce mardi soir la scène continentale avec un déplacement en Angleterre, à Birmingham, pour y défier Aston Villa, à l'occasion de la sixième journée de la phase de ligue de Ligue des champions.",
+    "summary_short": "Le Paris Saint-Germain retrouve ce mardi soir la scène continentale avec un déplacement en Angleterre, à Birmingham, pour y défier Aston Villa, à l'occasion de la sixième journée de la phase de ligue de Ligue des champions.",
+    "content": "Le Paris Saint-Germain retrouve ce mardi soir la scène continentale avec un déplacement en Angleterre, à Birmingham, pour y défier Aston Villa, à l'occasion de la sixième journée de la phase de ligue de Ligue des champions. 2èmes au classement, les champions d’Europe auront pour objectif de faire un pas supplémentaire vers une qualification directe. Les Villans, actuellement 11èmes, auront quant à eux l'occasion de se rapprocher des huit premières places qualificatives.",
+    "paragraphs": [
+      "Le Paris Saint-Germain retrouve ce mardi soir la scène continentale avec un déplacement en Angleterre, à Birmingham, pour y défier Aston Villa, à l'occasion de la sixième journée de la phase de ligue de Ligue des champions. 2èmes au classement, les champions d’Europe auront pour objectif de faire un pas supplémentaire vers une qualification directe. Les Villans, actuellement 11èmes, auront quant à eux l'occasion de se rapprocher des huit premières places qualificatives."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain retrouve ce mardi soir la scène continentale avec un déplacement en Angleterre, à Birmingham, pour y défier Aston Villa, à l'occasion de la sixième journée de la phase de ligue de Ligue des champions.",
+      "2èmes au classement, les champions d’Europe auront pour objectif de faire un pas supplémentaire vers une qualification directe.",
+      "Les Villans, actuellement 11èmes, auront quant à eux l'occasion de se rapprocher des huit premières places qualificatives."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain retrouve ce mardi soir la scène continentale avec un déplacement en Angleterre, à Birmingham, pour y défier Aston Villa, à l'occasion de la sixième journée de la phase de ligue de Ligue des champions.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-6eme-rendez-vous-europeen-des-parisiens-1012725",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-6eme-rendez-vous-europeen-des-parisiens-1012725",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=608787a3b1cbe8cf",
+    "published": "2026-12-08T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012725/411972/1200-L-aston-villa-psg-chane-tv-streaming-quelle-heure-et-o-suivre-le-6me-rendez-vous-europen-des-parisiens.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012725/411972/1200-L-aston-villa-psg-chane-tv-streaming-quelle-heure-et-o-suivre-le-6me-rendez-vous-europen-des-parisiens.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "7616ea8136b1ce45",
@@ -1384,7 +1488,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1893,7 +1997,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2129,7 +2233,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
+      "checked_at": "2026-12-08T05:10:28.752006+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2234,134 +2338,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e84bd0e40744fbe4",
-    "title": "Droits TV de Ligue 1 : il va falloir patienter, Disney+ et beIN Sports n’ont pas trouvé d’accord",
-    "summary": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
-    "summary_short": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
-    "content": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
-    "paragraphs": [
-      "Rien ne sert de courir, mais il faudrait quand même accélérer."
-    ],
-    "key_points": [
-      "Rien ne sert de courir, mais il faudrait quand même accélérer."
-    ],
-    "telegram_summary": "Rien ne sert de courir, mais il faudrait quand même accélérer.",
-    "link": "https://www.sofoot.com/breves/droits-tv-de-ligue-1-il-va-falloir-patienter-disney-et-bein-sports-nont-pas-trouve-daccord",
-    "source_url": "https://www.sofoot.com/breves/droits-tv-de-ligue-1-il-va-falloir-patienter-disney-et-bein-sports-nont-pas-trouve-daccord",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e84bd0e40744fbe4",
-    "published": "2026-12-07T18:40:53+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/07/28210235/ICONSPORT_259996_0136-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/07/28210235/ICONSPORT_259996_0136-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "d7b4d63b7410b1b7",
-    "title": "The unexpected and surprising details in the 958-page Man City document",
-    "summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-    "summary_short": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-    "content": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-    "paragraphs": [
-      "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
-    ],
-    "key_points": [
-      "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details."
-    ],
-    "telegram_summary": "The independent commission's report into Manchester City's financial breaches stretched over 958 pages - and hidden within it are some startling details.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckvg241m46y5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7b4d63b7410b1b7",
-    "published": "2026-12-07T18:37:10+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2538/live/75119ab0-f266-11f1-96a0-edd3735fea89.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2538/live/75119ab0-f266-11f1-96a0-edd3735fea89.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50712517",
-      "url": "https://www.espn.com/soccer/story/_/id/50712517/roberto-mancini-man-city-premier-league",
-      "published": "2026-12-07T10:09:10Z",
-      "score": 0.222,
-      "matched_terms": [
-        "city",
-        "page"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T04:40:22.520664+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "a687c146e295e399",
-    "title": "Droits TV : la LFP n’arrive pas à trancher entre beIN Sports et Disney+ !",
-    "summary": "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1. La LFP ne tranchera donc pas ce lundi soir (…)",
-    "summary_short": "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1. La LFP ne tranchera donc pas ce lundi soir (…)",
-    "content": "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1. La LFP ne tranchera donc pas ce lundi soir (…)",
-    "paragraphs": [
-      "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1. La LFP ne tranchera donc pas ce lundi soir (…)"
-    ],
-    "key_points": [
-      "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1.",
-      "La LFP ne tranchera donc pas ce lundi soir (…)"
-    ],
-    "telegram_summary": "Malgré les nouvelles offres à la hausse de Disney+ et beIN Sports, les discussions se poursuivent avec les deux diffuseurs pour les droits TV de la Ligue 1. La LFP ne tranchera donc pas ce lundi soir (…)",
-    "link": "https://www.footmercato.net/a4225300110209984077-droits-tv-la-lfp-narrive-pas-a-trancher-entre-bein-sports-et-disney",
-    "source_url": "https://www.footmercato.net/a4225300110209984077-droits-tv-la-lfp-narrive-pas-a-trancher-entre-bein-sports-et-disney",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a687c146e295e399",
-    "published": "2026-12-07T18:27:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumfive352358-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumfive352358-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
