@@ -55,7 +55,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -120,7 +120,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -323,7 +323,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -482,7 +482,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -921,7 +921,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1019,7 +1019,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1095,6 +1095,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "cb5a5c83edbfefc9",
+    "title": "VAR dominates narrative in cup final dress rehearsal",
+    "summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+    "summary_short": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+    "content": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+    "paragraphs": [
+      "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run."
+    ],
+    "key_points": [
+      "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run."
+    ],
+    "telegram_summary": "All eyes were on the big calls at Easter Road as Rangers edged Hibernian in the Scottish League Cup final dry run.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwj3k76xrgzno?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb5a5c83edbfefc9",
+    "published": "2026-12-07T23:37:34+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2adb/live/c6e81cc0-f297-11f1-ba82-438fb2deb8de.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2adb/live/c6e81cc0-f297-11f1-ba82-438fb2deb8de.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "e0f15487c538587b",
@@ -1199,6 +1233,40 @@
     "quality_score": 80
   },
   {
+    "slug": "c268143bab5aae97",
+    "title": "I'm A Celebrity winner crowned in series final featuring Rooney",
+    "summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+    "summary_short": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+    "content": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+    "paragraphs": [
+      "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle."
+    ],
+    "key_points": [
+      "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle."
+    ],
+    "telegram_summary": "Leigh Francis, Chloe Burrows and Wayne Rooney did battle to be crowned king or queen of the jungle.",
+    "link": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cm8x07r10gd4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c268143bab5aae97",
+    "published": "2026-12-07T22:47:03+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3faa/live/542b5cf0-f266-11f1-96a0-edd3735fea89.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3faa/live/542b5cf0-f266-11f1-96a0-edd3735fea89.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "c87af162ebab2dee",
     "title": "PSG : Nuno Mendes a hâte de retrouver Ibrahim Mbaye",
     "summary": "Nuno Mendes a eu quelques mots pour Ibrahim Mbaye, qu’il retrouvera mardi soir à Villa Park. L’ancien titi parisien, désormais joueur d’Aston Villa, garde une belle cote auprès de ses anciens (…)",
@@ -1282,7 +1350,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1791,7 +1859,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2027,7 +2095,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2223,7 +2291,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2317,80 +2385,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-07T23:40:00.989150+00:00"
+      "checked_at": "2026-12-08T00:00:36.055891+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "4a1e3507423ff8d9",
-    "title": "PSG : Nuno Mendes est déjà sous le charme de cette recrue estivale !",
-    "summary": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
-    "summary_short": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
-    "content": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
-    "paragraphs": [
-      "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale."
-    ],
-    "key_points": [
-      "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale."
-    ],
-    "telegram_summary": "Nuno Mendes, le défenseur latéral gauche du PSG, s'est exprimé sur Mika Godts, son nouveau coéquipier dans la capitale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-est-deja-sous-le-charme-de-cette-recrue-estivale-548318.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-nuno-mendes-est-deja-sous-le-charme-de-cette-recrue-estivale-548318.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a1e3507423ff8d9",
-    "published": "2026-12-07T18:24:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250711193328-2535.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250711193328-2535.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "41bf0cbd8f445d6c",
-    "title": "Kilmarnock appoint ex-Hibs boss Gray as manager",
-    "summary": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
-    "summary_short": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
-    "content": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
-    "paragraphs": [
-      "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach."
-    ],
-    "key_points": [
-      "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach."
-    ],
-    "telegram_summary": "Kilmarnock appoint David Gray as their new manager, three months on from his sacking as Hibernian head coach.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckdd1qp7q23jo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=41bf0cbd8f445d6c",
-    "published": "2026-12-07T18:23:54+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/48e4/live/f52dca30-f26a-11f1-a094-5fdc692f3e33.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
