@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-41a126618a30ff29:UNDER_35",
+    "recorded_at_utc": "2026-12-08T22:33:02+00:00",
+    "kickoff_utc": "2026-12-10T00:30:00+00:00",
+    "fixture": {
+      "home_team": "Atlético Nacional",
+      "away_team": "Once Caldas",
+      "league": "Categoría Primera A"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.2,
+      "odds": 1.341,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "c5a2ed502cb6360bc1201aadad6c9a99d95805681da30179c040810b274b6bdc"
+}

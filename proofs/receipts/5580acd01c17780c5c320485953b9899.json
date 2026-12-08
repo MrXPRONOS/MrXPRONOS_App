@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-6e5cb20e081497b1:1X",
+    "recorded_at_utc": "2026-12-08T22:33:02+00:00",
+    "kickoff_utc": "2026-12-10T17:45:00+00:00",
+    "fixture": {
+      "home_team": "Jagiellonia Białystok",
+      "away_team": "Crystal Palace",
+      "league": "UEFA Europa League"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 84.0,
+      "odds": 2.179,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "d36b54540cf5cc9994ff69ba3ec4ead0e7ca5e14606bc40fef9be7f52f466dc4"
+}

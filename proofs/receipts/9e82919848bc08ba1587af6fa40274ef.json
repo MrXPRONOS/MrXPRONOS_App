@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-ec68bfbea8712fa8:1X",
+    "recorded_at_utc": "2026-12-08T22:33:02+00:00",
+    "kickoff_utc": "2026-12-10T17:45:00+00:00",
+    "fixture": {
+      "home_team": "Olympique de Marseille",
+      "away_team": "Celta Vigo",
+      "league": "UEFA Europa League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 82.7,
+      "odds": 1.367,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "daa3dc8f780e16183c77da00a4d8f3ea26114fb6235883978b08fdb4ad27fc8c"
+}

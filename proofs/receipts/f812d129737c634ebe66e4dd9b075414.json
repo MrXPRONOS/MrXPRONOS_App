@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-0e5a9a6e19904669:1X",
+    "recorded_at_utc": "2026-12-08T22:33:02+00:00",
+    "kickoff_utc": "2026-12-10T17:45:00+00:00",
+    "fixture": {
+      "home_team": "RSC Anderlecht",
+      "away_team": "TSG Hoffenheim",
+      "league": "UEFA Europa League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.4,
+      "odds": 1.493,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "d8ba81bad0af57084b051122afe28c2d2b2dcdd2110a85187517ba2598a9c517"
+}
