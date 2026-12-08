@@ -158,7 +158,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -223,7 +223,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -360,7 +360,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -426,7 +426,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -585,7 +585,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -621,41 +621,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Polémique",
     "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "587de5953f0dd359",
-    "title": "Mercato, AS Rome : Rodrigo Mora répond cash au PSG",
-    "summary": "Annoncé dans le viseur du PSG pour cet hiver, Rodrigo Mora se sent bien à Rome. Le milieu offensif portugais et son coach ont d’ailleurs été très clairs à ce sujet. Rodrigo Mora promet un accueil (…)",
-    "summary_short": "Annoncé dans le viseur du PSG pour cet hiver, Rodrigo Mora se sent bien à Rome. Le milieu offensif portugais et son coach ont d’ailleurs été très clairs à ce sujet. Rodrigo Mora promet un accueil (…)",
-    "content": "Annoncé dans le viseur du PSG pour cet hiver, Rodrigo Mora se sent bien à Rome. Le milieu offensif portugais et son coach ont d’ailleurs été très clairs à ce sujet. Rodrigo Mora promet un accueil (…)",
-    "paragraphs": [
-      "Annoncé dans le viseur du PSG pour cet hiver, Rodrigo Mora se sent bien à Rome. Le milieu offensif portugais et son coach ont d’ailleurs été très clairs à ce sujet. Rodrigo Mora promet un accueil (…)"
-    ],
-    "key_points": [
-      "Annoncé dans le viseur du PSG pour cet hiver, Rodrigo Mora se sent bien à Rome.",
-      "Le milieu offensif portugais et son coach ont d’ailleurs été très clairs à ce sujet."
-    ],
-    "telegram_summary": "Annoncé dans le viseur du PSG pour cet hiver, Rodrigo Mora se sent bien à Rome. Le milieu offensif portugais et son coach ont d’ailleurs été très clairs à ce sujet. Rodrigo Mora promet un accueil (…)",
-    "link": "https://www.footmercato.net/a7414379569785423536-mercato-as-rome-rodrigo-mora-repond-cash-au-psg",
-    "source_url": "https://www.footmercato.net/a7414379569785423536-mercato-as-rome-rodrigo-mora-repond-cash-au-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=587de5953f0dd359",
-    "published": "2026-12-07T19:16:12+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree205149-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xnaphotosthree205149-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -820,7 +785,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -918,7 +883,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -994,6 +959,242 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "69fff4de58457e1b",
+    "title": "Équipe de France : Didier Deschamps reçoit une nouvelle distinction prestigieuse et rejoint Lionel Messi au palmarès",
+    "summary": "Accompagné de son fidèle adjoint, Guy Stéphan, à Monaco, Didier Deschamps a été mis à l'honneur lundi 7 décembre.",
+    "summary_short": "Accompagné de son fidèle adjoint, Guy Stéphan, à Monaco, Didier Deschamps a été mis à l'honneur lundi 7 décembre.",
+    "content": "Accompagné de son fidèle adjoint, Guy Stéphan, à Monaco, Didier Deschamps a été mis à l'honneur lundi 7 décembre.",
+    "paragraphs": [
+      "Accompagné de son fidèle adjoint, Guy Stéphan, à Monaco, Didier Deschamps a été mis à l'honneur lundi 7 décembre."
+    ],
+    "key_points": [
+      "Accompagné de son fidèle adjoint, Guy Stéphan, à Monaco, Didier Deschamps a été mis à l'honneur lundi 7 décembre."
+    ],
+    "telegram_summary": "Accompagné de son fidèle adjoint, Guy Stéphan, à Monaco, Didier Deschamps a été mis à l'honneur lundi 7 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-equipe-de-france-didier-deschamps-recoit-une-nouvelle-distinction-prestigieuse-et-rejoint-lionel-messi-au-palmares-548357.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-equipe-de-france-didier-deschamps-recoit-une-nouvelle-distinction-prestigieuse-et-rejoint-lionel-messi-au-palmares-548357.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69fff4de58457e1b",
+    "published": "2026-12-08T08:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260703210350-4862.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260703210350-4862.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9c4e460d6ad98f90",
+    "title": "Ligue des Champions : les Parisiens visent un nouveau pas vers les 8es... Présentation et compos probables d'Aston Villa-PSG",
+    "summary": "Le Paris Saint-Germain se déplace sur la pelouse d'Aston Villa ce mardi. Face aux hommes d'Unai Emery, les joueurs de Luis Enrique auro...",
+    "summary_short": "Le Paris Saint-Germain se déplace sur la pelouse d'Aston Villa ce mardi. Face aux hommes d'Unai Emery, les joueurs de Luis Enrique auro...",
+    "content": "Le Paris Saint-Germain se déplace sur la pelouse d'Aston Villa ce mardi. Face aux hommes d'Unai Emery, les joueurs de Luis Enrique auro...",
+    "paragraphs": [
+      "Le Paris Saint-Germain se déplace sur la pelouse d'Aston Villa ce mardi. Face aux hommes d'Unai Emery, les joueurs de Luis Enrique auro..."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain se déplace sur la pelouse d'Aston Villa ce mardi.",
+      "Face aux hommes d'Unai Emery, les joueurs de Luis Enrique auro..."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain se déplace sur la pelouse d'Aston Villa ce mardi. Face aux hommes d'Unai Emery, les joueurs de Luis Enrique auro...",
+    "link": "https://m.maxifoot.fr/football/article-66794.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66794.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9c4e460d6ad98f90",
+    "published": "2026-12-08T08:01:46+00:00",
+    "image": "https://photo.maxifoot.fr/dembele-paris-sg-331.jpg",
+    "source_image": "https://photo.maxifoot.fr/dembele-paris-sg-331.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "a0eebe99264d2c37",
+    "title": "Ligue 1 : Clément Turpin au sifflet du choc OL-OM",
+    "summary": "À l’issue de la 13e journée, le PSG caracole seul en tête avec 8 points d’avance, mais derrière la chasse est ouverte : l’OM (2e, 24 pts) et le Paris FC (3e, 24 pts) tiennent la corde devant l’OL (4e, (…)",
+    "summary_short": "À l’issue de la 13e journée, le PSG caracole seul en tête avec 8 points d’avance, mais derrière la chasse est ouverte : l’OM (2e, 24 pts) et le Paris FC (3e, 24 pts) tiennent la corde devant l’OL (4e, (…)",
+    "content": "À l’issue de la 13e journée, le PSG caracole seul en tête avec 8 points d’avance, mais derrière la chasse est ouverte : l’OM (2e, 24 pts) et le Paris FC (3e, 24 pts) tiennent la corde devant l’OL (4e, (…)",
+    "paragraphs": [
+      "À l’issue de la 13e journée, le PSG caracole seul en tête avec 8 points d’avance, mais derrière la chasse est ouverte : l’OM (2e, 24 pts) et le Paris FC (3e, 24 pts) tiennent la corde devant l’OL (4e, (…)"
+    ],
+    "key_points": [
+      "À l’issue de la 13e journée, le PSG caracole seul en tête avec 8 points d’avance, mais derrière la chasse est ouverte : l’OM (2e, 24 pts) et le Paris FC (3e, 24 pts) tiennent la corde devant l’OL (4e, (…)"
+    ],
+    "telegram_summary": "À l’issue de la 13e journée, le PSG caracole seul en tête avec 8 points d’avance, mais derrière la chasse est ouverte : l’OM (2e, 24 pts) et le Paris FC (3e, 24 pts) tiennent la corde devant l’OL (4e, (…)",
+    "link": "https://www.footmercato.net/a2214090110644499716-ligue-1-clement-turpin-au-sifflet-du-choc-ol-om",
+    "source_url": "https://www.footmercato.net/a2214090110644499716-ligue-1-clement-turpin-au-sifflet-du-choc-ol-om",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0eebe99264d2c37",
+    "published": "2026-12-08T07:57:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/clement-turpin-633ad61aadb7a.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/clement-turpin-633ad61aadb7a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "47aeed4cdd5f676b",
+    "title": "Le Real Madrid est prêt à sacrifier Vinicius Jr pour Michael Olise !",
+    "summary": "En difficulté depuis le début de saison avec le Real Madrid, Vinicius Jr pourrait clairement être sur la sellette à l’avenir si Michael Olise, la priorité absolue des Merengues, est disponible au (…)",
+    "summary_short": "En difficulté depuis le début de saison avec le Real Madrid, Vinicius Jr pourrait clairement être sur la sellette à l’avenir si Michael Olise, la priorité absolue des Merengues, est disponible au (…)",
+    "content": "En difficulté depuis le début de saison avec le Real Madrid, Vinicius Jr pourrait clairement être sur la sellette à l’avenir si Michael Olise, la priorité absolue des Merengues, est disponible au (…)",
+    "paragraphs": [
+      "En difficulté depuis le début de saison avec le Real Madrid, Vinicius Jr pourrait clairement être sur la sellette à l’avenir si Michael Olise, la priorité absolue des Merengues, est disponible au (…)"
+    ],
+    "key_points": [
+      "En difficulté depuis le début de saison avec le Real Madrid, Vinicius Jr pourrait clairement être sur la sellette à l’avenir si Michael Olise, la priorité absolue des Merengues, est disponible au (…)"
+    ],
+    "telegram_summary": "En difficulté depuis le début de saison avec le Real Madrid, Vinicius Jr pourrait clairement être sur la sellette à l’avenir si Michael Olise, la priorité absolue des Merengues, est disponible au (…)",
+    "link": "https://www.footmercato.net/a5441508471629733193-le-real-madrid-est-pret-a-sacrifier-vinicius-jr-pour-michael-olise",
+    "source_url": "https://www.footmercato.net/a5441508471629733193-le-real-madrid-est-pret-a-sacrifier-vinicius-jr-pour-michael-olise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=47aeed4cdd5f676b",
+    "published": "2026-12-08T07:49:16+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6b0142cbc770f.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6b0142cbc770f.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.333,
+      "matched_terms": [
+        "madrid",
+        "michael",
+        "olise",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "527206e7e62f8560",
+    "title": "Mercato : Thiago Silva franchit une étape majeure dans son ambition de devenir entraîneur",
+    "summary": "Thiago Silva a annoncé lundi 7 décembre qu'il a obtenu sa licence UEFA A.",
+    "summary_short": "Thiago Silva a annoncé lundi 7 décembre qu'il a obtenu sa licence UEFA A.",
+    "content": "Thiago Silva a annoncé lundi 7 décembre qu'il a obtenu sa licence UEFA A.",
+    "paragraphs": [
+      "Thiago Silva a annoncé lundi 7 décembre qu'il a obtenu sa licence UEFA A."
+    ],
+    "key_points": [
+      "Thiago Silva a annoncé lundi 7 décembre qu'il a obtenu sa licence UEFA A."
+    ],
+    "telegram_summary": "Thiago Silva a annoncé lundi 7 décembre qu'il a obtenu sa licence UEFA A.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-thiago-silva-franchit-une-etape-majeure-dans-son-ambition-de-devenir-entraineur-548354.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-thiago-silva-franchit-une-etape-majeure-dans-son-ambition-de-devenir-entraineur-548354.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=527206e7e62f8560",
+    "published": "2026-12-08T07:48:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250704224644-2357.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250704224644-2357.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4097a2f69aa31272",
+    "title": "Encore une nouvelle récompense pour Didier Deschamps !",
+    "summary": "Discret depuis la fin de son mandat à la tête des Bleus à l’été 2026 et son remplacement par Zinédine Zidane, Didier Deschamps a été mis à l’honneur ce lundi soir à Monaco. Accompagné de son fidèle (…)",
+    "summary_short": "Discret depuis la fin de son mandat à la tête des Bleus à l’été 2026 et son remplacement par Zinédine Zidane, Didier Deschamps a été mis à l’honneur ce lundi soir à Monaco. Accompagné de son fidèle (…)",
+    "content": "Discret depuis la fin de son mandat à la tête des Bleus à l’été 2026 et son remplacement par Zinédine Zidane, Didier Deschamps a été mis à l’honneur ce lundi soir à Monaco. Accompagné de son fidèle (…)",
+    "paragraphs": [
+      "Discret depuis la fin de son mandat à la tête des Bleus à l’été 2026 et son remplacement par Zinédine Zidane, Didier Deschamps a été mis à l’honneur ce lundi soir à Monaco. Accompagné de son fidèle (…)"
+    ],
+    "key_points": [
+      "Discret depuis la fin de son mandat à la tête des Bleus à l’été 2026 et son remplacement par Zinédine Zidane, Didier Deschamps a été mis à l’honneur ce lundi soir à Monaco."
+    ],
+    "telegram_summary": "Discret depuis la fin de son mandat à la tête des Bleus à l’été 2026 et son remplacement par Zinédine Zidane, Didier Deschamps a été mis à l’honneur ce lundi soir à Monaco. Accompagné de son fidèle (…)",
+    "link": "https://www.footmercato.net/a537683250006392250-encore-une-nouvelle-recompense-pour-didier-deschamps",
+    "source_url": "https://www.footmercato.net/a537683250006392250-encore-une-nouvelle-recompense-pour-didier-deschamps",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4097a2f69aa31272",
+    "published": "2026-12-08T07:46:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dd-637d4baaae7ed.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dd-637d4baaae7ed.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "28614b8aa230bfb8",
@@ -1083,7 +1284,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1127,7 +1328,7 @@
   },
   {
     "slug": "c747416a45ed78ff",
-    "title": "Lionel Messi jette un froid sur la suite de sa carrière !",
+    "title": "Lionel Messi jette un froid sur la suite de sa carrière",
     "summary": "Dans des confidences touchantes accordées à ESPN, Lionel Messi a avoué avoir perdu la joie sur le terrain suite au décès de son père en août dernier. De quoi le contraindre à envisager sérieusement la (…)",
     "summary_short": "Dans des confidences touchantes accordées à ESPN, Lionel Messi a avoué avoir perdu la joie sur le terrain suite au décès de son père en août dernier. De quoi le contraindre à envisager sérieusement la (…)",
     "content": "Dans des confidences touchantes accordées à ESPN, Lionel Messi a avoué avoir perdu la joie sur le terrain suite au décès de son père en août dernier. De quoi le contraindre à envisager sérieusement la (…)",
@@ -1425,7 +1626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1897,7 +2098,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T07:40:23.459035+00:00"
+      "checked_at": "2026-12-08T08:10:36.679990+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2177,177 +2378,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1a6fa9cdd95321de",
-    "title": "Liga : scènes de chaos entre les ultras de Séville et de Malaga avant le match",
-    "summary": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
-    "summary_short": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
-    "content": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
-    "paragraphs": [
-      "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)"
-    ],
-    "key_points": [
-      "La violence a une nouvelle fois terni l’actualité du football espagnol.",
-      "Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)"
-    ],
-    "telegram_summary": "La violence a une nouvelle fois terni l’actualité du football espagnol. Quelques heures avant la rencontre entre le FC Séville et Malaga, disputée lundi soir au stade Ramón Sánchez-Pizjuán, de (…)",
-    "link": "https://www.footmercato.net/a2830064859573991677-liga-scenes-de-chaos-entre-les-ultras-de-seville-et-de-malaga-avant-le-match",
-    "source_url": "https://www.footmercato.net/a2830064859573991677-liga-scenes-de-chaos-entre-les-ultras-de-seville-et-de-malaga-avant-le-match",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a6fa9cdd95321de",
-    "published": "2026-12-07T21:17:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stade-sanchez-pizjuan.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stade-sanchez-pizjuan.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "48cf963166a3a299",
-    "title": "Haaland wants to join Barcelona - Tuesday's gossip",
-    "summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
-    "summary_short": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
-    "content": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
-    "paragraphs": [
-      "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more."
-    ],
-    "key_points": [
-      "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more."
-    ],
-    "telegram_summary": "Erling Haaland has his heart set on a move to Barcelona, Arsenal and Brighton eye AC Milan's Alphadjo Cisse, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm8945q31ed1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48cf963166a3a299",
-    "published": "2026-12-07T21:16:15+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2af6/live/e7468eb0-f25c-11f1-96a0-edd3735fea89.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "9fcf135597fd809c",
-    "title": "ASSE : le club annonce la disparition de Georges Polny",
-    "summary": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
-    "summary_short": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
-    "content": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
-    "paragraphs": [
-      "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026."
-    ],
-    "key_points": [
-      "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026."
-    ],
-    "telegram_summary": "Le club a annoncé la disparition d'une des légendes du club, survenue le 6 décembre 2026.",
-    "link": "https://www.onzemondial.com/ligue-1/asse-le-club-annonce-la-disparition-de-georges-polny-1013874",
-    "source_url": "https://www.onzemondial.com/ligue-1/asse-le-club-annonce-la-disparition-de-georges-polny-1013874",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9fcf135597fd809c",
-    "published": "2026-12-07T21:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013874/412254/1200-L-asse-le-club-annonce-la-disparition-de-georges-polny.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013874/412254/1200-L-asse-le-club-annonce-la-disparition-de-georges-polny.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7eed0cb1846c20f5",
-    "title": "RC Lens : Un gros retour dans le groupe et dans le onze de départ du RCL face au FK Bodø/Glimt",
-    "summary": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
-    "summary_short": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
-    "content": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
-    "paragraphs": [
-      "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt."
-    ],
-    "key_points": [
-      "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt."
-    ],
-    "telegram_summary": "Samson Baidoo, le défenseur central du RC Lens, devrait faire son retour dans le groupe et dans le onze de départ des Sang-et-Or face au FK Bodø/Glimt.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-un-gros-retour-dans-le-groupe-et-dans-le-onze-de-depart-du-rcl-face-au-fk-bodo-glimt-548334.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-un-gros-retour-dans-le-groupe-et-dans-le-onze-de-depart-du-rcl-face-au-fk-bodo-glimt-548334.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eed0cb1846c20f5",
-    "published": "2026-12-07T20:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "532aa1374d2eef43",
-    "title": "L'OM porte plainte après des propos racistes tenus par deux hommes avant le match Marseille-Nice",
-    "summary": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
-    "summary_short": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
-    "content": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
-    "paragraphs": [
-      "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions."
-    ],
-    "key_points": [
-      "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre.",
-      "Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions."
-    ],
-    "telegram_summary": "Deux hommes liés à l'OGC Nice ont été placés en garde à vue après avoir proféré des propos racistes au bord de la pelouse du Stade Vélodrome, dimanche 6 décembre. Le club niçois a fermement condamné ces propos et annoncé qu'il prendrait des sanctions.",
-    "link": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/societe/racisme/l-om-porte-plainte-apres-des-propos-racistes-tenus-par-deux-hommes-avant-le-match-marseille-nice_8318931.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=532aa1374d2eef43",
-    "published": "2026-12-07T20:35:12+00:00",
-    "image": "https://www.franceinfo.fr/pictures/HXCN6v3ZzzcOEjcYBMgSqkNtzME/0x22:947x554/432x243/filters:format(jpg)/2026/12/07/6b17187a5e81a760285402.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/HXCN6v3ZzzcOEjcYBMgSqkNtzME/0x22:947x554/432x243/filters:format(jpg)/2026/12/07/6b17187a5e81a760285402.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
