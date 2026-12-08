@@ -57,7 +57,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -189,7 +189,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -284,7 +284,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -454,7 +454,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -692,7 +692,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -790,13 +790,115 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "91317b33edffc275",
+    "title": "Real Madrid : L'échange plein d'humour de Kylian Mbappé avec de jeunes supporters avant le rendez-vous face à Arsenal",
+    "summary": "Au moment de rejoindre le groupe du Real Madrid à la veille du choc en Ligue des champions contre Arsenal, Kylian Mbappé a signé des autographes.",
+    "summary_short": "Au moment de rejoindre le groupe du Real Madrid à la veille du choc en Ligue des champions contre Arsenal, Kylian Mbappé a signé des autographes.",
+    "content": "Au moment de rejoindre le groupe du Real Madrid à la veille du choc en Ligue des champions contre Arsenal, Kylian Mbappé a signé des autographes.",
+    "paragraphs": [
+      "Au moment de rejoindre le groupe du Real Madrid à la veille du choc en Ligue des champions contre Arsenal, Kylian Mbappé a signé des autographes."
+    ],
+    "key_points": [
+      "Au moment de rejoindre le groupe du Real Madrid à la veille du choc en Ligue des champions contre Arsenal, Kylian Mbappé a signé des autographes."
+    ],
+    "telegram_summary": "Au moment de rejoindre le groupe du Real Madrid à la veille du choc en Ligue des champions contre Arsenal, Kylian Mbappé a signé des autographes.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-l-echange-plein-d-humour-de-kylian-mbappe-avec-de-jeunes-supporters-avant-le-rendez-vous-face-a-arsenal-548415.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-l-echange-plein-d-humour-de-kylian-mbappe-avec-de-jeunes-supporters-avant-le-rendez-vous-face-a-arsenal-548415.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=91317b33edffc275",
+    "published": "2026-12-08T17:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261025225650-4102.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261025225650-4102.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1de3302077f8582b",
+    "title": "JT Foot Mercato : le PSG est fixé pour une de ses priorités",
+    "summary": "Au programme de ce JT Foot Mercato : Nico Williams donne une réponse au PSG, Cristiano Ronaldo a fait une folie, et les autres actualités de la journée.",
+    "summary_short": "Au programme de ce JT Foot Mercato : Nico Williams donne une réponse au PSG, Cristiano Ronaldo a fait une folie, et les autres actualités de la journée.",
+    "content": "Au programme de ce JT Foot Mercato : Nico Williams donne une réponse au PSG, Cristiano Ronaldo a fait une folie, et les autres actualités de la journée.",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : Nico Williams donne une réponse au PSG, Cristiano Ronaldo a fait une folie, et les autres actualités de la journée."
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : Nico Williams donne une réponse au PSG, Cristiano Ronaldo a fait une folie, et les autres actualités de la journée."
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : Nico Williams donne une réponse au PSG, Cristiano Ronaldo a fait une folie, et les autres actualités de la journée.",
+    "link": "https://www.footmercato.net/a2750022887783487470-jt-foot-mercato-le-psg-est-fixe-pour-une-de-ses-priorites",
+    "source_url": "https://www.footmercato.net/a2750022887783487470-jt-foot-mercato-le-psg-est-fixe-pour-une-de-ses-priorites",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1de3302077f8582b",
+    "published": "2026-12-08T17:21:21+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-williams.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-williams.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "896299eaf6c56014",
+    "title": "LOSC : Davide Ancelotti annonce une mauvaise nouvelle concernant le retour à la compétition de Hamza Igamane",
+    "summary": "En conférence de presse, Davide Ancelotti a donné des nouvelles de Hamza Igamane.",
+    "summary_short": "En conférence de presse, Davide Ancelotti a donné des nouvelles de Hamza Igamane.",
+    "content": "En conférence de presse, Davide Ancelotti a donné des nouvelles de Hamza Igamane.",
+    "paragraphs": [
+      "En conférence de presse, Davide Ancelotti a donné des nouvelles de Hamza Igamane."
+    ],
+    "key_points": [
+      "En conférence de presse, Davide Ancelotti a donné des nouvelles de Hamza Igamane."
+    ],
+    "telegram_summary": "En conférence de presse, Davide Ancelotti a donné des nouvelles de Hamza Igamane.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-annonce-une-mauvaise-nouvelle-concernant-le-retour-a-la-competition-de-hamza-igamane-548412.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-annonce-une-mauvaise-nouvelle-concernant-le-retour-a-la-competition-de-hamza-igamane-548412.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=896299eaf6c56014",
+    "published": "2026-12-08T17:14:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2025/une/el-20251023083323-2123.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2025/une/el-20251023083323-2123.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "9f699b03b2b6c9ff",
@@ -954,7 +1056,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1291,7 +1393,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1794,7 +1896,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1996,7 +2098,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2110,74 +2212,6 @@
     "quality_score": 80
   },
   {
-    "slug": "6ae0904bb1507288",
-    "title": "Roma : une menace plane sur le club",
-    "summary": "Avec un déficit de 93,4 millions d'euros lors du dernier exercice financier, l'AS Rome a dépassé les 200 millions d'e...",
-    "summary_short": "Avec un déficit de 93,4 millions d'euros lors du dernier exercice financier, l'AS Rome a dépassé les 200 millions d'e...",
-    "content": "Avec un déficit de 93,4 millions d'euros lors du dernier exercice financier, l'AS Rome a dépassé les 200 millions d'e...",
-    "paragraphs": [
-      "Avec un déficit de 93,4 millions d'euros lors du dernier exercice financier, l'AS Rome a dépassé les 200 millions d'e..."
-    ],
-    "key_points": [
-      "Avec un déficit de 93,4 millions d'euros lors du dernier exercice financier, l'AS Rome a dépassé les 200 millions d'e..."
-    ],
-    "telegram_summary": "Avec un déficit de 93,4 millions d'euros lors du dernier exercice financier, l'AS Rome a dépassé les 200 millions d'e...",
-    "link": "https://m.maxifoot.fr/football/article-66799.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66799.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ae0904bb1507288",
-    "published": "2026-12-08T13:39:57+00:00",
-    "image": "https://photo.maxifoot.fr/gasperini-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/gasperini-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "500c3f9c5669261f",
-    "title": "OM-Nice : la sanction est tombée pour les deux auteurs de la vidéo raciste",
-    "summary": "Patrick Vallauri, dirigeant d’une société de sécurité privée liée à l’OGC Nice, et Frédéric Braquet, référent supporters ont été condamnés à quatre mois de prison avec sursis après les propos racistes (…)",
-    "summary_short": "Patrick Vallauri, dirigeant d’une société de sécurité privée liée à l’OGC Nice, et Frédéric Braquet, référent supporters ont été condamnés à quatre mois de prison avec sursis après les propos racistes (…)",
-    "content": "Patrick Vallauri, dirigeant d’une société de sécurité privée liée à l’OGC Nice, et Frédéric Braquet, référent supporters ont été condamnés à quatre mois de prison avec sursis après les propos racistes (…)",
-    "paragraphs": [
-      "Patrick Vallauri, dirigeant d’une société de sécurité privée liée à l’OGC Nice, et Frédéric Braquet, référent supporters ont été condamnés à quatre mois de prison avec sursis après les propos racistes (…)"
-    ],
-    "key_points": [
-      "Patrick Vallauri, dirigeant d’une société de sécurité privée liée à l’OGC Nice, et Frédéric Braquet, référent supporters ont été condamnés à quatre mois de prison avec sursis après les propos racistes (…)"
-    ],
-    "telegram_summary": "Patrick Vallauri, dirigeant d’une société de sécurité privée liée à l’OGC Nice, et Frédéric Braquet, référent supporters ont été condamnés à quatre mois de prison avec sursis après les propos racistes (…)",
-    "link": "https://www.footmercato.net/a185938620828549744-om-nice-la-sanction-est-tombee-pour-lun-des-auteurs-de-la-video-raciste",
-    "source_url": "https://www.footmercato.net/a185938620828549744-om-nice-la-sanction-est-tombee-pour-lun-des-auteurs-de-la-video-raciste",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=500c3f9c5669261f",
-    "published": "2026-12-08T13:36:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/orange-velodrome.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/orange-velodrome.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "7499624c19f61723",
     "title": "OM - Nice : quatre mois de prison avec sursis pour les auteurs de propos racistes",
     "summary": "Frédéric Braquet et Patrick Vallauri ont été condamnés à quatre mois de prison avec sursis suite à leurs propos au Vélodrome.",
@@ -2264,7 +2298,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T17:10:19.082700+00:00"
+      "checked_at": "2026-12-08T17:40:20.609513+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2339,39 +2373,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7171e936e629533e",
-    "title": "Football's hidden climate costs - could clubs go out of business?",
-    "summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-    "summary_short": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-    "content": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-    "paragraphs": [
-      "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate."
-    ],
-    "key_points": [
-      "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate."
-    ],
-    "telegram_summary": "A potential future financial threat to clubs is emerging as football grapples with rising weather-related costs, insurance pressures and the challenge of adapting to a changing climate.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm5y182w0015o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7171e936e629533e",
-    "published": "2026-12-08T12:54:30+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0dcc/live/b237d190-f264-11f1-96a0-edd3735fea89.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
