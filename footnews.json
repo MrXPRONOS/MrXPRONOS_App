@@ -1,5 +1,206 @@
 [
   {
+    "slug": "362f1fa432b454b5",
+    "title": "DIRECT. Aston Villa-PSG : les Parisiens arrachent le match nul dans les derniers instants, suivez l'après-match avec nous",
+    "summary": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
+    "summary_short": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
+    "content": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
+    "paragraphs": [
+      "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi."
+    ],
+    "key_points": [
+      "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi."
+    ],
+    "telegram_summary": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
+    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
+    "published": "2026-12-08T22:09:36+00:00",
+    "image": "https://www.franceinfo.fr/pictures/ilGNbTSl3XKHtnJLWe4PrZZlxQE/0x0:3330x1873/432x243/filters:format(jpg)/2026/12/08/6b1875d62e84b496667771.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/ilGNbTSl3XKHtnJLWe4PrZZlxQE/0x0:3330x1873/432x243/filters:format(jpg)/2026/12/08/6b1875d62e84b496667771.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "6c214653f8663dd8",
+    "title": "PSG : Achraf Hakimi réagit aux choix tactiques surprises de Luis Enrique",
+    "summary": "Le Paris Saint-Germain a eu chaud, très chaud. Archidominé par Aston Villa, le club de la capitale a réussi à arracher le point du match nul en toute fin de rencontre (1-1). « Je ne sais pas si c’est (…)",
+    "summary_short": "Le Paris Saint-Germain a eu chaud, très chaud. Archidominé par Aston Villa, le club de la capitale a réussi à arracher le point du match nul en toute fin de rencontre (1-1). « Je ne sais pas si c’est (…)",
+    "content": "Le Paris Saint-Germain a eu chaud, très chaud. Archidominé par Aston Villa, le club de la capitale a réussi à arracher le point du match nul en toute fin de rencontre (1-1). « Je ne sais pas si c’est (…)",
+    "paragraphs": [
+      "Le Paris Saint-Germain a eu chaud, très chaud. Archidominé par Aston Villa, le club de la capitale a réussi à arracher le point du match nul en toute fin de rencontre (1-1). « Je ne sais pas si c’est (…)"
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain a eu chaud, très chaud.",
+      "Archidominé par Aston Villa, le club de la capitale a réussi à arracher le point du match nul en toute fin de rencontre (1-1)."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain a eu chaud, très chaud. Archidominé par Aston Villa, le club de la capitale a réussi à arracher le point du match nul en toute fin de rencontre (1-1). « Je ne sais pas si c’est (…)",
+    "link": "https://www.footmercato.net/a593980092196426749-psg-achraf-hakimi-reagit-aux-choix-tactiques-surprises-de-luis-enrique",
+    "source_url": "https://www.footmercato.net/a593980092196426749-psg-achraf-hakimi-reagit-aux-choix-tactiques-surprises-de-luis-enrique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c214653f8663dd8",
+    "published": "2026-12-08T22:03:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hakimi-6ae5b279834e4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hakimi-6ae5b279834e4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50330654",
+      "url": "https://www.espn.com/soccer/story/_/id/50330654/psg-achraf-hakimi-hat-trick-luis-enrique-wins-record-le-havre",
+      "published": "2026-10-30T22:30:15Z",
+      "score": 0.308,
+      "matched_terms": [
+        "achraf",
+        "enrique",
+        "hakimi",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Le Havre AC",
+        "Morocco",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Achraf Hakimi"
+      ],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "981533fde2cd415c",
+    "title": "Aston Villa-PSG : les notes du match",
+    "summary": "Jamais dans le bon ton, le PSG a arraché un match nul inespéré sur la pelouse d’Aston Villa, sur son seul tir cadré de la rencontre à la 88e minute et Luis Enrique n’a pas apprécié le spectacle.",
+    "summary_short": "Jamais dans le bon ton, le PSG a arraché un match nul inespéré sur la pelouse d’Aston Villa, sur son seul tir cadré de la rencontre à la 88e minute et Luis Enrique n’a pas apprécié le spectacle.",
+    "content": "Jamais dans le bon ton, le PSG a arraché un match nul inespéré sur la pelouse d’Aston Villa, sur son seul tir cadré de la rencontre à la 88e minute et Luis Enrique n’a pas apprécié le spectacle. Voici (…)",
+    "paragraphs": [
+      "Jamais dans le bon ton, le PSG a arraché un match nul inespéré sur la pelouse d’Aston Villa, sur son seul tir cadré de la rencontre à la 88e minute et Luis Enrique n’a pas apprécié le spectacle. Voici (…)"
+    ],
+    "key_points": [
+      "Jamais dans le bon ton, le PSG a arraché un match nul inespéré sur la pelouse d’Aston Villa, sur son seul tir cadré de la rencontre à la 88e minute et Luis Enrique n’a pas apprécié le spectacle."
+    ],
+    "telegram_summary": "Jamais dans le bon ton, le PSG a arraché un match nul inespéré sur la pelouse d’Aston Villa, sur son seul tir cadré de la rencontre à la 88e minute et Luis Enrique n’a pas apprécié le spectacle.",
+    "link": "https://www.footmercato.net/a7531852091759330779-aston-villa-psg-les-notes-du-match",
+    "source_url": "https://www.footmercato.net/a7531852091759330779-aston-villa-psg-les-notes-du-match",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=981533fde2cd415c",
+    "published": "2026-12-08T22:00:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aston-villa-psg.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aston-villa-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "16a0905fbc085fbf",
+    "title": "Le PSG évite la défaite de justesse contre Aston Villa et reste invaincu en Ligue des champions",
+    "summary": "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham.",
+    "summary_short": "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham.",
+    "content": "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham.",
+    "paragraphs": [
+      "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham."
+    ],
+    "key_points": [
+      "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham."
+    ],
+    "telegram_summary": "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16a0905fbc085fbf",
+    "published": "2026-12-08T21:54:21+00:00",
+    "image": "https://www.franceinfo.fr/pictures/O5qvywkXXm58VvCEMGyyvLn5re4/0x0:4968x2794/432x243/filters:format(jpg)/2026/12/08/6b186b2931e1f714803883.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/O5qvywkXXm58VvCEMGyyvLn5re4/0x0:4968x2794/432x243/filters:format(jpg)/2026/12/08/6b186b2931e1f714803883.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "4a9aa72ae41efaf3",
+    "title": "Même décevant, Paris refuse la défaite ! - Débrief et NOTES des joueurs (Aston Villa 1-1 PSG)",
+    "summary": "Méconnaissable, le Paris Saint-Germain a tout de même arraché un nul sur la pelouse d'Aston Villa (1-1) ce mardi à l'occasion de la 6e journée de la phase de ligue de la Ligue des Champions.",
+    "summary_short": "Méconnaissable, le Paris Saint-Germain a tout de même arraché un nul sur la pelouse d'Aston Villa (1-1) ce mardi à l'occasion de la 6e journée de la phase de ligue de la Ligue des Champions.",
+    "content": "Méconnaissable, le Paris Saint-Germain a tout de même arraché un nul sur la pelouse d'Aston Villa (1-1) ce mardi à l'occasion de la 6e journée de la phase de ligue de la Ligue des Champions. Décevants, les Parisiens ont égalisé dans les dernières minutes par Willian Pacho....",
+    "paragraphs": [
+      "Méconnaissable, le Paris Saint-Germain a tout de même arraché un nul sur la pelouse d'Aston Villa (1-1) ce mardi à l'occasion de la 6e journée de la phase de ligue de la Ligue des Champions. Décevants, les Parisiens ont égalisé dans les dernières minutes par Willian Pacho...."
+    ],
+    "key_points": [
+      "Méconnaissable, le Paris Saint-Germain a tout de même arraché un nul sur la pelouse d'Aston Villa (1-1) ce mardi à l'occasion de la 6e journée de la phase de ligue de la Ligue des Champions.",
+      "Décevants, les Parisiens ont égalisé dans les dernières minutes par Willian Pacho...."
+    ],
+    "telegram_summary": "Méconnaissable, le Paris Saint-Germain a tout de même arraché un nul sur la pelouse d'Aston Villa (1-1) ce mardi à l'occasion de la 6e journée de la phase de ligue de la Ligue des Champions.",
+    "link": "https://m.maxifoot.fr/football/article-66803.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66803.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a9aa72ae41efaf3",
+    "published": "2026-12-08T21:52:07+00:00",
+    "image": "https://photo.maxifoot.fr/pacho-paris-sg-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/pacho-paris-sg-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "5e4274e9329f256a",
     "title": "Liverpool : Barcola, Iraola voit du positif",
     "summary": "Lors de la défaite contre Chelsea (0-3) samedi en Premier League, l'ailier de Liverpool Bradley Barcola (24 ans, 12 match......",
@@ -122,7 +323,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -214,185 +415,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "17a5755f49c70d58",
-    "title": "Aston Villa - PSG : les compositions officielles",
-    "summary": "Ce mardi, on dispute la sixième journée de la Ligue des Champions 2026/2027 avec un choc entre Aston Villa et le Paris Saint-Germain. À domicile, les Villans s’articulent dans un 4-2-3-1 avec Zion (…)",
-    "summary_short": "Ce mardi, on dispute la sixième journée de la Ligue des Champions 2026/2027 avec un choc entre Aston Villa et le Paris Saint-Germain. À domicile, les Villans s’articulent dans un 4-2-3-1 avec Zion (…)",
-    "content": "Ce mardi, on dispute la sixième journée de la Ligue des Champions 2026/2027 avec un choc entre Aston Villa et le Paris Saint-Germain. À domicile, les Villans s’articulent dans un 4-2-3-1 avec Zion (…)",
-    "paragraphs": [
-      "Ce mardi, on dispute la sixième journée de la Ligue des Champions 2026/2027 avec un choc entre Aston Villa et le Paris Saint-Germain. À domicile, les Villans s’articulent dans un 4-2-3-1 avec Zion (…)"
-    ],
-    "key_points": [
-      "Ce mardi, on dispute la sixième journée de la Ligue des Champions 2026/2027 avec un choc entre Aston Villa et le Paris Saint-Germain.",
-      "À domicile, les Villans s’articulent dans un 4-2-3-1 avec Zion (…)"
-    ],
-    "telegram_summary": "Ce mardi, on dispute la sixième journée de la Ligue des Champions 2026/2027 avec un choc entre Aston Villa et le Paris Saint-Germain. À domicile, les Villans s’articulent dans un 4-2-3-1 avec Zion (…)",
-    "link": "https://www.footmercato.net/a3863275561598040858-aston-villa-psg-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a3863275561598040858-aston-villa-psg-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17a5755f49c70d58",
-    "published": "2026-12-08T18:49:03+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-69f1289a1239b.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-69f1289a1239b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c92681f27d64a1e6",
-    "title": "LDC : Aston Villa - PSG : les compos officielles",
-    "summary": "Les compositions officielles du match entre Aston Villa et le PSG (J6 LDC).",
-    "summary_short": "Les compositions officielles du match entre Aston Villa et le PSG (J6 LDC).",
-    "content": "Les compositions officielles du match entre Aston Villa et le PSG (J6 LDC).",
-    "paragraphs": [
-      "Les compositions officielles du match entre Aston Villa et le PSG (J6 LDC)."
-    ],
-    "key_points": [
-      "Les compositions officielles du match entre Aston Villa et le PSG (J6 LDC)."
-    ],
-    "telegram_summary": "Les compositions officielles du match entre Aston Villa et le PSG (J6 LDC).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-les-compos-officielles-548426.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-les-compos-officielles-548426.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c92681f27d64a1e6",
-    "published": "2026-12-08T18:46:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261103213438-5012.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261103213438-5012.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1f33f126ef5eb539",
-    "title": "OL : Une mauvaise nouvelle tombe pour Alejandro Gomes Rodriguez et l'OL !",
-    "summary": "Blessé face à l'ESTAC Troyes (1-2, J13 L1), Alejandro Gomes Rodriguez, le jeune attaquant de l'OL, devrait être indisponible jusqu'à l'année prochaine.",
-    "summary_short": "Blessé face à l'ESTAC Troyes (1-2, J13 L1), Alejandro Gomes Rodriguez, le jeune attaquant de l'OL, devrait être indisponible jusqu'à l'année prochaine.",
-    "content": "Blessé face à l'ESTAC Troyes (1-2, J13 L1), Alejandro Gomes Rodriguez, le jeune attaquant de l'OL, devrait être indisponible jusqu'à l'année prochaine.",
-    "paragraphs": [
-      "Blessé face à l'ESTAC Troyes (1-2, J13 L1), Alejandro Gomes Rodriguez, le jeune attaquant de l'OL, devrait être indisponible jusqu'à l'année prochaine."
-    ],
-    "key_points": [
-      "Blessé face à l'ESTAC Troyes (1-2, J13 L1), Alejandro Gomes Rodriguez, le jeune attaquant de l'OL, devrait être indisponible jusqu'à l'année prochaine."
-    ],
-    "telegram_summary": "Blessé face à l'ESTAC Troyes (1-2, J13 L1), Alejandro Gomes Rodriguez, le jeune attaquant de l'OL, devrait être indisponible jusqu'à l'année prochaine.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-mauvaise-nouvelle-tombe-pour-alejandro-gomes-rodriguez-et-l-ol-548424.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-mauvaise-nouvelle-tombe-pour-alejandro-gomes-rodriguez-et-l-ol-548424.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f33f126ef5eb539",
-    "published": "2026-12-08T18:39:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206155120-3923.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261206155120-3923.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "caa52fa589079344",
-    "title": "beIN Sports annonce l’acquisition des droits de la Ligue 1 jusqu’en 2032",
-    "summary": "C’est désormais officiel. beIN Sports a annoncé ce mardi l’acquisition de l’intégralité des droits de diffusion de la Ligue 1 jusqu’en 2032. Le diffuseur qatari a donc remporté la bataille face à (…)",
-    "summary_short": "C’est désormais officiel. beIN Sports a annoncé ce mardi l’acquisition de l’intégralité des droits de diffusion de la Ligue 1 jusqu’en 2032. Le diffuseur qatari a donc remporté la bataille face à (…)",
-    "content": "C’est désormais officiel. beIN Sports a annoncé ce mardi l’acquisition de l’intégralité des droits de diffusion de la Ligue 1 jusqu’en 2032. Le diffuseur qatari a donc remporté la bataille face à (…)",
-    "paragraphs": [
-      "C’est désormais officiel. beIN Sports a annoncé ce mardi l’acquisition de l’intégralité des droits de diffusion de la Ligue 1 jusqu’en 2032. Le diffuseur qatari a donc remporté la bataille face à (…)"
-    ],
-    "key_points": [
-      "C’est désormais officiel. beIN Sports a annoncé ce mardi l’acquisition de l’intégralité des droits de diffusion de la Ligue 1 jusqu’en 2032.",
-      "Le diffuseur qatari a donc remporté la bataille face à (…)"
-    ],
-    "telegram_summary": "C’est désormais officiel. beIN Sports a annoncé ce mardi l’acquisition de l’intégralité des droits de diffusion de la Ligue 1 jusqu’en 2032. Le diffuseur qatari a donc remporté la bataille face à (…)",
-    "link": "https://www.footmercato.net/a6674358148827926290-bein-sports-annonce-lacquisition-des-droits-de-la-ligue-1-jusquen-2032",
-    "source_url": "https://www.footmercato.net/a6674358148827926290-bein-sports-annonce-lacquisition-des-droits-de-la-ligue-1-jusquen-2032",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=caa52fa589079344",
-    "published": "2026-12-08T18:30:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4be38a590416f7a0",
-    "title": "LOSC : Ancelotti hallucine devant la crise des droits TV en France",
-    "summary": "Davide Ancelotti était présent en conférence de presse ce mardi, à la veille du duel entre Stuttgart et le LOSC, mercredi à 21h, dans le cadre de la 6e journée de Ligue des Champions.",
-    "summary_short": "Davide Ancelotti était présent en conférence de presse ce mardi, à la veille du duel entre Stuttgart et le LOSC, mercredi à 21h, dans le cadre de la 6e journée de Ligue des Champions.",
-    "content": "Davide Ancelotti était présent en conférence de presse ce mardi, à la veille du duel entre Stuttgart et le LOSC, mercredi à 21h, dans le cadre de la 6e journée de Ligue des Champions. Interrogé sur (…)",
-    "paragraphs": [
-      "Davide Ancelotti était présent en conférence de presse ce mardi, à la veille du duel entre Stuttgart et le LOSC, mercredi à 21h, dans le cadre de la 6e journée de Ligue des Champions. Interrogé sur (…)"
-    ],
-    "key_points": [
-      "Davide Ancelotti était présent en conférence de presse ce mardi, à la veille du duel entre Stuttgart et le LOSC, mercredi à 21h, dans le cadre de la 6e journée de Ligue des Champions."
-    ],
-    "telegram_summary": "Davide Ancelotti était présent en conférence de presse ce mardi, à la veille du duel entre Stuttgart et le LOSC, mercredi à 21h, dans le cadre de la 6e journée de Ligue des Champions.",
-    "link": "https://www.footmercato.net/a7326513350672947500-losc-ancelotti-hallucine-devant-la-crise-des-droits-tv-en-france",
-    "source_url": "https://www.footmercato.net/a7326513350672947500-losc-ancelotti-hallucine-devant-la-crise-des-droits-tv-en-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4be38a590416f7a0",
-    "published": "2026-12-08T18:20:27+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "2c6843f77f327adc",
@@ -589,7 +618,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -668,26 +697,28 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50591416",
-      "url": "https://www.espn.com/video/clip/_/id/50591416/manchester-united-situation-fragile-not-team",
-      "published": "2026-11-25T09:47:58Z",
-      "score": 0.25,
+      "article_id": "50712567",
+      "url": "https://www.espn.com/soccer/story/_/id/50712567/manchester-united-city-protest-glazer-premier-league",
+      "published": "2026-12-07T13:22:18Z",
+      "score": 0.222,
       "matched_terms": [
-        "manchester",
-        "united"
+        "chaos",
+        "manchester"
       ],
-      "topics": [],
+      "topics": [
+        "soccer transfers"
+      ],
       "teams": [
+        "Manchester City",
         "Manchester United"
       ],
       "athletes": [],
       "leagues": [
         "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
+        "Soccer"
       ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "is_transfer": true,
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -696,38 +727,579 @@
     "quality_score": 94
   },
   {
-    "slug": "362f1fa432b454b5",
-    "title": "DIRECT. Aston Villa-PSG : les Parisiens toujours autant malmenés, Safonov maintient l'espoir... Suivez le match de Ligue des champions avec nous",
-    "summary": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
-    "summary_short": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
-    "content": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
+    "slug": "1b6d4ace5feed5bb",
+    "title": "PSG : Safonov ne se prononce pas sur le duel avec Mbaye",
+    "summary": "Aston Villa aurait-il pu bénéficier d’un penalty en deuxième période, lorsqu’Ibrahim Mbaye, lancé en profondeur par Nicolas Jackson, s’est heurté à la sortie de Safonov ? Sur le direct, cela semblait (…)",
+    "summary_short": "Aston Villa aurait-il pu bénéficier d’un penalty en deuxième période, lorsqu’Ibrahim Mbaye, lancé en profondeur par Nicolas Jackson, s’est heurté à la sortie de Safonov ? Sur le direct, cela semblait (…)",
+    "content": "Aston Villa aurait-il pu bénéficier d’un penalty en deuxième période, lorsqu’Ibrahim Mbaye, lancé en profondeur par Nicolas Jackson, s’est heurté à la sortie de Safonov ? Sur le direct, cela semblait (…)",
     "paragraphs": [
-      "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi."
+      "Aston Villa aurait-il pu bénéficier d’un penalty en deuxième période, lorsqu’Ibrahim Mbaye, lancé en profondeur par Nicolas Jackson, s’est heurté à la sortie de Safonov ? Sur le direct, cela semblait (…)"
     ],
     "key_points": [
-      "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi."
+      "Aston Villa aurait-il pu bénéficier d’un penalty en deuxième période, lorsqu’Ibrahim Mbaye, lancé en profondeur par Nicolas Jackson, s’est heurté à la sortie de Safonov ?"
     ],
-    "telegram_summary": "Après 4 victoires et 1 nul, les doubles champions d'Europe défient Aston Villa à Birmingham, mardi.",
-    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-08T21:36:42+00:00",
-    "image": "https://www.franceinfo.fr/pictures/ilGNbTSl3XKHtnJLWe4PrZZlxQE/0x0:3330x1873/432x243/filters:format(jpg)/2026/12/08/6b1875d62e84b496667771.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/ilGNbTSl3XKHtnJLWe4PrZZlxQE/0x0:3330x1873/432x243/filters:format(jpg)/2026/12/08/6b1875d62e84b496667771.jpg",
+    "telegram_summary": "Aston Villa aurait-il pu bénéficier d’un penalty en deuxième période, lorsqu’Ibrahim Mbaye, lancé en profondeur par Nicolas Jackson, s’est heurté à la sortie de Safonov ? Sur le direct, cela semblait (…)",
+    "link": "https://www.footmercato.net/a4436045041359281995-psg-safonov-ne-se-prononce-pas-sur-le-duel-avec-mbaye",
+    "source_url": "https://www.footmercato.net/a4436045041359281995-psg-safonov-ne-se-prononce-pas-sur-le-duel-avec-mbaye",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b6d4ace5feed5bb",
+    "published": "2026-12-08T22:09:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight731887.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight731887.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e8ec0948db08f448",
+    "title": "Solide sans être transcendant, le Barça s'offre Manchester City en Ligue des champions",
+    "summary": "Les Catalans se sont emparés de la première place provisoire du classement, mardi soir, grâce à des buts de Fermin Lopez et Raphinha.",
+    "summary_short": "Les Catalans se sont emparés de la première place provisoire du classement, mardi soir, grâce à des buts de Fermin Lopez et Raphinha.",
+    "content": "Les Catalans se sont emparés de la première place provisoire du classement, mardi soir, grâce à des buts de Fermin Lopez et Raphinha.",
+    "paragraphs": [
+      "Les Catalans se sont emparés de la première place provisoire du classement, mardi soir, grâce à des buts de Fermin Lopez et Raphinha."
+    ],
+    "key_points": [
+      "Les Catalans se sont emparés de la première place provisoire du classement, mardi soir, grâce à des buts de Fermin Lopez et Raphinha."
+    ],
+    "telegram_summary": "Les Catalans se sont emparés de la première place provisoire du classement, mardi soir, grâce à des buts de Fermin Lopez et Raphinha.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/solide-sans-etre-transcendant-le-barca-s-offre-manchester-city-en-ligue-des-champions_8320737.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/solide-sans-etre-transcendant-le-barca-s-offre-manchester-city-en-ligue-des-champions_8320737.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e8ec0948db08f448",
+    "published": "2026-12-08T22:05:06+00:00",
+    "image": "https://www.franceinfo.fr/pictures/kDo06u3xdzf9w-K-45OtXXFg5Lo/0x0:4093x2302/432x243/filters:format(jpg)/2026/12/08/6b186bba210cb443219735.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/kDo06u3xdzf9w-K-45OtXXFg5Lo/0x0:4093x2302/432x243/filters:format(jpg)/2026/12/08/6b186bba210cb443219735.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Franceinfo",
     "source_priority": 82,
     "source_region": "international",
     "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "8a551ae0d31cf576",
+    "title": "PSG : La réaction à chaud d'Achraf Hakimi après le nul arraché face à Aston Villa",
+    "summary": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "summary_short": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "content": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "paragraphs": [
+      "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC)."
+    ],
+    "key_points": [
+      "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC)."
+    ],
+    "telegram_summary": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-a-chaud-d-achraf-hakimi-apres-le-nul-arrache-face-a-aston-villa-548460.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-a-chaud-d-achraf-hakimi-apres-le-nul-arrache-face-a-aston-villa-548460.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a551ae0d31cf576",
+    "published": "2026-12-08T22:03:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208224400-2952.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208224400-2952.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a699e08798ce3c90",
+    "title": "La nouvelle déroute du Bayern enflamme les réseaux",
+    "summary": "Décidément quelque chose ne tourne pas rond à Munich. Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans.",
+    "summary_short": "Décidément quelque chose ne tourne pas rond à Munich. Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans.",
+    "content": "Décidément quelque chose ne tourne pas rond à Munich. Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans. Après (…)",
+    "paragraphs": [
+      "Décidément quelque chose ne tourne pas rond à Munich. Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans. Après (…)"
+    ],
+    "key_points": [
+      "Décidément quelque chose ne tourne pas rond à Munich.",
+      "Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans."
+    ],
+    "telegram_summary": "Décidément quelque chose ne tourne pas rond à Munich. Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans.",
+    "link": "https://www.footmercato.net/a967256006022456646-la-nouvelle-deroute-du-bayern-enflamme-les-reseaux",
+    "source_url": "https://www.footmercato.net/a967256006022456646-la-nouvelle-deroute-du-bayern-enflamme-les-reseaux",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a699e08798ce3c90",
+    "published": "2026-12-08T22:01:57+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515097-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515097-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "96750bf9a7468ce1",
+    "title": "Ligue des Champions : le Slavia surprend le Bayern, le FC Barcelone vient à bout de Manchester City",
+    "summary": "Le FC Barcelone a remporté le choc de la soirée en battant Manchester City (2-1) et devient le nouveau leader de cette phase de championnat de Ligue des Champions. Le Bayern a lui vécu une soirée très (…)",
+    "summary_short": "Le FC Barcelone a remporté le choc de la soirée en battant Manchester City (2-1) et devient le nouveau leader de cette phase de championnat de Ligue des Champions. Le Bayern a lui vécu une soirée très (…)",
+    "content": "Le FC Barcelone a remporté le choc de la soirée en battant Manchester City (2-1) et devient le nouveau leader de cette phase de championnat de Ligue des Champions. Le Bayern a lui vécu une soirée très (…)",
+    "paragraphs": [
+      "Le FC Barcelone a remporté le choc de la soirée en battant Manchester City (2-1) et devient le nouveau leader de cette phase de championnat de Ligue des Champions. Le Bayern a lui vécu une soirée très (…)"
+    ],
+    "key_points": [
+      "Le FC Barcelone a remporté le choc de la soirée en battant Manchester City (2-1) et devient le nouveau leader de cette phase de championnat de Ligue des Champions.",
+      "Le Bayern a lui vécu une soirée très (…)"
+    ],
+    "telegram_summary": "Le FC Barcelone a remporté le choc de la soirée en battant Manchester City (2-1) et devient le nouveau leader de cette phase de championnat de Ligue des Champions. Le Bayern a lui vécu une soirée très (…)",
+    "link": "https://www.footmercato.net/a7369255778454448366-ligue-des-champions-le-slavia-surprend-le-bayern-le-barca-vient-a-bout-de-manchester-city",
+    "source_url": "https://www.footmercato.net/a7369255778454448366-ligue-des-champions-le-slavia-surprend-le-bayern-le-barca-vient-a-bout-de-manchester-city",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=96750bf9a7468ce1",
+    "published": "2026-12-08T22:01:45+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50714829",
+      "url": "https://www.espn.com/soccer/story/_/id/50714829/champions-league-live-updates-barcelona-manchester-city",
+      "published": "2026-12-08T22:03:26Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bayern",
+        "champions",
+        "city",
+        "slavia"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Barcelona",
+        "Bayern Munich",
+        "Manchester City",
+        "Slavia Prague"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "0624b9f7c1226c6b",
+    "title": "\"C'est parfait\" ... Arteta ravi qu'on compare son Arsenal à une équipe typiquement Mourinho",
+    "summary": "Alors qu'Arsenal et le Real Madrid s'affronteront dans un choc absolu de Ligue des champions ce mercredi soir (21h), Mikel Arteta a tenu à encenser José Mourinho avant ce match.",
+    "summary_short": "Alors qu'Arsenal et le Real Madrid s'affronteront dans un choc absolu de Ligue des champions ce mercredi soir (21h), Mikel Arteta a tenu à encenser José Mourinho avant ce match.",
+    "content": "Alors qu'Arsenal et le Real Madrid s'affronteront dans un choc absolu de Ligue des champions ce mercredi soir (21h), Mikel Arteta a tenu à encenser José Mourinho avant ce match.",
+    "paragraphs": [
+      "Alors qu'Arsenal et le Real Madrid s'affronteront dans un choc absolu de Ligue des champions ce mercredi soir (21h), Mikel Arteta a tenu à encenser José Mourinho avant ce match."
+    ],
+    "key_points": [
+      "Alors qu'Arsenal et le Real Madrid s'affronteront dans un choc absolu de Ligue des champions ce mercredi soir (21h), Mikel Arteta a tenu à encenser José Mourinho avant ce match."
+    ],
+    "telegram_summary": "Alors qu'Arsenal et le Real Madrid s'affronteront dans un choc absolu de Ligue des champions ce mercredi soir (21h), Mikel Arteta a tenu à encenser José Mourinho avant ce match.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/cest-parfait-arteta-ravi-quon-compare-son-arsenal-a-une-equipe-typiquement-mourinho-1014122",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/cest-parfait-arteta-ravi-quon-compare-son-arsenal-a-une-equipe-typiquement-mourinho-1014122",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0624b9f7c1226c6b",
+    "published": "2026-12-08T22:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014122/412315/1200-L-c-est-parfait-arteta-ravi-qu-on-compare-son-arsenal-une-quipe-typiquement-mourinho.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014122/412315/1200-L-c-est-parfait-arteta-ravi-qu-on-compare-son-arsenal-une-quipe-typiquement-mourinho.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "38be0f184221b104",
+    "title": "LDC : Le FC Barcelone domine Manchester City, le Bayern Munich surpris à domicile... le récap' des matches de 21 heures",
+    "summary": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "summary_short": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "content": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "paragraphs": [
+      "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée."
+    ],
+    "key_points": [
+      "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée."
+    ],
+    "telegram_summary": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-fc-barcelone-domine-manchester-city-le-bayern-munich-surpris-a-domicile-le-recap-des-matches-de-21-heures-548449.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-fc-barcelone-domine-manchester-city-le-bayern-munich-surpris-a-domicile-le-recap-des-matches-de-21-heures-548449.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38be0f184221b104",
+    "published": "2026-12-08T21:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260827022627-7830.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260827022627-7830.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d92ea57ea2b7fbbb",
+    "title": "Ligue des champions: le PSG arrache le nul face à Aston Villa, le Bayern sombre à domicile",
+    "summary": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
+    "summary_short": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
+    "content": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague. Retrouvez tous les résultats de la soirée.",
+    "paragraphs": [
+      "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague. Retrouvez tous les résultats de la soirée."
+    ],
+    "key_points": [
+      "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée.",
+      "Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
+      "Retrouvez tous les résultats de la soirée."
+    ],
+    "telegram_summary": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
+    "link": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile",
+    "source_url": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d92ea57ea2b7fbbb",
+    "published": "2026-12-08T21:58:00+00:00",
+    "image": "https://s.rfi.fr/media/display/11060e76-f350-11f1-94d2-6f4f4903fd92/w:1024/p:16x9/GettyImages-2308893027.jpg",
+    "source_image": "https://s.rfi.fr/media/display/11060e76-f350-11f1-94d2-6f4f4903fd92/w:1024/p:16x9/GettyImages-2308893027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "24478fa4a9f25b90",
+    "title": "Safonov, Zabarnyi, Dembélé… Les notes du PSG contre Aston Villa en Ligue des champions",
+    "summary": "Reviens, Désiré Doué !",
+    "summary_short": "Reviens, Désiré Doué !",
+    "content": "Reviens, Désiré Doué !",
+    "paragraphs": [
+      "Reviens, Désiré Doué !"
+    ],
+    "key_points": [],
+    "telegram_summary": "Reviens, Désiré Doué !",
+    "link": "https://www.sofoot.com/articles/safonov-zabarnyi-dembele-les-notes-du-psg-contre-aston-villa-en-ligue-des-champions",
+    "source_url": "https://www.sofoot.com/articles/safonov-zabarnyi-dembele-les-notes-du-psg-contre-aston-villa-en-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24478fa4a9f25b90",
+    "published": "2026-12-08T21:56:08+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08224146/ICONSPORT_381607_0057-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08224146/ICONSPORT_381607_0057-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "b6afb13dbd083e74",
+    "title": "Miraculé, le PSG ramène un point d’Aston Villa et reste invaincu en Ligue des champions",
+    "summary": "Le sauveur s'appelait Pacho !",
+    "summary_short": "Le sauveur s'appelait Pacho !",
+    "content": "Le sauveur s'appelait Pacho !",
+    "paragraphs": [
+      "Le sauveur s'appelait Pacho !"
+    ],
+    "key_points": [],
+    "telegram_summary": "Le sauveur s'appelait Pacho !",
+    "link": "https://www.sofoot.com/articles/miracule-le-psg-ramene-un-point-daston-villa-et-reste-invaincu-en-ligue-des-champions",
+    "source_url": "https://www.sofoot.com/articles/miracule-le-psg-ramene-un-point-daston-villa-et-reste-invaincu-en-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6afb13dbd083e74",
+    "published": "2026-12-08T21:54:44+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08225231/15534823.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08225231/15534823.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "a77f72151f2ff6d4",
+    "title": "Le PSG arrache un nul à Aston Villa et dit merci à Pacho !",
+    "summary": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
+    "summary_short": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
+    "content": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
+    "paragraphs": [
+      "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa."
+    ],
+    "key_points": [
+      "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa."
+    ],
+    "telegram_summary": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-a-aston-villa-et-dit-merci-a-pacho-1014173",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-a-aston-villa-et-dit-merci-a-pacho-1014173",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a77f72151f2ff6d4",
+    "published": "2026-12-08T21:53:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014173/412328/1200-L-le-psg-arrache-un-nul-aston-villa-et-dit-merci-pacho.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014173/412328/1200-L-le-psg-arrache-un-nul-aston-villa-et-dit-merci-pacho.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d7274f6b9b0c1015",
+    "title": "Ligue des champions : un nouveau but de Raphinha fait gagner le Barça contre Manchester City",
+    "summary": "Pas besoin de Yamal quand on a Raphinha, Olmo et un peu de réussite sur la fin.",
+    "summary_short": "Pas besoin de Yamal quand on a Raphinha, Olmo et un peu de réussite sur la fin.",
+    "content": "Pas besoin de Yamal quand on a Raphinha, Olmo et un peu de réussite sur la fin.",
+    "paragraphs": [
+      "Pas besoin de Yamal quand on a Raphinha, Olmo et un peu de réussite sur la fin."
+    ],
+    "key_points": [
+      "Pas besoin de Yamal quand on a Raphinha, Olmo et un peu de réussite sur la fin."
+    ],
+    "telegram_summary": "Pas besoin de Yamal quand on a Raphinha, Olmo et un peu de réussite sur la fin.",
+    "link": "https://www.sofoot.com/articles/ligue-des-champions-un-nouveau-but-de-raphinha-fait-gagner-le-barca-contre-manchester-city",
+    "source_url": "https://www.sofoot.com/articles/ligue-des-champions-un-nouveau-but-de-raphinha-fait-gagner-le-barca-contre-manchester-city",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7274f6b9b0c1015",
+    "published": "2026-12-08T21:52:36+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08224042/ICONSPORT_381601_0099-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08224042/ICONSPORT_381601_0099-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "218badab9a9fb874",
+    "title": "Ligue des Champions : le PSG arrache un nul miraculeux face à Aston Villa",
+    "summary": "1 an, 7 mois et 23 jours plus tard, le Paris Saint-Germain faisait son retour à Villa Park. Cette fois, les hommes de Luis Enrique ne jouaient pas leur place en demi-finale de la Ligue des Champions (…)",
+    "summary_short": "1 an, 7 mois et 23 jours plus tard, le Paris Saint-Germain faisait son retour à Villa Park. Cette fois, les hommes de Luis Enrique ne jouaient pas leur place en demi-finale de la Ligue des Champions (…)",
+    "content": "1 an, 7 mois et 23 jours plus tard, le Paris Saint-Germain faisait son retour à Villa Park. Cette fois, les hommes de Luis Enrique ne jouaient pas leur place en demi-finale de la Ligue des Champions (…)",
+    "paragraphs": [
+      "1 an, 7 mois et 23 jours plus tard, le Paris Saint-Germain faisait son retour à Villa Park. Cette fois, les hommes de Luis Enrique ne jouaient pas leur place en demi-finale de la Ligue des Champions (…)"
+    ],
+    "key_points": [
+      "1 an, 7 mois et 23 jours plus tard, le Paris Saint-Germain faisait son retour à Villa Park.",
+      "Cette fois, les hommes de Luis Enrique ne jouaient pas leur place en demi-finale de la Ligue des Champions (…)"
+    ],
+    "telegram_summary": "1 an, 7 mois et 23 jours plus tard, le Paris Saint-Germain faisait son retour à Villa Park. Cette fois, les hommes de Luis Enrique ne jouaient pas leur place en demi-finale de la Ligue des Champions (…)",
+    "link": "https://www.footmercato.net/a2900234197642308111-ligue-des-champions-le-psg-arrache-un-nul-miraculeux-face-a-aston-villa",
+    "source_url": "https://www.footmercato.net/a2900234197642308111-ligue-des-champions-le-psg-arrache-un-nul-miraculeux-face-a-aston-villa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=218badab9a9fb874",
+    "published": "2026-12-08T21:51:53+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine514831-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine514831-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2f9fe183e38d6120",
+    "title": "LDC : Les notes de Aston Villa - PSG : mis en difficulté, Paris arrache le nul dans les dernières minutes et reste invaincu en C1",
+    "summary": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "summary_short": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "content": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "paragraphs": [
+      "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-aston-villa-psg-mis-en-difficulte-paris-arrache-le-nul-dans-les-dernieres-minutes-et-reste-invaincu-en-c1-548457.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-aston-villa-psg-mis-en-difficulte-paris-arrache-le-nul-dans-les-dernieres-minutes-et-reste-invaincu-en-c1-548457.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f9fe183e38d6120",
+    "published": "2026-12-08T21:51:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208220934-5185.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208220934-5185.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "8678c56095da1550",
+    "title": "Aston Villa-PSG : Dembélé passe à côté, Vitinha au-dessus, les notes des Parisiens !",
+    "summary": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
+    "summary_short": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
+    "content": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
+    "paragraphs": [
+      "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !"
+    ],
+    "key_points": [
+      "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !"
+    ],
+    "telegram_summary": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
+    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-notes-des-parisiens-1014100",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-notes-des-parisiens-1014100",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8678c56095da1550",
+    "published": "2026-12-08T21:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014100/412309/1200-L-aston-villa-psg-dembl-passe-ct-vitinha-au-dessus-les-notes-des-parisiens.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014100/412309/1200-L-aston-villa-psg-dembl-passe-ct-vitinha-au-dessus-les-notes-des-parisiens.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "e1497e1650af5e17",
+    "title": "LDC : Aston Villa - PSG : Willian Pacho égalise et sauve Paris (vidéo)",
+    "summary": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "summary_short": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "content": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "paragraphs": [
+      "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC)."
+    ],
+    "key_points": [
+      "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC)."
+    ],
+    "telegram_summary": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1497e1650af5e17",
+    "published": "2026-12-08T21:49:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251126225642-9374.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251126225642-9374.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "4cb2ffd67b3086c8",
@@ -798,6 +1370,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "ce0d895f5247d813",
+    "title": "RC Lens : Florian Sotoca : \"Au-delà de parler de qualification, c'est avant tout regagner un match\"",
+    "summary": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
+    "summary_short": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
+    "content": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
+    "paragraphs": [
+      "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions."
+    ],
+    "key_points": [
+      "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions."
+    ],
+    "telegram_summary": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-florian-sotoca-au-dela-de-parler-de-qualification-c-est-avant-tout-regagner-un-match-548452.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-florian-sotoca-au-dela-de-parler-de-qualification-c-est-avant-tout-regagner-un-match-548452.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce0d895f5247d813",
+    "published": "2026-12-08T21:15:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hdYiA1h67H7TK2bQn/x480",
+    "source_image": "https://s2.dmcdn.net/v/hdYiA1h67H7TK2bQn/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "dda9c621254dd3aa",
@@ -1060,7 +1666,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1226,7 +1832,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1323,7 +1929,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T21:40:20.035379+00:00"
+      "checked_at": "2026-12-08T22:10:27.359555+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1432,6 +2038,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "512fcb7d1b97639a",
+    "title": "Raphinha domine Haaland - Débrief et NOTES des joueurs (Barça 2-1 City)",
+    "summary": "Principalement dominateur dans cette grande affiche, le FC Barcelone a battu Manchester City (2-1) ce mardi, lors de la 6e journée de Ligu...",
+    "summary_short": "Principalement dominateur dans cette grande affiche, le FC Barcelone a battu Manchester City (2-1) ce mardi, lors de la 6e journée de Ligu...",
+    "content": "Principalement dominateur dans cette grande affiche, le FC Barcelone a battu Manchester City (2-1) ce mardi, lors de la 6e journée de Ligu...",
+    "paragraphs": [
+      "Principalement dominateur dans cette grande affiche, le FC Barcelone a battu Manchester City (2-1) ce mardi, lors de la 6e journée de Ligu..."
+    ],
+    "key_points": [
+      "Principalement dominateur dans cette grande affiche, le FC Barcelone a battu Manchester City (2-1) ce mardi, lors de la 6e journée de Ligu..."
+    ],
+    "telegram_summary": "Principalement dominateur dans cette grande affiche, le FC Barcelone a battu Manchester City (2-1) ce mardi, lors de la 6e journée de Ligu...",
+    "link": "https://m.maxifoot.fr/football/article-66802.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66802.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=512fcb7d1b97639a",
+    "published": "2026-12-08T19:59:04+00:00",
+    "image": "https://photo.maxifoot.fr/raphinha-fc-barcelone-joie-51.jpg",
+    "source_image": "https://photo.maxifoot.fr/raphinha-fc-barcelone-joie-51.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "fce9a08a5d51d136",
@@ -1672,587 +2312,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "898feddfcb748d15",
-    "title": "RC Lens : Trois retours dans le groupe lensois pour le match de LDC face au FK Bodø/Glimt",
-    "summary": "Le groupe du RC Lens pour le match face au FK Bodø/Glimt (J6 LDC).",
-    "summary_short": "Le groupe du RC Lens pour le match face au FK Bodø/Glimt (J6 LDC).",
-    "content": "Le groupe du RC Lens pour le match face au FK Bodø/Glimt (J6 LDC).",
-    "paragraphs": [
-      "Le groupe du RC Lens pour le match face au FK Bodø/Glimt (J6 LDC)."
-    ],
-    "key_points": [
-      "Le groupe du RC Lens pour le match face au FK Bodø/Glimt (J6 LDC)."
-    ],
-    "telegram_summary": "Le groupe du RC Lens pour le match face au FK Bodø/Glimt (J6 LDC).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-trois-retours-dans-le-groupe-lensois-pour-le-match-de-ldc-face-au-fk-bodo-glimt-548428.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-trois-retours-dans-le-groupe-lensois-pour-le-match-de-ldc-face-au-fk-bodo-glimt-548428.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=898feddfcb748d15",
-    "published": "2026-12-08T19:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224419-5752.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224419-5752.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c9fcdbc981394fe4",
-    "title": "Droits TV : la LFP et Vincent Labrune justifient le choix beIN Sports",
-    "summary": "La LFP avait pris un risque en avançant la commercialisation de ses droits TV. Un risque qui en valait la peine à écouter Vincent Labrune, heureux de voir beIN Sports redevenir le diffuseur de la (…)",
-    "summary_short": "La LFP avait pris un risque en avançant la commercialisation de ses droits TV. Un risque qui en valait la peine à écouter Vincent Labrune, heureux de voir beIN Sports redevenir le diffuseur de la (…)",
-    "content": "La LFP avait pris un risque en avançant la commercialisation de ses droits TV. Un risque qui en valait la peine à écouter Vincent Labrune, heureux de voir beIN Sports redevenir le diffuseur de la (…)",
-    "paragraphs": [
-      "La LFP avait pris un risque en avançant la commercialisation de ses droits TV. Un risque qui en valait la peine à écouter Vincent Labrune, heureux de voir beIN Sports redevenir le diffuseur de la (…)"
-    ],
-    "key_points": [
-      "La LFP avait pris un risque en avançant la commercialisation de ses droits TV.",
-      "Un risque qui en valait la peine à écouter Vincent Labrune, heureux de voir beIN Sports redevenir le diffuseur de la (…)"
-    ],
-    "telegram_summary": "La LFP avait pris un risque en avançant la commercialisation de ses droits TV. Un risque qui en valait la peine à écouter Vincent Labrune, heureux de voir beIN Sports redevenir le diffuseur de la (…)",
-    "link": "https://www.footmercato.net/a257489341356323482-droits-tv-la-lfp-et-vincent-labrune-justifient-le-choix-bein-sports",
-    "source_url": "https://www.footmercato.net/a257489341356323482-droits-tv-la-lfp-et-vincent-labrune-justifient-le-choix-bein-sports",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9fcdbc981394fe4",
-    "published": "2026-12-08T19:20:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldsix211787.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsworldsix211787.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6970e6774bc7bd85",
-    "title": "Ligue 1 : en difficulté financière, Le Havre rétrogradé à titre conservatoire par la DNCG",
-    "summary": "La lanterne rouge du championnat de France a également reçu une interdiction de recruter à titre onéreux, mardi.",
-    "summary_short": "La lanterne rouge du championnat de France a également reçu une interdiction de recruter à titre onéreux, mardi.",
-    "content": "La lanterne rouge du championnat de France a également reçu une interdiction de recruter à titre onéreux, mardi.",
-    "paragraphs": [
-      "La lanterne rouge du championnat de France a également reçu une interdiction de recruter à titre onéreux, mardi."
-    ],
-    "key_points": [
-      "La lanterne rouge du championnat de France a également reçu une interdiction de recruter à titre onéreux, mardi."
-    ],
-    "telegram_summary": "La lanterne rouge du championnat de France a également reçu une interdiction de recruter à titre onéreux, mardi.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/ligue-1-en-difficulte-financiere-le-havre-retrograde-a-titre-conservatoire-par-la-dncg_8320680.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/ligue-1-en-difficulte-financiere-le-havre-retrograde-a-titre-conservatoire-par-la-dncg_8320680.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6970e6774bc7bd85",
-    "published": "2026-12-08T19:16:06+00:00",
-    "image": "https://www.franceinfo.fr/pictures/8PTe2eU6VaAv_9FNX9b0OFaPkvU/0x279:5370x3300/432x243/filters:format(jpg)/2026/12/08/6b18548eb6155550279876.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/8PTe2eU6VaAv_9FNX9b0OFaPkvU/0x279:5370x3300/432x243/filters:format(jpg)/2026/12/08/6b18548eb6155550279876.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "6ee8c12ee618e483",
-    "title": "Droits TV : la différence colossale entre la Ligue 1 et les autres championnats",
-    "summary": "Avec ses 300 millions d’euros annuels garantis par beIN Sports sur la période 2027-2032, la Ligue 1 reste encore loin des principaux championnats européens en matière de droits audiovisuels nationaux. (…)",
-    "summary_short": "Avec ses 300 millions d’euros annuels garantis par beIN Sports sur la période 2027-2032, la Ligue 1 reste encore loin des principaux championnats européens en matière de droits audiovisuels nationaux. (…)",
-    "content": "Avec ses 300 millions d’euros annuels garantis par beIN Sports sur la période 2027-2032, la Ligue 1 reste encore loin des principaux championnats européens en matière de droits audiovisuels nationaux. (…)",
-    "paragraphs": [
-      "Avec ses 300 millions d’euros annuels garantis par beIN Sports sur la période 2027-2032, la Ligue 1 reste encore loin des principaux championnats européens en matière de droits audiovisuels nationaux. (…)"
-    ],
-    "key_points": [
-      "Avec ses 300 millions d’euros annuels garantis par beIN Sports sur la période 2027-2032, la Ligue 1 reste encore loin des principaux championnats européens en matière de droits audiovisuels nationaux. (…)"
-    ],
-    "telegram_summary": "Avec ses 300 millions d’euros annuels garantis par beIN Sports sur la période 2027-2032, la Ligue 1 reste encore loin des principaux championnats européens en matière de droits audiovisuels nationaux. (…)",
-    "link": "https://www.footmercato.net/a2033355826855104786-droits-tv-la-difference-colossale-entre-la-ligue-1-et-les-autres-championnats",
-    "source_url": "https://www.footmercato.net/a2033355826855104786-droits-tv-la-difference-colossale-entre-la-ligue-1-et-les-autres-championnats",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ee8c12ee618e483",
-    "published": "2026-12-08T19:05:06+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo376717-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo376717-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "8c6de6695f920b5f",
-    "title": "OL : terrible coup dur, Vicens perd un crack jusqu'en 2027",
-    "summary": "Le vestiaire de l'Olympique Lyonnais est de nouveau frappé par une blessure qui va peser lourd avant l'OM !",
-    "summary_short": "Le vestiaire de l'Olympique Lyonnais est de nouveau frappé par une blessure qui va peser lourd avant l'OM !",
-    "content": "Le vestiaire de l'Olympique Lyonnais est de nouveau frappé par une blessure qui va peser lourd avant l'OM !",
-    "paragraphs": [
-      "Le vestiaire de l'Olympique Lyonnais est de nouveau frappé par une blessure qui va peser lourd avant l'OM !"
-    ],
-    "key_points": [
-      "Le vestiaire de l'Olympique Lyonnais est de nouveau frappé par une blessure qui va peser lourd avant l'OM !"
-    ],
-    "telegram_summary": "Le vestiaire de l'Olympique Lyonnais est de nouveau frappé par une blessure qui va peser lourd avant l'OM !",
-    "link": "https://www.onzemondial.com/ligue-1/ol-terrible-coup-dur-vicens-perd-un-crack-jusquen-2027-1014147",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-terrible-coup-dur-vicens-perd-un-crack-jusquen-2027-1014147",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c6de6695f920b5f",
-    "published": "2026-12-08T18:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014147/412320/1200-L-ol-terrible-coup-dur-vicens-perd-un-crack-jusqu-en-2027.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014147/412320/1200-L-ol-terrible-coup-dur-vicens-perd-un-crack-jusqu-en-2027.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "a1c027389cf8e021",
-    "title": "Ligue 1 : La DNCG rend son verdict pour le Stade Rennais",
-    "summary": "Le Stade Rennais FC a réussi son passage devant la DNCG.",
-    "summary_short": "Le Stade Rennais FC a réussi son passage devant la DNCG.",
-    "content": "Le Stade Rennais FC a réussi son passage devant la DNCG.",
-    "paragraphs": [
-      "Le Stade Rennais FC a réussi son passage devant la DNCG."
-    ],
-    "key_points": [
-      "Le Stade Rennais FC a réussi son passage devant la DNCG."
-    ],
-    "telegram_summary": "Le Stade Rennais FC a réussi son passage devant la DNCG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-la-dncg-rend-son-verdict-pour-le-stade-rennais-548427.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-la-dncg-rend-son-verdict-pour-le-stade-rennais-548427.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a1c027389cf8e021",
-    "published": "2026-12-08T18:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231031213823-6345.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231031213823-6345.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "681c87f699b23bae",
-    "title": "Aston Villa-PSG : avec Mayulu et Akliouche, les compos officielles !",
-    "summary": "Découvrez les compositions officielles du choc de la soirée en Ligue des Champions entre Aston Villa et le Paris Saint-Germain !",
-    "summary_short": "Découvrez les compositions officielles du choc de la soirée en Ligue des Champions entre Aston Villa et le Paris Saint-Germain !",
-    "content": "Découvrez les compositions officielles du choc de la soirée en Ligue des Champions entre Aston Villa et le Paris Saint-Germain !",
-    "paragraphs": [
-      "Découvrez les compositions officielles du choc de la soirée en Ligue des Champions entre Aston Villa et le Paris Saint-Germain !"
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du choc de la soirée en Ligue des Champions entre Aston Villa et le Paris Saint-Germain !"
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du choc de la soirée en Ligue des Champions entre Aston Villa et le Paris Saint-Germain !",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-compos-officielles-1014036",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-compos-officielles-1014036",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=681c87f699b23bae",
-    "published": "2026-12-08T18:51:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014036/412293/1200-L-aston-villa-psg-les-compos-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014036/412293/1200-L-aston-villa-psg-les-compos-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "92e671938df0a8f9",
-    "title": "Droits TV : après le coup de maître, beIN Sports brise le silence et dévoile ses ambitions pour la Ligue 1",
-    "summary": "Après avoir raflé les droits de la Ligue 1 pour les années à venir, la chaîne en a dit plus sur ses ambitions pour le futur !",
-    "summary_short": "Après avoir raflé les droits de la Ligue 1 pour les années à venir, la chaîne en a dit plus sur ses ambitions pour le futur !",
-    "content": "Après avoir raflé les droits de la Ligue 1 pour les années à venir, la chaîne en a dit plus sur ses ambitions pour le futur !",
-    "paragraphs": [
-      "Après avoir raflé les droits de la Ligue 1 pour les années à venir, la chaîne en a dit plus sur ses ambitions pour le futur !"
-    ],
-    "key_points": [
-      "Après avoir raflé les droits de la Ligue 1 pour les années à venir, la chaîne en a dit plus sur ses ambitions pour le futur !"
-    ],
-    "telegram_summary": "Après avoir raflé les droits de la Ligue 1 pour les années à venir, la chaîne en a dit plus sur ses ambitions pour le futur !",
-    "link": "https://www.onzemondial.com/ligue-1/droits-tv-apres-le-coup-de-maitre-bein-sports-brise-le-silence-et-devoile-ses-ambitions-pour-la-ligue-1-1014151",
-    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-apres-le-coup-de-maitre-bein-sports-brise-le-silence-et-devoile-ses-ambitions-pour-la-ligue-1-1014151",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92e671938df0a8f9",
-    "published": "2026-12-08T18:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014151/412322/1200-L-droits-tv-aprs-le-coup-de-matre-bein-sports-brise-le-silence-et-dvoile-ses-ambitions-pour-la-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014151/412322/1200-L-droits-tv-aprs-le-coup-de-matre-bein-sports-brise-le-silence-et-dvoile-ses-ambitions-pour-la-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ca6266af943d5173",
-    "title": "Droits TV : plusieurs dirigeants pessimistes malgré le deal avec beIN Sports",
-    "summary": "Le choix de beIN Sports pour la diffusion de la Ligue 1 sur la période 2027-2032 n’a pas fait l’unanimité au sein du conseil d’administration de la LFP. Selon les informations de RMC Sport, la (…)",
-    "summary_short": "Le choix de beIN Sports pour la diffusion de la Ligue 1 sur la période 2027-2032 n’a pas fait l’unanimité au sein du conseil d’administration de la LFP. Selon les informations de RMC Sport, la (…)",
-    "content": "Le choix de beIN Sports pour la diffusion de la Ligue 1 sur la période 2027-2032 n’a pas fait l’unanimité au sein du conseil d’administration de la LFP. Selon les informations de RMC Sport, la (…)",
-    "paragraphs": [
-      "Le choix de beIN Sports pour la diffusion de la Ligue 1 sur la période 2027-2032 n’a pas fait l’unanimité au sein du conseil d’administration de la LFP. Selon les informations de RMC Sport, la (…)"
-    ],
-    "key_points": [
-      "Le choix de beIN Sports pour la diffusion de la Ligue 1 sur la période 2027-2032 n’a pas fait l’unanimité au sein du conseil d’administration de la LFP.",
-      "Selon les informations de RMC Sport, la (…)"
-    ],
-    "telegram_summary": "Le choix de beIN Sports pour la diffusion de la Ligue 1 sur la période 2027-2032 n’a pas fait l’unanimité au sein du conseil d’administration de la LFP. Selon les informations de RMC Sport, la (…)",
-    "link": "https://www.footmercato.net/a7214601635695737262-droits-tv-plusieurs-dirigeants-pessimistes-malgre-le-deal-avec-bein-sports",
-    "source_url": "https://www.footmercato.net/a7214601635695737262-droits-tv-plusieurs-dirigeants-pessimistes-malgre-le-deal-avec-bein-sports",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca6266af943d5173",
-    "published": "2026-12-08T18:47:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/labrune-6511bb05e609b.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/labrune-6511bb05e609b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f25b00883b1fdc1c",
-    "title": "Barça-Manchester City : sans Pedri et Yamal mais avec Raphinha, les compos officielles !",
-    "summary": "Le Barça accueille Manchester City ce soir en Ligue des Champions, découvrez les compositions officielles des deux équipes !",
-    "summary_short": "Le Barça accueille Manchester City ce soir en Ligue des Champions, découvrez les compositions officielles des deux équipes !",
-    "content": "Le Barça accueille Manchester City ce soir en Ligue des Champions, découvrez les compositions officielles des deux équipes !",
-    "paragraphs": [
-      "Le Barça accueille Manchester City ce soir en Ligue des Champions, découvrez les compositions officielles des deux équipes !"
-    ],
-    "key_points": [
-      "Le Barça accueille Manchester City ce soir en Ligue des Champions, découvrez les compositions officielles des deux équipes !"
-    ],
-    "telegram_summary": "Le Barça accueille Manchester City ce soir en Ligue des Champions, découvrez les compositions officielles des deux équipes !",
-    "link": "https://www.onzemondial.com/ligue-des-champions/barca-manchester-city-les-compos-officielles-1014038",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/barca-manchester-city-les-compos-officielles-1014038",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f25b00883b1fdc1c",
-    "published": "2026-12-08T18:45:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014038/412294/1200-L-bara-manchester-city-les-compos-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014038/412294/1200-L-bara-manchester-city-les-compos-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "6fffedd8bb05d24b",
-    "title": "Keane in talks over New York City FC head coach job",
-    "summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
-    "summary_short": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
-    "content": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
-    "paragraphs": [
-      "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position."
-    ],
-    "key_points": [
-      "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position."
-    ],
-    "telegram_summary": "Robbie Keane is in talks with Major League Soccer side New York City FC over their vacant head coach's position.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmwy827d61yvo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6fffedd8bb05d24b",
-    "published": "2026-12-08T18:38:32+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d1b9/live/d65e1e10-f333-11f1-bdf3-0bcad70d3196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "3a5aa398a338a601",
-    "title": "Ligue 1 : Un club de Ligue 1 rétrogradé à titre conservatoire par la DNCG !",
-    "summary": "Retrouvez les décisions de la DNCG prises ce mercredi 8 décembre.",
-    "summary_short": "Retrouvez les décisions de la DNCG prises ce mercredi 8 décembre.",
-    "content": "Retrouvez les décisions de la DNCG prises ce mercredi 8 décembre.",
-    "paragraphs": [
-      "Retrouvez les décisions de la DNCG prises ce mercredi 8 décembre."
-    ],
-    "key_points": [
-      "Retrouvez les décisions de la DNCG prises ce mercredi 8 décembre."
-    ],
-    "telegram_summary": "Retrouvez les décisions de la DNCG prises ce mercredi 8 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-un-club-de-ligue-1-retrograde-a-titre-conservatoire-par-la-dncg-548423.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-un-club-de-ligue-1-retrograde-a-titre-conservatoire-par-la-dncg-548423.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a5aa398a338a601",
-    "published": "2026-12-08T18:31:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240816231952-2071.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240816231952-2071.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9c7920f7d2628928",
-    "title": "Droits TV : la Ligue 1 bientôt Canal + grâce à... beIN Sports",
-    "summary": "La Ligue de Football Professionnel a rendu son verdict ce mardi en fin d'après-midi quant au diffuseur choisi pour la période 2027-2032.",
-    "summary_short": "La Ligue de Football Professionnel a rendu son verdict ce mardi en fin d'après-midi quant au diffuseur choisi pour la période 2027-2032.",
-    "content": "La Ligue de Football Professionnel a rendu son verdict ce mardi en fin d'après-midi quant au diffuseur choisi pour la période 2027-2032.",
-    "paragraphs": [
-      "La Ligue de Football Professionnel a rendu son verdict ce mardi en fin d'après-midi quant au diffuseur choisi pour la période 2027-2032."
-    ],
-    "key_points": [
-      "La Ligue de Football Professionnel a rendu son verdict ce mardi en fin d'après-midi quant au diffuseur choisi pour la période 2027-2032."
-    ],
-    "telegram_summary": "La Ligue de Football Professionnel a rendu son verdict ce mardi en fin d'après-midi quant au diffuseur choisi pour la période 2027-2032.",
-    "link": "https://www.onzemondial.com/ligue-1/droits-tv-la-ligue-1-bientot-canal-grace-a-bein-sports-1014149",
-    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-la-ligue-1-bientot-canal-grace-a-bein-sports-1014149",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9c7920f7d2628928",
-    "published": "2026-12-08T18:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014149/412321/1200-L-droits-tv-la-ligue-1-bientt-canal-plus-grce-bein-sports.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014149/412321/1200-L-droits-tv-la-ligue-1-bientt-canal-plus-grce-bein-sports.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8e863a04d0ee4cb3",
-    "title": "BeIN Sports remporte l'appel d'offres pour les droits TV de la Ligue 1 pour la période 2027-2032",
-    "summary": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
-    "summary_short": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
-    "content": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
-    "paragraphs": [
-      "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt."
-    ],
-    "key_points": [
-      "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt."
-    ],
-    "telegram_summary": "La plateforme qatarienne, qui a déjà diffusé la Ligue 1 à plusieurs reprises, a convaincu la Ligue de football professionnel et a notamment battu Disney+, qui avait également manifesté son intérêt.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/bein-sports-remporte-l-appel-d-offres-pour-les-droits-tv-de-la-ligue-1-pour-la-periode-2027-2032_8315217.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8e863a04d0ee4cb3",
-    "published": "2026-12-08T18:25:12+00:00",
-    "image": "https://www.franceinfo.fr/pictures/5Oohuoz4ohTPfteGUeWie9146kQ/0x0:5547x3120/432x243/filters:format(jpg)/2026/12/04/6b12f51746ebc645141696.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/5Oohuoz4ohTPfteGUeWie9146kQ/0x0:5547x3120/432x243/filters:format(jpg)/2026/12/04/6b12f51746ebc645141696.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "dfcf486f5f30cf8e",
-    "title": "Droits TV : le montant de la dernière offre de Disney+ dévoilé",
-    "summary": "beIN Sports fera donc son grand retour aux affaires à partir de la saison prochaine, et ce jusqu’en 2032. Co-diffuseur de la Ligue 1 avec Canal+ entre 2012 et 2020, la chaîne qatarie a remporté (…)",
-    "summary_short": "beIN Sports fera donc son grand retour aux affaires à partir de la saison prochaine, et ce jusqu’en 2032. Co-diffuseur de la Ligue 1 avec Canal+ entre 2012 et 2020, la chaîne qatarie a remporté (…)",
-    "content": "beIN Sports fera donc son grand retour aux affaires à partir de la saison prochaine, et ce jusqu’en 2032. Co-diffuseur de la Ligue 1 avec Canal+ entre 2012 et 2020, la chaîne qatarie a remporté (…)",
-    "paragraphs": [
-      "beIN Sports fera donc son grand retour aux affaires à partir de la saison prochaine, et ce jusqu’en 2032. Co-diffuseur de la Ligue 1 avec Canal+ entre 2012 et 2020, la chaîne qatarie a remporté (…)"
-    ],
-    "key_points": [
-      "beIN Sports fera donc son grand retour aux affaires à partir de la saison prochaine, et ce jusqu’en 2032.",
-      "Co-diffuseur de la Ligue 1 avec Canal+ entre 2012 et 2020, la chaîne qatarie a remporté (…)"
-    ],
-    "telegram_summary": "beIN Sports fera donc son grand retour aux affaires à partir de la saison prochaine, et ce jusqu’en 2032. Co-diffuseur de la Ligue 1 avec Canal+ entre 2012 et 2020, la chaîne qatarie a remporté (…)",
-    "link": "https://www.footmercato.net/a6689938662671050247-droits-tv-le-montant-de-la-derniere-offre-de-disney-devoile",
-    "source_url": "https://www.footmercato.net/a6689938662671050247-droits-tv-le-montant-de-la-derniere-offre-de-disney-devoile",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dfcf486f5f30cf8e",
-    "published": "2026-12-08T18:25:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/camera-droits-tv-lfp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6d39600b06b2852e",
-    "title": "Le Havre relégué par la DNCG à l'issue de la saison, la décision est tombée !",
-    "summary": "Déjà au fond de la Ligue 1 sur le volet sportif, Le Havre vient de prendre une énorme sanction de la part de la DNCG.",
-    "summary_short": "Déjà au fond de la Ligue 1 sur le volet sportif, Le Havre vient de prendre une énorme sanction de la part de la DNCG.",
-    "content": "Déjà au fond de la Ligue 1 sur le volet sportif, Le Havre vient de prendre une énorme sanction de la part de la DNCG.",
-    "paragraphs": [
-      "Déjà au fond de la Ligue 1 sur le volet sportif, Le Havre vient de prendre une énorme sanction de la part de la DNCG."
-    ],
-    "key_points": [
-      "Déjà au fond de la Ligue 1 sur le volet sportif, Le Havre vient de prendre une énorme sanction de la part de la DNCG."
-    ],
-    "telegram_summary": "Déjà au fond de la Ligue 1 sur le volet sportif, Le Havre vient de prendre une énorme sanction de la part de la DNCG.",
-    "link": "https://www.onzemondial.com/ligue-1/le-havre-relegue-par-la-dncg-a-lissue-de-la-saison-la-decision-est-tombee-1014142",
-    "source_url": "https://www.onzemondial.com/ligue-1/le-havre-relegue-par-la-dncg-a-lissue-de-la-saison-la-decision-est-tombee-1014142",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6d39600b06b2852e",
-    "published": "2026-12-08T18:20:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014142/412319/1200-L-le-havre-relgu-par-la-dncg-l-issue-de-la-saison-la-dcision-est-tombe.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014142/412319/1200-L-le-havre-relgu-par-la-dncg-l-issue-de-la-saison-la-dcision-est-tombe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "dfb991e3225fe502",
-    "title": "La DNCG rétrograde Le Havre en Ligue 2 à titre conservatoire !",
-    "summary": "Lanterne rouge de la Ligue 1, Le Havre traverse une saison 2026/2027 compliquée. La DNCG vient de sanctionner le club normand pour sa gestion et l’a rétrogradé en Ligue 2 à titre conservatoire.C’est (…)",
-    "summary_short": "Lanterne rouge de la Ligue 1, Le Havre traverse une saison 2026/2027 compliquée. La DNCG vient de sanctionner le club normand pour sa gestion et l’a rétrogradé en Ligue 2 à titre conservatoire.C’est (…)",
-    "content": "Lanterne rouge de la Ligue 1, Le Havre traverse une saison 2026/2027 compliquée. La DNCG vient de sanctionner le club normand pour sa gestion et l’a rétrogradé en Ligue 2 à titre conservatoire.C’est (…)",
-    "paragraphs": [
-      "Lanterne rouge de la Ligue 1, Le Havre traverse une saison 2026/2027 compliquée. La DNCG vient de sanctionner le club normand pour sa gestion et l’a rétrogradé en Ligue 2 à titre conservatoire.C’est (…)"
-    ],
-    "key_points": [
-      "Lanterne rouge de la Ligue 1, Le Havre traverse une saison 2026/2027 compliquée.",
-      "La DNCG vient de sanctionner le club normand pour sa gestion et l’a rétrogradé en Ligue 2 à titre conservatoire.C’est (…)"
-    ],
-    "telegram_summary": "Lanterne rouge de la Ligue 1, Le Havre traverse une saison 2026/2027 compliquée. La DNCG vient de sanctionner le club normand pour sa gestion et l’a rétrogradé en Ligue 2 à titre conservatoire.C’est (…)",
-    "link": "https://www.footmercato.net/a7184099509187437079-la-dncg-retrograde-le-havre-a-titre-conservatoire",
-    "source_url": "https://www.footmercato.net/a7184099509187437079-la-dncg-retrograde-le-havre-a-titre-conservatoire",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dfb991e3225fe502",
-    "published": "2026-12-08T18:18:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/le-havre-athletic-club-v-paris-fc-ligue-1-mcdonald-s-2025-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/le-havre-athletic-club-v-paris-fc-ligue-1-mcdonald-s-2025-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
