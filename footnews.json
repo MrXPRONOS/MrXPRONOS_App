@@ -1,5 +1,103 @@
 [
   {
+    "slug": "0b45659532a84263",
+    "title": "Mercato Sassuolo : Esposito vers un gros club ?",
+    "summary": "Pas assez utilisé à son goût depuis l'arrivée du nouvel entraîneur Roberto D'Aversa, Sebastiano Esposito (24 ans, 1......",
+    "summary_short": "Pas assez utilisé à son goût depuis l'arrivée du nouvel entraîneur Roberto D'Aversa, Sebastiano Esposito (24 ans, 1......",
+    "content": "Pas assez utilisé à son goût depuis l'arrivée du nouvel entraîneur Roberto D'Aversa, Sebastiano Esposito (24 ans, 1......",
+    "paragraphs": [
+      "Pas assez utilisé à son goût depuis l'arrivée du nouvel entraîneur Roberto D'Aversa, Sebastiano Esposito (24 ans, 1......"
+    ],
+    "key_points": [
+      "Pas assez utilisé à son goût depuis l'arrivée du nouvel entraîneur Roberto D'Aversa, Sebastiano Esposito (24 ans, 1......"
+    ],
+    "telegram_summary": "Pas assez utilisé à son goût depuis l'arrivée du nouvel entraîneur Roberto D'Aversa, Sebastiano Esposito (24 ans, 1......",
+    "link": "https://www.maxifoot.fr/sassuolo/esposito-vers-un-gros-club-foot-469165.htm",
+    "source_url": "https://www.maxifoot.fr/sassuolo/esposito-vers-un-gros-club-foot-469165.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0b45659532a84263",
+    "published": "2026-12-08T16:00:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/469165.webp",
+    "source_image": "https://news.maxifoot.fr/amp/469165.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "66b90be4a227bd57",
+    "title": "Youth League : le PSG arrache un nul spectaculaire à Aston Villa",
+    "summary": "Le PSG a arraché un match nul spectaculaire (2-2) sur la pelouse d’Aston Villa ce mardi, lors de la 6e journée de Youth League. Dominateurs en première période, les Titis parisiens ont pourtant été (…)",
+    "summary_short": "Le PSG a arraché un match nul spectaculaire (2-2) sur la pelouse d’Aston Villa ce mardi, lors de la 6e journée de Youth League. Dominateurs en première période, les Titis parisiens ont pourtant été (…)",
+    "content": "Le PSG a arraché un match nul spectaculaire (2-2) sur la pelouse d’Aston Villa ce mardi, lors de la 6e journée de Youth League. Dominateurs en première période, les Titis parisiens ont pourtant été (…)",
+    "paragraphs": [
+      "Le PSG a arraché un match nul spectaculaire (2-2) sur la pelouse d’Aston Villa ce mardi, lors de la 6e journée de Youth League. Dominateurs en première période, les Titis parisiens ont pourtant été (…)"
+    ],
+    "key_points": [
+      "Le PSG a arraché un match nul spectaculaire (2-2) sur la pelouse d’Aston Villa ce mardi, lors de la 6e journée de Youth League.",
+      "Dominateurs en première période, les Titis parisiens ont pourtant été (…)"
+    ],
+    "telegram_summary": "Le PSG a arraché un match nul spectaculaire (2-2) sur la pelouse d’Aston Villa ce mardi, lors de la 6e journée de Youth League. Dominateurs en première période, les Titis parisiens ont pourtant été (…)",
+    "link": "https://www.footmercato.net/a6657433919664644557-youth-league-le-psg-arrache-un-nul-spectaculaire-a-aston-villa",
+    "source_url": "https://www.footmercato.net/a6657433919664644557-youth-league-le-psg-arrache-un-nul-spectaculaire-a-aston-villa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=66b90be4a227bd57",
+    "published": "2026-12-08T15:57:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-madrid-v-paris-saint-germain-uefa-youth-league-2025-2-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-madrid-v-paris-saint-germain-uefa-youth-league-2025-2-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.2,
+      "matched_terms": [
+        "aston",
+        "league",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "fb971ec383316f19",
     "title": "Athletic Bilbao : Edin Terzić climatise définitivement le PSG pour Nico Williams",
     "summary": "Alors que le PSG suivait Nico Williams pour renforcer son attaque cet hiver, Edin Terzić a fermement écarté l’hypothèse d’un départ de l’ailier espagnol de l’Athletic Bilbao.Le Paris Saint-Germain (…)",
@@ -86,7 +184,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -256,7 +354,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -667,7 +765,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -765,7 +863,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -809,38 +907,303 @@
     "quality_score": 86
   },
   {
-    "slug": "e615b09a30118168",
-    "title": "Les supporters de l'OM appellent à un rassemblement contre le racisme avant le match face à Nice, dimanche",
-    "summary": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
-    "summary_short": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
-    "content": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
+    "slug": "9e0fb0f07b8d873e",
+    "title": "Le PSG arrache un nul précieux à Aston Villa en Youth League !",
+    "summary": "Au terme d'un match compliquée, les jeunes du Paris Saint-Germain ramènent finalement le point du nul d'Angleterre.",
+    "summary_short": "Au terme d'un match compliquée, les jeunes du Paris Saint-Germain ramènent finalement le point du nul d'Angleterre.",
+    "content": "Au terme d'un match compliquée, les jeunes du Paris Saint-Germain ramènent finalement le point du nul d'Angleterre.",
     "paragraphs": [
-      "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes."
+      "Au terme d'un match compliquée, les jeunes du Paris Saint-Germain ramènent finalement le point du nul d'Angleterre."
     ],
     "key_points": [
-      "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares"
+      "Au terme d'un match compliquée, les jeunes du Paris Saint-Germain ramènent finalement le point du nul d'Angleterre."
     ],
-    "telegram_summary": "\"Montrons la plus belle image que peut offrir Marseille : une ville cosmopolite, unie et solidaire\", écrivent les groupes de supporters dans un communiqué, dix jours après OM-Levski Sofia marqué par des saluts nazis et des cris racistes de supporters bulgares et des violences en tribunes.",
-    "link": "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/om/les-supporters-de-l-om-appellent-a-un-rassemblement-contre-le-racisme-avant-le-match-face-a-nice-dimanche_8316333.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e615b09a30118168",
-    "published": "2026-12-05T16:02:00+00:00",
-    "image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/U2X8_SyHkLlEWIURZpvsdGvlLug/0x128:4000x2378/432x243/filters:format(jpg)/2026/12/05/6b1433ce9421f194957502.jpg",
+    "telegram_summary": "Au terme d'un match compliquée, les jeunes du Paris Saint-Germain ramènent finalement le point du nul d'Angleterre.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-precieux-a-aston-villa-en-youth-league-1014083",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-precieux-a-aston-villa-en-youth-league-1014083",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e0fb0f07b8d873e",
+    "published": "2026-12-08T16:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014083/412305/1200-L-le-psg-arrache-un-nul-prcieux-aston-villa-en-youth-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014083/412305/1200-L-le-psg-arrache-un-nul-prcieux-aston-villa-en-youth-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.2,
+      "matched_terms": [
+        "aston",
+        "league",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "fb62602a9bb32bb2",
+    "title": "Algérie : Roberto Martinez en passe de devenir le sélectionneur le mieux payé du continent ?",
+    "summary": "La Fédération algérienne aurait fait son choix pour succéder au sélectionneur en place Brahim Hemdani dont les résultats ne satisfont pas de l'autre côté de la Méditerranée.",
+    "summary_short": "La Fédération algérienne aurait fait son choix pour succéder au sélectionneur en place Brahim Hemdani dont les résultats ne satisfont pas de l'autre côté de la Méditerranée.",
+    "content": "La Fédération algérienne aurait fait son choix pour succéder au sélectionneur en place Brahim Hemdani dont les résultats ne satisfont pas de l'autre côté de la Méditerranée.",
+    "paragraphs": [
+      "La Fédération algérienne aurait fait son choix pour succéder au sélectionneur en place Brahim Hemdani dont les résultats ne satisfont pas de l'autre côté de la Méditerranée."
+    ],
+    "key_points": [
+      "La Fédération algérienne aurait fait son choix pour succéder au sélectionneur en place Brahim Hemdani dont les résultats ne satisfont pas de l'autre côté de la Méditerranée."
+    ],
+    "telegram_summary": "La Fédération algérienne aurait fait son choix pour succéder au sélectionneur en place Brahim Hemdani dont les résultats ne satisfont pas de l'autre côté de la Méditerranée.",
+    "link": "https://www.onzemondial.com/can/algerie-roberto-martinez-en-passe-de-devenir-le-selectionneur-le-mieux-paye-du-continent-1014053",
+    "source_url": "https://www.onzemondial.com/can/algerie-roberto-martinez-en-passe-de-devenir-le-selectionneur-le-mieux-paye-du-continent-1014053",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb62602a9bb32bb2",
+    "published": "2026-12-08T16:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014053/412297/1200-L-algrie-roberto-martinez-en-passe-de-devenir-le-slectionneur-le-mieux-pay-du-continent.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014053/412297/1200-L-algrie-roberto-martinez-en-passe-de-devenir-le-slectionneur-le-mieux-pay-du-continent.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "03d59781b36f9dc1",
+    "title": "On a trouvé les paroles de la future musique de Renaud consacrée à Kylian Mbappé",
+    "summary": "Sur l'air de Morgane de toi.",
+    "summary_short": "Sur l'air de Morgane de toi.",
+    "content": "Sur l'air de Morgane de toi.",
+    "paragraphs": [
+      "Sur l'air de Morgane de toi."
+    ],
+    "key_points": [],
+    "telegram_summary": "Sur l'air de Morgane de toi.",
+    "link": "https://www.sofoot.com/articles/on-a-trouve-les-paroles-de-la-future-musique-de-renaud-consacree-a-kylian-mbappe",
+    "source_url": "https://www.sofoot.com/articles/on-a-trouve-les-paroles-de-la-future-musique-de-renaud-consacree-a-kylian-mbappe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=03d59781b36f9dc1",
+    "published": "2026-12-08T16:00:42+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08170200/15453644.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08170200/15453644.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "31b27a6eab50b0a0",
+    "title": "Tatouages, ballon et tenue Adidas… Lionel Messi a désormais le droit à une \"Barbie\" à son effigie",
+    "summary": "Selon le groupe Mattel, il s'agit du tout premier footballeur à prêter son visage à une poupée de la marque.",
+    "summary_short": "Selon le groupe Mattel, il s'agit du tout premier footballeur à prêter son visage à une poupée de la marque.",
+    "content": "Selon le groupe Mattel, il s'agit du tout premier footballeur à prêter son visage à une poupée de la marque.",
+    "paragraphs": [
+      "Selon le groupe Mattel, il s'agit du tout premier footballeur à prêter son visage à une poupée de la marque."
+    ],
+    "key_points": [
+      "Selon le groupe Mattel, il s'agit du tout premier footballeur à prêter son visage à une poupée de la marque."
+    ],
+    "telegram_summary": "Selon le groupe Mattel, il s'agit du tout premier footballeur à prêter son visage à une poupée de la marque.",
+    "link": "https://www.franceinfo.fr/sports/foot/lionel-messi/lionel-messi-a-desormais-le-droit-a-une-barbie-a-son-effigie_8320344.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/lionel-messi/lionel-messi-a-desormais-le-droit-a-une-barbie-a-son-effigie_8320344.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31b27a6eab50b0a0",
+    "published": "2026-12-08T15:59:36+00:00",
+    "image": "https://www.franceinfo.fr/pictures/JFDxQBl6JgVanK6tnSU7XJL0lRI/0x484:2418x1844/432x243/filters:format(jpg)/2026/12/08/6b18281e43fd6828699709.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/JFDxQBl6JgVanK6tnSU7XJL0lRI/0x484:2418x1844/432x243/filters:format(jpg)/2026/12/08/6b18281e43fd6828699709.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Franceinfo",
     "source_priority": 82,
     "source_region": "international",
     "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "505ebfc462545327",
+    "title": "Manchester United : vive altercation après l’intrusion d’un supporter au domicile d’un dirigeant",
+    "summary": "Le climat reste électrique autour de Manchester United, englué dans la zone de relégation de Premier League malgré un premier succès arraché sous les ordres de Mauricio Pochettino ce week-end face à (…)",
+    "summary_short": "Le climat reste électrique autour de Manchester United, englué dans la zone de relégation de Premier League malgré un premier succès arraché sous les ordres de Mauricio Pochettino ce week-end face à (…)",
+    "content": "Le climat reste électrique autour de Manchester United, englué dans la zone de relégation de Premier League malgré un premier succès arraché sous les ordres de Mauricio Pochettino ce week-end face à (…)",
+    "paragraphs": [
+      "Le climat reste électrique autour de Manchester United, englué dans la zone de relégation de Premier League malgré un premier succès arraché sous les ordres de Mauricio Pochettino ce week-end face à (…)"
+    ],
+    "key_points": [
+      "Le climat reste électrique autour de Manchester United, englué dans la zone de relégation de Premier League malgré un premier succès arraché sous les ordres de Mauricio Pochettino ce week-end face à (…)"
+    ],
+    "telegram_summary": "Le climat reste électrique autour de Manchester United, englué dans la zone de relégation de Premier League malgré un premier succès arraché sous les ordres de Mauricio Pochettino ce week-end face à (…)",
+    "link": "https://www.footmercato.net/a1362621215714372955-manchester-united-vive-altercation-apres-lintrusion-dun-supporter-au-domicile-dun-dirigeant",
+    "source_url": "https://www.footmercato.net/a1362621215714372955-manchester-united-vive-altercation-apres-lintrusion-dun-supporter-au-domicile-dun-dirigeant",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=505ebfc462545327",
+    "published": "2026-12-08T15:55:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/old-trafford-5eb418a1ef2ae.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/old-trafford-5eb418a1ef2ae.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e9ba2a875dee3dad",
+    "title": "Mercato PSG : L'entraîneur de l'Athletic Bilbao refroidit le PSG dans le dossier Nico Williams !",
+    "summary": "Edin Terzic, l'entraîneur de l'Athletic Bilbao, s'est exprimé sur la situation de Nico Williams, son ailier, annoncé dans les petits papiers du PSG.",
+    "summary_short": "Edin Terzic, l'entraîneur de l'Athletic Bilbao, s'est exprimé sur la situation de Nico Williams, son ailier, annoncé dans les petits papiers du PSG.",
+    "content": "Edin Terzic, l'entraîneur de l'Athletic Bilbao, s'est exprimé sur la situation de Nico Williams, son ailier, annoncé dans les petits papiers du PSG.",
+    "paragraphs": [
+      "Edin Terzic, l'entraîneur de l'Athletic Bilbao, s'est exprimé sur la situation de Nico Williams, son ailier, annoncé dans les petits papiers du PSG."
+    ],
+    "key_points": [
+      "Edin Terzic, l'entraîneur de l'Athletic Bilbao, s'est exprimé sur la situation de Nico Williams, son ailier, annoncé dans les petits papiers du PSG."
+    ],
+    "telegram_summary": "Edin Terzic, l'entraîneur de l'Athletic Bilbao, s'est exprimé sur la situation de Nico Williams, son ailier, annoncé dans les petits papiers du PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-l-entraineur-de-l-athletic-bilbao-refroidit-le-psg-dans-le-dossier-nico-williams-548401.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-l-entraineur-de-l-athletic-bilbao-refroidit-le-psg-dans-le-dossier-nico-williams-548401.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9ba2a875dee3dad",
+    "published": "2026-12-08T15:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261201111415-9960.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261201111415-9960.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a5a7bbf891a82058",
+    "title": "Ligue 1 : OM - OGC Nice : les explications lunaires de Patrick Vallauri après sa condamnation pour propos racistes",
+    "summary": "Condamné à une peine de prison avec sursis pour ses déclarations tenues avec Frédéric Braquet, référent supporters de l'OGC Nice, Patrick Vallauri a fait son mea culpa.",
+    "summary_short": "Condamné à une peine de prison avec sursis pour ses déclarations tenues avec Frédéric Braquet, référent supporters de l'OGC Nice, Patrick Vallauri a fait son mea culpa.",
+    "content": "Condamné à une peine de prison avec sursis pour ses déclarations tenues avec Frédéric Braquet, référent supporters de l'OGC Nice, Patrick Vallauri a fait son mea culpa.",
+    "paragraphs": [
+      "Condamné à une peine de prison avec sursis pour ses déclarations tenues avec Frédéric Braquet, référent supporters de l'OGC Nice, Patrick Vallauri a fait son mea culpa."
+    ],
+    "key_points": [
+      "Condamné à une peine de prison avec sursis pour ses déclarations tenues avec Frédéric Braquet, référent supporters de l'OGC Nice, Patrick Vallauri a fait son mea culpa."
+    ],
+    "telegram_summary": "Condamné à une peine de prison avec sursis pour ses déclarations tenues avec Frédéric Braquet, référent supporters de l'OGC Nice, Patrick Vallauri a fait son mea culpa.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-les-explications-lunaires-de-patrick-vallauri-apres-sa-condamnation-pour-propos-racistes-548400.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-les-explications-lunaires-de-patrick-vallauri-apres-sa-condamnation-pour-propos-racistes-548400.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5a7bbf891a82058",
+    "published": "2026-12-08T15:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143959-3077.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143959-3077.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b611c4d6ffe697f8",
+    "title": "OM-Nice : faute ou non avant le but d'Højbjerg ? La Direction de l'arbitrage a tranché",
+    "summary": "Ce mardi, la Direction de l'arbitrage a rendu son verdict concernant le but de Pierre-Emile Højbjerg lors de la victoire de l'OM face &...",
+    "summary_short": "Ce mardi, la Direction de l'arbitrage a rendu son verdict concernant le but de Pierre-Emile Højbjerg lors de la victoire de l'OM face &...",
+    "content": "Ce mardi, la Direction de l'arbitrage a rendu son verdict concernant le but de Pierre-Emile Højbjerg lors de la victoire de l'OM face &...",
+    "paragraphs": [
+      "Ce mardi, la Direction de l'arbitrage a rendu son verdict concernant le but de Pierre-Emile Højbjerg lors de la victoire de l'OM face &..."
+    ],
+    "key_points": [
+      "Ce mardi, la Direction de l'arbitrage a rendu son verdict concernant le but de Pierre-Emile Højbjerg lors de la victoire de l'OM face &..."
+    ],
+    "telegram_summary": "Ce mardi, la Direction de l'arbitrage a rendu son verdict concernant le but de Pierre-Emile Højbjerg lors de la victoire de l'OM face &...",
+    "link": "https://m.maxifoot.fr/football/article-66800.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66800.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b611c4d6ffe697f8",
+    "published": "2026-12-08T15:42:47+00:00",
+    "image": "https://photo.maxifoot.fr/marseille-paixao-nice-boudaoui-ndayishimiye-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/marseille-paixao-nice-boudaoui-ndayishimiye-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "48730920aaa500d4",
@@ -1101,7 +1464,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1303,7 +1666,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1571,7 +1934,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1666,7 +2029,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1833,7 +2196,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1874,75 +2237,6 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "d47813e8b9041057",
-    "title": "L’AS Roma sous la menace d’une exclusion en Ligue des Champions",
-    "summary": "Plombée par un déficit de 93,4 millions d’euros sur le dernier exercice financier, l’AS Roma risque de lourdes sanctions de l’UEFA, pouvant aller jusqu’à une exclusion des compétitions européennes.Les (…)",
-    "summary_short": "Plombée par un déficit de 93,4 millions d’euros sur le dernier exercice financier, l’AS Roma risque de lourdes sanctions de l’UEFA, pouvant aller jusqu’à une exclusion des compétitions européennes.Les (…)",
-    "content": "Plombée par un déficit de 93,4 millions d’euros sur le dernier exercice financier, l’AS Roma risque de lourdes sanctions de l’UEFA, pouvant aller jusqu’à une exclusion des compétitions européennes.Les (…)",
-    "paragraphs": [
-      "Plombée par un déficit de 93,4 millions d’euros sur le dernier exercice financier, l’AS Roma risque de lourdes sanctions de l’UEFA, pouvant aller jusqu’à une exclusion des compétitions européennes.Les (…)"
-    ],
-    "key_points": [
-      "Plombée par un déficit de 93,4 millions d’euros sur le dernier exercice financier, l’AS Roma risque de lourdes sanctions de l’UEFA, pouvant aller jusqu’à une exclusion des compétitions européennes.Les (…)"
-    ],
-    "telegram_summary": "Plombée par un déficit de 93,4 millions d’euros sur le dernier exercice financier, l’AS Roma risque de lourdes sanctions de l’UEFA, pouvant aller jusqu’à une exclusion des compétitions européennes.Les (…)",
-    "link": "https://www.footmercato.net/a4677041335701036543-las-roma-sous-la-menace-dune-exclusion-en-ligue-des-champions",
-    "source_url": "https://www.footmercato.net/a4677041335701036543-las-roma-sous-la-menace-dune-exclusion-en-ligue-des-champions",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d47813e8b9041057",
-    "published": "2026-12-08T12:02:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/as-roma-v-juventus-fc-serie-a-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/as-roma-v-juventus-fc-serie-a-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9d9aca19090447e0",
-    "title": "Brésil : la justice accorde la semi-liberté à Robinho",
-    "summary": "La justice brésilienne a accordé à Robinho le passage sous un régime de semi-liberté. D’après La Gazzetta dello Sport, l’ancien attaquant brésilien purge depuis mars 2024 une peine de 9 ans de (…)",
-    "summary_short": "La justice brésilienne a accordé à Robinho le passage sous un régime de semi-liberté. D’après La Gazzetta dello Sport, l’ancien attaquant brésilien purge depuis mars 2024 une peine de 9 ans de (…)",
-    "content": "La justice brésilienne a accordé à Robinho le passage sous un régime de semi-liberté. D’après La Gazzetta dello Sport, l’ancien attaquant brésilien purge depuis mars 2024 une peine de 9 ans de (…)",
-    "paragraphs": [
-      "La justice brésilienne a accordé à Robinho le passage sous un régime de semi-liberté. D’après La Gazzetta dello Sport, l’ancien attaquant brésilien purge depuis mars 2024 une peine de 9 ans de (…)"
-    ],
-    "key_points": [
-      "La justice brésilienne a accordé à Robinho le passage sous un régime de semi-liberté.",
-      "D’après La Gazzetta dello Sport, l’ancien attaquant brésilien purge depuis mars 2024 une peine de 9 ans de (…)"
-    ],
-    "telegram_summary": "La justice brésilienne a accordé à Robinho le passage sous un régime de semi-liberté. D’après La Gazzetta dello Sport, l’ancien attaquant brésilien purge depuis mars 2024 une peine de 9 ans de (…)",
-    "link": "https://www.footmercato.net/a8192497298041311007-bresil-la-justice-accorde-la-semi-liberte-a-robinho",
-    "source_url": "https://www.footmercato.net/a8192497298041311007-bresil-la-justice-accorde-la-semi-liberte-a-robinho",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d9aca19090447e0",
-    "published": "2026-12-08T12:01:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robinho-basaksehir-2020.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robinho-basaksehir-2020.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "23f2dd3ea2f89ce3",
@@ -1997,7 +2291,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2096,7 +2390,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
+      "checked_at": "2026-12-08T16:10:28.032794+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2132,332 +2426,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2c95cdfb2dace95f",
-    "title": "'He changed everything' - the man who had Juve adopt Notts' black & white",
-    "summary": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-    "summary_short": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-    "content": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-    "paragraphs": [
-      "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club."
-    ],
-    "key_points": [
-      "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club."
-    ],
-    "telegram_summary": "As the man responsible for Juventus playing in their iconic black and white kit is is honoured in his home city of Nottingham, BBC Sport explores the impact Tom Gordon Savage had on the Italian club.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqgm3yz212d1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c95cdfb2dace95f",
-    "published": "2026-12-08T11:01:45+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f516/live/32c85180-ece9-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "01e5d498b0c18e6f",
-    "title": "Aston Villa-PSG : pourquoi l'Angleterre tremble devant Luis Enrique et ses hommes ?",
-    "summary": "Avec 12 victoires en 18 confrontations face aux clubs anglais depuis l'arrivée de Luis Enrique, le PSG s'est imposé comme un véritable bourreau de la Premier League.",
-    "summary_short": "Avec 12 victoires en 18 confrontations face aux clubs anglais depuis l'arrivée de Luis Enrique, le PSG s'est imposé comme un véritable bourreau de la Premier League.",
-    "content": "Avec 12 victoires en 18 confrontations face aux clubs anglais depuis l'arrivée de Luis Enrique, le PSG s'est imposé comme un véritable bourreau de la Premier League.",
-    "paragraphs": [
-      "Avec 12 victoires en 18 confrontations face aux clubs anglais depuis l'arrivée de Luis Enrique, le PSG s'est imposé comme un véritable bourreau de la Premier League."
-    ],
-    "key_points": [
-      "Avec 12 victoires en 18 confrontations face aux clubs anglais depuis l'arrivée de Luis Enrique, le PSG s'est imposé comme un véritable bourreau de la Premier League."
-    ],
-    "telegram_summary": "Avec 12 victoires en 18 confrontations face aux clubs anglais depuis l'arrivée de Luis Enrique, le PSG s'est imposé comme un véritable bourreau de la Premier League.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-pourquoi-langleterre-tremble-devant-luis-enrique-et-ses-hommes-1013917",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-pourquoi-langleterre-tremble-devant-luis-enrique-et-ses-hommes-1013917",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=01e5d498b0c18e6f",
-    "published": "2026-12-08T11:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013917/412266/1200-L-aston-villa-psg-pourquoi-l-angleterre-tremble-devant-luis-enrique-et-ses-hommes.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013917/412266/1200-L-aston-villa-psg-pourquoi-l-angleterre-tremble-devant-luis-enrique-et-ses-hommes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50715425",
-      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-      "published": "2026-12-07T18:23:44Z",
-      "score": 0.235,
-      "matched_terms": [
-        "aston",
-        "enrique",
-        "luis",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Ibrahim Mbaye"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d2ed1a1f6af76585",
-    "title": "LDC : Les cotes et pronostics de Arsenal - Real Madrid : notre analyse complète",
-    "summary": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Arsenal et le Real Madrid.",
-    "summary_short": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Arsenal et le Real Madrid.",
-    "content": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Arsenal et le Real Madrid.",
-    "paragraphs": [
-      "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Arsenal et le Real Madrid."
-    ],
-    "key_points": [
-      "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Arsenal et le Real Madrid."
-    ],
-    "telegram_summary": "Découvrez les cotes Unibet pour le match de la sixième journée de Ligue des Champions entre Arsenal et le Real Madrid.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-cotes-et-pronostics-de-arsenal-real-madrid-notre-analyse-complete-548377.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-cotes-et-pronostics-de-arsenal-real-madrid-notre-analyse-complete-548377.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2ed1a1f6af76585",
-    "published": "2026-12-08T10:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021224537-8514.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021224537-8514.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50720518",
-      "url": "https://www.espn.com/soccer/story/_/id/50720518/transfer-rumors-news-vinicius-junior-real-madrid-arsenal",
-      "published": "2026-12-08T12:03:08Z",
-      "score": 0.25,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "d728b699d37d093e",
-    "title": "OFFICIEL : Declan Rice prolonge à Arsenal !",
-    "summary": "Declan Rice a officiellement prolongé son contrat avec Arsenal pour une \"longue durée\". Un énorme coup des Gunners.",
-    "summary_short": "Declan Rice a officiellement prolongé son contrat avec Arsenal pour une \"longue durée\". Un énorme coup des Gunners.",
-    "content": "Declan Rice a officiellement prolongé son contrat avec Arsenal pour une \"longue durée\". Un énorme coup des Gunners.",
-    "paragraphs": [
-      "Declan Rice a officiellement prolongé son contrat avec Arsenal pour une \"longue durée\". Un énorme coup des Gunners."
-    ],
-    "key_points": [
-      "Declan Rice a officiellement prolongé son contrat avec Arsenal pour une \"longue durée\"."
-    ],
-    "telegram_summary": "Declan Rice a officiellement prolongé son contrat avec Arsenal pour une \"longue durée\". Un énorme coup des Gunners.",
-    "link": "https://www.onzemondial.com/transferts/officiel-declan-rice-prolonge-a-arsenal-1013945",
-    "source_url": "https://www.onzemondial.com/transferts/officiel-declan-rice-prolonge-a-arsenal-1013945",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d728b699d37d093e",
-    "published": "2026-12-08T10:47:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013945/412273/1200-L-officiel-declan-rice-prolonge-arsenal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013945/412273/1200-L-officiel-declan-rice-prolonge-arsenal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50712363",
-      "url": "https://www.espn.com/soccer/story/_/id/50712363/arsenal-declan-rice-premier-league-season-hardest",
-      "published": "2026-12-07T10:47:01Z",
-      "score": 0.333,
-      "matched_terms": [
-        "arsenal",
-        "declan",
-        "rice"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal"
-      ],
-      "athletes": [
-        "Declan Rice"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T15:40:07.102171+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2b00982a540907fe",
-    "title": "PSG : Le magnifique hommage de Nasser Al-Khelaïfi à Achraf Hakimi et Warren Zaïre-Emery dans le vestiaire",
-    "summary": "Nasser Al-Khelaïfi a rendu hommage à Achraf Hakimi et Warren Zaïre-Emery.",
-    "summary_short": "Nasser Al-Khelaïfi a rendu hommage à Achraf Hakimi et Warren Zaïre-Emery.",
-    "content": "Nasser Al-Khelaïfi a rendu hommage à Achraf Hakimi et Warren Zaïre-Emery.",
-    "paragraphs": [
-      "Nasser Al-Khelaïfi a rendu hommage à Achraf Hakimi et Warren Zaïre-Emery."
-    ],
-    "key_points": [
-      "Nasser Al-Khelaïfi a rendu hommage à Achraf Hakimi et Warren Zaïre-Emery."
-    ],
-    "telegram_summary": "Nasser Al-Khelaïfi a rendu hommage à Achraf Hakimi et Warren Zaïre-Emery.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-magnifique-hommage-de-nasser-al-khelaifi-a-achraf-hakimi-et-warren-zaire-emery-dans-le-vestiaire-548376.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-magnifique-hommage-de-nasser-al-khelaifi-a-achraf-hakimi-et-warren-zaire-emery-dans-le-vestiaire-548376.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2b00982a540907fe",
-    "published": "2026-12-08T10:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164317-6487.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164317-6487.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "bd3faaa10a83fcb4",
-    "title": "OGC Nice : Le club se sépare des deux auteurs de la vidéo raciste tournée au Vélodrome (officiel)",
-    "summary": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
-    "summary_short": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
-    "content": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
-    "paragraphs": [
-      "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée."
-    ],
-    "key_points": [
-      "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée."
-    ],
-    "telegram_summary": "L'OGC Nice s'est séparé des deux membres qui ont publié la vidéo à caractère raciste au Vélodrome lors du derby de la Méditerranée.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-548371.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-le-club-se-separe-des-deux-auteurs-de-la-video-raciste-tournee-au-velodrome-officiel-548371.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd3faaa10a83fcb4",
-    "published": "2026-12-08T10:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220651-3310.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220651-3310.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "fe28f64bcb49bc99",
-    "title": "OM : Jérôme Rothen et Christophe Dugarry scandalisés par la vidéo raciste tournée au Vélodrome",
-    "summary": "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club.",
-    "summary_short": "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club.",
-    "content": "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club.",
-    "paragraphs": [
-      "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club."
-    ],
-    "key_points": [
-      "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club."
-    ],
-    "telegram_summary": "Christophe Dugarry et Jérôme Rothen ont réagi aux propos racistes du référent supporters niçois et du dirigeant d’une société de sécurité liée au club.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-jerome-rothen-et-christophe-dugarry-scandalises-par-la-video-raciste-tournee-au-velodrome-548370.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-jerome-rothen-et-christophe-dugarry-scandalises-par-la-video-raciste-tournee-au-velodrome-548370.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe28f64bcb49bc99",
-    "published": "2026-12-08T10:07:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2019/une/-20190509144055-4347.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2019/une/-20190509144055-4347.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
