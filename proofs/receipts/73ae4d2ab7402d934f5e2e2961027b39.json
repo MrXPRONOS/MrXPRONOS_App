@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-cf9d464b7d78069d:1X",
+    "recorded_at_utc": "2026-12-08T00:15:34+00:00",
+    "kickoff_utc": "2026-12-09T10:00:00+00:00",
+    "fixture": {
+      "home_team": "Kashiwa Reysol",
+      "away_team": "Fagiano Okayama",
+      "league": "Japanese Emperor's Cup"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 82.7,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "55e9af7903e3993cfe91e0cc14a14882782059b4b0a1b6d5837d388ada387b4e"
+}

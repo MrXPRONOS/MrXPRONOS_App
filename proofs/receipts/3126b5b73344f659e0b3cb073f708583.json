@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-ec583d240b617b9c:UNDER_35",
+    "recorded_at_utc": "2026-12-08T00:15:34+00:00",
+    "kickoff_utc": "2026-12-09T15:00:00+00:00",
+    "fixture": {
+      "home_team": "FC Bravos do Maquis",
+      "away_team": "Wiliete SC",
+      "league": "Angolan Girabola League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "e22e60dbcb711ac111afe75928918a012f8c2960bfb889b722480ad0957bad85"
+}
