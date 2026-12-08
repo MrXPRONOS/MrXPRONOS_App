@@ -1,6 +1,6 @@
 {
   "period_days": 30,
-  "generated_at": "2026-12-07T06:18:17.359592+00:00",
+  "generated_at": "2026-12-08T06:18:02.528884+00:00",
   "data_origin": "Supabase analytics events; anonymous attributed page reads",
   "attributed_visits": 0,
   "promo_copy_actions": 0,
@@ -123,7 +123,7 @@
       "kind": "article",
       "slug": "bsd-match-223907",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -175,24 +175,6 @@
     },
     {
       "kind": "article",
-      "slug": "bsd-match-601285",
-      "variant": "a",
-      "impressions": 0,
-      "opens": 0,
-      "open_rate": null,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-601285",
-      "variant": "b",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
       "slug": "bsd-match-601295",
       "variant": "a",
       "impressions": 4,
@@ -231,7 +213,7 @@
       "kind": "article",
       "slug": "bsd-match-601347",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -285,7 +267,7 @@
       "kind": "article",
       "slug": "bsd-match-604610",
       "variant": "a",
-      "impressions": 5,
+      "impressions": 3,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -339,7 +321,7 @@
       "kind": "article",
       "slug": "bsd-match-642917",
       "variant": "a",
-      "impressions": 7,
+      "impressions": 5,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -411,7 +393,7 @@
       "kind": "article",
       "slug": "bsd-match-649890",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
