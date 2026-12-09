@@ -1,5 +1,39 @@
 [
   {
+    "slug": "2ee72141efe40384",
+    "title": "Ligue des Champions : Kylian Mbappé bat un record de Leo Messi",
+    "summary": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
+    "summary_short": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
+    "content": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
+    "paragraphs": [
+      "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)"
+    ],
+    "key_points": [
+      "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)"
+    ],
+    "telegram_summary": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
+    "link": "https://www.footmercato.net/a7545519366480746393-ligue-des-champions-kylian-mbappe-bat-un-record-de-leo-messi",
+    "source_url": "https://www.footmercato.net/a7545519366480746393-ligue-des-champions-kylian-mbappe-bat-un-record-de-leo-messi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ee72141efe40384",
+    "published": "2026-12-09T23:02:44+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "10f4b4d90d5b55c4",
     "title": "Florian Sotoca se lâche sur le carton de Lens contre Bodo/Glimt !",
     "summary": "Ce mercredi, la 6e journée de la Ligue des Champions a permis au Racing Club de Lens de reprendre espoir en vue d’une potentielle qualification. Après quatre défaites de suite dans la compétition, les (…)",
@@ -137,21 +171,19 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.235,
+      "article_id": "50704417",
+      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
+      "published": "2026-12-06T19:10:17Z",
+      "score": 0.214,
       "matched_terms": [
         "arsenal",
         "madrid",
-        "mbappe",
-        "real"
+        "mbappe"
       ],
       "topics": [
         "news"
       ],
       "teams": [
-        "Arsenal",
         "Real Madrid"
       ],
       "athletes": [
@@ -159,10 +191,10 @@
       ],
       "leagues": [
         "Soccer",
-        "UEFA Champions League"
+        "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -232,7 +264,7 @@
       "MadeInFoot",
       "ESPN"
     ],
-    "quality_score": 96
+    "quality_score": 93
   },
   {
     "slug": "fd92cc8fd78cae97",
@@ -512,6 +544,377 @@
     "quality_score": 90
   },
   {
+    "slug": "362f1fa432b454b5",
+    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
+    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "paragraphs": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "key_points": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
+    "published": "2026-12-09T23:05:00+00:00",
+    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "3c20d57b35fc2712",
+    "title": "Lens-Bodø/Glimt : Florian Thauvin, c’est donc ça un patron en Ligue des champions",
+    "summary": "Une démonstration de FloTov en Ligue des champions, enfin.",
+    "summary_short": "Une démonstration de FloTov en Ligue des champions, enfin.",
+    "content": "Une démonstration de FloTov en Ligue des champions, enfin.",
+    "paragraphs": [
+      "Une démonstration de FloTov en Ligue des champions, enfin."
+    ],
+    "key_points": [
+      "Une démonstration de FloTov en Ligue des champions, enfin."
+    ],
+    "telegram_summary": "Une démonstration de FloTov en Ligue des champions, enfin.",
+    "link": "https://www.sofoot.com/articles/lens-bodo-glimt-florian-thauvin-cest-donc-ca-un-patron-en-ligue-des-champions",
+    "source_url": "https://www.sofoot.com/articles/lens-bodo-glimt-florian-thauvin-cest-donc-ca-un-patron-en-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c20d57b35fc2712",
+    "published": "2026-12-09T23:00:18+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10000145/15542190.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10000145/15542190.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "0c0d2c540cf212a3",
+    "title": "L'ancien coach de Monaco, Philippe Clément, annonce souffrir d'un cancer du pancréas",
+    "summary": "Philippe Clément, actuel entraineur de Norwich, a annoncé souffrir d'un cancer du pancréas sur ses réseaux sociaux ce mercredi.",
+    "summary_short": "Philippe Clément, actuel entraineur de Norwich, a annoncé souffrir d'un cancer du pancréas sur ses réseaux sociaux ce mercredi.",
+    "content": "Philippe Clément, actuel entraineur de Norwich, a annoncé souffrir d'un cancer du pancréas sur ses réseaux sociaux ce mercredi.",
+    "paragraphs": [
+      "Philippe Clément, actuel entraineur de Norwich, a annoncé souffrir d'un cancer du pancréas sur ses réseaux sociaux ce mercredi."
+    ],
+    "key_points": [
+      "Philippe Clément, actuel entraineur de Norwich, a annoncé souffrir d'un cancer du pancréas sur ses réseaux sociaux ce mercredi."
+    ],
+    "telegram_summary": "Philippe Clément, actuel entraineur de Norwich, a annoncé souffrir d'un cancer du pancréas sur ses réseaux sociaux ce mercredi.",
+    "link": "https://www.onzemondial.com/autres-championnats/lancien-coach-de-monaco-philippe-clement-annonce-souffrir-dun-cancer-du-pancreas-1014390",
+    "source_url": "https://www.onzemondial.com/autres-championnats/lancien-coach-de-monaco-philippe-clement-annonce-souffrir-dun-cancer-du-pancreas-1014390",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c0d2c540cf212a3",
+    "published": "2026-12-09T22:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014390/412382/1200-L-l-ancien-coach-de-monaco-philippe-clment-annonce-souffrir-d-un-cancer-du-pancras.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014390/412382/1200-L-l-ancien-coach-de-monaco-philippe-clment-annonce-souffrir-d-un-cancer-du-pancras.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "da6cd94d5c67d764",
+    "title": "Mercato OM : Emerson Palmieri veut quitter l'OM dès cet hiver et a déjà un accord avec un club !",
+    "summary": "Sous contrat jusqu'en juin 2027 avec l'OM (plus une option d'un an), Emerson Palmieri pourrait quitter Marseille dès cet hiver.",
+    "summary_short": "Sous contrat jusqu'en juin 2027 avec l'OM (plus une option d'un an), Emerson Palmieri pourrait quitter Marseille dès cet hiver.",
+    "content": "Sous contrat jusqu'en juin 2027 avec l'OM (plus une option d'un an), Emerson Palmieri pourrait quitter Marseille dès cet hiver.",
+    "paragraphs": [
+      "Sous contrat jusqu'en juin 2027 avec l'OM (plus une option d'un an), Emerson Palmieri pourrait quitter Marseille dès cet hiver."
+    ],
+    "key_points": [
+      "Sous contrat jusqu'en juin 2027 avec l'OM (plus une option d'un an), Emerson Palmieri pourrait quitter Marseille dès cet hiver."
+    ],
+    "telegram_summary": "Sous contrat jusqu'en juin 2027 avec l'OM (plus une option d'un an), Emerson Palmieri pourrait quitter Marseille dès cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-emerson-palmieri-veut-quitter-l-om-des-cet-hiver-et-a-deja-un-accord-avec-un-club-548617.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-emerson-palmieri-veut-quitter-l-om-des-cet-hiver-et-a-deja-un-accord-avec-un-club-548617.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da6cd94d5c67d764",
+    "published": "2026-12-09T22:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250925155303-9337.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250925155303-9337.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1abf889efdc7c3d0",
+    "title": "Lens : Didier Digard est heureux pour ses joueurs après le carton contre Bodo/Glimt",
+    "summary": "Ce mercredi soir, Lens a livré un match de haute facture. Pour le compte de la 6e journée de la phase de ligue de la Ligue des Champions, les Nordistes se sont imposés 4-0 face aux Norvégiens de (…)",
+    "summary_short": "Ce mercredi soir, Lens a livré un match de haute facture. Pour le compte de la 6e journée de la phase de ligue de la Ligue des Champions, les Nordistes se sont imposés 4-0 face aux Norvégiens de (…)",
+    "content": "Ce mercredi soir, Lens a livré un match de haute facture. Pour le compte de la 6e journée de la phase de ligue de la Ligue des Champions, les Nordistes se sont imposés 4-0 face aux Norvégiens de (…)",
+    "paragraphs": [
+      "Ce mercredi soir, Lens a livré un match de haute facture. Pour le compte de la 6e journée de la phase de ligue de la Ligue des Champions, les Nordistes se sont imposés 4-0 face aux Norvégiens de (…)"
+    ],
+    "key_points": [
+      "Ce mercredi soir, Lens a livré un match de haute facture.",
+      "Pour le compte de la 6e journée de la phase de ligue de la Ligue des Champions, les Nordistes se sont imposés 4-0 face aux Norvégiens de (…)"
+    ],
+    "telegram_summary": "Ce mercredi soir, Lens a livré un match de haute facture. Pour le compte de la 6e journée de la phase de ligue de la Ligue des Champions, les Nordistes se sont imposés 4-0 face aux Norvégiens de (…)",
+    "link": "https://www.footmercato.net/a8531954473839026176-lens-didier-digard-est-heureux-pour-ses-joueurs-apres-le-carton-contre-bodo-glimt",
+    "source_url": "https://www.footmercato.net/a8531954473839026176-lens-didier-digard-est-heureux-pour-ses-joueurs-apres-le-carton-contre-bodo-glimt",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1abf889efdc7c3d0",
+    "published": "2026-12-09T22:54:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "281510ccc30c933d",
+    "title": "OL : La commission de discipline clarifie la sanction de Matthieu Louis-Jean",
+    "summary": "Matthieu Louis-Jean écope finalement de deux matchs de suspension après ses propos sur l'arbitrage.",
+    "summary_short": "Matthieu Louis-Jean écope finalement de deux matchs de suspension après ses propos sur l'arbitrage.",
+    "content": "Matthieu Louis-Jean écope finalement de deux matchs de suspension après ses propos sur l'arbitrage.",
+    "paragraphs": [
+      "Matthieu Louis-Jean écope finalement de deux matchs de suspension après ses propos sur l'arbitrage."
+    ],
+    "key_points": [
+      "Matthieu Louis-Jean écope finalement de deux matchs de suspension après ses propos sur l'arbitrage."
+    ],
+    "telegram_summary": "Matthieu Louis-Jean écope finalement de deux matchs de suspension après ses propos sur l'arbitrage.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-commission-de-discipline-clarifie-la-sanction-de-matthieu-louis-jean-548618.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-commission-de-discipline-clarifie-la-sanction-de-matthieu-louis-jean-548618.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=281510ccc30c933d",
+    "published": "2026-12-09T22:51:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260302092742-9348.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260302092742-9348.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7419487efaf71f22",
+    "title": "Ligue des Champions : le Real Madrid n’en croit pas ses yeux après la prestation XXL de Kylian Mbappé",
+    "summary": "Le Real Madrid s’est brillamment imposé sur le terrain d’Arsenal (4-2) grâce à un immense Kylian Mbappé, auteur d’un fantastique doublé. Tout le monde au sein de club est ravi.Le Real Madrid a frappé (…)",
+    "summary_short": "Le Real Madrid s’est brillamment imposé sur le terrain d’Arsenal (4-2) grâce à un immense Kylian Mbappé, auteur d’un fantastique doublé. Tout le monde au sein de club est ravi.Le Real Madrid a frappé (…)",
+    "content": "Le Real Madrid s’est brillamment imposé sur le terrain d’Arsenal (4-2) grâce à un immense Kylian Mbappé, auteur d’un fantastique doublé. Tout le monde au sein de club est ravi.Le Real Madrid a frappé (…)",
+    "paragraphs": [
+      "Le Real Madrid s’est brillamment imposé sur le terrain d’Arsenal (4-2) grâce à un immense Kylian Mbappé, auteur d’un fantastique doublé. Tout le monde au sein de club est ravi.Le Real Madrid a frappé (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid s’est brillamment imposé sur le terrain d’Arsenal (4-2) grâce à un immense Kylian Mbappé, auteur d’un fantastique doublé.",
+      "Tout le monde au sein de club est ravi.Le Real Madrid a frappé (…)"
+    ],
+    "telegram_summary": "Le Real Madrid s’est brillamment imposé sur le terrain d’Arsenal (4-2) grâce à un immense Kylian Mbappé, auteur d’un fantastique doublé. Tout le monde au sein de club est ravi.Le Real Madrid a frappé (…)",
+    "link": "https://www.footmercato.net/a2738326917596842058-ligue-des-champions-tout-le-real-madrid-senflamme-apres-la-prestation-xxl-de-kylian-mbappe",
+    "source_url": "https://www.footmercato.net/a2738326917596842058-ligue-des-champions-tout-le-real-madrid-senflamme-apres-la-prestation-xxl-de-kylian-mbappe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7419487efaf71f22",
+    "published": "2026-12-09T22:50:49+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-6b19b8b88ad15.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-6b19b8b88ad15.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50703987",
+      "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe",
+      "published": "2026-12-06T17:55:56Z",
+      "score": 0.214,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "France",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "97327afd8f3edaa2",
+    "title": "Le bel hommage de José Mourinho à Laurent Blanc",
+    "summary": "Victorieux ce mercredi avec le Real Madrid contre Arsenal (4-2), José Mourinho a vécu une belle soirée avec le club espagnol. Interrogé par Canal+ à l’issue de la rencontre, il a eu de gentils mots (…)",
+    "summary_short": "Victorieux ce mercredi avec le Real Madrid contre Arsenal (4-2), José Mourinho a vécu une belle soirée avec le club espagnol. Interrogé par Canal+ à l’issue de la rencontre, il a eu de gentils mots (…)",
+    "content": "Victorieux ce mercredi avec le Real Madrid contre Arsenal (4-2), José Mourinho a vécu une belle soirée avec le club espagnol. Interrogé par Canal+ à l’issue de la rencontre, il a eu de gentils mots (…)",
+    "paragraphs": [
+      "Victorieux ce mercredi avec le Real Madrid contre Arsenal (4-2), José Mourinho a vécu une belle soirée avec le club espagnol. Interrogé par Canal+ à l’issue de la rencontre, il a eu de gentils mots (…)"
+    ],
+    "key_points": [
+      "Victorieux ce mercredi avec le Real Madrid contre Arsenal (4-2), José Mourinho a vécu une belle soirée avec le club espagnol.",
+      "Interrogé par Canal+ à l’issue de la rencontre, il a eu de gentils mots (…)"
+    ],
+    "telegram_summary": "Victorieux ce mercredi avec le Real Madrid contre Arsenal (4-2), José Mourinho a vécu une belle soirée avec le club espagnol. Interrogé par Canal+ à l’issue de la rencontre, il a eu de gentils mots (…)",
+    "link": "https://www.footmercato.net/a9073307720770927812-le-bel-hommage-de-jose-mourinho-a-laurent-blanc",
+    "source_url": "https://www.footmercato.net/a9073307720770927812-le-bel-hommage-de-jose-mourinho-a-laurent-blanc",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97327afd8f3edaa2",
+    "published": "2026-12-09T22:45:27+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine494374-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine494374-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "306ec293af1cef47",
+    "title": "Arsenal - Real Madrid : du jamais vu depuis 20 matchs consécutifs en C1, les chiffres du succès historique des Madrilènes",
+    "summary": "Le Real Madrid a décroché un succès historique contre Arsenal.",
+    "summary_short": "Le Real Madrid a décroché un succès historique contre Arsenal.",
+    "content": "Le Real Madrid a décroché un succès historique contre Arsenal.",
+    "paragraphs": [
+      "Le Real Madrid a décroché un succès historique contre Arsenal."
+    ],
+    "key_points": [
+      "Le Real Madrid a décroché un succès historique contre Arsenal."
+    ],
+    "telegram_summary": "Le Real Madrid a décroché un succès historique contre Arsenal.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-du-jamais-vu-depuis-20-matchs-consecutifs-en-c1-les-chiffre-du-succes-historique-des-madrilenes-1014437",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-du-jamais-vu-depuis-20-matchs-consecutifs-en-c1-les-chiffre-du-succes-historique-des-madrilenes-1014437",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=306ec293af1cef47",
+    "published": "2026-12-09T22:43:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014437/412394/1200-L-arsenal-real-madrid-du-jamais-vu-depuis-20-matchs-conscutifs-en-c1-les-chiffres-du-succs-historique-des-madrilnes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014437/412394/1200-L-arsenal-real-madrid-du-jamais-vu-depuis-20-matchs-conscutifs-en-c1-les-chiffres-du-succs-historique-des-madrilnes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "bea61e0991eaf2f0",
+    "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+    "summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "summary_short": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "content": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "paragraphs": [
+      "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more."
+    ],
+    "key_points": [
+      "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more."
+    ],
+    "telegram_summary": "Arsenal no longer consider Vinicius Jr a transfer target, Manchester United open-minded about offering new contracts to Harry Maguire, Lisandro Martinez and Luke Shaw, Ruben Amorim wants to beat former club United to David Raum signing, plus more.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bea61e0991eaf2f0",
+    "published": "2026-12-09T22:40:46+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f54/live/a4976550-f412-11f1-a177-cdd300155b36.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f54/live/a4976550-f412-11f1-a177-cdd300155b36.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "7459bf0df7ffdf5c",
     "title": "RC Lens : Didier Digard très fier de ses joueurs après le récital lensois face au FK Bodø/Glimt",
     "summary": "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…",
@@ -667,47 +1070,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "362f1fa432b454b5",
-    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
-    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "paragraphs": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
-    ],
-    "key_points": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
-    ],
-    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T22:31:57+00:00",
-    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "f9547f9382c8c5af",
@@ -1005,7 +1374,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1098,7 +1467,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1160,7 +1529,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1253,7 +1622,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1314,7 +1683,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1387,21 +1756,19 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.222,
+      "article_id": "50704417",
+      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
+      "published": "2026-12-06T19:10:17Z",
+      "score": 0.2,
       "matched_terms": [
         "arsenal",
         "madrid",
-        "mbappe",
-        "real"
+        "mbappe"
       ],
       "topics": [
         "news"
       ],
       "teams": [
-        "Arsenal",
         "Real Madrid"
       ],
       "athletes": [
@@ -1409,10 +1776,10 @@
       ],
       "leagues": [
         "Soccer",
-        "UEFA Champions League"
+        "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1540,7 +1907,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1584,7 +1951,7 @@
   },
   {
     "slug": "b94bbc33075c5313",
-    "title": "Manchester United hang on for stuttering draw against Leipzig",
+    "title": "Man Utd hang on for stuttering draw against Leipzig",
     "summary": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
     "summary_short": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
     "content": "Manchester United are held to a 1-1 draw against RB Leipzig as the German side miss a number of chances to secure victory at Old Trafford in the league phase of the Champions League.",
@@ -1639,7 +2006,7 @@
       "BBC Sport",
       "ESPN"
     ],
-    "quality_score": 93
+    "quality_score": 90
   },
   {
     "slug": "b20748c6341c6bba",
@@ -1703,7 +2070,7 @@
       "Franceinfo",
       "ESPN"
     ],
-    "quality_score": 90
+    "quality_score": 87
   },
   {
     "slug": "3c884180f9a1dfac",
@@ -1870,21 +2237,19 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.235,
+      "article_id": "50704417",
+      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
+      "published": "2026-12-06T19:10:17Z",
+      "score": 0.214,
       "matched_terms": [
         "arsenal",
         "madrid",
-        "mbappe",
-        "real"
+        "mbappe"
       ],
       "topics": [
         "news"
       ],
       "teams": [
-        "Arsenal",
         "Real Madrid"
       ],
       "athletes": [
@@ -1892,10 +2257,10 @@
       ],
       "leagues": [
         "Soccer",
-        "UEFA Champions League"
+        "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-09T23:10:08.468175+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2066,407 +2431,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Compétitions",
     "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "5f4714f942ab56d2",
-    "title": "OM-Celta : l'énorme coup dur pour les Espagnols, privés de leur joueur star !",
-    "summary": "L'OM recevra le Celta Vigo pour la 6ème journée de la saison régulière de la Ligue des Champions demain soir (21h).",
-    "summary_short": "L'OM recevra le Celta Vigo pour la 6ème journée de la saison régulière de la Ligue des Champions demain soir (21h).",
-    "content": "L'OM recevra le Celta Vigo pour la 6ème journée de la saison régulière de la Ligue des Champions demain soir (21h).",
-    "paragraphs": [
-      "L'OM recevra le Celta Vigo pour la 6ème journée de la saison régulière de la Ligue des Champions demain soir (21h)."
-    ],
-    "key_points": [
-      "L'OM recevra le Celta Vigo pour la 6ème journée de la saison régulière de la Ligue des Champions demain soir (21h)."
-    ],
-    "telegram_summary": "L'OM recevra le Celta Vigo pour la 6ème journée de la saison régulière de la Ligue des Champions demain soir (21h).",
-    "link": "https://www.onzemondial.com/europa-league/om-celta-lenorme-coup-dur-pour-les-espagnols-prives-de-leur-joueur-star-1014350",
-    "source_url": "https://www.onzemondial.com/europa-league/om-celta-lenorme-coup-dur-pour-les-espagnols-prives-de-leur-joueur-star-1014350",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f4714f942ab56d2",
-    "published": "2026-12-09T21:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014350/412372/1200-L-om-celta-l-norme-coup-dur-pour-les-espagnols-privs-de-leur-joueur-star.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014350/412372/1200-L-om-celta-l-norme-coup-dur-pour-les-espagnols-privs-de-leur-joueur-star.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "a75d38d4c51733c2",
-    "title": "OL : une énorme suspension pour Matthieu Louis-Jean pour ses propos contre l'arbitrage après OL-Monaco",
-    "summary": "Matthieu Louis-Jean a été lourdement sanctionné par la commission de discipline de la LFP.",
-    "summary_short": "Matthieu Louis-Jean a été lourdement sanctionné par la commission de discipline de la LFP.",
-    "content": "Matthieu Louis-Jean a été lourdement sanctionné par la commission de discipline de la LFP.",
-    "paragraphs": [
-      "Matthieu Louis-Jean a été lourdement sanctionné par la commission de discipline de la LFP."
-    ],
-    "key_points": [
-      "Matthieu Louis-Jean a été lourdement sanctionné par la commission de discipline de la LFP."
-    ],
-    "telegram_summary": "Matthieu Louis-Jean a été lourdement sanctionné par la commission de discipline de la LFP.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-une-enorme-suspension-pour-matthieu-louis-jean-pour-ses-propos-contre-larbitrage-apres-ol-monaco-1014424",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-une-enorme-suspension-pour-matthieu-louis-jean-pour-ses-propos-contre-larbitrage-apres-ol-monaco-1014424",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a75d38d4c51733c2",
-    "published": "2026-12-09T21:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014424/412390/1200-L-ol-une-norme-suspension-pour-matthieu-louis-jean-pour-ses-propos-contre-l-arbitrage-aprs-ol-monaco.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014424/412390/1200-L-ol-une-norme-suspension-pour-matthieu-louis-jean-pour-ses-propos-contre-l-arbitrage-aprs-ol-monaco.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d67c331311d3ada9",
-    "title": "Real Madrid : Kylian Mbappé régale face à Arsenal avec un doublé et un but venu d'ailleurs (vidéo)",
-    "summary": "Kylian Mbappé réalise une prestation royale digne de la version 2018 contre Arsenal en Ligue des champions.",
-    "summary_short": "Kylian Mbappé réalise une prestation royale digne de la version 2018 contre Arsenal en Ligue des champions.",
-    "content": "Kylian Mbappé réalise une prestation royale digne de la version 2018 contre Arsenal en Ligue des champions.",
-    "paragraphs": [
-      "Kylian Mbappé réalise une prestation royale digne de la version 2018 contre Arsenal en Ligue des champions."
-    ],
-    "key_points": [
-      "Kylian Mbappé réalise une prestation royale digne de la version 2018 contre Arsenal en Ligue des champions."
-    ],
-    "telegram_summary": "Kylian Mbappé réalise une prestation royale digne de la version 2018 contre Arsenal en Ligue des champions.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-regale-face-a-arsenal-avec-un-double-et-un-but-venu-d-ailleurs-video-548591.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-kylian-mbappe-regale-face-a-arsenal-avec-un-double-et-un-but-venu-d-ailleurs-video-548591.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d67c331311d3ada9",
-    "published": "2026-12-09T21:11:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209220000-4231.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209220000-4231.jpg",
-    "image_origin": "source",
-    "image_layout": "blur-contain",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.222,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "c3d4b4676fcdd98f",
-    "title": "PSG : Laurent Blanc sort enfin du silence sur sa fameuse discussion avec Cristiano Ronaldo en 2015",
-    "summary": "Invité du plateau de Canal+ ce mercredi soir, Laurent Blanc s'est confié sur cette fameuse soirée à Madrid et sa discussion avec un certain Cristiano Ronaldo.",
-    "summary_short": "Invité du plateau de Canal+ ce mercredi soir, Laurent Blanc s'est confié sur cette fameuse soirée à Madrid et sa discussion avec un certain Cristiano Ronaldo.",
-    "content": "Invité du plateau de Canal+ ce mercredi soir, Laurent Blanc s'est confié sur cette fameuse soirée à Madrid et sa discussion avec un certain Cristiano Ronaldo.",
-    "paragraphs": [
-      "Invité du plateau de Canal+ ce mercredi soir, Laurent Blanc s'est confié sur cette fameuse soirée à Madrid et sa discussion avec un certain Cristiano Ronaldo."
-    ],
-    "key_points": [
-      "Invité du plateau de Canal+ ce mercredi soir, Laurent Blanc s'est confié sur cette fameuse soirée à Madrid et sa discussion avec un certain Cristiano Ronaldo."
-    ],
-    "telegram_summary": "Invité du plateau de Canal+ ce mercredi soir, Laurent Blanc s'est confié sur cette fameuse soirée à Madrid et sa discussion avec un certain Cristiano Ronaldo.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/psg-laurent-blanc-sort-enfin-du-silence-sur-sa-fameuse-discussion-avec-cristiano-ronaldo-en-2015-1014410",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/psg-laurent-blanc-sort-enfin-du-silence-sur-sa-fameuse-discussion-avec-cristiano-ronaldo-en-2015-1014410",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3d4b4676fcdd98f",
-    "published": "2026-12-09T21:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014410/412387/1200-L-psg-laurent-blanc-sort-enfin-du-silence-sur-sa-fameuse-discussion-avec-cristiano-ronaldo-en-2015.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014410/412387/1200-L-psg-laurent-blanc-sort-enfin-du-silence-sur-sa-fameuse-discussion-avec-cristiano-ronaldo-en-2015.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ffd571acfa1f9d7a",
-    "title": "Laurent Blanc vole au secours de Rayan Cherki",
-    "summary": "Laurent Blanc est l’invité du Canal Champions Club sur Canal+, et l’ancien entraîneur de Bordeaux, PSG et de l’OL a été invité à donner son avis sur l’un des sujets les plus discutés du moment, Rayan (…)",
-    "summary_short": "Laurent Blanc est l’invité du Canal Champions Club sur Canal+, et l’ancien entraîneur de Bordeaux, PSG et de l’OL a été invité à donner son avis sur l’un des sujets les plus discutés du moment, Rayan (…)",
-    "content": "Laurent Blanc est l’invité du Canal Champions Club sur Canal+, et l’ancien entraîneur de Bordeaux, PSG et de l’OL a été invité à donner son avis sur l’un des sujets les plus discutés du moment, Rayan (…)",
-    "paragraphs": [
-      "Laurent Blanc est l’invité du Canal Champions Club sur Canal+, et l’ancien entraîneur de Bordeaux, PSG et de l’OL a été invité à donner son avis sur l’un des sujets les plus discutés du moment, Rayan (…)"
-    ],
-    "key_points": [
-      "Laurent Blanc est l’invité du Canal Champions Club sur Canal+, et l’ancien entraîneur de Bordeaux, PSG et de l’OL a été invité à donner son avis sur l’un des sujets les plus discutés du moment, Rayan (…)"
-    ],
-    "telegram_summary": "Laurent Blanc est l’invité du Canal Champions Club sur Canal+, et l’ancien entraîneur de Bordeaux, PSG et de l’OL a été invité à donner son avis sur l’un des sujets les plus discutés du moment, Rayan (…)",
-    "link": "https://www.footmercato.net/a6569123407420731321-laurent-blanc-vole-au-secours-de-rayan-cherki",
-    "source_url": "https://www.footmercato.net/a6569123407420731321-laurent-blanc-vole-au-secours-de-rayan-cherki",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ffd571acfa1f9d7a",
-    "published": "2026-12-09T20:56:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rayan-cherki-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rayan-cherki-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "12679b13eecbdca9",
-    "title": "Stade Rennais : Sébastien Tambouret : \"Je sais d'où je viens\"",
-    "summary": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais, est concentré sur les objectifs du club et ne préfère pas évoquer sa situation personnelle.",
-    "summary_short": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais, est concentré sur les objectifs du club et ne préfère pas évoquer sa situation personnelle.",
-    "content": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais, est concentré sur les objectifs du club et ne préfère pas évoquer sa situation personnelle.",
-    "paragraphs": [
-      "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais, est concentré sur les objectifs du club et ne préfère pas évoquer sa situation personnelle."
-    ],
-    "key_points": [
-      "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais, est concentré sur les objectifs du club et ne préfère pas évoquer sa situation personnelle."
-    ],
-    "telegram_summary": "Sébastien Tambouret, l'entraîneur intérimaire du Stade Rennais, est concentré sur les objectifs du club et ne préfère pas évoquer sa situation personnelle.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-sebastien-tambouret-je-sais-d-ou-je-viens-548589.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-sebastien-tambouret-je-sais-d-ou-je-viens-548589.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12679b13eecbdca9",
-    "published": "2026-12-09T20:55:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hfTe-1h6S1OQ-BsHv/x480",
-    "source_image": "https://s1.dmcdn.net/v/hfTe-1h6S1OQ-BsHv/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "49f013454e70ccb0",
-    "title": "Arsenal - Real Madrid : un doublé stratosphérique et une nouvelle performance XXL, la première mi-temps folle de Mbappé",
-    "summary": "Kylian Mbappé livre une performance de dingue ce mercredi soir en Ligue des champions.",
-    "summary_short": "Kylian Mbappé livre une performance de dingue ce mercredi soir en Ligue des champions.",
-    "content": "Kylian Mbappé livre une performance de dingue ce mercredi soir en Ligue des champions.",
-    "paragraphs": [
-      "Kylian Mbappé livre une performance de dingue ce mercredi soir en Ligue des champions."
-    ],
-    "key_points": [
-      "Kylian Mbappé livre une performance de dingue ce mercredi soir en Ligue des champions."
-    ],
-    "telegram_summary": "Kylian Mbappé livre une performance de dingue ce mercredi soir en Ligue des champions.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-un-double-stratospherique-et-une-nouvelle-performance-xxl-la-premiere-mi-temps-folle-de-mbappe-1014419",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-un-double-stratospherique-et-une-nouvelle-performance-xxl-la-premiere-mi-temps-folle-de-mbappe-1014419",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49f013454e70ccb0",
-    "published": "2026-12-09T20:49:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014419/412389/1200-L-arsenal-real-madrid-un-doubl-stratosphrique-et-une-nouvelle-performance-xxl-la-premire-mi-temps-folle-de-mbapp.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014419/412389/1200-L-arsenal-real-madrid-un-doubl-stratosphrique-et-une-nouvelle-performance-xxl-la-premire-mi-temps-folle-de-mbapp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.222,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "da67ffb8051c9f07",
-    "title": "Ligue 1 : OM - OGC Nice : la commission de discipline de la LFP prend une première sanction contre Frédéric Braquet après ses propos racistes",
-    "summary": "La commission de discipline a étudié le dossier de Frédéric Braquet, référent des supporters niçois qui a été démis de ses fonctions par son club pour des propos à caractère raciste.",
-    "summary_short": "La commission de discipline a étudié le dossier de Frédéric Braquet, référent des supporters niçois qui a été démis de ses fonctions par son club pour des propos à caractère raciste.",
-    "content": "La commission de discipline a étudié le dossier de Frédéric Braquet, référent des supporters niçois qui a été démis de ses fonctions par son club pour des propos à caractère raciste.",
-    "paragraphs": [
-      "La commission de discipline a étudié le dossier de Frédéric Braquet, référent des supporters niçois qui a été démis de ses fonctions par son club pour des propos à caractère raciste."
-    ],
-    "key_points": [
-      "La commission de discipline a étudié le dossier de Frédéric Braquet, référent des supporters niçois qui a été démis de ses fonctions par son club pour des propos à caractère raciste."
-    ],
-    "telegram_summary": "La commission de discipline a étudié le dossier de Frédéric Braquet, référent des supporters niçois qui a été démis de ses fonctions par son club pour des propos à caractère raciste.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-commission-de-discipline-de-la-lfp-prend-une-premiere-sanction-contre-frederic-braquet-apres-ses-propos-racistes-548584.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-om-ogc-nice-la-commission-de-discipline-de-la-lfp-prend-une-premiere-sanction-contre-frederic-braquet-apres-ses-propos-racistes-548584.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da67ffb8051c9f07",
-    "published": "2026-12-09T20:46:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231031215735-8856.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231031215735-8856.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "95300a7045be338e",
-    "title": "L1 : Mathieu Louis-Jean prend cher, Mayulu suspendu 1 match",
-    "summary": "La Commission de discipline avait du travail ce mercredi, avec de nombreux événements qui ont émaillé le dernier week-end de Ligue 1. On pense à l’expulsion de Senny Mayulu, contre Toulouse, qui ne (…)",
-    "summary_short": "La Commission de discipline avait du travail ce mercredi, avec de nombreux événements qui ont émaillé le dernier week-end de Ligue 1. On pense à l’expulsion de Senny Mayulu, contre Toulouse, qui ne (…)",
-    "content": "La Commission de discipline avait du travail ce mercredi, avec de nombreux événements qui ont émaillé le dernier week-end de Ligue 1. On pense à l’expulsion de Senny Mayulu, contre Toulouse, qui ne (…)",
-    "paragraphs": [
-      "La Commission de discipline avait du travail ce mercredi, avec de nombreux événements qui ont émaillé le dernier week-end de Ligue 1. On pense à l’expulsion de Senny Mayulu, contre Toulouse, qui ne (…)"
-    ],
-    "key_points": [
-      "La Commission de discipline avait du travail ce mercredi, avec de nombreux événements qui ont émaillé le dernier week-end de Ligue 1.",
-      "On pense à l’expulsion de Senny Mayulu, contre Toulouse, qui ne (…)"
-    ],
-    "telegram_summary": "La Commission de discipline avait du travail ce mercredi, avec de nombreux événements qui ont émaillé le dernier week-end de Ligue 1. On pense à l’expulsion de Senny Mayulu, contre Toulouse, qui ne (…)",
-    "link": "https://www.footmercato.net/a8995802992229347039-l1-mathieu-louis-jean-prend-cher-mayulu-suspendu-1-match",
-    "source_url": "https://www.footmercato.net/a8995802992229347039-l1-mathieu-louis-jean-prend-cher-mayulu-suspendu-1-match",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=95300a7045be338e",
-    "published": "2026-12-09T20:40:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/louis-jean.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/louis-jean.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "5a470819f8def497",
-    "title": "Ligue 1 : Matthieu Louis-Jean, Senny Mayulu, Florian Thauvin... Les sanctions de la commission de discipline",
-    "summary": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
-    "summary_short": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
-    "content": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
-    "paragraphs": [
-      "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre."
-    ],
-    "key_points": [
-      "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre."
-    ],
-    "telegram_summary": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-matthieu-louis-jean-senny-mayulu-florian-thauvin-les-sanctions-de-la-commission-de-discipline-548583.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-matthieu-louis-jean-senny-mayulu-florian-thauvin-les-sanctions-de-la-commission-de-discipline-548583.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a470819f8def497",
-    "published": "2026-12-09T20:36:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151921-4335.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151921-4335.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
