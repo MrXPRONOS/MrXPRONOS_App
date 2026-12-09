@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "status": "no_pick",
   "selection": null,
   "reason": "no_qualified_real_quote",
@@ -8,7 +8,8 @@
   "rejections": {
     "non_bsd_or_combo_or_finished": 69,
     "match_started": 3,
-    "wrong_day_or_too_late": 6
+    "unverified_or_low_odds": 2,
+    "wrong_day_or_too_late": 4
   },
   "eligible_count": 0,
   "nim": {
