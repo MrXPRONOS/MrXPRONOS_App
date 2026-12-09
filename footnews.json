@@ -200,7 +200,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -292,7 +292,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -459,7 +459,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -696,7 +696,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -796,13 +796,71 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "5f601bf1ae8a3aec",
+    "title": "PSG : Luis Enrique a fait des choix que personne n’a compris",
+    "summary": "Luis Enrique a surpris avec un système en 4-2-3-1 et des repositionnements inattendus à Villa Park. Un pari tactique qui a désorienté le PSG, longtemps dominé par Aston Villa, et soulevé de sérieuses (…)",
+    "summary_short": "Luis Enrique a surpris avec un système en 4-2-3-1 et des repositionnements inattendus à Villa Park. Un pari tactique qui a désorienté le PSG, longtemps dominé par Aston Villa, et soulevé de sérieuses (…)",
+    "content": "Luis Enrique a surpris avec un système en 4-2-3-1 et des repositionnements inattendus à Villa Park. Un pari tactique qui a désorienté le PSG, longtemps dominé par Aston Villa, et soulevé de sérieuses (…)",
+    "paragraphs": [
+      "Luis Enrique a surpris avec un système en 4-2-3-1 et des repositionnements inattendus à Villa Park. Un pari tactique qui a désorienté le PSG, longtemps dominé par Aston Villa, et soulevé de sérieuses (…)"
+    ],
+    "key_points": [
+      "Luis Enrique a surpris avec un système en 4-2-3-1 et des repositionnements inattendus à Villa Park.",
+      "Un pari tactique qui a désorienté le PSG, longtemps dominé par Aston Villa, et soulevé de sérieuses (…)"
+    ],
+    "telegram_summary": "Luis Enrique a surpris avec un système en 4-2-3-1 et des repositionnements inattendus à Villa Park. Un pari tactique qui a désorienté le PSG, longtemps dominé par Aston Villa, et soulevé de sérieuses (…)",
+    "link": "https://www.footmercato.net/a2816164207872813548-psg-luis-enrique-a-fait-des-choix-que-personne-na-compris",
+    "source_url": "https://www.footmercato.net/a2816164207872813548-psg-luis-enrique-a-fait-des-choix-que-personne-na-compris",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f601bf1ae8a3aec",
+    "published": "2026-12-09T07:10:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "362f1fa432b454b5",
@@ -820,7 +878,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T07:01:22+00:00",
+    "published": "2026-12-09T07:06:42+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -873,6 +931,69 @@
     "quality_score": 88
   },
   {
+    "slug": "e1e3661d36a0acd6",
+    "title": "Real Madrid, Mourinho : « Mbappé et le staff médical… »",
+    "summary": "Présent avec le groupe du Real Madrid pour affronter Arsenal ce mercredi en Ligue des Champions, Kylian Mbappé sera-t-il titulaire au coup d’envoi ? Victime d’une gêne musculaire à la jambe gauche, (…)",
+    "summary_short": "Présent avec le groupe du Real Madrid pour affronter Arsenal ce mercredi en Ligue des Champions, Kylian Mbappé sera-t-il titulaire au coup d’envoi ? Victime d’une gêne musculaire à la jambe gauche, (…)",
+    "content": "Présent avec le groupe du Real Madrid pour affronter Arsenal ce mercredi en Ligue des Champions, Kylian Mbappé sera-t-il titulaire au coup d’envoi ? Victime d’une gêne musculaire à la jambe gauche, (…)",
+    "paragraphs": [
+      "Présent avec le groupe du Real Madrid pour affronter Arsenal ce mercredi en Ligue des Champions, Kylian Mbappé sera-t-il titulaire au coup d’envoi ? Victime d’une gêne musculaire à la jambe gauche, (…)"
+    ],
+    "key_points": [
+      "Présent avec le groupe du Real Madrid pour affronter Arsenal ce mercredi en Ligue des Champions, Kylian Mbappé sera-t-il titulaire au coup d’envoi ?",
+      "Victime d’une gêne musculaire à la jambe gauche, (…)"
+    ],
+    "telegram_summary": "Présent avec le groupe du Real Madrid pour affronter Arsenal ce mercredi en Ligue des Champions, Kylian Mbappé sera-t-il titulaire au coup d’envoi ? Victime d’une gêne musculaire à la jambe gauche, (…)",
+    "link": "https://www.footmercato.net/a416574297284638956-real-madrid-mourinho-mbappe-et-le-staff-medical",
+    "source_url": "https://www.footmercato.net/a416574297284638956-real-madrid-mourinho-mbappe-et-le-staff-medical",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1e3661d36a0acd6",
+    "published": "2026-12-09T06:58:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-2627-7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50703987",
+      "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe",
+      "published": "2026-12-06T17:55:56Z",
+      "score": 0.3,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "France",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "ae6bfecc2ab4f31d",
     "title": "LDC : Arsenal - Real Madrid : les compos probables",
     "summary": "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC).",
@@ -922,7 +1043,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1366,7 +1487,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1600,7 +1721,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1695,7 +1816,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1828,7 +1949,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1892,7 +2013,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2231,7 +2352,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+      "checked_at": "2026-12-09T07:11:13.601894+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2340,73 +2461,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d92ea57ea2b7fbbb",
-    "title": "Ligue des champions: le PSG arrache le nul face à Aston Villa, le Bayern sombre à domicile",
-    "summary": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
-    "summary_short": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
-    "content": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague. Retrouvez tous les résultats de la soirée.",
-    "paragraphs": [
-      "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague. Retrouvez tous les résultats de la soirée."
-    ],
-    "key_points": [
-      "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée.",
-      "Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
-      "Retrouvez tous les résultats de la soirée."
-    ],
-    "telegram_summary": "Ce mardi 8 décembre, le Paris Saint-Germain s'est contenté d'un nul face à Aston Villa pour le compte de la sixième journée. Le Bayern Munich a lourdement chuté sur son terrain contre le Slavia Prague.",
-    "link": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile",
-    "source_url": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d92ea57ea2b7fbbb",
-    "published": "2026-12-08T21:58:00+00:00",
-    "image": "https://s.rfi.fr/media/display/11060e76-f350-11f1-94d2-6f4f4903fd92/w:1024/p:16x9/GettyImages-2308893027.jpg",
-    "source_image": "https://s.rfi.fr/media/display/11060e76-f350-11f1-94d2-6f4f4903fd92/w:1024/p:16x9/GettyImages-2308893027.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "24478fa4a9f25b90",
-    "title": "Safonov, Zabarnyi, Dembélé… Les notes du PSG contre Aston Villa en Ligue des champions",
-    "summary": "Reviens, Désiré Doué !",
-    "summary_short": "Reviens, Désiré Doué !",
-    "content": "Reviens, Désiré Doué !",
-    "paragraphs": [
-      "Reviens, Désiré Doué !"
-    ],
-    "key_points": [],
-    "telegram_summary": "Reviens, Désiré Doué !",
-    "link": "https://www.sofoot.com/articles/safonov-zabarnyi-dembele-les-notes-du-psg-contre-aston-villa-en-ligue-des-champions",
-    "source_url": "https://www.sofoot.com/articles/safonov-zabarnyi-dembele-les-notes-du-psg-contre-aston-villa-en-ligue-des-champions",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24478fa4a9f25b90",
-    "published": "2026-12-08T21:56:08+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08224146/ICONSPORT_381607_0057-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08224146/ICONSPORT_381607_0057-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
