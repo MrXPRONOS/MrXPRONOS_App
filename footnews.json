@@ -83,7 +83,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -250,7 +250,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -522,7 +522,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -622,7 +622,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -646,7 +646,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-08T23:37:28+00:00",
+    "published": "2026-12-09T00:07:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -663,6 +663,74 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "f2d28d9415207f1f",
+    "title": "Football Daily",
+    "summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+    "summary_short": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+    "content": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+    "paragraphs": [
+      "Kelly Cates hosts reaction to Tuesday’s Champions League games."
+    ],
+    "key_points": [
+      "Kelly Cates hosts reaction to Tuesday’s Champions League games."
+    ],
+    "telegram_summary": "Kelly Cates hosts reaction to Tuesday’s Champions League games.",
+    "link": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f2d28d9415207f1f",
+    "published": "2026-12-08T23:56:00+00:00",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0m6ztjd.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "043edeede7cf533c",
+    "title": "No protests, but no win - Man Utd continue with baby steps",
+    "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "summary_short": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "content": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "paragraphs": [
+      "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
+    ],
+    "key_points": [
+      "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
+    ],
+    "telegram_summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=043edeede7cf533c",
+    "published": "2026-12-08T23:51:39+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ac37/live/fa26b740-f35f-11f1-99a1-253766e7ad8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "6c75aba45db8efd4",
@@ -763,11 +831,38 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50726016",
+      "url": "https://www.espn.com/soccer/story/_/id/50726016/bayern-munich-humiliated-home-champions-league-historic",
+      "published": "2026-12-09T00:03:01Z",
+      "score": 0.214,
+      "matched_terms": [
+        "bayern",
+        "prague",
+        "slavia"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Slavia Prague"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "bb4179fa12a19bcb",
@@ -856,7 +951,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -898,6 +993,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "67efbd2d6572616b",
+    "title": "Equipe de France : première grande nouvelle pour les Bleues à la Coupe du monde",
+    "summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "summary_short": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "content": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "paragraphs": [
+      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
+    ],
+    "key_points": [
+      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
+    ],
+    "telegram_summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "link": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
+    "source_url": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67efbd2d6572616b",
+    "published": "2026-12-08T22:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "24de8fa12bd9d2cb",
@@ -955,7 +1084,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1019,7 +1148,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1358,7 +1487,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2138,7 +2267,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
+      "checked_at": "2026-12-09T00:10:04.606619+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2199,138 +2328,6 @@
     "published": "2026-12-08T20:34:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164042-8778.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164042-8778.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "48d97f34dc640738",
-    "title": "RC Lens : Didier Digard : \"Je n'avais pas la mesure de l'impact que le 1-9 avait pu avoir\"",
-    "summary": "Le RC Lens affronte le FK Bodø/Glimt ce mercredi en Ligue des Champions.",
-    "summary_short": "Le RC Lens affronte le FK Bodø/Glimt ce mercredi en Ligue des Champions.",
-    "content": "Le RC Lens affronte le FK Bodø/Glimt ce mercredi en Ligue des Champions.",
-    "paragraphs": [
-      "Le RC Lens affronte le FK Bodø/Glimt ce mercredi en Ligue des Champions."
-    ],
-    "key_points": [
-      "Le RC Lens affronte le FK Bodø/Glimt ce mercredi en Ligue des Champions."
-    ],
-    "telegram_summary": "Le RC Lens affronte le FK Bodø/Glimt ce mercredi en Ligue des Champions.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-je-n-avais-pas-la-mesure-de-l-impact-que-le-1-9-avait-pu-avoir-548441.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-je-n-avais-pas-la-mesure-de-l-impact-que-le-1-9-avait-pu-avoir-548441.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48d97f34dc640738",
-    "published": "2026-12-08T20:25:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hdT1k1h66Iit29Vge/x480",
-    "source_image": "https://s2.dmcdn.net/v/hdT1k1h66Iit29Vge/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "8df382840bcda19d",
-    "title": "Aston Villa-PSG : la révolution tactique de Luis Enrique avec Zaïre-Emery et Nuno Mendes",
-    "summary": "À l'occasion du déplacement du PSG à Aston Villa, Luis Enrique a opéré un énorme changement tactique.",
-    "summary_short": "À l'occasion du déplacement du PSG à Aston Villa, Luis Enrique a opéré un énorme changement tactique.",
-    "content": "À l'occasion du déplacement du PSG à Aston Villa, Luis Enrique a opéré un énorme changement tactique.",
-    "paragraphs": [
-      "À l'occasion du déplacement du PSG à Aston Villa, Luis Enrique a opéré un énorme changement tactique."
-    ],
-    "key_points": [
-      "À l'occasion du déplacement du PSG à Aston Villa, Luis Enrique a opéré un énorme changement tactique."
-    ],
-    "telegram_summary": "À l'occasion du déplacement du PSG à Aston Villa, Luis Enrique a opéré un énorme changement tactique.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-la-revolution-tactique-de-luis-enrique-avec-zaire-emery-et-nuno-mendes-1014162",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-la-revolution-tactique-de-luis-enrique-avec-zaire-emery-et-nuno-mendes-1014162",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8df382840bcda19d",
-    "published": "2026-12-08T20:20:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014162/412325/1200-L-aston-villa-psg-la-rvolution-tactique-de-luis-enrique-avec-zare-emery-et-nuno-mendes.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014162/412325/1200-L-aston-villa-psg-la-rvolution-tactique-de-luis-enrique-avec-zare-emery-et-nuno-mendes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50715425",
-      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-      "published": "2026-12-07T18:23:44Z",
-      "score": 0.222,
-      "matched_terms": [
-        "aston",
-        "enrique",
-        "luis",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Ibrahim Mbaye"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-08T23:40:21.723089+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "6835ae32affdfa9e",
-    "title": "LOSC : Benjamin André avant le match face au VfB Stuttgart : \"Ce n'est pas décisif, mais très important pour la suite\"",
-    "summary": "Benjamin André et Lille se déplace à Stuttgart ce mercredi pour une Ligue des Champions où le club nordiste peut toujours rêver d'accéder aux barrages.",
-    "summary_short": "Benjamin André et Lille se déplace à Stuttgart ce mercredi pour une Ligue des Champions où le club nordiste peut toujours rêver d'accéder aux barrages.",
-    "content": "Benjamin André et Lille se déplace à Stuttgart ce mercredi pour une Ligue des Champions où le club nordiste peut toujours rêver d'accéder aux barrages.",
-    "paragraphs": [
-      "Benjamin André et Lille se déplace à Stuttgart ce mercredi pour une Ligue des Champions où le club nordiste peut toujours rêver d'accéder aux barrages."
-    ],
-    "key_points": [
-      "Benjamin André et Lille se déplace à Stuttgart ce mercredi pour une Ligue des Champions où le club nordiste peut toujours rêver d'accéder aux barrages."
-    ],
-    "telegram_summary": "Benjamin André et Lille se déplace à Stuttgart ce mercredi pour une Ligue des Champions où le club nordiste peut toujours rêver d'accéder aux barrages.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-avant-le-match-face-au-vfb-stuttgart-ce-n-est-pas-decisif-mais-tres-important-pour-la-suite-548433.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-avant-le-match-face-au-vfb-stuttgart-ce-n-est-pas-decisif-mais-tres-important-pour-la-suite-548433.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6835ae32affdfa9e",
-    "published": "2026-12-08T20:15:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hdQyI1h65r4g8Wn0i/x480",
-    "source_image": "https://s1.dmcdn.net/v/hdQyI1h65r4g8Wn0i/x480",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
