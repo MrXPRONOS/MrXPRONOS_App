@@ -1,5 +1,5 @@
 {
-  "last_checked": "2026-12-08T11:15:37.627687+00:00",
+  "last_checked": "2026-12-09T11:57:26.858815+00:00",
   "status": "ready",
   "checks": {
     "Secrets TG_API_ID / TG_API_HASH / TG_SESSION_STRING (ou TG_STRING_SESSION)": {
