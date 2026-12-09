@@ -24,7 +24,15 @@
     ],
     "editorial_role": "match_du_jour",
     "home_logo": "https://sports.bzzoiro.com/img/team/98/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/49/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/49/?bg=transparent",
+    "visual_variant": "v2",
+    "visual_hash": "a5066d54",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-601275-a5066d54-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-601275-a5066d54-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-601275-a5066d54-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-601275-a5066d54-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-601275-a5066d54-ab.webp"
   },
   {
     "slug": "bsd-match-601235",
@@ -49,7 +57,15 @@
     ],
     "editorial_role": "grande_affiche",
     "home_logo": "https://sports.bzzoiro.com/img/team/420/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/14/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/14/?bg=transparent",
+    "visual_variant": "v2",
+    "visual_hash": "e7ba59fb",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-ab.webp"
   },
   {
     "slug": "bsd-match-601284",
@@ -74,7 +90,15 @@
     ],
     "editorial_role": "grande_affiche",
     "home_logo": "https://sports.bzzoiro.com/img/team/240/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/86/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/86/?bg=transparent",
+    "visual_variant": "v2",
+    "visual_hash": "0ba195c5",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-601284-0ba195c5-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-601284-0ba195c5-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-601284-0ba195c5-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-601284-0ba195c5-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-601284-0ba195c5-ab.webp"
   },
   {
     "slug": "bsd-match-601137",

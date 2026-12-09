@@ -1,5 +1,1184 @@
 [
   {
+    "id": "2f904d9d112e0ef2efcd2fca",
+    "kind": "article",
+    "title": "Olympique de Marseille vs Celta Vigo : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-601275/",
+    "source_date": "2026-12-08T22:32:45.966774+00:00",
+    "visual_variant": "v2",
+    "image": "assets/images/editorial/match-bsd-match-601275-a5066d54-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-601275-a5066d54-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-601275-a5066d54-social.jpg"
+  },
+  {
+    "id": "6b61411226970a49ab324e19",
+    "kind": "article",
+    "title": "Jagiellonia Białystok vs Crystal Palace : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-601235/",
+    "source_date": "2026-12-08T22:32:45.966774+00:00",
+    "visual_variant": "v2",
+    "image": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-601235-e7ba59fb-social.jpg"
+  },
+  {
+    "id": "e04ba3f2373eb3ea9e185240",
+    "kind": "article",
+    "title": "RSC Anderlecht vs TSG Hoffenheim : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-601284/",
+    "source_date": "2026-12-08T22:32:45.966774+00:00",
+    "visual_variant": "v2",
+    "image": "assets/images/editorial/match-bsd-match-601284-0ba195c5-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-601284-0ba195c5-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-601284-0ba195c5-social.jpg"
+  },
+  {
+    "id": "a1ad12702bcd3c71e6c574ac",
+    "kind": "news",
+    "title": "Lens-Bodø/Glimt : chaîne TV, streaming… À quelle heure et où suivre ce match crucial pour les Sang et Or en Ligue des champions ?",
+    "url": "https://www.onzemondial.com/ligue-des-champions/lens-bodo-glimt-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-crucial-pour-les-sang-et-or-en-ligue-des-champions-1012795",
+    "source_date": "2026-12-09T04:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ac0c790a4357e62f352b0f8c",
+    "kind": "news",
+    "title": "Stuttgart-Lille : chaîne TV, streaming… À quelle heure et où suivre la rencontre capitale des Dogues en Ligue des champions ?",
+    "url": "https://www.onzemondial.com/ligue-des-champions/stuttgart-lille-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-la-rencontre-capitale-des-dogues-en-ligue-des-champions-1012766",
+    "source_date": "2026-12-09T04:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "08aad46fe05b07b3c0ea6bd8",
+    "kind": "news",
+    "title": "PSG : Luis Enrique après le nul contre Aston Villa : \"Notre pire match en Ligue des Champions\"",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-apres-le-nul-contre-aston-villa-notre-pire-match-en-ligue-des-champions-548479.html",
+    "source_date": "2026-12-09T00:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "3cd5da3a099f468527f9c5f4",
+    "kind": "news",
+    "title": "« Nous étions la meilleure équipe aujourd’hui » : Goretzka rage après le match nul contre le PSG",
+    "url": "https://www.footmercato.net/a2449376194726893221-nous-etions-la-meilleure-equipe-aujourdhui-goretzka-rage-apres-le-match-nul-contre-le-psg",
+    "source_date": "2026-12-08T22:52:49+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "8f59c645ec4e9f8913aeecc1",
+    "kind": "news",
+    "title": "PSG : Bertrand Latour s’en prend à Luis Enrique",
+    "url": "https://www.footmercato.net/a6569647362807026558-psg-bertrand-latour-sen-prend-a-luis-enrique",
+    "source_date": "2026-12-08T22:28:03+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5e952d450545be38cd77cb1b",
+    "kind": "news",
+    "title": "Le PSG évite la défaite de justesse contre Aston Villa et reste invaincu en Ligue des champions",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-psg-evite-la-defaite-de-justesse-contre-aston-villa-et-reste-invaincu-en-ligue-des-champions_8320821.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-08T22:20:31+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "bbd1a9b4189df4da59b3aa22",
+    "kind": "news",
+    "title": "Ligue des champions : le PSG en petite forme à Aston Villa, le Barça gagne le choc contre City",
+    "url": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+    "source_date": "2026-12-08T22:13:35+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "85412ed8827c486b92ecad73",
+    "kind": "news",
+    "title": "PSG : \"De bonnes informations pour nous pour le futur\", Matvey Safonov analyse le nul arraché face à Aston Villa",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-de-bonnes-informations-pour-nous-pour-le-futur-matvey-safonov-analyse-le-nul-arrache-face-a-aston-villa-548461.html",
+    "source_date": "2026-12-08T22:13:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "3886ca570d8132e7bf1028d9",
+    "kind": "news",
+    "title": "PSG : Achraf Hakimi réagit aux choix tactiques surprises de Luis Enrique",
+    "url": "https://www.footmercato.net/a593980092196426749-psg-achraf-hakimi-reagit-aux-choix-tactiques-surprises-de-luis-enrique",
+    "source_date": "2026-12-08T22:03:04+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "51ec7162023e6757607f1acd",
+    "kind": "news",
+    "title": "Aston Villa-PSG : les notes du match",
+    "url": "https://www.footmercato.net/a7531852091759330779-aston-villa-psg-les-notes-du-match",
+    "source_date": "2026-12-08T22:00:52+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4d831d8e405e7d7a09f49b02",
+    "kind": "news",
+    "title": "Saluts fascistes, \"Mussolini\" : nouveau dérapage des ultras de la Lazio",
+    "url": "https://www.franceinfo.fr/sports/foot/saluts-fascistes-mussolini-nouveau-derapage-des-ultras-de-la-lazio_8319795.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-08T10:05:10+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "6f63e9f57c43a4cc12e789db",
+    "kind": "news",
+    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
+    "url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-09T05:34:50+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d2dc76101f70893b2c1ecd9c",
+    "kind": "news",
+    "title": "Dortmund-Inter Milan : chaîne TV, streaming… À quelle heure et où suivre cette alléchante affiche de Ligue des champions entre deux prétendants au top 8 ?",
+    "url": "https://www.onzemondial.com/ligue-des-champions/dortmund-inter-milan-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-allechante-affiche-de-ligue-des-champions-entre-deux-pretendants-au-top-8-1012833",
+    "source_date": "2026-12-09T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ff14cc72c878b29c8c42dfec",
+    "kind": "news",
+    "title": "La Liga déjà pliée, une statistique sacre déjà le Barça",
+    "url": "https://www.onzemondial.com/liga/la-liga-deja-pliee-une-statistique-sacre-deja-le-barca-1014032",
+    "source_date": "2026-12-09T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b097d0f92c31e271165a7f8b",
+    "kind": "news",
+    "title": "Arsenal-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce choc entre deux prétendants au titre en Ligue des champions ?",
+    "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-choc-entre-deux-pretendants-au-titre-en-ligue-des-champions-1012821",
+    "source_date": "2026-12-09T05:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c9af02dfc806e8b65c5c78ae",
+    "kind": "news",
+    "title": "Appétit pour le jeu, confiance de Lens, éclosion sous Pierre Sage… Qui est Mezian Mesloub, l’ailier en forme du RC Lens",
+    "url": "https://www.sofoot.com/articles/appetit-pour-le-jeu-confiance-de-lens-eclosion-sous-pierre-sage-qui-est-mezian-mesloub-lailier-en-forme-du-rc-lens",
+    "source_date": "2026-12-09T05:00:36+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "04ad6f958e3ba2cc1468f16c",
+    "kind": "news",
+    "title": "Ligue des champions : Ayase Ueda, l’attaquant de retour à point nommé pour le LOSC",
+    "url": "https://www.sofoot.com/articles/ligue-des-champions-ayase-ueda-lattaquant-de-retour-a-point-nomme-pour-le-losc",
+    "source_date": "2026-12-09T05:00:21+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "abcd3fd400ebc5bf09b63d61",
+    "kind": "news",
+    "title": "En Ligue des champions, le PSG cherche encore la solution pour compenser les absences de Désiré Doué et Khvicha Kvaratskhelia",
+    "url": "https://www.franceinfo.fr/sports/foot/psg/en-ligue-des-champions-le-psg-cherche-encore-la-solution-pour-compenser-les-absences-de-desire-doue-et-khvicha-kvaratskhelia_8320845.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-09T05:00:08+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "bb04a3e80cbe2da3e9c36877",
+    "kind": "news",
+    "title": "Qui est Jindrich Trpišovský, coach du Slavia Prague qui a créé la surprise en battant le Bayern Munich en Ligue des champions",
+    "url": "https://www.sofoot.com/articles/qui-est-jindrich-trpisovsky-coach-du-slavia-prague-qui-a-cree-la-surprise-en-battant-le-bayern-munich-en-ligue-des-champions",
+    "source_date": "2026-12-09T01:00:58+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ed8d49edbe2d1097ab951d6f",
+    "kind": "news",
+    "title": "Si Luis Enrique s’est trompé face à Aston Villa en Ligue des champions, c’est pour mieux avancer lors des phases finales",
+    "url": "https://www.sofoot.com/articles/si-luis-enrique-sest-trompe-face-a-aston-villa-en-ligue-des-champions-cest-pour-mieux-avancer-lors-des-phases-finales",
+    "source_date": "2026-12-09T00:11:05+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4cb57102d75ffafeb621d275",
+    "kind": "news",
+    "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T00:07:34+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b9ad220393605e8a3412c001",
+    "kind": "news",
+    "title": "Football Daily",
+    "url": "https://www.bbc.co.uk/sounds/play/p0ps6r8z?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-08T23:56:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a8e210bc7176bb641594d41c",
+    "kind": "news",
+    "title": "No protests, but no win - Man Utd continue with baby steps",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-08T23:51:39+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2815605e5b34fc53c9b2f357",
+    "kind": "news",
+    "title": "FC Barcelone : Raphinha se mesure à Erling Haaland",
+    "url": "https://www.footmercato.net/a1708481865774299400-fc-barcelone-raphinha-se-mesure-a-erling-haaland",
+    "source_date": "2026-12-08T23:25:42+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "6bc4ce03906bbd8e0cbb0185",
+    "kind": "news",
+    "title": "«Peut-être qu’on va gagner la Ligue des Champions», le Français Ange N’Guessan se lâche après la victoire face au Bayern",
+    "url": "https://www.footmercato.net/a3996562958700915775-peut-etre-quon-va-gagner-la-ligue-des-champions-le-francais-ange-nguessan-se-lache-apres-la-victoire-face-au-bayern",
+    "source_date": "2026-12-08T23:07:22+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "28bce9a003658c79a4c60d79",
+    "kind": "news",
+    "title": "Ligue des Champions : le Bayern Munich hallucine après son humiliation contre le Slavia Prague",
+    "url": "https://www.footmercato.net/a7505584936038389418-ligue-des-champions-le-bayern-vit-tres-mal-son-humiliation-contre-le-slavia-prague",
+    "source_date": "2026-12-08T22:59:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "eb1fbf33ccd781392643f66d",
+    "kind": "news",
+    "title": "Greedy Wrexham take nothing for granted amid upturn",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cqe9kpx151djo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-08T22:48:02+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b342f6b24698bcaaceaa6c7f",
+    "kind": "news",
+    "title": "Mercato Arsenal : Mikel Arteta se réjouit de la prolongation de contrat de Declan Rice : \"Il le mérite pleinement\"",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-arsenal-mikel-arteta-se-rejouit-de-la-prolongation-de-contrat-de-declan-rice-il-le-merite-pleinement-548471.html",
+    "source_date": "2026-12-08T22:45:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a2ff169a8584f3c1899950bd",
+    "kind": "news",
+    "title": "« Si tu n’es pas capable de faire 4-5 passes consécutives…» : Luis Enrique explique la mauvaise prestation du PSG",
+    "url": "https://www.footmercato.net/a6797217711473173018-si-tu-nes-pas-capable-de-faire-4-5-passes-consecutives-luis-enrique-explique-la-mauvaise-prestation-du-psg",
+    "source_date": "2026-12-08T22:37:03+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ea0e3ec3724def56acf67733",
+    "kind": "news",
+    "title": "Aston Villa-PSG : \"Voir, tenter, trouver de nouvelles choses\", Luis Enrique debrief son pari tactique",
+    "url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-voir-tenter-trouve-de-nouvelles-choses-luis-enrique-debrief-son-pari-tactique-1014059",
+    "source_date": "2026-12-08T22:32:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5cafb13da7053612ccdf3d58",
+    "kind": "news",
+    "title": "PSG : La première réaction de Luis Enrique après le nul arraché sur le fil face à Aston Villa",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-premiere-reaction-de-luis-enrique-apres-le-nul-arrache-sur-le-fil-face-a-aston-villa-548477.html",
+    "source_date": "2026-12-08T22:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "24e8f9cba78112a60ef8f242",
+    "kind": "news",
+    "title": "Barça-Manchester City : \"Je peux toujours progresser\", Raphina en feu après son but de la victoire",
+    "url": "https://www.onzemondial.com/ligue-des-champions/barca-manchester-city-je-peux-toujours-progresser-raphina-en-feu-apres-son-but-de-la-victoire-1014179",
+    "source_date": "2026-12-08T22:25:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ebe23e30d22ecf7a18ee89af",
+    "kind": "news",
+    "title": "L'incroyable performance du PSG d'Enrique qui égale le Real Madrid de Zidane et Ancelotti",
+    "url": "https://www.onzemondial.com/ligue-des-champions/lincroyable-performance-du-psg-denrique-qui-egale-le-real-madrid-de-zidane-et-ancelotti-1014175",
+    "source_date": "2026-12-08T22:18:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9701829d8db9e0f6c6c7c8ab",
+    "kind": "news",
+    "title": "Ligue des Champions : le classement de la 6e journée après les matchs de mardi",
+    "url": "https://www.footmercato.net/a2975924202024974142-ligue-des-champions-le-classement-de-la-6e-journee-apres-les-matchs-de-mardi",
+    "source_date": "2026-12-08T22:12:14+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d536335227cd27d8b80c966f",
+    "kind": "news",
+    "title": "PSG : Safonov ne se prononce pas sur le duel avec Mbaye",
+    "url": "https://www.footmercato.net/a4436045041359281995-psg-safonov-ne-se-prononce-pas-sur-le-duel-avec-mbaye",
+    "source_date": "2026-12-08T22:09:04+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "7cfb5fa60162164c82f57371",
+    "kind": "news",
+    "title": "Solide sans être transcendant, le Barça s'offre Manchester City en Ligue des champions",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/solide-sans-etre-transcendant-le-barca-s-offre-manchester-city-en-ligue-des-champions_8320737.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-08T22:05:06+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "cd74a191c0a79ec61cf71334",
+    "kind": "news",
+    "title": "PSG : La réaction à chaud d'Achraf Hakimi après le nul arraché face à Aston Villa",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-a-chaud-d-achraf-hakimi-apres-le-nul-arrache-face-a-aston-villa-548460.html",
+    "source_date": "2026-12-08T22:03:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "935aed83917cff1d57508245",
+    "kind": "news",
+    "title": "La nouvelle déroute du Bayern enflamme les réseaux",
+    "url": "https://www.footmercato.net/a967256006022456646-la-nouvelle-deroute-du-bayern-enflamme-les-reseaux",
+    "source_date": "2026-12-08T22:01:57+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0329a7a4a5907f630d84e081",
+    "kind": "news",
+    "title": "Ligue des Champions : le Slavia surprend le Bayern, le FC Barcelone vient à bout de Manchester City",
+    "url": "https://www.footmercato.net/a7369255778454448366-ligue-des-champions-le-slavia-surprend-le-bayern-le-barca-vient-a-bout-de-manchester-city",
+    "source_date": "2026-12-08T22:01:45+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "955d547975678f5c0abbb818",
+    "kind": "news",
+    "title": "Aston Villa-PSG : \"Le coach a beaucoup d’idées dans sa tête\", Hakimi tranche sur choix tactiques d'Enrique",
+    "url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-coach-a-beaucoup-d-idees-dans-sa-tete-hakimi-tranche-sur-les-choix-tactiques-d-enrique-1014065",
+    "source_date": "2026-12-08T22:01:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e7d1ac60c5f49f3863e10a77",
+    "kind": "news",
+    "title": "\"C'est parfait\" ... Arteta ravi qu'on compare son Arsenal à une équipe typiquement Mourinho",
+    "url": "https://www.onzemondial.com/ligue-des-champions/cest-parfait-arteta-ravi-quon-compare-son-arsenal-a-une-equipe-typiquement-mourinho-1014122",
+    "source_date": "2026-12-08T22:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "063fbdeaf363815183397972",
+    "kind": "news",
+    "title": "LDC : Le FC Barcelone domine Manchester City, le Bayern Munich surpris à domicile... le récap' des matches de 21 heures",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-fc-barcelone-domine-manchester-city-le-bayern-munich-surpris-a-domicile-le-recap-des-matches-de-21-heures-548449.html",
+    "source_date": "2026-12-08T21:59:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "24235f924cf6625816aa6164",
+    "kind": "news",
+    "title": "Ligue des champions: le PSG arrache le nul face à Aston Villa, le Bayern sombre à domicile",
+    "url": "https://www.rfi.fr/fr/sports/20261208-ligue-des-champions-le-psg-arrache-le-nul-face-%C3%A0-aston-villa-le-bayern-sombre-%C3%A0-domicile",
+    "source_date": "2026-12-08T21:58:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "8a7ef1301ac8db5edbe4ae8d",
+    "kind": "news",
+    "title": "Safonov, Zabarnyi, Dembélé… Les notes du PSG contre Aston Villa en Ligue des champions",
+    "url": "https://www.sofoot.com/articles/safonov-zabarnyi-dembele-les-notes-du-psg-contre-aston-villa-en-ligue-des-champions",
+    "source_date": "2026-12-08T21:56:08+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "dfecff2f70cc85d1f847e201",
+    "kind": "news",
+    "title": "Miraculé, le PSG ramène un point d’Aston Villa et reste invaincu en Ligue des champions",
+    "url": "https://www.sofoot.com/articles/miracule-le-psg-ramene-un-point-daston-villa-et-reste-invaincu-en-ligue-des-champions",
+    "source_date": "2026-12-08T21:54:44+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a8590d36086cf9c5019cd2b6",
+    "kind": "news",
+    "title": "Le PSG arrache un nul à Aston Villa et dit merci à Pacho !",
+    "url": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-a-aston-villa-et-dit-merci-a-pacho-1014173",
+    "source_date": "2026-12-08T21:53:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4a195eebab12b60724bdbf53",
+    "kind": "news",
+    "title": "Ligue des champions : un nouveau but de Raphinha fait gagner le Barça contre Manchester City",
+    "url": "https://www.sofoot.com/articles/ligue-des-champions-un-nouveau-but-de-raphinha-fait-gagner-le-barca-contre-manchester-city",
+    "source_date": "2026-12-08T21:52:36+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4407cb0a4889e28de503141e",
+    "kind": "news",
+    "title": "Ligue des Champions : le PSG arrache un nul miraculeux face à Aston Villa",
+    "url": "https://www.footmercato.net/a2900234197642308111-ligue-des-champions-le-psg-arrache-un-nul-miraculeux-face-a-aston-villa",
+    "source_date": "2026-12-08T21:51:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "bafb4ba1b59c956faae7254f",
+    "kind": "news",
+    "title": "LDC : Les notes de Aston Villa - PSG : mis en difficulté, Paris arrache le nul dans les dernières minutes et reste invaincu en C1",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-aston-villa-psg-mis-en-difficulte-paris-arrache-le-nul-dans-les-dernieres-minutes-et-reste-invaincu-en-c1-548457.html",
+    "source_date": "2026-12-08T21:51:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1f86ad3488a2fa29701e46e7",
+    "kind": "news",
+    "title": "Aston Villa-PSG : Dembélé passe à côté, Vitinha au-dessus, les notes des Parisiens !",
+    "url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-notes-des-parisiens-1014100",
+    "source_date": "2026-12-08T21:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b9134cf5adb83566e6adec46",
+    "kind": "news",
+    "title": "LDC : Aston Villa - PSG : Willian Pacho égalise et sauve Paris (vidéo)",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
+    "source_date": "2026-12-08T21:49:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0e9eae0d657cb528c9b3434b",
+    "kind": "news",
+    "title": "Droits TV : beIN Sports a discuté d’un possible retour du match du dimanche soir sur Canal+ !",
+    "url": "https://www.footmercato.net/a846362249718616436-droits-tv-bein-sports-a-discute-dun-possible-retour-du-match-du-dimanche-soir-sur-canal",
+    "source_date": "2026-12-08T21:25:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f937dcf18b7b8d3fe43787e7",
+    "kind": "news",
+    "title": "Rennes : le successeur de Pouille déjà connu ?",
+    "url": "https://www.onzemondial.com/ligue-1/rennes-le-successeur-de-pouille-deja-connu-1014109",
+    "source_date": "2026-12-08T21:25:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-09T05:42:24.197723+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
     "id": "221b1ed5b209e42412c0027c",
     "kind": "news",
     "title": "Mercato PSG : Luis Enrique regrette le départ de l'impatient Ibrahim Mbaye",
@@ -18,7 +1197,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "56a53f262400a55625358c3b",
@@ -39,7 +1218,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4b30e5a8fe85cb1ca4dd0fa8",
@@ -60,7 +1239,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "574c4f9bca5e3ab9958fee00",
@@ -81,7 +1260,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "30527ec90c3f79ede494307d",
@@ -102,7 +1281,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e15507aef378a7b95b725036",
@@ -123,7 +1302,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f56f279db576c8c09b392f7d",
@@ -144,7 +1323,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e2b86da4aef197f2531bb78d",
@@ -165,7 +1344,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "29e3bf9b5294db36bdeaaccd",
@@ -186,7 +1365,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ec7143107dc4034572714e50",
@@ -207,7 +1386,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "61adaf12f1482d9137f82664",
@@ -228,7 +1407,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "dbee51400ca56ed51c5b8324",
@@ -249,7 +1428,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d6c21d7a9715ef8be8b080b5",
@@ -270,7 +1449,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e7cdd7e47045a63cf53d18ae",
@@ -291,7 +1470,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "252361d4dd04a29bd4d11456",
@@ -312,7 +1491,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "bf29e27f0f56837754615f36",
@@ -354,7 +1533,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "61a4b74f16a0e7352e9b34f4",
@@ -375,7 +1554,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "8d617f2522e24eb7bcd88014",
@@ -417,7 +1596,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "49630654647f39f93d6987f2",
@@ -438,7 +1617,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c0c945525efd961e6ea29e24",
@@ -459,7 +1638,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e63f1f8097115431c8f6131a",
@@ -480,7 +1659,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9f8cf4b8a470db0092e49fc7",
@@ -501,7 +1680,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a0e000fa9cb749e611b2b474",
@@ -522,7 +1701,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f496fa19e617179c5666077b",
@@ -543,7 +1722,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "113b9b818f6360063e574b56",
@@ -564,7 +1743,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2aa1b8c96b0e2026a9901e18",
@@ -585,7 +1764,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "0a1ae74435a691a29d84fed7",
@@ -606,7 +1785,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "33669007ac3a2b713b48de6f",
@@ -627,7 +1806,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1903d76eb731edb221a3fa78",
@@ -648,7 +1827,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5f5edcbac3e60adc62899869",
@@ -669,7 +1848,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b18bfb9b39589e5f498c89fa",
@@ -690,7 +1869,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2f4940d36cf848465e3cd4a6",
@@ -711,7 +1890,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "fb249d88ce04481f11c5cf52",
@@ -732,7 +1911,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "966886a8c0da2abd5418ebf0",
@@ -753,7 +1932,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "45684e03e2645721726a98b2",
@@ -774,7 +1953,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "99d6e397cc7ff91c1b8a9f9d",
@@ -795,7 +1974,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "17a6a971c4885f2073f792e1",
@@ -816,7 +1995,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4d707f21b2d8b2be5a6d6fbc",
@@ -837,7 +2016,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ee533f732574baf96c60132d",
@@ -858,7 +2037,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d3fdb4c7529fe00490b435fc",
@@ -879,7 +2058,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9c1bb36f496407fb752c8024",
@@ -900,7 +2079,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "625efaba9f1b2369ef6ea015",
@@ -921,7 +2100,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "56bdb07b94e51fed210fa08d",
@@ -942,7 +2121,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1abbd06f022b9c64413422e9",
@@ -963,7 +2142,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3c2986bde8adf053b7719198",
@@ -984,7 +2163,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "caef5d115523730fc8c50e68",
@@ -1005,7 +2184,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c83f40075fec8f3e7ee7351f",
@@ -1026,7 +2205,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "55af73834e8943b521fe8831",
@@ -1047,7 +2226,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4c91941bf97c9611882a947d",
@@ -1068,7 +2247,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "814f3870c20d66487b584b1c",
@@ -1089,7 +2268,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5c54e0b1cb1ed6b3b4d6edfb",
@@ -1110,7 +2289,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "108939bbca0ced04c6e57d69",
@@ -1131,7 +2310,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "7772e307f3810ce04f74cb9d",
@@ -2477,7 +3656,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "27f23ba7b81ac0d1b1e04044",
@@ -2498,7 +3677,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a21b8405a90450cfe54c879e",
@@ -29460,7 +30639,7 @@
     "kind": "news",
     "title": "Ligue des champions : le classement de la phase de Ligue",
     "url": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-le-classement-de-la-phase-de-ligue-999325",
-    "source_date": "2026-11-04T21:55:00+00:00",
+    "source_date": "2026-12-08T22:08:00+00:00",
     "visual_variant": "legacy",
     "image": "",
     "story_image": "",
@@ -29474,7 +30653,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": true
+    "retired": false
   },
   {
     "id": "652b2d7d582a413fdda53896",
