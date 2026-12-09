@@ -235,7 +235,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -366,7 +366,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -431,7 +431,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -570,106 +570,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d085238c1efe049d",
-    "title": "PSG : Luis Enrique après le nul contre Aston Villa : \"Notre pire match en Ligue des Champions\"",
-    "summary": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
-    "summary_short": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
-    "content": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
-    "paragraphs": [
-      "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré."
-    ],
-    "key_points": [
-      "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré."
-    ],
-    "telegram_summary": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-apres-le-nul-contre-aston-villa-notre-pire-match-en-ligue-des-champions-548479.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-apres-le-nul-contre-aston-villa-notre-pire-match-en-ligue-des-champions-548479.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d085238c1efe049d",
-    "published": "2026-12-09T00:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50715425",
-      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-      "published": "2026-12-07T18:23:44Z",
-      "score": 0.278,
-      "matched_terms": [
-        "aston",
-        "champions",
-        "enrique",
-        "luis",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Ibrahim Mbaye"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "6a4a7b9de5b10b67",
-    "title": "« Nous étions la meilleure équipe aujourd’hui » : Goretzka rage après le match nul contre le PSG",
-    "summary": "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG. Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)",
-    "summary_short": "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG. Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)",
-    "content": "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG. Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)",
-    "paragraphs": [
-      "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG. Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)"
-    ],
-    "key_points": [
-      "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG.",
-      "Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)"
-    ],
-    "telegram_summary": "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG. Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)",
-    "link": "https://www.footmercato.net/a2449376194726893221-nous-etions-la-meilleure-equipe-aujourdhui-goretzka-rage-apres-le-match-nul-contre-le-psg",
-    "source_url": "https://www.footmercato.net/a2449376194726893221-nous-etions-la-meilleure-equipe-aujourdhui-goretzka-rage-apres-le-match-nul-contre-le-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a4a7b9de5b10b67",
-    "published": "2026-12-08T22:52:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
@@ -940,13 +840,244 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "362f1fa432b454b5",
+    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
+    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "paragraphs": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "key_points": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
+    "published": "2026-12-09T10:34:04+00:00",
+    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "75cbc86d9432d3d8",
+    "title": "LOSC : Maxima Goffi affole déjà la Premier League",
+    "summary": "Après Leny Yoro et Ayyoub Bouaddi, le LOSC pourrait prochainement voir un nouveau talent issu de son centre de formation prendre la direction de l’Angleterre. Selon les informations du Daily Mail, (…)",
+    "summary_short": "Après Leny Yoro et Ayyoub Bouaddi, le LOSC pourrait prochainement voir un nouveau talent issu de son centre de formation prendre la direction de l’Angleterre. Selon les informations du Daily Mail, (…)",
+    "content": "Après Leny Yoro et Ayyoub Bouaddi, le LOSC pourrait prochainement voir un nouveau talent issu de son centre de formation prendre la direction de l’Angleterre. Selon les informations du Daily Mail, (…)",
+    "paragraphs": [
+      "Après Leny Yoro et Ayyoub Bouaddi, le LOSC pourrait prochainement voir un nouveau talent issu de son centre de formation prendre la direction de l’Angleterre. Selon les informations du Daily Mail, (…)"
+    ],
+    "key_points": [
+      "Après Leny Yoro et Ayyoub Bouaddi, le LOSC pourrait prochainement voir un nouveau talent issu de son centre de formation prendre la direction de l’Angleterre.",
+      "Selon les informations du Daily Mail, (…)"
+    ],
+    "telegram_summary": "Après Leny Yoro et Ayyoub Bouaddi, le LOSC pourrait prochainement voir un nouveau talent issu de son centre de formation prendre la direction de l’Angleterre. Selon les informations du Daily Mail, (…)",
+    "link": "https://www.footmercato.net/a3962031662146084317-losc-maxima-goffi-affole-deja-la-premier-league",
+    "source_url": "https://www.footmercato.net/a3962031662146084317-losc-maxima-goffi-affole-deja-la-premier-league",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75cbc86d9432d3d8",
+    "published": "2026-12-09T10:30:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/losc-extetieur.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/losc-extetieur.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "166e86cb14e11358",
+    "title": "RC Lens : Digard dos au mur, que faire pour sauver la mise contre Bodo ?",
+    "summary": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
+    "summary_short": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
+    "content": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
+    "paragraphs": [
+      "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions."
+    ],
+    "key_points": [
+      "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions."
+    ],
+    "telegram_summary": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/rc-lens-digard-deja-dos-au-mur-face-a-bodo-glimt-1014091",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/rc-lens-digard-deja-dos-au-mur-face-a-bodo-glimt-1014091",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=166e86cb14e11358",
+    "published": "2026-12-09T10:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014091/412307/1200-L-rc-lens-digard-dos-au-mur-que-faire-pour-sauver-la-mise-contre-bodo.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014091/412307/1200-L-rc-lens-digard-dos-au-mur-que-faire-pour-sauver-la-mise-contre-bodo.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "be8c07e6597d6f28",
+    "title": "Arsenal equaliser v Man City among VAR errors - Premier League panel",
+    "summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+    "summary_short": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+    "content": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+    "paragraphs": [
+      "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled."
+    ],
+    "key_points": [
+      "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled."
+    ],
+    "telegram_summary": "Arsenal's late equaliser at home to Manchester City should have been ruled out for a foul on Gianluigi Donnarumma, the KMI Panel has ruled.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx2e13n83z7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be8c07e6597d6f28",
+    "published": "2026-12-09T10:22:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64a5/live/8b602f10-f3b6-11f1-a20d-45780e565f8f.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64a5/live/8b602f10-f3b6-11f1-a20d-45780e565f8f.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50696658",
+      "url": "https://www.espn.com/video/clip/_/id/50696658/are-man-city-premier-league-title-race-draw-vs-brentford",
+      "published": "2026-12-05T23:17:05Z",
+      "score": 0.25,
+      "matched_terms": [
+        "city",
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Brentford",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "c3c57093381c6751",
+    "title": "OL : 8 absents pour le dernier entraînement avant d'affronter l'Union Saint-Gilloise",
+    "summary": "8 joueurs sont absents de la séance d'entraînement de l'OL avant d'affronter l'USG.",
+    "summary_short": "8 joueurs sont absents de la séance d'entraînement de l'OL avant d'affronter l'USG.",
+    "content": "8 joueurs sont absents de la séance d'entraînement de l'OL avant d'affronter l'USG.",
+    "paragraphs": [
+      "8 joueurs sont absents de la séance d'entraînement de l'OL avant d'affronter l'USG."
+    ],
+    "key_points": [
+      "8 joueurs sont absents de la séance d'entraînement de l'OL avant d'affronter l'USG."
+    ],
+    "telegram_summary": "8 joueurs sont absents de la séance d'entraînement de l'OL avant d'affronter l'USG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-8-absents-pour-le-dernier-entrainement-avant-d-affronter-l-union-saint-gilloise-548511.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-8-absents-pour-le-dernier-entrainement-avant-d-affronter-l-union-saint-gilloise-548511.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3c57093381c6751",
+    "published": "2026-12-09T10:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ff477e66aab54a5e",
+    "title": "PSG : ça commence à faire beaucoup pour Maghnes Akliouche !",
+    "summary": "Attendu au tournant avec les absences de Désiré Doué et Khvicha Kvaratskhelia, Maghnes Akliouche a encore déçu face à Aston Villa. Remplacé dès la pause après une première période ratée, le Français (…)",
+    "summary_short": "Attendu au tournant avec les absences de Désiré Doué et Khvicha Kvaratskhelia, Maghnes Akliouche a encore déçu face à Aston Villa. Remplacé dès la pause après une première période ratée, le Français (…)",
+    "content": "Attendu au tournant avec les absences de Désiré Doué et Khvicha Kvaratskhelia, Maghnes Akliouche a encore déçu face à Aston Villa. Remplacé dès la pause après une première période ratée, le Français (…)",
+    "paragraphs": [
+      "Attendu au tournant avec les absences de Désiré Doué et Khvicha Kvaratskhelia, Maghnes Akliouche a encore déçu face à Aston Villa. Remplacé dès la pause après une première période ratée, le Français (…)"
+    ],
+    "key_points": [
+      "Attendu au tournant avec les absences de Désiré Doué et Khvicha Kvaratskhelia, Maghnes Akliouche a encore déçu face à Aston Villa.",
+      "Remplacé dès la pause après une première période ratée, le Français (…)"
+    ],
+    "telegram_summary": "Attendu au tournant avec les absences de Désiré Doué et Khvicha Kvaratskhelia, Maghnes Akliouche a encore déçu face à Aston Villa. Remplacé dès la pause après une première période ratée, le Français (…)",
+    "link": "https://www.footmercato.net/a2743286442337406628-psg-ca-commence-a-faire-beaucoup-pour-maghnes-akliouche",
+    "source_url": "https://www.footmercato.net/a2743286442337406628-psg-ca-commence-a-faire-beaucoup-pour-maghnes-akliouche",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff477e66aab54a5e",
+    "published": "2026-12-09T10:11:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour828453-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour828453-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "840ed59f1c58a495",
@@ -1038,47 +1169,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "362f1fa432b454b5",
-    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
-    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "paragraphs": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
-    ],
-    "key_points": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
-    ],
-    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T10:01:46+00:00",
-    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "883e8bee27146104",
@@ -1236,7 +1333,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1331,7 +1428,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1461,7 +1558,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1797,7 +1894,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2026,7 +2123,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2192,7 +2289,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2250,7 +2347,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T10:10:18.097552+00:00"
+      "checked_at": "2026-12-09T10:40:07.494661+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2320,112 +2417,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1086d258e9c1d964",
-    "title": "Match ce soir : A quelle heure et sur quelle chaîne voir les matchs de foot du jour (09/12/2026) ?",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-09-12-2026-548500.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-09-12-2026-548500.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1086d258e9c1d964",
-    "published": "2026-12-09T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "29b63a0689de0480",
-    "title": "Betis Séville-Côme : chaîne TV, streaming… À quelle heure et où suivre ce duel de Ligue des champions entre les deux sensations de cette édition ?",
-    "summary": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
-    "summary_short": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
-    "content": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition. Avec 12 points chacun, et un jeu attractif, les deux clubs occupent respectivement la 6ème et 3ème place du classement et peuvent nourrir de sérieuses ambitions pour la suite de leur parcours européen.",
-    "paragraphs": [
-      "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition. Avec 12 points chacun, et un jeu attractif, les deux clubs occupent respectivement la 6ème et 3ème place du classement et peuvent nourrir de sérieuses ambitions pour la suite de leur parcours européen."
-    ],
-    "key_points": [
-      "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir.",
-      "Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
-      "Avec 12 points chacun, et un jeu attractif, les deux clubs occupent respectivement la 6ème et 3ème place du classement et peuvent nourrir de sérieuses ambitions pour la suite de leur parcours européen."
-    ],
-    "telegram_summary": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/betis-seville-come-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-edition-1012784",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/betis-seville-come-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-edition-1012784",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29b63a0689de0480",
-    "published": "2026-12-09T05:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012784/411986/1200-L-betis-sville-cme-chane-tv-streaming-quelle-heure-et-o-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-dition.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012784/411986/1200-L-betis-sville-cme-chane-tv-streaming-quelle-heure-et-o-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-dition.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "43c4012b2ef4528a",
-    "title": "Dortmund-Inter Milan : chaîne TV, streaming… À quelle heure et où suivre cette alléchante affiche de Ligue des champions entre deux prétendants au top 8 ?",
-    "summary": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
-    "summary_short": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
-    "content": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement. Les Allemands occupent actuellement la 10ème position, tandis que les Nerazzurri les suivent de près, au 12ème rang. À trois journées du terme de cette phase de ligue, les deux formations ont donc tout intérêt à prendre des points pour se rapprocher d'une qualification directe en huitièmes de finale.",
-    "paragraphs": [
-      "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement. Les Allemands occupent actuellement la 10ème position, tandis que les Nerazzurri les suivent de près, au 12ème rang. À trois journées du terme de cette phase de ligue, les deux formations ont donc tout intérêt à prendre des points pour se rapprocher d'une qualification directe en huitièmes de finale."
-    ],
-    "key_points": [
-      "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
-      "Les Allemands occupent actuellement la 10ème position, tandis que les Nerazzurri les suivent de près, au 12ème rang.",
-      "À trois journées du terme de cette phase de ligue, les deux formations ont donc tout intérêt à prendre des points pour se rapprocher d'une qualification directe en huitièmes de finale."
-    ],
-    "telegram_summary": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/dortmund-inter-milan-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-allechante-affiche-de-ligue-des-champions-entre-deux-pretendants-au-top-8-1012833",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/dortmund-inter-milan-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-allechante-affiche-de-ligue-des-champions-entre-deux-pretendants-au-top-8-1012833",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43c4012b2ef4528a",
-    "published": "2026-12-09T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012833/411999/1200-L-dortmund-inter-milan-chane-tv-streaming-quelle-heure-et-o-suivre-cette-allchante-affiche-de-ligue-des-champions-entre-deux-prtendants-au-top-8.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012833/411999/1200-L-dortmund-inter-milan-chane-tv-streaming-quelle-heure-et-o-suivre-cette-allchante-affiche-de-ligue-des-champions-entre-deux-prtendants-au-top-8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
