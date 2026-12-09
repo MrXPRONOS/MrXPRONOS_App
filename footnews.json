@@ -99,31 +99,26 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50715787",
-      "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
-      "published": "2026-12-09T20:01:04Z",
-      "score": 0.3,
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.25,
       "matched_terms": [
-        "arsenal",
         "madrid",
         "real"
       ],
-      "topics": [
-        "live blog"
-      ],
+      "topics": [],
       "teams": [
-        "Arsenal",
-        "FC Porto",
-        "Liverpool",
+        "Athletic Club",
         "Real Madrid"
       ],
       "athletes": [],
       "leagues": [
         "Soccer",
-        "UEFA Champions League"
+        "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T20:10:07.158058+00:00"
+      "checked_at": "2026-12-09T20:40:08.623505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -162,31 +157,26 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50715787",
-      "url": "https://www.espn.com/soccer/story/_/id/50715787/champions-league-live-updates-arsenal-real-madrid",
-      "published": "2026-12-09T20:01:04Z",
-      "score": 0.3,
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.25,
       "matched_terms": [
-        "arsenal",
         "madrid",
         "real"
       ],
-      "topics": [
-        "live blog"
-      ],
+      "topics": [],
       "teams": [
-        "Arsenal",
-        "FC Porto",
-        "Liverpool",
+        "Athletic Club",
         "Real Madrid"
       ],
       "athletes": [],
       "leagues": [
         "Soccer",
-        "UEFA Champions League"
+        "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T20:10:07.158058+00:00"
+      "checked_at": "2026-12-09T20:40:08.623505+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -402,40 +392,6 @@
     "quality_score": 92
   },
   {
-    "slug": "efd85f43b0c9cc78",
-    "title": "LOSC : Davide Ancelotti annonce une mauvaise nouvelle pour Hamza Igamane",
-    "summary": "Victime d’une rupture du ligament croisé antérieur du genou droit le 18 janvier dernier lors de la finale de la Coupe d’Afrique des Nations avec le Maroc, Hamza Igamane va encore devoir patienter (…)",
-    "summary_short": "Victime d’une rupture du ligament croisé antérieur du genou droit le 18 janvier dernier lors de la finale de la Coupe d’Afrique des Nations avec le Maroc, Hamza Igamane va encore devoir patienter (…)",
-    "content": "Victime d’une rupture du ligament croisé antérieur du genou droit le 18 janvier dernier lors de la finale de la Coupe d’Afrique des Nations avec le Maroc, Hamza Igamane va encore devoir patienter (…)",
-    "paragraphs": [
-      "Victime d’une rupture du ligament croisé antérieur du genou droit le 18 janvier dernier lors de la finale de la Coupe d’Afrique des Nations avec le Maroc, Hamza Igamane va encore devoir patienter (…)"
-    ],
-    "key_points": [
-      "Victime d’une rupture du ligament croisé antérieur du genou droit le 18 janvier dernier lors de la finale de la Coupe d’Afrique des Nations avec le Maroc, Hamza Igamane va encore devoir patienter (…)"
-    ],
-    "telegram_summary": "Victime d’une rupture du ligament croisé antérieur du genou droit le 18 janvier dernier lors de la finale de la Coupe d’Afrique des Nations avec le Maroc, Hamza Igamane va encore devoir patienter (…)",
-    "link": "https://www.footmercato.net/a3677631540510047361-losc-davide-ancelotti-annonce-une-mauvaise-nouvelle-pour-hamza-igamane",
-    "source_url": "https://www.footmercato.net/a3677631540510047361-losc-davide-ancelotti-annonce-une-mauvaise-nouvelle-pour-hamza-igamane",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=efd85f43b0c9cc78",
-    "published": "2026-12-09T17:15:06+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2026-01-14t002745-779.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2026-01-14t002745-779.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "31ce74d4b0308475",
     "title": "Coupe du monde U17: les forces du Sénégal qui défie l’Espagne en demi-finale",
     "summary": "L’équipe U17 du Sénégal va disputer sa toute première demi-finale de Coupe du monde face à l’Espagne ce jeudi 10 décembre à partir de 13h TU. Un match qui récompense déjà le magnifique parcours des Lionceaux de Lamine Sané qui s’appuie sur un groupe déjà aguerri par le championnat local, son attaquant Séga Fall Mbodji  et son deuxième gardien Assane Sarr",
@@ -521,7 +477,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T20:10:07.158058+00:00"
+      "checked_at": "2026-12-09T20:40:08.623505+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -556,74 +512,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Blessures",
     "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "823110d9b5c8a41d",
-    "title": "Youth League : déjà qualifié pour les 16es de finale, Lens se balade face à Bodo/Glimt",
-    "summary": "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0.",
-    "summary_short": "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0.",
-    "content": "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0.",
-    "paragraphs": [
-      "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0."
-    ],
-    "key_points": [
-      "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0."
-    ],
-    "telegram_summary": "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/youth-league-deja-qualifie-pour-les-16es-de-finale-lens-se-balade-face-a-bodo-glimt-1014304",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/youth-league-deja-qualifie-pour-les-16es-de-finale-lens-se-balade-face-a-bodo-glimt-1014304",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=823110d9b5c8a41d",
-    "published": "2026-12-09T14:53:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014304/412362/1200-L-youth-league-dj-qualifi-pour-les-16es-de-finale-lens-se-balade-face-bodo-glimt.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014304/412362/1200-L-youth-league-dj-qualifi-pour-les-16es-de-finale-lens-se-balade-face-bodo-glimt.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "2c5eef3028fbf90b",
-    "title": "OM - Celta Vigo : les mots forts de Weah et Genesio sur le huis clos",
-    "summary": "Timothy Weah, le capitaine de l'Olympique de Marseille, et Bruno Genesio, l'entraîneur, étaient présents en conférence de presse à la veille de la réception du Celta Vigo à l'occasion de la 6e journée de phase de ligue de Ligue Europa.",
-    "summary_short": "Timothy Weah, le capitaine de l'Olympique de Marseille, et Bruno Genesio, l'entraîneur, étaient présents en conférence de presse à la veille de la réception du Celta Vigo à l'occasion de la 6e journée de phase de ligue de Ligue Europa.",
-    "content": "Timothy Weah, le capitaine de l'Olympique de Marseille, et Bruno Genesio, l'entraîneur, étaient présents en conférence de presse à la veille de la réception du Celta Vigo à l'occasion de la 6e journée de phase de ligue de Ligue Europa.",
-    "paragraphs": [
-      "Timothy Weah, le capitaine de l'Olympique de Marseille, et Bruno Genesio, l'entraîneur, étaient présents en conférence de presse à la veille de la réception du Celta Vigo à l'occasion de la 6e journée de phase de ligue de Ligue Europa."
-    ],
-    "key_points": [
-      "Timothy Weah, le capitaine de l'Olympique de Marseille, et Bruno Genesio, l'entraîneur, étaient présents en conférence de presse à la veille de la réception du Celta Vigo à l'occasion de la 6e journée de phase de ligue de Ligue Europa."
-    ],
-    "telegram_summary": "Timothy Weah, le capitaine de l'Olympique de Marseille, et Bruno Genesio, l'entraîneur, étaient présents en conférence de presse à la veille de la réception du Celta Vigo à l'occasion de la 6e journée de phase de ligue de Ligue Europa.",
-    "link": "https://www.onzemondial.com/ligue-1/om-les-mots-forts-de-weah-et-genesio-sur-le-huis-clos-1014275",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-les-mots-forts-de-weah-et-genesio-sur-le-huis-clos-1014275",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c5eef3028fbf90b",
-    "published": "2026-12-09T14:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014275/412355/1200-L-om-la-confrence-de-presse-de-weah.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014275/412355/1200-L-om-la-confrence-de-presse-de-weah.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -733,6 +621,41 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "60f77e4f02f20f3b",
+    "title": "Ligue des champions : le PSG en petite forme à Aston Villa, le Barça gagne le choc contre City",
+    "summary": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+    "summary_short": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+    "content": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1). De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la rencontre Manchester United - Leipzig s'est conclue par un nul.",
+    "paragraphs": [
+      "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1). De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la rencontre Manchester United - Leipzig s'est conclue par un nul."
+    ],
+    "key_points": [
+      "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+      "De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la rencontre Manchester United - Leipzig s'est conclue par un nul."
+    ],
+    "telegram_summary": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+    "link": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+    "source_url": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60f77e4f02f20f3b",
+    "published": "2026-12-08T22:13:35+00:00",
+    "image": "https://s.france24.com/media/display/9bc97be8-f354-11f1-9775-39135063a4e7/w:1024/p:16x9/c7a7eb6501aa3720339f0a771e41245094bc8a40.jpg",
+    "source_image": "https://s.france24.com/media/display/9bc97be8-f354-11f1-9775-39135063a4e7/w:1024/p:16x9/c7a7eb6501aa3720339f0a771e41245094bc8a40.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "2c6843f77f327adc",
@@ -878,6 +801,213 @@
     "quality_score": 90
   },
   {
+    "slug": "5a470819f8def497",
+    "title": "Ligue 1 : Matthieu Louis-Jean, Senny Mayulu, Florian Thauvin... Les sanctions de la commission de discipline",
+    "summary": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
+    "summary_short": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
+    "content": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
+    "paragraphs": [
+      "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre."
+    ],
+    "key_points": [
+      "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre."
+    ],
+    "telegram_summary": "Retrouvez les différentes sanctions prononcées par la Commission de Discipline de la Ligue de Football Professionnel (LFP) ce mercredi 9 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-matthieu-louis-jean-senny-mayulu-florian-thauvin-les-sanctions-de-la-commission-de-discipline-548583.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-matthieu-louis-jean-senny-mayulu-florian-thauvin-les-sanctions-de-la-commission-de-discipline-548583.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a470819f8def497",
+    "published": "2026-12-09T20:36:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151921-4335.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151921-4335.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "362f1fa432b454b5",
+    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
+    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "paragraphs": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "key_points": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
+    "published": "2026-12-09T20:32:22+00:00",
+    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "d6bc59f06feccfb9",
+    "title": "Ligue des Champions : le second but exceptionnel de Kylian Mbappé",
+    "summary": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
+    "summary_short": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
+    "content": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !\nKYLIAN MBAPPÉ VA TROP VITE POUR (…)",
+    "paragraphs": [
+      "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
+      "KYLIAN MBAPPÉ VA TROP VITE POUR (…)"
+    ],
+    "key_points": [
+      "Ce choc entre Arsenal et le Real Madrid est parti très fort.",
+      "Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé.",
+      "KYLIAN MBAPPÉ VA TROP VITE POUR (…)"
+    ],
+    "telegram_summary": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
+    "link": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
+    "source_url": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6bc59f06feccfb9",
+    "published": "2026-12-09T20:28:19+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-6b19b8b88ad15.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-6b19b8b88ad15.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "6a5e08d05040d39a",
+    "title": "Mercato : Aït-Nouri dans le viseur de deux géants italiens",
+    "summary": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
+    "summary_short": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
+    "content": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
+    "paragraphs": [
+      "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver."
+    ],
+    "key_points": [
+      "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver."
+    ],
+    "telegram_summary": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-ait-nouri-dans-le-viseur-de-deux-geants-italiens-1014366",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-ait-nouri-dans-le-viseur-de-deux-geants-italiens-1014366",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a5e08d05040d39a",
+    "published": "2026-12-09T20:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014366/412376/1200-L-mercato-at-nouri-dans-le-viseur-de-deux-gants-italiens.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014366/412376/1200-L-mercato-at-nouri-dans-le-viseur-de-deux-gants-italiens.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5a4b802aea43a4ad",
+    "title": "VIDEO - Le début de match totalement dingue du Real contre Arsenal, Mbappé et Diomande buteurs en 4 minutes !",
+    "summary": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
+    "summary_short": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
+    "content": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
+    "paragraphs": [
+      "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid."
+    ],
+    "key_points": [
+      "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid."
+    ],
+    "telegram_summary": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/video-le-debut-de-match-totalement-dingue-du-real-contre-arsenal-mbappe-et-diomande-buteurs-en-4-minutes-1014415",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/video-le-debut-de-match-totalement-dingue-du-real-contre-arsenal-mbappe-et-diomande-buteurs-en-4-minutes-1014415",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a4b802aea43a4ad",
+    "published": "2026-12-09T20:11:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014415/412388/1200-L-video-le-dbut-de-match-totalement-dingue-du-real-contre-arsenal-mbapp-et-diomande-buteurs-en-4-minutes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014415/412388/1200-L-video-le-dbut-de-match-totalement-dingue-du-real-contre-arsenal-mbapp-et-diomande-buteurs-en-4-minutes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9535ed1cd072c672",
+    "title": "Buzz : Laurent Blanc lève enfin le voile sur son mystérieux échange avec Cristiano Ronaldo en 2015",
+    "summary": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
+    "summary_short": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
+    "content": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
+    "paragraphs": [
+      "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+."
+    ],
+    "key_points": [
+      "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+."
+    ],
+    "telegram_summary": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-buzz-laurent-blanc-leve-enfin-le-voile-sur-son-mysterieux-echange-avec-cristiano-ronaldo-en-2015-548582.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-buzz-laurent-blanc-leve-enfin-le-voile-sur-son-mysterieux-echange-avec-cristiano-ronaldo-en-2015-548582.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9535ed1cd072c672",
+    "published": "2026-12-09T20:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260706215412-8314.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260706215412-8314.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "edbf2e13b8a0d835",
     "title": "Ligue des Champions : le golazo de Kylian Mbappé après 90 secondes",
     "summary": "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions. La faute à un très bon mouvement collectif conclu par (…)",
@@ -913,38 +1043,39 @@
     "quality_score": 92
   },
   {
-    "slug": "362f1fa432b454b5",
-    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
-    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "slug": "f25adf3e2d326dad",
+    "title": "VIDEO - INSOLITE : quand un coéquipier est dégoûté de marquer à la place de Cristiano Ronaldo",
+    "summary": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
+    "summary_short": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
+    "content": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
     "paragraphs": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+      "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo."
     ],
     "key_points": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+      "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa.",
+      "Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo."
     ],
-    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T20:05:04+00:00",
-    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "telegram_summary": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
+    "link": "https://www.onzemondial.com/autres-championnats/video-insolite-quand-un-coequipier-est-degoute-de-marquer-a-la-place-de-cristiano-ronaldo-1014244",
+    "source_url": "https://www.onzemondial.com/autres-championnats/video-insolite-quand-un-coequipier-est-degoute-de-marquer-a-la-place-de-cristiano-ronaldo-1014244",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f25adf3e2d326dad",
+    "published": "2026-12-09T20:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014244/412347/1200-L-video-insolite-quand-un-coquipier-est-dgot-de-marquer-la-place-de-cristiano-ronaldo.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014244/412347/1200-L-video-insolite-quand-un-coquipier-est-dgot-de-marquer-la-place-de-cristiano-ronaldo.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "Franceinfo"
+      "Onze Mondial"
     ],
-    "quality_score": 82
+    "quality_score": 80
   },
   {
     "slug": "4e6d78033a0fd923",
@@ -1240,7 +1371,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T20:10:07.158058+00:00"
+      "checked_at": "2026-12-09T20:40:08.623505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1299,7 +1430,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T20:10:07.158058+00:00"
+      "checked_at": "2026-12-09T20:40:08.623505+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1469,7 +1600,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T20:10:07.158058+00:00"
+      "checked_at": "2026-12-09T20:40:08.623505+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1480,16 +1611,16 @@
   {
     "slug": "3291e169a590b3d3",
     "title": "OM : Une absence majeure et inattendue à l'entraînement à la veille du choc face au Celta Vigo",
-    "summary": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
-    "summary_short": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
-    "content": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "summary": "Pierre-Emile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "summary_short": "Pierre-Emile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "content": "Pierre-Emile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
     "paragraphs": [
-      "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa."
+      "Pierre-Emile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa."
     ],
     "key_points": [
-      "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa."
+      "Pierre-Emile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa."
     ],
-    "telegram_summary": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "telegram_summary": "Pierre-Emile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
     "link": "https://madeinfoot.ouest-france.fr/infos/article-om-une-absence-majeure-et-inattendue-a-l-entrainement-a-la-veille-du-choc-face-au-celta-vigo-548566.html",
     "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-une-absence-majeure-et-inattendue-a-l-entrainement-a-la-veille-du-choc-face-au-celta-vigo-548566.html",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3291e169a590b3d3",
@@ -2093,141 +2224,5 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "51002404c1fcea75",
-    "title": "\"Des menaces de mort intolérables\", pris dans la tourmente après OM-Nice, Bosetti brise le silence",
-    "summary": "Alors qu'il apparaît sur une vidéo de Patrick Vallauri, le patron d'une société de sécurité condamné pour propos racistes en marge d'OM-Nice au Vélodrome, Alexy Bosetti a tenu à prendre la parole.",
-    "summary_short": "Alors qu'il apparaît sur une vidéo de Patrick Vallauri, le patron d'une société de sécurité condamné pour propos racistes en marge d'OM-Nice au Vélodrome, Alexy Bosetti a tenu à prendre la parole.",
-    "content": "Alors qu'il apparaît sur une vidéo de Patrick Vallauri, le patron d'une société de sécurité condamné pour propos racistes en marge d'OM-Nice au Vélodrome, Alexy Bosetti a tenu à prendre la parole.",
-    "paragraphs": [
-      "Alors qu'il apparaît sur une vidéo de Patrick Vallauri, le patron d'une société de sécurité condamné pour propos racistes en marge d'OM-Nice au Vélodrome, Alexy Bosetti a tenu à prendre la parole."
-    ],
-    "key_points": [
-      "Alors qu'il apparaît sur une vidéo de Patrick Vallauri, le patron d'une société de sécurité condamné pour propos racistes en marge d'OM-Nice au Vélodrome, Alexy Bosetti a tenu à prendre la parole."
-    ],
-    "telegram_summary": "Alors qu'il apparaît sur une vidéo de Patrick Vallauri, le patron d'une société de sécurité condamné pour propos racistes en marge d'OM-Nice au Vélodrome, Alexy Bosetti a tenu à prendre la parole.",
-    "link": "https://www.onzemondial.com/ligue-1/des-menaces-de-mort-intolerables-pris-dans-la-tourmente-apres-om-nice-bosetti-brise-le-silence-1014363",
-    "source_url": "https://www.onzemondial.com/ligue-1/des-menaces-de-mort-intolerables-pris-dans-la-tourmente-apres-om-nice-bosetti-brise-le-silence-1014363",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51002404c1fcea75",
-    "published": "2026-12-09T16:45:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014363/412375/1200-L-des-menaces-de-mort-intolrables-pris-dans-la-tourmente-aprs-om-nice-bosetti-brise-le-silence.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014363/412375/1200-L-des-menaces-de-mort-intolrables-pris-dans-la-tourmente-aprs-om-nice-bosetti-brise-le-silence.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8a32b77ba47f70fe",
-    "title": "The 'Scottish Messi' on verge of leading team to MLS Cup final",
-    "summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
-    "summary_short": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
-    "content": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
-    "paragraphs": [
-      "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?"
-    ],
-    "key_points": [
-      "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?"
-    ],
-    "telegram_summary": "Ryan Gauld registered three assists and a goal to send Vancouver Whitecaps to the MLS Western Conference Final - could the 'Scottish Messi' be on the verge of a major title?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ckz6q276lz3eo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a32b77ba47f70fe",
-    "published": "2026-12-09T16:03:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9555/live/d19e97f0-f3e8-11f1-8b6e-afff613566be.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "147a329c5b0bb5e7",
-    "title": "Mercato : quels clubs de Ligue 1 pourraient être intéressés par Aubameyang ?",
-    "summary": "Deux clubs de Ligue 1 dont les noms n'ont pas filtré seraient intéressés par Pierre-Emerick Aubameyang, l'attaquant de 37 ans du Deportivo La Corogne.",
-    "summary_short": "Deux clubs de Ligue 1 dont les noms n'ont pas filtré seraient intéressés par Pierre-Emerick Aubameyang, l'attaquant de 37 ans du Deportivo La Corogne.",
-    "content": "Deux clubs de Ligue 1 dont les noms n'ont pas filtré seraient intéressés par Pierre-Emerick Aubameyang, l'attaquant de 37 ans du Deportivo La Corogne.",
-    "paragraphs": [
-      "Deux clubs de Ligue 1 dont les noms n'ont pas filtré seraient intéressés par Pierre-Emerick Aubameyang, l'attaquant de 37 ans du Deportivo La Corogne."
-    ],
-    "key_points": [
-      "Deux clubs de Ligue 1 dont les noms n'ont pas filtré seraient intéressés par Pierre-Emerick Aubameyang, l'attaquant de 37 ans du Deportivo La Corogne."
-    ],
-    "telegram_summary": "Deux clubs de Ligue 1 dont les noms n'ont pas filtré seraient intéressés par Pierre-Emerick Aubameyang, l'attaquant de 37 ans du Deportivo La Corogne.",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-quels-clubs-de-ligue-1-pourraient-etre-interesses-par-aubameyang-1014259",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-quels-clubs-de-ligue-1-pourraient-etre-interesses-par-aubameyang-1014259",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=147a329c5b0bb5e7",
-    "published": "2026-12-09T16:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014259/412351/1200-L-mercato-quels-clubs-de-ligue-1-pourraient-tre-intresss-par-aubameyang.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014259/412351/1200-L-mercato-quels-clubs-de-ligue-1-pourraient-tre-intresss-par-aubameyang.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3ffabd89fc5197a1",
-    "title": "Alessia Russo receives MBE alongside Lionesses",
-    "summary": "Maidstone-born Alessia Russo is made an MBE for her services to football.",
-    "summary_short": "Maidstone-born Alessia Russo is made an MBE for her services to football.",
-    "content": "Maidstone-born Alessia Russo is made an MBE for her services to football.",
-    "paragraphs": [
-      "Maidstone-born Alessia Russo is made an MBE for her services to football."
-    ],
-    "key_points": [
-      "Maidstone-born Alessia Russo is made an MBE for her services to football."
-    ],
-    "telegram_summary": "Maidstone-born Alessia Russo is made an MBE for her services to football.",
-    "link": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/c60742y4ye4ro?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ffabd89fc5197a1",
-    "published": "2026-12-09T16:02:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc7/live/546e2bd0-f3e6-11f1-bdba-ebb1423ae681.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dfc7/live/546e2bd0-f3e6-11f1-bdba-ebb1423ae681.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
