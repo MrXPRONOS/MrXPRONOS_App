@@ -188,7 +188,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T18:10:15.808021+00:00"
+      "checked_at": "2026-12-09T18:40:28.329903+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -280,7 +280,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T18:10:15.808021+00:00"
+      "checked_at": "2026-12-09T18:40:28.329903+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -597,40 +597,6 @@
     "quality_score": 82
   },
   {
-    "slug": "25f4a84cdae86abd",
-    "title": "OL : Les blessés, Carlos Vicens veut continuer à avancer sans en entendre parler",
-    "summary": "Alors qu'il devra composer avec huit forfaits pour la réception de l'Union Saint-Gilloise, ce jeudi 10 décembre (21 heures, J6 Ligue Europa), Carlos Vicens se dit prêt à avancer avec le groupe dont…",
-    "summary_short": "Alors qu'il devra composer avec huit forfaits pour la réception de l'Union Saint-Gilloise, ce jeudi 10 décembre (21 heures, J6 Ligue Europa), Carlos Vicens se dit prêt à avancer avec le groupe dont…",
-    "content": "Alors qu'il devra composer avec huit forfaits pour la réception de l'Union Saint-Gilloise, ce jeudi 10 décembre (21 heures, J6 Ligue Europa), Carlos Vicens se dit prêt à avancer avec le groupe dont…",
-    "paragraphs": [
-      "Alors qu'il devra composer avec huit forfaits pour la réception de l'Union Saint-Gilloise, ce jeudi 10 décembre (21 heures, J6 Ligue Europa), Carlos Vicens se dit prêt à avancer avec le groupe dont…"
-    ],
-    "key_points": [
-      "Alors qu'il devra composer avec huit forfaits pour la réception de l'Union Saint-Gilloise, ce jeudi 10 décembre (21 heures, J6 Ligue Europa), Carlos Vicens se dit prêt à avancer avec le groupe dont…"
-    ],
-    "telegram_summary": "Alors qu'il devra composer avec huit forfaits pour la réception de l'Union Saint-Gilloise, ce jeudi 10 décembre (21 heures, J6 Ligue Europa), Carlos Vicens se dit prêt à avancer avec le groupe dont…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-les-blesses-carlos-vicens-veut-continuer-a-avancer-sans-en-entendre-parler-548532.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-les-blesses-carlos-vicens-veut-continuer-a-avancer-sans-en-entendre-parler-548532.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=25f4a84cdae86abd",
-    "published": "2026-12-09T13:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261209122208-5843.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261209122208-5843.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "878472f67b9911ba",
     "title": "RDC: un deuxième footballeur meurt en plein match en moins d’une semaine",
     "summary": "Lors de la 10e journée du championnat de football congolais, le défenseur du FC Lubumbashi Sport, Malumalu Ngiamba, 22 ans, est mort après s’être effondré ce mardi 8 décembre lors d’un match contre le CS Don Bosco.",
@@ -929,13 +895,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T18:10:15.808021+00:00"
+      "checked_at": "2026-12-09T18:40:28.329903+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "3291e169a590b3d3",
+    "title": "OM : Une absence majeure et inattendue à l'entraînement à la veille du choc face au Celta Vigo",
+    "summary": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "summary_short": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "content": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "paragraphs": [
+      "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa."
+    ],
+    "key_points": [
+      "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa."
+    ],
+    "telegram_summary": "Pierre-Émile Højbjerg est absent de l'entraînement ce mercredi 9 décembre, à la veille du choc face au Celta Vigo en Ligue Europa.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-une-absence-majeure-et-inattendue-a-l-entrainement-a-la-veille-du-choc-face-au-celta-vigo-548566.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-une-absence-majeure-et-inattendue-a-l-entrainement-a-la-veille-du-choc-face-au-celta-vigo-548566.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3291e169a590b3d3",
+    "published": "2026-12-09T18:38:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260821234843-3075.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260821234843-3075.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "362f1fa432b454b5",
@@ -953,7 +953,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T18:08:40+00:00",
+    "published": "2026-12-09T18:35:18+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -970,6 +970,211 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "c6d7a800b4fbb8ca",
+    "title": "AS Monaco : Trois énormes retours dans le groupe de Filipe Luis pour affronter Brighton",
+    "summary": "Le groupe de l'AS Monaco pour le match de Ligue Conference face à Brighton et Hove Albion (J5 phase de ligue), prévu ce jeudi 10 décembre.",
+    "summary_short": "Le groupe de l'AS Monaco pour le match de Ligue Conference face à Brighton et Hove Albion (J5 phase de ligue), prévu ce jeudi 10 décembre.",
+    "content": "Le groupe de l'AS Monaco pour le match de Ligue Conference face à Brighton et Hove Albion (J5 phase de ligue), prévu ce jeudi 10 décembre.",
+    "paragraphs": [
+      "Le groupe de l'AS Monaco pour le match de Ligue Conference face à Brighton et Hove Albion (J5 phase de ligue), prévu ce jeudi 10 décembre."
+    ],
+    "key_points": [
+      "Le groupe de l'AS Monaco pour le match de Ligue Conference face à Brighton et Hove Albion (J5 phase de ligue), prévu ce jeudi 10 décembre."
+    ],
+    "telegram_summary": "Le groupe de l'AS Monaco pour le match de Ligue Conference face à Brighton et Hove Albion (J5 phase de ligue), prévu ce jeudi 10 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-trois-enormes-retours-dans-le-groupe-de-filipe-luis-pour-affronter-brighton-548565.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-trois-enormes-retours-dans-le-groupe-de-filipe-luis-pour-affronter-brighton-548565.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6d7a800b4fbb8ca",
+    "published": "2026-12-09T18:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260425225129-8111.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260425225129-8111.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "64b6e0e12760c6cf",
+    "title": "La Ligue 1 de retour sur beIN Sports, est-ce vraiment une aubaine pour le foot français ?",
+    "summary": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
+    "summary_short": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
+    "content": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
+    "paragraphs": [
+      "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français."
+    ],
+    "key_points": [
+      "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français."
+    ],
+    "telegram_summary": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64b6e0e12760c6cf",
+    "published": "2026-12-09T18:34:35+00:00",
+    "image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "cf3a4b298c4dbe60",
+    "title": "RC Lens : \"C'est vraiment quelque chose d'incroyable\", Toppmöller fan de Mesloub",
+    "summary": "L'ancien coach des Sang et Or est revenu sur son rapport avec le jeune crack de 17 ans lors de son court passage dans le Pas-de-Calais.",
+    "summary_short": "L'ancien coach des Sang et Or est revenu sur son rapport avec le jeune crack de 17 ans lors de son court passage dans le Pas-de-Calais.",
+    "content": "L'ancien coach des Sang et Or est revenu sur son rapport avec le jeune crack de 17 ans lors de son court passage dans le Pas-de-Calais.",
+    "paragraphs": [
+      "L'ancien coach des Sang et Or est revenu sur son rapport avec le jeune crack de 17 ans lors de son court passage dans le Pas-de-Calais."
+    ],
+    "key_points": [
+      "L'ancien coach des Sang et Or est revenu sur son rapport avec le jeune crack de 17 ans lors de son court passage dans le Pas-de-Calais."
+    ],
+    "telegram_summary": "L'ancien coach des Sang et Or est revenu sur son rapport avec le jeune crack de 17 ans lors de son court passage dans le Pas-de-Calais.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/rc-lens-cest-vraiment-quelque-chose-dincroyable-toppmoller-fan-de-mesloub-1014383",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/rc-lens-cest-vraiment-quelque-chose-dincroyable-toppmoller-fan-de-mesloub-1014383",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf3a4b298c4dbe60",
+    "published": "2026-12-09T18:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014383/412381/1200-L-rc-lens-c-est-vraiment-quelque-chose-d-incroyable-toppmller-fan-de-mesloub.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014383/412381/1200-L-rc-lens-c-est-vraiment-quelque-chose-d-incroyable-toppmller-fan-de-mesloub.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f7de67f9bf4e8089",
+    "title": "Dijon lance le « Netflix du stade » avec un abonnement révolutionnaire",
+    "summary": "Dijon casse les codes. Le club de Ligue 2 a dévoilé ce mercredi son tout nouveau projet : «Footix+», autrement dit «le Netflix du stade». À travers ce nouvel abonnement, le DFCO souhaite révolutionner (…)",
+    "summary_short": "Dijon casse les codes. Le club de Ligue 2 a dévoilé ce mercredi son tout nouveau projet : «Footix+», autrement dit «le Netflix du stade». À travers ce nouvel abonnement, le DFCO souhaite révolutionner (…)",
+    "content": "Dijon casse les codes. Le club de Ligue 2 a dévoilé ce mercredi son tout nouveau projet : «Footix+», autrement dit «le Netflix du stade». À travers ce nouvel abonnement, le DFCO souhaite révolutionner (…)",
+    "paragraphs": [
+      "Dijon casse les codes. Le club de Ligue 2 a dévoilé ce mercredi son tout nouveau projet : «Footix+», autrement dit «le Netflix du stade». À travers ce nouvel abonnement, le DFCO souhaite révolutionner (…)"
+    ],
+    "key_points": [
+      "Le club de Ligue 2 a dévoilé ce mercredi son tout nouveau projet : «Footix+», autrement dit «le Netflix du stade».",
+      "À travers ce nouvel abonnement, le DFCO souhaite révolutionner (…)"
+    ],
+    "telegram_summary": "Dijon casse les codes. Le club de Ligue 2 a dévoilé ce mercredi son tout nouveau projet : «Footix+», autrement dit «le Netflix du stade». À travers ce nouvel abonnement, le DFCO souhaite révolutionner (…)",
+    "link": "https://www.footmercato.net/a4112798994817224970-dijon-lance-le-netflix-du-stade-avec-un-abonnement-revolutionnaire",
+    "source_url": "https://www.footmercato.net/a4112798994817224970-dijon-lance-le-netflix-du-stade-avec-un-abonnement-revolutionnaire",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f7de67f9bf4e8089",
+    "published": "2026-12-09T18:22:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree545800-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree545800-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "d82a0cd4823f9662",
+    "title": "OL : Huit absents dans le groupe lyonnais pour la réception de l'Union Saint-Gilloise",
+    "summary": "Le groupe de l'OL pour la réception de l'Union Saint-Gilloise (J6 Ligue Europa), ce jeudi 10 décembre.",
+    "summary_short": "Le groupe de l'OL pour la réception de l'Union Saint-Gilloise (J6 Ligue Europa), ce jeudi 10 décembre.",
+    "content": "Le groupe de l'OL pour la réception de l'Union Saint-Gilloise (J6 Ligue Europa), ce jeudi 10 décembre.",
+    "paragraphs": [
+      "Le groupe de l'OL pour la réception de l'Union Saint-Gilloise (J6 Ligue Europa), ce jeudi 10 décembre."
+    ],
+    "key_points": [
+      "Le groupe de l'OL pour la réception de l'Union Saint-Gilloise (J6 Ligue Europa), ce jeudi 10 décembre."
+    ],
+    "telegram_summary": "Le groupe de l'OL pour la réception de l'Union Saint-Gilloise (J6 Ligue Europa), ce jeudi 10 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-huit-absents-dans-le-groupe-lyonnais-pour-la-reception-de-l-union-saint-gilloise-548562.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-huit-absents-dans-le-groupe-lyonnais-pour-la-reception-de-l-union-saint-gilloise-548562.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d82a0cd4823f9662",
+    "published": "2026-12-09T18:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260812083556-1332.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260812083556-1332.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7604015aee3af476",
+    "title": "Justice : Le PSG mis en examen dans l'affaire des \"barbouzeries\", son avocat réagit fermement",
+    "summary": "Selon les informations de l'AFP relayées par L'Équipe, le PSG a été mis en examen concernant l'affaire des \"barbouzeries\" autour de l'écurie de la capitale.",
+    "summary_short": "Selon les informations de l'AFP relayées par L'Équipe, le PSG a été mis en examen concernant l'affaire des \"barbouzeries\" autour de l'écurie de la capitale.",
+    "content": "Selon les informations de l'AFP relayées par L'Équipe, le PSG a été mis en examen concernant l'affaire des \"barbouzeries\" autour de l'écurie de la capitale.",
+    "paragraphs": [
+      "Selon les informations de l'AFP relayées par L'Équipe, le PSG a été mis en examen concernant l'affaire des \"barbouzeries\" autour de l'écurie de la capitale."
+    ],
+    "key_points": [
+      "Selon les informations de l'AFP relayées par L'Équipe, le PSG a été mis en examen concernant l'affaire des \"barbouzeries\" autour de l'écurie de la capitale."
+    ],
+    "telegram_summary": "Selon les informations de l'AFP relayées par L'Équipe, le PSG a été mis en examen concernant l'affaire des \"barbouzeries\" autour de l'écurie de la capitale.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-justice-le-psg-mis-en-examen-dans-l-affaire-des-barbouzeries-son-avocat-reagit-fermement-548561.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-justice-le-psg-mis-en-examen-dans-l-affaire-des-barbouzeries-son-avocat-reagit-fermement-548561.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7604015aee3af476",
+    "published": "2026-12-09T18:14:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164317-6487.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164317-6487.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "ac9cd8fb9d92e6a3",
@@ -1177,40 +1382,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "64b6e0e12760c6cf",
-    "title": "Le Ligue 1 de retour sur beIN Sports, est-ce vraiment une aubaine pour le foot français ?",
-    "summary": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
-    "summary_short": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
-    "content": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
-    "paragraphs": [
-      "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français."
-    ],
-    "key_points": [
-      "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français."
-    ],
-    "telegram_summary": "La LFP a attribué, mardi, les droits de la Ligue 1 à la chaîne beIN Sports à partir de la saison 2027-2028, la suite d'un feuilleton télévisuel qui continue de faire trembler l'élite du foot français.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-ligue-1-de-retour-sur-bein-sports-est-ce-vraiment-une-aubaine-pour-le-foot-francais_8322060.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64b6e0e12760c6cf",
-    "published": "2026-12-09T17:35:07+00:00",
-    "image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/is9BqKInW8DeBU_BdapLHaFy3oA/0x0:7238x4071/432x243/filters:format(jpg)/2026/12/09/6b19871cac3b2703098993.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "8d64fd927908bfcb",
@@ -1931,40 +2102,6 @@
     "quality_score": 92
   },
   {
-    "slug": "a585e0e6e3e6a2fe",
-    "title": "Carlos Vicens confirme que l’OL veut des recrues hivernales",
-    "summary": "Peu épargné par les blessures (Clinton Mata, Mohamed Ouédraogo, Tyler Morton, Pavel Šulc, Alejandro Gomes Rodriguez et Mads Bidstrup), l’Olympique Lyonnais doit mener trois compétitions de front (…)",
-    "summary_short": "Peu épargné par les blessures (Clinton Mata, Mohamed Ouédraogo, Tyler Morton, Pavel Šulc, Alejandro Gomes Rodriguez et Mads Bidstrup), l’Olympique Lyonnais doit mener trois compétitions de front (…)",
-    "content": "Peu épargné par les blessures (Clinton Mata, Mohamed Ouédraogo, Tyler Morton, Pavel Šulc, Alejandro Gomes Rodriguez et Mads Bidstrup), l’Olympique Lyonnais doit mener trois compétitions de front (…)",
-    "paragraphs": [
-      "Peu épargné par les blessures (Clinton Mata, Mohamed Ouédraogo, Tyler Morton, Pavel Šulc, Alejandro Gomes Rodriguez et Mads Bidstrup), l’Olympique Lyonnais doit mener trois compétitions de front (…)"
-    ],
-    "key_points": [
-      "Peu épargné par les blessures (Clinton Mata, Mohamed Ouédraogo, Tyler Morton, Pavel Šulc, Alejandro Gomes Rodriguez et Mads Bidstrup), l’Olympique Lyonnais doit mener trois compétitions de front (…)"
-    ],
-    "telegram_summary": "Peu épargné par les blessures (Clinton Mata, Mohamed Ouédraogo, Tyler Morton, Pavel Šulc, Alejandro Gomes Rodriguez et Mads Bidstrup), l’Olympique Lyonnais doit mener trois compétitions de front (…)",
-    "link": "https://www.footmercato.net/a1048218544680308355-carlos-vicens-confirme-que-lol-veut-des-recrues-hivernales",
-    "source_url": "https://www.footmercato.net/a1048218544680308355-carlos-vicens-confirme-que-lol-veut-des-recrues-hivernales",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a585e0e6e3e6a2fe",
-    "published": "2026-12-09T14:19:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine393824-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine393824-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "5001c2d2425623ea",
     "title": "OM : Bruno Genesio réagit à l'attribution des droits de la Ligue 1 et envoie une pique à Vincent Labrune !",
     "summary": "En conférence de presse ce mercredi 9 décembre, Bruno Genesio a réagi à l'attribution des droits de la Ligue 1 pour la période 2027-2032 à beIN SPORTS.",
@@ -1992,140 +2129,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b565cfc778c3826a",
-    "title": "OM : \"On ne peut pas se réjouir\" ... La réaction cash de Genesio sur les droits TV",
-    "summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, était présent en conférence de presse, à la veille du match de Ligue Europa face au Celta Vigo.",
-    "summary_short": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, était présent en conférence de presse, à la veille du match de Ligue Europa face au Celta Vigo.",
-    "content": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, était présent en conférence de presse, à la veille du match de Ligue Europa face au Celta Vigo.",
-    "paragraphs": [
-      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, était présent en conférence de presse, à la veille du match de Ligue Europa face au Celta Vigo."
-    ],
-    "key_points": [
-      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, était présent en conférence de presse, à la veille du match de Ligue Europa face au Celta Vigo."
-    ],
-    "telegram_summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, était présent en conférence de presse, à la veille du match de Ligue Europa face au Celta Vigo.",
-    "link": "https://www.onzemondial.com/europa-league/om-on-ne-peut-pas-se-rejouir-la-reaction-cash-de-genesio-sur-les-droits-tv-1014280",
-    "source_url": "https://www.onzemondial.com/europa-league/om-on-ne-peut-pas-se-rejouir-la-reaction-cash-de-genesio-sur-les-droits-tv-1014280",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b565cfc778c3826a",
-    "published": "2026-12-09T14:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014280/412356/1200-L-om-la-confrence-de-presse-de-genesio.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014280/412356/1200-L-om-la-confrence-de-presse-de-genesio.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "4edc9985ad01c840",
-    "title": "Droits TV : beIN Sports, une toute petite respiration pour le foot français",
-    "summary": "Le pouce levé ou baissé ?",
-    "summary_short": "Le pouce levé ou baissé ?",
-    "content": "Le pouce levé ou baissé ?",
-    "paragraphs": [
-      "Le pouce levé ou baissé ?"
-    ],
-    "key_points": [],
-    "telegram_summary": "Le pouce levé ou baissé ?",
-    "link": "https://www.sofoot.com/articles/droits-tv-bein-sports-une-toute-petite-respiration-pour-le-foot-francais",
-    "source_url": "https://www.sofoot.com/articles/droits-tv-bein-sports-une-toute-petite-respiration-pour-le-foot-francais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4edc9985ad01c840",
-    "published": "2026-12-09T14:00:36+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09144553/ICONSPORT_080286_0023-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09144553/ICONSPORT_080286_0023-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "17ecbe521ae7ec1f",
-    "title": "OM : Le magnifique message de Timothy Weah à l'égard de Kelyann Bezahaf !",
-    "summary": "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse.",
-    "summary_short": "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse.",
-    "content": "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse.",
-    "paragraphs": [
-      "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse."
-    ],
-    "key_points": [
-      "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse."
-    ],
-    "telegram_summary": "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-magnifique-message-de-timothy-weah-a-l-egard-de-kelyann-bezahaf-548542.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-magnifique-message-de-timothy-weah-a-l-egard-de-kelyann-bezahaf-548542.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17ecbe521ae7ec1f",
-    "published": "2026-12-09T13:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012092748-7472.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012092748-7472.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d77e1d1c423ea23f",
-    "title": "Ligue Europa : L'UEFA a désigné l'arbitre de Stade Rennais - Dinamo Zagreb",
-    "summary": "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA.",
-    "summary_short": "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA.",
-    "content": "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA.",
-    "paragraphs": [
-      "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA."
-    ],
-    "key_points": [
-      "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA."
-    ],
-    "telegram_summary": "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-l-uefa-a-designe-l-arbitre-de-stade-rennais-dinamo-zagreb-548540.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-l-uefa-a-designe-l-arbitre-de-stade-rennais-dinamo-zagreb-548540.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d77e1d1c423ea23f",
-    "published": "2026-12-09T13:38:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20260828123042-5535.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20260828123042-5535.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
