@@ -1,5 +1,39 @@
 [
   {
+    "slug": "0a19b3cd14440868",
+    "title": "OL : le fatalisme règne à l'infirmerie avant l'Union Saint-lilloise",
+    "summary": "Le club lyonnais ne compte pas moins de huit blessés actuellement, dont aucun en devrait faire son retour pour la rencontre d'Europa League face à l'Union Saint-Gilloise prévue jeudi (21h).",
+    "summary_short": "Le club lyonnais ne compte pas moins de huit blessés actuellement, dont aucun en devrait faire son retour pour la rencontre d'Europa League face à l'Union Saint-Gilloise prévue jeudi (21h).",
+    "content": "Le club lyonnais ne compte pas moins de huit blessés actuellement, dont aucun en devrait faire son retour pour la rencontre d'Europa League face à l'Union Saint-Gilloise prévue jeudi (21h).",
+    "paragraphs": [
+      "Le club lyonnais ne compte pas moins de huit blessés actuellement, dont aucun en devrait faire son retour pour la rencontre d'Europa League face à l'Union Saint-Gilloise prévue jeudi (21h)."
+    ],
+    "key_points": [
+      "Le club lyonnais ne compte pas moins de huit blessés actuellement, dont aucun en devrait faire son retour pour la rencontre d'Europa League face à l'Union Saint-Gilloise prévue jeudi (21h)."
+    ],
+    "telegram_summary": "Le club lyonnais ne compte pas moins de huit blessés actuellement, dont aucun en devrait faire son retour pour la rencontre d'Europa League face à l'Union Saint-Gilloise prévue jeudi (21h).",
+    "link": "https://www.onzemondial.com/ligue-1/ol-le-fatalisme-regne-a-linfirmerie-avant-lunion-saint-lilloise-1014265",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-le-fatalisme-regne-a-linfirmerie-avant-lunion-saint-lilloise-1014265",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a19b3cd14440868",
+    "published": "2026-12-09T15:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014265/412352/1200-L-ol-le-fatalisme-rgne-l-infirmerie-avant-l-union-saint-lilloise.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014265/412352/1200-L-ol-le-fatalisme-rgne-l-infirmerie-avant-l-union-saint-lilloise.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "823110d9b5c8a41d",
     "title": "Youth League : déjà qualifié pour les 16es de finale, Lens se balade face à Bodo/Glimt",
     "summary": "Alors qu'il avait déjà validé son ticket pour les seizièmes de finale de la Youth League, le RC Lens s'est baladé à domicile contre Bodo/Glimt en s'imposant très largement 4 buts à 0.",
@@ -411,40 +445,6 @@
     "quality_score": 90
   },
   {
-    "slug": "373f0d7f1b36aadc",
-    "title": "OM : L'Olympique de Marseille annonce une signature importante ! (officiel)",
-    "summary": "L'OM a annoncé la signature d'un nouveau partenariat avec Sparco.",
-    "summary_short": "L'OM a annoncé la signature d'un nouveau partenariat avec Sparco.",
-    "content": "L'OM a annoncé la signature d'un nouveau partenariat avec Sparco.",
-    "paragraphs": [
-      "L'OM a annoncé la signature d'un nouveau partenariat avec Sparco."
-    ],
-    "key_points": [
-      "L'OM a annoncé la signature d'un nouveau partenariat avec Sparco."
-    ],
-    "telegram_summary": "L'OM a annoncé la signature d'un nouveau partenariat avec Sparco.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-l-olympique-de-marseille-annonce-une-signature-importante-officiel-548527.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-olympique-de-marseille-annonce-une-signature-importante-officiel-548527.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=373f0d7f1b36aadc",
-    "published": "2026-12-09T12:23:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114235-8117.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114235-8117.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "257043fb44da7917",
     "title": "Fenerbahçe : Romelu Lukaku déjà sur le départ",
     "summary": "Arrivé à Fenerbahçe cet été en provenance de Naples, Romelu Lukaku est déjà sur le départ. Selon nos informations, l’ancien international belge (135 sélections, 94 buts) est à la recherche d’un (…)",
@@ -535,7 +535,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
+      "checked_at": "2026-12-09T15:40:19.691740+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -610,44 +610,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "794b6122f530fecc",
-    "title": "Stuttgart-Lille : les compositions probables de ce rendez-vous décisif de la 6ème journée de Ligue des champions",
-    "summary": "Le LOSC joue une partie importante de son avenir européen ce mercredi soir. En déplacement à la MHPArena, les hommes de Davide Ancelotti affrontent Stuttgart avec l'obligation de poursuivre sur leur lancée après leur exploit face au Bayern Munich.",
-    "summary_short": "Le LOSC joue une partie importante de son avenir européen ce mercredi soir. En déplacement à la MHPArena, les hommes de Davide Ancelotti affrontent Stuttgart avec l'obligation de poursuivre sur leur lancée après leur exploit face au Bayern Munich.",
-    "content": "Le LOSC joue une partie importante de son avenir européen ce mercredi soir. En déplacement à la MHPArena, les hommes de Davide Ancelotti affrontent Stuttgart avec l'obligation de poursuivre sur leur lancée après leur exploit face au Bayern Munich. Les Nordistes n'ont quasiment plus de joker s'ils veulent prolonger leur parcours continental. La situation est davantage confortable pour les Allemands, actuellement barragistes. Voici les compositions probables de cette opposition.",
-    "paragraphs": [
-      "Le LOSC joue une partie importante de son avenir européen ce mercredi soir. En déplacement à la MHPArena, les hommes de Davide Ancelotti affrontent Stuttgart avec l'obligation de poursuivre sur leur lancée après leur exploit face au Bayern Munich. Les Nordistes n'ont quasiment plus de joker s'ils veulent prolonger leur parcours continental.",
-      "La situation est davantage confortable pour les Allemands, actuellement barragistes. Voici les compositions probables de cette opposition."
-    ],
-    "key_points": [
-      "Le LOSC joue une partie importante de son avenir européen ce mercredi soir.",
-      "En déplacement à la MHPArena, les hommes de Davide Ancelotti affrontent Stuttgart avec l'obligation de poursuivre sur leur lancée après leur exploit face au Bayern Munich.",
-      "Les Nordistes n'ont quasiment plus de joker s'ils veulent prolonger leur parcours continental.",
-      "La situation est davantage confortable pour les Allemands, actuellement barragistes."
-    ],
-    "telegram_summary": "Le LOSC joue une partie importante de son avenir européen ce mercredi soir. En déplacement à la MHPArena, les hommes de Davide Ancelotti affrontent Stuttgart avec l'obligation de poursuivre sur leur lancée après leur exploit face au Bayern Munich.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/stuttgart-lille-les-compositions-probables-de-ce-rendez-vous-decisif-de-la-6eme-journee-de-ligue-des-champions-1013822",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/stuttgart-lille-les-compositions-probables-de-ce-rendez-vous-decisif-de-la-6eme-journee-de-ligue-des-champions-1013822",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=794b6122f530fecc",
-    "published": "2026-12-09T08:45:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013822/412239/1200-L-stuttgart-lille-les-compositions-probables-de-ce-rendez-vous-dcisif-de-la-6me-journe-de-ligue-des-champions.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013822/412239/1200-L-stuttgart-lille-les-compositions-probables-de-ce-rendez-vous-dcisif-de-la-6me-journe-de-ligue-des-champions.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
@@ -883,7 +845,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
+      "checked_at": "2026-12-09T15:40:19.691740+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -907,7 +869,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T15:06:51+00:00",
+    "published": "2026-12-09T15:34:45+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -924,6 +886,75 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "288867445c78bb4e",
+    "title": "OM : Bruno Genesio a aimé la célébration de Pierre-Emile Højbjerg face à l'OGC Nice",
+    "summary": "En conférence de presse ce mercredi 9 décembre, Bruno Genesio est revenu sur la célébration de Pierre-Emile Højbjerg lors du match entre l'OM et l'OGC Nice.",
+    "summary_short": "En conférence de presse ce mercredi 9 décembre, Bruno Genesio est revenu sur la célébration de Pierre-Emile Højbjerg lors du match entre l'OM et l'OGC Nice.",
+    "content": "En conférence de presse ce mercredi 9 décembre, Bruno Genesio est revenu sur la célébration de Pierre-Emile Højbjerg lors du match entre l'OM et l'OGC Nice.",
+    "paragraphs": [
+      "En conférence de presse ce mercredi 9 décembre, Bruno Genesio est revenu sur la célébration de Pierre-Emile Højbjerg lors du match entre l'OM et l'OGC Nice."
+    ],
+    "key_points": [
+      "En conférence de presse ce mercredi 9 décembre, Bruno Genesio est revenu sur la célébration de Pierre-Emile Højbjerg lors du match entre l'OM et l'OGC Nice."
+    ],
+    "telegram_summary": "En conférence de presse ce mercredi 9 décembre, Bruno Genesio est revenu sur la célébration de Pierre-Emile Højbjerg lors du match entre l'OM et l'OGC Nice.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-a-aime-la-celebration-de-pierre-emile-hojbjerg-face-a-l-ogc-nice-548556.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-a-aime-la-celebration-de-pierre-emile-hojbjerg-face-a-l-ogc-nice-548556.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=288867445c78bb4e",
+    "published": "2026-12-09T15:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164236-9800.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164236-9800.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9b0cdbbf5f820df4",
+    "title": "Bayern Munich : Franck Ribéry et Arjen Robben entrent au Hall of Fame",
+    "summary": "Un immense honneur pour deux légendes du Bayern Munich. Ce mercredi, à l’occasion d’une cérémonie organisée par le club bavarois, Franck Ribéry et Arjen Robben ont officiellement intégré le Hall of (…)",
+    "summary_short": "Un immense honneur pour deux légendes du Bayern Munich. Ce mercredi, à l’occasion d’une cérémonie organisée par le club bavarois, Franck Ribéry et Arjen Robben ont officiellement intégré le Hall of (…)",
+    "content": "Un immense honneur pour deux légendes du Bayern Munich. Ce mercredi, à l’occasion d’une cérémonie organisée par le club bavarois, Franck Ribéry et Arjen Robben ont officiellement intégré le Hall of (…)",
+    "paragraphs": [
+      "Un immense honneur pour deux légendes du Bayern Munich. Ce mercredi, à l’occasion d’une cérémonie organisée par le club bavarois, Franck Ribéry et Arjen Robben ont officiellement intégré le Hall of (…)"
+    ],
+    "key_points": [
+      "Un immense honneur pour deux légendes du Bayern Munich.",
+      "Ce mercredi, à l’occasion d’une cérémonie organisée par le club bavarois, Franck Ribéry et Arjen Robben ont officiellement intégré le Hall of (…)"
+    ],
+    "telegram_summary": "Un immense honneur pour deux légendes du Bayern Munich. Ce mercredi, à l’occasion d’une cérémonie organisée par le club bavarois, Franck Ribéry et Arjen Robben ont officiellement intégré le Hall of (…)",
+    "link": "https://www.footmercato.net/a8466576387146680928-bayern-munich-franck-ribery-et-arjen-robben-entrent-au-hall-of-fame",
+    "source_url": "https://www.footmercato.net/a8466576387146680928-bayern-munich-franck-ribery-et-arjen-robben-entrent-au-hall-of-fame",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b0cdbbf5f820df4",
+    "published": "2026-12-09T15:15:01+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine049431.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine049431.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "348cb0764292d0fe",
@@ -958,6 +989,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "e94efe9aab69cf13",
+    "title": "Ligue 3 : quelles options pour la diffusion après la disparition annoncée de Ligue1+",
+    "summary": "Le championnat se retrouve sans diffuseur après la cession des droits TV pour la période 2027-2032 à BeIN Sports et donc, la probable disparition de Ligue 1+.",
+    "summary_short": "Le championnat se retrouve sans diffuseur après la cession des droits TV pour la période 2027-2032 à BeIN Sports et donc, la probable disparition de Ligue 1+.",
+    "content": "Le championnat se retrouve sans diffuseur après la cession des droits TV pour la période 2027-2032 à BeIN Sports et donc, la probable disparition de Ligue 1+.",
+    "paragraphs": [
+      "Le championnat se retrouve sans diffuseur après la cession des droits TV pour la période 2027-2032 à BeIN Sports et donc, la probable disparition de Ligue 1+."
+    ],
+    "key_points": [
+      "Le championnat se retrouve sans diffuseur après la cession des droits TV pour la période 2027-2032 à BeIN Sports et donc, la probable disparition de Ligue 1+."
+    ],
+    "telegram_summary": "Le championnat se retrouve sans diffuseur après la cession des droits TV pour la période 2027-2032 à BeIN Sports et donc, la probable disparition de Ligue 1+.",
+    "link": "https://www.onzemondial.com/ligue-1/ligue-3-quelles-options-pour-la-diffusion-apres-la-disparition-annoncee-de-ligue1-1014245",
+    "source_url": "https://www.onzemondial.com/ligue-1/ligue-3-quelles-options-pour-la-diffusion-apres-la-disparition-annoncee-de-ligue1-1014245",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e94efe9aab69cf13",
+    "published": "2026-12-09T15:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014245/412348/1200-L-ligue-3-quelles-options-pour-la-diffusion-aprs-la-disparition-annonce-de-ligue1plus.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014245/412348/1200-L-ligue-3-quelles-options-pour-la-diffusion-aprs-la-disparition-annonce-de-ligue1plus.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "2b3d93ed8882c105",
@@ -1063,6 +1128,40 @@
     "quality_score": 92
   },
   {
+    "slug": "28e548dd04f782d2",
+    "title": "Widow of Jota pays tribute at Anfield",
+    "summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother AndrÃ© Silva.",
+    "summary_short": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother AndrÃ© Silva.",
+    "content": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother AndrÃ© Silva.",
+    "paragraphs": [
+      "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother AndrÃ© Silva."
+    ],
+    "key_points": [
+      "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother AndrÃ© Silva."
+    ],
+    "telegram_summary": "Rute Cardoso lays a wreath to late Liverpool FC player Diogo Jota and his brother AndrÃ© Silva.",
+    "link": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cme87pwy2py7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28e548dd04f782d2",
+    "published": "2026-12-09T14:34:52+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a39/live/81c50ca0-f3de-11f1-b3ea-7d6e4c523b25.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4a39/live/81c50ca0-f3de-11f1-b3ea-7d6e4c523b25.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "5266a8b69752203b",
     "title": "Spanish Supreme Court upholds Alves' rape acquittal",
     "summary": "The acquittal of former Barcelona and Brazil right-back Dani Alves over a sexual assault charge is upheld by Spain's Supreme Court.",
@@ -1095,7 +1194,7 @@
       "source": "ESPN News API",
       "article_id": "50731453",
       "url": "https://www.espn.com/soccer/story/_/id/50731453/dani-alves-acquittal-upheld-barcelona",
-      "published": "2026-12-09T14:56:55Z",
+      "published": "2026-12-09T15:14:41Z",
       "score": 0.333,
       "matched_terms": [
         "acquittal",
@@ -1117,7 +1216,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
+      "checked_at": "2026-12-09T15:40:19.691740+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1588,7 +1687,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
+      "checked_at": "2026-12-09T15:40:19.691740+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1720,7 +1819,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
+      "checked_at": "2026-12-09T15:40:19.691740+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2085,7 +2184,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
+      "checked_at": "2026-12-09T15:40:19.691740+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2122,133 +2221,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3654f49eb976d54f",
-    "title": "Real Madrid : le car des joueurs percute un mur à Londres",
-    "summary": "Le déplacement du Real Madrid à Londres a débuté par une scène pour le moins insolite. Arrivés dans la capitale britannique ce mardi, à la veille du choc face à Arsenal comptant pour la sixième (…)",
-    "summary_short": "Le déplacement du Real Madrid à Londres a débuté par une scène pour le moins insolite. Arrivés dans la capitale britannique ce mardi, à la veille du choc face à Arsenal comptant pour la sixième (…)",
-    "content": "Le déplacement du Real Madrid à Londres a débuté par une scène pour le moins insolite. Arrivés dans la capitale britannique ce mardi, à la veille du choc face à Arsenal comptant pour la sixième (…)",
-    "paragraphs": [
-      "Le déplacement du Real Madrid à Londres a débuté par une scène pour le moins insolite. Arrivés dans la capitale britannique ce mardi, à la veille du choc face à Arsenal comptant pour la sixième (…)"
-    ],
-    "key_points": [
-      "Le déplacement du Real Madrid à Londres a débuté par une scène pour le moins insolite.",
-      "Arrivés dans la capitale britannique ce mardi, à la veille du choc face à Arsenal comptant pour la sixième (…)"
-    ],
-    "telegram_summary": "Le déplacement du Real Madrid à Londres a débuté par une scène pour le moins insolite. Arrivés dans la capitale britannique ce mardi, à la veille du choc face à Arsenal comptant pour la sixième (…)",
-    "link": "https://www.footmercato.net/a4146939088146097360-real-madrid-le-car-des-joueurs-percute-un-mur-a-londres",
-    "source_url": "https://www.footmercato.net/a4146939088146097360-real-madrid-le-car-des-joueurs-percute-un-mur-a-londres",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3654f49eb976d54f",
-    "published": "2026-12-09T11:18:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine294686.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine294686.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T15:10:22.606067+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "48f45aadf0964152",
-    "title": "Ligue des champions : comment le Français Marcus Thuram est passé de second attaquant à numéro neuf à l’Inter Milan",
-    "summary": "L’attaquant français n’a jamais aussi bien porté son numéro.",
-    "summary_short": "L’attaquant français n’a jamais aussi bien porté son numéro.",
-    "content": "L’attaquant français n’a jamais aussi bien porté son numéro.",
-    "paragraphs": [
-      "L’attaquant français n’a jamais aussi bien porté son numéro."
-    ],
-    "key_points": [
-      "L’attaquant français n’a jamais aussi bien porté son numéro."
-    ],
-    "telegram_summary": "L’attaquant français n’a jamais aussi bien porté son numéro.",
-    "link": "https://www.sofoot.com/articles/ligue-des-champions-comment-le-francais-marcus-thuram-est-passe-de-second-attaquant-a-numero-neuf-a-linter-milan",
-    "source_url": "https://www.sofoot.com/articles/ligue-des-champions-comment-le-francais-marcus-thuram-est-passe-de-second-attaquant-a-numero-neuf-a-linter-milan",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48f45aadf0964152",
-    "published": "2026-12-09T11:00:24+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08141529/ICONSPORT_380707_0034.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08141529/ICONSPORT_380707_0034.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "166e86cb14e11358",
-    "title": "RC Lens : Digard dos au mur, que faire pour sauver la mise contre Bodo ?",
-    "summary": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
-    "summary_short": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
-    "content": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
-    "paragraphs": [
-      "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions."
-    ],
-    "key_points": [
-      "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions."
-    ],
-    "telegram_summary": "Le Racing joue sa dernière carte ce soir face à Bodø/Glimt si les hommes de Digard souhaitent se qualifier au prochain tour de la Ligue des Champions.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/rc-lens-digard-deja-dos-au-mur-face-a-bodo-glimt-1014091",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/rc-lens-digard-deja-dos-au-mur-face-a-bodo-glimt-1014091",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=166e86cb14e11358",
-    "published": "2026-12-09T10:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014091/412307/1200-L-rc-lens-digard-dos-au-mur-que-faire-pour-sauver-la-mise-contre-bodo.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014091/412307/1200-L-rc-lens-digard-dos-au-mur-que-faire-pour-sauver-la-mise-contre-bodo.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
