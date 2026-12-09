@@ -162,7 +162,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -226,7 +226,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -268,133 +268,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "25edde672465a744",
-    "title": "Youth League : Le LOSC arrache un point face au VfB Stuttgart et se qualifie de justesse (résumé)",
-    "summary": "Le résumé du match entre le VfB Stuttgart U19 et le LOSC U19 (2-2, J6 Youth League), disputé ce mercredi 9 décembre.",
-    "summary_short": "Le résumé du match entre le VfB Stuttgart U19 et le LOSC U19 (2-2, J6 Youth League), disputé ce mercredi 9 décembre.",
-    "content": "Le résumé du match entre le VfB Stuttgart U19 et le LOSC U19 (2-2, J6 Youth League), disputé ce mercredi 9 décembre.",
-    "paragraphs": [
-      "Le résumé du match entre le VfB Stuttgart U19 et le LOSC U19 (2-2, J6 Youth League), disputé ce mercredi 9 décembre."
-    ],
-    "key_points": [
-      "Le résumé du match entre le VfB Stuttgart U19 et le LOSC U19 (2-2, J6 Youth League), disputé ce mercredi 9 décembre."
-    ],
-    "telegram_summary": "Le résumé du match entre le VfB Stuttgart U19 et le LOSC U19 (2-2, J6 Youth League), disputé ce mercredi 9 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-youth-league-le-losc-arrache-un-point-face-au-vfb-stuttgart-et-se-qualifie-de-justesse-resume-548572.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-youth-league-le-losc-arrache-un-point-face-au-vfb-stuttgart-et-se-qualifie-de-justesse-resume-548572.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=25edde672465a744",
-    "published": "2026-12-09T19:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220723-8164.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220723-8164.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "95be7ab1987d4708",
-    "title": "Lens - Bodø/Glimt : les compositions officielles",
-    "summary": "Ce mercredi, on dispute la sixième journée de la Ligue des Champions avec un duel intéressant entre le Racing Club de Lens et Bodø/Glimt. À domicile, les Artésiens s’articulent dans un 3-4-1-2 avec (…)",
-    "summary_short": "Ce mercredi, on dispute la sixième journée de la Ligue des Champions avec un duel intéressant entre le Racing Club de Lens et Bodø/Glimt. À domicile, les Artésiens s’articulent dans un 3-4-1-2 avec (…)",
-    "content": "Ce mercredi, on dispute la sixième journée de la Ligue des Champions avec un duel intéressant entre le Racing Club de Lens et Bodø/Glimt. À domicile, les Artésiens s’articulent dans un 3-4-1-2 avec (…)",
-    "paragraphs": [
-      "Ce mercredi, on dispute la sixième journée de la Ligue des Champions avec un duel intéressant entre le Racing Club de Lens et Bodø/Glimt. À domicile, les Artésiens s’articulent dans un 3-4-1-2 avec (…)"
-    ],
-    "key_points": [
-      "Ce mercredi, on dispute la sixième journée de la Ligue des Champions avec un duel intéressant entre le Racing Club de Lens et Bodø/Glimt.",
-      "À domicile, les Artésiens s’articulent dans un 3-4-1-2 avec (…)"
-    ],
-    "telegram_summary": "Ce mercredi, on dispute la sixième journée de la Ligue des Champions avec un duel intéressant entre le Racing Club de Lens et Bodø/Glimt. À domicile, les Artésiens s’articulent dans un 3-4-1-2 avec (…)",
-    "link": "https://www.footmercato.net/a4875196890924416538-lens-bodo-glimt-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a4875196890924416538-lens-bodo-glimt-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=95be7ab1987d4708",
-    "published": "2026-12-09T18:58:25+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824459-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3c9cf65938fbfb94",
-    "title": "LDC : Arsenal - Real Madrid : les compos officielles",
-    "summary": "Découvrez les compositions officielles du match entre Arsenal et le Real Madrid (J6 Ligue des Champions), programmé ce mercredi 9 décembre.",
-    "summary_short": "Découvrez les compositions officielles du match entre Arsenal et le Real Madrid (J6 Ligue des Champions), programmé ce mercredi 9 décembre.",
-    "content": "Découvrez les compositions officielles du match entre Arsenal et le Real Madrid (J6 Ligue des Champions), programmé ce mercredi 9 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du match entre Arsenal et le Real Madrid (J6 Ligue des Champions), programmé ce mercredi 9 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du match entre Arsenal et le Real Madrid (J6 Ligue des Champions), programmé ce mercredi 9 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du match entre Arsenal et le Real Madrid (J6 Ligue des Champions), programmé ce mercredi 9 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-arsenal-real-madrid-les-compos-officielles-548570.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-arsenal-real-madrid-les-compos-officielles-548570.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c9cf65938fbfb94",
-    "published": "2026-12-09T18:53:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261202205337-4933.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261202205337-4933.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "31ce74d4b0308475",
@@ -639,6 +512,227 @@
     "quality_score": 90
   },
   {
+    "slug": "e699b712f3169746",
+    "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+    "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+    "summary_short": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+    "content": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+    "paragraphs": [
+      "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games."
+    ],
+    "key_points": [
+      "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games."
+    ],
+    "telegram_summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e699b712f3169746",
+    "published": "2026-12-09T22:17:22+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/37a3/live/23bcaa50-f41a-11f1-a177-cdd300155b36.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50707481",
+      "url": "https://www.espn.com/video/clip/_/id/50707481/real-betis-wins-6-5-thriller-atletico-madrid",
+      "published": "2026-12-06T22:26:44Z",
+      "score": 0.273,
+      "matched_terms": [
+        "madrid",
+        "real",
+        "thriller"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Real Betis"
+      ],
+      "athletes": [
+        "Abde Ezzalzouli",
+        "Giuliano Simeone",
+        "Isco",
+        "Marc Pubill",
+        "Nelson Deossa",
+        "Troy Parrott"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1eaba4858f43d088",
+    "title": "RC Lens : Les mots forts de Florian Sotoca après le carton des Sang-et-Or face au FK Bodø/Glimt",
+    "summary": "Les mots de Florian Sotoca après le carton du RC Lens face au FK Bodø/Glimt.",
+    "summary_short": "Les mots de Florian Sotoca après le carton du RC Lens face au FK Bodø/Glimt.",
+    "content": "Les mots de Florian Sotoca après le carton du RC Lens face au FK Bodø/Glimt.",
+    "paragraphs": [
+      "Les mots de Florian Sotoca après le carton du RC Lens face au FK Bodø/Glimt."
+    ],
+    "key_points": [
+      "Les mots de Florian Sotoca après le carton du RC Lens face au FK Bodø/Glimt."
+    ],
+    "telegram_summary": "Les mots de Florian Sotoca après le carton du RC Lens face au FK Bodø/Glimt.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-les-mots-forts-de-florian-sotoca-apres-le-carton-des-sang-et-or-face-au-fk-bodo-glimt-548604.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-les-mots-forts-de-florian-sotoca-apres-le-carton-des-sang-et-or-face-au-fk-bodo-glimt-548604.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1eaba4858f43d088",
+    "published": "2026-12-09T22:17:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240420223147-1961.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240420223147-1961.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "8dabaa5221d55d28",
+    "title": "Ligue des Champions, Real Madrid : la réaction d’Ibrahima Konaté",
+    "summary": "Le Real Madrid est devenu la première équipe a validé son ticket pour les 8es de finale de la Ligue des Champions. Le club espagnol a obtenu sa qualification après sa victoire sur le terrain d’Arsenal (…)",
+    "summary_short": "Le Real Madrid est devenu la première équipe a validé son ticket pour les 8es de finale de la Ligue des Champions. Le club espagnol a obtenu sa qualification après sa victoire sur le terrain d’Arsenal (…)",
+    "content": "Le Real Madrid est devenu la première équipe a validé son ticket pour les 8es de finale de la Ligue des Champions. Le club espagnol a obtenu sa qualification après sa victoire sur le terrain d’Arsenal (…)",
+    "paragraphs": [
+      "Le Real Madrid est devenu la première équipe a validé son ticket pour les 8es de finale de la Ligue des Champions. Le club espagnol a obtenu sa qualification après sa victoire sur le terrain d’Arsenal (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid est devenu la première équipe a validé son ticket pour les 8es de finale de la Ligue des Champions.",
+      "Le club espagnol a obtenu sa qualification après sa victoire sur le terrain d’Arsenal (…)"
+    ],
+    "telegram_summary": "Le Real Madrid est devenu la première équipe a validé son ticket pour les 8es de finale de la Ligue des Champions. Le club espagnol a obtenu sa qualification après sa victoire sur le terrain d’Arsenal (…)",
+    "link": "https://www.footmercato.net/a7968914330715962257-ligue-des-champions-real-madrid-la-reaction-dibrahima-konate",
+    "source_url": "https://www.footmercato.net/a7968914330715962257-ligue-des-champions-real-madrid-la-reaction-dibrahima-konate",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8dabaa5221d55d28",
+    "published": "2026-12-09T22:15:46+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/konateespanyol.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/konateespanyol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "b87f8cc2cdc82ef8",
+    "title": "Ligue des champions : Konsa, Mbappé, Bellingham… les notes d’Arsenal-Real Madrid",
+    "summary": "La chevauchée drogbo-messiesque de Mbappé.",
+    "summary_short": "La chevauchée drogbo-messiesque de Mbappé.",
+    "content": "La chevauchée drogbo-messiesque de Mbappé.",
+    "paragraphs": [
+      "La chevauchée drogbo-messiesque de Mbappé."
+    ],
+    "key_points": [
+      "La chevauchée drogbo-messiesque de Mbappé."
+    ],
+    "telegram_summary": "La chevauchée drogbo-messiesque de Mbappé.",
+    "link": "https://www.sofoot.com/articles/ligue-des-champions-konsa-mbappe-bellingham-les-notes-darsenal-real-madrid",
+    "source_url": "https://www.sofoot.com/articles/ligue-des-champions-konsa-mbappe-bellingham-les-notes-darsenal-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b87f8cc2cdc82ef8",
+    "published": "2026-12-09T22:15:29+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09231029/ICONSPORT_381674_0083-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09231029/ICONSPORT_381674_0083-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "blur-contain",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50703987",
+      "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe",
+      "published": "2026-12-06T17:55:56Z",
+      "score": 0.231,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "France",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "362f1fa432b454b5",
     "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
     "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
@@ -654,7 +748,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T22:09:47+00:00",
+    "published": "2026-12-09T22:14:28+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -666,6 +760,74 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "e5332d91c06e963c",
+    "title": "LOSC : Benjamin André très satisfait de la belle victoire du LOSC face au VfB Stuttgart",
+    "summary": "Après la belle et solide victoire du LOSC face au VfB Stuttgart ce mercredi 9 décembre (1-0, J6 Ligue des Champions), Benjamin André, le capitaine lillois, a exprimé sa joie au micro de Canal+.",
+    "summary_short": "Après la belle et solide victoire du LOSC face au VfB Stuttgart ce mercredi 9 décembre (1-0, J6 Ligue des Champions), Benjamin André, le capitaine lillois, a exprimé sa joie au micro de Canal+.",
+    "content": "Après la belle et solide victoire du LOSC face au VfB Stuttgart ce mercredi 9 décembre (1-0, J6 Ligue des Champions), Benjamin André, le capitaine lillois, a exprimé sa joie au micro de Canal+.",
+    "paragraphs": [
+      "Après la belle et solide victoire du LOSC face au VfB Stuttgart ce mercredi 9 décembre (1-0, J6 Ligue des Champions), Benjamin André, le capitaine lillois, a exprimé sa joie au micro de Canal+."
+    ],
+    "key_points": [
+      "Après la belle et solide victoire du LOSC face au VfB Stuttgart ce mercredi 9 décembre (1-0, J6 Ligue des Champions), Benjamin André, le capitaine lillois, a exprimé sa joie au micro de Canal+."
+    ],
+    "telegram_summary": "Après la belle et solide victoire du LOSC face au VfB Stuttgart ce mercredi 9 décembre (1-0, J6 Ligue des Champions), Benjamin André, le capitaine lillois, a exprimé sa joie au micro de Canal+.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-tres-satisfait-de-la-belle-victoire-du-losc-face-au-vfb-stuttgart-548596.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-tres-satisfait-de-la-belle-victoire-du-losc-face-au-vfb-stuttgart-548596.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5332d91c06e963c",
+    "published": "2026-12-09T22:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260517221016-8666.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260517221016-8666.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9e8ac0e143e20fa3",
+    "title": "Porté par un immense Florian Thauvin, le RC Lens signe contre Bodo/Glimt le plus large succès de son histoire en Ligue des champions",
+    "summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "summary_short": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "content": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "paragraphs": [
+      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+    ],
+    "key_points": [
+      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+    ],
+    "telegram_summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e8ac0e143e20fa3",
+    "published": "2026-12-09T22:09:51+00:00",
+    "image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Franceinfo"
@@ -757,7 +919,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -818,7 +980,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -827,72 +989,102 @@
     "quality_score": 93
   },
   {
-    "slug": "78f54d7d69983cd1",
-    "title": "Bratislava remain only winless team after defeat to Shakhtar",
-    "summary": "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava.",
-    "summary_short": "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava.",
-    "content": "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava.",
+    "slug": "f1c3a4ee73a005c5",
+    "title": "De 8 à 16 joueurs étrangers par équipe, l'Arabie saoudite peut-elle s'offrir un second souffle ?",
+    "summary": "Le championnat saoudien vient d'annoncer la mise en place d'une nouvelle règle qui permettra aux clubs d'enregistrer plus de joueurs étrangers au sein de leurs effectifs.",
+    "summary_short": "Le championnat saoudien vient d'annoncer la mise en place d'une nouvelle règle qui permettra aux clubs d'enregistrer plus de joueurs étrangers au sein de leurs effectifs.",
+    "content": "Le championnat saoudien vient d'annoncer la mise en place d'une nouvelle règle qui permettra aux clubs d'enregistrer plus de joueurs étrangers au sein de leurs effectifs.",
     "paragraphs": [
-      "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava."
+      "Le championnat saoudien vient d'annoncer la mise en place d'une nouvelle règle qui permettra aux clubs d'enregistrer plus de joueurs étrangers au sein de leurs effectifs."
     ],
     "key_points": [
-      "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava."
+      "Le championnat saoudien vient d'annoncer la mise en place d'une nouvelle règle qui permettra aux clubs d'enregistrer plus de joueurs étrangers au sein de leurs effectifs."
     ],
-    "telegram_summary": "Shakhtar Donetsk moved into the Champions League play-off places with a comfortable 3-0 victory over bottom side Slovan Bratislava.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cry861lxdd45o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=78f54d7d69983cd1",
-    "published": "2026-12-09T22:03:55+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7776/live/0e9fccc0-f40a-11f1-a177-cdd300155b36.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7776/live/0e9fccc0-f40a-11f1-a177-cdd300155b36.jpg",
+    "telegram_summary": "Le championnat saoudien vient d'annoncer la mise en place d'une nouvelle règle qui permettra aux clubs d'enregistrer plus de joueurs étrangers au sein de leurs effectifs.",
+    "link": "https://www.onzemondial.com/ligue-1/de-8-a-16-joueurs-etrangers-par-equipe-larabie-saoudite-peut-elle-soffrir-un-second-souffle-1014299",
+    "source_url": "https://www.onzemondial.com/ligue-1/de-8-a-16-joueurs-etrangers-par-equipe-larabie-saoudite-peut-elle-soffrir-un-second-souffle-1014299",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1c3a4ee73a005c5",
+    "published": "2026-12-09T22:05:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014299/412361/1200-L-de-8-16-joueurs-trangers-par-quipe-l-arabie-saoudite-peut-elle-s-offrir-un-second-souffle.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014299/412361/1200-L-de-8-16-joueurs-trangers-par-quipe-l-arabie-saoudite-peut-elle-s-offrir-un-second-souffle.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "BBC Sport"
+      "Onze Mondial"
     ],
-    "quality_score": 85
+    "quality_score": 80
   },
   {
-    "slug": "9e8ac0e143e20fa3",
-    "title": "Porté par un immense Florian Thauvin, le RC Lens signe contre Bodo/Glimt le plus large succès de son histoire en Ligue des champions",
-    "summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "summary_short": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "content": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "slug": "df59db245af9fafd",
+    "title": "Arsenal - Real Madrid : Mbappé classe mondiale, Konsa martyrisé... les Tops et les Flops du choc",
+    "summary": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
+    "summary_short": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
+    "content": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
     "paragraphs": [
-      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+      "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid."
     ],
     "key_points": [
-      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+      "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid."
     ],
-    "telegram_summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e8ac0e143e20fa3",
-    "published": "2026-12-09T22:03:34+00:00",
-    "image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
+    "telegram_summary": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-les-tops-et-les-flops-du-choc-1014408",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-les-tops-et-les-flops-du-choc-1014408",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df59db245af9fafd",
+    "published": "2026-12-09T22:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014408/412386/1200-L-arsenal-real-madrid-mbapp-classe-mondiale-konsa-martyris-les-tops-et-les-flops-du-choc.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014408/412386/1200-L-arsenal-real-madrid-mbapp-classe-mondiale-konsa-martyris-les-tops-et-les-flops-du-choc.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50734545",
+      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
+      "published": "2026-12-09T22:07:33Z",
+      "score": 0.222,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+    },
     "quality_sources": [
-      "Franceinfo"
+      "Onze Mondial",
+      "ESPN"
     ],
-    "quality_score": 82
+    "quality_score": 88
   },
   {
     "slug": "f3ddd01eb247e553",
@@ -1019,7 +1211,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1078,7 +1270,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1171,7 +1363,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1235,7 +1427,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1346,6 +1538,40 @@
     "quality_score": 77
   },
   {
+    "slug": "0f6b828c56146945",
+    "title": "Ligue des champions : le classement de la phase de Ligue",
+    "summary": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
+    "summary_short": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
+    "content": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
+    "paragraphs": [
+      "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !"
+    ],
+    "key_points": [
+      "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !"
+    ],
+    "telegram_summary": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
+    "link": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-le-classement-de-la-phase-de-ligue-999325",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-le-classement-de-la-phase-de-ligue-999325",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f6b828c56146945",
+    "published": "2026-12-09T21:55:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/999325/407778/1200-L-ligue-des-champions-le-classement-de-la-phase-de-ligue.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/999325/407778/1200-L-ligue-des-champions-le-classement-de-la-phase-de-ligue.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "6ca8fbb17aef4289",
     "title": "Dans la folie, le Real Madrid de Kylian Mbappé foudroie Arsenal, vice-champion d’Europe",
     "summary": "Quelle soirée.",
@@ -1399,7 +1625,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1701,7 +1927,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1867,7 +2093,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:10:44.196158+00:00"
+      "checked_at": "2026-12-09T22:21:40.999783+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2254,142 +2480,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "0c4bb0c63282bab4",
-    "title": "PSG : Marquinhos menacé par Illia Zabarnyi, une première tendance se dessine dans l'esprit de Luis Enrique",
-    "summary": "Remplaçant contre Aston Villa, Marquinhos subit de plein fouet la montée en puissance d'Illia Zabarnyi.",
-    "summary_short": "Remplaçant contre Aston Villa, Marquinhos subit de plein fouet la montée en puissance d'Illia Zabarnyi.",
-    "content": "Remplaçant contre Aston Villa, Marquinhos subit de plein fouet la montée en puissance d'Illia Zabarnyi.",
-    "paragraphs": [
-      "Remplaçant contre Aston Villa, Marquinhos subit de plein fouet la montée en puissance d'Illia Zabarnyi."
-    ],
-    "key_points": [
-      "Remplaçant contre Aston Villa, Marquinhos subit de plein fouet la montée en puissance d'Illia Zabarnyi."
-    ],
-    "telegram_summary": "Remplaçant contre Aston Villa, Marquinhos subit de plein fouet la montée en puissance d'Illia Zabarnyi.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-menace-par-illia-zabarnyi-une-premiere-tendance-se-dessine-dans-l-esprit-de-luis-enrique-548577.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-menace-par-illia-zabarnyi-une-premiere-tendance-se-dessine-dans-l-esprit-de-luis-enrique-548577.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c4bb0c63282bab4",
-    "published": "2026-12-09T19:47:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260415104249-7298.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260415104249-7298.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "dd5ce84087630612",
-    "title": "Ligue des Champions : le Slovan Bratislava perd encore, pas de vainqueur entre le Betis et Côme",
-    "summary": "Suite de la sixième journée de la Ligue des champions avec le coup d’envoi des deux matchs programmés à 18h45, à commencer par le choc du haut de classement entre le Betis et Côme.",
-    "summary_short": "Suite de la sixième journée de la Ligue des champions avec le coup d’envoi des deux matchs programmés à 18h45, à commencer par le choc du haut de classement entre le Betis et Côme.",
-    "content": "Suite de la sixième journée de la Ligue des champions avec le coup d’envoi des deux matchs programmés à 18h45, à commencer par le choc du haut de classement entre le Betis et Côme. Andalous (6es) et (…)",
-    "paragraphs": [
-      "Suite de la sixième journée de la Ligue des champions avec le coup d’envoi des deux matchs programmés à 18h45, à commencer par le choc du haut de classement entre le Betis et Côme. Andalous (6es) et (…)"
-    ],
-    "key_points": [
-      "Suite de la sixième journée de la Ligue des champions avec le coup d’envoi des deux matchs programmés à 18h45, à commencer par le choc du haut de classement entre le Betis et Côme."
-    ],
-    "telegram_summary": "Suite de la sixième journée de la Ligue des champions avec le coup d’envoi des deux matchs programmés à 18h45, à commencer par le choc du haut de classement entre le Betis et Côme.",
-    "link": "https://www.footmercato.net/a3855069322673634826-ligue-des-champions-le-slovan-bratislava-perd-encore-pas-de-vainqueur-entre-le-betis-et-come",
-    "source_url": "https://www.footmercato.net/a3855069322673634826-ligue-des-champions-le-slovan-bratislava-perd-encore-pas-de-vainqueur-entre-le-betis-et-come",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd5ce84087630612",
-    "published": "2026-12-09T19:41:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/betis-gol5.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/betis-gol5.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f4fad019560c3363",
-    "title": "LDC : Le Real Betis et le Como 1907 s'accrochent, le Shakhtar Donetsk cartonne face au Slovan Bratislava",
-    "summary": "Le résumé des matches Real Betis - Como 1907 (0-0) et Slovan Bratislava - Shakhtar Donetsk (0-3), comptant pour la 6ème journée de phase de ligue de Ligue des Champions et disputés ce mercredi 9…",
-    "summary_short": "Le résumé des matches Real Betis - Como 1907 (0-0) et Slovan Bratislava - Shakhtar Donetsk (0-3), comptant pour la 6ème journée de phase de ligue de Ligue des Champions et disputés ce mercredi 9…",
-    "content": "Le résumé des matches Real Betis - Como 1907 (0-0) et Slovan Bratislava - Shakhtar Donetsk (0-3), comptant pour la 6ème journée de phase de ligue de Ligue des Champions et disputés ce mercredi 9…",
-    "paragraphs": [
-      "Le résumé des matches Real Betis - Como 1907 (0-0) et Slovan Bratislava - Shakhtar Donetsk (0-3), comptant pour la 6ème journée de phase de ligue de Ligue des Champions et disputés ce mercredi 9…"
-    ],
-    "key_points": [
-      "Le résumé des matches Real Betis - Como 1907 (0-0) et Slovan Bratislava - Shakhtar Donetsk (0-3), comptant pour la 6ème journée de phase de ligue de Ligue des Champions et disputés ce mercredi 9…"
-    ],
-    "telegram_summary": "Le résumé des matches Real Betis - Como 1907 (0-0) et Slovan Bratislava - Shakhtar Donetsk (0-3), comptant pour la 6ème journée de phase de ligue de Ligue des Champions et disputés ce mercredi 9…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-real-betis-et-le-como-1907-s-accrochent-le-shakhtar-donetsk-cartonne-face-au-slovan-bratislava-548575.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-real-betis-et-le-como-1907-s-accrochent-le-shakhtar-donetsk-cartonne-face-au-slovan-bratislava-548575.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f4fad019560c3363",
-    "published": "2026-12-09T19:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209202113-4533.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209202113-4533.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "130eef5eedc12c0b",
-    "title": "Laurent Blanc révèle enfin le contenu de sa discussion avec Cristiano Ronaldo !",
-    "summary": "C’est une séquence devenue légendaire car elle avait nourri quantité de fantasmes et de consultants sûrs de leur fait. Le 3 novembre 2015, après une victoire du Real Madrid en phase de poule de la (…)",
-    "summary_short": "C’est une séquence devenue légendaire car elle avait nourri quantité de fantasmes et de consultants sûrs de leur fait. Le 3 novembre 2015, après une victoire du Real Madrid en phase de poule de la (…)",
-    "content": "C’est une séquence devenue légendaire car elle avait nourri quantité de fantasmes et de consultants sûrs de leur fait. Le 3 novembre 2015, après une victoire du Real Madrid en phase de poule de la (…)",
-    "paragraphs": [
-      "C’est une séquence devenue légendaire car elle avait nourri quantité de fantasmes et de consultants sûrs de leur fait. Le 3 novembre 2015, après une victoire du Real Madrid en phase de poule de la (…)"
-    ],
-    "key_points": [
-      "C’est une séquence devenue légendaire car elle avait nourri quantité de fantasmes et de consultants sûrs de leur fait.",
-      "Le 3 novembre 2015, après une victoire du Real Madrid en phase de poule de la (…)"
-    ],
-    "telegram_summary": "C’est une séquence devenue légendaire car elle avait nourri quantité de fantasmes et de consultants sûrs de leur fait. Le 3 novembre 2015, après une victoire du Real Madrid en phase de poule de la (…)",
-    "link": "https://www.footmercato.net/a2065729999070799795-laurent-blanc-revele-enfin-le-contenu-de-sa-discussion-avec-cristiano-ronaldo",
-    "source_url": "https://www.footmercato.net/a2065729999070799795-laurent-blanc-revele-enfin-le-contenu-de-sa-discussion-avec-cristiano-ronaldo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=130eef5eedc12c0b",
-    "published": "2026-12-09T19:30:06+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/blanc-cr7.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/blanc-cr7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
