@@ -94,8 +94,8 @@
     "published": "2026-12-09T00:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -132,7 +132,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -320,8 +320,8 @@
     "published": "2026-12-08T22:13:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260324121415-8883.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260324121415-8883.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -391,7 +391,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -432,41 +432,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "ce426b9c324e79a3",
-    "title": "ASSE : 32 points, +7 sur le 3e, les chiffres qui prouvent que les Verts sont sur la voie royal pour la Ligue 1",
-    "summary": "Tenus en échec par leur dauphin nancéien samedi à Geoffroy-Guichard, les Verts bouclent la 14e journée en tête de la Ligue 2 avec 32 points. Si la route vers la L1 reste longue, la comparaison avec les dernières saisons démontre que l'ASSE touche déjà du doigt son rêve.",
-    "summary_short": "Tenus en échec par leur dauphin nancéien samedi à Geoffroy-Guichard, les Verts bouclent la 14e journée en tête de la Ligue 2 avec 32 points. Si la route vers la L1 reste longue, la comparaison avec les dernières saisons démontre que l'ASSE touche déjà du doigt son rêve.",
-    "content": "Tenus en échec par leur dauphin nancéien samedi à Geoffroy-Guichard, les Verts bouclent la 14e journée en tête de la Ligue 2 avec 32 points. Si la route vers la L1 reste longue, la comparaison avec les dernières saisons démontre que l'ASSE touche déjà du doigt son rêve.",
-    "paragraphs": [
-      "Tenus en échec par leur dauphin nancéien samedi à Geoffroy-Guichard, les Verts bouclent la 14e journée en tête de la Ligue 2 avec 32 points. Si la route vers la L1 reste longue, la comparaison avec les dernières saisons démontre que l'ASSE touche déjà du doigt son rêve."
-    ],
-    "key_points": [
-      "Tenus en échec par leur dauphin nancéien samedi à Geoffroy-Guichard, les Verts bouclent la 14e journée en tête de la Ligue 2 avec 32 points.",
-      "Si la route vers la L1 reste longue, la comparaison avec les dernières saisons démontre que l'ASSE touche déjà du doigt son rêve."
-    ],
-    "telegram_summary": "Tenus en échec par leur dauphin nancéien samedi à Geoffroy-Guichard, les Verts bouclent la 14e journée en tête de la Ligue 2 avec 32 points. Si la route vers la L1 reste longue, la comparaison avec les dernières saisons démontre que l'ASSE touche déjà du doigt son rêve.",
-    "link": "https://www.onzemondial.com/ligue-2/asse-32-points-7-sur-le-3e-les-chiffres-qui-prouvent-que-les-verts-sont-sur-la-voie-royal-pour-la-ligue-1-1014033",
-    "source_url": "https://www.onzemondial.com/ligue-2/asse-32-points-7-sur-le-3e-les-chiffres-qui-prouvent-que-les-verts-sont-sur-la-voie-royal-pour-la-ligue-1-1014033",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce426b9c324e79a3",
-    "published": "2026-12-08T20:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014033/412292/1200-L-asse-32-points-plus7-sur-le-3e-les-chiffres-qui-prouvent-que-les-verts-sont-sur-la-voie-royal-pour-la-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014033/412292/1200-L-asse-32-points-plus7-sur-le-3e-les-chiffres-qui-prouvent-que-les-verts-sont-sur-la-voie-royal-pour-la-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "2c6843f77f327adc",
@@ -663,7 +628,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -763,7 +728,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -787,7 +752,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T05:09:46+00:00",
+    "published": "2026-12-09T05:34:50+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -804,6 +769,114 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "43c4012b2ef4528a",
+    "title": "Dortmund-Inter Milan : chaîne TV, streaming… À quelle heure et où suivre cette alléchante affiche de Ligue des champions entre deux prétendants au top 8 ?",
+    "summary": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
+    "summary_short": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
+    "content": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement. Les Allemands occupent actuellement la 10ème position, tandis que les Nerazzurri les suivent de près, au 12ème rang. À trois journées du terme de cette phase de ligue, les deux formations ont donc tout intérêt à prendre des points pour se rapprocher d'une qualification directe en huitièmes de finale.",
+    "paragraphs": [
+      "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement. Les Allemands occupent actuellement la 10ème position, tandis que les Nerazzurri les suivent de près, au 12ème rang. À trois journées du terme de cette phase de ligue, les deux formations ont donc tout intérêt à prendre des points pour se rapprocher d'une qualification directe en huitièmes de finale."
+    ],
+    "key_points": [
+      "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
+      "Les Allemands occupent actuellement la 10ème position, tandis que les Nerazzurri les suivent de près, au 12ème rang.",
+      "À trois journées du terme de cette phase de ligue, les deux formations ont donc tout intérêt à prendre des points pour se rapprocher d'une qualification directe en huitièmes de finale."
+    ],
+    "telegram_summary": "Ce mercredi soir, le Borussia Dortmund accueille l'Inter Milan à 21h00, au Signal Iduna Park, pour un duel entre deux formations qui visent les huit premières places du classement.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/dortmund-inter-milan-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-allechante-affiche-de-ligue-des-champions-entre-deux-pretendants-au-top-8-1012833",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/dortmund-inter-milan-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-allechante-affiche-de-ligue-des-champions-entre-deux-pretendants-au-top-8-1012833",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43c4012b2ef4528a",
+    "published": "2026-12-09T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012833/411999/1200-L-dortmund-inter-milan-chane-tv-streaming-quelle-heure-et-o-suivre-cette-allchante-affiche-de-ligue-des-champions-entre-deux-prtendants-au-top-8.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012833/411999/1200-L-dortmund-inter-milan-chane-tv-streaming-quelle-heure-et-o-suivre-cette-allchante-affiche-de-ligue-des-champions-entre-deux-prtendants-au-top-8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ea998f1cdcb2391d",
+    "title": "La Liga déjà pliée, une statistique sacre déjà le Barça",
+    "summary": "Le FC Barcelone a encore réalisé une magnifique opération ce week-end en prenant huit points d'avance sur le Real Madrid en tête de la Liga. Jeu, set et match ?",
+    "summary_short": "Le FC Barcelone a encore réalisé une magnifique opération ce week-end en prenant huit points d'avance sur le Real Madrid en tête de la Liga. Jeu, set et match ?",
+    "content": "Le FC Barcelone a encore réalisé une magnifique opération ce week-end en prenant huit points d'avance sur le Real Madrid en tête de la Liga. Jeu, set et match ?",
+    "paragraphs": [
+      "Le FC Barcelone a encore réalisé une magnifique opération ce week-end en prenant huit points d'avance sur le Real Madrid en tête de la Liga. Jeu, set et match ?"
+    ],
+    "key_points": [
+      "Le FC Barcelone a encore réalisé une magnifique opération ce week-end en prenant huit points d'avance sur le Real Madrid en tête de la Liga."
+    ],
+    "telegram_summary": "Le FC Barcelone a encore réalisé une magnifique opération ce week-end en prenant huit points d'avance sur le Real Madrid en tête de la Liga. Jeu, set et match ?",
+    "link": "https://www.onzemondial.com/liga/la-liga-deja-pliee-une-statistique-sacre-deja-le-barca-1014032",
+    "source_url": "https://www.onzemondial.com/liga/la-liga-deja-pliee-une-statistique-sacre-deja-le-barca-1014032",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea998f1cdcb2391d",
+    "published": "2026-12-09T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014032/412291/1200-L-la-liga-dj-plie-une-statistique-sacre-dj-le-bara.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014032/412291/1200-L-la-liga-dj-plie-une-statistique-sacre-dj-le-bara.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "567f48dff5fa562f",
+    "title": "Arsenal-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce choc entre deux prétendants au titre en Ligue des champions ?",
+    "summary": "La sixième journée de la phase de ligue de Ligue des champions nous offre une affiche XXL, ce mercredi soir. Arsenal reçoit le Real Madrid à 21h00, à l'Emirates Stadium, pour un choc entre deux formations qui figurent parmi les grandes favorites de la compétition.",
+    "summary_short": "La sixième journée de la phase de ligue de Ligue des champions nous offre une affiche XXL, ce mercredi soir. Arsenal reçoit le Real Madrid à 21h00, à l'Emirates Stadium, pour un choc entre deux formations qui figurent parmi les grandes favorites de la compétition.",
+    "content": "La sixième journée de la phase de ligue de Ligue des champions nous offre une affiche XXL, ce mercredi soir. Arsenal reçoit le Real Madrid à 21h00, à l'Emirates Stadium, pour un choc entre deux formations qui figurent parmi les grandes favorites de la compétition. Les Gunners, actuellement 7èmes avec 11 points, réalisent un parcours européen solide. Mais la tâche s'annonce ardue face à des Merengue, leaders avant cette journée et qui ont réussi un cinq sur cinq. Les Madrilènes peuvent donc frapper un grand coup en Angleterre et conforter leur statut.",
+    "paragraphs": [
+      "La sixième journée de la phase de ligue de Ligue des champions nous offre une affiche XXL, ce mercredi soir. Arsenal reçoit le Real Madrid à 21h00, à l'Emirates Stadium, pour un choc entre deux formations qui figurent parmi les grandes favorites de la compétition. Les Gunners, actuellement 7èmes avec 11 points, réalisent un parcours européen solide.",
+      "Mais la tâche s'annonce ardue face à des Merengue, leaders avant cette journée et qui ont réussi un cinq sur cinq. Les Madrilènes peuvent donc frapper un grand coup en Angleterre et conforter leur statut."
+    ],
+    "key_points": [
+      "La sixième journée de la phase de ligue de Ligue des champions nous offre une affiche XXL, ce mercredi soir.",
+      "Arsenal reçoit le Real Madrid à 21h00, à l'Emirates Stadium, pour un choc entre deux formations qui figurent parmi les grandes favorites de la compétition.",
+      "Les Gunners, actuellement 7èmes avec 11 points, réalisent un parcours européen solide.",
+      "Mais la tâche s'annonce ardue face à des Merengue, leaders avant cette journée et qui ont réussi un cinq sur cinq."
+    ],
+    "telegram_summary": "La sixième journée de la phase de ligue de Ligue des champions nous offre une affiche XXL, ce mercredi soir. Arsenal reçoit le Real Madrid à 21h00, à l'Emirates Stadium, pour un choc entre deux formations qui figurent parmi les grandes favorites de la compétition.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-choc-entre-deux-pretendants-au-titre-en-ligue-des-champions-1012821",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-choc-entre-deux-pretendants-au-titre-en-ligue-des-champions-1012821",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=567f48dff5fa562f",
+    "published": "2026-12-09T05:10:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012821/411996/1200-L-arsenal-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-choc-entre-deux-prtendants-au-titre-en-ligue-des-champions.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012821/411996/1200-L-arsenal-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-choc-entre-deux-prtendants-au-titre-en-ligue-des-champions.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "670c634aa9a711fb",
@@ -994,7 +1067,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1228,7 +1301,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1323,7 +1396,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1365,40 +1438,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "67efbd2d6572616b",
-    "title": "Equipe de France : première grande nouvelle pour les Bleues à la Coupe du monde",
-    "summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "summary_short": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "content": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "paragraphs": [
-      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
-    ],
-    "key_points": [
-      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
-    ],
-    "telegram_summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "link": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
-    "source_url": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67efbd2d6572616b",
-    "published": "2026-12-08T22:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "24de8fa12bd9d2cb",
@@ -1456,13 +1495,77 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "1e665e13c9873a19",
+    "title": "PSG : La première réaction de Luis Enrique après le nul arraché sur le fil face à Aston Villa",
+    "summary": "La réaction de Luis Enrique, entraîneur du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "summary_short": "La réaction de Luis Enrique, entraîneur du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "content": "La réaction de Luis Enrique, entraîneur du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "paragraphs": [
+      "La réaction de Luis Enrique, entraîneur du PSG, après le match nul face à Aston Villa (1-1, J6 LDC)."
+    ],
+    "key_points": [
+      "La réaction de Luis Enrique, entraîneur du PSG, après le match nul face à Aston Villa (1-1, J6 LDC)."
+    ],
+    "telegram_summary": "La réaction de Luis Enrique, entraîneur du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-premiere-reaction-de-luis-enrique-apres-le-nul-arrache-sur-le-fil-face-a-aston-villa-548477.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-premiere-reaction-de-luis-enrique-apres-le-nul-arrache-sur-le-fil-face-a-aston-villa-548477.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1e665e13c9873a19",
+    "published": "2026-12-08T22:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164259-7987.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164259-7987.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.235,
+      "matched_terms": [
+        "aston",
+        "enrique",
+        "luis",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "8829a0eb29ef3128",
@@ -1670,6 +1773,40 @@
     "quality_score": 82
   },
   {
+    "slug": "8a551ae0d31cf576",
+    "title": "PSG : La réaction à chaud d'Achraf Hakimi après le nul arraché face à Aston Villa",
+    "summary": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "summary_short": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "content": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "paragraphs": [
+      "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC)."
+    ],
+    "key_points": [
+      "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC)."
+    ],
+    "telegram_summary": "La réaction d'Achraf Hakimi, défenseur latéral droit du PSG, après le match nul face à Aston Villa (1-1, J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-a-chaud-d-achraf-hakimi-apres-le-nul-arrache-face-a-aston-villa-548460.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-a-chaud-d-achraf-hakimi-apres-le-nul-arrache-face-a-aston-villa-548460.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a551ae0d31cf576",
+    "published": "2026-12-08T22:03:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208224400-2952.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208224400-2952.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "a699e08798ce3c90",
     "title": "La nouvelle déroute du Bayern enflamme les réseaux",
     "summary": "Décidément quelque chose ne tourne pas rond à Munich. Opposé au Slavia Prague, le Bayern s’est lourdement incliné (3-5) et encaisse pour la première fois 5 buts à domicile depuis plus de 18 ans.",
@@ -1761,7 +1898,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
+      "checked_at": "2026-12-09T05:40:02.940186+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1836,6 +1973,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "38be0f184221b104",
+    "title": "LDC : Le FC Barcelone domine Manchester City, le Bayern Munich surpris à domicile... le récap' des matches de 21 heures",
+    "summary": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "summary_short": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "content": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "paragraphs": [
+      "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée."
+    ],
+    "key_points": [
+      "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée."
+    ],
+    "telegram_summary": "Le récap' des matches de la 6ème journée de la phase de ligue de la Ligue des Champions disputés ce mardi 8 décembre, en soirée.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-fc-barcelone-domine-manchester-city-le-bayern-munich-surpris-a-domicile-le-recap-des-matches-de-21-heures-548449.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-fc-barcelone-domine-manchester-city-le-bayern-munich-surpris-a-domicile-le-recap-des-matches-de-21-heures-548449.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38be0f184221b104",
+    "published": "2026-12-08T21:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260827022627-7830.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260827022627-7830.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "d92ea57ea2b7fbbb",
@@ -2041,6 +2212,40 @@
     "quality_score": 92
   },
   {
+    "slug": "2f9fe183e38d6120",
+    "title": "LDC : Les notes de Aston Villa - PSG : mis en difficulté, Paris arrache le nul dans les dernières minutes et reste invaincu en C1",
+    "summary": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "summary_short": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "content": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "paragraphs": [
+      "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain a arraché le match nul sur la pelouse d'Aston Villa (1-1), ce mardi 8 novembre, pour le compte de la 6e journée de phase de ligue de Ligue des Champions.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-aston-villa-psg-mis-en-difficulte-paris-arrache-le-nul-dans-les-dernieres-minutes-et-reste-invaincu-en-c1-548457.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-aston-villa-psg-mis-en-difficulte-paris-arrache-le-nul-dans-les-dernieres-minutes-et-reste-invaincu-en-c1-548457.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f9fe183e38d6120",
+    "published": "2026-12-08T21:51:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208220934-5185.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208220934-5185.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "8678c56095da1550",
     "title": "Aston Villa-PSG : Dembélé passe à côté, Vitinha au-dessus, les notes des Parisiens !",
     "summary": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
@@ -2073,6 +2278,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "e1497e1650af5e17",
+    "title": "LDC : Aston Villa - PSG : Willian Pacho égalise et sauve Paris (vidéo)",
+    "summary": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "summary_short": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "content": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "paragraphs": [
+      "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC)."
+    ],
+    "key_points": [
+      "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC)."
+    ],
+    "telegram_summary": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1497e1650af5e17",
+    "published": "2026-12-08T21:49:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208225046-4141.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208225046-4141.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "4cb2ffd67b3086c8",
@@ -2143,240 +2382,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "ce0d895f5247d813",
-    "title": "RC Lens : Florian Sotoca : \"Au-delà de parler de qualification, c'est avant tout regagner un match\"",
-    "summary": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
-    "summary_short": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
-    "content": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
-    "paragraphs": [
-      "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions."
-    ],
-    "key_points": [
-      "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions."
-    ],
-    "telegram_summary": "Pour oublier le (1-9) contre Côme à domicile, Lens veut gagner ce mercredi à Bollaert-Delelis contre Stuttgart en Ligue des Champions.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-florian-sotoca-au-dela-de-parler-de-qualification-c-est-avant-tout-regagner-un-match-548452.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-florian-sotoca-au-dela-de-parler-de-qualification-c-est-avant-tout-regagner-un-match-548452.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce0d895f5247d813",
-    "published": "2026-12-08T21:15:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hdYiA1h67H7TK2bQn/x480",
-    "source_image": "https://s2.dmcdn.net/v/hdYiA1h67H7TK2bQn/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "dda9c621254dd3aa",
-    "title": "Droits TV : Canal + de retour grâce à beIN, l'opération déjà en marche ?",
-    "summary": "beIN Sports ayant remporté l'appel d'offres de la Ligue 1, Canal +, devenu un partenaire de la chaine qatari, pourrait revenir dans le jeu.",
-    "summary_short": "beIN Sports ayant remporté l'appel d'offres de la Ligue 1, Canal +, devenu un partenaire de la chaine qatari, pourrait revenir dans le jeu.",
-    "content": "beIN Sports ayant remporté l'appel d'offres de la Ligue 1, Canal +, devenu un partenaire de la chaine qatari, pourrait revenir dans le jeu.",
-    "paragraphs": [
-      "beIN Sports ayant remporté l'appel d'offres de la Ligue 1, Canal +, devenu un partenaire de la chaine qatari, pourrait revenir dans le jeu."
-    ],
-    "key_points": [
-      "beIN Sports ayant remporté l'appel d'offres de la Ligue 1, Canal +, devenu un partenaire de la chaine qatari, pourrait revenir dans le jeu."
-    ],
-    "telegram_summary": "beIN Sports ayant remporté l'appel d'offres de la Ligue 1, Canal +, devenu un partenaire de la chaine qatari, pourrait revenir dans le jeu.",
-    "link": "https://www.onzemondial.com/ligue-1/droits-tv-canal-de-retour-grace-a-bein-loperation-deja-en-marche-1014168",
-    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-canal-de-retour-grace-a-bein-loperation-deja-en-marche-1014168",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dda9c621254dd3aa",
-    "published": "2026-12-08T21:08:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014168/412327/1200-L-droits-tv-canal-plus-de-retour-grce-bein-l-opration-dj-en-marche.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014168/412327/1200-L-droits-tv-canal-plus-de-retour-grce-bein-l-opration-dj-en-marche.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ddae70cfdc719ddd",
-    "title": "Man Utd keen on Spurs' Udogie - Wednesday's gossip",
-    "summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
-    "summary_short": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
-    "content": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
-    "paragraphs": [
-      "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more."
-    ],
-    "key_points": [
-      "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more."
-    ],
-    "telegram_summary": "Destiny Udogie is on Man Utd's radar, Brighton's hopes of landing Alphadjo Cisse look doomed, Enzo Maresca's contract does not contain any clauses about Man City sanctions, plus more.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6879qd1vz1eo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ddae70cfdc719ddd",
-    "published": "2026-12-08T21:06:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/69d0/live/b7cd8e20-f349-11f1-85b3-b3e77eab7443.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "75038512ac1c6fca",
-    "title": "« Je vais écrire une chanson pour lui »… Une star de la chanson française veut rendre hommage à Mbappé",
-    "summary": "Le célèbre chanteur français Renaud n'a pas caché son admiration pour Kylian Mbappé et pourrait même lui écrire une chanson.",
-    "summary_short": "Le célèbre chanteur français Renaud n'a pas caché son admiration pour Kylian Mbappé et pourrait même lui écrire une chanson.",
-    "content": "Le célèbre chanteur français Renaud n'a pas caché son admiration pour Kylian Mbappé et pourrait même lui écrire une chanson.",
-    "paragraphs": [
-      "Le célèbre chanteur français Renaud n'a pas caché son admiration pour Kylian Mbappé et pourrait même lui écrire une chanson."
-    ],
-    "key_points": [
-      "Le célèbre chanteur français Renaud n'a pas caché son admiration pour Kylian Mbappé et pourrait même lui écrire une chanson."
-    ],
-    "telegram_summary": "Le célèbre chanteur français Renaud n'a pas caché son admiration pour Kylian Mbappé et pourrait même lui écrire une chanson.",
-    "link": "https://www.onzemondial.com/equipe-de-france/je-vais-ecrire-une-chanson-pour-lui-une-star-de-la-chanson-francaise-veut-rendre-hommage-a-mbappe-1014018",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/je-vais-ecrire-une-chanson-pour-lui-une-star-de-la-chanson-francaise-veut-rendre-hommage-a-mbappe-1014018",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=75038512ac1c6fca",
-    "published": "2026-12-08T21:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014018/412288/1200-L--je-vais-crire-une-chanson-pour-lui-une-star-de-la-chanson-franaise-veut-rendre-hommage-mbapp.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014018/412288/1200-L--je-vais-crire-une-chanson-pour-lui-une-star-de-la-chanson-franaise-veut-rendre-hommage-mbapp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "2d3b9ed024664177",
-    "title": "Ligue des Champions : le but de Leon Goretzka, qui s’amuse avec la défense du PSG",
-    "summary": "Un déplacement difficile en Angleterre qui se confirme pour le PSG. Dans cette 6e journée de Ligue des Champions, le double champion d’Europe est maintenant mené sur la pelouse d’Aston Villa et un but (…)",
-    "summary_short": "Un déplacement difficile en Angleterre qui se confirme pour le PSG. Dans cette 6e journée de Ligue des Champions, le double champion d’Europe est maintenant mené sur la pelouse d’Aston Villa et un but (…)",
-    "content": "Un déplacement difficile en Angleterre qui se confirme pour le PSG. Dans cette 6e journée de Ligue des Champions, le double champion d’Europe est maintenant mené sur la pelouse d’Aston Villa et un but (…)",
-    "paragraphs": [
-      "Un déplacement difficile en Angleterre qui se confirme pour le PSG. Dans cette 6e journée de Ligue des Champions, le double champion d’Europe est maintenant mené sur la pelouse d’Aston Villa et un but (…)"
-    ],
-    "key_points": [
-      "Un déplacement difficile en Angleterre qui se confirme pour le PSG.",
-      "Dans cette 6e journée de Ligue des Champions, le double champion d’Europe est maintenant mené sur la pelouse d’Aston Villa et un but (…)"
-    ],
-    "telegram_summary": "Un déplacement difficile en Angleterre qui se confirme pour le PSG. Dans cette 6e journée de Ligue des Champions, le double champion d’Europe est maintenant mené sur la pelouse d’Aston Villa et un but (…)",
-    "link": "https://www.footmercato.net/a8040741639867228065-ligue-des-champions-le-but-de-leon-goretzka-qui-samuse-avec-la-defense-du-psg",
-    "source_url": "https://www.footmercato.net/a8040741639867228065-ligue-des-champions-le-but-de-leon-goretzka-qui-samuse-avec-la-defense-du-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d3b9ed024664177",
-    "published": "2026-12-08T20:49:37+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leon-goretzka-2627-3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "44c39aa4704ea2a1",
-    "title": "Aston Villa-PSG : le pari de Luis Enrique est raté, Paris dos au mur à l'extérieur !",
-    "summary": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "summary_short": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "content": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "paragraphs": [
-      "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-pari-de-luis-enrique-est-rate-paris-dos-au-mur-a-lexterieur-1014165",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-pari-de-luis-enrique-est-rate-paris-dos-au-mur-a-lexterieur-1014165",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44c39aa4704ea2a1",
-    "published": "2026-12-08T20:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014165/412326/1200-L-aston-villa-psg-le-pari-de-luis-enrique-est-rat-paris-dos-au-mur-l-extrieur.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014165/412326/1200-L-aston-villa-psg-le-pari-de-luis-enrique-est-rat-paris-dos-au-mur-l-extrieur.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50715425",
-      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-      "published": "2026-12-07T18:23:44Z",
-      "score": 0.25,
-      "matched_terms": [
-        "aston",
-        "enrique",
-        "luis",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Ibrahim Mbaye"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T05:10:15.838796+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
