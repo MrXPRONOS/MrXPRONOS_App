@@ -132,7 +132,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -391,7 +391,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -628,7 +628,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -728,7 +728,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -752,7 +752,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T05:34:50+00:00",
+    "published": "2026-12-09T06:06:42+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -769,6 +769,110 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "e9fdd1724f5c5ff9",
+    "title": "Mercato-OM : coup de tonnerre financier à Rome, le transfert de Balerdi menacé ?",
+    "summary": "L'Olympique de Marseille pourrait bien voir le transfert définitif de Leonardo Balerdi à l'AS Roma être menacé par les décisions de l'UEFA.",
+    "summary_short": "L'Olympique de Marseille pourrait bien voir le transfert définitif de Leonardo Balerdi à l'AS Roma être menacé par les décisions de l'UEFA.",
+    "content": "L'Olympique de Marseille pourrait bien voir le transfert définitif de Leonardo Balerdi à l'AS Roma être menacé par les décisions de l'UEFA.",
+    "paragraphs": [
+      "L'Olympique de Marseille pourrait bien voir le transfert définitif de Leonardo Balerdi à l'AS Roma être menacé par les décisions de l'UEFA."
+    ],
+    "key_points": [
+      "L'Olympique de Marseille pourrait bien voir le transfert définitif de Leonardo Balerdi à l'AS Roma être menacé par les décisions de l'UEFA."
+    ],
+    "telegram_summary": "L'Olympique de Marseille pourrait bien voir le transfert définitif de Leonardo Balerdi à l'AS Roma être menacé par les décisions de l'UEFA.",
+    "link": "https://www.onzemondial.com/ligue-1/mercato-om-coup-de-tonnerre-financier-a-rome-le-transfert-de-balerdi-menace-1014078",
+    "source_url": "https://www.onzemondial.com/ligue-1/mercato-om-coup-de-tonnerre-financier-a-rome-le-transfert-de-balerdi-menace-1014078",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9fdd1724f5c5ff9",
+    "published": "2026-12-09T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014078/412303/1200-L-mercato-om-coup-de-tonnerre-financier-rome-le-transfert-de-balerdi-menac.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014078/412303/1200-L-mercato-om-coup-de-tonnerre-financier-rome-le-transfert-de-balerdi-menac.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "1086d258e9c1d964",
+    "title": "Match ce soir : A quelle heure et sur quelle chaîne voir les matchs de foot du jour (09/12/2026) ?",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-09-12-2026-548500.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-09-12-2026-548500.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1086d258e9c1d964",
+    "published": "2026-12-09T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "29b63a0689de0480",
+    "title": "Betis Séville-Côme : chaîne TV, streaming… À quelle heure et où suivre ce duel de Ligue des champions entre les deux sensations de cette édition ?",
+    "summary": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
+    "summary_short": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
+    "content": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition. Avec 12 points chacun, et un jeu attractif, les deux clubs occupent respectivement la 6ème et 3ème place du classement et peuvent nourrir de sérieuses ambitions pour la suite de leur parcours européen.",
+    "paragraphs": [
+      "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition. Avec 12 points chacun, et un jeu attractif, les deux clubs occupent respectivement la 6ème et 3ème place du classement et peuvent nourrir de sérieuses ambitions pour la suite de leur parcours européen."
+    ],
+    "key_points": [
+      "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir.",
+      "Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
+      "Avec 12 points chacun, et un jeu attractif, les deux clubs occupent respectivement la 6ème et 3ème place du classement et peuvent nourrir de sérieuses ambitions pour la suite de leur parcours européen."
+    ],
+    "telegram_summary": "La sixième journée de la phase de ligue de Ligue des champions nous réserve une confrontation particulièrement excitante ce mercredi soir. Le Betis Séville reçoit Côme à 18h45, au stade La Cartuja, pour un duel entre deux formations qui déjouent les pronostics depuis le début de la compétition.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/betis-seville-come-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-edition-1012784",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/betis-seville-come-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-edition-1012784",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29b63a0689de0480",
+    "published": "2026-12-09T05:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012784/411986/1200-L-betis-sville-cme-chane-tv-streaming-quelle-heure-et-o-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-dition.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012784/411986/1200-L-betis-sville-cme-chane-tv-streaming-quelle-heure-et-o-suivre-ce-duel-de-ligue-des-champions-entre-les-deux-sensations-de-cette-dition.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "43c4012b2ef4528a",
@@ -1067,7 +1171,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1301,7 +1405,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1396,7 +1500,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1438,6 +1542,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "67efbd2d6572616b",
+    "title": "Equipe de France : première grande nouvelle pour les Bleues à la Coupe du monde",
+    "summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "summary_short": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "content": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "paragraphs": [
+      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
+    ],
+    "key_points": [
+      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
+    ],
+    "telegram_summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "link": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
+    "source_url": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67efbd2d6572616b",
+    "published": "2026-12-08T22:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "24de8fa12bd9d2cb",
@@ -1495,7 +1633,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1559,7 +1697,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1898,7 +2036,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T05:40:02.940186+00:00"
+      "checked_at": "2026-12-09T06:10:18.705177+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2244,143 +2382,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "8678c56095da1550",
-    "title": "Aston Villa-PSG : Dembélé passe à côté, Vitinha au-dessus, les notes des Parisiens !",
-    "summary": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
-    "summary_short": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
-    "content": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
-    "paragraphs": [
-      "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !"
-    ],
-    "key_points": [
-      "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !"
-    ],
-    "telegram_summary": "Découvrez les notes des joueurs du Paris Saint-Germain après le choc du soir face à Aston Villa !",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-notes-des-parisiens-1014100",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-les-notes-des-parisiens-1014100",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8678c56095da1550",
-    "published": "2026-12-08T21:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014100/412309/1200-L-aston-villa-psg-dembl-passe-ct-vitinha-au-dessus-les-notes-des-parisiens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014100/412309/1200-L-aston-villa-psg-dembl-passe-ct-vitinha-au-dessus-les-notes-des-parisiens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e1497e1650af5e17",
-    "title": "LDC : Aston Villa - PSG : Willian Pacho égalise et sauve Paris (vidéo)",
-    "summary": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
-    "summary_short": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
-    "content": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
-    "paragraphs": [
-      "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC)."
-    ],
-    "key_points": [
-      "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC)."
-    ],
-    "telegram_summary": "Willian Pacho, le défenseur central du PSG, a égalisé dans les dernières minutes face à Aston Villa (J6 LDC).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-willian-pacho-egalise-et-sauve-paris-video-548456.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1497e1650af5e17",
-    "published": "2026-12-08T21:49:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208225046-4141.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208225046-4141.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4cb2ffd67b3086c8",
-    "title": "Droits TV : beIN Sports a discuté d’un possible retour du match du dimanche soir sur Canal+ !",
-    "summary": "À partir de la saison prochaine, et ce, jusqu’en 2032, beIN Sports diffusera à nouveau la Ligue 1. La chaîne qatarie jubile après avoir battu Disney+ en acceptant de verser 300 M€ en moyenne par (…)",
-    "summary_short": "À partir de la saison prochaine, et ce, jusqu’en 2032, beIN Sports diffusera à nouveau la Ligue 1. La chaîne qatarie jubile après avoir battu Disney+ en acceptant de verser 300 M€ en moyenne par (…)",
-    "content": "À partir de la saison prochaine, et ce, jusqu’en 2032, beIN Sports diffusera à nouveau la Ligue 1. La chaîne qatarie jubile après avoir battu Disney+ en acceptant de verser 300 M€ en moyenne par (…)",
-    "paragraphs": [
-      "À partir de la saison prochaine, et ce, jusqu’en 2032, beIN Sports diffusera à nouveau la Ligue 1. La chaîne qatarie jubile après avoir battu Disney+ en acceptant de verser 300 M€ en moyenne par (…)"
-    ],
-    "key_points": [
-      "À partir de la saison prochaine, et ce, jusqu’en 2032, beIN Sports diffusera à nouveau la Ligue 1.",
-      "La chaîne qatarie jubile après avoir battu Disney+ en acceptant de verser 300 M€ en moyenne par (…)"
-    ],
-    "telegram_summary": "À partir de la saison prochaine, et ce, jusqu’en 2032, beIN Sports diffusera à nouveau la Ligue 1. La chaîne qatarie jubile après avoir battu Disney+ en acceptant de verser 300 M€ en moyenne par (…)",
-    "link": "https://www.footmercato.net/a846362249718616436-droits-tv-bein-sports-a-discute-dun-possible-retour-du-match-du-dimanche-soir-sur-canal",
-    "source_url": "https://www.footmercato.net/a846362249718616436-droits-tv-bein-sports-a-discute-dun-possible-retour-du-match-du-dimanche-soir-sur-canal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cb2ffd67b3086c8",
-    "published": "2026-12-08T21:25:28+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxime-saada1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxime-saada1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e5c659741f284747",
-    "title": "Rennes : le successeur de Pouille déjà connu ?",
-    "summary": "Arnaud Pouille ne devrait pas faire de vieux os en tant que président exécutif du Stade rennais, poste qu'il occupe depuis octobre 2024. Son successeur serait tout proche d'être dévoilé.",
-    "summary_short": "Arnaud Pouille ne devrait pas faire de vieux os en tant que président exécutif du Stade rennais, poste qu'il occupe depuis octobre 2024. Son successeur serait tout proche d'être dévoilé.",
-    "content": "Arnaud Pouille ne devrait pas faire de vieux os en tant que président exécutif du Stade rennais, poste qu'il occupe depuis octobre 2024. Son successeur serait tout proche d'être dévoilé.",
-    "paragraphs": [
-      "Arnaud Pouille ne devrait pas faire de vieux os en tant que président exécutif du Stade rennais, poste qu'il occupe depuis octobre 2024. Son successeur serait tout proche d'être dévoilé."
-    ],
-    "key_points": [
-      "Arnaud Pouille ne devrait pas faire de vieux os en tant que président exécutif du Stade rennais, poste qu'il occupe depuis octobre 2024.",
-      "Son successeur serait tout proche d'être dévoilé."
-    ],
-    "telegram_summary": "Arnaud Pouille ne devrait pas faire de vieux os en tant que président exécutif du Stade rennais, poste qu'il occupe depuis octobre 2024. Son successeur serait tout proche d'être dévoilé.",
-    "link": "https://www.onzemondial.com/ligue-1/rennes-le-successeur-de-pouille-deja-connu-1014109",
-    "source_url": "https://www.onzemondial.com/ligue-1/rennes-le-successeur-de-pouille-deja-connu-1014109",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5c659741f284747",
-    "published": "2026-12-08T21:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014109/412311/1200-L-rennes-le-successeur-de-pouille-dj-connu.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014109/412311/1200-L-rennes-le-successeur-de-pouille-dj-connu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
