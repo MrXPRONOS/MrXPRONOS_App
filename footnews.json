@@ -1,5 +1,70 @@
 [
   {
+    "slug": "d085238c1efe049d",
+    "title": "PSG : Luis Enrique après le nul contre Aston Villa : \"Notre pire match en Ligue des Champions\"",
+    "summary": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
+    "summary_short": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
+    "content": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
+    "paragraphs": [
+      "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré."
+    ],
+    "key_points": [
+      "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré."
+    ],
+    "telegram_summary": "Lucide sur la performance de son équipe à Aston Villa (1-1, notes du match), Luis Enrique a reconnu que le manque de précision dans les combinaisons de ses joueurs l'avait agacé et frustré.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-apres-le-nul-contre-aston-villa-notre-pire-match-en-ligue-des-champions-548479.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-apres-le-nul-contre-aston-villa-notre-pire-match-en-ligue-des-champions-548479.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d085238c1efe049d",
+    "published": "2026-12-09T00:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.278,
+      "matched_terms": [
+        "aston",
+        "champions",
+        "enrique",
+        "luis",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "6a4a7b9de5b10b67",
     "title": "« Nous étions la meilleure équipe aujourd’hui » : Goretzka rage après le match nul contre le PSG",
     "summary": "Aston Villa aurait probablement mérité un meilleur sort après le match nul 1-1 concédé contre le PSG. Les hommes d’Unai Emery ont bousculé le club parisien dans les grandes largeurs, avant de se faire (…)",
@@ -83,7 +148,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -250,7 +315,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -522,7 +587,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -622,7 +687,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -646,7 +711,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T00:35:27+00:00",
+    "published": "2026-12-09T01:07:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -663,6 +728,38 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "85622b761b6de5e1",
+    "title": "Qui est Jindrich Trpišovský, coach du Slavia Prague qui a créé la surprise en battant le Bayern Munich en Ligue des champions",
+    "summary": "Contre le Bayern Munich, en plus.",
+    "summary_short": "Contre le Bayern Munich, en plus.",
+    "content": "Contre le Bayern Munich, en plus.",
+    "paragraphs": [
+      "Contre le Bayern Munich, en plus."
+    ],
+    "key_points": [],
+    "telegram_summary": "Contre le Bayern Munich, en plus.",
+    "link": "https://www.sofoot.com/articles/qui-est-jindrich-trpisovsky-coach-du-slavia-prague-qui-a-cree-la-surprise-en-battant-le-bayern-munich-en-ligue-des-champions",
+    "source_url": "https://www.sofoot.com/articles/qui-est-jindrich-trpisovsky-coach-du-slavia-prague-qui-a-cree-la-surprise-en-battant-le-bayern-munich-en-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=85622b761b6de5e1",
+    "published": "2026-12-09T01:00:58+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08234330/15209433.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08234330/15209433.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "559c6f10f313803d",
@@ -721,7 +818,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -955,7 +1052,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1050,7 +1147,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1092,6 +1189,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "67efbd2d6572616b",
+    "title": "Equipe de France : première grande nouvelle pour les Bleues à la Coupe du monde",
+    "summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "summary_short": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "content": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "paragraphs": [
+      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
+    ],
+    "key_points": [
+      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
+    ],
+    "telegram_summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
+    "link": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
+    "source_url": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67efbd2d6572616b",
+    "published": "2026-12-08T22:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "24de8fa12bd9d2cb",
@@ -1149,7 +1280,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1213,7 +1344,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1552,7 +1683,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+      "checked_at": "2026-12-09T01:09:57.832045+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2235,138 +2366,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "2d2ffcb6a4279de8",
-    "title": "LDC : Aston Villa - PSG : les Villans ouvrent le score grâce à Leon Goretzka après un crochet dévastateur sur Vitinha (vidéo)",
-    "summary": "L'ouverture du score d'Aston Villa face au PSG (J6 LDC).",
-    "summary_short": "L'ouverture du score d'Aston Villa face au PSG (J6 LDC).",
-    "content": "L'ouverture du score d'Aston Villa face au PSG (J6 LDC).",
-    "paragraphs": [
-      "L'ouverture du score d'Aston Villa face au PSG (J6 LDC)."
-    ],
-    "key_points": [
-      "L'ouverture du score d'Aston Villa face au PSG (J6 LDC)."
-    ],
-    "telegram_summary": "L'ouverture du score d'Aston Villa face au PSG (J6 LDC).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-les-villans-ouvrent-le-score-grace-a-leon-goretzka-apres-un-crochet-devastateur-sur-vitinha-video-548445.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-aston-villa-psg-les-villans-ouvrent-le-score-grace-a-leon-goretzka-apres-un-crochet-devastateur-sur-vitinha-video-548445.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d2ffcb6a4279de8",
-    "published": "2026-12-08T20:43:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260416222255-7276.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260416222255-7276.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "44c39aa4704ea2a1",
-    "title": "Aston Villa-PSG : le pari de Luis Enrique est raté, Paris dos au mur à l'extérieur !",
-    "summary": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "summary_short": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "content": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "paragraphs": [
-      "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain est en grande difficulté sur la pelouse d'Aston Villa !",
-    "link": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-pari-de-luis-enrique-est-rate-paris-dos-au-mur-a-lexterieur-1014165",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/aston-villa-psg-le-pari-de-luis-enrique-est-rate-paris-dos-au-mur-a-lexterieur-1014165",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44c39aa4704ea2a1",
-    "published": "2026-12-08T20:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014165/412326/1200-L-aston-villa-psg-le-pari-de-luis-enrique-est-rat-paris-dos-au-mur-l-extrieur.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014165/412326/1200-L-aston-villa-psg-le-pari-de-luis-enrique-est-rat-paris-dos-au-mur-l-extrieur.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50715425",
-      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
-      "published": "2026-12-07T18:23:44Z",
-      "score": 0.25,
-      "matched_terms": [
-        "aston",
-        "enrique",
-        "luis",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Ibrahim Mbaye"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T00:40:04.978872+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "7fe77d7897851293",
-    "title": "Droits TV : beIN Sports pourrait faire payer un supplément pour regarder la Ligue 1 !",
-    "summary": "beIN Sports jubile. Engagée dans une bataille financière avec Disney+ pour les droits TV de la Ligue 1, pour la période 2027-2032, la chaîne qatarie a été choisie par la LFP. Pour l’emporter, beIN (…)",
-    "summary_short": "beIN Sports jubile. Engagée dans une bataille financière avec Disney+ pour les droits TV de la Ligue 1, pour la période 2027-2032, la chaîne qatarie a été choisie par la LFP. Pour l’emporter, beIN (…)",
-    "content": "beIN Sports jubile. Engagée dans une bataille financière avec Disney+ pour les droits TV de la Ligue 1, pour la période 2027-2032, la chaîne qatarie a été choisie par la LFP. Pour l’emporter, beIN (…)",
-    "paragraphs": [
-      "beIN Sports jubile. Engagée dans une bataille financière avec Disney+ pour les droits TV de la Ligue 1, pour la période 2027-2032, la chaîne qatarie a été choisie par la LFP. Pour l’emporter, beIN (…)"
-    ],
-    "key_points": [
-      "Engagée dans une bataille financière avec Disney+ pour les droits TV de la Ligue 1, pour la période 2027-2032, la chaîne qatarie a été choisie par la LFP."
-    ],
-    "telegram_summary": "beIN Sports jubile. Engagée dans une bataille financière avec Disney+ pour les droits TV de la Ligue 1, pour la période 2027-2032, la chaîne qatarie a été choisie par la LFP. Pour l’emporter, beIN (…)",
-    "link": "https://www.footmercato.net/a2914142700843070706-droits-tv-bein-sports-pourrait-faire-payer-un-supplement-pour-regarder-la-ligue-1",
-    "source_url": "https://www.footmercato.net/a2914142700843070706-droits-tv-bein-sports-pourrait-faire-payer-un-supplement-pour-regarder-la-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7fe77d7897851293",
-    "published": "2026-12-08T20:39:04+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
