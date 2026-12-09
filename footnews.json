@@ -200,7 +200,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -292,7 +292,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -459,7 +459,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -696,7 +696,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -796,7 +796,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -820,7 +820,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T06:37:03+00:00",
+    "published": "2026-12-09T07:01:22+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -837,6 +837,98 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "1d4302b44427365e",
+    "title": "LDC : VfB Stuttgart - LOSC : les compos probables",
+    "summary": "Découvrez les compos probables de VfB Stuttgart - LOSC.",
+    "summary_short": "Découvrez les compos probables de VfB Stuttgart - LOSC.",
+    "content": "Découvrez les compos probables de VfB Stuttgart - LOSC.",
+    "paragraphs": [
+      "Découvrez les compos probables de VfB Stuttgart - LOSC."
+    ],
+    "key_points": [
+      "Découvrez les compos probables de VfB Stuttgart - LOSC."
+    ],
+    "telegram_summary": "Découvrez les compos probables de VfB Stuttgart - LOSC.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-vfb-stuttgart-losc-les-compos-probables-548490.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-vfb-stuttgart-losc-les-compos-probables-548490.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d4302b44427365e",
+    "published": "2026-12-09T07:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128222845-5528.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128222845-5528.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ae6bfecc2ab4f31d",
+    "title": "LDC : Arsenal - Real Madrid : les compos probables",
+    "summary": "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC).",
+    "summary_short": "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC).",
+    "content": "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC).",
+    "paragraphs": [
+      "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC)."
+    ],
+    "key_points": [
+      "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC)."
+    ],
+    "telegram_summary": "Les compos probables du match entre Arsenal et le Real Madrid (J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-arsenal-real-madrid-les-compos-probables-548393.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-arsenal-real-madrid-les-compos-probables-548393.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ae6bfecc2ab4f31d",
+    "published": "2026-12-09T06:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250408221417-3424.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250408221417-3424.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "92c1dda6b19a9ae2",
@@ -1274,7 +1366,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1353,16 +1445,16 @@
   {
     "slug": "043edeede7cf533c",
     "title": "No protests, but no win - Man Utd continue with baby steps",
-    "summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
-    "summary_short": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
-    "content": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "summary": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "summary_short": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "content": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
     "paragraphs": [
-      "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
+      "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
     ],
     "key_points": [
-      "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
+      "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford."
     ],
-    "telegram_summary": "Manchester United's Champions League game passes off without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
+    "telegram_summary": "Manchester United's Champions League game passes without incident but they are unable to claim a victory against RB Leipzig at Old Trafford.",
     "link": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cmjrep17e71vo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=043edeede7cf533c",
@@ -1508,7 +1600,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1603,7 +1695,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1736,7 +1828,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1800,7 +1892,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2139,7 +2231,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T06:40:51.589688+00:00"
+      "checked_at": "2026-12-09T07:05:23.844704+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2316,71 +2408,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "b6afb13dbd083e74",
-    "title": "Miraculé, le PSG ramène un point d’Aston Villa et reste invaincu en Ligue des champions",
-    "summary": "Le sauveur s’appelait Pacho !",
-    "summary_short": "Le sauveur s’appelait Pacho !",
-    "content": "Le sauveur s’appelait Pacho !",
-    "paragraphs": [
-      "Le sauveur s’appelait Pacho !"
-    ],
-    "key_points": [],
-    "telegram_summary": "Le sauveur s’appelait Pacho !",
-    "link": "https://www.sofoot.com/articles/miracule-le-psg-ramene-un-point-daston-villa-et-reste-invaincu-en-ligue-des-champions",
-    "source_url": "https://www.sofoot.com/articles/miracule-le-psg-ramene-un-point-daston-villa-et-reste-invaincu-en-ligue-des-champions",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6afb13dbd083e74",
-    "published": "2026-12-08T21:54:44+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08225231/15534823.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08225231/15534823.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "a77f72151f2ff6d4",
-    "title": "Le PSG arrache un nul à Aston Villa et dit merci à Pacho !",
-    "summary": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
-    "summary_short": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
-    "content": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
-    "paragraphs": [
-      "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa."
-    ],
-    "key_points": [
-      "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa."
-    ],
-    "telegram_summary": "Au terme d'une soirée compliquée, le Paris Saint-Germain arrache un nul sur la pelouse d'Aston Villa.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-a-aston-villa-et-dit-merci-a-pacho-1014173",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-psg-arrache-un-nul-a-aston-villa-et-dit-merci-a-pacho-1014173",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a77f72151f2ff6d4",
-    "published": "2026-12-08T21:53:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014173/412328/1200-L-le-psg-arrache-un-nul-aston-villa-et-dit-merci-pacho.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014173/412328/1200-L-le-psg-arrache-un-nul-aston-villa-et-dit-merci-pacho.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
