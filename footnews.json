@@ -83,7 +83,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -250,7 +250,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -522,7 +522,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -622,7 +622,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -646,7 +646,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T00:07:08+00:00",
+    "published": "2026-12-09T00:35:27+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -663,6 +663,105 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "559c6f10f313803d",
+    "title": "Si Luis Enrique s’est trompé face à Aston Villa en Ligue des champions, c’est pour mieux avancer lors des phases finales",
+    "summary": "Nuno Mendes ailier gauche, c'est terminé.",
+    "summary_short": "Nuno Mendes ailier gauche, c'est terminé.",
+    "content": "Nuno Mendes ailier gauche, c'est terminé.",
+    "paragraphs": [
+      "Nuno Mendes ailier gauche, c'est terminé."
+    ],
+    "key_points": [
+      "Nuno Mendes ailier gauche, c'est terminé."
+    ],
+    "telegram_summary": "Nuno Mendes ailier gauche, c'est terminé.",
+    "link": "https://www.sofoot.com/articles/si-luis-enrique-sest-trompe-face-a-aston-villa-en-ligue-des-champions-cest-pour-mieux-avancer-lors-des-phases-finales",
+    "source_url": "https://www.sofoot.com/articles/si-luis-enrique-sest-trompe-face-a-aston-villa-en-ligue-des-champions-cest-pour-mieux-avancer-lors-des-phases-finales",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=559c6f10f313803d",
+    "published": "2026-12-09T00:11:05+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09005545/ICONSPORT_381587_0171-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09005545/ICONSPORT_381587_0171-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50715425",
+      "url": "https://www.espn.com/soccer/story/_/id/50715425/psg-aston-villa-ibrahim-mbaye-luis-enrique",
+      "published": "2026-12-07T18:23:44Z",
+      "score": 0.227,
+      "matched_terms": [
+        "aston",
+        "champions",
+        "enrique",
+        "luis",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Ibrahim Mbaye"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "091baa9159986965",
+    "title": "Loss to Barca shows how Man City have fallen behind - and they could fall further",
+    "summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+    "summary_short": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+    "content": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+    "paragraphs": [
+      "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal."
+    ],
+    "key_points": [
+      "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal."
+    ],
+    "telegram_summary": "Manchester City's Champions League defeat at Barcelona highlights how they have fallen behind Europe's elite and that gap could widen depending on the outcome of their financial breaches appeal.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6j9mpvgwd9eo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=091baa9159986965",
+    "published": "2026-12-09T00:07:34+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27cd/live/d8ee4230-f35c-11f1-afd8-5f9a3bc45b86.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27cd/live/d8ee4230-f35c-11f1-afd8-5f9a3bc45b86.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "f2d28d9415207f1f",
@@ -856,7 +955,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -951,7 +1050,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -993,40 +1092,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "67efbd2d6572616b",
-    "title": "Equipe de France : première grande nouvelle pour les Bleues à la Coupe du monde",
-    "summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "summary_short": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "content": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "paragraphs": [
-      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
-    ],
-    "key_points": [
-      "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil."
-    ],
-    "telegram_summary": "Les Bleues ont été placées dans le chapeau 1 en vue du tirage de la phase de groupe de la Coupe du Monde 2027, qui se déroulera au Brésil.",
-    "link": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
-    "source_url": "https://www.onzemondial.com/ligue-1/equipe-de-france-premiere-grande-nouvelle-pour-les-bleues-a-la-coupe-du-monde-1013982",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67efbd2d6572616b",
-    "published": "2026-12-08T22:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013982/412281/1200-L-equipe-de-france-premire-grande-nouvelle-pour-les-bleues-la-coupe-du-monde.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "24de8fa12bd9d2cb",
@@ -1084,7 +1149,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1148,7 +1213,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1487,7 +1552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2267,7 +2332,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T00:10:04.606619+00:00"
+      "checked_at": "2026-12-09T00:40:04.978872+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2308,39 +2373,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "fbacf2da561b41d8",
-    "title": "LOSC : Le groupe lillois retenu par Davide Ancelotti pour le match de LDC face au VfB Stuttgart",
-    "summary": "Le groupe du LOSC pour le match face au VfB Stuttgart (J6 LDC).",
-    "summary_short": "Le groupe du LOSC pour le match face au VfB Stuttgart (J6 LDC).",
-    "content": "Le groupe du LOSC pour le match face au VfB Stuttgart (J6 LDC).",
-    "paragraphs": [
-      "Le groupe du LOSC pour le match face au VfB Stuttgart (J6 LDC)."
-    ],
-    "key_points": [
-      "Le groupe du LOSC pour le match face au VfB Stuttgart (J6 LDC)."
-    ],
-    "telegram_summary": "Le groupe du LOSC pour le match face au VfB Stuttgart (J6 LDC).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-le-groupe-lillois-retenu-par-davide-ancelotti-pour-le-match-de-ldc-face-au-vfb-stuttgart-548444.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-le-groupe-lillois-retenu-par-davide-ancelotti-pour-le-match-de-ldc-face-au-vfb-stuttgart-548444.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fbacf2da561b41d8",
-    "published": "2026-12-08T20:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164042-8778.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164042-8778.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
