@@ -139,7 +139,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.235,
       "matched_terms": [
         "arsenal",
@@ -162,7 +162,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -203,7 +203,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.2,
       "matched_terms": [
         "arsenal",
@@ -226,7 +226,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -512,6 +512,442 @@
     "quality_score": 90
   },
   {
+    "slug": "7459bf0df7ffdf5c",
+    "title": "RC Lens : Didier Digard très fier de ses joueurs après le récital lensois face au FK Bodø/Glimt",
+    "summary": "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…",
+    "summary_short": "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…",
+    "content": "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…",
+    "paragraphs": [
+      "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…"
+    ],
+    "key_points": [
+      "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…"
+    ],
+    "telegram_summary": "Très satisfait de la victoire de son équipe, le RC Lens, face au FK Bodø/Glimt ce mercredi 9 décembre (4-0, J6 Ligue des Champions), Didier Digard, l'entraîneur des Sang-et-Or, est apparu très fier…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-tres-fier-de-ses-joueurs-apres-le-recital-lensois-face-au-fk-bodo-glimt-548611.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-tres-fier-de-ses-joueurs-apres-le-recital-lensois-face-au-fk-bodo-glimt-548611.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7459bf0df7ffdf5c",
+    "published": "2026-12-09T22:36:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a01e0770fcb2dbac",
+    "title": "LOSC : Les mots pleins d'espoir de Davide Ancelotti après le précieux succès face à Stuttgart",
+    "summary": "La réaction de Davide Ancelotti après le petit succès contre Stuttgart.",
+    "summary_short": "La réaction de Davide Ancelotti après le petit succès contre Stuttgart.",
+    "content": "La réaction de Davide Ancelotti après le petit succès contre Stuttgart.",
+    "paragraphs": [
+      "La réaction de Davide Ancelotti après le petit succès contre Stuttgart."
+    ],
+    "key_points": [
+      "La réaction de Davide Ancelotti après le petit succès contre Stuttgart."
+    ],
+    "telegram_summary": "La réaction de Davide Ancelotti après le petit succès contre Stuttgart.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-les-mots-pleins-d-espoir-de-davide-ancelotti-apres-le-precieux-succes-face-a-stuttgart-548610.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-les-mots-pleins-d-espoir-de-davide-ancelotti-apres-le-precieux-succes-face-a-stuttgart-548610.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a01e0770fcb2dbac",
+    "published": "2026-12-09T22:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164047-3712.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164047-3712.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b4feb95a0dccf162",
+    "title": "Lille : Davide Ancelotti croit à la qualification",
+    "summary": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
+    "summary_short": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
+    "content": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
+    "paragraphs": [
+      "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)"
+    ],
+    "key_points": [
+      "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC.",
+      "Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)"
+    ],
+    "telegram_summary": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
+    "link": "https://www.footmercato.net/a2894266749416897348-lille-davide-ancelotti-croit-a-la-qualification",
+    "source_url": "https://www.footmercato.net/a2894266749416897348-lille-davide-ancelotti-croit-a-la-qualification",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4feb95a0dccf162",
+    "published": "2026-12-09T22:34:14+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e11a1c5cd3463a56",
+    "title": "Real Madrid : José Mourinho savoure la démonstration face à Arsenal",
+    "summary": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
+    "summary_short": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
+    "content": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
+    "paragraphs": [
+      "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions."
+    ],
+    "telegram_summary": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
+    "link": "https://www.footmercato.net/a6347946541047424634-real-madrid-jose-mourinho-savoure-la-demonstration-face-a-arsenal",
+    "source_url": "https://www.footmercato.net/a6347946541047424634-real-madrid-jose-mourinho-savoure-la-demonstration-face-a-arsenal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e11a1c5cd3463a56",
+    "published": "2026-12-09T22:34:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinho-angry.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinho-angry.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50673839",
+      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
+      "published": "2026-12-03T10:46:25Z",
+      "score": 0.286,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "362f1fa432b454b5",
+    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
+    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "paragraphs": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "key_points": [
+      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
+    ],
+    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
+    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
+    "published": "2026-12-09T22:31:57+00:00",
+    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "f9547f9382c8c5af",
+    "title": "Ligue des Champions : Florian Thauvin, une soirée de folie pour laver l’affront",
+    "summary": "Héros de la victoire lensoise face à Bodo/Glimt avec deux buts et deux passes décisives, Florian Thauvin a tiré un trait sur son passé récent en Ligue des Champions, entre l’humiliation à Côme et (…)",
+    "summary_short": "Héros de la victoire lensoise face à Bodo/Glimt avec deux buts et deux passes décisives, Florian Thauvin a tiré un trait sur son passé récent en Ligue des Champions, entre l’humiliation à Côme et (…)",
+    "content": "Héros de la victoire lensoise face à Bodo/Glimt avec deux buts et deux passes décisives, Florian Thauvin a tiré un trait sur son passé récent en Ligue des Champions, entre l’humiliation à Côme et (…)",
+    "paragraphs": [
+      "Héros de la victoire lensoise face à Bodo/Glimt avec deux buts et deux passes décisives, Florian Thauvin a tiré un trait sur son passé récent en Ligue des Champions, entre l’humiliation à Côme et (…)"
+    ],
+    "key_points": [
+      "Héros de la victoire lensoise face à Bodo/Glimt avec deux buts et deux passes décisives, Florian Thauvin a tiré un trait sur son passé récent en Ligue des Champions, entre l’humiliation à Côme et (…)"
+    ],
+    "telegram_summary": "Héros de la victoire lensoise face à Bodo/Glimt avec deux buts et deux passes décisives, Florian Thauvin a tiré un trait sur son passé récent en Ligue des Champions, entre l’humiliation à Côme et (…)",
+    "link": "https://www.footmercato.net/a6058586175854256264-ligue-des-champions-florian-thauvin-une-soiree-de-folie-pour-laver-laffront",
+    "source_url": "https://www.footmercato.net/a6058586175854256264-ligue-des-champions-florian-thauvin-une-soiree-de-folie-pour-laver-laffront",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9547f9382c8c5af",
+    "published": "2026-12-09T22:31:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thauvin-6a89d72bce3d0.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thauvin-6a89d72bce3d0.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5830933f86f57b89",
+    "title": "Algérie : le nouveau pétage de plomb de Jamel Belmadi contre un arbitre",
+    "summary": "Jamel Belmadi, l'ancien sélectionneur de l'Algérie, a une nouvelle fois totalement perdu ses nerfs sur son banc.",
+    "summary_short": "Jamel Belmadi, l'ancien sélectionneur de l'Algérie, a une nouvelle fois totalement perdu ses nerfs sur son banc.",
+    "content": "Jamel Belmadi, l'ancien sélectionneur de l'Algérie, a une nouvelle fois totalement perdu ses nerfs sur son banc.",
+    "paragraphs": [
+      "Jamel Belmadi, l'ancien sélectionneur de l'Algérie, a une nouvelle fois totalement perdu ses nerfs sur son banc."
+    ],
+    "key_points": [
+      "Jamel Belmadi, l'ancien sélectionneur de l'Algérie, a une nouvelle fois totalement perdu ses nerfs sur son banc."
+    ],
+    "telegram_summary": "Jamel Belmadi, l'ancien sélectionneur de l'Algérie, a une nouvelle fois totalement perdu ses nerfs sur son banc.",
+    "link": "https://www.onzemondial.com/can/algerie-le-nouveau-petage-de-plomb-de-jamel-belmadi-contre-un-arbitre-1014400",
+    "source_url": "https://www.onzemondial.com/can/algerie-le-nouveau-petage-de-plomb-de-jamel-belmadi-contre-un-arbitre-1014400",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5830933f86f57b89",
+    "published": "2026-12-09T22:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014400/412384/1200-L-algrie-le-nouveau-ptage-de-plomb-de-jamel-belmadi-contre-un-arbitre.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014400/412384/1200-L-algrie-le-nouveau-ptage-de-plomb-de-jamel-belmadi-contre-un-arbitre.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "2cbc787c3ede6a71",
+    "title": "RC Lens : La très belle réaction de Florian Thauvin après sa prestation phénoménale face au FK Bodø/Glimt",
+    "summary": "Florian Thauvin s'est exprimé après l'énorme succès du RC Lens face au FK Bodø/Glimt.",
+    "summary_short": "Florian Thauvin s'est exprimé après l'énorme succès du RC Lens face au FK Bodø/Glimt.",
+    "content": "Florian Thauvin s'est exprimé après l'énorme succès du RC Lens face au FK Bodø/Glimt.",
+    "paragraphs": [
+      "Florian Thauvin s'est exprimé après l'énorme succès du RC Lens face au FK Bodø/Glimt."
+    ],
+    "key_points": [
+      "Florian Thauvin s'est exprimé après l'énorme succès du RC Lens face au FK Bodø/Glimt."
+    ],
+    "telegram_summary": "Florian Thauvin s'est exprimé après l'énorme succès du RC Lens face au FK Bodø/Glimt.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-tres-belle-reaction-de-florian-thauvin-apres-sa-prestation-phenomenale-face-au-fk-bodo-glimt-548605.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-tres-belle-reaction-de-florian-thauvin-apres-sa-prestation-phenomenale-face-au-fk-bodo-glimt-548605.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2cbc787c3ede6a71",
+    "published": "2026-12-09T22:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209224108-8413.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209224108-8413.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9662f8957ec02440",
+    "title": "Liverpool stunned as Porto fight back to win at Anfield",
+    "summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
+    "summary_short": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
+    "content": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
+    "paragraphs": [
+      "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League."
+    ],
+    "key_points": [
+      "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League."
+    ],
+    "telegram_summary": "Porto score two late goals to pull off a brilliant comeback and take all three points against Liverpool in the Champions League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9662f8957ec02440",
+    "published": "2026-12-09T22:26:09+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eba7/live/eae553d0-f41e-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eba7/live/eae553d0-f41e-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "1000a236ada7666c",
+    "title": "Arsenal - Real Madrid : \"Mourinho nous a dis \"No comment\" à la mi-temps\", Konaté raconte la réaction géniale de Mourinho",
+    "summary": "Ibrahima Konaté a livré une réaction géniale à l'issue du choc entre Arsenal et le Real Madrid.",
+    "summary_short": "Ibrahima Konaté a livré une réaction géniale à l'issue du choc entre Arsenal et le Real Madrid.",
+    "content": "Ibrahima Konaté a livré une réaction géniale à l'issue du choc entre Arsenal et le Real Madrid.",
+    "paragraphs": [
+      "Ibrahima Konaté a livré une réaction géniale à l'issue du choc entre Arsenal et le Real Madrid."
+    ],
+    "key_points": [
+      "Ibrahima Konaté a livré une réaction géniale à l'issue du choc entre Arsenal et le Real Madrid."
+    ],
+    "telegram_summary": "Ibrahima Konaté a livré une réaction géniale à l'issue du choc entre Arsenal et le Real Madrid.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-mourinho-nous-a-dis-no-comment-a-la-mi-temps-konate-raconte-la-reaction-geniale-de-mourinho-1014435",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-mourinho-nous-a-dis-no-comment-a-la-mi-temps-konate-raconte-la-reaction-geniale-de-mourinho-1014435",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1000a236ada7666c",
+    "published": "2026-12-09T22:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014435/412393/1200-L-arsenal-real-madrid-mourinho-nous-a-dis-no-comment-la-mi-temps-konat-raconte-la-raction-gniale-de-mourinho.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014435/412393/1200-L-arsenal-real-madrid-mourinho-nous-a-dis-no-comment-la-mi-temps-konat-raconte-la-raction-gniale-de-mourinho.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9e8ac0e143e20fa3",
+    "title": "Porté par un immense Florian Thauvin, le RC Lens signe contre Bodo/Glimt le plus large succès de son histoire en Ligue des champions",
+    "summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "summary_short": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "content": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "paragraphs": [
+      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+    ],
+    "key_points": [
+      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
+    ],
+    "telegram_summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e8ac0e143e20fa3",
+    "published": "2026-12-09T22:23:11+00:00",
+    "image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "c359ff9c294b29ba",
+    "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
+    "summary": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.",
+    "summary_short": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.",
+    "content": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.",
+    "paragraphs": [
+      "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League."
+    ],
+    "key_points": [
+      "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League."
+    ],
+    "telegram_summary": "Maximilian Beier scores a stoppage-time winner for Borussia Dortmund as they come from behind to beat Inter Milan 2-1 in the Champions League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c359ff9c294b29ba",
+    "published": "2026-12-09T22:21:31+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848c/live/d81af3f0-f41d-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/848c/live/d81af3f0-f41d-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "e699b712f3169746",
     "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
     "summary": "Real Madrid score four first-half goals to win a Champions League thriller at Emirates Stadium as Arsenal's winless run extends to six games.",
@@ -569,7 +1005,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -662,7 +1098,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -724,47 +1160,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "So Foot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "362f1fa432b454b5",
-    "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
-    "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "summary_short": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "content": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "paragraphs": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
-    ],
-    "key_points": [
-      "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham."
-    ],
-    "telegram_summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
-    "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T22:14:28+00:00",
-    "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "e5332d91c06e963c",
@@ -799,74 +1201,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "9e8ac0e143e20fa3",
-    "title": "Porté par un immense Florian Thauvin, le RC Lens signe contre Bodo/Glimt le plus large succès de son histoire en Ligue des champions",
-    "summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "summary_short": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "content": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "paragraphs": [
-      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
-    ],
-    "key_points": [
-      "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0)."
-    ],
-    "telegram_summary": "Les Sang et Or ont décroché face aux Norvégiens leur deuxième succès européen de la saison, mercredi soir (4-0), alors que le Losc s'est également imposé face à Stuttgart (1-0).",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e8ac0e143e20fa3",
-    "published": "2026-12-09T22:09:51+00:00",
-    "image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/Ui7GPUmI3cc0pRlbYrvxZFwb1TA/0x220:3369x2115/432x243/filters:format(jpg)/2026/12/09/6b19c4bda319d599914659.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "b26b1a7e0aeb1c22",
-    "title": "Hojlund and De Bruyne score as Napoli seal vital win against Brugge",
-    "summary": "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League.",
-    "summary_short": "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League.",
-    "content": "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League.",
-    "paragraphs": [
-      "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League."
-    ],
-    "key_points": [
-      "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League."
-    ],
-    "telegram_summary": "An early goal from Rasmus Hojlund and a late penalty from Kevin de Bruyne secures a vital win for Napoli as they beat Club Brugge 2-1 to boost their chances of reaching the knockout stages of the Champions League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cm1j67klpg04o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b26b1a7e0aeb1c22",
-    "published": "2026-12-09T22:08:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1e7/live/7a23df50-f35f-11f1-99a1-253766e7ad8b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a1e7/live/7a23df50-f35f-11f1-99a1-253766e7ad8b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "abe185803298bae1",
@@ -919,7 +1253,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -980,7 +1314,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1055,7 +1389,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.222,
       "matched_terms": [
         "arsenal",
@@ -1078,7 +1412,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1156,70 +1490,6 @@
     "quality_score": 92
   },
   {
-    "slug": "1ebf271c12772738",
-    "title": "'Arsenal absolutely stunned!' Real Madrid score twice inside four minutes",
-    "summary": "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League.",
-    "summary_short": "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League.",
-    "content": "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League.",
-    "paragraphs": [
-      "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League."
-    ],
-    "key_points": [
-      "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League."
-    ],
-    "telegram_summary": "Kylian Mbappe and Yan Diomande fire Real Madrid two goals up in the opening four minutes as they take on Arsenal in the Champions League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cx4gnvn9ddzro?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ebf271c12772738",
-    "published": "2026-12-09T21:59:44+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a74f/live/8e26c120-f40e-11f1-8195-9b194497d3ab.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a74f/live/8e26c120-f40e-11f1-8195-9b194497d3ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
-      "score": 0.235,
-      "matched_terms": [
-        "arsenal",
-        "four",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "957ca5dce3706486",
     "title": "Barcelona strike late to beat Manchester City",
     "summary": "Raphinha scores late winner for Barcelona as they edge past Manchester City 2-1 at the Camp Nou, to make it five wins from six in the league phase of the Champions League.",
@@ -1270,7 +1540,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1363,7 +1633,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1404,7 +1674,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.211,
       "matched_terms": [
         "arsenal",
@@ -1427,7 +1697,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1506,16 +1776,16 @@
   {
     "slug": "ed5d531b8d8e58d8",
     "title": "Ligue des champions : Lille enchaîne en faisant tomber Stuttgart à l’extérieur grâce à Ayase Ueda",
-    "summary": "L'espoir d'une qualification renaît.",
-    "summary_short": "L'espoir d'une qualification renaît.",
-    "content": "L'espoir d'une qualification renaît.",
+    "summary": "L’espoir d’une qualification renaît.",
+    "summary_short": "L’espoir d’une qualification renaît.",
+    "content": "L’espoir d’une qualification renaît.",
     "paragraphs": [
-      "L'espoir d'une qualification renaît."
+      "L’espoir d’une qualification renaît."
     ],
     "key_points": [
-      "L'espoir d'une qualification renaît."
+      "L’espoir d’une qualification renaît."
     ],
-    "telegram_summary": "L'espoir d'une qualification renaît.",
+    "telegram_summary": "L’espoir d’une qualification renaît.",
     "link": "https://www.sofoot.com/breves/ligue-des-champions-lille-enchaine-en-faisant-tomber-stuttgart-a-lexterieur-grace-a-ayase-ueda",
     "source_url": "https://www.sofoot.com/breves/ligue-des-champions-lille-enchaine-en-faisant-tomber-stuttgart-a-lexterieur-grace-a-ayase-ueda",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed5d531b8d8e58d8",
@@ -1574,14 +1844,14 @@
   {
     "slug": "6ca8fbb17aef4289",
     "title": "Dans la folie, le Real Madrid de Kylian Mbappé foudroie Arsenal, vice-champion d’Europe",
-    "summary": "Quelle soirée.",
-    "summary_short": "Quelle soirée.",
-    "content": "Quelle soirée.",
+    "summary": "Une fois de plus, what a night !",
+    "summary_short": "Une fois de plus, what a night !",
+    "content": "Une fois de plus, what a night !",
     "paragraphs": [
-      "Quelle soirée."
+      "Une fois de plus, what a night !"
     ],
     "key_points": [],
-    "telegram_summary": "Quelle soirée.",
+    "telegram_summary": "Une fois de plus, what a night !",
     "link": "https://www.sofoot.com/articles/dans-la-folie-le-real-madrid-de-kylian-mbappe-foudroie-arsenal-vice-champion-deurope",
     "source_url": "https://www.sofoot.com/articles/dans-la-folie-le-real-madrid-de-kylian-mbappe-foudroie-arsenal-vice-champion-deurope",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ca8fbb17aef4289",
@@ -1602,7 +1872,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.235,
       "matched_terms": [
         "arsenal",
@@ -1625,7 +1895,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1904,7 +2174,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.222,
       "matched_terms": [
         "arsenal",
@@ -1927,7 +2197,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2070,7 +2340,7 @@
       "source": "ESPN News API",
       "article_id": "50734545",
       "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:07:33Z",
+      "published": "2026-12-09T22:24:13Z",
       "score": 0.222,
       "matched_terms": [
         "arsenal",
@@ -2093,7 +2363,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:21:40.999783+00:00"
+      "checked_at": "2026-12-09T22:40:30.146801+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2197,283 +2467,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Polémique",
     "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "27f1040d904c9a28",
-    "title": "Stade Rennais : Boulaye Dia : \"Des choses qu'on ne peut pas maîtriser\"",
-    "summary": "Boulaye Dia, l'attaquant de Rennes, évoque l'incertitude qui règne autour du poste d'entraîneur et de l'intérim de Sébastien Tambouret, à l'heure d'affronter le Dinamo Zagreb ce jeudi en Ligue Europa.",
-    "summary_short": "Boulaye Dia, l'attaquant de Rennes, évoque l'incertitude qui règne autour du poste d'entraîneur et de l'intérim de Sébastien Tambouret, à l'heure d'affronter le Dinamo Zagreb ce jeudi en Ligue Europa.",
-    "content": "Boulaye Dia, l'attaquant de Rennes, évoque l'incertitude qui règne autour du poste d'entraîneur et de l'intérim de Sébastien Tambouret, à l'heure d'affronter le Dinamo Zagreb ce jeudi en Ligue Europa.",
-    "paragraphs": [
-      "Boulaye Dia, l'attaquant de Rennes, évoque l'incertitude qui règne autour du poste d'entraîneur et de l'intérim de Sébastien Tambouret, à l'heure d'affronter le Dinamo Zagreb ce jeudi en Ligue Europa."
-    ],
-    "key_points": [
-      "Boulaye Dia, l'attaquant de Rennes, évoque l'incertitude qui règne autour du poste d'entraîneur et de l'intérim de Sébastien Tambouret, à l'heure d'affronter le Dinamo Zagreb ce jeudi en Ligue Europa."
-    ],
-    "telegram_summary": "Boulaye Dia, l'attaquant de Rennes, évoque l'incertitude qui règne autour du poste d'entraîneur et de l'intérim de Sébastien Tambouret, à l'heure d'affronter le Dinamo Zagreb ce jeudi en Ligue Europa.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-boulaye-dia-des-choses-qu-on-ne-peut-pas-maitriser-548590.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-boulaye-dia-des-choses-qu-on-ne-peut-pas-maitriser-548590.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27f1040d904c9a28",
-    "published": "2026-12-09T20:35:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hfS9g1h6Rnmu9p_yN/x480",
-    "source_image": "https://s2.dmcdn.net/v/hfS9g1h6Rnmu9p_yN/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d6bc59f06feccfb9",
-    "title": "Ligue des Champions : le second but exceptionnel de Kylian Mbappé",
-    "summary": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
-    "summary_short": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
-    "content": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !\nKYLIAN MBAPPÉ VA TROP VITE POUR (…)",
-    "paragraphs": [
-      "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
-      "KYLIAN MBAPPÉ VA TROP VITE POUR (…)"
-    ],
-    "key_points": [
-      "Ce choc entre Arsenal et le Real Madrid est parti très fort.",
-      "Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé.",
-      "KYLIAN MBAPPÉ VA TROP VITE POUR (…)"
-    ],
-    "telegram_summary": "Ce choc entre Arsenal et le Real Madrid est parti très fort. Après 20 minutes de jeu, la Casa Blanca mène déjà 3-1 avec ce nouveau but de Kylian Mbappé. Et quel but !",
-    "link": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
-    "source_url": "https://www.footmercato.net/a1851009784952872707-ligue-des-champions-le-second-but-exceptionnel-de-kylian-mbappe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6bc59f06feccfb9",
-    "published": "2026-12-09T20:28:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-6b19b8b88ad15.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-6b19b8b88ad15.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6a5e08d05040d39a",
-    "title": "Mercato : Aït-Nouri dans le viseur de deux géants italiens",
-    "summary": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
-    "summary_short": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
-    "content": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
-    "paragraphs": [
-      "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver."
-    ],
-    "key_points": [
-      "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver."
-    ],
-    "telegram_summary": "Mis au placard, le latéral gauche algérien de 25 ans pourrait quitter Manchester City dès cet hiver.",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-ait-nouri-dans-le-viseur-de-deux-geants-italiens-1014366",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-ait-nouri-dans-le-viseur-de-deux-geants-italiens-1014366",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a5e08d05040d39a",
-    "published": "2026-12-09T20:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014366/412376/1200-L-mercato-at-nouri-dans-le-viseur-de-deux-gants-italiens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014366/412376/1200-L-mercato-at-nouri-dans-le-viseur-de-deux-gants-italiens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5a4b802aea43a4ad",
-    "title": "VIDEO - Le début de match totalement dingue du Real contre Arsenal, Mbappé et Diomande buteurs en 4 minutes !",
-    "summary": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
-    "summary_short": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
-    "content": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
-    "paragraphs": [
-      "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid."
-    ],
-    "key_points": [
-      "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid."
-    ],
-    "telegram_summary": "Arsenal est mené après moins de cinq minutes de jeu contre le Real Madrid.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/video-le-debut-de-match-totalement-dingue-du-real-contre-arsenal-mbappe-et-diomande-buteurs-en-4-minutes-1014415",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/video-le-debut-de-match-totalement-dingue-du-real-contre-arsenal-mbappe-et-diomande-buteurs-en-4-minutes-1014415",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a4b802aea43a4ad",
-    "published": "2026-12-09T20:11:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014415/412388/1200-L-video-le-dbut-de-match-totalement-dingue-du-real-contre-arsenal-mbapp-et-diomande-buteurs-en-4-minutes.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014415/412388/1200-L-video-le-dbut-de-match-totalement-dingue-du-real-contre-arsenal-mbapp-et-diomande-buteurs-en-4-minutes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "9535ed1cd072c672",
-    "title": "Buzz : Laurent Blanc lève enfin le voile sur son mystérieux échange avec Cristiano Ronaldo en 2015",
-    "summary": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
-    "summary_short": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
-    "content": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
-    "paragraphs": [
-      "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+."
-    ],
-    "key_points": [
-      "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+."
-    ],
-    "telegram_summary": "Laurent Blanc a enfin révélé ce que lui a dit Cristiano Ronaldo dans une interview accordée à Canal+.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-buzz-laurent-blanc-leve-enfin-le-voile-sur-son-mysterieux-echange-avec-cristiano-ronaldo-en-2015-548582.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-buzz-laurent-blanc-leve-enfin-le-voile-sur-son-mysterieux-echange-avec-cristiano-ronaldo-en-2015-548582.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9535ed1cd072c672",
-    "published": "2026-12-09T20:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260706215412-8314.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260706215412-8314.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "edbf2e13b8a0d835",
-    "title": "Ligue des Champions : le golazo de Kylian Mbappé après 90 secondes",
-    "summary": "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions. La faute à un très bon mouvement collectif conclu par (…)",
-    "summary_short": "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions. La faute à un très bon mouvement collectif conclu par (…)",
-    "content": "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions. La faute à un très bon mouvement collectif conclu par (…)",
-    "paragraphs": [
-      "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions. La faute à un très bon mouvement collectif conclu par (…)"
-    ],
-    "key_points": [
-      "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions.",
-      "La faute à un très bon mouvement collectif conclu par (…)"
-    ],
-    "telegram_summary": "90 secondes de jeu à l’Emirates Stadium et le Real Madrid mène déjà 1-0 sur la pelouse d’Arsenal dans cette 6e journée de Ligue des Champions. La faute à un très bon mouvement collectif conclu par (…)",
-    "link": "https://www.footmercato.net/a5731225321867329614-ligue-des-champions-le-golazo-de-kylian-mbappe-apres-90-secondes",
-    "source_url": "https://www.footmercato.net/a5731225321867329614-ligue-des-champions-le-golazo-de-kylian-mbappe-apres-90-secondes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edbf2e13b8a0d835",
-    "published": "2026-12-09T20:08:54+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomandembappe.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomandembappe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f25adf3e2d326dad",
-    "title": "VIDEO - INSOLITE : quand un coéquipier est dégoûté de marquer à la place de Cristiano Ronaldo",
-    "summary": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
-    "summary_short": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
-    "content": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
-    "paragraphs": [
-      "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo."
-    ],
-    "key_points": [
-      "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa.",
-      "Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo."
-    ],
-    "telegram_summary": "Un joueur d'Al Nassr a réussi à marquer le troisième but de son équipe ce mardi à l'occasion de la rencontre contre Al-Gharafa. Une scène assez insolite a eu lieu dans la foulée avec Cristiano Ronaldo.",
-    "link": "https://www.onzemondial.com/autres-championnats/video-insolite-quand-un-coequipier-est-degoute-de-marquer-a-la-place-de-cristiano-ronaldo-1014244",
-    "source_url": "https://www.onzemondial.com/autres-championnats/video-insolite-quand-un-coequipier-est-degoute-de-marquer-a-la-place-de-cristiano-ronaldo-1014244",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f25adf3e2d326dad",
-    "published": "2026-12-09T20:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014244/412347/1200-L-video-insolite-quand-un-coquipier-est-dgot-de-marquer-la-place-de-cristiano-ronaldo.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014244/412347/1200-L-video-insolite-quand-un-coquipier-est-dgot-de-marquer-la-place-de-cristiano-ronaldo.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "4e6d78033a0fd923",
-    "title": "PSG : Nasser Al-Khelaïfi a reçu un nouveau prix récompensant son travail à la tête du PSG",
-    "summary": "Lors de la 22ème édition des BFM Business Awards, organisée ce mardi 8 décembre au Palais Brongniart, à Paris, le président du Paris Saint-Germain, Nasser Al-Khelaïfi, s'est vu remettre le Prix du…",
-    "summary_short": "Lors de la 22ème édition des BFM Business Awards, organisée ce mardi 8 décembre au Palais Brongniart, à Paris, le président du Paris Saint-Germain, Nasser Al-Khelaïfi, s'est vu remettre le Prix du…",
-    "content": "Lors de la 22ème édition des BFM Business Awards, organisée ce mardi 8 décembre au Palais Brongniart, à Paris, le président du Paris Saint-Germain, Nasser Al-Khelaïfi, s'est vu remettre le Prix du…",
-    "paragraphs": [
-      "Lors de la 22ème édition des BFM Business Awards, organisée ce mardi 8 décembre au Palais Brongniart, à Paris, le président du Paris Saint-Germain, Nasser Al-Khelaïfi, s'est vu remettre le Prix du…"
-    ],
-    "key_points": [
-      "Lors de la 22ème édition des BFM Business Awards, organisée ce mardi 8 décembre au Palais Brongniart, à Paris, le président du Paris Saint-Germain, Nasser Al-Khelaïfi, s'est vu remettre le Prix du…"
-    ],
-    "telegram_summary": "Lors de la 22ème édition des BFM Business Awards, organisée ce mardi 8 décembre au Palais Brongniart, à Paris, le président du Paris Saint-Germain, Nasser Al-Khelaïfi, s'est vu remettre le Prix du…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-nasser-al-khelaifi-a-recu-un-nouveau-prix-recompensant-son-travail-a-la-tete-du-psg-548578.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-nasser-al-khelaifi-a-recu-un-nouveau-prix-recompensant-son-travail-a-la-tete-du-psg-548578.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e6d78033a0fd923",
-    "published": "2026-12-09T19:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164313-4803.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164313-4803.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
