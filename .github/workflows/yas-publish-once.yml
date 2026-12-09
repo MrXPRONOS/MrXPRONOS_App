@@ -1,4 +1,5 @@
 name: Publication Yas App manuelle
+
 on:
   workflow_dispatch:
     inputs:
@@ -9,15 +10,18 @@ on:
         type: choice
         options: ['1', '2', '3']
       dry_run:
-        description: "Vérifier sans envoyer sur Telegram"
+        description: "Prévisualiser sans publier sur Telegram"
         required: true
-        default: false
+        default: true
         type: boolean
+
 permissions:
   contents: read
+
 concurrency:
   group: yas-publication-mrxpronosfr
   cancel-in-progress: false
+
 jobs:
   publish:
     if: github.ref == 'refs/heads/main'
@@ -31,19 +35,12 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m pip install 'requests>=2.32,<3'
-      - name: Restaurer et vérifier le pack
-        run: |
-          set -euo pipefail
-          cat campaigns/yas/pack/part-* > "$RUNNER_TEMP/yas.zip"
-          echo "d1a59f0cb0a9939964ec0bdd195d8352e2615a1cec7479da794fde23977bbfa0  $RUNNER_TEMP/yas.zip" | sha256sum -c -
-          unzip -t "$RUNNER_TEMP/yas.zip"
-          unzip -q "$RUNNER_TEMP/yas.zip" 'campaigns/yas/*' -d "$RUNNER_TEMP/yas-release"
-          cp campaigns/yas/publish.py "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py"
-          python "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py" --dry-run
+      - name: Installer la dépendance
+        run: python -m pip install 'requests>=2.32,<3'
+      - name: Vérifier les fichiers et prévisualiser
+        run: python campaigns/yas/publish.py --from-step "${{ inputs.from_step }}" --dry-run
       - name: Publier sur @mrxpronosfr
         if: ${{ !inputs.dry_run }}
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          FROM_STEP: ${{ inputs.from_step }}
-        run: python "$RUNNER_TEMP/yas-release/campaigns/yas/publish.py" --from-step "$FROM_STEP"
+        run: python campaigns/yas/publish.py --from-step "${{ inputs.from_step }}"
