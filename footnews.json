@@ -188,7 +188,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T17:41:51.085857+00:00"
+      "checked_at": "2026-12-09T18:10:15.808021+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -280,7 +280,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T17:41:51.085857+00:00"
+      "checked_at": "2026-12-09T18:10:15.808021+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -666,41 +666,6 @@
     "quality_score": 90
   },
   {
-    "slug": "bc6b32cdbea2f862",
-    "title": "\"Le pire match de C1\" selon Luis Enrique ... Le PSG s'est-il totalement raté à Villa Park ?",
-    "summary": "Luis Enrique n'a pas été tendre avec la performance de son équipe au sortir du nul arraché par le PSG à Aston Villa (1-1). Paris a-t-il réellement disputé son pire match de C1 à Birmingham ?",
-    "summary_short": "Luis Enrique n'a pas été tendre avec la performance de son équipe au sortir du nul arraché par le PSG à Aston Villa (1-1). Paris a-t-il réellement disputé son pire match de C1 à Birmingham ?",
-    "content": "Luis Enrique n'a pas été tendre avec la performance de son équipe au sortir du nul arraché par le PSG à Aston Villa (1-1). Paris a-t-il réellement disputé son pire match de C1 à Birmingham ?",
-    "paragraphs": [
-      "Luis Enrique n'a pas été tendre avec la performance de son équipe au sortir du nul arraché par le PSG à Aston Villa (1-1). Paris a-t-il réellement disputé son pire match de C1 à Birmingham ?"
-    ],
-    "key_points": [
-      "Luis Enrique n'a pas été tendre avec la performance de son équipe au sortir du nul arraché par le PSG à Aston Villa (1-1).",
-      "Paris a-t-il réellement disputé son pire match de C1 à Birmingham ?"
-    ],
-    "telegram_summary": "Luis Enrique n'a pas été tendre avec la performance de son équipe au sortir du nul arraché par le PSG à Aston Villa (1-1). Paris a-t-il réellement disputé son pire match de C1 à Birmingham ?",
-    "link": "https://www.onzemondial.com/ligue-des-champions/le-pire-match-de-c1-selon-luis-enrique-le-psg-sest-il-totalement-rate-a-villa-park-1014203",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-pire-match-de-c1-selon-luis-enrique-le-psg-sest-il-totalement-rate-a-villa-park-1014203",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bc6b32cdbea2f862",
-    "published": "2026-12-09T11:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014203/412337/1200-L-le-pire-match-de-c1-selon-luis-enrique-le-psg-s-est-il-totalement-rat-villa-park.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014203/412337/1200-L-le-pire-match-de-c1-selon-luis-enrique-le-psg-s-est-il-totalement-rat-villa-park.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "16a0905fbc085fbf",
     "title": "Le PSG évite la défaite de justesse contre Aston Villa et reste invaincu en Ligue des champions",
     "summary": "Menés pendant plus d'une heure, les Parisiens ont été sauvés par un but de Willian Pacho à la 89e minute, mardi soir, à Birmingham.",
@@ -964,7 +929,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T17:41:51.085857+00:00"
+      "checked_at": "2026-12-09T18:10:15.808021+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -988,7 +953,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T17:41:10+00:00",
+    "published": "2026-12-09T18:08:40+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -1000,6 +965,144 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "ac9cd8fb9d92e6a3",
+    "title": "OL : Vicens veut des recrues, trois joueurs qui pourraient signer cet hiver",
+    "summary": "Carlos Vicens n'a pas caché son envie d'avoir du renfort à l'OL pour le mercato d'hiver. Mais quels joueurs seraient susceptibles d'être attirés par le projet rhodanien ?",
+    "summary_short": "Carlos Vicens n'a pas caché son envie d'avoir du renfort à l'OL pour le mercato d'hiver. Mais quels joueurs seraient susceptibles d'être attirés par le projet rhodanien ?",
+    "content": "Carlos Vicens n'a pas caché son envie d'avoir du renfort à l'OL pour le mercato d'hiver. Mais quels joueurs seraient susceptibles d'être attirés par le projet rhodanien ?",
+    "paragraphs": [
+      "Carlos Vicens n'a pas caché son envie d'avoir du renfort à l'OL pour le mercato d'hiver. Mais quels joueurs seraient susceptibles d'être attirés par le projet rhodanien ?"
+    ],
+    "key_points": [
+      "Carlos Vicens n'a pas caché son envie d'avoir du renfort à l'OL pour le mercato d'hiver.",
+      "Mais quels joueurs seraient susceptibles d'être attirés par le projet rhodanien ?"
+    ],
+    "telegram_summary": "Carlos Vicens n'a pas caché son envie d'avoir du renfort à l'OL pour le mercato d'hiver. Mais quels joueurs seraient susceptibles d'être attirés par le projet rhodanien ?",
+    "link": "https://www.onzemondial.com/ligue-1/ol-vicens-veut-des-recrues-trois-joueurs-qui-pourraient-signer-cet-hiver-1014351",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-vicens-veut-des-recrues-trois-joueurs-qui-pourraient-signer-cet-hiver-1014351",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac9cd8fb9d92e6a3",
+    "published": "2026-12-09T18:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014351/412373/1200-L-ol-vicens-veut-des-recrues-trois-joueurs-qui-pourraient-signer-cet-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014351/412373/1200-L-ol-vicens-veut-des-recrues-trois-joueurs-qui-pourraient-signer-cet-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "fc475c908935955c",
+    "title": "OL, Carlos Vicens : « je n’ai pas de bonnes nouvelles concernant de potentiels retours »",
+    "summary": "Quatorzième du classement de Ligue Europa, l’Olympique Lyonnais reçoit ce jeudi l’Union Saint-Gilloise avec l’objectif de se rapprocher du top 8, synonyme de qualification directe pour les huitièmes (…)",
+    "summary_short": "Quatorzième du classement de Ligue Europa, l’Olympique Lyonnais reçoit ce jeudi l’Union Saint-Gilloise avec l’objectif de se rapprocher du top 8, synonyme de qualification directe pour les huitièmes (…)",
+    "content": "Quatorzième du classement de Ligue Europa, l’Olympique Lyonnais reçoit ce jeudi l’Union Saint-Gilloise avec l’objectif de se rapprocher du top 8, synonyme de qualification directe pour les huitièmes (…)",
+    "paragraphs": [
+      "Quatorzième du classement de Ligue Europa, l’Olympique Lyonnais reçoit ce jeudi l’Union Saint-Gilloise avec l’objectif de se rapprocher du top 8, synonyme de qualification directe pour les huitièmes (…)"
+    ],
+    "key_points": [
+      "Quatorzième du classement de Ligue Europa, l’Olympique Lyonnais reçoit ce jeudi l’Union Saint-Gilloise avec l’objectif de se rapprocher du top 8, synonyme de qualification directe pour les huitièmes (…)"
+    ],
+    "telegram_summary": "Quatorzième du classement de Ligue Europa, l’Olympique Lyonnais reçoit ce jeudi l’Union Saint-Gilloise avec l’objectif de se rapprocher du top 8, synonyme de qualification directe pour les huitièmes (…)",
+    "link": "https://www.footmercato.net/a7135599017908505505-ol-carlos-vicens-je-nai-pas-de-bonnes-nouvelles-concernant-de-potentiels-retours",
+    "source_url": "https://www.footmercato.net/a7135599017908505505-ol-carlos-vicens-je-nai-pas-de-bonnes-nouvelles-concernant-de-potentiels-retours",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fc475c908935955c",
+    "published": "2026-12-09T18:01:01+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/agr.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/agr.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "a227b4c1ace9c273",
+    "title": "Le plan de beIN Sports pour diffuser la Ligue 1",
+    "summary": "En lâchant 300 M€ par saison, beIN Sports a arraché les droits TV de la Ligue 1. Une somme jugée encore trop faible par certains acteurs, mais qui pose quand même un problème de rentabilité à la (…)",
+    "summary_short": "En lâchant 300 M€ par saison, beIN Sports a arraché les droits TV de la Ligue 1. Une somme jugée encore trop faible par certains acteurs, mais qui pose quand même un problème de rentabilité à la (…)",
+    "content": "En lâchant 300 M€ par saison, beIN Sports a arraché les droits TV de la Ligue 1. Une somme jugée encore trop faible par certains acteurs, mais qui pose quand même un problème de rentabilité à la (…)",
+    "paragraphs": [
+      "En lâchant 300 M€ par saison, beIN Sports a arraché les droits TV de la Ligue 1. Une somme jugée encore trop faible par certains acteurs, mais qui pose quand même un problème de rentabilité à la (…)"
+    ],
+    "key_points": [
+      "En lâchant 300 M€ par saison, beIN Sports a arraché les droits TV de la Ligue 1.",
+      "Une somme jugée encore trop faible par certains acteurs, mais qui pose quand même un problème de rentabilité à la (…)"
+    ],
+    "telegram_summary": "En lâchant 300 M€ par saison, beIN Sports a arraché les droits TV de la Ligue 1. Une somme jugée encore trop faible par certains acteurs, mais qui pose quand même un problème de rentabilité à la (…)",
+    "link": "https://www.footmercato.net/a7209786269186656962-le-plan-de-bein-sports-pour-diffuser-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a7209786269186656962-le-plan-de-bein-sports-pour-diffuser-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a227b4c1ace9c273",
+    "published": "2026-12-09T18:00:49+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "0ea95430acb92ffa",
+    "title": "Le PSG mis en examen dans l'affaire dite des \"barbouzeries\" autour du club",
+    "summary": "Le club parisien est soupçonné d'être impliqué dans ce vaste dossier juridique, où se mêlent plusieurs irrégularités au fil de plusieurs années.",
+    "summary_short": "Le club parisien est soupçonné d'être impliqué dans ce vaste dossier juridique, où se mêlent plusieurs irrégularités au fil de plusieurs années.",
+    "content": "Le club parisien est soupçonné d'être impliqué dans ce vaste dossier juridique, où se mêlent plusieurs irrégularités au fil de plusieurs années.",
+    "paragraphs": [
+      "Le club parisien est soupçonné d'être impliqué dans ce vaste dossier juridique, où se mêlent plusieurs irrégularités au fil de plusieurs années."
+    ],
+    "key_points": [
+      "Le club parisien est soupçonné d'être impliqué dans ce vaste dossier juridique, où se mêlent plusieurs irrégularités au fil de plusieurs années."
+    ],
+    "telegram_summary": "Le club parisien est soupçonné d'être impliqué dans ce vaste dossier juridique, où se mêlent plusieurs irrégularités au fil de plusieurs années.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/le-psg-mis-en-examen-dans-l-affaire-dite-des-barbouzeries-autour-du-club_8322153.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/le-psg-mis-en-examen-dans-l-affaire-dite-des-barbouzeries-autour-du-club_8322153.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ea95430acb92ffa",
+    "published": "2026-12-09T17:50:45+00:00",
+    "image": "https://www.franceinfo.fr/pictures/QfAwNMtWrlFxNr0p-lzmmoy28to/0x0:4500x2531/432x243/filters:format(jpg)/2026/12/09/6b198f20d825e949590665.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/QfAwNMtWrlFxNr0p-lzmmoy28to/0x0:4500x2531/432x243/filters:format(jpg)/2026/12/09/6b198f20d825e949590665.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Franceinfo"
@@ -1962,41 +2065,6 @@
     "quality_score": 77
   },
   {
-    "slug": "4084a05c6384dbb9",
-    "title": "Mercato PSG : il y a urgence !",
-    "summary": "Le match face à Aston Villa devait servir de baromètre à la direction parisienne concernant les besoins de l’équipe cet hiver. Elle a sûrement trouvé des réponses à ses interrogations.S’il fallait (…)",
-    "summary_short": "Le match face à Aston Villa devait servir de baromètre à la direction parisienne concernant les besoins de l’équipe cet hiver. Elle a sûrement trouvé des réponses à ses interrogations.S’il fallait (…)",
-    "content": "Le match face à Aston Villa devait servir de baromètre à la direction parisienne concernant les besoins de l’équipe cet hiver. Elle a sûrement trouvé des réponses à ses interrogations.S’il fallait (…)",
-    "paragraphs": [
-      "Le match face à Aston Villa devait servir de baromètre à la direction parisienne concernant les besoins de l’équipe cet hiver. Elle a sûrement trouvé des réponses à ses interrogations.S’il fallait (…)"
-    ],
-    "key_points": [
-      "Le match face à Aston Villa devait servir de baromètre à la direction parisienne concernant les besoins de l’équipe cet hiver.",
-      "Elle a sûrement trouvé des réponses à ses interrogations.S’il fallait (…)"
-    ],
-    "telegram_summary": "Le match face à Aston Villa devait servir de baromètre à la direction parisienne concernant les besoins de l’équipe cet hiver. Elle a sûrement trouvé des réponses à ses interrogations.S’il fallait (…)",
-    "link": "https://www.footmercato.net/a3757599894714360735-mercato-psg-il-y-a-urgence",
-    "source_url": "https://www.footmercato.net/a3757599894714360735-mercato-psg-il-y-a-urgence",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4084a05c6384dbb9",
-    "published": "2026-12-09T14:00:06+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515151-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine515151-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "17ecbe521ae7ec1f",
     "title": "OM : Le magnifique message de Timothy Weah à l'égard de Kelyann Bezahaf !",
     "summary": "Timothy Weah s'est exprimé sur Kelyann Bezahaf en conférence de presse.",
@@ -2031,40 +2099,6 @@
     "quality_score": 88
   },
   {
-    "slug": "cb68a3340ea84f60",
-    "title": "Un ancien espoir de l’AC Milan meurt poignardé",
-    "summary": "L’AC Milan est en deuil. La Gazzetta dello Sport annonce que Riccardo Argint, un jeune homme âgé de 16 ans, a été retrouvé inconscient au sol, hier, à 500 mètres de son domicile. Plusieurs témoins ont (…)",
-    "summary_short": "L’AC Milan est en deuil. La Gazzetta dello Sport annonce que Riccardo Argint, un jeune homme âgé de 16 ans, a été retrouvé inconscient au sol, hier, à 500 mètres de son domicile. Plusieurs témoins ont (…)",
-    "content": "L’AC Milan est en deuil. La Gazzetta dello Sport annonce que Riccardo Argint, un jeune homme âgé de 16 ans, a été retrouvé inconscient au sol, hier, à 500 mètres de son domicile. Plusieurs témoins ont (…)",
-    "paragraphs": [
-      "L’AC Milan est en deuil. La Gazzetta dello Sport annonce que Riccardo Argint, un jeune homme âgé de 16 ans, a été retrouvé inconscient au sol, hier, à 500 mètres de son domicile. Plusieurs témoins ont (…)"
-    ],
-    "key_points": [
-      "La Gazzetta dello Sport annonce que Riccardo Argint, un jeune homme âgé de 16 ans, a été retrouvé inconscient au sol, hier, à 500 mètres de son domicile."
-    ],
-    "telegram_summary": "L’AC Milan est en deuil. La Gazzetta dello Sport annonce que Riccardo Argint, un jeune homme âgé de 16 ans, a été retrouvé inconscient au sol, hier, à 500 mètres de son domicile. Plusieurs témoins ont (…)",
-    "link": "https://www.footmercato.net/a8426935057251227935-un-ancien-espoir-de-lac-milan-meurt-poignarde",
-    "source_url": "https://www.footmercato.net/a8426935057251227935-un-ancien-espoir-de-lac-milan-meurt-poignarde",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb68a3340ea84f60",
-    "published": "2026-12-09T13:53:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumthree577399-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumthree577399-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "d77e1d1c423ea23f",
     "title": "Ligue Europa : L'UEFA a désigné l'arbitre de Stade Rennais - Dinamo Zagreb",
     "summary": "L'arbitre de Stade Rennais - Dinamo Zagreb a été désigné par l'UEFA.",
@@ -2097,39 +2131,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "e35f365e442092b3",
-    "title": "Concern or defiance? Man City fans' verdict on the club they love",
-    "summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-    "summary_short": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-    "content": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-    "paragraphs": [
-      "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities."
-    ],
-    "key_points": [
-      "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities."
-    ],
-    "telegram_summary": "How Manchester City fans view their club following the release of the full report into the 114 charges of financial irregularities.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm9d73e63ydxo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e35f365e442092b3",
-    "published": "2026-12-09T13:36:11+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e88f/live/63ef80a0-f336-11f1-bdf3-0bcad70d3196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
