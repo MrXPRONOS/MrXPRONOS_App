@@ -66,10 +66,10 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50722349",
-      "url": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
-      "published": "2026-12-08T15:42:52Z",
-      "score": 0.235,
+      "article_id": "50735971",
+      "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
+      "published": "2026-12-09T23:46:43Z",
+      "score": 0.25,
       "matched_terms": [
         "arsenal",
         "arteta",
@@ -83,15 +83,13 @@
         "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Vinícius Júnior"
-      ],
+      "athletes": [],
       "leagues": [
-        "English Premier League",
-        "Soccer"
+        "Soccer",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -271,30 +269,29 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50704417",
-      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-      "published": "2026-12-06T19:10:17Z",
-      "score": 0.214,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.357,
       "matched_terms": [
         "arsenal",
+        "kylian",
         "madrid",
-        "mbappe"
+        "mbappe",
+        "real"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
+        "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
+      "athletes": [],
       "leagues": [
         "Soccer",
-        "Spanish LALIGA"
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -333,38 +330,35 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.2,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.294,
       "matched_terms": [
         "arsenal",
+        "kylian",
         "madrid",
         "mbappe",
         "real"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
         "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
+      "athletes": [],
       "leagues": [
         "Soccer",
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
-    "quality_score": 93
+    "quality_score": 96
   },
   {
     "slug": "31ce74d4b0308475",
@@ -624,7 +618,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-09T23:40:30+00:00",
+    "published": "2026-12-10T00:10:09+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -641,6 +635,65 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "446bd0d734a69136",
+    "title": "Ligue des champions : Le Real Madrid est devenu invincible face aux grosses équipes",
+    "summary": "Les Merengues ont encore montré leur domination dans un gros match.",
+    "summary_short": "Les Merengues ont encore montré leur domination dans un gros match.",
+    "content": "Les Merengues ont encore montré leur domination dans un gros match.",
+    "paragraphs": [
+      "Les Merengues ont encore montré leur domination dans un gros match."
+    ],
+    "key_points": [
+      "Les Merengues ont encore montré leur domination dans un gros match."
+    ],
+    "telegram_summary": "Les Merengues ont encore montré leur domination dans un gros match.",
+    "link": "https://www.sofoot.com/articles/ligue-des-champions-le-real-madrid-est-devenu-invincible-face-aux-grosses-equipes",
+    "source_url": "https://www.sofoot.com/articles/ligue-des-champions-le-real-madrid-est-devenu-invincible-face-aux-grosses-equipes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=446bd0d734a69136",
+    "published": "2026-12-09T23:45:51+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10001853/15543784.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10001853/15543784.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735673",
+      "url": "https://www.espn.com/video/clip/_/id/50735673/real-madrid-played-was-champions-league-night",
+      "published": "2026-12-09T23:16:46Z",
+      "score": 0.214,
+      "matched_terms": [
+        "champions",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "c2d63a5f346f7bea",
@@ -707,31 +760,27 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50722349",
-      "url": "https://www.espn.com/soccer/story/_/id/50722349/arsenal-vinicius-junior-real-madrid-transfer-rumours",
-      "published": "2026-12-08T15:42:52Z",
-      "score": 0.2,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.231,
       "matched_terms": [
         "arsenal",
         "madrid",
         "real"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
         "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Vinícius Júnior"
-      ],
+      "athletes": [],
       "leagues": [
-        "English Premier League",
-        "Soccer"
+        "Soccer",
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -942,30 +991,28 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50703987",
-      "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe",
-      "published": "2026-12-06T17:55:56Z",
-      "score": 0.214,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.267,
       "matched_terms": [
+        "kylian",
         "madrid",
         "mbappe",
         "real"
       ],
       "topics": [],
       "teams": [
-        "Athletic Club",
-        "France",
+        "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
+      "athletes": [],
       "leagues": [
         "Soccer",
-        "Spanish LALIGA"
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1232,7 +1279,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1395,7 +1442,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1431,11 +1478,37 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T00:05:48Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+    },
     "quality_sources": [
-      "Onze Mondial"
+      "Onze Mondial",
+      "ESPN"
     ],
-    "quality_score": 80
+    "quality_score": 88
   },
   {
     "slug": "9e8ac0e143e20fa3",
@@ -1557,7 +1630,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1651,7 +1724,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1713,7 +1786,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1787,26 +1860,27 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.25,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.273,
       "matched_terms": [
+        "arsenal",
         "madrid",
         "real"
       ],
       "topics": [],
       "teams": [
-        "Athletic Club",
+        "Arsenal",
         "Real Madrid"
       ],
       "athletes": [],
       "leagues": [
         "Soccer",
-        "Spanish LALIGA"
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1879,30 +1953,28 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50704417",
-      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-      "published": "2026-12-06T19:10:17Z",
-      "score": 0.2,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.25,
       "matched_terms": [
         "arsenal",
         "madrid",
-        "mbappe"
+        "mbappe",
+        "real"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
+        "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
+      "athletes": [],
       "leagues": [
         "Soccer",
-        "Spanish LALIGA"
+        "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2030,7 +2102,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2162,38 +2234,35 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50734545",
-      "url": "https://www.espn.com/soccer/story/_/id/50734545/kylian-mbappe-lionel-messi-real-madrid-arsenal",
-      "published": "2026-12-09T22:24:13Z",
-      "score": 0.211,
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.312,
       "matched_terms": [
         "arsenal",
+        "kylian",
         "madrid",
         "mbappe",
         "real"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
         "Arsenal",
         "Real Madrid"
       ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
+      "athletes": [],
       "leagues": [
         "Soccer",
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-09T22:40:30.146801+00:00"
+      "checked_at": "2026-12-10T00:10:15.685678+00:00"
     },
     "quality_sources": [
       "Franceinfo",
       "ESPN"
     ],
-    "quality_score": 87
+    "quality_score": 90
   },
   {
     "slug": "3c884180f9a1dfac",
@@ -2330,66 +2399,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "6ca8fbb17aef4289",
-    "title": "Dans la folie, le Real Madrid de Kylian Mbappé foudroie Arsenal, vice-champion d’Europe",
-    "summary": "Une fois de plus, what a night !",
-    "summary_short": "Une fois de plus, what a night !",
-    "content": "Une fois de plus, what a night !",
-    "paragraphs": [
-      "Une fois de plus, what a night !"
-    ],
-    "key_points": [],
-    "telegram_summary": "Une fois de plus, what a night !",
-    "link": "https://www.sofoot.com/articles/dans-la-folie-le-real-madrid-de-kylian-mbappe-foudroie-arsenal-vice-champion-deurope",
-    "source_url": "https://www.sofoot.com/articles/dans-la-folie-le-real-madrid-de-kylian-mbappe-foudroie-arsenal-vice-champion-deurope",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ca8fbb17aef4289",
-    "published": "2026-12-09T21:54:16+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09224255/ICONSPORT_381666_0053-1-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09224255/ICONSPORT_381666_0053-1-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704417",
-      "url": "https://www.espn.com/soccer/story/_/id/50704417/kylian-mbappe-real-madird-ucl-arsenal",
-      "published": "2026-12-06T19:10:17Z",
-      "score": 0.214,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "mbappe"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-09T23:40:24.928421+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   },
   {
     "slug": "8e82c990da445314",
