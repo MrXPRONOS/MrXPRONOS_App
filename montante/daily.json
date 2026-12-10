@@ -1,15 +1,15 @@
 {
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "status": "no_pick",
   "selection": null,
   "reason": "no_qualified_real_quote",
   "frozen": false,
   "policy": "bsd-v2-montante-daily-1",
   "rejections": {
-    "non_bsd_or_combo_or_finished": 69,
-    "match_started": 3,
-    "wrong_day_or_too_late": 5,
-    "unverified_or_low_odds": 1
+    "non_bsd_or_combo_or_finished": 67,
+    "match_started": 4,
+    "wrong_day_or_too_late": 4,
+    "weak_conservative_probability": 3
   },
   "eligible_count": 0,
   "nim": {
