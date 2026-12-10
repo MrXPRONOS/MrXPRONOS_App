@@ -58,7 +58,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:10:29.713636+00:00"
+      "checked_at": "2026-12-10T23:40:23.860630+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -433,7 +433,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:10:29.713636+00:00"
+      "checked_at": "2026-12-10T23:40:23.860630+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -637,7 +637,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:10:29.713636+00:00"
+      "checked_at": "2026-12-10T23:40:23.860630+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -699,7 +699,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:10:29.713636+00:00"
+      "checked_at": "2026-12-10T23:40:23.860630+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -896,7 +896,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T23:09:20+00:00",
+    "published": "2026-12-10T23:36:31+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -913,6 +913,41 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "74cc947966be4152",
+    "title": "Mercato - Barça : deux défenseurs centraux déjà écartés pour cet hiver ?",
+    "summary": "Le FC Barcelone serait à la recherche d'un défenseur central pour le Mercato hivernal. Deux profils auraient d'ores-et-déjà été écartés par la direction catalane.",
+    "summary_short": "Le FC Barcelone serait à la recherche d'un défenseur central pour le Mercato hivernal. Deux profils auraient d'ores-et-déjà été écartés par la direction catalane.",
+    "content": "Le FC Barcelone serait à la recherche d'un défenseur central pour le Mercato hivernal. Deux profils auraient d'ores-et-déjà été écartés par la direction catalane.",
+    "paragraphs": [
+      "Le FC Barcelone serait à la recherche d'un défenseur central pour le Mercato hivernal. Deux profils auraient d'ores-et-déjà été écartés par la direction catalane."
+    ],
+    "key_points": [
+      "Le FC Barcelone serait à la recherche d'un défenseur central pour le Mercato hivernal.",
+      "Deux profils auraient d'ores-et-déjà été écartés par la direction catalane."
+    ],
+    "telegram_summary": "Le FC Barcelone serait à la recherche d'un défenseur central pour le Mercato hivernal. Deux profils auraient d'ores-et-déjà été écartés par la direction catalane.",
+    "link": "https://www.onzemondial.com/transferts/mercato-barca-deux-defenseurs-centraux-deja-ecartes-pour-cet-hiver-1014587",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-barca-deux-defenseurs-centraux-deja-ecartes-pour-cet-hiver-1014587",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74cc947966be4152",
+    "published": "2026-12-10T23:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014587/412433/1200-L-mercato-bara-deux-dfenseurs-centraux-dj-carts-pour-cet-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014587/412433/1200-L-mercato-bara-deux-dfenseurs-centraux-dj-carts-pour-cet-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1be4921573170a96",
@@ -1135,7 +1170,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:10:29.713636+00:00"
+      "checked_at": "2026-12-10T23:40:23.860630+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2086,7 +2121,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:10:29.713636+00:00"
+      "checked_at": "2026-12-10T23:40:23.860630+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2197,39 +2232,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "36f511cfbf5b42db",
-    "title": "Rennes renverse le Dinamo Zagreb et se replace en Ligue Europa",
-    "summary": "Vous ne devinerez jamais qui a marqué pour Rennes !",
-    "summary_short": "Vous ne devinerez jamais qui a marqué pour Rennes !",
-    "content": "Vous ne devinerez jamais qui a marqué pour Rennes !",
-    "paragraphs": [
-      "Vous ne devinerez jamais qui a marqué pour Rennes !"
-    ],
-    "key_points": [
-      "Vous ne devinerez jamais qui a marqué pour Rennes !"
-    ],
-    "telegram_summary": "Vous ne devinerez jamais qui a marqué pour Rennes !",
-    "link": "https://www.sofoot.com/articles/rennes-renverse-le-dinamo-zagreb-et-se-replace-en-ligue-europa",
-    "source_url": "https://www.sofoot.com/articles/rennes-renverse-le-dinamo-zagreb-et-se-replace-en-ligue-europa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36f511cfbf5b42db",
-    "published": "2026-12-10T19:42:58+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10202817/ICONSPORT_381721_0122-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10202817/ICONSPORT_381721_0122-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
