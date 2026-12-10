@@ -167,7 +167,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -302,7 +302,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -400,7 +400,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -462,7 +462,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -693,7 +693,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T10:40:04+00:00",
+    "published": "2026-12-10T10:45:05+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -745,6 +745,100 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "df3ac9f1f4295730",
+    "title": "Real Madrid-Arsenal : la confession terrible d'Arteta sur le plan anti-Mbappé",
+    "summary": "Kylian Mbappé auteur d'une masterclass face à Arsenal, Mikel Arteta avait pourtant prévu un plan, mais il n'a manifestement pas fonctionné.",
+    "summary_short": "Kylian Mbappé auteur d'une masterclass face à Arsenal, Mikel Arteta avait pourtant prévu un plan, mais il n'a manifestement pas fonctionné.",
+    "content": "Kylian Mbappé auteur d'une masterclass face à Arsenal, Mikel Arteta avait pourtant prévu un plan, mais il n'a manifestement pas fonctionné.",
+    "paragraphs": [
+      "Kylian Mbappé auteur d'une masterclass face à Arsenal, Mikel Arteta avait pourtant prévu un plan, mais il n'a manifestement pas fonctionné."
+    ],
+    "key_points": [
+      "Kylian Mbappé auteur d'une masterclass face à Arsenal, Mikel Arteta avait pourtant prévu un plan, mais il n'a manifestement pas fonctionné."
+    ],
+    "telegram_summary": "Kylian Mbappé auteur d'une masterclass face à Arsenal, Mikel Arteta avait pourtant prévu un plan, mais il n'a manifestement pas fonctionné.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/real-madrid-arsenal-la-confession-terrible-darteta-sur-le-plan-anti-mbappe-1014473",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/real-madrid-arsenal-la-confession-terrible-darteta-sur-le-plan-anti-mbappe-1014473",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df3ac9f1f4295730",
+    "published": "2026-12-10T10:36:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014473/412402/1200-L-real-madrid-arsenal-la-confession-terrible-d-arteta-sur-le-plan-anti-mbapp.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014473/412402/1200-L-real-madrid-arsenal-la-confession-terrible-d-arteta-sur-le-plan-anti-mbapp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50738090",
+      "url": "https://www.espn.com/video/clip/_/id/50738090/mbappe-real-madrid-best-arsenal-wild-first-half",
+      "published": "2026-12-10T03:56:57Z",
+      "score": 0.308,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e1062ffb9a0ad899",
+    "title": "Bristol City sack Skubala after Derby defeat",
+    "summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
+    "summary_short": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
+    "content": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
+    "paragraphs": [
+      "Bristol City sack manager Michael Skubala after a run of just one win in 12 games."
+    ],
+    "key_points": [
+      "Bristol City sack manager Michael Skubala after a run of just one win in 12 games."
+    ],
+    "telegram_summary": "Bristol City sack manager Michael Skubala after a run of just one win in 12 games.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwj0l5rlpe80o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1062ffb9a0ad899",
+    "published": "2026-12-10T10:35:53+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "90a5301284d3d239",
@@ -1006,7 +1100,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1584,7 +1678,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1817,7 +1911,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1876,7 +1970,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1971,7 +2065,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2065,7 +2159,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2125,7 +2219,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2254,7 +2348,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+      "checked_at": "2026-12-10T10:46:41.918338+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2325,78 +2419,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "99cf1d338cf547da",
-    "title": "Match ce soir : Le programme TV foot du jour (10/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-10-12-2026-548640.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-10-12-2026-548640.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=99cf1d338cf547da",
-    "published": "2026-12-10T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "71567ea71eba38c4",
-    "title": "Brighton-Monaco : chaîne TV, streaming… À quelle heure et où suivre le choc entre les deux premiers de Ligue Europa Conférence ?",
-    "summary": "La cinquième journée de la phase de ligue de Ligue Europa Conférence nous réserve une affiche particulièrement alléchante ce jeudi soir. Brighton accueille l'AS Monaco à 21h00, à l’Amex Stadium, pour un duel entre les deux équipes les mieux classées de la compétition.",
-    "summary_short": "La cinquième journée de la phase de ligue de Ligue Europa Conférence nous réserve une affiche particulièrement alléchante ce jeudi soir. Brighton accueille l'AS Monaco à 21h00, à l’Amex Stadium, pour un duel entre les deux équipes les mieux classées de la compétition.",
-    "content": "La cinquième journée de la phase de ligue de Ligue Europa Conférence nous réserve une affiche particulièrement alléchante ce jeudi soir. Brighton accueille l'AS Monaco à 21h00, à l’Amex Stadium, pour un duel entre les deux équipes les mieux classées de la compétition. Les Monégasques occupent la première place, après avoir remporté leurs quatre premières rencontres. Juste derrière, les Seagulls sont également invaincus et comptent bien profiter de l'avantage du terrain pour revenir sur leur adversaire.",
-    "paragraphs": [
-      "La cinquième journée de la phase de ligue de Ligue Europa Conférence nous réserve une affiche particulièrement alléchante ce jeudi soir. Brighton accueille l'AS Monaco à 21h00, à l’Amex Stadium, pour un duel entre les deux équipes les mieux classées de la compétition. Les Monégasques occupent la première place, après avoir remporté leurs quatre premières rencontres.",
-      "Juste derrière, les Seagulls sont également invaincus et comptent bien profiter de l'avantage du terrain pour revenir sur leur adversaire."
-    ],
-    "key_points": [
-      "La cinquième journée de la phase de ligue de Ligue Europa Conférence nous réserve une affiche particulièrement alléchante ce jeudi soir.",
-      "Brighton accueille l'AS Monaco à 21h00, à l’Amex Stadium, pour un duel entre les deux équipes les mieux classées de la compétition.",
-      "Les Monégasques occupent la première place, après avoir remporté leurs quatre premières rencontres.",
-      "Juste derrière, les Seagulls sont également invaincus et comptent bien profiter de l'avantage du terrain pour revenir sur leur adversaire."
-    ],
-    "telegram_summary": "La cinquième journée de la phase de ligue de Ligue Europa Conférence nous réserve une affiche particulièrement alléchante ce jeudi soir. Brighton accueille l'AS Monaco à 21h00, à l’Amex Stadium, pour un duel entre les deux équipes les mieux classées de la compétition.",
-    "link": "https://www.onzemondial.com/europa-league-conference/brighton-monaco-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-entre-les-deux-premiers-de-ligue-europa-conference-1012867",
-    "source_url": "https://www.onzemondial.com/europa-league-conference/brighton-monaco-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-choc-entre-les-deux-premiers-de-ligue-europa-conference-1012867",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=71567ea71eba38c4",
-    "published": "2026-12-10T05:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012867/412007/1200-L-brighton-monaco-chane-tv-streaming-quelle-heure-et-o-suivre-le-choc-entre-les-deux-premiers-de-ligue-europa-confrence.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012867/412007/1200-L-brighton-monaco-chane-tv-streaming-quelle-heure-et-o-suivre-le-choc-entre-les-deux-premiers-de-ligue-europa-confrence.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
