@@ -1,5 +1,68 @@
 [
   {
+    "slug": "0857a065f47b41be",
+    "title": "Ligue des champions : le Real Madrid frappe fort face à Arsenal",
+    "summary": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "summary_short": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "content": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène. Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale. Arsenal, de son côté, quitte le top 8 et recule à la neuvième place.",
+    "paragraphs": [
+      "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+      "Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale. Arsenal, de son côté, quitte le top 8 et recule à la neuvième place."
+    ],
+    "key_points": [
+      "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2).",
+      "Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes.",
+      "Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+      "Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale."
+    ],
+    "telegram_summary": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0857a065f47b41be",
+    "published": "2026-12-10T06:16:38+00:00",
+    "image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+    "source_image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50738090",
+      "url": "https://www.espn.com/video/clip/_/id/50738090/mbappe-real-madrid-best-arsenal-wild-first-half",
+      "published": "2026-12-10T03:56:57Z",
+      "score": 0.231,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
     "slug": "330160674624da75",
     "title": "OL-Union Saint-Gilloise : chaîne TV, streaming… À quelle heure et où suivre cette affiche de Ligue Europa comptant pour la 6ème journée ?",
     "summary": "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale.",
@@ -127,7 +190,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -276,68 +339,6 @@
     "quality_score": 86
   },
   {
-    "slug": "83e63091c362e8aa",
-    "title": "Ligue des Champions : le Real Madrid cogne Arsenal grâce à un grand Kylian Mbappé",
-    "summary": "Un choc à la délicieuse odeur du printemps. Après son mauvais match nul sur le terrain de l’Athletic ce week-end, le Real Madrid se rendait à l’Emirates Stadium pour affronter Arsenal dans cette 6e (…)",
-    "summary_short": "Un choc à la délicieuse odeur du printemps. Après son mauvais match nul sur le terrain de l’Athletic ce week-end, le Real Madrid se rendait à l’Emirates Stadium pour affronter Arsenal dans cette 6e (…)",
-    "content": "Un choc à la délicieuse odeur du printemps. Après son mauvais match nul sur le terrain de l’Athletic ce week-end, le Real Madrid se rendait à l’Emirates Stadium pour affronter Arsenal dans cette 6e (…)",
-    "paragraphs": [
-      "Un choc à la délicieuse odeur du printemps. Après son mauvais match nul sur le terrain de l’Athletic ce week-end, le Real Madrid se rendait à l’Emirates Stadium pour affronter Arsenal dans cette 6e (…)"
-    ],
-    "key_points": [
-      "Un choc à la délicieuse odeur du printemps.",
-      "Après son mauvais match nul sur le terrain de l’Athletic ce week-end, le Real Madrid se rendait à l’Emirates Stadium pour affronter Arsenal dans cette 6e (…)"
-    ],
-    "telegram_summary": "Un choc à la délicieuse odeur du printemps. Après son mauvais match nul sur le terrain de l’Athletic ce week-end, le Real Madrid se rendait à l’Emirates Stadium pour affronter Arsenal dans cette 6e (…)",
-    "link": "https://www.footmercato.net/a4520367642325293086-ligue-des-champions-le-real-madrid-cogne-arsenal-grace-a-un-grand-kylian-mbappe",
-    "source_url": "https://www.footmercato.net/a4520367642325293086-ligue-des-champions-le-real-madrid-cogne-arsenal-grace-a-un-grand-kylian-mbappe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=83e63091c362e8aa",
-    "published": "2026-12-09T21:54:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe123-6b19c7a34e27b.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe123-6b19c7a34e27b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50734994",
-      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
-      "published": "2026-12-09T23:48:19Z",
-      "score": 0.357,
-      "matched_terms": [
-        "arsenal",
-        "kylian",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "5ce60b7e31355d8b",
     "title": "LDC : Grâce à un doublé génial de Kylian Mbappé, le Real Madrid s'offre Arsenal et se qualifie pour les 8èmes de finale (résumé)",
     "summary": "Le résumé du match entre Arsenal et le Real Madrid (2-4, J6 Ligue des Champions), disputé ce mercredi 9 décembre.",
@@ -390,7 +391,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -641,6 +642,41 @@
     "quality_score": 90
   },
   {
+    "slug": "793cfb2dc25dc3bb",
+    "title": "La déclaration fracassante d’Emiliano Martinez sur Birmingham",
+    "summary": "Entre les Argentins et l’Angleterre, c’est une relation amour-haine qui ne s’explique pas seulement par le passif des îles Malouines. Les joueurs argentins passés par la Premier League, actuels ou (…)",
+    "summary_short": "Entre les Argentins et l’Angleterre, c’est une relation amour-haine qui ne s’explique pas seulement par le passif des îles Malouines. Les joueurs argentins passés par la Premier League, actuels ou (…)",
+    "content": "Entre les Argentins et l’Angleterre, c’est une relation amour-haine qui ne s’explique pas seulement par le passif des îles Malouines. Les joueurs argentins passés par la Premier League, actuels ou (…)",
+    "paragraphs": [
+      "Entre les Argentins et l’Angleterre, c’est une relation amour-haine qui ne s’explique pas seulement par le passif des îles Malouines. Les joueurs argentins passés par la Premier League, actuels ou (…)"
+    ],
+    "key_points": [
+      "Entre les Argentins et l’Angleterre, c’est une relation amour-haine qui ne s’explique pas seulement par le passif des îles Malouines.",
+      "Les joueurs argentins passés par la Premier League, actuels ou (…)"
+    ],
+    "telegram_summary": "Entre les Argentins et l’Angleterre, c’est une relation amour-haine qui ne s’explique pas seulement par le passif des îles Malouines. Les joueurs argentins passés par la Premier League, actuels ou (…)",
+    "link": "https://www.footmercato.net/a2235120088562451877-la-declaration-fracassante-demiliano-martinez-sur-birmingham",
+    "source_url": "https://www.footmercato.net/a2235120088562451877-la-declaration-fracassante-demiliano-martinez-sur-birmingham",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=793cfb2dc25dc3bb",
+    "published": "2026-12-10T06:38:44+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/emiliano-martinez.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/emiliano-martinez.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "362f1fa432b454b5",
     "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
     "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
@@ -656,7 +692,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T06:05:02+00:00",
+    "published": "2026-12-10T06:36:43+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -673,6 +709,101 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "861f34365747ef5d",
+    "title": "Real Madrid-Arsenal : \"Irréel\", Haaland hallucine face au bijou de Mbappé",
+    "summary": "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions.",
+    "summary_short": "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions.",
+    "content": "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions.",
+    "paragraphs": [
+      "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions."
+    ],
+    "key_points": [
+      "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions."
+    ],
+    "telegram_summary": "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/real-madrid-arsenal-irreel-haaland-hallucine-face-au-bijou-de-mbappe-1014443",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/real-madrid-arsenal-irreel-haaland-hallucine-face-au-bijou-de-mbappe-1014443",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=861f34365747ef5d",
+    "published": "2026-12-10T06:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014443/412395/1200-L-real-madrid-arsenal-irrel-haaland-hallucine-face-au-bijou-de-mbapp.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014443/412395/1200-L-real-madrid-arsenal-irrel-haaland-hallucine-face-au-bijou-de-mbapp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50738090",
+      "url": "https://www.espn.com/video/clip/_/id/50738090/mbappe-real-madrid-best-arsenal-wild-first-half",
+      "published": "2026-12-10T03:56:57Z",
+      "score": 0.308,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c9fdea4e52863318",
+    "title": "« J’ai parfois joué comme une merde mais… » : les mots forts de Mbappé sur sa relation avec la presse",
+    "summary": "Une soirée sans fausse note pour Kylian Mbappé. Auteur d’un doublé et plus globalement d’un match extraordinaire hier soir face à Arsenal (2-4), le capitaine des Bleus est adulé partout en Europe ce (…)",
+    "summary_short": "Une soirée sans fausse note pour Kylian Mbappé. Auteur d’un doublé et plus globalement d’un match extraordinaire hier soir face à Arsenal (2-4), le capitaine des Bleus est adulé partout en Europe ce (…)",
+    "content": "Une soirée sans fausse note pour Kylian Mbappé. Auteur d’un doublé et plus globalement d’un match extraordinaire hier soir face à Arsenal (2-4), le capitaine des Bleus est adulé partout en Europe ce (…)",
+    "paragraphs": [
+      "Une soirée sans fausse note pour Kylian Mbappé. Auteur d’un doublé et plus globalement d’un match extraordinaire hier soir face à Arsenal (2-4), le capitaine des Bleus est adulé partout en Europe ce (…)"
+    ],
+    "key_points": [
+      "Une soirée sans fausse note pour Kylian Mbappé.",
+      "Auteur d’un doublé et plus globalement d’un match extraordinaire hier soir face à Arsenal (2-4), le capitaine des Bleus est adulé partout en Europe ce (…)"
+    ],
+    "telegram_summary": "Une soirée sans fausse note pour Kylian Mbappé. Auteur d’un doublé et plus globalement d’un match extraordinaire hier soir face à Arsenal (2-4), le capitaine des Bleus est adulé partout en Europe ce (…)",
+    "link": "https://www.footmercato.net/a1439103653765132745-jai-parfois-joue-comme-une-merde-mais-les-mots-forts-de-mbappe-sur-sa-relation-avec-la-presse",
+    "source_url": "https://www.footmercato.net/a1439103653765132745-jai-parfois-joue-comme-une-merde-mais-les-mots-forts-de-mbappe-sur-sa-relation-avec-la-presse",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9fdea4e52863318",
+    "published": "2026-12-10T06:15:14+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "e82741343558b54c",
@@ -1078,7 +1209,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1171,7 +1302,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1403,7 +1534,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1670,7 +1801,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1833,7 +1964,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1893,7 +2024,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2021,7 +2152,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2115,7 +2246,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2177,7 +2308,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2271,7 +2402,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
+      "checked_at": "2026-12-10T06:40:10.577416+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2312,134 +2443,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "df59db245af9fafd",
-    "title": "Arsenal - Real Madrid : Mbappé classe mondiale, Konsa martyrisé... les Tops et les Flops du choc",
-    "summary": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
-    "summary_short": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
-    "content": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
-    "paragraphs": [
-      "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid."
-    ],
-    "key_points": [
-      "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid."
-    ],
-    "telegram_summary": "Découvrez les Tops et les Flops de la rédaction après le choc en Ligue des champions entre Arsenal et le Real Madrid.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-les-tops-et-les-flops-du-choc-1014408",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-les-tops-et-les-flops-du-choc-1014408",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df59db245af9fafd",
-    "published": "2026-12-09T22:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014408/412386/1200-L-arsenal-real-madrid-mbapp-classe-mondiale-konsa-martyris-les-tops-et-les-flops-du-choc.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014408/412386/1200-L-arsenal-real-madrid-mbapp-classe-mondiale-konsa-martyris-les-tops-et-les-flops-du-choc.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50738090",
-      "url": "https://www.espn.com/video/clip/_/id/50738090/mbappe-real-madrid-best-arsenal-wild-first-half",
-      "published": "2026-12-10T03:56:57Z",
-      "score": 0.267,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-10T06:10:25.022619+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f3ddd01eb247e553",
-    "title": "LDC : Le Borussia Dortmund renverse l'Inter Milan au finish, le FC Porto crée la sensation face à Liverpool... le récap' de la soirée",
-    "summary": "Le récapitulatif des matchs de la 6e journée de Ligue des champions disputés ce mercredi 9 décembre à partir de 21 heures.",
-    "summary_short": "Le récapitulatif des matchs de la 6e journée de Ligue des champions disputés ce mercredi 9 décembre à partir de 21 heures.",
-    "content": "Le récapitulatif des matchs de la 6e journée de Ligue des champions disputés ce mercredi 9 décembre à partir de 21 heures.",
-    "paragraphs": [
-      "Le récapitulatif des matchs de la 6e journée de Ligue des champions disputés ce mercredi 9 décembre à partir de 21 heures."
-    ],
-    "key_points": [
-      "Le récapitulatif des matchs de la 6e journée de Ligue des champions disputés ce mercredi 9 décembre à partir de 21 heures."
-    ],
-    "telegram_summary": "Le récapitulatif des matchs de la 6e journée de Ligue des champions disputés ce mercredi 9 décembre à partir de 21 heures.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-borussia-dortmund-renverse-l-inter-milan-au-finish-le-fc-porto-cree-la-sensation-face-a-liverpool-le-recap-de-la-soiree-548595.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-borussia-dortmund-renverse-l-inter-milan-au-finish-le-fc-porto-cree-la-sensation-face-a-liverpool-le-recap-de-la-soiree-548595.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3ddd01eb247e553",
-    "published": "2026-12-09T22:03:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260827022627-7830.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260827022627-7830.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "fcb062452da3c8cf",
-    "title": "Ligue des Champions : le classement de la 6e journée",
-    "summary": "Le fait majeur de cette 6e journée est bien évidemment la victoire impressionnante du Real Madrid sur la pelouse d’Arsenal. Ce qui permet aux Madrilènes d’enchaîner une 6e victoire en autant de (…)",
-    "summary_short": "Le fait majeur de cette 6e journée est bien évidemment la victoire impressionnante du Real Madrid sur la pelouse d’Arsenal. Ce qui permet aux Madrilènes d’enchaîner une 6e victoire en autant de (…)",
-    "content": "Le fait majeur de cette 6e journée est bien évidemment la victoire impressionnante du Real Madrid sur la pelouse d’Arsenal. Ce qui permet aux Madrilènes d’enchaîner une 6e victoire en autant de (…)",
-    "paragraphs": [
-      "Le fait majeur de cette 6e journée est bien évidemment la victoire impressionnante du Real Madrid sur la pelouse d’Arsenal. Ce qui permet aux Madrilènes d’enchaîner une 6e victoire en autant de (…)"
-    ],
-    "key_points": [
-      "Le fait majeur de cette 6e journée est bien évidemment la victoire impressionnante du Real Madrid sur la pelouse d’Arsenal.",
-      "Ce qui permet aux Madrilènes d’enchaîner une 6e victoire en autant de (…)"
-    ],
-    "telegram_summary": "Le fait majeur de cette 6e journée est bien évidemment la victoire impressionnante du Real Madrid sur la pelouse d’Arsenal. Ce qui permet aux Madrilènes d’enchaîner une 6e victoire en autant de (…)",
-    "link": "https://www.footmercato.net/a6949868689053359012-ligue-des-champions-le-classement-de-la-6e-journee",
-    "source_url": "https://www.footmercato.net/a6949868689053359012-ligue-des-champions-le-classement-de-la-6e-journee",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fcb062452da3c8cf",
-    "published": "2026-12-09T21:59:59+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/real-jubel.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
