@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-1530092fd446d71a:UNDER_35",
+    "recorded_at_utc": "2026-12-10T00:14:49+00:00",
+    "kickoff_utc": "2026-12-11T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Shooting Stars",
+      "away_team": "Niger Tornadoes",
+      "league": "Nigeria Premier League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "6a8fe164b7cef3f261e239cc89af7676158f02e8e9eac02985ab4ded968f3ebf"
+}

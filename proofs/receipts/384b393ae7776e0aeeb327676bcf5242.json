@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-8dee477732e69905:UNDER_35",
+    "recorded_at_utc": "2026-12-10T00:14:49+00:00",
+    "kickoff_utc": "2026-12-11T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Interclube Luanda",
+      "away_team": "FC Cabinda",
+      "league": "Angolan Girabola League"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.4,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "faab78932f48a4b48bf2219c30bd95deddf6413ea1b2a2e47841fd25cdd460b4"
+}

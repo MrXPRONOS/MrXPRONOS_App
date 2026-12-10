@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-a0f788dfd8c3f79c:1X",
+    "recorded_at_utc": "2026-12-10T00:14:49+00:00",
+    "kickoff_utc": "2026-12-11T19:30:00+00:00",
+    "fixture": {
+      "home_team": "Hamburger SV",
+      "away_team": "FC Schalke 04",
+      "league": "bl1"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 79.6,
+      "odds": 1.365,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "10e803da25b58588222047252323df663c90edae08329d31df327cda3748586c"
+}
