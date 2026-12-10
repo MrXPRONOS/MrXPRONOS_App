@@ -1,5 +1,1160 @@
 [
   {
+    "id": "a2326ebec4a2a87ea8a0b24c",
+    "kind": "news",
+    "title": "OL-Union Saint-Gilloise : chaîne TV, streaming… À quelle heure et où suivre cette affiche de Ligue Europa comptant pour la 6ème journée ?",
+    "url": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-ligue-europa-comptant-pour-la-6eme-journee-1012856",
+    "source_date": "2026-12-10T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2adbb53ad42f273d153140d7",
+    "kind": "news",
+    "title": "Laurent Blanc n’entraînera plus en Ligue 1",
+    "url": "https://www.footmercato.net/a642026139415297219-laurent-blanc-nentrainera-plus-en-ligue-1",
+    "source_date": "2026-12-09T23:27:39+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "bdd46c11b0d49efa3fd19dae",
+    "kind": "news",
+    "title": "Arsenal : sonné par le Real Madrid, Mikel Arteta s’enfonce dans une crise sans précédent",
+    "url": "https://www.footmercato.net/a1501688428635339247-arsenal-sonne-par-le-real-madrid-mikel-arteta-senfonce-dans-une-crise-sans-precedent",
+    "source_date": "2026-12-09T23:27:29+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "7b5276ef3b2245f021fc507b",
+    "kind": "news",
+    "title": "Ligue des Champions : Kylian Mbappé bat un record de Leo Messi",
+    "url": "https://www.footmercato.net/a7545519366480746393-ligue-des-champions-kylian-mbappe-bat-un-record-de-leo-messi",
+    "source_date": "2026-12-09T23:02:44+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1be74fe47148868cc4f83ac0",
+    "kind": "news",
+    "title": "Florian Sotoca se lâche sur le carton de Lens contre Bodo/Glimt !",
+    "url": "https://www.footmercato.net/a1440423683494561336-florian-sotoca-se-lache-sur-le-carton-de-lens-contre-bodo-glimt",
+    "source_date": "2026-12-09T22:08:14+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "cae591edfd74d3d98b5cd77c",
+    "kind": "news",
+    "title": "Ligue des Champions : les premières équipes qualifiées",
+    "url": "https://www.footmercato.net/a2426250168791035837-ligue-des-champions-les-premieres-equipes-qualifiees",
+    "source_date": "2026-12-09T22:04:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e7f21b1e305eb5304f6c5953",
+    "kind": "news",
+    "title": "Ligue des champions: le Real Madrid déchaîné face à Arsenal, Lens enchante le stade Bollaert",
+    "url": "https://www.rfi.fr/fr/sports/20261209-ligue-des-champions-le-real-madrid-d%C3%A9cha%C3%AEn%C3%A9-face-%C3%A0-arsenal-lens-enchante-le-stade-bollaert",
+    "source_date": "2026-12-09T22:02:34+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "edb2f59c739208dad30c2ab3",
+    "kind": "news",
+    "title": "Ligue des Champions : le Real Madrid cogne Arsenal grâce à un grand Kylian Mbappé",
+    "url": "https://www.footmercato.net/a4520367642325293086-ligue-des-champions-le-real-madrid-cogne-arsenal-grace-a-un-grand-kylian-mbappe",
+    "source_date": "2026-12-09T21:54:14+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "efeb7e18ff5b3893e49647d4",
+    "kind": "news",
+    "title": "LDC : Grâce à un doublé génial de Kylian Mbappé, le Real Madrid s'offre Arsenal et se qualifie pour les 8èmes de finale (résumé)",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-grace-a-un-double-genial-de-kylian-mbappe-le-real-madrid-s-offre-arsenal-et-se-qualifie-pour-les-8emes-de-finale-resume-548594.html",
+    "source_date": "2026-12-09T21:54:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "29fee2fa94f72226f21f2b6d",
+    "kind": "news",
+    "title": "Coupe du monde U17: les forces du Sénégal qui défie l’Espagne en demi-finale",
+    "url": "https://www.rfi.fr/fr/afrique-foot/20261209-coupe-du-monde-u17-les-forces-du-s%C3%A9n%C3%A9gal-qui-d%C3%A9fie-l-espagne-en-demi-finale",
+    "source_date": "2026-12-09T16:58:19+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9ac002e7d55699ce1f1bfd06",
+    "kind": "news",
+    "title": "Le footballeur Christian Eriksen, victime de deux arrêts cardiaques en jouant, annonce sa retraite",
+    "url": "https://www.franceinfo.fr/sports/foot/le-footballeur-christian-eriksen-victime-de-deux-arrets-cardiaques-en-plein-matchs-annonce-sa-retraite_8321694.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-09T13:43:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "759f0f73cccf61f1b50165ad",
+    "kind": "news",
+    "title": "RDC: un deuxième footballeur meurt en plein match en moins d’une semaine",
+    "url": "https://www.rfi.fr/fr/afrique-foot/20261209-rdc-un-deuxi%C3%A8me-footballeur-meurt-en-plein-match-en-moins-d-une-semaine",
+    "source_date": "2026-12-09T12:24:44+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9ed7cfe159e00e403f488afa",
+    "kind": "news",
+    "title": "Rennes-Dinamo Zagreb : chaîne TV, streaming… À quelle heure et où suivre le 6ème match des Bretons en Ligue Europa ?",
+    "url": "https://www.onzemondial.com/europa-league/rennes-dinamo-zagreb-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-6eme-match-des-bretons-en-ligue-europa-1012846",
+    "source_date": "2026-12-10T05:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "85d99e8b475c50865a121600",
+    "kind": "news",
+    "title": "Danemark – Christian Eriksen, la mèche de la Danish Dynamite",
+    "url": "https://www.sofoot.com/articles/danemark-christian-eriksen-la-meche-de-la-danish-dynamite",
+    "source_date": "2026-12-10T05:00:34+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5871485145b18d7458589c82",
+    "kind": "news",
+    "title": "Ligue Europa : Investissements à perte, valorisation du club, absence d’actif immobilier… Dix ans après son rachat de l’Olympique de Marseille, quel bilan pour Frank McCourt ?",
+    "url": "https://www.sofoot.com/articles/ligue-europa-investissements-a-perte-valorisation-du-club-absence-dactif-immobilier-dix-ans-apres-son-rachat-de-lolympique-de-marseille-quel-bilan-pour-frank-mccourt",
+    "source_date": "2026-12-10T05:00:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b8d249da64cfa87f526a93c5",
+    "kind": "news",
+    "title": "OM-Celta Vigo : chaîne TV, streaming… À quelle heure et où suivre ce nouveau match décisif pour les Marseillais en Ligue Europa ?",
+    "url": "https://www.onzemondial.com/europa-league/om-celta-vigo-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-nouveau-match-decisif-pour-les-marseillais-en-ligue-europa-1012838",
+    "source_date": "2026-12-10T04:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d10157a7225a01dd34514beb",
+    "kind": "news",
+    "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-10T00:19:27+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d345596a1f8176642e78ae68",
+    "kind": "news",
+    "title": "How Liverpool's comeback kings were dethroned",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-10T00:18:14+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "db1623aa4151393688ea5c36",
+    "kind": "news",
+    "title": "Ligue des champions : Le Real Madrid est devenu invincible face aux grosses équipes",
+    "url": "https://www.sofoot.com/articles/ligue-des-champions-le-real-madrid-est-devenu-invincible-face-aux-grosses-equipes",
+    "source_date": "2026-12-09T23:45:51+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f22d79cc1f551ee651f5e1b1",
+    "kind": "news",
+    "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T23:24:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9413accd87f606ad12d238bd",
+    "kind": "news",
+    "title": "How 'ruthless' Real Madrid were able to beat Arsenal",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cm930x0q31wyo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T23:17:37+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2f39cb787b2d57e3108ad9c1",
+    "kind": "news",
+    "title": "Lens-Bodø/Glimt : Florian Thauvin, c’est donc ça un patron en Ligue des champions",
+    "url": "https://www.sofoot.com/articles/lens-bodo-glimt-florian-thauvin-cest-donc-ca-un-patron-en-ligue-des-champions",
+    "source_date": "2026-12-09T23:00:18+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "65d3687887341ad64fd17c8a",
+    "kind": "news",
+    "title": "L'ancien coach de Monaco, Philippe Clément, annonce souffrir d'un cancer du pancréas",
+    "url": "https://www.onzemondial.com/autres-championnats/lancien-coach-de-monaco-philippe-clement-annonce-souffrir-dun-cancer-du-pancreas-1014390",
+    "source_date": "2026-12-09T22:58:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a7e40ed219f1c006c7aa069c",
+    "kind": "news",
+    "title": "Mercato OM : Emerson Palmieri veut quitter l'OM dès cet hiver et a déjà un accord avec un club !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-emerson-palmieri-veut-quitter-l-om-des-cet-hiver-et-a-deja-un-accord-avec-un-club-548617.html",
+    "source_date": "2026-12-09T22:55:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "fabdfd7fdaefee8326a37702",
+    "kind": "news",
+    "title": "Lens : Didier Digard est heureux pour ses joueurs après le carton contre Bodo/Glimt",
+    "url": "https://www.footmercato.net/a8531954473839026176-lens-didier-digard-est-heureux-pour-ses-joueurs-apres-le-carton-contre-bodo-glimt",
+    "source_date": "2026-12-09T22:54:56+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "de75a413d9424eadfddd1bdd",
+    "kind": "news",
+    "title": "OL : La commission de discipline clarifie la sanction de Matthieu Louis-Jean",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-commission-de-discipline-clarifie-la-sanction-de-matthieu-louis-jean-548618.html",
+    "source_date": "2026-12-09T22:51:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5de942bf810d16ec34a52618",
+    "kind": "news",
+    "title": "Ligue des Champions : le Real Madrid n’en croit pas ses yeux après la prestation XXL de Kylian Mbappé",
+    "url": "https://www.footmercato.net/a2738326917596842058-ligue-des-champions-tout-le-real-madrid-senflamme-apres-la-prestation-xxl-de-kylian-mbappe",
+    "source_date": "2026-12-09T22:50:49+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ffb087984c564778237ac07b",
+    "kind": "news",
+    "title": "Le bel hommage de José Mourinho à Laurent Blanc",
+    "url": "https://www.footmercato.net/a9073307720770927812-le-bel-hommage-de-jose-mourinho-a-laurent-blanc",
+    "source_date": "2026-12-09T22:45:27+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c4a5a808abc524c572cee709",
+    "kind": "news",
+    "title": "Arsenal - Real Madrid : du jamais vu depuis 20 matchs consécutifs en C1, les chiffres du succès historique des Madrilènes",
+    "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-du-jamais-vu-depuis-20-matchs-consecutifs-en-c1-les-chiffre-du-succes-historique-des-madrilenes-1014437",
+    "source_date": "2026-12-09T22:43:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "15efde8fb3bbff385a346847",
+    "kind": "news",
+    "title": "Arsenal end pursuit of Vinicius Jr - Thursday gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6d91pw87nq8o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T22:40:46+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "33a2fa0d3aa5e70283089e2d",
+    "kind": "news",
+    "title": "RC Lens : Didier Digard très fier de ses joueurs après le récital lensois face au FK Bodø/Glimt",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-tres-fier-de-ses-joueurs-apres-le-recital-lensois-face-au-fk-bodo-glimt-548611.html",
+    "source_date": "2026-12-09T22:36:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0763214195d4a12240542df5",
+    "kind": "news",
+    "title": "LOSC : Les mots pleins d'espoir de Davide Ancelotti après le précieux succès face à Stuttgart",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-losc-les-mots-pleins-d-espoir-de-davide-ancelotti-apres-le-precieux-succes-face-a-stuttgart-548610.html",
+    "source_date": "2026-12-09T22:35:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "8b8104415d125355da234f29",
+    "kind": "news",
+    "title": "Lille : Davide Ancelotti croit à la qualification",
+    "url": "https://www.footmercato.net/a2894266749416897348-lille-davide-ancelotti-croit-a-la-qualification",
+    "source_date": "2026-12-09T22:34:14+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9c79d3c6a3aee0418e188147",
+    "kind": "news",
+    "title": "Real Madrid : José Mourinho savoure la démonstration face à Arsenal",
+    "url": "https://www.footmercato.net/a6347946541047424634-real-madrid-jose-mourinho-savoure-la-demonstration-face-a-arsenal",
+    "source_date": "2026-12-09T22:34:13+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "317d8aff8ac5734ef2742a99",
+    "kind": "news",
+    "title": "Ligue des Champions : Florian Thauvin, une soirée de folie pour laver l’affront",
+    "url": "https://www.footmercato.net/a6058586175854256264-ligue-des-champions-florian-thauvin-une-soiree-de-folie-pour-laver-laffront",
+    "source_date": "2026-12-09T22:31:56+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f4c6ec7ac3d3f53130b36928",
+    "kind": "news",
+    "title": "Algérie : le nouveau pétage de plomb de Jamel Belmadi contre un arbitre",
+    "url": "https://www.onzemondial.com/can/algerie-le-nouveau-petage-de-plomb-de-jamel-belmadi-contre-un-arbitre-1014400",
+    "source_date": "2026-12-09T22:28:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "26509914bae7b9782f6eded5",
+    "kind": "news",
+    "title": "RC Lens : La très belle réaction de Florian Thauvin après sa prestation phénoménale face au FK Bodø/Glimt",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-tres-belle-reaction-de-florian-thauvin-apres-sa-prestation-phenomenale-face-au-fk-bodo-glimt-548605.html",
+    "source_date": "2026-12-09T22:28:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "555b2e485110b8b7d665a64b",
+    "kind": "news",
+    "title": "Liverpool stunned as Porto fight back to win at Anfield",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cv7025n3lx3jo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T22:26:09+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "71f398495e824b9f12bba93d",
+    "kind": "news",
+    "title": "Arsenal - Real Madrid : \"Mourinho nous a dis \"No comment\" à la mi-temps\", Konaté raconte la réaction géniale de Mourinho",
+    "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-mourinho-nous-a-dis-no-comment-a-la-mi-temps-konate-raconte-la-reaction-geniale-de-mourinho-1014435",
+    "source_date": "2026-12-09T22:25:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "76e791f5acc27ace9b87231b",
+    "kind": "news",
+    "title": "Porté par un immense Florian Thauvin, le RC Lens signe contre Bodo/Glimt le plus large succès de son histoire en Ligue des champions",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/porte-par-un-immense-florian-thauvin-le-rc-lens-signe-contre-bodo-glimt-le-plus-large-succes-de-son-histoire-en-ligue-des-champions_8322330.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-09T22:23:11+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a08522a43acefb788bbff1fd",
+    "kind": "news",
+    "title": "Beier scores stoppage-time winner as Dortmund beat Inter",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck20vdj71v6go?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T22:21:31+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "dea8928b261a2ce968ae15e0",
+    "kind": "news",
+    "title": "Real Madrid beat Arsenal in six-goal Champions League thriller",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmx2rvl9n63xo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T22:17:22+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2e2dd111f4ed4631d02e6dc2",
+    "kind": "news",
+    "title": "RC Lens : Les mots forts de Florian Sotoca après le carton des Sang-et-Or face au FK Bodø/Glimt",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-les-mots-forts-de-florian-sotoca-apres-le-carton-des-sang-et-or-face-au-fk-bodo-glimt-548604.html",
+    "source_date": "2026-12-09T22:17:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "8e13030549e4ebdff7d2c9c0",
+    "kind": "news",
+    "title": "Ligue des Champions, Real Madrid : la réaction d’Ibrahima Konaté",
+    "url": "https://www.footmercato.net/a7968914330715962257-ligue-des-champions-real-madrid-la-reaction-dibrahima-konate",
+    "source_date": "2026-12-09T22:15:46+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "205ab25ae9b6ade7660709f1",
+    "kind": "news",
+    "title": "Ligue des champions : Konsa, Mbappé, Bellingham… les notes d’Arsenal-Real Madrid",
+    "url": "https://www.sofoot.com/articles/ligue-des-champions-konsa-mbappe-bellingham-les-notes-darsenal-real-madrid",
+    "source_date": "2026-12-09T22:15:29+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5d7c2108d462f2f45b52e68b",
+    "kind": "news",
+    "title": "LOSC : Benjamin André très satisfait de la belle victoire du LOSC face au VfB Stuttgart",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-tres-satisfait-de-la-belle-victoire-du-losc-face-au-vfb-stuttgart-548596.html",
+    "source_date": "2026-12-09T22:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a5e91c4b8dbfdc206a21736e",
+    "kind": "news",
+    "title": "Arsenal - Real Madrid : les notes du match",
+    "url": "https://www.footmercato.net/a4516720640810779423-arsenal-real-madrid-les-notes-du-match",
+    "source_date": "2026-12-09T22:07:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1bdc209305ef1d0419f519b2",
+    "kind": "news",
+    "title": "De 8 à 16 joueurs étrangers par équipe, l'Arabie saoudite peut-elle s'offrir un second souffle ?",
+    "url": "https://www.onzemondial.com/ligue-1/de-8-a-16-joueurs-etrangers-par-equipe-larabie-saoudite-peut-elle-soffrir-un-second-souffle-1014299",
+    "source_date": "2026-12-09T22:05:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "052e4b61f4b193c89b1b5c6e",
+    "kind": "news",
+    "title": "Arsenal - Real Madrid : Mbappé classe mondiale, Konsa martyrisé... les Tops et les Flops du choc",
+    "url": "https://www.onzemondial.com/ligue-des-champions/arsenal-real-madrid-les-tops-et-les-flops-du-choc-1014408",
+    "source_date": "2026-12-09T22:03:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "437359715414523c2f6e39f3",
+    "kind": "news",
+    "title": "LDC : Le Borussia Dortmund renverse l'Inter Milan au finish, le FC Porto crée la sensation face à Liverpool... le récap' de la soirée",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-le-borussia-dortmund-renverse-l-inter-milan-au-finish-le-fc-porto-cree-la-sensation-face-a-liverpool-le-recap-de-la-soiree-548595.html",
+    "source_date": "2026-12-09T22:03:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "cf53df74ea610d9768aa87ac",
+    "kind": "news",
+    "title": "Ligue des Champions : le classement de la 6e journée",
+    "url": "https://www.footmercato.net/a6949868689053359012-ligue-des-champions-le-classement-de-la-6e-journee",
+    "source_date": "2026-12-09T21:59:59+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e05972727bc86435430ef60d",
+    "kind": "news",
+    "title": "Barcelona strike late to beat Manchester City",
+    "url": "https://www.bbc.co.uk/sport/football/videos/ck0jx65p8l3vo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T21:59:38+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "48a4067138d84df64f8bdc4b",
+    "kind": "news",
+    "title": "Villa fall short of impressive win as PSG snatch late draw",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cw8dvl5pjn92o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T21:59:35+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9ef0c8d082b57af44d43a99c",
+    "kind": "news",
+    "title": "Man Utd hang on for stuttering draw against Leipzig",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cx1l0975vpe6o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-09T21:59:33+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "957872a4a603db8b70fdac5e",
+    "kind": "news",
+    "title": "Kylian Mbappé assomme Arsenal et permet au Real Madrid de poursuivre son sans-faute en Ligue des champions",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/kylian-mbappe-assomme-arsenal-et-permet-au-real-madrid-de-poursuivre-son-sans-faute-en-ligue-des-champions_8322324.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-09T21:58:46+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-10T05:42:33.381064+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
     "id": "2f904d9d112e0ef2efcd2fca",
     "kind": "article",
     "title": "Olympique de Marseille vs Celta Vigo : analyse du match",
@@ -84,7 +1239,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ac0c790a4357e62f352b0f8c",
@@ -105,7 +1260,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "08aad46fe05b07b3c0ea6bd8",
@@ -126,7 +1281,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3cd5da3a099f468527f9c5f4",
@@ -147,7 +1302,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "8f59c645ec4e9f8913aeecc1",
@@ -168,7 +1323,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5e952d450545be38cd77cb1b",
@@ -231,7 +1386,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3886ca570d8132e7bf1028d9",
@@ -252,7 +1407,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "51ec7162023e6757607f1acd",
@@ -273,7 +1428,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4d831d8e405e7d7a09f49b02",
@@ -294,14 +1449,14 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6f63e9f57c43a4cc12e789db",
     "kind": "news",
     "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
     "url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_date": "2026-12-09T05:34:50+00:00",
+    "source_date": "2026-12-10T05:32:14+00:00",
     "visual_variant": "legacy",
     "image": "",
     "story_image": "",
@@ -336,7 +1491,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ff14cc72c878b29c8c42dfec",
@@ -357,7 +1512,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b097d0f92c31e271165a7f8b",
@@ -378,7 +1533,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c9af02dfc806e8b65c5c78ae",
@@ -399,7 +1554,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "04ad6f958e3ba2cc1468f16c",
@@ -420,7 +1575,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "abcd3fd400ebc5bf09b63d61",
@@ -441,7 +1596,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "bb04a3e80cbe2da3e9c36877",
@@ -462,7 +1617,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ed8d49edbe2d1097ab951d6f",
@@ -483,7 +1638,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4cb57102d75ffafeb621d275",
@@ -504,7 +1659,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b9ad220393605e8a3412c001",
@@ -525,7 +1680,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a8e210bc7176bb641594d41c",
@@ -546,7 +1701,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2815605e5b34fc53c9b2f357",
@@ -567,7 +1722,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6bc4ce03906bbd8e0cbb0185",
@@ -588,7 +1743,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "28bce9a003658c79a4c60d79",
@@ -609,7 +1764,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "eb1fbf33ccd781392643f66d",
@@ -630,7 +1785,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b342f6b24698bcaaceaa6c7f",
@@ -651,7 +1806,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a2ff169a8584f3c1899950bd",
@@ -672,7 +1827,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ea0e3ec3724def56acf67733",
@@ -693,7 +1848,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5cafb13da7053612ccdf3d58",
@@ -714,7 +1869,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "24e8f9cba78112a60ef8f242",
@@ -735,7 +1890,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ebe23e30d22ecf7a18ee89af",
@@ -756,7 +1911,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9701829d8db9e0f6c6c7c8ab",
@@ -777,7 +1932,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d536335227cd27d8b80c966f",
@@ -798,7 +1953,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "7cfb5fa60162164c82f57371",
@@ -819,7 +1974,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "cd74a191c0a79ec61cf71334",
@@ -840,7 +1995,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "935aed83917cff1d57508245",
@@ -861,7 +2016,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "0329a7a4a5907f630d84e081",
@@ -882,7 +2037,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "955d547975678f5c0abbb818",
@@ -903,7 +2058,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e7d1ac60c5f49f3863e10a77",
@@ -924,7 +2079,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "063fbdeaf363815183397972",
@@ -945,7 +2100,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "24235f924cf6625816aa6164",
@@ -966,7 +2121,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "8a7ef1301ac8db5edbe4ae8d",
@@ -987,7 +2142,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "dfecff2f70cc85d1f847e201",
@@ -1008,7 +2163,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a8590d36086cf9c5019cd2b6",
@@ -1029,7 +2184,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4a195eebab12b60724bdbf53",
@@ -1050,7 +2205,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4407cb0a4889e28de503141e",
@@ -1071,7 +2226,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "bafb4ba1b59c956faae7254f",
@@ -1092,7 +2247,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1f86ad3488a2fa29701e46e7",
@@ -1113,7 +2268,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b9134cf5adb83566e6adec46",
@@ -1134,7 +2289,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "0e9eae0d657cb528c9b3434b",
@@ -1155,7 +2310,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f937dcf18b7b8d3fe43787e7",
@@ -1176,7 +2331,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "221b1ed5b209e42412c0027c",
@@ -2711,7 +3866,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b182eae89e887fef5fa130d8",
@@ -2732,7 +3887,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a187456db5c360ca0bde24a9",
@@ -2753,7 +3908,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5cdd080eaf3c0e8f612ea747",
@@ -2774,7 +3929,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "edeb3496e39cd9342644f84f",
@@ -30653,7 +31808,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "652b2d7d582a413fdda53896",
