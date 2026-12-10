@@ -157,7 +157,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -293,7 +293,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -424,7 +424,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -690,7 +690,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T08:06:29+00:00",
+    "published": "2026-12-10T08:36:59+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -707,6 +707,136 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "7857d50350c9cd58",
+    "title": "« On dirait Messi » : Florian Thauvin met l’Europe à ses pieds",
+    "summary": "Auteur d’un match total hier soir face à Bodø/Glimt (4-0), Florian Thauvin croule sous les éloges, même à l’étranger. L’international tricolore poursuit sa saison sur des bases affamées et apporte des (…)",
+    "summary_short": "Auteur d’un match total hier soir face à Bodø/Glimt (4-0), Florian Thauvin croule sous les éloges, même à l’étranger. L’international tricolore poursuit sa saison sur des bases affamées et apporte des (…)",
+    "content": "Auteur d’un match total hier soir face à Bodø/Glimt (4-0), Florian Thauvin croule sous les éloges, même à l’étranger. L’international tricolore poursuit sa saison sur des bases affamées et apporte des (…)",
+    "paragraphs": [
+      "Auteur d’un match total hier soir face à Bodø/Glimt (4-0), Florian Thauvin croule sous les éloges, même à l’étranger. L’international tricolore poursuit sa saison sur des bases affamées et apporte des (…)"
+    ],
+    "key_points": [
+      "Auteur d’un match total hier soir face à Bodø/Glimt (4-0), Florian Thauvin croule sous les éloges, même à l’étranger.",
+      "L’international tricolore poursuit sa saison sur des bases affamées et apporte des (…)"
+    ],
+    "telegram_summary": "Auteur d’un match total hier soir face à Bodø/Glimt (4-0), Florian Thauvin croule sous les éloges, même à l’étranger. L’international tricolore poursuit sa saison sur des bases affamées et apporte des (…)",
+    "link": "https://www.footmercato.net/a2904475948123463786-on-dirait-messi-florian-thauvin-met-leurope-a-ses-pieds",
+    "source_url": "https://www.footmercato.net/a2904475948123463786-on-dirait-messi-florian-thauvin-met-leurope-a-ses-pieds",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7857d50350c9cd58",
+    "published": "2026-12-10T08:28:42+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824654-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824654-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f15251095bf304b5",
+    "title": "Real Madrid : \"Le roi Kylian\", \"Un chef-d'œuvre\", Kylian Mbappé met la presse européenne à ses pieds après son récital face à Arsenal",
+    "summary": "Kylian Mbappé a rendu dithyrambique la presse européenne après sa prestation phénoménale contre Arsenal.",
+    "summary_short": "Kylian Mbappé a rendu dithyrambique la presse européenne après sa prestation phénoménale contre Arsenal.",
+    "content": "Kylian Mbappé a rendu dithyrambique la presse européenne après sa prestation phénoménale contre Arsenal.",
+    "paragraphs": [
+      "Kylian Mbappé a rendu dithyrambique la presse européenne après sa prestation phénoménale contre Arsenal."
+    ],
+    "key_points": [
+      "Kylian Mbappé a rendu dithyrambique la presse européenne après sa prestation phénoménale contre Arsenal."
+    ],
+    "telegram_summary": "Kylian Mbappé a rendu dithyrambique la presse européenne après sa prestation phénoménale contre Arsenal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-le-roi-kylian-un-chef-d-oeuvre-kylian-mbappe-met-la-presse-europeenne-a-ses-pieds-apres-son-recital-face-a-arsenal-548655.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-le-roi-kylian-un-chef-d-oeuvre-kylian-mbappe-met-la-presse-europeenne-a-ses-pieds-apres-son-recital-face-a-arsenal-548655.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f15251095bf304b5",
+    "published": "2026-12-10T08:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209220000-4231.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209220000-4231.jpg",
+    "image_origin": "source",
+    "image_layout": "blur-contain",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50734994",
+      "url": "https://www.espn.com/soccer/story/_/id/50734994/champions-league-madrid-kylian-mbappe-rips-arsenal-apart",
+      "published": "2026-12-09T23:48:19Z",
+      "score": 0.294,
+      "matched_terms": [
+        "arsenal",
+        "kylian",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "c3b9d56940293398",
+    "title": "PSG : la folle série entamée à l'arrivée de Neymar Jr continue",
+    "summary": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
+    "summary_short": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
+    "content": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
+    "paragraphs": [
+      "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène."
+    ],
+    "key_points": [
+      "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène."
+    ],
+    "telegram_summary": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-la-folle-serie-entamee-a-larrivee-de-neymar-jr-continue-1014334",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-folle-serie-entamee-a-larrivee-de-neymar-jr-continue-1014334",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3b9d56940293398",
+    "published": "2026-12-10T08:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014334/412369/1200-L-psg-la-folle-srie-entame-l-arrive-de-neymar-jr-continue.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014334/412369/1200-L-psg-la-folle-srie-entame-l-arrive-de-neymar-jr-continue.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "fdf38efb62eecfeb",
@@ -827,8 +957,8 @@
     "source_url": "https://www.onzemondial.com/ligue-des-champions/jai-deja-joue-comme-de-la-merde-et-cest-ok-mbappe-regle-ses-comptes-avec-les-medias-francais-1014454",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2944558db4a1f6c9",
     "published": "2026-12-10T07:58:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014454/412398/1200-L-j-ai-dj-jou-comme-de-la-merde-et-c-est-ok-le-gros-coup-de-gueule-de-mbapp-contre-les-mdias-franais.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014454/412398/1200-L-j-ai-dj-jou-comme-de-la-merde-et-c-est-ok-le-gros-coup-de-gueule-de-mbapp-contre-les-mdias-franais.jpg",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014454/412398/1200-L-j-ai-dj-jou-comme-de-la-merde-et-c-est-ok-mbapp-rgle-ses-comptes-avec-les-mdias-franais.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014454/412398/1200-L-j-ai-dj-jou-comme-de-la-merde-et-c-est-ok-mbapp-rgle-ses-comptes-avec-les-mdias-franais.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -899,7 +1029,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -958,7 +1088,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1053,7 +1183,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1147,7 +1277,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1241,7 +1371,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1319,40 +1449,6 @@
     "quality_score": 85
   },
   {
-    "slug": "c3b9d56940293398",
-    "title": "PSG : la folle série entamée à l'arrivée de Neymar Jr continue",
-    "summary": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
-    "summary_short": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
-    "content": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
-    "paragraphs": [
-      "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène."
-    ],
-    "key_points": [
-      "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène."
-    ],
-    "telegram_summary": "Le PSG accueillera le Paris FC au Parc des Princes ce samedi (17h15) et disputera son 200ème match à guichets fermés d'affilée dans son arène.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-la-folle-serie-entamee-a-larrivee-de-neymar-jr-continue-1014334",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-folle-serie-entamee-a-larrivee-de-neymar-jr-continue-1014334",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3b9d56940293398",
-    "published": "2026-12-10T06:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014334/412369/1200-L-psg-la-folle-srie-entame-l-arrive-de-neymar-jr-continue.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014334/412369/1200-L-psg-la-folle-srie-entame-l-arrive-de-neymar-jr-continue.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "861f34365747ef5d",
     "title": "Real Madrid-Arsenal : \"Irréel\", Haaland hallucine face au bijou de Mbappé",
     "summary": "Erling Haaland était sous le choc après le bijou de Kylian Mbappé face à Arsenal hier en Ligue des Champions.",
@@ -1404,7 +1500,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1851,7 +1947,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1910,7 +2006,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2142,7 +2238,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
+      "checked_at": "2026-12-10T08:40:17.850115+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2320,101 +2416,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "b4feb95a0dccf162",
-    "title": "Lille : Davide Ancelotti croit à la qualification",
-    "summary": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
-    "summary_short": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
-    "content": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
-    "paragraphs": [
-      "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)"
-    ],
-    "key_points": [
-      "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC.",
-      "Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)"
-    ],
-    "telegram_summary": "Avec un point en quatre matches de Ligue des Champions, on ne donnait pas cher de la peau du Lille OSC. Toutefois, le club nordiste a réalisé un exploit en dominant le Bayern Munich (2-1) et vient de (…)",
-    "link": "https://www.footmercato.net/a2894266749416897348-lille-davide-ancelotti-croit-a-la-qualification",
-    "source_url": "https://www.footmercato.net/a2894266749416897348-lille-davide-ancelotti-croit-a-la-qualification",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4feb95a0dccf162",
-    "published": "2026-12-09T22:34:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/davide-ancelotti.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e11a1c5cd3463a56",
-    "title": "Real Madrid : José Mourinho savoure la démonstration face à Arsenal",
-    "summary": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
-    "summary_short": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
-    "content": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
-    "paragraphs": [
-      "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)"
-    ],
-    "key_points": [
-      "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions."
-    ],
-    "telegram_summary": "Le Real Madrid a envoyé un sacré message à la concurrence ce mercredi soir en s’imposant sur la pelouse d’Arsenal (4-2) lors de la sixième journée de Ligue des Champions. Avec six victoires en autant (…)",
-    "link": "https://www.footmercato.net/a6347946541047424634-real-madrid-jose-mourinho-savoure-la-demonstration-face-a-arsenal",
-    "source_url": "https://www.footmercato.net/a6347946541047424634-real-madrid-jose-mourinho-savoure-la-demonstration-face-a-arsenal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e11a1c5cd3463a56",
-    "published": "2026-12-09T22:34:13+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinho-angry.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mourinho-angry.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50673839",
-      "url": "https://www.espn.com/soccer/story/_/id/50673839/mesut-ozil-jose-mourinho-real-madrid",
-      "published": "2026-12-03T10:46:25Z",
-      "score": 0.286,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-10T08:11:05.122119+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
