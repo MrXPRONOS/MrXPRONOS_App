@@ -1,5 +1,43 @@
 [
   {
+    "slug": "929ec80ff21cbd26",
+    "title": "OL-Union Saint-Gilloise : les compositions probables d'un duel européen important pour les Lyonnais",
+    "summary": "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium. Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau.",
+    "summary_short": "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium. Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau.",
+    "content": "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium. Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau. La tâche s'annonce délicate face à des Belges qui réalisent un excellent début de campagne. Sixièmes, ils figurent pour le moment dans la zone de qualification directe pour les huitièmes de finale.",
+    "paragraphs": [
+      "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium. Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau. La tâche s'annonce délicate face à des Belges qui réalisent un excellent début de campagne.",
+      "Sixièmes, ils figurent pour le moment dans la zone de qualification directe pour les huitièmes de finale."
+    ],
+    "key_points": [
+      "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium.",
+      "Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau.",
+      "La tâche s'annonce délicate face à des Belges qui réalisent un excellent début de campagne.",
+      "Sixièmes, ils figurent pour le moment dans la zone de qualification directe pour les huitièmes de finale."
+    ],
+    "telegram_summary": "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium. Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau.",
+    "link": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-les-compositions-probables-dun-duel-europeen-important-pour-les-lyonnais-1013865",
+    "source_url": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-les-compositions-probables-dun-duel-europeen-important-pour-les-lyonnais-1013865",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=929ec80ff21cbd26",
+    "published": "2026-12-10T09:45:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013865/412252/1200-L-ol-union-saint-gilloise-les-compositions-probables-d-un-duel-europen-important-pour-les-lyonnais.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013865/412252/1200-L-ol-union-saint-gilloise-les-compositions-probables-d-un-duel-europen-important-pour-les-lyonnais.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "e42bae79aca0c04c",
     "title": "Brighton-Monaco : les compositions probables du choc entre les deux premiers de Ligue Europa Conférence",
     "summary": "C'est une affiche de premier plan qui attend l'AS Monaco ce jeudi soir. Pour le compte de la cinquième journée de la phase de ligue de Ligue Europa Conférence, le club de la Principauté, leader, se déplace sur la pelouse de Brighton avec la ferme intention de prolonger son parcours sans-faute.",
@@ -173,11 +211,39 @@
     "category": "Officiel",
     "category_emoji": "✅",
     "editorial_score": 4,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50739884",
+      "url": "https://www.espn.com/soccer/story/_/id/50739884/kylian-mbappe-ballon-dor-real-madrid",
+      "published": "2026-12-10T09:43:22Z",
+      "score": 0.333,
+      "matched_terms": [
+        "ballon",
+        "kylian",
+        "mbappe"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "0c259e3b956f3f01",
@@ -248,18 +314,19 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50738090",
-      "url": "https://www.espn.com/video/clip/_/id/50738090/mbappe-real-madrid-best-arsenal-wild-first-half",
-      "published": "2026-12-10T03:56:57Z",
-      "score": 0.231,
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.25,
       "matched_terms": [
         "arsenal",
         "madrid",
         "real"
       ],
-      "topics": [],
+      "topics": [
+        "news"
+      ],
       "teams": [
-        "Arsenal",
         "Real Madrid"
       ],
       "athletes": [],
@@ -268,7 +335,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -383,12 +450,13 @@
       "source": "ESPN News API",
       "article_id": "50735971",
       "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
-      "published": "2026-12-09T23:46:43Z",
-      "score": 0.25,
+      "published": "2026-12-10T10:02:45Z",
+      "score": 0.333,
       "matched_terms": [
         "arsenal",
         "arteta",
         "madrid",
+        "mikel",
         "real"
       ],
       "topics": [
@@ -404,47 +472,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "2ee72141efe40384",
-    "title": "Ligue des Champions : Kylian Mbappé bat un record de Leo Messi",
-    "summary": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
-    "summary_short": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
-    "content": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
-    "paragraphs": [
-      "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)"
-    ],
-    "key_points": [
-      "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)"
-    ],
-    "telegram_summary": "Grâce à son doublé ce soir à l’Emirates Stadium lors de la victoire du Real Madrid sur Arsenal (4-2), Kylian Mbappé en est maintenant à 78 buts en Ligue des Champions depuis le début de sa carrière. (…)",
-    "link": "https://www.footmercato.net/a7545519366480746393-ligue-des-champions-kylian-mbappe-bat-un-record-de-leo-messi",
-    "source_url": "https://www.footmercato.net/a7545519366480746393-ligue-des-champions-kylian-mbappe-bat-un-record-de-leo-messi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ee72141efe40384",
-    "published": "2026-12-09T23:02:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "81e26b6fa8b35220",
@@ -476,11 +510,37 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.2,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+    },
     "quality_sources": [
-      "RFI"
+      "RFI",
+      "ESPN"
     ],
-    "quality_score": 86
+    "quality_score": 94
   },
   {
     "slug": "31ce74d4b0308475",
@@ -690,41 +750,6 @@
     "quality_score": 90
   },
   {
-    "slug": "6c68c5b0e7a82b37",
-    "title": "Beach soccer: à Saly, le Sénégal décroche sa neuvième CAN face au Maroc",
-    "summary": "Les Lions de la Téranga ont remporté la CAN de beach soccer pour la neuvième fois, la sixième consécutive, en battant en finale le Maroc (7-5) ce dimanche 6 décembre. Sur la plage de Saly, la fête a gagné les tribunes, où la présence du président de la CAF, Patrice Motsepe, a aussi suscité des huées.",
-    "summary_short": "Les Lions de la Téranga ont remporté la CAN de beach soccer pour la neuvième fois, la sixième consécutive, en battant en finale le Maroc (7-5) ce dimanche 6 décembre. Sur la plage de Saly, la fête a gagné les tribunes, où la présence du président de la CAF, Patrice Motsepe, a aussi suscité des huées.",
-    "content": "Les Lions de la Téranga ont remporté la CAN de beach soccer pour la neuvième fois, la sixième consécutive, en battant en finale le Maroc (7-5) ce dimanche 6 décembre. Sur la plage de Saly, la fête a gagné les tribunes, où la présence du président de la CAF, Patrice Motsepe, a aussi suscité des huées.",
-    "paragraphs": [
-      "Les Lions de la Téranga ont remporté la CAN de beach soccer pour la neuvième fois, la sixième consécutive, en battant en finale le Maroc (7-5) ce dimanche 6 décembre. Sur la plage de Saly, la fête a gagné les tribunes, où la présence du président de la CAF, Patrice Motsepe, a aussi suscité des huées."
-    ],
-    "key_points": [
-      "Les Lions de la Téranga ont remporté la CAN de beach soccer pour la neuvième fois, la sixième consécutive, en battant en finale le Maroc (7-5) ce dimanche 6 décembre.",
-      "Sur la plage de Saly, la fête a gagné les tribunes, où la présence du président de la CAF, Patrice Motsepe, a aussi suscité des huées."
-    ],
-    "telegram_summary": "Les Lions de la Téranga ont remporté la CAN de beach soccer pour la neuvième fois, la sixième consécutive, en battant en finale le Maroc (7-5) ce dimanche 6 décembre. Sur la plage de Saly, la fête a gagné les tribunes, où la présence du président de la CAF, Patrice Motsepe, a aussi suscité des huées.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261207-beach-soccer-%C3%A0-saly-le-s%C3%A9n%C3%A9gal-d%C3%A9croche-sa-neuvi%C3%A8me-can-face-au-maroc",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261207-beach-soccer-%C3%A0-saly-le-s%C3%A9n%C3%A9gal-d%C3%A9croche-sa-neuvi%C3%A8me-can-face-au-maroc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c68c5b0e7a82b37",
-    "published": "2026-12-07T09:59:21+00:00",
-    "image": "https://s.rfi.fr/media/display/99a07276-f224-11f1-9211-7347ce762d59/w:1024/p:16x9/Capture-3824.png",
-    "source_image": "https://s.rfi.fr/media/display/99a07276-f224-11f1-9211-7347ce762d59/w:1024/p:16x9/Capture-3824.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI Afrique Foot"
-    ],
-    "quality_score": 90
-  },
-  {
     "slug": "362f1fa432b454b5",
     "title": "Aston Villa-PSG : revivez le match nul obtenu à l'arrachée par les Parisiens en Ligue des champions",
     "summary": "Les doubles champions d'Europe en titre ont décroché un match nul presque inespéré, mardi soir à Birmingham.",
@@ -740,7 +765,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T09:36:16+00:00",
+    "published": "2026-12-10T10:08:15+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -757,6 +782,278 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "4871546487505e7d",
+    "title": "Real Madrid : le rescapé Camavinga est en train de choquer tout le monde",
+    "summary": "Eduardo Camavinga retrouve sa meilleure forme cette saison, et cela se traduit par des performances comme celle d’hier face à Arsenal (2-4). En Espagne, tout le monde est conquis par l’international (…)",
+    "summary_short": "Eduardo Camavinga retrouve sa meilleure forme cette saison, et cela se traduit par des performances comme celle d’hier face à Arsenal (2-4). En Espagne, tout le monde est conquis par l’international (…)",
+    "content": "Eduardo Camavinga retrouve sa meilleure forme cette saison, et cela se traduit par des performances comme celle d’hier face à Arsenal (2-4). En Espagne, tout le monde est conquis par l’international (…)",
+    "paragraphs": [
+      "Eduardo Camavinga retrouve sa meilleure forme cette saison, et cela se traduit par des performances comme celle d’hier face à Arsenal (2-4). En Espagne, tout le monde est conquis par l’international (…)"
+    ],
+    "key_points": [
+      "Eduardo Camavinga retrouve sa meilleure forme cette saison, et cela se traduit par des performances comme celle d’hier face à Arsenal (2-4).",
+      "En Espagne, tout le monde est conquis par l’international (…)"
+    ],
+    "telegram_summary": "Eduardo Camavinga retrouve sa meilleure forme cette saison, et cela se traduit par des performances comme celle d’hier face à Arsenal (2-4). En Espagne, tout le monde est conquis par l’international (…)",
+    "link": "https://www.footmercato.net/a27730065644058536-real-madrid-le-rescape-camavinga-est-en-train-de-choquer-tout-le-monde",
+    "source_url": "https://www.footmercato.net/a27730065644058536-real-madrid-le-rescape-camavinga-est-en-train-de-choquer-tout-le-monde",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4871546487505e7d",
+    "published": "2026-12-10T10:03:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine517761-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine517761-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "26e01996134e297e",
+    "title": "RC Lens : Thauvin comparé à Messi, la punchline incroyable d'un joueur de Bodo/Glimt",
+    "summary": "Auteur d'un match XXL face à Bodo/Glimt, Florian Thauvin a même été comparé à... Lionel Messi par un de ses adversaires.",
+    "summary_short": "Auteur d'un match XXL face à Bodo/Glimt, Florian Thauvin a même été comparé à... Lionel Messi par un de ses adversaires.",
+    "content": "Auteur d'un match XXL face à Bodo/Glimt, Florian Thauvin a même été comparé à... Lionel Messi par un de ses adversaires.",
+    "paragraphs": [
+      "Auteur d'un match XXL face à Bodo/Glimt, Florian Thauvin a même été comparé à... Lionel Messi par un de ses adversaires."
+    ],
+    "key_points": [
+      "Auteur d'un match XXL face à Bodo/Glimt, Florian Thauvin a même été comparé à...",
+      "Lionel Messi par un de ses adversaires."
+    ],
+    "telegram_summary": "Auteur d'un match XXL face à Bodo/Glimt, Florian Thauvin a même été comparé à... Lionel Messi par un de ses adversaires.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/rc-lens-thauvin-compare-a-messi-la-punchline-incroyable-dun-joueur-de-bodo-glimt-1014469",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/rc-lens-thauvin-compare-a-messi-la-punchline-incroyable-dun-joueur-de-bodo-glimt-1014469",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=26e01996134e297e",
+    "published": "2026-12-10T10:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014469/412401/1200-L-rc-lens-thauvin-compar-messi-la-punchline-incroyable-d-un-joueur-de-bodo-glimt.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014469/412401/1200-L-rc-lens-thauvin-compar-messi-la-punchline-incroyable-d-un-joueur-de-bodo-glimt.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "c2d63a5f346f7bea",
+    "title": "Mbappe stars as Mourinho says Real knew how to 'exploit Arsenal's DNA'",
+    "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+    "summary_short": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+    "content": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+    "paragraphs": [
+      "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League."
+    ],
+    "key_points": [
+      "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League."
+    ],
+    "telegram_summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c2d63a5f346f7bea",
+    "published": "2026-12-10T09:53:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.364,
+      "matched_terms": [
+        "arsenal",
+        "exploit",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "a957b7769f1d3976",
+    "title": "Ligue Europa : un grand absent dans le groupe de l’OM face au Celta Vigo",
+    "summary": "Ce jeudi soir, l’Olympique de Marseille reçoit le Celta Vigo à l’occasion de la sixième journée de la phase de ligue de la Ligue Europa. Actuellement 24es du classement avec six points au compteur, (…)",
+    "summary_short": "Ce jeudi soir, l’Olympique de Marseille reçoit le Celta Vigo à l’occasion de la sixième journée de la phase de ligue de la Ligue Europa. Actuellement 24es du classement avec six points au compteur, (…)",
+    "content": "Ce jeudi soir, l’Olympique de Marseille reçoit le Celta Vigo à l’occasion de la sixième journée de la phase de ligue de la Ligue Europa. Actuellement 24es du classement avec six points au compteur, (…)",
+    "paragraphs": [
+      "Ce jeudi soir, l’Olympique de Marseille reçoit le Celta Vigo à l’occasion de la sixième journée de la phase de ligue de la Ligue Europa. Actuellement 24es du classement avec six points au compteur, (…)"
+    ],
+    "key_points": [
+      "Ce jeudi soir, l’Olympique de Marseille reçoit le Celta Vigo à l’occasion de la sixième journée de la phase de ligue de la Ligue Europa.",
+      "Actuellement 24es du classement avec six points au compteur, (…)"
+    ],
+    "telegram_summary": "Ce jeudi soir, l’Olympique de Marseille reçoit le Celta Vigo à l’occasion de la sixième journée de la phase de ligue de la Ligue Europa. Actuellement 24es du classement avec six points au compteur, (…)",
+    "link": "https://www.footmercato.net/a3955097351697004066-ligue-europa-un-grand-absent-dans-le-groupe-de-lom-face-au-celta-vigo",
+    "source_url": "https://www.footmercato.net/a3955097351697004066-ligue-europa-un-grand-absent-dans-le-groupe-de-lom-face-au-celta-vigo",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a957b7769f1d3976",
+    "published": "2026-12-10T09:53:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-genesio-2324.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bruno-genesio-2324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f465476c98146bee",
+    "title": "Foot : pourquoi la Ligue 1 rapporte beaucoup moins que les grands championnats européens?",
+    "summary": "La Ligue 1 a trouvé son nouveau diffuseur pour les saisons 2027 à 2032 : ce sera beIN Sports. La chaîne a remporté l’appel d’offres avec une offre moyenne de 300 millions d’euros par saison.",
+    "summary_short": "La Ligue 1 a trouvé son nouveau diffuseur pour les saisons 2027 à 2032 : ce sera beIN Sports. La chaîne a remporté l’appel d’offres avec une offre moyenne de 300 millions d’euros par saison.",
+    "content": "La Ligue 1 a trouvé son nouveau diffuseur pour les saisons 2027 à 2032 : ce sera beIN Sports. La chaîne a remporté l’appel d’offres avec une offre moyenne de 300 millions d’euros par saison. Pour les clubs français, c’est un peu de stabilité retrouvée après plusieurs années de turbulences autour des droits télévisés. Mais cette somme reste bien inférieure aux contrats signés par les championnats anglais, espagnol et allemand. Pourquoi la Ligue 1 se vend-elle aussi mal ? Ces nouveaux revenus seront-ils suffisants pour renflouer les caisses des clubs français ?",
+    "paragraphs": [
+      "La Ligue 1 a trouvé son nouveau diffuseur pour les saisons 2027 à 2032 : ce sera beIN Sports. La chaîne a remporté l’appel d’offres avec une offre moyenne de 300 millions d’euros par saison. Pour les clubs français, c’est un peu de stabilité retrouvée après plusieurs années de turbulences autour des droits télévisés.",
+      "Mais cette somme reste bien inférieure aux contrats signés par les championnats anglais, espagnol et allemand. Pourquoi la Ligue 1 se vend-elle aussi mal ? Ces nouveaux revenus seront-ils suffisants pour renflouer les caisses des clubs français ?"
+    ],
+    "key_points": [
+      "La Ligue 1 a trouvé son nouveau diffuseur pour les saisons 2027 à 2032 : ce sera beIN Sports.",
+      "La chaîne a remporté l’appel d’offres avec une offre moyenne de 300 millions d’euros par saison.",
+      "Pour les clubs français, c’est un peu de stabilité retrouvée après plusieurs années de turbulences autour des droits télévisés.",
+      "Mais cette somme reste bien inférieure aux contrats signés par les championnats anglais, espagnol et allemand."
+    ],
+    "telegram_summary": "La Ligue 1 a trouvé son nouveau diffuseur pour les saisons 2027 à 2032 : ce sera beIN Sports. La chaîne a remporté l’appel d’offres avec une offre moyenne de 300 millions d’euros par saison.",
+    "link": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261210-foot-pourquoi-la-ligue-1-rapporte-beaucoup-moins-que-les-grands-championnats-europ%C3%A9ens",
+    "source_url": "https://www.rfi.fr/fr/podcasts/appels-sur-l-actualit%C3%A9/20261210-foot-pourquoi-la-ligue-1-rapporte-beaucoup-moins-que-les-grands-championnats-europ%C3%A9ens",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f465476c98146bee",
+    "published": "2026-12-10T09:53:05+00:00",
+    "image": "https://s.rfi.fr/media/display/f0ddfc6e-f34d-11f1-9d53-39135063a4e7/w:1024/p:16x9/ac4cb4edecbc6b83a74c50e06523e8e0850b319e.jpg",
+    "source_image": "https://s.rfi.fr/media/display/f0ddfc6e-f34d-11f1-9d53-39135063a4e7/w:1024/p:16x9/ac4cb4edecbc6b83a74c50e06523e8e0850b319e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "21492179b98d0dc6",
+    "title": "LDC : Désiré Doué, Paul Pogba... les stars du football français s'inclinent devant le génie de Kylian Mbappé",
+    "summary": "Aurélien Tchouaméni, Désiré Doué et Paul Pogba ont rendu hommage sur les réseaux sociaux à la performance XXL de Kylian Mbappé avec le Real Madrid face à Arsenal.",
+    "summary_short": "Aurélien Tchouaméni, Désiré Doué et Paul Pogba ont rendu hommage sur les réseaux sociaux à la performance XXL de Kylian Mbappé avec le Real Madrid face à Arsenal.",
+    "content": "Aurélien Tchouaméni, Désiré Doué et Paul Pogba ont rendu hommage sur les réseaux sociaux à la performance XXL de Kylian Mbappé avec le Real Madrid face à Arsenal.",
+    "paragraphs": [
+      "Aurélien Tchouaméni, Désiré Doué et Paul Pogba ont rendu hommage sur les réseaux sociaux à la performance XXL de Kylian Mbappé avec le Real Madrid face à Arsenal."
+    ],
+    "key_points": [
+      "Aurélien Tchouaméni, Désiré Doué et Paul Pogba ont rendu hommage sur les réseaux sociaux à la performance XXL de Kylian Mbappé avec le Real Madrid face à Arsenal."
+    ],
+    "telegram_summary": "Aurélien Tchouaméni, Désiré Doué et Paul Pogba ont rendu hommage sur les réseaux sociaux à la performance XXL de Kylian Mbappé avec le Real Madrid face à Arsenal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-desire-doue-paul-pogba-les-stars-du-football-francais-s-inclinent-devant-le-genie-de-kylian-mbappe-548665.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-desire-doue-paul-pogba-les-stars-du-football-francais-s-inclinent-devant-le-genie-de-kylian-mbappe-548665.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21492179b98d0dc6",
+    "published": "2026-12-10T09:51:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209222030-7824.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209222030-7824.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "af45e330e9934af7",
+    "title": "OM-Celta Vigo : c'est confirmé, un cadre forfait pour Genesio, le groupe dévoilé !",
+    "summary": "Découvrez le groupe de l'Olympique de Marseille pour la réception du Celta Vigo en Ligue Europa.",
+    "summary_short": "Découvrez le groupe de l'Olympique de Marseille pour la réception du Celta Vigo en Ligue Europa.",
+    "content": "Découvrez le groupe de l'Olympique de Marseille pour la réception du Celta Vigo en Ligue Europa.",
+    "paragraphs": [
+      "Découvrez le groupe de l'Olympique de Marseille pour la réception du Celta Vigo en Ligue Europa."
+    ],
+    "key_points": [
+      "Découvrez le groupe de l'Olympique de Marseille pour la réception du Celta Vigo en Ligue Europa."
+    ],
+    "telegram_summary": "Découvrez le groupe de l'Olympique de Marseille pour la réception du Celta Vigo en Ligue Europa.",
+    "link": "https://www.onzemondial.com/europa-league/om-celta-vigo-cest-confirme-un-cadre-forfait-pour-genesio-le-groupe-devoile-1014483",
+    "source_url": "https://www.onzemondial.com/europa-league/om-celta-vigo-cest-confirme-un-cadre-forfait-pour-genesio-le-groupe-devoile-1014483",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=af45e330e9934af7",
+    "published": "2026-12-10T09:37:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014483/412404/1200-L-om-celta-vigo-c-est-confirm-un-cadre-forfait-pour-genesio-le-groupe-dvoil.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014483/412404/1200-L-om-celta-vigo-c-est-confirm-un-cadre-forfait-pour-genesio-le-groupe-dvoil.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "5008f8de92153968",
@@ -1187,7 +1484,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1420,7 +1717,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1479,7 +1776,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1574,7 +1871,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1668,47 +1965,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "c2d63a5f346f7bea",
-    "title": "'King of Europe' - Mbappe stars under 'classic Mourinho'",
-    "summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-    "summary_short": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-    "content": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-    "paragraphs": [
-      "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League."
-    ],
-    "key_points": [
-      "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League."
-    ],
-    "telegram_summary": "Arsenal were unable to handle a Kylian Mbappe at the top of his game as both the striker and Jose Mourinho showed why they could take Real Madrid all the way in this season's Champions League.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6q8lp8yenj2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c2d63a5f346f7bea",
-    "published": "2026-12-10T07:01:05+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d415/live/f79c0a20-f422-11f1-98bd-7b8833281694.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "840e7f7856854bec",
@@ -1762,7 +2025,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1891,7 +2154,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
+      "checked_at": "2026-12-10T10:10:04.153999+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2076,44 +2339,6 @@
     "quality_score": 80
   },
   {
-    "slug": "9c43431271c0a383",
-    "title": "Rennes-Dinamo Zagreb : chaîne TV, streaming… À quelle heure et où suivre le 6ème match des Bretons en Ligue Europa ?",
-    "summary": "Le Stade Rennais retrouve l’Europe ce jeudi soir dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Les Bretons accueillent le Dinamo Zagreb à 18h45, au Roazhon Park, dans une rencontre qui pourrait peser lourd dans la course à la qualification.",
-    "summary_short": "Le Stade Rennais retrouve l’Europe ce jeudi soir dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Les Bretons accueillent le Dinamo Zagreb à 18h45, au Roazhon Park, dans une rencontre qui pourrait peser lourd dans la course à la qualification.",
-    "content": "Le Stade Rennais retrouve l’Europe ce jeudi soir dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Les Bretons accueillent le Dinamo Zagreb à 18h45, au Roazhon Park, dans une rencontre qui pourrait peser lourd dans la course à la qualification. Actuellement 22èmes, les Bretons occupent une place virtuelle de barragiste, mais restent sous la menace de plusieurs poursuivants. En face, les Croates affichent le même objectif mais se trouvent dans une situation légèrement plus favorable, à la 17ème place.",
-    "paragraphs": [
-      "Le Stade Rennais retrouve l’Europe ce jeudi soir dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Les Bretons accueillent le Dinamo Zagreb à 18h45, au Roazhon Park, dans une rencontre qui pourrait peser lourd dans la course à la qualification. Actuellement 22èmes, les Bretons occupent une place virtuelle de barragiste, mais restent sous la menace de plusieurs poursuivants.",
-      "En face, les Croates affichent le même objectif mais se trouvent dans une situation légèrement plus favorable, à la 17ème place."
-    ],
-    "key_points": [
-      "Le Stade Rennais retrouve l’Europe ce jeudi soir dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa.",
-      "Les Bretons accueillent le Dinamo Zagreb à 18h45, au Roazhon Park, dans une rencontre qui pourrait peser lourd dans la course à la qualification.",
-      "Actuellement 22èmes, les Bretons occupent une place virtuelle de barragiste, mais restent sous la menace de plusieurs poursuivants.",
-      "En face, les Croates affichent le même objectif mais se trouvent dans une situation légèrement plus favorable, à la 17ème place."
-    ],
-    "telegram_summary": "Le Stade Rennais retrouve l’Europe ce jeudi soir dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Les Bretons accueillent le Dinamo Zagreb à 18h45, au Roazhon Park, dans une rencontre qui pourrait peser lourd dans la course à la qualification.",
-    "link": "https://www.onzemondial.com/europa-league/rennes-dinamo-zagreb-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-6eme-match-des-bretons-en-ligue-europa-1012846",
-    "source_url": "https://www.onzemondial.com/europa-league/rennes-dinamo-zagreb-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-6eme-match-des-bretons-en-ligue-europa-1012846",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9c43431271c0a383",
-    "published": "2026-12-10T05:10:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012846/412003/1200-L-rennes-dinamo-zagreb-chane-tv-streaming-quelle-heure-et-o-suivre-le-6me-match-des-bretons-en-ligue-europa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012846/412003/1200-L-rennes-dinamo-zagreb-chane-tv-streaming-quelle-heure-et-o-suivre-le-6me-match-des-bretons-en-ligue-europa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "27242e91b15a5e14",
     "title": "Danemark – Christian Eriksen, la mèche de la Danish Dynamite",
     "summary": "Le milieu offensif préféré de ton milieu offensif préféré.",
@@ -2180,170 +2405,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "871f9012e75dcdc2",
-    "title": "OM-Celta Vigo : chaîne TV, streaming… À quelle heure et où suivre ce nouveau match décisif pour les Marseillais en Ligue Europa ?",
-    "summary": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants.",
-    "summary_short": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants.",
-    "content": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants. En face, la formation espagnole traverse une campagne européenne compliquée. 32ème avec seulement 3 unités, le club galicien doit impérativement réagir pour conserver un espoir de poursuivre l'aventure continentale.",
-    "paragraphs": [
-      "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants. En face, la formation espagnole traverse une campagne européenne compliquée.",
-      "32ème avec seulement 3 unités, le club galicien doit impérativement réagir pour conserver un espoir de poursuivre l'aventure continentale."
-    ],
-    "key_points": [
-      "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa.",
-      "Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants.",
-      "En face, la formation espagnole traverse une campagne européenne compliquée.",
-      "32ème avec seulement 3 unités, le club galicien doit impérativement réagir pour conserver un espoir de poursuivre l'aventure continentale."
-    ],
-    "telegram_summary": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa.",
-    "link": "https://www.onzemondial.com/europa-league/om-celta-vigo-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-nouveau-match-decisif-pour-les-marseillais-en-ligue-europa-1012838",
-    "source_url": "https://www.onzemondial.com/europa-league/om-celta-vigo-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-nouveau-match-decisif-pour-les-marseillais-en-ligue-europa-1012838",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=871f9012e75dcdc2",
-    "published": "2026-12-10T04:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012838/412000/1200-L-om-celta-vigo-chane-tv-streaming-quelle-heure-et-o-suivre-ce-nouveau-match-dcisif-pour-les-marseillais-en-ligue-europa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012838/412000/1200-L-om-celta-vigo-chane-tv-streaming-quelle-heure-et-o-suivre-ce-nouveau-match-dcisif-pour-les-marseillais-en-ligue-europa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "786619e6ba81fcf5",
-    "title": "Arsenal equal unwanted 63-year record as winless run goes on",
-    "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
-    "summary_short": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
-    "content": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
-    "paragraphs": [
-      "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?"
-    ],
-    "key_points": [
-      "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?"
-    ],
-    "telegram_summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=786619e6ba81fcf5",
-    "published": "2026-12-10T00:19:27+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d9/live/5c5c1ef0-f478-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/50d9/live/5c5c1ef0-f478-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "80a1045d5258077b",
-    "title": "How Liverpool's comeback kings were dethroned",
-    "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-    "summary_short": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-    "content": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-    "paragraphs": [
-      "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks."
-    ],
-    "key_points": [
-      "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks."
-    ],
-    "telegram_summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80a1045d5258077b",
-    "published": "2026-12-10T00:18:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "446bd0d734a69136",
-    "title": "Ligue des champions : Le Real Madrid est devenu invincible face aux grosses équipes",
-    "summary": "Les Merengues ont encore montré leur domination dans un gros match.",
-    "summary_short": "Les Merengues ont encore montré leur domination dans un gros match.",
-    "content": "Les Merengues ont encore montré leur domination dans un gros match.",
-    "paragraphs": [
-      "Les Merengues ont encore montré leur domination dans un gros match."
-    ],
-    "key_points": [
-      "Les Merengues ont encore montré leur domination dans un gros match."
-    ],
-    "telegram_summary": "Les Merengues ont encore montré leur domination dans un gros match.",
-    "link": "https://www.sofoot.com/articles/ligue-des-champions-le-real-madrid-est-devenu-invincible-face-aux-grosses-equipes",
-    "source_url": "https://www.sofoot.com/articles/ligue-des-champions-le-real-madrid-est-devenu-invincible-face-aux-grosses-equipes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=446bd0d734a69136",
-    "published": "2026-12-09T23:45:51+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10001853/15543784.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/10001853/15543784.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735673",
-      "url": "https://www.espn.com/video/clip/_/id/50735673/real-madrid-played-was-champions-league-night",
-      "published": "2026-12-09T23:16:46Z",
-      "score": 0.214,
-      "matched_terms": [
-        "champions",
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-10T09:40:19.901414+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
