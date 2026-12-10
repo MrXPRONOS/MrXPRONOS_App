@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -291,7 +291,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -352,7 +352,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -618,7 +618,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T00:10:09+00:00",
+    "published": "2026-12-10T00:40:07+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -635,6 +635,74 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "786619e6ba81fcf5",
+    "title": "Arsenal equal unwanted 63-year record as winless run goes on",
+    "summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+    "summary_short": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+    "content": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+    "paragraphs": [
+      "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?"
+    ],
+    "key_points": [
+      "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?"
+    ],
+    "telegram_summary": "Arsenal conceded four goals in the first half at home for the first time in 63 years, and are now winless in six games in all competitions - so what is going wrong?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmy0x20j9kq7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=786619e6ba81fcf5",
+    "published": "2026-12-10T00:19:27+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf59/live/0490cd20-f422-11f1-aaf7-6bec4169eade.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bf59/live/0490cd20-f422-11f1-aaf7-6bec4169eade.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "80a1045d5258077b",
+    "title": "How Liverpool's comeback kings were dethroned",
+    "summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+    "summary_short": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+    "content": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+    "paragraphs": [
+      "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks."
+    ],
+    "key_points": [
+      "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks."
+    ],
+    "telegram_summary": "Liverpool were once renowned as European comeback kings - but have now been on the wrong end of two Champions League turnarounds in five weeks.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9m2jp2zg5y3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80a1045d5258077b",
+    "published": "2026-12-10T00:18:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/455f/live/21e0fff0-f42f-11f1-a177-cdd300155b36.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "446bd0d734a69136",
@@ -687,7 +755,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -780,7 +848,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1012,7 +1080,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1279,7 +1347,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1442,7 +1510,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1502,7 +1570,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1630,7 +1698,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1724,7 +1792,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1786,7 +1854,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1880,7 +1948,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1974,7 +2042,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2102,7 +2170,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2256,7 +2324,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T00:10:15.685678+00:00"
+      "checked_at": "2026-12-10T00:40:30.390061+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -2433,73 +2501,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "82cce2729747190b",
-    "title": "LDC : Les notes de VfB Stuttgart - LOSC : Lille fait le coup parfait en Allemagne et se retrouve aux portes du Top 24",
-    "summary": "Deux semaines après son exploit face au Bayern Munich (2-1), le Lille OSC a enchaîné face au VfB Stuttgart ce mercredi 9 décembre, en Allemagne (victoire 1-0, J6 Ligue des Champions).",
-    "summary_short": "Deux semaines après son exploit face au Bayern Munich (2-1), le Lille OSC a enchaîné face au VfB Stuttgart ce mercredi 9 décembre, en Allemagne (victoire 1-0, J6 Ligue des Champions).",
-    "content": "Deux semaines après son exploit face au Bayern Munich (2-1), le Lille OSC a enchaîné face au VfB Stuttgart ce mercredi 9 décembre, en Allemagne (victoire 1-0, J6 Ligue des Champions).",
-    "paragraphs": [
-      "Deux semaines après son exploit face au Bayern Munich (2-1), le Lille OSC a enchaîné face au VfB Stuttgart ce mercredi 9 décembre, en Allemagne (victoire 1-0, J6 Ligue des Champions)."
-    ],
-    "key_points": [
-      "Deux semaines après son exploit face au Bayern Munich (2-1), le Lille OSC a enchaîné face au VfB Stuttgart ce mercredi 9 décembre, en Allemagne (victoire 1-0, J6 Ligue des Champions)."
-    ],
-    "telegram_summary": "Deux semaines après son exploit face au Bayern Munich (2-1), le Lille OSC a enchaîné face au VfB Stuttgart ce mercredi 9 décembre, en Allemagne (victoire 1-0, J6 Ligue des Champions).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-vfb-stuttgart-losc-lille-fait-le-coup-parfait-en-allemagne-et-se-retrouve-aux-portes-du-top-24-548585.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-les-notes-de-vfb-stuttgart-losc-lille-fait-le-coup-parfait-en-allemagne-et-se-retrouve-aux-portes-du-top-24-548585.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82cce2729747190b",
-    "published": "2026-12-09T21:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209215112-8055.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261209215112-8055.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4676a325fbb925a9",
-    "title": "Ligue des Champions : Lens régale grâce à un Thauvin de gala, Lille arrache une victoire précieuse",
-    "summary": "Outre un Arsenal-Real Madrid complètement fou, la 6e journée de Ligue des Champions a permis à Lens et à Lille de repartir avec une victoire, qui leur laisse un espoir de qualification.",
-    "summary_short": "Outre un Arsenal-Real Madrid complètement fou, la 6e journée de Ligue des Champions a permis à Lens et à Lille de repartir avec une victoire, qui leur laisse un espoir de qualification.",
-    "content": "Outre un Arsenal-Real Madrid complètement fou, la 6e journée de Ligue des Champions a permis à Lens et à Lille de repartir avec une victoire, qui leur laisse un espoir de qualification. Liverpool (…)",
-    "paragraphs": [
-      "Outre un Arsenal-Real Madrid complètement fou, la 6e journée de Ligue des Champions a permis à Lens et à Lille de repartir avec une victoire, qui leur laisse un espoir de qualification. Liverpool (…)"
-    ],
-    "key_points": [
-      "Outre un Arsenal-Real Madrid complètement fou, la 6e journée de Ligue des Champions a permis à Lens et à Lille de repartir avec une victoire, qui leur laisse un espoir de qualification."
-    ],
-    "telegram_summary": "Outre un Arsenal-Real Madrid complètement fou, la 6e journée de Ligue des Champions a permis à Lens et à Lille de repartir avec une victoire, qui leur laisse un espoir de qualification.",
-    "link": "https://www.footmercato.net/a466618004665093578-ligue-des-champions-lens-regale-grace-a-un-thauvin-de-gala-lille-arrache-une-victoire-precieuse",
-    "source_url": "https://www.footmercato.net/a466618004665093578-ligue-des-champions-lens-regale-grace-a-un-thauvin-de-gala-lille-arrache-une-victoire-precieuse",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4676a325fbb925a9",
-    "published": "2026-12-09T21:51:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lens-bodo.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lens-bodo.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
