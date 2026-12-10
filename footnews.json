@@ -1,5 +1,43 @@
 [
   {
+    "slug": "4786d27b1485b3b8",
+    "title": "Rennes-Dinamo Zagreb : les compositions probables de cette affiche de Ligue Europa aux enjeux importants pour les Bretons",
+    "summary": "Le Stade Rennais aborde un nouveau rendez-vous continental avec la réception du Dinamo Zagreb, ce jeudi, à l'occasion de la sixième journée de la phase de ligue de Ligue Europa. Au Roazhon Park, les Bretons auront une belle occasion de grimper au classement.",
+    "summary_short": "Le Stade Rennais aborde un nouveau rendez-vous continental avec la réception du Dinamo Zagreb, ce jeudi, à l'occasion de la sixième journée de la phase de ligue de Ligue Europa. Au Roazhon Park, les Bretons auront une belle occasion de grimper au classement.",
+    "content": "Le Stade Rennais aborde un nouveau rendez-vous continental avec la réception du Dinamo Zagreb, ce jeudi, à l'occasion de la sixième journée de la phase de ligue de Ligue Europa. Au Roazhon Park, les Bretons auront une belle occasion de grimper au classement. Installés à la 22ème place, ils figurent pour l'instant parmi les équipes virtuellement qualifiées pour les barrages, mais leur marge de sécurité demeure réduite. Le club croate pointe lui au 17ème rang avec et entend bien conserver son avance sur les locaux.",
+    "paragraphs": [
+      "Le Stade Rennais aborde un nouveau rendez-vous continental avec la réception du Dinamo Zagreb, ce jeudi, à l'occasion de la sixième journée de la phase de ligue de Ligue Europa. Au Roazhon Park, les Bretons auront une belle occasion de grimper au classement. Installés à la 22ème place, ils figurent pour l'instant parmi les équipes virtuellement qualifiées pour les barrages, mais leur marge de sécurité demeure réduite.",
+      "Le club croate pointe lui au 17ème rang avec et entend bien conserver son avance sur les locaux."
+    ],
+    "key_points": [
+      "Le Stade Rennais aborde un nouveau rendez-vous continental avec la réception du Dinamo Zagreb, ce jeudi, à l'occasion de la sixième journée de la phase de ligue de Ligue Europa.",
+      "Au Roazhon Park, les Bretons auront une belle occasion de grimper au classement.",
+      "Installés à la 22ème place, ils figurent pour l'instant parmi les équipes virtuellement qualifiées pour les barrages, mais leur marge de sécurité demeure réduite.",
+      "Le club croate pointe lui au 17ème rang avec et entend bien conserver son avance sur les locaux."
+    ],
+    "telegram_summary": "Le Stade Rennais aborde un nouveau rendez-vous continental avec la réception du Dinamo Zagreb, ce jeudi, à l'occasion de la sixième journée de la phase de ligue de Ligue Europa. Au Roazhon Park, les Bretons auront une belle occasion de grimper au classement.",
+    "link": "https://www.onzemondial.com/europa-league/rennes-dinamo-zagreb-les-compositions-probables-de-cette-affiche-de-ligue-europa-aux-enjeux-importants-pour-les-bretons-1013857",
+    "source_url": "https://www.onzemondial.com/europa-league/rennes-dinamo-zagreb-les-compositions-probables-de-cette-affiche-de-ligue-europa-aux-enjeux-importants-pour-les-bretons-1013857",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4786d27b1485b3b8",
+    "published": "2026-12-10T10:15:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1013857/412249/1200-L-rennes-dinamo-zagreb-les-compositions-probables-de-cette-affiche-de-ligue-europa-aux-enjeux-importants-pour-les-bretons.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1013857/412249/1200-L-rennes-dinamo-zagreb-les-compositions-probables-de-cette-affiche-de-ligue-europa-aux-enjeux-importants-pour-les-bretons.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "929ec80ff21cbd26",
     "title": "OL-Union Saint-Gilloise : les compositions probables d'un duel européen important pour les Lyonnais",
     "summary": "La Ligue Europa entre dans une phase décisive et l'Olympique Lyonnais s'apprête à passer un nouveau test, ce jeudi, face à l'Union Saint-Gilloise, au Groupama Stadium. Avec un parcours en dents de scie, les Gones occupent la 14ème place et doivent encore combler leur retard sur les formations du haut de tableau.",
@@ -77,7 +115,7 @@
   },
   {
     "slug": "f34de85b476236b4",
-    "title": "« La solution ne réside pas dans le mercato hivernal » : les mots forts du président du Bayern Munich",
+    "title": "Mercato : les mots forts du président du Bayern Munich",
     "summary": "L’ambiance est morose au Bayern Munich après la défaite humiliante à domicile face au Slavia Prague mardi soir (3-5). Mais l’actualité du jour, avec la cérémonie d’intronisation des anciennes stars (…)",
     "summary_short": "L’ambiance est morose au Bayern Munich après la défaite humiliante à domicile face au Slavia Prague mardi soir (3-5). Mais l’actualité du jour, avec la cérémonie d’intronisation des anciennes stars (…)",
     "content": "L’ambiance est morose au Bayern Munich après la défaite humiliante à domicile face au Slavia Prague mardi soir (3-5). Mais l’actualité du jour, avec la cérémonie d’intronisation des anciennes stars (…)",
@@ -104,11 +142,38 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50636837",
+      "url": "https://www.espn.com/soccer/story/_/id/50636837/manuel-neuer-bayern-munich",
+      "published": "2026-11-29T21:01:20Z",
+      "score": 0.2,
+      "matched_terms": [
+        "bayern",
+        "munich"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich"
+      ],
+      "athletes": [
+        "Manuel Neuer"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "4201163e0fed2128",
@@ -237,7 +302,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -335,150 +400,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
-  },
-  {
-    "slug": "330160674624da75",
-    "title": "OL-Union Saint-Gilloise : chaîne TV, streaming… À quelle heure et où suivre cette affiche de Ligue Europa comptant pour la 6ème journée ?",
-    "summary": "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale.",
-    "summary_short": "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale.",
-    "content": "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale. Mais ils devront se méfier d'une formation belge particulièrement performante depuis le début de la compétition. 6ème avec 11 unités, l'Union Saint-Gilloise peut envisager de conforter sa position parmi les équipes directement qualifiées pour le prochain tour.",
-    "paragraphs": [
-      "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale. Mais ils devront se méfier d'une formation belge particulièrement performante depuis le début de la compétition.",
-      "6ème avec 11 unités, l'Union Saint-Gilloise peut envisager de conforter sa position parmi les équipes directement qualifiées pour le prochain tour."
-    ],
-    "key_points": [
-      "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa.",
-      "Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale.",
-      "Mais ils devront se méfier d'une formation belge particulièrement performante depuis le début de la compétition.",
-      "6ème avec 11 unités, l'Union Saint-Gilloise peut envisager de conforter sa position parmi les équipes directement qualifiées pour le prochain tour."
-    ],
-    "telegram_summary": "L'Olympique Lyonnais accueille l'Union Saint-Gilloise à 21h00, au Groupama Stadium, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 14èmes avec 8 points, les Gones restent engagés dans la course aux places qualificatives pour les huitièmes de finale.",
-    "link": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-ligue-europa-comptant-pour-la-6eme-journee-1012856",
-    "source_url": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-ligue-europa-comptant-pour-la-6eme-journee-1012856",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=330160674624da75",
-    "published": "2026-12-10T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012856/412005/1200-L-ol-union-saint-gilloise-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-ligue-europa-comptant-pour-la-6me-journe.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012856/412005/1200-L-ol-union-saint-gilloise-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-ligue-europa-comptant-pour-la-6me-journe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "81faae85fdab843d",
-    "title": "Laurent Blanc n’entraînera plus en Ligue 1",
-    "summary": "Après Bordeaux, le PSG et l’OL, Laurent Blanc ne connaitra pas d’autres expériences en Ligue 1. Comment peut-on le savoir ? Simplement parce que le principal intéressé l’a déclaré, durant son passage (…)",
-    "summary_short": "Après Bordeaux, le PSG et l’OL, Laurent Blanc ne connaitra pas d’autres expériences en Ligue 1. Comment peut-on le savoir ? Simplement parce que le principal intéressé l’a déclaré, durant son passage (…)",
-    "content": "Après Bordeaux, le PSG et l’OL, Laurent Blanc ne connaitra pas d’autres expériences en Ligue 1. Comment peut-on le savoir ? Simplement parce que le principal intéressé l’a déclaré, durant son passage (…)",
-    "paragraphs": [
-      "Après Bordeaux, le PSG et l’OL, Laurent Blanc ne connaitra pas d’autres expériences en Ligue 1. Comment peut-on le savoir ? Simplement parce que le principal intéressé l’a déclaré, durant son passage (…)"
-    ],
-    "key_points": [
-      "Après Bordeaux, le PSG et l’OL, Laurent Blanc ne connaitra pas d’autres expériences en Ligue 1.",
-      "Simplement parce que le principal intéressé l’a déclaré, durant son passage (…)"
-    ],
-    "telegram_summary": "Après Bordeaux, le PSG et l’OL, Laurent Blanc ne connaitra pas d’autres expériences en Ligue 1. Comment peut-on le savoir ? Simplement parce que le principal intéressé l’a déclaré, durant son passage (…)",
-    "link": "https://www.footmercato.net/a642026139415297219-laurent-blanc-nentrainera-plus-en-ligue-1",
-    "source_url": "https://www.footmercato.net/a642026139415297219-laurent-blanc-nentrainera-plus-en-ligue-1",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=81faae85fdab843d",
-    "published": "2026-12-09T23:27:39+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lolo-646f42a8589ab.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lolo-646f42a8589ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "17fba411ece67fbc",
-    "title": "Arsenal : sonné par le Real Madrid, Mikel Arteta s’enfonce dans une crise sans précédent",
-    "summary": "Battu par le Real Madrid (2-4) ce mercredi soir en Ligue des Champions, Arsenal enchaîne un sixième match sans victoire, une première sous Mikel Arteta. Confronté à la pire série de son mandat, le (…)",
-    "summary_short": "Battu par le Real Madrid (2-4) ce mercredi soir en Ligue des Champions, Arsenal enchaîne un sixième match sans victoire, une première sous Mikel Arteta. Confronté à la pire série de son mandat, le (…)",
-    "content": "Battu par le Real Madrid (2-4) ce mercredi soir en Ligue des Champions, Arsenal enchaîne un sixième match sans victoire, une première sous Mikel Arteta. Confronté à la pire série de son mandat, le (…)",
-    "paragraphs": [
-      "Battu par le Real Madrid (2-4) ce mercredi soir en Ligue des Champions, Arsenal enchaîne un sixième match sans victoire, une première sous Mikel Arteta. Confronté à la pire série de son mandat, le (…)"
-    ],
-    "key_points": [
-      "Battu par le Real Madrid (2-4) ce mercredi soir en Ligue des Champions, Arsenal enchaîne un sixième match sans victoire, une première sous Mikel Arteta.",
-      "Confronté à la pire série de son mandat, le (…)"
-    ],
-    "telegram_summary": "Battu par le Real Madrid (2-4) ce mercredi soir en Ligue des Champions, Arsenal enchaîne un sixième match sans victoire, une première sous Mikel Arteta. Confronté à la pire série de son mandat, le (…)",
-    "link": "https://www.footmercato.net/a1501688428635339247-arsenal-sonne-par-le-real-madrid-mikel-arteta-senfonce-dans-une-crise-sans-precedent",
-    "source_url": "https://www.footmercato.net/a1501688428635339247-arsenal-sonne-par-le-real-madrid-mikel-arteta-senfonce-dans-une-crise-sans-precedent",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17fba411ece67fbc",
-    "published": "2026-12-09T23:27:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2526sad.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2526sad.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735971",
-      "url": "https://www.espn.com/soccer/story/_/id/50735971/arsenal-real-madrid-start-mikel-arteta-champions-league",
-      "published": "2026-12-10T10:02:45Z",
-      "score": 0.333,
-      "matched_terms": [
-        "arsenal",
-        "arteta",
-        "madrid",
-        "mikel",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "81e26b6fa8b35220",
@@ -534,7 +462,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -765,7 +693,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T10:08:15+00:00",
+    "published": "2026-12-10T10:40:04+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -782,6 +710,178 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "d74ceda3ea4201bf",
+    "title": "Lens : le soulagement de Florian Thauvin après le carton face à Bodø/Glimt",
+    "summary": "Le RC Lens a enfin retrouvé le sourire. Ce mercredi soir, à l’occasion de la sixième journée de Ligue des Champions, les Sang et Or ont signé la plus large victoire de leur histoire dans la (…)",
+    "summary_short": "Le RC Lens a enfin retrouvé le sourire. Ce mercredi soir, à l’occasion de la sixième journée de Ligue des Champions, les Sang et Or ont signé la plus large victoire de leur histoire dans la (…)",
+    "content": "Le RC Lens a enfin retrouvé le sourire. Ce mercredi soir, à l’occasion de la sixième journée de Ligue des Champions, les Sang et Or ont signé la plus large victoire de leur histoire dans la (…)",
+    "paragraphs": [
+      "Le RC Lens a enfin retrouvé le sourire. Ce mercredi soir, à l’occasion de la sixième journée de Ligue des Champions, les Sang et Or ont signé la plus large victoire de leur histoire dans la (…)"
+    ],
+    "key_points": [
+      "Le RC Lens a enfin retrouvé le sourire.",
+      "Ce mercredi soir, à l’occasion de la sixième journée de Ligue des Champions, les Sang et Or ont signé la plus large victoire de leur histoire dans la (…)"
+    ],
+    "telegram_summary": "Le RC Lens a enfin retrouvé le sourire. Ce mercredi soir, à l’occasion de la sixième journée de Ligue des Champions, les Sang et Or ont signé la plus large victoire de leur histoire dans la (…)",
+    "link": "https://www.footmercato.net/a2963696609328518664-lens-le-soulagement-de-florian-thauvin-apres-le-carton-face-a-bodo-glimt",
+    "source_url": "https://www.footmercato.net/a2963696609328518664-lens-le-soulagement-de-florian-thauvin-apres-le-carton-face-a-bodo-glimt",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d74ceda3ea4201bf",
+    "published": "2026-12-10T10:36:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo693314-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo693314-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "90a5301284d3d239",
+    "title": "Stade Rennais : Un retour et trois absences de taille dans le groupe rennais pour affronter le Dinamo Zagreb",
+    "summary": "Le groupe du Stade Rennais pour affronter le Dinamo Zagreb (J6 Ligue Europa).",
+    "summary_short": "Le groupe du Stade Rennais pour affronter le Dinamo Zagreb (J6 Ligue Europa).",
+    "content": "Le groupe du Stade Rennais pour affronter le Dinamo Zagreb (J6 Ligue Europa).",
+    "paragraphs": [
+      "Le groupe du Stade Rennais pour affronter le Dinamo Zagreb (J6 Ligue Europa)."
+    ],
+    "key_points": [
+      "Le groupe du Stade Rennais pour affronter le Dinamo Zagreb (J6 Ligue Europa)."
+    ],
+    "telegram_summary": "Le groupe du Stade Rennais pour affronter le Dinamo Zagreb (J6 Ligue Europa).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-un-retour-et-trois-absences-de-taille-dans-le-groupe-rennais-pour-affronter-le-dinamo-zagreb-548670.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-un-retour-et-trois-absences-de-taille-dans-le-groupe-rennais-pour-affronter-le-dinamo-zagreb-548670.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90a5301284d3d239",
+    "published": "2026-12-10T10:29:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260212180144-1078.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260212180144-1078.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1dcf3243d602ebfe",
+    "title": "\"Les relations avec les médias et tout ce qui va avec, c'est toujours compliqué\" : Kylian Mbappé amer sur les critiques de la presse en France",
+    "summary": "Le capitaine de l'équipe de France, après son doublé contre Arsenal mercredi, a évoqué dans le programme américain \"CBS Sports Golazo\", ses relations tumultueuses avec les médias français et la pression qu'il subit.",
+    "summary_short": "Le capitaine de l'équipe de France, après son doublé contre Arsenal mercredi, a évoqué dans le programme américain \"CBS Sports Golazo\", ses relations tumultueuses avec les médias français et la pression qu'il subit.",
+    "content": "Le capitaine de l'équipe de France, après son doublé contre Arsenal mercredi, a évoqué dans le programme américain \"CBS Sports Golazo\", ses relations tumultueuses avec les médias français et la pression qu'il subit.",
+    "paragraphs": [
+      "Le capitaine de l'équipe de France, après son doublé contre Arsenal mercredi, a évoqué dans le programme américain \"CBS Sports Golazo\", ses relations tumultueuses avec les médias français et la pression qu'il subit."
+    ],
+    "key_points": [
+      "Le capitaine de l'équipe de France, après son doublé contre Arsenal mercredi, a évoqué dans le programme américain \"CBS Sports Golazo\", ses relations tumultueuses avec les médias français et la pression qu'il subit."
+    ],
+    "telegram_summary": "Le capitaine de l'équipe de France, après son doublé contre Arsenal mercredi, a évoqué dans le programme américain \"CBS Sports Golazo\", ses relations tumultueuses avec les médias français et la pression qu'il subit.",
+    "link": "https://www.franceinfo.fr/sports/foot/kylian-mbappe/les-relations-avec-les-medias-et-tout-ce-qui-va-avec-c-est-toujours-complique-mbappe-amer-sur-les-critiques-de-la-presse-en-france_8323269.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/kylian-mbappe/les-relations-avec-les-medias-et-tout-ce-qui-va-avec-c-est-toujours-complique-mbappe-amer-sur-les-critiques-de-la-presse-en-france_8323269.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1dcf3243d602ebfe",
+    "published": "2026-12-10T10:20:49+00:00",
+    "image": "https://www.franceinfo.fr/pictures/2KDGZxIjekf8fE4ZNxbEcARhkaw/0x0:4821x2711/432x243/filters:format(jpg)/2026/12/10/6b1a783f36ba3998381704.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/2KDGZxIjekf8fE4ZNxbEcARhkaw/0x0:4821x2711/432x243/filters:format(jpg)/2026/12/10/6b1a783f36ba3998381704.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "132783058cd9a0ac",
+    "title": "LOSC : des supporters victimes d’agressions homophobes à Stuttgart",
+    "summary": "La belle soirée européenne du LOSC a été ternie par de graves incidents en tribunes. Alors que les Dogues se sont imposés sur la pelouse de Stuttgart (1-0), mercredi soir en Ligue des champions, (…)",
+    "summary_short": "La belle soirée européenne du LOSC a été ternie par de graves incidents en tribunes. Alors que les Dogues se sont imposés sur la pelouse de Stuttgart (1-0), mercredi soir en Ligue des champions, (…)",
+    "content": "La belle soirée européenne du LOSC a été ternie par de graves incidents en tribunes. Alors que les Dogues se sont imposés sur la pelouse de Stuttgart (1-0), mercredi soir en Ligue des champions, (…)",
+    "paragraphs": [
+      "La belle soirée européenne du LOSC a été ternie par de graves incidents en tribunes. Alors que les Dogues se sont imposés sur la pelouse de Stuttgart (1-0), mercredi soir en Ligue des champions, (…)"
+    ],
+    "key_points": [
+      "La belle soirée européenne du LOSC a été ternie par de graves incidents en tribunes.",
+      "Alors que les Dogues se sont imposés sur la pelouse de Stuttgart (1-0), mercredi soir en Ligue des champions, (…)"
+    ],
+    "telegram_summary": "La belle soirée européenne du LOSC a été ternie par de graves incidents en tribunes. Alors que les Dogues se sont imposés sur la pelouse de Stuttgart (1-0), mercredi soir en Ligue des champions, (…)",
+    "link": "https://www.footmercato.net/a5526458260022858165-losc-des-supporters-victimes-dagressions-homophobes-a-stuttgart",
+    "source_url": "https://www.footmercato.net/a5526458260022858165-losc-des-supporters-victimes-dagressions-homophobes-a-stuttgart",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=132783058cd9a0ac",
+    "published": "2026-12-10T10:16:08+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/losc-uefa.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/losc-uefa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "49e81700abc27b72",
+    "title": "Mercato : Les incroyables révélations de Karl-Heinz Rummenigge sur le transfert de Franck Ribéry au Bayern Munich",
+    "summary": "Franck Ribéry a été intronisé dans le Hall of Fame du Bayern Munich.",
+    "summary_short": "Franck Ribéry a été intronisé dans le Hall of Fame du Bayern Munich.",
+    "content": "Franck Ribéry a été intronisé dans le Hall of Fame du Bayern Munich.",
+    "paragraphs": [
+      "Franck Ribéry a été intronisé dans le Hall of Fame du Bayern Munich."
+    ],
+    "key_points": [
+      "Franck Ribéry a été intronisé dans le Hall of Fame du Bayern Munich."
+    ],
+    "telegram_summary": "Franck Ribéry a été intronisé dans le Hall of Fame du Bayern Munich.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-les-incroyables-revelations-de-karl-heinz-rummenigge-sur-le-transfert-de-franck-ribery-au-bayern-munich-548669.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-les-incroyables-revelations-de-karl-heinz-rummenigge-sur-le-transfert-de-franck-ribery-au-bayern-munich-548669.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49e81700abc27b72",
+    "published": "2026-12-10T10:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250609150423-3031.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250609150423-3031.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "4871546487505e7d",
@@ -906,7 +1006,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1484,7 +1584,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1717,7 +1817,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1776,7 +1876,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1871,7 +1971,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1965,7 +2065,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2025,7 +2125,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2154,7 +2254,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T10:10:04.153999+00:00"
+      "checked_at": "2026-12-10T10:40:21.462723+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2302,108 +2402,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "6078ebc52ac38aa3",
-    "title": "PSG : qui sont les adversaires potentiels en finale de la Coupe Intercontinentale ?",
-    "summary": "Le club de la capitale disputera mercredi prochain la finale de la Coupe Intercontinentale. Ses deux adversaires potentiels sont déjà connus après les premiers matchs de barrage qui se sont déroulés hier.",
-    "summary_short": "Le club de la capitale disputera mercredi prochain la finale de la Coupe Intercontinentale. Ses deux adversaires potentiels sont déjà connus après les premiers matchs de barrage qui se sont déroulés hier.",
-    "content": "Le club de la capitale disputera mercredi prochain la finale de la Coupe Intercontinentale. Ses deux adversaires potentiels sont déjà connus après les premiers matchs de barrage qui se sont déroulés hier.",
-    "paragraphs": [
-      "Le club de la capitale disputera mercredi prochain la finale de la Coupe Intercontinentale. Ses deux adversaires potentiels sont déjà connus après les premiers matchs de barrage qui se sont déroulés hier."
-    ],
-    "key_points": [
-      "Le club de la capitale disputera mercredi prochain la finale de la Coupe Intercontinentale.",
-      "Ses deux adversaires potentiels sont déjà connus après les premiers matchs de barrage qui se sont déroulés hier."
-    ],
-    "telegram_summary": "Le club de la capitale disputera mercredi prochain la finale de la Coupe Intercontinentale. Ses deux adversaires potentiels sont déjà connus après les premiers matchs de barrage qui se sont déroulés hier.",
-    "link": "https://www.onzemondial.com/coupe-du-monde-des-clubs/psg-qui-sont-les-adversaires-potentiels-en-finale-de-la-coupe-intercontinentale-1014375",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde-des-clubs/psg-qui-sont-les-adversaires-potentiels-en-finale-de-la-coupe-intercontinentale-1014375",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6078ebc52ac38aa3",
-    "published": "2026-12-10T05:45:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014375/412379/1200-L-psg-qui-sont-les-adversaires-potentiels-en-finale-de-la-coupe-intercontinentale.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014375/412379/1200-L-psg-qui-sont-les-adversaires-potentiels-en-finale-de-la-coupe-intercontinentale.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "27242e91b15a5e14",
-    "title": "Danemark – Christian Eriksen, la mèche de la Danish Dynamite",
-    "summary": "Le milieu offensif préféré de ton milieu offensif préféré.",
-    "summary_short": "Le milieu offensif préféré de ton milieu offensif préféré.",
-    "content": "Le milieu offensif préféré de ton milieu offensif préféré.",
-    "paragraphs": [
-      "Le milieu offensif préféré de ton milieu offensif préféré."
-    ],
-    "key_points": [
-      "Le milieu offensif préféré de ton milieu offensif préféré."
-    ],
-    "telegram_summary": "Le milieu offensif préféré de ton milieu offensif préféré.",
-    "link": "https://www.sofoot.com/articles/danemark-christian-eriksen-la-meche-de-la-danish-dynamite",
-    "source_url": "https://www.sofoot.com/articles/danemark-christian-eriksen-la-meche-de-la-danish-dynamite",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27242e91b15a5e14",
-    "published": "2026-12-10T05:00:34+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09172845/ICONSPORT_233316_0397-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09172845/ICONSPORT_233316_0397-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "da5d59bc863aba57",
-    "title": "Ligue Europa : Investissements à perte, valorisation du club, absence d’actif immobilier… Dix ans après son rachat de l’Olympique de Marseille, quel bilan pour Frank McCourt ?",
-    "summary": "Les noces d’étain de Frank McCourt.",
-    "summary_short": "Les noces d’étain de Frank McCourt.",
-    "content": "Les noces d’étain de Frank McCourt.",
-    "paragraphs": [
-      "Les noces d’étain de Frank McCourt."
-    ],
-    "key_points": [
-      "Les noces d’étain de Frank McCourt."
-    ],
-    "telegram_summary": "Les noces d’étain de Frank McCourt.",
-    "link": "https://www.sofoot.com/articles/ligue-europa-investissements-a-perte-valorisation-du-club-absence-dactif-immobilier-dix-ans-apres-son-rachat-de-lolympique-de-marseille-quel-bilan-pour-frank-mccourt",
-    "source_url": "https://www.sofoot.com/articles/ligue-europa-investissements-a-perte-valorisation-du-club-absence-dactif-immobilier-dix-ans-apres-son-rachat-de-lolympique-de-marseille-quel-bilan-pour-frank-mccourt",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da5d59bc863aba57",
-    "published": "2026-12-10T05:00:28+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08195941/13605638.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08195941/13605638.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
