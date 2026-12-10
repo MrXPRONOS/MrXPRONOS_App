@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -291,7 +291,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -352,7 +352,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -618,7 +618,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T04:36:43+00:00",
+    "published": "2026-12-10T05:09:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -635,6 +635,112 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "27242e91b15a5e14",
+    "title": "Danemark – Christian Eriksen, la mèche de la Danish Dynamite",
+    "summary": "Le milieu offensif préféré de ton milieu offensif préféré.",
+    "summary_short": "Le milieu offensif préféré de ton milieu offensif préféré.",
+    "content": "Le milieu offensif préféré de ton milieu offensif préféré.",
+    "paragraphs": [
+      "Le milieu offensif préféré de ton milieu offensif préféré."
+    ],
+    "key_points": [
+      "Le milieu offensif préféré de ton milieu offensif préféré."
+    ],
+    "telegram_summary": "Le milieu offensif préféré de ton milieu offensif préféré.",
+    "link": "https://www.sofoot.com/articles/danemark-christian-eriksen-la-meche-de-la-danish-dynamite",
+    "source_url": "https://www.sofoot.com/articles/danemark-christian-eriksen-la-meche-de-la-danish-dynamite",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27242e91b15a5e14",
+    "published": "2026-12-10T05:00:34+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09172845/ICONSPORT_233316_0397-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09172845/ICONSPORT_233316_0397-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "da5d59bc863aba57",
+    "title": "Ligue Europa : Investissements à perte, valorisation du club, absence d’actif immobilier… Dix ans après son rachat de l’Olympique de Marseille, quel bilan pour Frank McCourt ?",
+    "summary": "Les noces d’étain de Frank McCourt.",
+    "summary_short": "Les noces d’étain de Frank McCourt.",
+    "content": "Les noces d’étain de Frank McCourt.",
+    "paragraphs": [
+      "Les noces d’étain de Frank McCourt."
+    ],
+    "key_points": [
+      "Les noces d’étain de Frank McCourt."
+    ],
+    "telegram_summary": "Les noces d’étain de Frank McCourt.",
+    "link": "https://www.sofoot.com/articles/ligue-europa-investissements-a-perte-valorisation-du-club-absence-dactif-immobilier-dix-ans-apres-son-rachat-de-lolympique-de-marseille-quel-bilan-pour-frank-mccourt",
+    "source_url": "https://www.sofoot.com/articles/ligue-europa-investissements-a-perte-valorisation-du-club-absence-dactif-immobilier-dix-ans-apres-son-rachat-de-lolympique-de-marseille-quel-bilan-pour-frank-mccourt",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da5d59bc863aba57",
+    "published": "2026-12-10T05:00:28+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08195941/13605638.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/08195941/13605638.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "871f9012e75dcdc2",
+    "title": "OM-Celta Vigo : chaîne TV, streaming… À quelle heure et où suivre ce nouveau match décisif pour les Marseillais en Ligue Europa ?",
+    "summary": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants.",
+    "summary_short": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants.",
+    "content": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants. En face, la formation espagnole traverse une campagne européenne compliquée. 32ème avec seulement 3 unités, le club galicien doit impérativement réagir pour conserver un espoir de poursuivre l'aventure continentale.",
+    "paragraphs": [
+      "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa. Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants. En face, la formation espagnole traverse une campagne européenne compliquée.",
+      "32ème avec seulement 3 unités, le club galicien doit impérativement réagir pour conserver un espoir de poursuivre l'aventure continentale."
+    ],
+    "key_points": [
+      "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa.",
+      "Actuellement 24èmes avec 6 points, les hommes de Bruno Genesio occupent la dernière position qualificative pour les barrages et restent donc sous la menace de leurs poursuivants.",
+      "En face, la formation espagnole traverse une campagne européenne compliquée.",
+      "32ème avec seulement 3 unités, le club galicien doit impérativement réagir pour conserver un espoir de poursuivre l'aventure continentale."
+    ],
+    "telegram_summary": "Les Phocéens reçoivent le Celta Vigo ce jeudi soir à 18h45, à l'Orange Vélodrome, dans le cadre de la 6ème journée de la phase de ligue de Ligue Europa.",
+    "link": "https://www.onzemondial.com/europa-league/om-celta-vigo-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-nouveau-match-decisif-pour-les-marseillais-en-ligue-europa-1012838",
+    "source_url": "https://www.onzemondial.com/europa-league/om-celta-vigo-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-nouveau-match-decisif-pour-les-marseillais-en-ligue-europa-1012838",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=871f9012e75dcdc2",
+    "published": "2026-12-10T04:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1012838/412000/1200-L-om-celta-vigo-chane-tv-streaming-quelle-heure-et-o-suivre-ce-nouveau-match-dcisif-pour-les-marseillais-en-ligue-europa.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1012838/412000/1200-L-om-celta-vigo-chane-tv-streaming-quelle-heure-et-o-suivre-ce-nouveau-match-dcisif-pour-les-marseillais-en-ligue-europa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "786619e6ba81fcf5",
@@ -755,7 +861,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -848,7 +954,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1080,7 +1186,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1347,7 +1453,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1510,7 +1616,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1570,7 +1676,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1698,7 +1804,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1792,7 +1898,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1854,7 +1960,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1948,7 +2054,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2042,7 +2148,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2170,7 +2276,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2324,7 +2430,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T04:40:22.772218+00:00"
+      "checked_at": "2026-12-10T05:10:24.683996+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -2399,107 +2505,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "ed5d531b8d8e58d8",
-    "title": "Ligue des champions : Lille enchaîne en faisant tomber Stuttgart à l’extérieur grâce à Ayase Ueda",
-    "summary": "L’espoir d’une qualification renaît.",
-    "summary_short": "L’espoir d’une qualification renaît.",
-    "content": "L’espoir d’une qualification renaît.",
-    "paragraphs": [
-      "L’espoir d’une qualification renaît."
-    ],
-    "key_points": [
-      "L’espoir d’une qualification renaît."
-    ],
-    "telegram_summary": "L’espoir d’une qualification renaît.",
-    "link": "https://www.sofoot.com/breves/ligue-des-champions-lille-enchaine-en-faisant-tomber-stuttgart-a-lexterieur-grace-a-ayase-ueda",
-    "source_url": "https://www.sofoot.com/breves/ligue-des-champions-lille-enchaine-en-faisant-tomber-stuttgart-a-lexterieur-grace-a-ayase-ueda",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed5d531b8d8e58d8",
-    "published": "2026-12-09T21:55:47+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09225536/15542300.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/09225536/15542300.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "0f6b828c56146945",
-    "title": "Ligue des champions : le classement de la phase de Ligue",
-    "summary": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
-    "summary_short": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
-    "content": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
-    "paragraphs": [
-      "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !"
-    ],
-    "key_points": [
-      "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !"
-    ],
-    "telegram_summary": "Découvrez le classement complet de la phase de Ligue de la Ligue des champions 2026/27 !",
-    "link": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-le-classement-de-la-phase-de-ligue-999325",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/ligue-des-champions-le-classement-de-la-phase-de-ligue-999325",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f6b828c56146945",
-    "published": "2026-12-09T21:55:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/999325/407778/1200-L-ligue-des-champions-le-classement-de-la-phase-de-ligue.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/999325/407778/1200-L-ligue-des-champions-le-classement-de-la-phase-de-ligue.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8e82c990da445314",
-    "title": "Vainqueur à Stuttgart, Lille enchaîne un deuxième succès en Ligue des champions et entretient l'espoir d'une qualification en barrages",
-    "summary": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue.",
-    "summary_short": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue.",
-    "content": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue.",
-    "paragraphs": [
-      "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue."
-    ],
-    "key_points": [
-      "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue."
-    ],
-    "telegram_summary": "Grâce à une entame de match parfaite, marquée par l'ouverture du score d'Ayase Ueda dès la troisième minute, le Losc se replace dans cette phase de ligue.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/vainqueur-a-stuttgart-lille-enchaine-un-deuxieme-succes-en-ligue-des-champions-et-entretient-l-espoir-d-une-qualification-en-barrages_8322348.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/vainqueur-a-stuttgart-lille-enchaine-un-deuxieme-succes-en-ligue-des-champions-et-entretient-l-espoir-d-une-qualification-en-barrages_8322348.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8e82c990da445314",
-    "published": "2026-12-09T21:53:56+00:00",
-    "image": "https://www.franceinfo.fr/pictures/1vYpjMkTzG7RMOrCz367GRqvdlg/106x154:2769x1652/432x243/filters:format(jpg)/2026/12/09/6b19bf28d14d6570358348.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/1vYpjMkTzG7RMOrCz367GRqvdlg/106x154:2769x1652/432x243/filters:format(jpg)/2026/12/09/6b19bf28d14d6570358348.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
