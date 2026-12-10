@@ -228,7 +228,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -617,40 +617,6 @@
     "quality_score": 80
   },
   {
-    "slug": "f9a77fa3bfb3213d",
-    "title": "LDC : VfB Stuttgart - LOSC : une agression homophobe dénoncée par quatre supporters lillois après le match",
-    "summary": "Dans le parcage lillois à Stuttgart, ce mercredi 9 décembre, quatre supporters du LOSC venus assister à la victoire de leur équipe ont dénoncé une agression homophobe de la part de plusieurs autres…",
-    "summary_short": "Dans le parcage lillois à Stuttgart, ce mercredi 9 décembre, quatre supporters du LOSC venus assister à la victoire de leur équipe ont dénoncé une agression homophobe de la part de plusieurs autres…",
-    "content": "Dans le parcage lillois à Stuttgart, ce mercredi 9 décembre, quatre supporters du LOSC venus assister à la victoire de leur équipe ont dénoncé une agression homophobe de la part de plusieurs autres…",
-    "paragraphs": [
-      "Dans le parcage lillois à Stuttgart, ce mercredi 9 décembre, quatre supporters du LOSC venus assister à la victoire de leur équipe ont dénoncé une agression homophobe de la part de plusieurs autres…"
-    ],
-    "key_points": [
-      "Dans le parcage lillois à Stuttgart, ce mercredi 9 décembre, quatre supporters du LOSC venus assister à la victoire de leur équipe ont dénoncé une agression homophobe de la part de plusieurs autres…"
-    ],
-    "telegram_summary": "Dans le parcage lillois à Stuttgart, ce mercredi 9 décembre, quatre supporters du LOSC venus assister à la victoire de leur équipe ont dénoncé une agression homophobe de la part de plusieurs autres…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ldc-vfb-stuttgart-losc-une-agression-homophobe-denoncee-par-quatre-supporters-lillois-apres-le-match-548685.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ldc-vfb-stuttgart-losc-une-agression-homophobe-denoncee-par-quatre-supporters-lillois-apres-le-match-548685.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9a77fa3bfb3213d",
-    "published": "2026-12-10T13:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251112094940-5310.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251112094940-5310.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "d75f1ed39c04882a",
     "title": "Real Madrid : \"Si une offre arrive pour Vinicius, Perez le vend\", vers un départ explosif du Brésilien cet hiver ?",
     "summary": "Resté sur le banc durant l'intégralité de la rencontre face à Arsenal, Vinicius Junior voit son avenir s'assombrir à Madrid et le mercato d'hiver pourrait marquer un point de rupture.",
@@ -776,7 +742,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -838,7 +804,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1035,7 +1001,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T18:09:09+00:00",
+    "published": "2026-12-10T18:39:13+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -1052,6 +1018,110 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "306ca622083f3dd8",
+    "title": "OM : le superbe arrêt sur penalty de De Lange face au Celta",
+    "summary": "Ce jeudi soir, Jeffrey de Lange a maintenu l’Olympique de Marseille en vie en repoussant le penalty de Borja Iglesias. Face à l’attaquant du Celta de Vigo, le gardien néerlandais est parti du bon côté (…)",
+    "summary_short": "Ce jeudi soir, Jeffrey de Lange a maintenu l’Olympique de Marseille en vie en repoussant le penalty de Borja Iglesias. Face à l’attaquant du Celta de Vigo, le gardien néerlandais est parti du bon côté (…)",
+    "content": "Ce jeudi soir, Jeffrey de Lange a maintenu l’Olympique de Marseille en vie en repoussant le penalty de Borja Iglesias. Face à l’attaquant du Celta de Vigo, le gardien néerlandais est parti du bon côté (…)",
+    "paragraphs": [
+      "Ce jeudi soir, Jeffrey de Lange a maintenu l’Olympique de Marseille en vie en repoussant le penalty de Borja Iglesias. Face à l’attaquant du Celta de Vigo, le gardien néerlandais est parti du bon côté (…)"
+    ],
+    "key_points": [
+      "Ce jeudi soir, Jeffrey de Lange a maintenu l’Olympique de Marseille en vie en repoussant le penalty de Borja Iglesias.",
+      "Face à l’attaquant du Celta de Vigo, le gardien néerlandais est parti du bon côté (…)"
+    ],
+    "telegram_summary": "Ce jeudi soir, Jeffrey de Lange a maintenu l’Olympique de Marseille en vie en repoussant le penalty de Borja Iglesias. Face à l’attaquant du Celta de Vigo, le gardien néerlandais est parti du bon côté (…)",
+    "link": "https://www.footmercato.net/a7693575405403792075-om-le-superbe-arret-sur-penalty-de-de-lange-face-au-celta",
+    "source_url": "https://www.footmercato.net/a7693575405403792075-om-le-superbe-arret-sur-penalty-de-de-lange-face-au-celta",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=306ca622083f3dd8",
+    "published": "2026-12-10T18:33:58+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/de-lange-6a9aa9df389f8.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/de-lange-6a9aa9df389f8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "d326ace555662f86",
+    "title": "Lionel Messi s’invite dans l’univers de Harry Potter",
+    "summary": "Lionel Messi s’illustre dans un registre pour le moins inattendu. L’octuple Ballon d’Or est devenu l’un des protagonistes de la campagne promotionnelle de la nouvelle série originale de HBO, Harry (…)",
+    "summary_short": "Lionel Messi s’illustre dans un registre pour le moins inattendu. L’octuple Ballon d’Or est devenu l’un des protagonistes de la campagne promotionnelle de la nouvelle série originale de HBO, Harry (…)",
+    "content": "Lionel Messi s’illustre dans un registre pour le moins inattendu. L’octuple Ballon d’Or est devenu l’un des protagonistes de la campagne promotionnelle de la nouvelle série originale de HBO, Harry (…)",
+    "paragraphs": [
+      "Lionel Messi s’illustre dans un registre pour le moins inattendu. L’octuple Ballon d’Or est devenu l’un des protagonistes de la campagne promotionnelle de la nouvelle série originale de HBO, Harry (…)"
+    ],
+    "key_points": [
+      "Lionel Messi s’illustre dans un registre pour le moins inattendu.",
+      "L’octuple Ballon d’Or est devenu l’un des protagonistes de la campagne promotionnelle de la nouvelle série originale de HBO, Harry (…)"
+    ],
+    "telegram_summary": "Lionel Messi s’illustre dans un registre pour le moins inattendu. L’octuple Ballon d’Or est devenu l’un des protagonistes de la campagne promotionnelle de la nouvelle série originale de HBO, Harry (…)",
+    "link": "https://www.footmercato.net/a6483924833864269821-lionel-messi-sinvite-dans-lunivers-de-harry-potter",
+    "source_url": "https://www.footmercato.net/a6483924833864269821-lionel-messi-sinvite-dans-lunivers-de-harry-potter",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d326ace555662f86",
+    "published": "2026-12-10T18:19:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "19401e5cc8a00e25",
+    "title": "Mercato PSG : Énorme retournement de situation concernant les préférences de Michael Olise pour son avenir",
+    "summary": "Michael Olise serait de plus en plus intéressé à l'idée de rejoindre le PSG et pas le Real Madrid.",
+    "summary_short": "Michael Olise serait de plus en plus intéressé à l'idée de rejoindre le PSG et pas le Real Madrid.",
+    "content": "Michael Olise serait de plus en plus intéressé à l'idée de rejoindre le PSG et pas le Real Madrid.",
+    "paragraphs": [
+      "Michael Olise serait de plus en plus intéressé à l'idée de rejoindre le PSG et pas le Real Madrid."
+    ],
+    "key_points": [
+      "Michael Olise serait de plus en plus intéressé à l'idée de rejoindre le PSG et pas le Real Madrid."
+    ],
+    "telegram_summary": "Michael Olise serait de plus en plus intéressé à l'idée de rejoindre le PSG et pas le Real Madrid.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-enorme-retournement-de-situation-concernant-les-preferences-de-michael-olise-pour-son-avenir-548715.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-enorme-retournement-de-situation-concernant-les-preferences-de-michael-olise-pour-son-avenir-548715.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=19401e5cc8a00e25",
+    "published": "2026-12-10T18:11:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/uefa-nations-league/2026/une/nations-league-20261115215718-2789.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/uefa-nations-league/2026/une/nations-league-20261115215718-2789.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "34d98fc21cb29e42",
@@ -1524,7 +1594,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1656,7 +1726,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1719,7 +1789,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1849,7 +1919,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T18:10:08.106722+00:00"
+      "checked_at": "2026-12-10T18:40:18.821984+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1890,40 +1960,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "89f18f4fd8428681",
-    "title": "OGC Nice : les réactions de Witsel et de Pantaloni à l’affaire de la vidéo raciste",
-    "summary": "Suite à la vidéo où ils tiennent des propos racistes lors de OM-Nice (1-0) dimanche dernier, Frédéric Braquet, le référent supporters de l’OGC Nice, et Patrick Vallauri, dirigeant d’une société de (…)",
-    "summary_short": "Suite à la vidéo où ils tiennent des propos racistes lors de OM-Nice (1-0) dimanche dernier, Frédéric Braquet, le référent supporters de l’OGC Nice, et Patrick Vallauri, dirigeant d’une société de (…)",
-    "content": "Suite à la vidéo où ils tiennent des propos racistes lors de OM-Nice (1-0) dimanche dernier, Frédéric Braquet, le référent supporters de l’OGC Nice, et Patrick Vallauri, dirigeant d’une société de (…)",
-    "paragraphs": [
-      "Suite à la vidéo où ils tiennent des propos racistes lors de OM-Nice (1-0) dimanche dernier, Frédéric Braquet, le référent supporters de l’OGC Nice, et Patrick Vallauri, dirigeant d’une société de (…)"
-    ],
-    "key_points": [
-      "Suite à la vidéo où ils tiennent des propos racistes lors de OM-Nice (1-0) dimanche dernier, Frédéric Braquet, le référent supporters de l’OGC Nice, et Patrick Vallauri, dirigeant d’une société de (…)"
-    ],
-    "telegram_summary": "Suite à la vidéo où ils tiennent des propos racistes lors de OM-Nice (1-0) dimanche dernier, Frédéric Braquet, le référent supporters de l’OGC Nice, et Patrick Vallauri, dirigeant d’une société de (…)",
-    "link": "https://www.footmercato.net/a9092985704750146258-ogc-nice-les-reactions-de-witsel-et-de-pantaloni-a-laffaire-de-la-video-raciste",
-    "source_url": "https://www.footmercato.net/a9092985704750146258-ogc-nice-les-reactions-de-witsel-et-de-pantaloni-a-laffaire-de-la-video-raciste",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89f18f4fd8428681",
-    "published": "2026-12-10T15:55:37+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree521800-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree521800-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "956aebb97b159f54",
@@ -1992,41 +2028,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "15ef7b661a073014",
-    "title": "OL : Eagle Football contraint de verser 12,7 M€ à Jean-Michel Aulas",
-    "summary": "Jean-Michel Aulas obtient une nouvelle victoire judiciaire face à Eagle Football Holdings. Selon les informations de L’Informé, la justice française a radié l’appel interjeté par l’ancien actionnaire (…)",
-    "summary_short": "Jean-Michel Aulas obtient une nouvelle victoire judiciaire face à Eagle Football Holdings. Selon les informations de L’Informé, la justice française a radié l’appel interjeté par l’ancien actionnaire (…)",
-    "content": "Jean-Michel Aulas obtient une nouvelle victoire judiciaire face à Eagle Football Holdings. Selon les informations de L’Informé, la justice française a radié l’appel interjeté par l’ancien actionnaire (…)",
-    "paragraphs": [
-      "Jean-Michel Aulas obtient une nouvelle victoire judiciaire face à Eagle Football Holdings. Selon les informations de L’Informé, la justice française a radié l’appel interjeté par l’ancien actionnaire (…)"
-    ],
-    "key_points": [
-      "Jean-Michel Aulas obtient une nouvelle victoire judiciaire face à Eagle Football Holdings.",
-      "Selon les informations de L’Informé, la justice française a radié l’appel interjeté par l’ancien actionnaire (…)"
-    ],
-    "telegram_summary": "Jean-Michel Aulas obtient une nouvelle victoire judiciaire face à Eagle Football Holdings. Selon les informations de L’Informé, la justice française a radié l’appel interjeté par l’ancien actionnaire (…)",
-    "link": "https://www.footmercato.net/a471248182232508909-ol-eagle-football-contraint-de-verser-12-7-meur-a-jean-michel-aulas",
-    "source_url": "https://www.footmercato.net/a471248182232508909-ol-eagle-football-contraint-de-verser-12-7-meur-a-jean-michel-aulas",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=15ef7b661a073014",
-    "published": "2026-12-10T15:29:10+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aulas-dernirere.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aulas-dernirere.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "836bae4a5d42ee09",
