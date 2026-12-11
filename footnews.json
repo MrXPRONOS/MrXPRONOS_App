@@ -53,7 +53,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -130,6 +130,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "5dd3cae2290848dc",
+    "title": "Coupe du monde féminine 2027 : le tirage au sort se prépare au Brésil",
+    "summary": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
+    "summary_short": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
+    "content": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages. Le point avec Benoît Perrochais.",
+    "paragraphs": [
+      "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages. Le point avec Benoît Perrochais."
+    ],
+    "key_points": [
+      "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil.",
+      "Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages."
+    ],
+    "telegram_summary": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
+    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5dd3cae2290848dc",
+    "published": "2026-12-11T16:22:10+00:00",
+    "image": "https://s.france24.com/media/display/2d607ab8-f579-11f1-9c4d-efe0e62d6892/w:1024/p:16x9/FR-20261211-161212-161534-CS-01.jpg",
+    "source_image": "https://s.france24.com/media/display/2d607ab8-f579-11f1-9c4d-efe0e62d6892/w:1024/p:16x9/FR-20261211-161212-161534-CS-01.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "46a219f395412d8b",
@@ -394,7 +429,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -437,62 +472,39 @@
     "quality_score": 80
   },
   {
-    "slug": "c9675b9d26aa44b4",
-    "title": "Luis Enrique botte en touche sur l’avenir du PSG au Parc des Princes",
-    "summary": "Interrogé sur son souhait de voir le Paris Saint-Germain rester au Parc des Princes, Luis Enrique n’a pas voulu faire de sa préférence personnelle le sujet central. L’entraîneur espagnol a préféré (…)",
-    "summary_short": "Interrogé sur son souhait de voir le Paris Saint-Germain rester au Parc des Princes, Luis Enrique n’a pas voulu faire de sa préférence personnelle le sujet central. L’entraîneur espagnol a préféré (…)",
-    "content": "Interrogé sur son souhait de voir le Paris Saint-Germain rester au Parc des Princes, Luis Enrique n’a pas voulu faire de sa préférence personnelle le sujet central. L’entraîneur espagnol a préféré (…)",
+    "slug": "178b235b9e3bad6a",
+    "title": "La CAN 2027 s'ouvrira avec trois cérémonies, au Kenya, en Tanzanie et en Ouganda",
+    "summary": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "summary_short": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "content": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
     "paragraphs": [
-      "Interrogé sur son souhait de voir le Paris Saint-Germain rester au Parc des Princes, Luis Enrique n’a pas voulu faire de sa préférence personnelle le sujet central. L’entraîneur espagnol a préféré (…)"
+      "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet."
     ],
     "key_points": [
-      "Interrogé sur son souhait de voir le Paris Saint-Germain rester au Parc des Princes, Luis Enrique n’a pas voulu faire de sa préférence personnelle le sujet central.",
-      "L’entraîneur espagnol a préféré (…)"
+      "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents.",
+      "Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet."
     ],
-    "telegram_summary": "Interrogé sur son souhait de voir le Paris Saint-Germain rester au Parc des Princes, Luis Enrique n’a pas voulu faire de sa préférence personnelle le sujet central. L’entraîneur espagnol a préféré (…)",
-    "link": "https://www.footmercato.net/a7071106793363311438-luis-enrique-botte-en-touche-sur-lavenir-du-psg-au-parc-des-princes",
-    "source_url": "https://www.footmercato.net/a7071106793363311438-luis-enrique-botte-en-touche-sur-lavenir-du-psg-au-parc-des-princes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9675b9d26aa44b4",
-    "published": "2026-12-11T13:56:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo617674-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo617674-1920x1080.jpg",
+    "telegram_summary": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "link": "https://www.france24.com/fr/sports/20261211-can-2027-premi%C3%A8re-trois-ceremonies-ouverture-kenya-ouganda-tanzanie-coupe-afrique-nations",
+    "source_url": "https://www.france24.com/fr/sports/20261211-can-2027-premi%C3%A8re-trois-ceremonies-ouverture-kenya-ouganda-tanzanie-coupe-afrique-nations",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=178b235b9e3bad6a",
+    "published": "2026-12-11T12:37:00+00:00",
+    "image": "https://s.france24.com/media/display/5af48492-f55b-11f1-a9a5-efe0e62d6892/w:1024/p:16x9/AP25355833118830.jpg",
+    "source_image": "https://s.france24.com/media/display/5af48492-f55b-11f1-a9a5-efe0e62d6892/w:1024/p:16x9/AP25355833118830.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
+    "source": "France 24",
+    "source_priority": 83,
     "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
     "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
-    },
+    "espn_verification": {},
     "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
+      "France 24"
     ],
-    "quality_score": 100
+    "quality_score": 83
   },
   {
     "slug": "edd023acd758ebfa",
@@ -564,39 +576,42 @@
     "quality_score": 80
   },
   {
-    "slug": "a921eef6056f14b6",
-    "title": "Mercato - OM : un indésirable prêt à mettre des bâtons dans les roues de Genesio et des dirigeants ?",
-    "summary": "L'Olympique de Marseille, même s'il espère avant tout garder la majorité de son effectif, ne serait pas contre pousser dehors quelques indésirables. Mais l'un d'entre eux n'entend pas se laisser faire.",
-    "summary_short": "L'Olympique de Marseille, même s'il espère avant tout garder la majorité de son effectif, ne serait pas contre pousser dehors quelques indésirables. Mais l'un d'entre eux n'entend pas se laisser faire.",
-    "content": "L'Olympique de Marseille, même s'il espère avant tout garder la majorité de son effectif, ne serait pas contre pousser dehors quelques indésirables. Mais l'un d'entre eux n'entend pas se laisser faire.",
+    "slug": "831c476d3f7e9bf6",
+    "title": "Un jeudi sans défaite qui profite à l’indice UEFA français",
+    "summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "summary_short": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "content": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1). En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal.",
     "paragraphs": [
-      "L'Olympique de Marseille, même s'il espère avant tout garder la majorité de son effectif, ne serait pas contre pousser dehors quelques indésirables. Mais l'un d'entre eux n'entend pas se laisser faire."
+      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal."
     ],
     "key_points": [
-      "L'Olympique de Marseille, même s'il espère avant tout garder la majorité de son effectif, ne serait pas contre pousser dehors quelques indésirables.",
-      "Mais l'un d'entre eux n'entend pas se laisser faire."
+      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus.",
+      "En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1).",
+      "Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2)."
     ],
-    "telegram_summary": "L'Olympique de Marseille, même s'il espère avant tout garder la majorité de son effectif, ne serait pas contre pousser dehors quelques indésirables. Mais l'un d'entre eux n'entend pas se laisser faire.",
-    "link": "https://www.onzemondial.com/transferts/mercato-om-un-indesirable-pret-a-mettre-des-batons-dans-les-roues-de-genesio-et-des-dirigeants-1014711",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-om-un-indesirable-pret-a-mettre-des-batons-dans-les-roues-de-genesio-et-des-dirigeants-1014711",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a921eef6056f14b6",
-    "published": "2026-12-11T11:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014711/412461/1200-L-mercato-om-un-indsirable-prt-mettre-des-btons-dans-les-roues-de-genesio-et-des-dirigeants.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014711/412461/1200-L-mercato-om-un-indsirable-prt-mettre-des-btons-dans-les-roues-de-genesio-et-des-dirigeants.jpg",
+    "telegram_summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=831c476d3f7e9bf6",
+    "published": "2026-12-11T09:19:31+00:00",
+    "image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
+    "source_image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
+    "source": "France 24",
+    "source_priority": 83,
     "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
     "espn_verification": {},
     "quality_sources": [
-      "Onze Mondial"
+      "France 24"
     ],
-    "quality_score": 80
+    "quality_score": 83
   },
   {
     "slug": "feabac98fe807aa2",
@@ -669,6 +684,106 @@
     "quality_score": 90
   },
   {
+    "slug": "1ad757c3f09c5864",
+    "title": "Football en RD Congo : deux décès relancent le débat sur le suivi médical",
+    "summary": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+    "summary_short": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+    "content": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs. Les précisions d’Aurélie Bazzara-Kibangula.",
+    "paragraphs": [
+      "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs. Les précisions d’Aurélie Bazzara-Kibangula."
+    ],
+    "key_points": [
+      "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine.",
+      "Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+      "Les précisions d’Aurélie Bazzara-Kibangula."
+    ],
+    "telegram_summary": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-football-en-rd-congo-deux-d%C3%A9c%C3%A8s-relancent-le-d%C3%A9bat-sur-le-suivi-m%C3%A9dical",
+    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261210-football-en-rd-congo-deux-d%C3%A9c%C3%A8s-relancent-le-d%C3%A9bat-sur-le-suivi-m%C3%A9dical",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ad757c3f09c5864",
+    "published": "2026-12-10T11:18:55+00:00",
+    "image": "https://s.france24.com/media/display/3944e5da-f489-11f1-b0af-af8654021c81/w:1024/p:16x9/FR-20261209-215237-215415-CS.jpg",
+    "source_image": "https://s.france24.com/media/display/3944e5da-f489-11f1-b0af-af8654021c81/w:1024/p:16x9/FR-20261209-215237-215415-CS.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "0857a065f47b41be",
+    "title": "Ligue des champions : le Real Madrid frappe fort face à Arsenal",
+    "summary": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "summary_short": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "content": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène. Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale. Arsenal, de son côté, quitte le top 8 et recule à la neuvième place.",
+    "paragraphs": [
+      "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+      "Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale. Arsenal, de son côté, quitte le top 8 et recule à la neuvième place."
+    ],
+    "key_points": [
+      "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2).",
+      "Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes.",
+      "Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+      "Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale."
+    ],
+    "telegram_summary": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0857a065f47b41be",
+    "published": "2026-12-10T06:16:38+00:00",
+    "image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+    "source_image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.25,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
     "slug": "81e26b6fa8b35220",
     "title": "Ligue des champions: le Real Madrid déchaîné face à Arsenal, Lens enchante le stade Bollaert",
     "summary": "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition.",
@@ -722,7 +837,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -869,6 +984,379 @@
     "quality_score": 82
   },
   {
+    "slug": "60f77e4f02f20f3b",
+    "title": "Ligue des champions : le PSG en petite forme à Aston Villa, le Barça gagne le choc contre City",
+    "summary": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+    "summary_short": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+    "content": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1). De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la rencontre Manchester United - Leipzig s'est conclue par un nul.",
+    "paragraphs": [
+      "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1). De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la rencontre Manchester United - Leipzig s'est conclue par un nul."
+    ],
+    "key_points": [
+      "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+      "De son côté, le Bayern Munich a sombré contre le Slavia Prague (3-5) quand la rencontre Manchester United - Leipzig s'est conclue par un nul."
+    ],
+    "telegram_summary": "Bousculé et sans éclat, le Paris Saint-Germain a évité mardi la défaite in extremis en Ligue des champions à Aston Villa (1-1), pendant que le FC Barcelone a remporté le choc du soir contre Manchester City (2-1).",
+    "link": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+    "source_url": "https://www.france24.com/fr/sports/20261208-ligue-des-champions-le-psg-en-petite-forme-%C3%A0-aston-villa-le-bar%C3%A7a-gagne-le-choc-contre-city",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60f77e4f02f20f3b",
+    "published": "2026-12-08T22:13:35+00:00",
+    "image": "https://s.france24.com/media/display/9bc97be8-f354-11f1-9775-39135063a4e7/w:1024/p:16x9/c7a7eb6501aa3720339f0a771e41245094bc8a40.jpg",
+    "source_image": "https://s.france24.com/media/display/9bc97be8-f354-11f1-9775-39135063a4e7/w:1024/p:16x9/c7a7eb6501aa3720339f0a771e41245094bc8a40.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "2a682b97946d2c3c",
+    "title": "La réponse cash du Bayern aux rumeurs envoyant Michael Olise au PSG",
+    "summary": "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau.",
+    "summary_short": "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau.",
+    "content": "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau. Dernière (…)",
+    "paragraphs": [
+      "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau. Dernière (…)"
+    ],
+    "key_points": [
+      "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau."
+    ],
+    "telegram_summary": "Annoncé comme une cible de choix du PSG, Michael Olise pourrait devenir l’un des grands feuilletons du prochain mercato estival mais le Bayern Munich n’entend pas laisser filer son joyau.",
+    "link": "https://www.footmercato.net/a7390292915732654926-la-reponse-cash-du-bayern-aux-rumeurs-envoyant-michael-olise-au-psg",
+    "source_url": "https://www.footmercato.net/a7390292915732654926-la-reponse-cash-du-bayern-aux-rumeurs-envoyant-michael-olise-au-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2a682b97946d2c3c",
+    "published": "2026-12-11T17:53:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-michael-olise-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-michael-olise-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50661798",
+      "url": "https://www.espn.com/soccer/story/_/id/50661798/bayern-munich-hertha-berlin-german-cup",
+      "published": "2026-12-02T17:52:04Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bayern",
+        "michael",
+        "olise"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich"
+      ],
+      "athletes": [
+        "Jonas Urbig",
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German 2. Bundesliga",
+        "German Bundesliga",
+        "German Cup",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "0abc46bd7a96d1e4",
+    "title": "Coupe du Monde 2027 (F) : l’équipe de France connaît ses adversaires !",
+    "summary": "L’équipe de France est fixée sur son sort. Ce vendredi, avait lieu le tirage au sort de la phase de groupes de la Coupe du Monde féminine 2027, qui se déroulera au Brésil du 24 juin au 25 juillet. (…)",
+    "summary_short": "L’équipe de France est fixée sur son sort. Ce vendredi, avait lieu le tirage au sort de la phase de groupes de la Coupe du Monde féminine 2027, qui se déroulera au Brésil du 24 juin au 25 juillet. (…)",
+    "content": "L’équipe de France est fixée sur son sort. Ce vendredi, avait lieu le tirage au sort de la phase de groupes de la Coupe du Monde féminine 2027, qui se déroulera au Brésil du 24 juin au 25 juillet. (…)",
+    "paragraphs": [
+      "L’équipe de France est fixée sur son sort. Ce vendredi, avait lieu le tirage au sort de la phase de groupes de la Coupe du Monde féminine 2027, qui se déroulera au Brésil du 24 juin au 25 juillet. (…)"
+    ],
+    "key_points": [
+      "L’équipe de France est fixée sur son sort.",
+      "Ce vendredi, avait lieu le tirage au sort de la phase de groupes de la Coupe du Monde féminine 2027, qui se déroulera au Brésil du 24 juin au 25 juillet. (…)"
+    ],
+    "telegram_summary": "L’équipe de France est fixée sur son sort. Ce vendredi, avait lieu le tirage au sort de la phase de groupes de la Coupe du Monde féminine 2027, qui se déroulera au Brésil du 24 juin au 25 juillet. (…)",
+    "link": "https://www.footmercato.net/a3261091567662239326-coupe-du-monde-2027-f-lequipe-de-france-connait-ses-adversaires",
+    "source_url": "https://www.footmercato.net/a3261091567662239326-coupe-du-monde-2027-f-lequipe-de-france-connait-ses-adversaires",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0abc46bd7a96d1e4",
+    "published": "2026-12-11T17:46:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karchaoui.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karchaoui.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c5d7522b48bc5b31",
+    "title": "England drawn with Colombia for 2027 Women's World Cup",
+    "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "summary_short": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "content": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "paragraphs": [
+      "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+    ],
+    "key_points": [
+      "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup."
+    ],
+    "telegram_summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5d7522b48bc5b31",
+    "published": "2026-12-11T17:44:45+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/eb7a/live/5c0f70d0-6139-11ee-ac8c-9d18dbc280ea.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "ba3eb1644cf6edd3",
+    "title": "RC Lens : Didier Digard prévient ses joueurs avant le déplacement périlleux sur la pelouse de l'OGC Nice !",
+    "summary": "Didier Digard, l'entraîneur du RC Lens, s'est exprimé sur le match à venir face à l'OGC Nice (J14 L1).",
+    "summary_short": "Didier Digard, l'entraîneur du RC Lens, s'est exprimé sur le match à venir face à l'OGC Nice (J14 L1).",
+    "content": "Didier Digard, l'entraîneur du RC Lens, s'est exprimé sur le match à venir face à l'OGC Nice (J14 L1).",
+    "paragraphs": [
+      "Didier Digard, l'entraîneur du RC Lens, s'est exprimé sur le match à venir face à l'OGC Nice (J14 L1)."
+    ],
+    "key_points": [
+      "Didier Digard, l'entraîneur du RC Lens, s'est exprimé sur le match à venir face à l'OGC Nice (J14 L1)."
+    ],
+    "telegram_summary": "Didier Digard, l'entraîneur du RC Lens, s'est exprimé sur le match à venir face à l'OGC Nice (J14 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-previent-ses-joueurs-avant-le-deplacement-perilleux-sur-la-pelouse-de-l-ogc-nice-548833.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-previent-ses-joueurs-avant-le-deplacement-perilleux-sur-la-pelouse-de-l-ogc-nice-548833.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ba3eb1644cf6edd3",
+    "published": "2026-12-11T17:44:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224419-5752.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224419-5752.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "791834a50567f97c",
+    "title": "Coupe du monde 2027 : les Bleues s'en tirent bien, le tirage complet de la phase de groupes",
+    "summary": "Retrouvez le tirage au sort complet de la phase de groupes de la prochaine Coupe du monde féminine. L'équipe de France de Laurent Bonadei est désormais fixée sur son sort.",
+    "summary_short": "Retrouvez le tirage au sort complet de la phase de groupes de la prochaine Coupe du monde féminine. L'équipe de France de Laurent Bonadei est désormais fixée sur son sort.",
+    "content": "Retrouvez le tirage au sort complet de la phase de groupes de la prochaine Coupe du monde féminine. L'équipe de France de Laurent Bonadei est désormais fixée sur son sort.",
+    "paragraphs": [
+      "Retrouvez le tirage au sort complet de la phase de groupes de la prochaine Coupe du monde féminine. L'équipe de France de Laurent Bonadei est désormais fixée sur son sort."
+    ],
+    "key_points": [
+      "Retrouvez le tirage au sort complet de la phase de groupes de la prochaine Coupe du monde féminine.",
+      "L'équipe de France de Laurent Bonadei est désormais fixée sur son sort."
+    ],
+    "telegram_summary": "Retrouvez le tirage au sort complet de la phase de groupes de la prochaine Coupe du monde féminine. L'équipe de France de Laurent Bonadei est désormais fixée sur son sort.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2027-le-tirage-complet-de-la-phase-de-groupes-1014737",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-2027-le-tirage-complet-de-la-phase-de-groupes-1014737",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=791834a50567f97c",
+    "published": "2026-12-11T17:44:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014737/412468/1200-L-coupe-du-monde-2027-le-tirage-complet-de-la-phase-de-groupes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014737/412468/1200-L-coupe-du-monde-2027-le-tirage-complet-de-la-phase-de-groupes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "0e47776f0ced25c3",
+    "title": "L’équipe de France hérite de l'Islande, la Jamaïque et le Cameroun lors de la Coupe du monde féminine 2027",
+    "summary": "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.",
+    "summary_short": "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.",
+    "content": "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.",
+    "paragraphs": [
+      "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil."
+    ],
+    "key_points": [
+      "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil."
+    ],
+    "telegram_summary": "Le tirage au sort a réservé un programme clément aux Bleues pour la compétition planétaire du 24 juin au 25 juillet 2027 au Brésil.",
+    "link": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/equipe-de-france/l-equipe-de-france-herite-de-l-islande-la-jamaique-et-le-cameroun-lors-de-la-coupe-du-monde-feminine-2027_8325594.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e47776f0ced25c3",
+    "published": "2026-12-11T17:42:55+00:00",
+    "image": "https://www.franceinfo.fr/pictures/1Q832L_we8IvODqHbnjoNTz_7I8/0x0:5338x3002/432x243/filters:format(jpg)/2026/12/11/6b1c2837a8e46541208950.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/1Q832L_we8IvODqHbnjoNTz_7I8/0x0:5338x3002/432x243/filters:format(jpg)/2026/12/11/6b1c2837a8e46541208950.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "6f82f0bea9178bbb",
+    "title": "Clubs reminded kicking spare balls will be punished",
+    "summary": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+    "summary_short": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+    "content": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+    "paragraphs": [
+      "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones."
+    ],
+    "key_points": [
+      "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones."
+    ],
+    "telegram_summary": "The Premier League reminds clubs that players will continue to be shown yellow cards for kicking balls off cones.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6074y703ld1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f82f0bea9178bbb",
+    "published": "2026-12-11T17:42:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0ba/live/23416a10-f57e-11f1-9aeb-93c1e64a38f2.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d0ba/live/23416a10-f57e-11f1-9aeb-93c1e64a38f2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "a86c07bf13c2d90c",
+    "title": "Coupe du monde féminine 2027 : L’équipe de France tombe dans le groupe de l’Islande, la Jamaïque et le Cameroun",
+    "summary": "Le Brésil, c'est déjà demain !",
+    "summary_short": "Le Brésil, c'est déjà demain !",
+    "content": "Le Brésil, c'est déjà demain !",
+    "paragraphs": [
+      "Le Brésil, c'est déjà demain !"
+    ],
+    "key_points": [],
+    "telegram_summary": "Le Brésil, c'est déjà demain !",
+    "link": "https://www.sofoot.com/breves/coupe-du-monde-feminine-2027-lequipe-de-france-tombe-dans-le-groupe-de-lislande-la-jamaique-et-le-cameroun",
+    "source_url": "https://www.sofoot.com/breves/coupe-du-monde-feminine-2027-lequipe-de-france-tombe-dans-le-groupe-de-lislande-la-jamaique-et-le-cameroun",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a86c07bf13c2d90c",
+    "published": "2026-12-11T17:41:05+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11184349/ICONSPORT_242715_0400-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11184349/ICONSPORT_242715_0400-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "2a848dd265689631",
+    "title": "Mondial 2027 : l'Islande, la Jamaïque et le Cameroun au menu des Bleues en phase de poules",
+    "summary": "Lors du tirage au sort du Mondial 2027 de football féminin organisé au Brésil, les Françaises ont découvert vendredi le nom de leurs trois adversaires en phase de groupes. Les joueuses de Laurent Bonadei vont affronter l'Islande, la Jamaïque et le Cameroun.",
+    "summary_short": "Lors du tirage au sort du Mondial 2027 de football féminin organisé au Brésil, les Françaises ont découvert vendredi le nom de leurs trois adversaires en phase de groupes. Les joueuses de Laurent Bonadei vont affronter l'Islande, la Jamaïque et le Cameroun.",
+    "content": "Lors du tirage au sort du Mondial 2027 de football féminin organisé au Brésil, les Françaises ont découvert vendredi le nom de leurs trois adversaires en phase de groupes. Les joueuses de Laurent Bonadei vont affronter l'Islande, la Jamaïque et le Cameroun.",
+    "paragraphs": [
+      "Lors du tirage au sort du Mondial 2027 de football féminin organisé au Brésil, les Françaises ont découvert vendredi le nom de leurs trois adversaires en phase de groupes. Les joueuses de Laurent Bonadei vont affronter l'Islande, la Jamaïque et le Cameroun."
+    ],
+    "key_points": [
+      "Lors du tirage au sort du Mondial 2027 de football féminin organisé au Brésil, les Françaises ont découvert vendredi le nom de leurs trois adversaires en phase de groupes.",
+      "Les joueuses de Laurent Bonadei vont affronter l'Islande, la Jamaïque et le Cameroun."
+    ],
+    "telegram_summary": "Lors du tirage au sort du Mondial 2027 de football féminin organisé au Brésil, les Françaises ont découvert vendredi le nom de leurs trois adversaires en phase de groupes. Les joueuses de Laurent Bonadei vont affronter l'Islande, la Jamaïque et le Cameroun.",
+    "link": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
+    "source_url": "https://www.france24.com/fr/sports/20261211-mondial-2027-islande-jamaique-cameroun-football-feminin-bleues-bresil",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2a848dd265689631",
+    "published": "2026-12-11T17:40:21+00:00",
+    "image": "https://s.france24.com/media/display/a238e0d0-f580-11f1-a810-f11af202405b/w:1024/p:16x9/AFP-20260609-HL-BPAVAN-3190375-v1-HighRes-FranceIrelandGrenobleSportFootballWom.jpg",
+    "source_image": "https://s.france24.com/media/display/a238e0d0-f580-11f1-a810-f11af202405b/w:1024/p:16x9/AFP-20260609-HL-BPAVAN-3190375-v1-HighRes-FranceIrelandGrenobleSportFootballWom.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "cc7097c808cd3119",
     "title": "Real Madrid : Yan Diomandé élu joueur du mois de novembre",
     "summary": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
@@ -919,7 +1407,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -980,7 +1468,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1283,13 +1771,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "70d7e28add66b688",
+    "title": "Mercato Barça : Hansi Flick : \"Ce que je vis chaque jour ici, c'est incroyable\"",
+    "summary": "Hansi Flick a indiqué ce vendredi qu'il n'était pas pressé de prolonger son contrat au FC Barcelone.",
+    "summary_short": "Hansi Flick a indiqué ce vendredi qu'il n'était pas pressé de prolonger son contrat au FC Barcelone.",
+    "content": "Hansi Flick a indiqué ce vendredi qu'il n'était pas pressé de prolonger son contrat au FC Barcelone.",
+    "paragraphs": [
+      "Hansi Flick a indiqué ce vendredi qu'il n'était pas pressé de prolonger son contrat au FC Barcelone."
+    ],
+    "key_points": [
+      "Hansi Flick a indiqué ce vendredi qu'il n'était pas pressé de prolonger son contrat au FC Barcelone."
+    ],
+    "telegram_summary": "Hansi Flick a indiqué ce vendredi qu'il n'était pas pressé de prolonger son contrat au FC Barcelone.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-barca-hansi-flick-ce-que-je-vis-chaque-jour-ici-c-est-incroyable-548832.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-barca-hansi-flick-ce-que-je-vis-chaque-jour-ici-c-est-incroyable-548832.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70d7e28add66b688",
+    "published": "2026-12-11T16:45:00+00:00",
+    "image": "https://s1.dmcdn.net/v/hj8OQ1h73NB6DEu9n/x480",
+    "source_image": "https://s1.dmcdn.net/v/hj8OQ1h73NB6DEu9n/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a8e05ebf4228a1be",
@@ -1447,7 +1969,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1507,7 +2029,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1600,7 +2122,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+      "checked_at": "2026-12-11T18:09:59.066764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1845,505 +2367,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "78f762dec3fc19ed",
-    "title": "Hibs can 'write history' in final, says Reedijk",
-    "summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
-    "summary_short": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
-    "content": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
-    "paragraphs": [
-      "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk."
-    ],
-    "key_points": [
-      "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk."
-    ],
-    "telegram_summary": "Hibernian have the opportunity to \"write history\" in Sunday's Scottish League Cup final meeting with Rangers at Hampden, says manager Marink Reedijk.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmglr3r1de55o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=78f762dec3fc19ed",
-    "published": "2026-12-11T14:58:46+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed61/live/633ac9b0-f572-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ed61/live/633ac9b0-f572-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "1533eab1535d5c7e",
-    "title": "PSG : Luis Enrique sur le nul arraché face à Aston Villa : \"On aurait pu perdre\"",
-    "summary": "L'entraîneur du PSG, Luis Enrique, revient sur le match nul face à Aston Villa en Ligue des Champions et analyse la prestation de son équipe.",
-    "summary_short": "L'entraîneur du PSG, Luis Enrique, revient sur le match nul face à Aston Villa en Ligue des Champions et analyse la prestation de son équipe.",
-    "content": "L'entraîneur du PSG, Luis Enrique, revient sur le match nul face à Aston Villa en Ligue des Champions et analyse la prestation de son équipe.",
-    "paragraphs": [
-      "L'entraîneur du PSG, Luis Enrique, revient sur le match nul face à Aston Villa en Ligue des Champions et analyse la prestation de son équipe."
-    ],
-    "key_points": [
-      "L'entraîneur du PSG, Luis Enrique, revient sur le match nul face à Aston Villa en Ligue des Champions et analyse la prestation de son équipe."
-    ],
-    "telegram_summary": "L'entraîneur du PSG, Luis Enrique, revient sur le match nul face à Aston Villa en Ligue des Champions et analyse la prestation de son équipe.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-sur-le-nul-arrache-face-a-aston-villa-on-aurait-pu-perdre-548812.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-sur-le-nul-arrache-face-a-aston-villa-on-aurait-pu-perdre-548812.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1533eab1535d5c7e",
-    "published": "2026-12-11T14:55:00+00:00",
-    "image": "https://s2.dmcdn.net/v/him9g1h70J5OuMmTd/x480",
-    "source_image": "https://s2.dmcdn.net/v/him9g1h70J5OuMmTd/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e93776c96fb78730",
-    "title": "Paris FC : Liam Rosenior avant le derby face au PSG : \"Une rivalité saine\"",
-    "summary": "Interrogé sur la rivalité naissante entre les deux clubs de Paris, avant le derby de la capitale qui aura lieu ce samedi au Parc des Princes, Liam Rosenior assure qu'il y a beaucoup de respect de la…",
-    "summary_short": "Interrogé sur la rivalité naissante entre les deux clubs de Paris, avant le derby de la capitale qui aura lieu ce samedi au Parc des Princes, Liam Rosenior assure qu'il y a beaucoup de respect de la…",
-    "content": "Interrogé sur la rivalité naissante entre les deux clubs de Paris, avant le derby de la capitale qui aura lieu ce samedi au Parc des Princes, Liam Rosenior assure qu'il y a beaucoup de respect de la…",
-    "paragraphs": [
-      "Interrogé sur la rivalité naissante entre les deux clubs de Paris, avant le derby de la capitale qui aura lieu ce samedi au Parc des Princes, Liam Rosenior assure qu'il y a beaucoup de respect de la…"
-    ],
-    "key_points": [
-      "Interrogé sur la rivalité naissante entre les deux clubs de Paris, avant le derby de la capitale qui aura lieu ce samedi au Parc des Princes, Liam Rosenior assure qu'il y a beaucoup de respect de la…"
-    ],
-    "telegram_summary": "Interrogé sur la rivalité naissante entre les deux clubs de Paris, avant le derby de la capitale qui aura lieu ce samedi au Parc des Princes, Liam Rosenior assure qu'il y a beaucoup de respect de la…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-liam-rosenior-avant-le-derby-face-au-psg-une-rivalite-saine-548813.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-liam-rosenior-avant-le-derby-face-au-psg-une-rivalite-saine-548813.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e93776c96fb78730",
-    "published": "2026-12-11T14:50:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hilUo1h70G2xrgY2m/x480",
-    "source_image": "https://s2.dmcdn.net/v/hilUo1h70G2xrgY2m/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d132521f2aa97c1b",
-    "title": "Ligue 1 : Les cotes et pronostics de PSG - Paris FC : notre analyse complète",
-    "summary": "Découvrez les cotes Unibet pour le match de la 14ème journée de la Ligue 1 entre le PSG et le Paris FC.",
-    "summary_short": "Découvrez les cotes Unibet pour le match de la 14ème journée de la Ligue 1 entre le PSG et le Paris FC.",
-    "content": "Découvrez les cotes Unibet pour le match de la 14ème journée de la Ligue 1 entre le PSG et le Paris FC.",
-    "paragraphs": [
-      "Découvrez les cotes Unibet pour le match de la 14ème journée de la Ligue 1 entre le PSG et le Paris FC."
-    ],
-    "key_points": [
-      "Découvrez les cotes Unibet pour le match de la 14ème journée de la Ligue 1 entre le PSG et le Paris FC."
-    ],
-    "telegram_summary": "Découvrez les cotes Unibet pour le match de la 14ème journée de la Ligue 1 entre le PSG et le Paris FC.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-cotes-et-pronostics-de-psg-paris-fc-notre-analyse-complete-548815.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-cotes-et-pronostics-de-psg-paris-fc-notre-analyse-complete-548815.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d132521f2aa97c1b",
-    "published": "2026-12-11T14:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260517220914-7206.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260517220914-7206.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "66789a46ffecd02f",
-    "title": "Mansfield-Spurs and Forest-Liverpool to air on BBC",
-    "summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-    "summary_short": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-    "content": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-    "paragraphs": [
-      "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast."
-    ],
-    "key_points": [
-      "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast."
-    ],
-    "telegram_summary": "BBC Sport will show two FA Cup third ties live in January, with Mansfield Town's fixture against Tottenham Hotspur and Nottingham Forest's match with Liverpool selected for broadcast.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65y1z198y09o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=66789a46ffecd02f",
-    "published": "2026-12-11T14:42:38+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bd0a/live/296e53e0-f56e-11f1-9c5a-ffdeb61614b4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "ce08cb013d586b72",
-    "title": "Paris FC : Le PFC dévoile un nouveau maillot qui sera porté lors du derby face au PSG",
-    "summary": "Ce vendredi 11 décembre, le Paris FC a dévoilé son tout nouveau maillot \"third\", inspiré de l'architecture de la capitale française, et qui sera porté pour la première fois à l'occasion du derby face…",
-    "summary_short": "Ce vendredi 11 décembre, le Paris FC a dévoilé son tout nouveau maillot \"third\", inspiré de l'architecture de la capitale française, et qui sera porté pour la première fois à l'occasion du derby face…",
-    "content": "Ce vendredi 11 décembre, le Paris FC a dévoilé son tout nouveau maillot \"third\", inspiré de l'architecture de la capitale française, et qui sera porté pour la première fois à l'occasion du derby face…",
-    "paragraphs": [
-      "Ce vendredi 11 décembre, le Paris FC a dévoilé son tout nouveau maillot \"third\", inspiré de l'architecture de la capitale française, et qui sera porté pour la première fois à l'occasion du derby face…"
-    ],
-    "key_points": [
-      "Ce vendredi 11 décembre, le Paris FC a dévoilé son tout nouveau maillot \"third\", inspiré de l'architecture de la capitale française, et qui sera porté pour la première fois à l'occasion du derby face…"
-    ],
-    "telegram_summary": "Ce vendredi 11 décembre, le Paris FC a dévoilé son tout nouveau maillot \"third\", inspiré de l'architecture de la capitale française, et qui sera porté pour la première fois à l'occasion du derby face…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-le-pfc-devoile-un-nouveau-maillot-qui-sera-porte-lors-du-derby-face-au-psg-548817.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-le-pfc-devoile-un-nouveau-maillot-qui-sera-porte-lors-du-derby-face-au-psg-548817.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce08cb013d586b72",
-    "published": "2026-12-11T14:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122164617-5416.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122164617-5416.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b767b4ae10f0fc14",
-    "title": "PSG : Luis Enrique dévoile son point de vue sur la possibilité de quitter le Parc des Princes",
-    "summary": "Luis Enrique a été questionné sur sa préférence de voir le PSG rester au Parc des Princes ou le quitter.",
-    "summary_short": "Luis Enrique a été questionné sur sa préférence de voir le PSG rester au Parc des Princes ou le quitter.",
-    "content": "Luis Enrique a été questionné sur sa préférence de voir le PSG rester au Parc des Princes ou le quitter.",
-    "paragraphs": [
-      "Luis Enrique a été questionné sur sa préférence de voir le PSG rester au Parc des Princes ou le quitter."
-    ],
-    "key_points": [
-      "Luis Enrique a été questionné sur sa préférence de voir le PSG rester au Parc des Princes ou le quitter."
-    ],
-    "telegram_summary": "Luis Enrique a été questionné sur sa préférence de voir le PSG rester au Parc des Princes ou le quitter.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-devoile-son-point-de-vue-sur-la-possibilite-de-quitter-le-parc-des-princes-548816.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-devoile-son-point-de-vue-sur-la-possibilite-de-quitter-le-parc-des-princes-548816.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b767b4ae10f0fc14",
-    "published": "2026-12-11T14:39:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220728-8082.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220728-8082.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ea2e29beb2bd568e",
-    "title": "OL : Kaïl Boudache, l'éclaircie dans le brouillard lyonnais, Vicens est totalement fan",
-    "summary": "Buteur pour la première fois avec l'OL ce jeudi, Kaïl Boudache est l'homme en forme du moment à Lyon.",
-    "summary_short": "Buteur pour la première fois avec l'OL ce jeudi, Kaïl Boudache est l'homme en forme du moment à Lyon.",
-    "content": "Buteur pour la première fois avec l'OL ce jeudi, Kaïl Boudache est l'homme en forme du moment à Lyon.",
-    "paragraphs": [
-      "Buteur pour la première fois avec l'OL ce jeudi, Kaïl Boudache est l'homme en forme du moment à Lyon."
-    ],
-    "key_points": [
-      "Buteur pour la première fois avec l'OL ce jeudi, Kaïl Boudache est l'homme en forme du moment à Lyon."
-    ],
-    "telegram_summary": "Buteur pour la première fois avec l'OL ce jeudi, Kaïl Boudache est l'homme en forme du moment à Lyon.",
-    "link": "https://www.onzemondial.com/europa-league/ol-kail-boudache-leclaircie-dans-le-brouillard-lyonnais-vicens-est-totalement-fan-1014669",
-    "source_url": "https://www.onzemondial.com/europa-league/ol-kail-boudache-leclaircie-dans-le-brouillard-lyonnais-vicens-est-totalement-fan-1014669",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea2e29beb2bd568e",
-    "published": "2026-12-11T14:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014669/412452/1200-L-ol-kal-boudache-l-claircie-dans-le-brouillard-lyonnais-vicens-est-totalement-fan.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014669/412452/1200-L-ol-kal-boudache-l-claircie-dans-le-brouillard-lyonnais-vicens-est-totalement-fan.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "552b7969cf04da49",
-    "title": "RC Lens : Didier Digard annonce deux grosses incertitudes pour le déplacement à Nice",
-    "summary": "Alors que le RC Lens se déplace sur la pelouse de l'OGC Nice ce samedi 12 décembre (20h45, J14 Ligue 1), Didier Digard, l'entraîneur des Sang-et-Or, pourrait être privé de ses deux défenseurs…",
-    "summary_short": "Alors que le RC Lens se déplace sur la pelouse de l'OGC Nice ce samedi 12 décembre (20h45, J14 Ligue 1), Didier Digard, l'entraîneur des Sang-et-Or, pourrait être privé de ses deux défenseurs…",
-    "content": "Alors que le RC Lens se déplace sur la pelouse de l'OGC Nice ce samedi 12 décembre (20h45, J14 Ligue 1), Didier Digard, l'entraîneur des Sang-et-Or, pourrait être privé de ses deux défenseurs…",
-    "paragraphs": [
-      "Alors que le RC Lens se déplace sur la pelouse de l'OGC Nice ce samedi 12 décembre (20h45, J14 Ligue 1), Didier Digard, l'entraîneur des Sang-et-Or, pourrait être privé de ses deux défenseurs…"
-    ],
-    "key_points": [
-      "Alors que le RC Lens se déplace sur la pelouse de l'OGC Nice ce samedi 12 décembre (20h45, J14 Ligue 1), Didier Digard, l'entraîneur des Sang-et-Or, pourrait être privé de ses deux défenseurs…"
-    ],
-    "telegram_summary": "Alors que le RC Lens se déplace sur la pelouse de l'OGC Nice ce samedi 12 décembre (20h45, J14 Ligue 1), Didier Digard, l'entraîneur des Sang-et-Or, pourrait être privé de ses deux défenseurs…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-annonce-deux-grosses-incertitudes-pour-le-deplacement-a-nice-548809.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-annonce-deux-grosses-incertitudes-pour-le-deplacement-a-nice-548809.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=552b7969cf04da49",
-    "published": "2026-12-11T14:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224419-5752.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224419-5752.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "fde6bfec499e9c90",
-    "title": "PSG : Luis Enrique formule un beau souhait pour le retour de Thiago Silva au Parc des Princes",
-    "summary": "Luis Enrique a évoqué le retour de Thiago Silva au Parc des Princes.",
-    "summary_short": "Luis Enrique a évoqué le retour de Thiago Silva au Parc des Princes.",
-    "content": "Luis Enrique a évoqué le retour de Thiago Silva au Parc des Princes.",
-    "paragraphs": [
-      "Luis Enrique a évoqué le retour de Thiago Silva au Parc des Princes."
-    ],
-    "key_points": [
-      "Luis Enrique a évoqué le retour de Thiago Silva au Parc des Princes."
-    ],
-    "telegram_summary": "Luis Enrique a évoqué le retour de Thiago Silva au Parc des Princes.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-formule-un-beau-souhait-pour-le-retour-de-thiago-silva-au-parc-des-princes-548808.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-formule-un-beau-souhait-pour-le-retour-de-thiago-silva-au-parc-des-princes-548808.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fde6bfec499e9c90",
-    "published": "2026-12-11T14:18:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/amical/2020/une/amical-20200723174624-6284.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/amical/2020/une/amical-20200723174624-6284.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "824caa92711683df",
-    "title": "OM : Les révélations sur les coulisses de la spectaculaire montée en puissance de Jeffrey de Lange",
-    "summary": "Jeffrey de Lange est devenu un élément incontournable de Bruno Genesio.",
-    "summary_short": "Jeffrey de Lange est devenu un élément incontournable de Bruno Genesio.",
-    "content": "Jeffrey de Lange est devenu un élément incontournable de Bruno Genesio.",
-    "paragraphs": [
-      "Jeffrey de Lange est devenu un élément incontournable de Bruno Genesio."
-    ],
-    "key_points": [
-      "Jeffrey de Lange est devenu un élément incontournable de Bruno Genesio."
-    ],
-    "telegram_summary": "Jeffrey de Lange est devenu un élément incontournable de Bruno Genesio.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-les-revelations-sur-les-coulisses-de-la-spectaculaire-montee-en-puissance-de-jeffrey-de-lange-548806.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-les-revelations-sur-les-coulisses-de-la-spectaculaire-montee-en-puissance-de-jeffrey-de-lange-548806.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=824caa92711683df",
-    "published": "2026-12-11T13:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261118084635-3196.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261118084635-3196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "48b310668f7a9f82",
-    "title": "PSG : Le petit avertissement de Luis Enrique envers Maghnes Akliouche",
-    "summary": "Remplacé à la mi-temps face à Aston Villa (1-1, J6 Ligue des Champions), mardi 8 décembre, Maghnes Akliouche, l'ailier du PSG, avait vécu une première période très difficile.",
-    "summary_short": "Remplacé à la mi-temps face à Aston Villa (1-1, J6 Ligue des Champions), mardi 8 décembre, Maghnes Akliouche, l'ailier du PSG, avait vécu une première période très difficile.",
-    "content": "Remplacé à la mi-temps face à Aston Villa (1-1, J6 Ligue des Champions), mardi 8 décembre, Maghnes Akliouche, l'ailier du PSG, avait vécu une première période très difficile.",
-    "paragraphs": [
-      "Remplacé à la mi-temps face à Aston Villa (1-1, J6 Ligue des Champions), mardi 8 décembre, Maghnes Akliouche, l'ailier du PSG, avait vécu une première période très difficile."
-    ],
-    "key_points": [
-      "Remplacé à la mi-temps face à Aston Villa (1-1, J6 Ligue des Champions), mardi 8 décembre, Maghnes Akliouche, l'ailier du PSG, avait vécu une première période très difficile."
-    ],
-    "telegram_summary": "Remplacé à la mi-temps face à Aston Villa (1-1, J6 Ligue des Champions), mardi 8 décembre, Maghnes Akliouche, l'ailier du PSG, avait vécu une première période très difficile.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-petit-avertissement-de-luis-enrique-envers-maghnes-akliouche-548805.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-petit-avertissement-de-luis-enrique-envers-maghnes-akliouche-548805.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48b310668f7a9f82",
-    "published": "2026-12-11T13:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260910114117-5676.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260910114117-5676.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T17:40:21.660550+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "bc8de35fe50cd0fd",
-    "title": "Le retour de Wissam Ben Yedder met déjà le feu à la Ligue 3",
-    "summary": "Wissam Ben Yedder ne s’est pas acheté une paix en revenant en France. Ses démêlés avec la justice lui valent déjà une réception particulièrement hostile des supporters adverses lors des matchs du (…)",
-    "summary_short": "Wissam Ben Yedder ne s’est pas acheté une paix en revenant en France. Ses démêlés avec la justice lui valent déjà une réception particulièrement hostile des supporters adverses lors des matchs du (…)",
-    "content": "Wissam Ben Yedder ne s’est pas acheté une paix en revenant en France. Ses démêlés avec la justice lui valent déjà une réception particulièrement hostile des supporters adverses lors des matchs du (…)",
-    "paragraphs": [
-      "Wissam Ben Yedder ne s’est pas acheté une paix en revenant en France. Ses démêlés avec la justice lui valent déjà une réception particulièrement hostile des supporters adverses lors des matchs du (…)"
-    ],
-    "key_points": [
-      "Wissam Ben Yedder ne s’est pas acheté une paix en revenant en France.",
-      "Ses démêlés avec la justice lui valent déjà une réception particulièrement hostile des supporters adverses lors des matchs du (…)"
-    ],
-    "telegram_summary": "Wissam Ben Yedder ne s’est pas acheté une paix en revenant en France. Ses démêlés avec la justice lui valent déjà une réception particulièrement hostile des supporters adverses lors des matchs du (…)",
-    "link": "https://www.footmercato.net/a7919365641355497743-le-retour-de-wissam-ben-yedder-met-deja-le-feu-a-la-ligue-3",
-    "source_url": "https://www.footmercato.net/a7919365641355497743-le-retour-de-wissam-ben-yedder-met-deja-le-feu-a-la-ligue-3",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bc8de35fe50cd0fd",
-    "published": "2026-12-11T13:56:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/benyedder.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/benyedder.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "25b096b1bc1e0735",
-    "title": "Middlesbrough's Lankshear set to miss festive period",
-    "summary": "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury.",
-    "summary_short": "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury.",
-    "content": "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury.",
-    "paragraphs": [
-      "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury."
-    ],
-    "key_points": [
-      "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury."
-    ],
-    "telegram_summary": "The Championship's leading scorer Will Lankshear will miss Middlesbrough's next few games with a hamstring injury.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvg2728zz8lo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=25b096b1bc1e0735",
-    "published": "2026-12-11T13:53:22+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/311d/live/ec5683a0-f569-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/311d/live/ec5683a0-f569-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
