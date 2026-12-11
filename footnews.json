@@ -1,5 +1,43 @@
 [
   {
+    "slug": "831c476d3f7e9bf6",
+    "title": "Un jeudi sans défaite qui profite à l’indice UEFA français",
+    "summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "summary_short": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "content": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1). En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal.",
+    "paragraphs": [
+      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal."
+    ],
+    "key_points": [
+      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus.",
+      "En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1).",
+      "Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2)."
+    ],
+    "telegram_summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=831c476d3f7e9bf6",
+    "published": "2026-12-11T09:19:31+00:00",
+    "image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
+    "source_image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "bc46049bb9dbcd6e",
     "title": "Droits TV : Vincent Labrune ne se rendra pas au Sénat",
     "summary": "Convoqué jeudi prochain devant la commission de la culture et du sport du Sénat pour s’expliquer sur les conditions d’attribution des droits TV de la Ligue 1 à beIN Sports pour la période 2027-2032, (…)",
@@ -125,7 +163,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -472,7 +510,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -677,7 +715,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -739,7 +777,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -936,7 +974,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-11T09:09:08+00:00",
+    "published": "2026-12-11T09:35:19+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -955,18 +993,189 @@
     "quality_score": 82
   },
   {
-    "slug": "42d732433d7de8d3",
-    "title": "Le PSG fait rêver Michael Olise, l’Europe s’incline devant le Real de Mourinho",
-    "summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner en Belgique, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "summary_short": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner en Belgique, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "content": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner en Belgique, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "slug": "d7dc3c4193aadd95",
+    "title": "England, Spain and Kaka - what to expect from Women's World Cup draw",
+    "summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
+    "summary_short": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
+    "content": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
     "paragraphs": [
-      "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner en Belgique, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
+      "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday."
     ],
     "key_points": [
-      "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner en Belgique, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
+      "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday."
     ],
-    "telegram_summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner en Belgique, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "telegram_summary": "The draw for the 2027 Women's World Cup in Brazil, full of Fifa pomp and pageantry, will take place in Rio de Janeiro on Friday.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmd71pzd7x1yo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7dc3c4193aadd95",
+    "published": "2026-12-11T09:31:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d109/live/94eefd30-f3d5-11f1-a177-cdd300155b36.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "21556359ff860920",
+    "title": "FC Nantes : Trois absences majeures dans le groupe nantais pour affronter le FC Annecy",
+    "summary": "Le groupe du FC Nantes pour affronter le FC Annecy (J15 L2).",
+    "summary_short": "Le groupe du FC Nantes pour affronter le FC Annecy (J15 L2).",
+    "content": "Le groupe du FC Nantes pour affronter le FC Annecy (J15 L2).",
+    "paragraphs": [
+      "Le groupe du FC Nantes pour affronter le FC Annecy (J15 L2)."
+    ],
+    "key_points": [
+      "Le groupe du FC Nantes pour affronter le FC Annecy (J15 L2)."
+    ],
+    "telegram_summary": "Le groupe du FC Nantes pour affronter le FC Annecy (J15 L2).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-nantes-trois-absences-majeures-dans-le-groupe-nantais-pour-affronter-le-fc-annecy-548776.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-nantes-trois-absences-majeures-dans-le-groupe-nantais-pour-affronter-le-fc-annecy-548776.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21556359ff860920",
+    "published": "2026-12-11T09:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220716-1068.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220716-1068.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "17f868457c17e123",
+    "title": "Brest : un énorme retour annoncé pour la réception de Troyes",
+    "summary": "Raphaël Le Guen retrouve le collectif brestois, mais devra encore patienter avant son retour.",
+    "summary_short": "Raphaël Le Guen retrouve le collectif brestois, mais devra encore patienter avant son retour.",
+    "content": "Raphaël Le Guen retrouve le collectif brestois, mais devra encore patienter avant son retour.",
+    "paragraphs": [
+      "Raphaël Le Guen retrouve le collectif brestois, mais devra encore patienter avant son retour."
+    ],
+    "key_points": [
+      "Raphaël Le Guen retrouve le collectif brestois, mais devra encore patienter avant son retour."
+    ],
+    "telegram_summary": "Raphaël Le Guen retrouve le collectif brestois, mais devra encore patienter avant son retour.",
+    "link": "https://www.onzemondial.com/ligue-1/brest-un-enorme-retour-annonce-pour-la-reception-de-troyes-1014553",
+    "source_url": "https://www.onzemondial.com/ligue-1/brest-un-enorme-retour-annonce-pour-la-reception-de-troyes-1014553",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17f868457c17e123",
+    "published": "2026-12-11T09:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014553/412423/1200-L-brest-un-norme-retour-annonc-pour-la-rception-de-troyes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014553/412423/1200-L-brest-un-norme-retour-annonc-pour-la-rception-de-troyes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "2198f77b0afc5e0c",
+    "title": "AC Milan : Francesco Camarda entre dans l’histoire du club",
+    "summary": "Francesco Camarda se souviendra longtemps de cette soirée du 10 décembre. Près de trois ans après ses débuts professionnels sous les couleurs de l’AC Milan, le jeune attaquant italien a enfin débloqué (…)",
+    "summary_short": "Francesco Camarda se souviendra longtemps de cette soirée du 10 décembre. Près de trois ans après ses débuts professionnels sous les couleurs de l’AC Milan, le jeune attaquant italien a enfin débloqué (…)",
+    "content": "Francesco Camarda se souviendra longtemps de cette soirée du 10 décembre. Près de trois ans après ses débuts professionnels sous les couleurs de l’AC Milan, le jeune attaquant italien a enfin débloqué (…)",
+    "paragraphs": [
+      "Francesco Camarda se souviendra longtemps de cette soirée du 10 décembre. Près de trois ans après ses débuts professionnels sous les couleurs de l’AC Milan, le jeune attaquant italien a enfin débloqué (…)"
+    ],
+    "key_points": [
+      "Francesco Camarda se souviendra longtemps de cette soirée du 10 décembre.",
+      "Près de trois ans après ses débuts professionnels sous les couleurs de l’AC Milan, le jeune attaquant italien a enfin débloqué (…)"
+    ],
+    "telegram_summary": "Francesco Camarda se souviendra longtemps de cette soirée du 10 décembre. Près de trois ans après ses débuts professionnels sous les couleurs de l’AC Milan, le jeune attaquant italien a enfin débloqué (…)",
+    "link": "https://www.footmercato.net/a65114329229243831-ac-milan-francesco-camarda-entre-dans-lhistoire-du-club",
+    "source_url": "https://www.footmercato.net/a65114329229243831-ac-milan-francesco-camarda-entre-dans-lhistoire-du-club",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2198f77b0afc5e0c",
+    "published": "2026-12-11T09:26:27+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/francesco-camarda-2324-3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/francesco-camarda-2324-3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "09f7065900af0689",
+    "title": "ASSE : Ian Cathro annonce une très bonne nouvelle pour Gautier Larsonneur mais refroidit les espoirs pour d'autres cadres",
+    "summary": "Ian Cathro a fait un point médical sur son groupe avant le déplacement à Pau.",
+    "summary_short": "Ian Cathro a fait un point médical sur son groupe avant le déplacement à Pau.",
+    "content": "Ian Cathro a fait un point médical sur son groupe avant le déplacement à Pau.",
+    "paragraphs": [
+      "Ian Cathro a fait un point médical sur son groupe avant le déplacement à Pau."
+    ],
+    "key_points": [
+      "Ian Cathro a fait un point médical sur son groupe avant le déplacement à Pau."
+    ],
+    "telegram_summary": "Ian Cathro a fait un point médical sur son groupe avant le déplacement à Pau.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-asse-ian-cathro-annonce-une-tres-bonne-nouvelle-pour-gautier-larsonneur-mais-refroidit-les-espoirs-pour-d-autres-cadres-548775.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-asse-ian-cathro-annonce-une-tres-bonne-nouvelle-pour-gautier-larsonneur-mais-refroidit-les-espoirs-pour-d-autres-cadres-548775.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09f7065900af0689",
+    "published": "2026-12-11T09:13:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260711224640-2684.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20260711224640-2684.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "42d732433d7de8d3",
+    "title": "Le PSG fait rêver Michael Olise, l’Europe s’incline devant le Real de Mourinho",
+    "summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "summary_short": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "content": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "paragraphs": [
+      "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
+    ],
+    "key_points": [
+      "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
+    ],
+    "telegram_summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
     "link": "https://www.footmercato.net/a4292606437330501618-le-psg-fait-rever-michael-olise-leurope-sincline-devant-le-real-de-mourinho",
     "source_url": "https://www.footmercato.net/a4292606437330501618-le-psg-fait-rever-michael-olise-leurope-sincline-devant-le-real-de-mourinho",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42d732433d7de8d3",
@@ -1010,7 +1219,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1415,7 +1624,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1816,7 +2025,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1895,16 +2104,16 @@
   {
     "slug": "2f3a00db37fd29a0",
     "title": "Le rapport entre Kylian Mbappé et la presse française, je t’aime moi non plus",
-    "summary": "C'est toujours mieux ailleurs, de toutes façons.",
-    "summary_short": "C'est toujours mieux ailleurs, de toutes façons.",
-    "content": "C'est toujours mieux ailleurs, de toutes façons.",
+    "summary": "C’est toujours mieux ailleurs, de toute façon.",
+    "summary_short": "C’est toujours mieux ailleurs, de toute façon.",
+    "content": "C’est toujours mieux ailleurs, de toute façon.",
     "paragraphs": [
-      "C'est toujours mieux ailleurs, de toutes façons."
+      "C’est toujours mieux ailleurs, de toute façon."
     ],
     "key_points": [
-      "C'est toujours mieux ailleurs, de toutes façons."
+      "C’est toujours mieux ailleurs, de toute façon."
     ],
-    "telegram_summary": "C'est toujours mieux ailleurs, de toutes façons.",
+    "telegram_summary": "C’est toujours mieux ailleurs, de toute façon.",
     "link": "https://www.sofoot.com/articles/le-rapport-entre-kylian-mbappe-et-la-presse-francaise-je-taime-moi-non-plus",
     "source_url": "https://www.sofoot.com/articles/le-rapport-entre-kylian-mbappe-et-la-presse-francaise-je-taime-moi-non-plus",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f3a00db37fd29a0",
@@ -2014,7 +2223,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
+      "checked_at": "2026-12-11T09:40:14.044060+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2091,233 +2300,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "527d021b43fb2c8a",
-    "title": "\"Frapper des fasc***** n'est pas un crime\" ... Les supporters de Fribourg apportent leur soutien à ceux de l'OM après les incidents contre le Levski Sofia",
-    "summary": "Les supporters de l'OM ont reçu le soutien de ceux de Fribourg deux semaines après les incidents contre le Levski Sofia.",
-    "summary_short": "Les supporters de l'OM ont reçu le soutien de ceux de Fribourg deux semaines après les incidents contre le Levski Sofia.",
-    "content": "Les supporters de l'OM ont reçu le soutien de ceux de Fribourg deux semaines après les incidents contre le Levski Sofia.",
-    "paragraphs": [
-      "Les supporters de l'OM ont reçu le soutien de ceux de Fribourg deux semaines après les incidents contre le Levski Sofia."
-    ],
-    "key_points": [
-      "Les supporters de l'OM ont reçu le soutien de ceux de Fribourg deux semaines après les incidents contre le Levski Sofia."
-    ],
-    "telegram_summary": "Les supporters de l'OM ont reçu le soutien de ceux de Fribourg deux semaines après les incidents contre le Levski Sofia.",
-    "link": "https://www.onzemondial.com/europa-league-conference/frapper-des-fasc-nest-pas-un-crime-les-supporters-de-fribourg-apportent-le-soutien-a-ceux-de-lom-apres-les-incidents-contre-le-levski-sofia-1014641",
-    "source_url": "https://www.onzemondial.com/europa-league-conference/frapper-des-fasc-nest-pas-un-crime-les-supporters-de-fribourg-apportent-le-soutien-a-ceux-de-lom-apres-les-incidents-contre-le-levski-sofia-1014641",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=527d021b43fb2c8a",
-    "published": "2026-12-10T22:50:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014641/412445/1200-L-frapper-des-fasc-n-est-pas-un-crime-les-supporters-de-fribourg-apportent-leur-soutien-ceux-de-l-om-aprs-les-incidents-contre-le-levski-sofia.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014641/412445/1200-L-frapper-des-fasc-n-est-pas-un-crime-les-supporters-de-fribourg-apportent-leur-soutien-ceux-de-l-om-aprs-les-incidents-contre-le-levski-sofia.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "15e0f201d7e744f8",
-    "title": "Ligue Europa : le classement complet après la 6e journée",
-    "summary": "La 6e journée de Ligue Europa a livré son verdict et les trois représentants français connaissent désormais un peu mieux leur situation dans la course à la qualification. Vainqueur du Dinamo Zagreb (…)",
-    "summary_short": "La 6e journée de Ligue Europa a livré son verdict et les trois représentants français connaissent désormais un peu mieux leur situation dans la course à la qualification. Vainqueur du Dinamo Zagreb (…)",
-    "content": "La 6e journée de Ligue Europa a livré son verdict et les trois représentants français connaissent désormais un peu mieux leur situation dans la course à la qualification. Vainqueur du Dinamo Zagreb (…)",
-    "paragraphs": [
-      "La 6e journée de Ligue Europa a livré son verdict et les trois représentants français connaissent désormais un peu mieux leur situation dans la course à la qualification. Vainqueur du Dinamo Zagreb (…)"
-    ],
-    "key_points": [
-      "La 6e journée de Ligue Europa a livré son verdict et les trois représentants français connaissent désormais un peu mieux leur situation dans la course à la qualification."
-    ],
-    "telegram_summary": "La 6e journée de Ligue Europa a livré son verdict et les trois représentants français connaissent désormais un peu mieux leur situation dans la course à la qualification. Vainqueur du Dinamo Zagreb (…)",
-    "link": "https://www.footmercato.net/a4026534348955515595-ligue-europa-le-classement-complet-apres-la-6e-journee",
-    "source_url": "https://www.footmercato.net/a4026534348955515595-ligue-europa-le-classement-complet-apres-la-6e-journee",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=15e0f201d7e744f8",
-    "published": "2026-12-10T22:41:12+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo829763.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo829763.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "5225546fa63d7802",
-    "title": "OL - Union Saint-Gilloise : Tolisso refuse de comparer Fonseca et Vicens",
-    "summary": "Corentin Tolisso, le capitaine de l'Olympique lyonnais, a été interrogé après le match nul concédé par les Gones sur leur pelouse face à l'Union Saint-Gilloise.",
-    "summary_short": "Corentin Tolisso, le capitaine de l'Olympique lyonnais, a été interrogé après le match nul concédé par les Gones sur leur pelouse face à l'Union Saint-Gilloise.",
-    "content": "Corentin Tolisso, le capitaine de l'Olympique lyonnais, a été interrogé après le match nul concédé par les Gones sur leur pelouse face à l'Union Saint-Gilloise.",
-    "paragraphs": [
-      "Corentin Tolisso, le capitaine de l'Olympique lyonnais, a été interrogé après le match nul concédé par les Gones sur leur pelouse face à l'Union Saint-Gilloise."
-    ],
-    "key_points": [
-      "Corentin Tolisso, le capitaine de l'Olympique lyonnais, a été interrogé après le match nul concédé par les Gones sur leur pelouse face à l'Union Saint-Gilloise."
-    ],
-    "telegram_summary": "Corentin Tolisso, le capitaine de l'Olympique lyonnais, a été interrogé après le match nul concédé par les Gones sur leur pelouse face à l'Union Saint-Gilloise.",
-    "link": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-tolisso-refuse-de-comparer-fonseca-et-vicens-1014636",
-    "source_url": "https://www.onzemondial.com/europa-league/ol-union-saint-gilloise-tolisso-refuse-de-comparer-fonseca-et-vicens-1014636",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5225546fa63d7802",
-    "published": "2026-12-10T22:36:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014636/412444/1200-L-ol-union-saint-gilloise-tolisso-refuse-de-comparer-fonseca-et-vicens.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014636/412444/1200-L-ol-union-saint-gilloise-tolisso-refuse-de-comparer-fonseca-et-vicens.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ca7a4a42529e766d",
-    "title": "Ligue Europa : La Juventus et le Bayer Leverkusen font le spectacle, la Real Sociedad arrache une victoire folle... les résultats de la soirée",
-    "summary": "Retrouvez tous les résultats de la 6ème journée de phase de ligue de Ligue Europa, disputée ce jeudi 10 décembre.",
-    "summary_short": "Retrouvez tous les résultats de la 6ème journée de phase de ligue de Ligue Europa, disputée ce jeudi 10 décembre.",
-    "content": "Retrouvez tous les résultats de la 6ème journée de phase de ligue de Ligue Europa, disputée ce jeudi 10 décembre.",
-    "paragraphs": [
-      "Retrouvez tous les résultats de la 6ème journée de phase de ligue de Ligue Europa, disputée ce jeudi 10 décembre."
-    ],
-    "key_points": [
-      "Retrouvez tous les résultats de la 6ème journée de phase de ligue de Ligue Europa, disputée ce jeudi 10 décembre."
-    ],
-    "telegram_summary": "Retrouvez tous les résultats de la 6ème journée de phase de ligue de Ligue Europa, disputée ce jeudi 10 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-la-juventus-et-le-bayer-leverkusen-font-le-spectacle-la-real-sociedad-arrache-une-victoire-folle-les-resultats-de-la-soiree-548753.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-europa-la-juventus-et-le-bayer-leverkusen-font-le-spectacle-la-real-sociedad-arrache-une-victoire-folle-les-resultats-de-la-soiree-548753.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca7a4a42529e766d",
-    "published": "2026-12-10T22:33:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261210233301-7841.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261210233301-7841.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "35867977e0e8edf4",
-    "title": "OM : \"Cela me désole\" ... Cantona dégoûté de voir Luis Enrique au PSG",
-    "summary": "Éric Cantona, natif de Marseille et ancien joueur de l'OM, a été interrogé sur le PSG de Luis Enrique. Forcément, il n'est pas satisfait de la réussite actuelle du club parisien.",
-    "summary_short": "Éric Cantona, natif de Marseille et ancien joueur de l'OM, a été interrogé sur le PSG de Luis Enrique. Forcément, il n'est pas satisfait de la réussite actuelle du club parisien.",
-    "content": "Éric Cantona, natif de Marseille et ancien joueur de l'OM, a été interrogé sur le PSG de Luis Enrique. Forcément, il n'est pas satisfait de la réussite actuelle du club parisien.",
-    "paragraphs": [
-      "Éric Cantona, natif de Marseille et ancien joueur de l'OM, a été interrogé sur le PSG de Luis Enrique. Forcément, il n'est pas satisfait de la réussite actuelle du club parisien."
-    ],
-    "key_points": [
-      "Éric Cantona, natif de Marseille et ancien joueur de l'OM, a été interrogé sur le PSG de Luis Enrique.",
-      "Forcément, il n'est pas satisfait de la réussite actuelle du club parisien."
-    ],
-    "telegram_summary": "Éric Cantona, natif de Marseille et ancien joueur de l'OM, a été interrogé sur le PSG de Luis Enrique. Forcément, il n'est pas satisfait de la réussite actuelle du club parisien.",
-    "link": "https://www.onzemondial.com/om/om-cela-me-desole-cantona-degoute-de-voir-luis-enrique-au-psg-1014593",
-    "source_url": "https://www.onzemondial.com/om/om-cela-me-desole-cantona-degoute-de-voir-luis-enrique-au-psg-1014593",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35867977e0e8edf4",
-    "published": "2026-12-10T22:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014593/412434/1200-L-om-cela-me-dsole-cantona-dgot-de-voir-luis-enrique-au-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014593/412434/1200-L-om-cela-me-dsole-cantona-dgot-de-voir-luis-enrique-au-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T09:10:35.068975+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a0177b685e81694b",
-    "title": "OL : La réaction à chaud de Corentin Tolisso après le nul face à l'Union Saint-Gilloise",
-    "summary": "Corentin Tolisso a réagi au micro de Canal+ après le nul de l'OL.",
-    "summary_short": "Corentin Tolisso a réagi au micro de Canal+ après le nul de l'OL.",
-    "content": "Corentin Tolisso a réagi au micro de Canal+ après le nul de l'OL.",
-    "paragraphs": [
-      "Corentin Tolisso a réagi au micro de Canal+ après le nul de l'OL."
-    ],
-    "key_points": [
-      "Corentin Tolisso a réagi au micro de Canal+ après le nul de l'OL."
-    ],
-    "telegram_summary": "Corentin Tolisso a réagi au micro de Canal+ après le nul de l'OL.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-reaction-a-chaud-de-corentin-tolisso-apres-le-nul-face-a-l-union-saint-gilloise-548754.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-reaction-a-chaud-de-corentin-tolisso-apres-le-nul-face-a-l-union-saint-gilloise-548754.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0177b685e81694b",
-    "published": "2026-12-10T22:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260829202012-1181.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260829202012-1181.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
