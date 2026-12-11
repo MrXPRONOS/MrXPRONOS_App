@@ -1,5 +1,67 @@
 [
   {
+    "slug": "077e53bab486dd0b",
+    "title": "Le Café des Sports : le Real Madrid est sur une bonne dynamique",
+    "summary": "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
+    "summary_short": "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
+    "content": "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live. Rediffusion à 22h10 TU / 23h10 à Paris sur RFI et France 24. Au sommaire : Ligue des champions : le Real Madrid est sur une bonne dynamique; Petite baisse de moral pour le Bayern Munich; Ligue 1 : un week-end à enjeu; Les cartons vidéo !",
+    "paragraphs": [
+      "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
+      "Rediffusion à 22h10 TU / 23h10 à Paris sur RFI et France 24. Au sommaire : Ligue des champions : le Real Madrid est sur une bonne dynamique; Petite baisse de moral pour le Bayern Munich; Ligue 1 : un week-end à enjeu; Les cartons vidéo !"
+    ],
+    "key_points": [
+      "Le Café des Sports – vendredi 11 décembre 2026.",
+      "Direct à 16h10 TU / 17h10 à Paris sur RFI.",
+      "En direct sur YouTube Live et Facebook Live.",
+      "Rediffusion à 22h10 TU / 23h10 à Paris sur RFI et France 24."
+    ],
+    "telegram_summary": "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
+    "link": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261211-le-caf%C3%A9-des-sports-le-real-madrid-est-sur-une-bonne-dynamique",
+    "source_url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261211-le-caf%C3%A9-des-sports-le-real-madrid-est-sur-une-bonne-dynamique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=077e53bab486dd0b",
+    "published": "2026-12-11T17:39:38+00:00",
+    "image": "https://s.rfi.fr/media/display/034e7390-eef5-11f1-8308-abf6b28f8633/w:1024/p:16x9/AP26287735207234.jpg",
+    "source_image": "https://s.rfi.fr/media/display/034e7390-eef5-11f1-8308-abf6b28f8633/w:1024/p:16x9/AP26287735207234.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+    },
+    "quality_sources": [
+      "RFI",
+      "ESPN"
+    ],
+    "quality_score": 94
+  },
+  {
     "slug": "5bfab417a716a7dd",
     "title": "Mercato : Kevin De Bruyne a dit oui à un club surprenant",
     "summary": "Kevin De Bruyne pourrait ne pas attendre la fin de son contrat cet été et quitter Naples cet hiver. Le milieu de terrain belge a déjà dit oui à son futur club.18 mois après sa signature à Naples, (…)",
@@ -332,7 +394,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -424,7 +486,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -660,7 +722,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -805,6 +867,263 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "cc7097c808cd3119",
+    "title": "Real Madrid : Yan Diomandé élu joueur du mois de novembre",
+    "summary": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
+    "summary_short": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
+    "content": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
+    "paragraphs": [
+      "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)"
+    ],
+    "key_points": [
+      "La montée en puissance de Yan Diomandé au Real Madrid est récompensée.",
+      "L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène."
+    ],
+    "telegram_summary": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
+    "link": "https://www.footmercato.net/a5548654833931293163-real-madrid-yan-diomande-elu-joueur-du-mois-de-novembre",
+    "source_url": "https://www.footmercato.net/a5548654833931293163-real-madrid-yan-diomande-elu-joueur-du-mois-de-novembre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc7097c808cd3119",
+    "published": "2026-12-11T17:32:41+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomande.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomande.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "129c8f0004f27103",
+    "title": "Real Madrid : une réaction forte de Vinicius face au choix de Mourinho contre Arsenal ?",
+    "summary": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
+    "summary_short": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
+    "content": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
+    "paragraphs": [
+      "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4)."
+    ],
+    "key_points": [
+      "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4)."
+    ],
+    "telegram_summary": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
+    "link": "https://www.onzemondial.com/ligue-des-champions/real-madrid-une-reaction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal-1014719",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/real-madrid-une-reaction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal-1014719",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=129c8f0004f27103",
+    "published": "2026-12-11T17:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014719/412464/1200-L-real-madrid-une-raction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014719/412464/1200-L-real-madrid-une-raction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.308,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "301821e4af34c832",
+    "title": "PSG : \"Ce n'était pas aussi mauvais que ce que je pensais\" : Luis Enrique a revu le match face à Aston Villa et son jugement initial !",
+    "summary": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
+    "summary_short": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
+    "content": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
+    "paragraphs": [
+      "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC)."
+    ],
+    "key_points": [
+      "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC)."
+    ],
+    "telegram_summary": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-ce-n-etait-pas-aussi-mauvais-que-ce-que-je-pensais-luis-enrique-a-revu-le-match-face-a-aston-villa-et-son-jugement-initial-548831.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ce-n-etait-pas-aussi-mauvais-que-ce-que-je-pensais-luis-enrique-a-revu-le-match-face-a-aston-villa-et-son-jugement-initial-548831.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=301821e4af34c832",
+    "published": "2026-12-11T17:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135723-9509.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135723-9509.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "89c43b3cc6983550",
+    "title": "JT Foot Mercato : un cador européen bouscule le PSG pour Antonio Nusa",
+    "summary": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
+    "summary_short": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
+    "content": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre."
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre."
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
+    "link": "https://www.footmercato.net/a7173392191656581271-jt-foot-mercato-un-cador-europeen-bouscule-le-psg-pour-antonio-nusa",
+    "source_url": "https://www.footmercato.net/a7173392191656581271-jt-foot-mercato-un-cador-europeen-bouscule-le-psg-pour-antonio-nusa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89c43b3cc6983550",
+    "published": "2026-12-11T17:18:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "8405531eb9297170",
+    "title": "Le Barça privé de plusieurs cadres pour affronter Málaga",
+    "summary": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
+    "summary_short": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
+    "content": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
+    "paragraphs": [
+      "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)"
+    ],
+    "key_points": [
+      "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga.",
+      "Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)"
+    ],
+    "telegram_summary": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
+    "link": "https://www.footmercato.net/a4759962004585139337-le-barca-prive-de-plusieurs-cadres-pour-affronter-malaga",
+    "source_url": "https://www.footmercato.net/a4759962004585139337-le-barca-prive-de-plusieurs-cadres-pour-affronter-malaga",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8405531eb9297170",
+    "published": "2026-12-11T17:13:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "7d3a16d557b0a04e",
+    "title": "OM : choix assumé, pourquoi le club s'attend à être sanctionné par la DNCG",
+    "summary": "Le club olympien passera devant le gendarme financier des championnats de France le 17 décembre et pourrait être sanctionné malgré les mesures mises en place l'été dernier.",
+    "summary_short": "Le club olympien passera devant le gendarme financier des championnats de France le 17 décembre et pourrait être sanctionné malgré les mesures mises en place l'été dernier.",
+    "content": "Le club olympien passera devant le gendarme financier des championnats de France le 17 décembre et pourrait être sanctionné malgré les mesures mises en place l'été dernier.",
+    "paragraphs": [
+      "Le club olympien passera devant le gendarme financier des championnats de France le 17 décembre et pourrait être sanctionné malgré les mesures mises en place l'été dernier."
+    ],
+    "key_points": [
+      "Le club olympien passera devant le gendarme financier des championnats de France le 17 décembre et pourrait être sanctionné malgré les mesures mises en place l'été dernier."
+    ],
+    "telegram_summary": "Le club olympien passera devant le gendarme financier des championnats de France le 17 décembre et pourrait être sanctionné malgré les mesures mises en place l'été dernier.",
+    "link": "https://www.onzemondial.com/ligue-1/om-choix-assume-pourquoi-le-club-sattend-a-etre-sanctionne-par-la-dncg-1014731",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-choix-assume-pourquoi-le-club-sattend-a-etre-sanctionne-par-la-dncg-1014731",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7d3a16d557b0a04e",
+    "published": "2026-12-11T17:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014731/412467/1200-L-om-choix-assum-pourquoi-le-club-s-attend-tre-sanctionn-par-la-dncg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014731/412467/1200-L-om-choix-assum-pourquoi-le-club-s-attend-tre-sanctionn-par-la-dncg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "40bb1deea5407788",
@@ -964,7 +1283,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1128,7 +1447,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1164,11 +1483,37 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50752710",
+      "url": "https://www.espn.com/soccer/story/_/id/50752710/frank-lampard-coventry-manchester-united-premier-league",
+      "published": "2026-12-11T17:13:50Z",
+      "score": 0.222,
+      "matched_terms": [
+        "coventry",
+        "delay"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Coventry City",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "155474b16da75221",
@@ -1255,7 +1600,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1924,7 +2269,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
+      "checked_at": "2026-12-11T17:40:21.660550+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2000,293 +2345,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "800e556966307755",
-    "title": "PSG : Pas encore un derby \"spécial\" pour Luis Enrique",
-    "summary": "Avant d'affronter le Paris FC, le technicien du PSG, Luis Enrique, évoque le derby parisien, la progression de son adversaire et l'importance de ce match au regard du classement.",
-    "summary_short": "Avant d'affronter le Paris FC, le technicien du PSG, Luis Enrique, évoque le derby parisien, la progression de son adversaire et l'importance de ce match au regard du classement.",
-    "content": "Avant d'affronter le Paris FC, le technicien du PSG, Luis Enrique, évoque le derby parisien, la progression de son adversaire et l'importance de ce match au regard du classement.",
-    "paragraphs": [
-      "Avant d'affronter le Paris FC, le technicien du PSG, Luis Enrique, évoque le derby parisien, la progression de son adversaire et l'importance de ce match au regard du classement."
-    ],
-    "key_points": [
-      "Avant d'affronter le Paris FC, le technicien du PSG, Luis Enrique, évoque le derby parisien, la progression de son adversaire et l'importance de ce match au regard du classement."
-    ],
-    "telegram_summary": "Avant d'affronter le Paris FC, le technicien du PSG, Luis Enrique, évoque le derby parisien, la progression de son adversaire et l'importance de ce match au regard du classement.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-pas-encore-un-derby-special-pour-luis-enrique-548807.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-pas-encore-un-derby-special-pour-luis-enrique-548807.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=800e556966307755",
-    "published": "2026-12-11T13:50:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hihvg1h702pSjSJgi/x480",
-    "source_image": "https://s2.dmcdn.net/v/hihvg1h702pSjSJgi/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.25,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "401d2c9cb54a16fc",
-    "title": "EFL preview: Smiles and frowns among ups and downs",
-    "summary": "BBC Sport highlights five matches to look out for in Saturday's EFL action",
-    "summary_short": "BBC Sport highlights five matches to look out for in Saturday's EFL action",
-    "content": "BBC Sport highlights five matches to look out for in Saturday's EFL action",
-    "paragraphs": [
-      "BBC Sport highlights five matches to look out for in Saturday's EFL action"
-    ],
-    "key_points": [
-      "BBC Sport highlights five matches to look out for in Saturday's EFL action"
-    ],
-    "telegram_summary": "BBC Sport highlights five matches to look out for in Saturday's EFL action",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw1md21zdlg9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=401d2c9cb54a16fc",
-    "published": "2026-12-11T13:43:47+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a75e/live/a841e020-f559-11f1-8195-9b194497d3ab.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a75e/live/a841e020-f559-11f1-8195-9b194497d3ab.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "1de07fc83f1ad0ca",
-    "title": "Manchester City : la réponse pleine d’humour d’Enzo Maresca à Samir Nasri",
-    "summary": "La concurrence entre Rayan Cherki et Enzo Fernández au sein de Manchester City continue de faire parler. Ces derniers jours, Samir Nasri avait notamment pris la défense de l’international français sur (…)",
-    "summary_short": "La concurrence entre Rayan Cherki et Enzo Fernández au sein de Manchester City continue de faire parler. Ces derniers jours, Samir Nasri avait notamment pris la défense de l’international français sur (…)",
-    "content": "La concurrence entre Rayan Cherki et Enzo Fernández au sein de Manchester City continue de faire parler. Ces derniers jours, Samir Nasri avait notamment pris la défense de l’international français sur (…)",
-    "paragraphs": [
-      "La concurrence entre Rayan Cherki et Enzo Fernández au sein de Manchester City continue de faire parler. Ces derniers jours, Samir Nasri avait notamment pris la défense de l’international français sur (…)"
-    ],
-    "key_points": [
-      "La concurrence entre Rayan Cherki et Enzo Fernández au sein de Manchester City continue de faire parler.",
-      "Ces derniers jours, Samir Nasri avait notamment pris la défense de l’international français sur (…)"
-    ],
-    "telegram_summary": "La concurrence entre Rayan Cherki et Enzo Fernández au sein de Manchester City continue de faire parler. Ces derniers jours, Samir Nasri avait notamment pris la défense de l’international français sur (…)",
-    "link": "https://www.footmercato.net/a8987127944771172815-manchester-city-la-reponse-pleine-dhumour-denzo-maresca-a-samir-nasri",
-    "source_url": "https://www.footmercato.net/a8987127944771172815-manchester-city-la-reponse-pleine-dhumour-denzo-maresca-a-samir-nasri",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1de07fc83f1ad0ca",
-    "published": "2026-12-11T13:31:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enzo-maresca-2627-6a9aa7e68cf50.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/enzo-maresca-2627-6a9aa7e68cf50.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "845fb357ab525f42",
-    "title": "RDC: après la mort de deux joueurs, les autorités veulent des moyens médicaux dans les stades",
-    "summary": "En République démocratique du Congo (RDC), les autorités ont annoncé une série de mesures pour renforcer les dispositifs médicaux dans les stades après la mort de deux joueurs de football à la suite de malaises survenus pendant des matchs.",
-    "summary_short": "En République démocratique du Congo (RDC), les autorités ont annoncé une série de mesures pour renforcer les dispositifs médicaux dans les stades après la mort de deux joueurs de football à la suite de malaises survenus pendant des matchs.",
-    "content": "En République démocratique du Congo (RDC), les autorités ont annoncé une série de mesures pour renforcer les dispositifs médicaux dans les stades après la mort de deux joueurs de football à la suite de malaises survenus pendant des matchs. Ces annonces interviennent dans un contexte marqué par des défaillances dans le dispositif de secours lors de rencontres sportives, qui ont mis en lumière le manque de moyens médicaux et d'équipements adaptés dans les stades congolais.",
-    "paragraphs": [
-      "En République démocratique du Congo (RDC), les autorités ont annoncé une série de mesures pour renforcer les dispositifs médicaux dans les stades après la mort de deux joueurs de football à la suite de malaises survenus pendant des matchs. Ces annonces interviennent dans un contexte marqué par des défaillances dans le dispositif de secours lors de rencontres sportives, qui ont mis en lumière le manque de moyens médicaux et d'équipements adaptés dans les stades congolais."
-    ],
-    "key_points": [
-      "En République démocratique du Congo (RDC), les autorités ont annoncé une série de mesures pour renforcer les dispositifs médicaux dans les stades après la mort de deux joueurs de football à la suite de malaises survenus pendant des matchs.",
-      "Ces annonces interviennent dans un contexte marqué par des défaillances dans le dispositif de secours lors de rencontres sportives, qui ont mis en lumière le manque de moyens médicaux et d'équipements adaptés dans les stades congolais."
-    ],
-    "telegram_summary": "En République démocratique du Congo (RDC), les autorités ont annoncé une série de mesures pour renforcer les dispositifs médicaux dans les stades après la mort de deux joueurs de football à la suite de malaises survenus pendant des matchs.",
-    "link": "https://www.rfi.fr/fr/afrique/20261211-rdc-apr%C3%A8s-la-mort-de-deux-joueurs-les-autorit%C3%A9s-veulent-des-moyens-m%C3%A9dicaux-dans-les-stades",
-    "source_url": "https://www.rfi.fr/fr/afrique/20261211-rdc-apr%C3%A8s-la-mort-de-deux-joueurs-les-autorit%C3%A9s-veulent-des-moyens-m%C3%A9dicaux-dans-les-stades",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=845fb357ab525f42",
-    "published": "2026-12-11T13:28:54+00:00",
-    "image": "https://s.rfi.fr/media/display/10dd1c7c-0f38-11ea-84ea-005056a9aa4d/w:1024/p:16x9/rdc-stade-martyrs-kinshasa_0.jpg",
-    "source_image": "https://s.rfi.fr/media/display/10dd1c7c-0f38-11ea-84ea-005056a9aa4d/w:1024/p:16x9/rdc-stade-martyrs-kinshasa_0.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "d1175b0fa3c025cf",
-    "title": "\"Toute la famille était heureuse de quitter Birmingham\", la révélation WTF d'Emiliano Martinez",
-    "summary": "Le gardien argentin champion du monde 2022 est revenu sur son transfert à Chelsea et n'a pas hésité à jeter l'opprobre sur l'ancienne ville où il évoluait.",
-    "summary_short": "Le gardien argentin champion du monde 2022 est revenu sur son transfert à Chelsea et n'a pas hésité à jeter l'opprobre sur l'ancienne ville où il évoluait.",
-    "content": "Le gardien argentin champion du monde 2022 est revenu sur son transfert à Chelsea et n'a pas hésité à jeter l'opprobre sur l'ancienne ville où il évoluait.",
-    "paragraphs": [
-      "Le gardien argentin champion du monde 2022 est revenu sur son transfert à Chelsea et n'a pas hésité à jeter l'opprobre sur l'ancienne ville où il évoluait."
-    ],
-    "key_points": [
-      "Le gardien argentin champion du monde 2022 est revenu sur son transfert à Chelsea et n'a pas hésité à jeter l'opprobre sur l'ancienne ville où il évoluait."
-    ],
-    "telegram_summary": "Le gardien argentin champion du monde 2022 est revenu sur son transfert à Chelsea et n'a pas hésité à jeter l'opprobre sur l'ancienne ville où il évoluait.",
-    "link": "https://www.onzemondial.com/premier-league/toute-la-famille-etait-heureuse-de-quitter-birmingham-la-revelation-wtf-demiliano-martinez-1014686",
-    "source_url": "https://www.onzemondial.com/premier-league/toute-la-famille-etait-heureuse-de-quitter-birmingham-la-revelation-wtf-demiliano-martinez-1014686",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d1175b0fa3c025cf",
-    "published": "2026-12-11T13:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014686/412456/1200-L-toute-la-famille-tait-heureuse-de-quitter-birmingham-la-rvlation-wtf-d-emiliano-martinez.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014686/412456/1200-L-toute-la-famille-tait-heureuse-de-quitter-birmingham-la-rvlation-wtf-d-emiliano-martinez.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "efe0c4bcbfc4a1a4",
-    "title": "PSG : Luis Enrique vole au secours de Maghnes Akliouche mais…",
-    "summary": "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate. Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)",
-    "summary_short": "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate. Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)",
-    "content": "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate. Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)",
-    "paragraphs": [
-      "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate. Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)"
-    ],
-    "key_points": [
-      "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate.",
-      "Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)"
-    ],
-    "telegram_summary": "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate. Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)",
-    "link": "https://www.footmercato.net/a5461824017337842729-psg-luis-enrique-vole-au-secours-de-maghnes-akliouche-mais",
-    "source_url": "https://www.footmercato.net/a5461824017337842729-psg-luis-enrique-vole-au-secours-de-maghnes-akliouche-mais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=efe0c4bcbfc4a1a4",
-    "published": "2026-12-11T13:14:59+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maghnes-akliouche-6ad003a3ec550.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maghnes-akliouche-6ad003a3ec550.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.2,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T17:10:29.877291+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "e5d878411cee8db3",
-    "title": "Frank McCourt présent pour OL-OM et la DNCG",
-    "summary": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
-    "summary_short": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
-    "content": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
-    "paragraphs": [
-      "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)"
-    ],
-    "key_points": [
-      "Sa présence est assez rare pour être soulignée.",
-      "Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)"
-    ],
-    "telegram_summary": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
-    "link": "https://www.footmercato.net/a4667325875408135456-frank-mccourt-present-pour-ol-om-et-la-dncg",
-    "source_url": "https://www.footmercato.net/a4667325875408135456-frank-mccourt-present-pour-ol-om-et-la-dncg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5d878411cee8db3",
-    "published": "2026-12-11T13:07:11+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/frank-court-om.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/frank-court-om.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
