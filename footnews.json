@@ -53,7 +53,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -252,7 +252,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -393,40 +393,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3ea4dd134a33c298",
-    "title": "RC Lens : Didier Digard ne comprend pas du tout la programmation de OGC Nice - RC Lens",
-    "summary": "Alors que le RC Lens a joué mercredi 9 décembre en Ligue des Champions, face au FK Bodø/Glimt (victoire 4-0), Didier Digard, l'entraîneur des Sang-et-Or, aurait préféré que le match face à l'OGC Nice…",
-    "summary_short": "Alors que le RC Lens a joué mercredi 9 décembre en Ligue des Champions, face au FK Bodø/Glimt (victoire 4-0), Didier Digard, l'entraîneur des Sang-et-Or, aurait préféré que le match face à l'OGC Nice…",
-    "content": "Alors que le RC Lens a joué mercredi 9 décembre en Ligue des Champions, face au FK Bodø/Glimt (victoire 4-0), Didier Digard, l'entraîneur des Sang-et-Or, aurait préféré que le match face à l'OGC Nice…",
-    "paragraphs": [
-      "Alors que le RC Lens a joué mercredi 9 décembre en Ligue des Champions, face au FK Bodø/Glimt (victoire 4-0), Didier Digard, l'entraîneur des Sang-et-Or, aurait préféré que le match face à l'OGC Nice…"
-    ],
-    "key_points": [
-      "Alors que le RC Lens a joué mercredi 9 décembre en Ligue des Champions, face au FK Bodø/Glimt (victoire 4-0), Didier Digard, l'entraîneur des Sang-et-Or, aurait préféré que le match face à l'OGC Nice…"
-    ],
-    "telegram_summary": "Alors que le RC Lens a joué mercredi 9 décembre en Ligue des Champions, face au FK Bodø/Glimt (victoire 4-0), Didier Digard, l'entraîneur des Sang-et-Or, aurait préféré que le match face à l'OGC Nice…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-ne-comprend-pas-du-tout-la-programmation-de-ogc-nice-rc-lens-548828.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-didier-digard-ne-comprend-pas-du-tout-la-programmation-de-ogc-nice-rc-lens-548828.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ea4dd134a33c298",
-    "published": "2026-12-11T15:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261122092850-2843.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
@@ -703,7 +669,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -765,7 +731,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -913,6 +879,134 @@
     "quality_score": 83
   },
   {
+    "slug": "ada4e8b004f51f10",
+    "title": "OL : Mohamed Ouédraogo avance bien dans sa récupération",
+    "summary": "Victime d'une rupture du ligament croisé antérieur du genou droit au début du mois d'octobre, Mohamed Ouédraogo, le latéral gauche burkinabé de l'OL arrivé cet été, avance bien dans sa récupération.",
+    "summary_short": "Victime d'une rupture du ligament croisé antérieur du genou droit au début du mois d'octobre, Mohamed Ouédraogo, le latéral gauche burkinabé de l'OL arrivé cet été, avance bien dans sa récupération.",
+    "content": "Victime d'une rupture du ligament croisé antérieur du genou droit au début du mois d'octobre, Mohamed Ouédraogo, le latéral gauche burkinabé de l'OL arrivé cet été, avance bien dans sa récupération.",
+    "paragraphs": [
+      "Victime d'une rupture du ligament croisé antérieur du genou droit au début du mois d'octobre, Mohamed Ouédraogo, le latéral gauche burkinabé de l'OL arrivé cet été, avance bien dans sa récupération."
+    ],
+    "key_points": [
+      "Victime d'une rupture du ligament croisé antérieur du genou droit au début du mois d'octobre, Mohamed Ouédraogo, le latéral gauche burkinabé de l'OL arrivé cet été, avance bien dans sa récupération."
+    ],
+    "telegram_summary": "Victime d'une rupture du ligament croisé antérieur du genou droit au début du mois d'octobre, Mohamed Ouédraogo, le latéral gauche burkinabé de l'OL arrivé cet été, avance bien dans sa récupération.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-mohamed-ouedraogo-avance-bien-dans-sa-recuperation-548854.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-mohamed-ouedraogo-avance-bien-dans-sa-recuperation-548854.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ada4e8b004f51f10",
+    "published": "2026-12-11T20:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260723151020-8770.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260723151020-8770.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "27e910b73f9c2f50",
+    "title": "Man City auditor investigated by finance regulator",
+    "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+    "summary_short": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+    "content": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+    "paragraphs": [
+      "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator."
+    ],
+    "key_points": [
+      "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator."
+    ],
+    "telegram_summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27e910b73f9c2f50",
+    "published": "2026-12-11T20:17:01+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50713419",
+      "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
+      "published": "2026-12-07T15:10:11Z",
+      "score": 0.222,
+      "matched_terms": [
+        "city",
+        "regulator"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1f52d3fa9ff4ab80",
+    "title": "Un gros club européen veut relancer l’oublié Valentin Barco",
+    "summary": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
+    "summary_short": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
+    "content": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
+    "paragraphs": [
+      "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)"
+    ],
+    "key_points": [
+      "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver.",
+      "Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)"
+    ],
+    "telegram_summary": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
+    "link": "https://www.footmercato.net/a3586395603701399576-un-gros-club-europeen-veut-relancer-loublie-valentin-barco",
+    "source_url": "https://www.footmercato.net/a3586395603701399576-un-gros-club-europeen-veut-relancer-loublie-valentin-barco",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f52d3fa9ff4ab80",
+    "published": "2026-12-11T20:03:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour728484-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour728484-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "49505ed163193744",
     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
     "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
@@ -964,7 +1058,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1097,7 +1191,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1160,7 +1254,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1358,7 +1452,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1931,7 +2025,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1996,7 +2090,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+      "checked_at": "2026-12-11T20:40:03.677598+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2276,125 +2370,5 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "cc7097c808cd3119",
-    "title": "Real Madrid : Yan Diomandé élu joueur du mois de novembre",
-    "summary": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
-    "summary_short": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
-    "content": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
-    "paragraphs": [
-      "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)"
-    ],
-    "key_points": [
-      "La montée en puissance de Yan Diomandé au Real Madrid est récompensée.",
-      "L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène."
-    ],
-    "telegram_summary": "La montée en puissance de Yan Diomandé au Real Madrid est récompensée. L’international ivoirien a officiellement été élu meilleur joueur du mois de novembre du club madrilène. De plus en plus (…)",
-    "link": "https://www.footmercato.net/a5548654833931293163-real-madrid-yan-diomande-elu-joueur-du-mois-de-novembre",
-    "source_url": "https://www.footmercato.net/a5548654833931293163-real-madrid-yan-diomande-elu-joueur-du-mois-de-novembre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc7097c808cd3119",
-    "published": "2026-12-11T17:32:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomande.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diomande.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50704414",
-      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
-      "published": "2026-12-06T18:27:35Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Athletic Club",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "129c8f0004f27103",
-    "title": "Real Madrid : une réaction forte de Vinicius face au choix de Mourinho contre Arsenal ?",
-    "summary": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
-    "summary_short": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
-    "content": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
-    "paragraphs": [
-      "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4)."
-    ],
-    "key_points": [
-      "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4)."
-    ],
-    "telegram_summary": "La superstar brésilienne est restée cloué sur le banc lors de la prodigieuse victoire du Real Madrid face à Arsenal (2-4).",
-    "link": "https://www.onzemondial.com/ligue-des-champions/real-madrid-une-reaction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal-1014719",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/real-madrid-une-reaction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal-1014719",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=129c8f0004f27103",
-    "published": "2026-12-11T17:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014719/412464/1200-L-real-madrid-une-raction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014719/412464/1200-L-real-madrid-une-raction-forte-de-vinicius-face-au-choix-de-mourinho-contre-arsenal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.308,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T20:12:09.083555+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
