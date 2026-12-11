@@ -1,6 +1,6 @@
 {
   "schema": "bsd-v2-publication-ledger-1",
-  "updated_at": "2026-12-10T20:21:20.231632+00:00",
+  "updated_at": "2026-12-11T00:16:27.438273+00:00",
   "entries": [
     {
       "key": "7282|2026-10-08T22:30:00+00:00",
@@ -20225,7 +20225,7 @@
         "odds_verified": true
       },
       "secondary_picks": [],
-      "feed_state": "active",
+      "feed_state": "absent_from_current_feed",
       "settlement": {
         "status": "finished",
         "home_score": 1,
@@ -20233,7 +20233,8 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00",
+      "withdrawal_reason": "unexplained_absence_needs_review"
     },
     {
       "key": "601295|2026-11-26T17:45:00+00:00",
@@ -20256,7 +20257,7 @@
         "odds_verified": false
       },
       "secondary_picks": [],
-      "feed_state": "active",
+      "feed_state": "absent_from_current_feed",
       "settlement": {
         "status": "finished",
         "home_score": 2,
@@ -20264,7 +20265,8 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00",
+      "withdrawal_reason": "unexplained_absence_needs_review"
     },
     {
       "key": "649334|2026-11-27T16:00:00+00:00",
@@ -20291,7 +20293,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "655434|2026-11-27T23:00:00+00:00",
@@ -20322,7 +20324,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "224740|2026-11-28T12:30:00+00:00",
@@ -20364,7 +20366,7 @@
           true
         ]
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604259|2026-11-28T14:00:00+00:00",
@@ -20395,7 +20397,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603170|2026-11-28T15:00:00+00:00",
@@ -20426,7 +20428,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603173|2026-11-28T15:00:00+00:00",
@@ -20457,7 +20459,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603180|2026-11-28T15:00:00+00:00",
@@ -20488,7 +20490,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603822|2026-11-28T16:00:00+00:00",
@@ -20519,7 +20521,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "649330|2026-11-28T16:00:00+00:00",
@@ -20550,7 +20552,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "655570|2026-11-28T16:00:00+00:00",
@@ -20581,7 +20583,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "375413|2026-11-28T18:00:00+00:00",
@@ -20623,7 +20625,7 @@
           true
         ]
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "46538|2026-11-29T14:00:00+00:00",
@@ -20654,7 +20656,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604252|2026-11-29T14:30:00+00:00",
@@ -20685,7 +20687,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604635|2026-11-29T15:00:00+00:00",
@@ -20716,7 +20718,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604638|2026-11-29T15:00:00+00:00",
@@ -20747,7 +20749,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604642|2026-11-29T15:00:00+00:00",
@@ -20778,7 +20780,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "212832|2026-11-29T18:15:00+00:00",
@@ -20809,7 +20811,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656537|2026-11-29T23:30:00+00:00",
@@ -20840,7 +20842,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "214939|2026-11-29T15:15:00+00:00",
@@ -20871,7 +20873,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "375406|2026-11-30T18:00:00+00:00",
@@ -20902,7 +20904,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "211760|2026-11-30T15:00:00+00:00",
@@ -20929,7 +20931,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "224256|2026-12-01T19:00:00+00:00",
@@ -20960,7 +20962,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "211196|2026-12-02T19:45:00+00:00",
@@ -20991,7 +20993,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "211200|2026-12-02T19:45:00+00:00",
@@ -21022,7 +21024,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "7369|2026-12-03T00:30:00+00:00",
@@ -21053,7 +21055,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "209663|2026-12-02T20:15:00+00:00",
@@ -21084,7 +21086,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "655556|2026-12-03T18:00:00+00:00",
@@ -21115,7 +21117,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656550|2026-12-05T13:00:00+00:00",
@@ -21146,7 +21148,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604260|2026-12-05T14:00:00+00:00",
@@ -21173,7 +21175,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604266|2026-12-05T14:00:00+00:00",
@@ -21204,7 +21206,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603195|2026-12-05T15:00:00+00:00",
@@ -21235,7 +21237,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604264|2026-12-05T15:00:00+00:00",
@@ -21266,7 +21268,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "654199|2026-12-05T15:00:00+00:00",
@@ -21297,7 +21299,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "654200|2026-12-05T15:00:00+00:00",
@@ -21328,7 +21330,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "649751|2026-12-05T16:00:00+00:00",
@@ -21359,7 +21361,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603829|2026-12-05T18:30:00+00:00",
@@ -21390,7 +21392,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "211764|2026-12-05T15:30:00+00:00",
@@ -21421,7 +21423,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "654264|2026-12-06T12:15:00+00:00",
@@ -21452,7 +21454,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "602743|2026-12-06T12:30:00+00:00",
@@ -21483,7 +21485,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656552|2026-12-06T13:00:00+00:00",
@@ -21514,7 +21516,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656553|2026-12-06T13:00:00+00:00",
@@ -21556,7 +21558,7 @@
           true
         ]
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "210193|2026-12-06T14:00:00+00:00",
@@ -21587,7 +21589,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604261|2026-12-06T14:00:00+00:00",
@@ -21618,7 +21620,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603186|2026-12-06T15:00:00+00:00",
@@ -21649,7 +21651,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603189|2026-12-06T15:00:00+00:00",
@@ -21680,7 +21682,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603191|2026-12-06T15:00:00+00:00",
@@ -21711,7 +21713,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603199|2026-12-06T15:00:00+00:00",
@@ -21742,7 +21744,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603212|2026-12-06T15:00:00+00:00",
@@ -21773,7 +21775,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603560|2026-12-06T15:00:00+00:00",
@@ -21804,7 +21806,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "603964|2026-12-06T15:00:00+00:00",
@@ -21835,7 +21837,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604644|2026-12-06T15:00:00+00:00",
@@ -21866,7 +21868,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604647|2026-12-06T15:00:00+00:00",
@@ -21897,7 +21899,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "649547|2026-12-06T15:45:00+00:00",
@@ -21928,7 +21930,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "649336|2026-12-06T16:00:00+00:00",
@@ -21959,7 +21961,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "655574|2026-12-06T16:00:00+00:00",
@@ -21990,7 +21992,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656569|2026-12-06T22:00:00+00:00",
@@ -22032,7 +22034,7 @@
           false
         ]
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656636|2026-12-06T23:30:00+00:00",
@@ -22063,7 +22065,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "654197|2026-12-07T19:30:00+00:00",
@@ -22094,7 +22096,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656573|2026-12-06T23:30:00+00:00",
@@ -22125,7 +22127,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656664|2026-12-08T14:30:00+00:00",
@@ -22156,7 +22158,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604645|2026-12-08T15:00:00+00:00",
@@ -22187,7 +22189,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "601137|2026-12-08T17:45:00+00:00",
@@ -22218,7 +22220,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "215329|2026-12-08T18:00:00+00:00",
@@ -22249,7 +22251,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "629394|2026-12-09T10:00:00+00:00",
@@ -22280,7 +22282,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656513|2026-12-09T15:00:00+00:00",
@@ -22307,7 +22309,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "656628|2026-12-10T00:30:00+00:00",
@@ -22338,7 +22340,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "601235|2026-12-10T17:45:00+00:00",
@@ -22363,9 +22365,13 @@
       "secondary_picks": [],
       "feed_state": "active",
       "settlement": {
-        "status": "pending"
+        "status": "finished",
+        "home_score": 2,
+        "away_score": 2,
+        "primary_won": true,
+        "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "601275|2026-12-10T17:45:00+00:00",
@@ -22390,9 +22396,13 @@
       "secondary_picks": [],
       "feed_state": "active",
       "settlement": {
-        "status": "pending"
+        "status": "finished",
+        "home_score": 1,
+        "away_score": 1,
+        "primary_won": true,
+        "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "601284|2026-12-10T17:45:00+00:00",
@@ -22417,9 +22427,13 @@
       "secondary_picks": [],
       "feed_state": "active",
       "settlement": {
-        "status": "pending"
+        "status": "finished",
+        "home_score": 1,
+        "away_score": 4,
+        "primary_won": false,
+        "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604272|2026-12-11T15:00:00+00:00",
@@ -22446,7 +22460,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     },
     {
       "key": "604655|2026-12-11T15:00:00+00:00",
@@ -22469,11 +22483,12 @@
         "odds_verified": false
       },
       "secondary_picks": [],
-      "feed_state": "active",
+      "feed_state": "absent_from_current_feed",
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00",
+      "withdrawal_reason": "not_upcoming"
     },
     {
       "key": "213780|2026-12-11T19:30:00+00:00",
@@ -22500,13 +22515,121 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-10T20:21:20.231632+00:00"
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
+    },
+    {
+      "key": "607690|2026-12-12T13:45:00+00:00",
+      "id": "bsd:607690",
+      "source_event_id": "607690",
+      "event_date": "2026-12-12T13:45:00+00:00",
+      "first_observed_at": "2026-12-11T00:07:13.909452+00:00",
+      "origin": "site_feed",
+      "home_team": "Le Puy-en-Velay",
+      "away_team": "FC Rouen",
+      "league": "Ligue 3",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.799,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
+    },
+    {
+      "key": "604275|2026-12-12T14:00:00+00:00",
+      "id": "bsd:604275",
+      "source_event_id": "604275",
+      "event_date": "2026-12-12T14:00:00+00:00",
+      "first_observed_at": "2026-12-11T00:07:13.909452+00:00",
+      "origin": "site_feed",
+      "home_team": "Recreativo do Libolo",
+      "away_team": "Kabuscorp SCP",
+      "league": "Girabola",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.799,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
+    },
+    {
+      "key": "602373|2026-12-12T17:00:00+00:00",
+      "id": "bsd:602373",
+      "source_event_id": "602373",
+      "event_date": "2026-12-12T17:00:00+00:00",
+      "first_observed_at": "2026-12-11T00:07:13.909452+00:00",
+      "origin": "site_feed",
+      "home_team": "FC Zürich",
+      "away_team": "Grasshopper Club Zürich",
+      "league": "Super League",
+      "category_original": "pro",
+      "signal_tier_original": "QUALIFIE",
+      "original_pick": {
+        "selection_key": "1X",
+        "market": "double_chance",
+        "confidence": 0.8,
+        "odds": 1.556,
+        "odds_source": "bsd_consensus",
+        "odds_verified": true
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
+    },
+    {
+      "key": "655581|2026-12-12T20:00:00+00:00",
+      "id": "bsd:655581",
+      "source_event_id": "655581",
+      "event_date": "2026-12-12T20:00:00+00:00",
+      "first_observed_at": "2026-12-11T00:07:13.909452+00:00",
+      "origin": "site_feed",
+      "home_team": "CODM Meknès",
+      "away_team": "Raja Club Athletic",
+      "league": "Botola Pro",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.8190000000000001,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-11T00:16:27.438273+00:00"
     }
   ],
   "last_run": {
     "new": 0,
     "new_settlements": 0,
-    "active": 74,
-    "total": 637
+    "active": 75,
+    "total": 641
   }
 }
