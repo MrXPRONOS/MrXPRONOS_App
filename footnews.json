@@ -1,5 +1,67 @@
 [
   {
+    "slug": "92d2fa92d65b4483",
+    "title": "Arsenal : Mikel Arteta est encore sous le choc de Kylian Mbappé",
+    "summary": "Auteur d’un doublé exceptionnel face à Arsenal (4-2) ce mercredi en Ligue des Champions, Kylian Mbappé a visiblement marqué les esprits de Mikel Arteta. Deux jours après la défaite des Gunners face au (…)",
+    "summary_short": "Auteur d’un doublé exceptionnel face à Arsenal (4-2) ce mercredi en Ligue des Champions, Kylian Mbappé a visiblement marqué les esprits de Mikel Arteta. Deux jours après la défaite des Gunners face au (…)",
+    "content": "Auteur d’un doublé exceptionnel face à Arsenal (4-2) ce mercredi en Ligue des Champions, Kylian Mbappé a visiblement marqué les esprits de Mikel Arteta. Deux jours après la défaite des Gunners face au (…)",
+    "paragraphs": [
+      "Auteur d’un doublé exceptionnel face à Arsenal (4-2) ce mercredi en Ligue des Champions, Kylian Mbappé a visiblement marqué les esprits de Mikel Arteta. Deux jours après la défaite des Gunners face au (…)"
+    ],
+    "key_points": [
+      "Auteur d’un doublé exceptionnel face à Arsenal (4-2) ce mercredi en Ligue des Champions, Kylian Mbappé a visiblement marqué les esprits de Mikel Arteta.",
+      "Deux jours après la défaite des Gunners face au (…)"
+    ],
+    "telegram_summary": "Auteur d’un doublé exceptionnel face à Arsenal (4-2) ce mercredi en Ligue des Champions, Kylian Mbappé a visiblement marqué les esprits de Mikel Arteta. Deux jours après la défaite des Gunners face au (…)",
+    "link": "https://www.footmercato.net/a212716239528653546-arsenal-mikel-arteta-est-encore-sous-le-choc-de-kylian-mbappe",
+    "source_url": "https://www.footmercato.net/a212716239528653546-arsenal-mikel-arteta-est-encore-sous-le-choc-de-kylian-mbappe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92d2fa92d65b4483",
+    "published": "2026-12-11T20:00:23+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50720976",
+      "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league",
+      "published": "2026-12-08T18:11:42Z",
+      "score": 0.25,
+      "matched_terms": [
+        "arsenal",
+        "arteta",
+        "mikel"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Como"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "404eaf7d0ccab8e3",
     "title": "Olivier Giroud rend un bel hommage à Hugo Lloris",
     "summary": "L’annonce de la retraite d’Hugo Lloris a particulièrement touché Olivier Giroud. Les deux hommes, qui ont partagé 96 sélections ensemble en équipe de France, ont vécu de nombreuses années côte à côte (…)",
@@ -190,7 +252,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -364,40 +426,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9da2288d6a3dc633",
-    "title": "Mercato OM : Une première complication dans le dossier du départ de Faris Moumbagna",
-    "summary": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
-    "summary_short": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
-    "content": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
-    "paragraphs": [
-      "Faris Moumbagna susciterait l'intérêt d'un club polonais."
-    ],
-    "key_points": [
-      "Faris Moumbagna susciterait l'intérêt d'un club polonais."
-    ],
-    "telegram_summary": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-une-premiere-complication-dans-le-dossier-du-depart-de-faris-moumbagna-548825.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-une-premiere-complication-dans-le-dossier-du-depart-de-faris-moumbagna-548825.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9da2288d6a3dc633",
-    "published": "2026-12-11T15:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240419104918-2391.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240419104918-2391.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -675,7 +703,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -737,7 +765,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -885,6 +913,199 @@
     "quality_score": 83
   },
   {
+    "slug": "49505ed163193744",
+    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+    "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "summary_short": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "content": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "paragraphs": [
+      "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    ],
+    "key_points": [
+      "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    ],
+    "telegram_summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49505ed163193744",
+    "published": "2026-12-11T20:01:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743423",
+      "url": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
+      "published": "2026-12-10T19:02:13Z",
+      "score": 0.231,
+      "matched_terms": [
+        "burnham",
+        "city",
+        "dealings"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1d0caa3cac6745fd",
+    "title": "OL : Corentin Tolisso entre dans un Top 5 ultra prestigieux en coupe d'Europe",
+    "summary": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
+    "summary_short": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
+    "content": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
+    "paragraphs": [
+      "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…"
+    ],
+    "key_points": [
+      "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…"
+    ],
+    "telegram_summary": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-entre-dans-un-top-5-ultra-prestigieux-en-coupe-d-europe-548851.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-entre-dans-un-top-5-ultra-prestigieux-en-coupe-d-europe-548851.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d0caa3cac6745fd",
+    "published": "2026-12-11T20:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919224402-5237.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919224402-5237.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "598ab2aecd80330c",
+    "title": "Coupe du monde : Netflix s'offre les droits des Mondiaux 2030 et 2034 !",
+    "summary": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
+    "summary_short": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
+    "content": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
+    "paragraphs": [
+      "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis."
+    ],
+    "key_points": [
+      "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis."
+    ],
+    "telegram_summary": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-netflix-soffre-les-droits-des-mondiaux-2030-et-2034-1014880",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-netflix-soffre-les-droits-des-mondiaux-2030-et-2034-1014880",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=598ab2aecd80330c",
+    "published": "2026-12-11T19:57:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014880/412507/1200-L-coupe-du-monde-netflix-s-offre-les-droits-des-mondiaux-2030-et-2034.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014880/412507/1200-L-coupe-du-monde-netflix-s-offre-les-droits-des-mondiaux-2030-et-2034.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "b7469d5526eb8bd1",
+    "title": "Mercato PSG : Michael Olise intéressé par le PSG, le Bayern Munich ferme la porte à double tour !",
+    "summary": "Alors que plusieurs sources bavaroises font état, depuis plusieurs jours, d'un certain attrait de Michael Olise pour le Paris Saint-Germain, le Bayern Munich, via son directeur sportif Max Eberl, a…",
+    "summary_short": "Alors que plusieurs sources bavaroises font état, depuis plusieurs jours, d'un certain attrait de Michael Olise pour le Paris Saint-Germain, le Bayern Munich, via son directeur sportif Max Eberl, a…",
+    "content": "Alors que plusieurs sources bavaroises font état, depuis plusieurs jours, d'un certain attrait de Michael Olise pour le Paris Saint-Germain, le Bayern Munich, via son directeur sportif Max Eberl, a…",
+    "paragraphs": [
+      "Alors que plusieurs sources bavaroises font état, depuis plusieurs jours, d'un certain attrait de Michael Olise pour le Paris Saint-Germain, le Bayern Munich, via son directeur sportif Max Eberl, a…"
+    ],
+    "key_points": [
+      "Alors que plusieurs sources bavaroises font état, depuis plusieurs jours, d'un certain attrait de Michael Olise pour le Paris Saint-Germain, le Bayern Munich, via son directeur sportif Max Eberl, a…"
+    ],
+    "telegram_summary": "Alors que plusieurs sources bavaroises font état, depuis plusieurs jours, d'un certain attrait de Michael Olise pour le Paris Saint-Germain, le Bayern Munich, via son directeur sportif Max Eberl, a…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-michael-olise-interesse-par-le-psg-le-bayern-munich-ferme-la-porte-a-double-tour-548850.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-michael-olise-interesse-par-le-psg-le-bayern-munich-ferme-la-porte-a-double-tour-548850.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b7469d5526eb8bd1",
+    "published": "2026-12-11T19:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240918101350-2917.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240918101350-2917.jpg",
+    "image_origin": "source",
+    "image_layout": "blur-contain",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.286,
+      "matched_terms": [
+        "bayern",
+        "michael",
+        "munich",
+        "olise"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "3503bfa31ae1f507",
     "title": "Mercato - Real Madrid : Vinicius vendu cet hiver ? Le verdict tombe !",
     "summary": "La situation de Vinicius Júnior est inédite au Real Madrid après être resté l'ensemble de la rencontre sur le banc lors de la victoire madrilène face à Arsenal mercredi (2-4).",
@@ -939,7 +1160,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1015,66 +1236,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "49505ed163193744",
-    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-    "summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "summary_short": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "content": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "paragraphs": [
-      "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\"."
-    ],
-    "key_points": [
-      "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\"."
-    ],
-    "telegram_summary": "Burnham has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49505ed163193744",
-    "published": "2026-12-11T19:10:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50743423",
-      "url": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
-      "published": "2026-12-10T19:02:13Z",
-      "score": 0.231,
-      "matched_terms": [
-        "burnham",
-        "city",
-        "dealings"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "a68a8f099f1c69d7",
@@ -1197,7 +1358,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1517,16 +1678,16 @@
   {
     "slug": "08733eab166318d2",
     "title": "Champion du monde avec les Bleus en 2018, Hugo Lloris prend sa retraite à 39 ans",
-    "summary": "Une légende de l'équipe de France rejoint le club des retraités !",
-    "summary_short": "Une légende de l'équipe de France rejoint le club des retraités !",
-    "content": "Une légende de l'équipe de France rejoint le club des retraités !",
+    "summary": "Une légende de l’équipe de France rejoint le club des retraités !",
+    "summary_short": "Une légende de l’équipe de France rejoint le club des retraités !",
+    "content": "Une légende de l’équipe de France rejoint le club des retraités !",
     "paragraphs": [
-      "Une légende de l'équipe de France rejoint le club des retraités !"
+      "Une légende de l’équipe de France rejoint le club des retraités !"
     ],
     "key_points": [
-      "Une légende de l'équipe de France rejoint le club des retraités !"
+      "Une légende de l’équipe de France rejoint le club des retraités !"
     ],
-    "telegram_summary": "Une légende de l'équipe de France rejoint le club des retraités !",
+    "telegram_summary": "Une légende de l’équipe de France rejoint le club des retraités !",
     "link": "https://www.sofoot.com/breves/champion-du-monde-avec-les-bleus-en-2018-hugo-lloris-prend-sa-retraite-a-39-ans",
     "source_url": "https://www.sofoot.com/breves/champion-du-monde-avec-les-bleus-en-2018-hugo-lloris-prend-sa-retraite-a-39-ans",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08733eab166318d2",
@@ -1551,14 +1712,14 @@
   {
     "slug": "17c378c1104560ba",
     "title": "Coupe du monde féminine 2027 : le tirage au sort complet avec le groupe de l’équipe de France",
-    "summary": "Le Brésil, c'est déjà demain !",
-    "summary_short": "Le Brésil, c'est déjà demain !",
-    "content": "Le Brésil, c'est déjà demain !",
+    "summary": "Le Brésil, c’est déjà demain !",
+    "summary_short": "Le Brésil, c’est déjà demain !",
+    "content": "Le Brésil, c’est déjà demain !",
     "paragraphs": [
-      "Le Brésil, c'est déjà demain !"
+      "Le Brésil, c’est déjà demain !"
     ],
     "key_points": [],
-    "telegram_summary": "Le Brésil, c'est déjà demain !",
+    "telegram_summary": "Le Brésil, c’est déjà demain !",
     "link": "https://www.sofoot.com/breves/coupe-du-monde-feminine-2027-le-tirage-au-sort-complet-avec-celui-de-lequipe-de-france",
     "source_url": "https://www.sofoot.com/breves/coupe-du-monde-feminine-2027-le-tirage-au-sort-complet-avec-celui-de-lequipe-de-france",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17c378c1104560ba",
@@ -1770,7 +1931,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1835,7 +1996,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2052,14 +2213,14 @@
   {
     "slug": "a86c07bf13c2d90c",
     "title": "Coupe du monde féminine 2027 : L’équipe de France tombe dans le groupe de l’Islande, la Jamaïque et le Cameroun",
-    "summary": "Le Brésil, c'est déjà demain !",
-    "summary_short": "Le Brésil, c'est déjà demain !",
-    "content": "Le Brésil, c'est déjà demain !",
+    "summary": "Le Brésil, c’est déjà demain !",
+    "summary_short": "Le Brésil, c’est déjà demain !",
+    "content": "Le Brésil, c’est déjà demain !",
     "paragraphs": [
-      "Le Brésil, c'est déjà demain !"
+      "Le Brésil, c’est déjà demain !"
     ],
     "key_points": [],
-    "telegram_summary": "Le Brésil, c'est déjà demain !",
+    "telegram_summary": "Le Brésil, c’est déjà demain !",
     "link": "https://www.sofoot.com/breves/coupe-du-monde-feminine-2027-lequipe-de-france-tombe-dans-le-groupe-de-lislande-la-jamaique-et-le-cameroun",
     "source_url": "https://www.sofoot.com/breves/coupe-du-monde-feminine-2027-lequipe-de-france-tombe-dans-le-groupe-de-lislande-la-jamaique-et-le-cameroun",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a86c07bf13c2d90c",
@@ -2167,7 +2328,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2228,115 +2389,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T19:40:13.874745+00:00"
+      "checked_at": "2026-12-11T20:12:09.083555+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "301821e4af34c832",
-    "title": "PSG : \"Ce n'était pas aussi mauvais que ce que je pensais\" : Luis Enrique a revu le match face à Aston Villa et son jugement initial !",
-    "summary": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
-    "summary_short": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
-    "content": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
-    "paragraphs": [
-      "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC)."
-    ],
-    "key_points": [
-      "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC)."
-    ],
-    "telegram_summary": "Luis Enrique, l'entraîneur du PSG, est revenu avec du recul sur le match nul arraché sur le fil sur la pelouse d'Aston Villa (1-1, J6 LDC).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-ce-n-etait-pas-aussi-mauvais-que-ce-que-je-pensais-luis-enrique-a-revu-le-match-face-a-aston-villa-et-son-jugement-initial-548831.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ce-n-etait-pas-aussi-mauvais-que-ce-que-je-pensais-luis-enrique-a-revu-le-match-face-a-aston-villa-et-son-jugement-initial-548831.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=301821e4af34c832",
-    "published": "2026-12-11T17:28:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135723-9509.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135723-9509.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "89c43b3cc6983550",
-    "title": "JT Foot Mercato : un cador européen bouscule le PSG pour Antonio Nusa",
-    "summary": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
-    "summary_short": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
-    "content": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre."
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre."
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : Arsenal veut Antonio Nusa, Wissam Ben Yedder déjà dans la tourmente, Dibu Martinez dans la polémique en Angleterre.",
-    "link": "https://www.footmercato.net/a7173392191656581271-jt-foot-mercato-un-cador-europeen-bouscule-le-psg-pour-antonio-nusa",
-    "source_url": "https://www.footmercato.net/a7173392191656581271-jt-foot-mercato-un-cador-europeen-bouscule-le-psg-pour-antonio-nusa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89c43b3cc6983550",
-    "published": "2026-12-11T17:18:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "8405531eb9297170",
-    "title": "Le Barça privé de plusieurs cadres pour affronter Málaga",
-    "summary": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
-    "summary_short": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
-    "content": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
-    "paragraphs": [
-      "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga.",
-      "Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone a dévoilé son groupe pour affronter Málaga à l’occasion de la 16e journée de Liga. Hansi Flick devra composer avec plusieurs absences de taille puisque Lamine Yamal, Pedri, Frenkie de (…)",
-    "link": "https://www.footmercato.net/a4759962004585139337-le-barca-prive-de-plusieurs-cadres-pour-affronter-malaga",
-    "source_url": "https://www.footmercato.net/a4759962004585139337-le-barca-prive-de-plusieurs-cadres-pour-affronter-malaga",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8405531eb9297170",
-    "published": "2026-12-11T17:13:11+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
