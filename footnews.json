@@ -335,7 +335,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -397,7 +397,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -631,7 +631,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -944,7 +944,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1006,7 +1006,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1119,6 +1119,74 @@
     "quality_score": 90
   },
   {
+    "slug": "1a1aadc8f34fbf89",
+    "title": "Le célèbre supporter de la RD Congo a été victime d’une grave agression à Kinshasa",
+    "summary": "Michel Kuka Mboladinga, plus connu sous le surnom de \"Lumumba Vea\", aurait été victime d’une agression ce vendredi à Kinshasa, en République démocratique du Congo. Devenu célèbre pour sa (…)",
+    "summary_short": "Michel Kuka Mboladinga, plus connu sous le surnom de \"Lumumba Vea\", aurait été victime d’une agression ce vendredi à Kinshasa, en République démocratique du Congo. Devenu célèbre pour sa (…)",
+    "content": "Michel Kuka Mboladinga, plus connu sous le surnom de \"Lumumba Vea\", aurait été victime d’une agression ce vendredi à Kinshasa, en République démocratique du Congo. Devenu célèbre pour sa (…)",
+    "paragraphs": [
+      "Michel Kuka Mboladinga, plus connu sous le surnom de \"Lumumba Vea\", aurait été victime d’une agression ce vendredi à Kinshasa, en République démocratique du Congo. Devenu célèbre pour sa (…)"
+    ],
+    "key_points": [
+      "Michel Kuka Mboladinga, plus connu sous le surnom de \"Lumumba Vea\", aurait été victime d’une agression ce vendredi à Kinshasa, en République démocratique du Congo."
+    ],
+    "telegram_summary": "Michel Kuka Mboladinga, plus connu sous le surnom de \"Lumumba Vea\", aurait été victime d’une agression ce vendredi à Kinshasa, en République démocratique du Congo. Devenu célèbre pour sa (…)",
+    "link": "https://www.footmercato.net/a438735783099902064-le-celebre-supporter-de-la-rd-congo-a-ete-victime-dune-grave-agression-a-kinshasa",
+    "source_url": "https://www.footmercato.net/a438735783099902064-le-celebre-supporter-de-la-rd-congo-a-ete-victime-dune-grave-agression-a-kinshasa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a1aadc8f34fbf89",
+    "published": "2026-12-11T22:58:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rdcongo.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rdcongo.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "224488fae5c1e6c7",
+    "title": "Barça : Flick répond à Laporta pour son avenir et sur le Mercato hivernal",
+    "summary": "Hansi Flick, l'entraîneur du FC Barcelone, a répondu à Joan Laporta, son président, sur son avenir mais aussi sur le Mercato hivernal à venir.",
+    "summary_short": "Hansi Flick, l'entraîneur du FC Barcelone, a répondu à Joan Laporta, son président, sur son avenir mais aussi sur le Mercato hivernal à venir.",
+    "content": "Hansi Flick, l'entraîneur du FC Barcelone, a répondu à Joan Laporta, son président, sur son avenir mais aussi sur le Mercato hivernal à venir.",
+    "paragraphs": [
+      "Hansi Flick, l'entraîneur du FC Barcelone, a répondu à Joan Laporta, son président, sur son avenir mais aussi sur le Mercato hivernal à venir."
+    ],
+    "key_points": [
+      "Hansi Flick, l'entraîneur du FC Barcelone, a répondu à Joan Laporta, son président, sur son avenir mais aussi sur le Mercato hivernal à venir."
+    ],
+    "telegram_summary": "Hansi Flick, l'entraîneur du FC Barcelone, a répondu à Joan Laporta, son président, sur son avenir mais aussi sur le Mercato hivernal à venir.",
+    "link": "https://www.onzemondial.com/transferts/barca-flick-repond-a-laporta-pour-son-avenir-et-sur-le-mercato-hivernal-1014802",
+    "source_url": "https://www.onzemondial.com/transferts/barca-flick-repond-a-laporta-pour-son-avenir-et-sur-le-mercato-hivernal-1014802",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=224488fae5c1e6c7",
+    "published": "2026-12-11T22:57:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014802/412487/1200-L-bara-flick-rpond-laporta-pour-son-avenir-et-sur-le-mercato-hivernal.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014802/412487/1200-L-bara-flick-rpond-laporta-pour-son-avenir-et-sur-le-mercato-hivernal.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "9af0e68b9a2dec89",
     "title": "Le message poignant d’Olivier Giroud après la retraite d’Hugo Lloris",
     "summary": "C’est une légende du football français qui a rangé les gants ce vendredi soir. Après près de 20 ans de carrière et une réussite partout où il est passé, Hugo Lloris a pris sa retraite sportive ce (…)",
@@ -1152,6 +1220,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "bf79f9f086e7731b",
+    "title": "\"J'ai été surpris\" ... Falcao ne s'attendait pas à une telle trajectoire pour Mbappé",
+    "summary": "L'ancien attaquant du club de la Principauté s'est exprimé quant à l'évolution de Kylian Mbappé, qu'il a côtoyé dans ses jeunes années monégasques.",
+    "summary_short": "L'ancien attaquant du club de la Principauté s'est exprimé quant à l'évolution de Kylian Mbappé, qu'il a côtoyé dans ses jeunes années monégasques.",
+    "content": "L'ancien attaquant du club de la Principauté s'est exprimé quant à l'évolution de Kylian Mbappé, qu'il a côtoyé dans ses jeunes années monégasques.",
+    "paragraphs": [
+      "L'ancien attaquant du club de la Principauté s'est exprimé quant à l'évolution de Kylian Mbappé, qu'il a côtoyé dans ses jeunes années monégasques."
+    ],
+    "key_points": [
+      "L'ancien attaquant du club de la Principauté s'est exprimé quant à l'évolution de Kylian Mbappé, qu'il a côtoyé dans ses jeunes années monégasques."
+    ],
+    "telegram_summary": "L'ancien attaquant du club de la Principauté s'est exprimé quant à l'évolution de Kylian Mbappé, qu'il a côtoyé dans ses jeunes années monégasques.",
+    "link": "https://www.onzemondial.com/ligue-1/jai-ete-surpris-falcao-ne-sattendait-pas-a-une-telle-trajectoire-pour-mbappe-1014775",
+    "source_url": "https://www.onzemondial.com/ligue-1/jai-ete-surpris-falcao-ne-sattendait-pas-a-une-telle-trajectoire-pour-mbappe-1014775",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bf79f9f086e7731b",
+    "published": "2026-12-11T22:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014775/412479/1200-L-j-ai-t-surpris-falcao-ne-s-attendait-pas-une-telle-trajectoire-pour-mbapp.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014775/412479/1200-L-j-ai-t-surpris-falcao-ne-s-attendait-pas-une-telle-trajectoire-pour-mbapp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c7e540c2493ed958",
@@ -1409,7 +1511,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1742,7 +1844,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1910,7 +2012,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1973,7 +2075,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2171,7 +2273,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T22:40:14.045425+00:00"
+      "checked_at": "2026-12-11T23:10:14.627856+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2247,108 +2349,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "d058b802bc57413e",
-    "title": "Droits TV : Netflix récupère la Coupe du Monde pour près de 4 milliards de dollars",
-    "summary": "Selon les dernières informations du NY Post, Netflix aurait remporté les droits de diffusion des deux prochaines Coupes du monde de football pour un montant estimé entre 3,75 et 4 milliards de (…)",
-    "summary_short": "Selon les dernières informations du NY Post, Netflix aurait remporté les droits de diffusion des deux prochaines Coupes du monde de football pour un montant estimé entre 3,75 et 4 milliards de (…)",
-    "content": "Selon les dernières informations du NY Post, Netflix aurait remporté les droits de diffusion des deux prochaines Coupes du monde de football pour un montant estimé entre 3,75 et 4 milliards de (…)",
-    "paragraphs": [
-      "Selon les dernières informations du NY Post, Netflix aurait remporté les droits de diffusion des deux prochaines Coupes du monde de football pour un montant estimé entre 3,75 et 4 milliards de (…)"
-    ],
-    "key_points": [
-      "Selon les dernières informations du NY Post, Netflix aurait remporté les droits de diffusion des deux prochaines Coupes du monde de football pour un montant estimé entre 3,75 et 4 milliards de (…)"
-    ],
-    "telegram_summary": "Selon les dernières informations du NY Post, Netflix aurait remporté les droits de diffusion des deux prochaines Coupes du monde de football pour un montant estimé entre 3,75 et 4 milliards de (…)",
-    "link": "https://www.footmercato.net/a3952396846937387282-droits-tv-netflix-recupere-la-coupe-du-monde-pour-pres-de-4-milliards-de-dollars",
-    "source_url": "https://www.footmercato.net/a3952396846937387282-droits-tv-netflix-recupere-la-coupe-du-monde-pour-pres-de-4-milliards-de-dollars",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d058b802bc57413e",
-    "published": "2026-12-11T18:50:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-du-monde.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-du-monde.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c2dad3923a919f18",
-    "title": "Auxerre - Toulouse : les compositions officielles",
-    "summary": "Auxerre affronte Toulouse à l'occasion de la 14e journée de Ligue 1. Découvrez les compositions officielles des deux équipes !",
-    "summary_short": "Auxerre affronte Toulouse à l'occasion de la 14e journée de Ligue 1. Découvrez les compositions officielles des deux équipes !",
-    "content": "Auxerre affronte Toulouse à l'occasion de la 14e journée de Ligue 1. Découvrez les compositions officielles des deux équipes !",
-    "paragraphs": [
-      "Auxerre affronte Toulouse à l'occasion de la 14e journée de Ligue 1. Découvrez les compositions officielles des deux équipes !"
-    ],
-    "key_points": [
-      "Auxerre affronte Toulouse à l'occasion de la 14e journée de Ligue 1.",
-      "Découvrez les compositions officielles des deux équipes !"
-    ],
-    "telegram_summary": "Auxerre affronte Toulouse à l'occasion de la 14e journée de Ligue 1. Découvrez les compositions officielles des deux équipes !",
-    "link": "https://www.onzemondial.com/ligue-1/auxerre-toulouse-les-compositions-officielles-1014783",
-    "source_url": "https://www.onzemondial.com/ligue-1/auxerre-toulouse-les-compositions-officielles-1014783",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c2dad3923a919f18",
-    "published": "2026-12-11T18:46:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014783/412481/1200-L-auxerre-toulouse-les-compositions-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014783/412481/1200-L-auxerre-toulouse-les-compositions-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c32f2006bd1dd3ec",
-    "title": "Ligue 1 : AJ Auxerre - TFC : les compos officielles",
-    "summary": "Les compos officielles du match entre l'AJ Auxerre et le TFC (J14 L1).",
-    "summary_short": "Les compos officielles du match entre l'AJ Auxerre et le TFC (J14 L1).",
-    "content": "Les compos officielles du match entre l'AJ Auxerre et le TFC (J14 L1).",
-    "paragraphs": [
-      "Les compos officielles du match entre l'AJ Auxerre et le TFC (J14 L1)."
-    ],
-    "key_points": [
-      "Les compos officielles du match entre l'AJ Auxerre et le TFC (J14 L1)."
-    ],
-    "telegram_summary": "Les compos officielles du match entre l'AJ Auxerre et le TFC (J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-aj-auxerre-tfc-les-compos-officielles-548843.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-aj-auxerre-tfc-les-compos-officielles-548843.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c32f2006bd1dd3ec",
-    "published": "2026-12-11T18:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261130111028-8581.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261130111028-8581.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
