@@ -1,5 +1,39 @@
 [
   {
+    "slug": "9da2288d6a3dc633",
+    "title": "Mercato OM : Une première complication dans le dossier du départ de Faris Moumbagna",
+    "summary": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
+    "summary_short": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
+    "content": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
+    "paragraphs": [
+      "Faris Moumbagna susciterait l'intérêt d'un club polonais."
+    ],
+    "key_points": [
+      "Faris Moumbagna susciterait l'intérêt d'un club polonais."
+    ],
+    "telegram_summary": "Faris Moumbagna susciterait l'intérêt d'un club polonais.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-une-premiere-complication-dans-le-dossier-du-depart-de-faris-moumbagna-548825.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-une-premiere-complication-dans-le-dossier-du-depart-de-faris-moumbagna-548825.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9da2288d6a3dc633",
+    "published": "2026-12-11T15:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240419104918-2391.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240419104918-2391.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "3c7e4037f8862fda",
     "title": "Le PSG annonce la sortie d’une série documentaire inédite sur son double sacre européen",
     "summary": "Le Paris Saint-Germain s’apprête à faire revivre les coulisses de son double sacre européen. Ce vendredi, le club de la capitale a annoncé la sortie de « PSG : CHANGING THE GAME », une série (…)",
@@ -91,7 +125,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -183,7 +217,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -435,41 +469,6 @@
     "quality_score": 80
   },
   {
-    "slug": "0565e024fc31fd7f",
-    "title": "FC Barcelone : le mercato de la pépite Hamza Abdelkarim prend une tournure inattendue",
-    "summary": "Victime de la concurrence, et actuellement blessé, Hamza Abdelkarim (18 ans) ne joue pas assez au FC Barcelone. Une solution de sortie est envisagée pour cet hiver.Tout va bien au FC Barcelone en ce (…)",
-    "summary_short": "Victime de la concurrence, et actuellement blessé, Hamza Abdelkarim (18 ans) ne joue pas assez au FC Barcelone. Une solution de sortie est envisagée pour cet hiver.Tout va bien au FC Barcelone en ce (…)",
-    "content": "Victime de la concurrence, et actuellement blessé, Hamza Abdelkarim (18 ans) ne joue pas assez au FC Barcelone. Une solution de sortie est envisagée pour cet hiver.Tout va bien au FC Barcelone en ce (…)",
-    "paragraphs": [
-      "Victime de la concurrence, et actuellement blessé, Hamza Abdelkarim (18 ans) ne joue pas assez au FC Barcelone. Une solution de sortie est envisagée pour cet hiver.Tout va bien au FC Barcelone en ce (…)"
-    ],
-    "key_points": [
-      "Victime de la concurrence, et actuellement blessé, Hamza Abdelkarim (18 ans) ne joue pas assez au FC Barcelone.",
-      "Une solution de sortie est envisagée pour cet hiver.Tout va bien au FC Barcelone en ce (…)"
-    ],
-    "telegram_summary": "Victime de la concurrence, et actuellement blessé, Hamza Abdelkarim (18 ans) ne joue pas assez au FC Barcelone. Une solution de sortie est envisagée pour cet hiver.Tout va bien au FC Barcelone en ce (…)",
-    "link": "https://www.footmercato.net/a1667073885597054980-fc-barcelone-le-mercato-de-la-pepite-hamza-abdelkarim-prend-une-tournure-inattendue",
-    "source_url": "https://www.footmercato.net/a1667073885597054980-fc-barcelone-le-mercato-de-la-pepite-hamza-abdelkarim-prend-une-tournure-inattendue",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0565e024fc31fd7f",
-    "published": "2026-12-11T11:01:39+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "831c476d3f7e9bf6",
     "title": "Un jeudi sans défaite qui profite à l’indice UEFA français",
     "summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
@@ -669,7 +668,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -731,7 +730,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -911,6 +910,201 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "cb24753abc6f45c7",
+    "title": "Real Madrid : grosse surprise pour Rodrygo",
+    "summary": "Bonne nouvelle pour José Mourinho et le Real Madrid : Rodrygo se rapproche enfin d’un retour à la compétition. Le Brésilien de 25 ans a participé à la majeure partie de l’entraînement collectif ce (…)",
+    "summary_short": "Bonne nouvelle pour José Mourinho et le Real Madrid : Rodrygo se rapproche enfin d’un retour à la compétition. Le Brésilien de 25 ans a participé à la majeure partie de l’entraînement collectif ce (…)",
+    "content": "Bonne nouvelle pour José Mourinho et le Real Madrid : Rodrygo se rapproche enfin d’un retour à la compétition. Le Brésilien de 25 ans a participé à la majeure partie de l’entraînement collectif ce (…)",
+    "paragraphs": [
+      "Bonne nouvelle pour José Mourinho et le Real Madrid : Rodrygo se rapproche enfin d’un retour à la compétition. Le Brésilien de 25 ans a participé à la majeure partie de l’entraînement collectif ce (…)"
+    ],
+    "key_points": [
+      "Bonne nouvelle pour José Mourinho et le Real Madrid : Rodrygo se rapproche enfin d’un retour à la compétition.",
+      "Le Brésilien de 25 ans a participé à la majeure partie de l’entraînement collectif ce (…)"
+    ],
+    "telegram_summary": "Bonne nouvelle pour José Mourinho et le Real Madrid : Rodrygo se rapproche enfin d’un retour à la compétition. Le Brésilien de 25 ans a participé à la majeure partie de l’entraînement collectif ce (…)",
+    "link": "https://www.footmercato.net/a4575332619017363851-real-madrid-grosse-surprise-pour-rodrygo",
+    "source_url": "https://www.footmercato.net/a4575332619017363851-real-madrid-grosse-surprise-pour-rodrygo",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb24753abc6f45c7",
+    "published": "2026-12-11T15:32:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodrygo-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodrygo-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "a0979afd8d70560c",
+    "title": "Paris FC : grande nouveauté annoncée pour le derby face au PSG",
+    "summary": "Le Paris FC s'apprête à défier le PSG avec une grande nouveauté.",
+    "summary_short": "Le Paris FC s'apprête à défier le PSG avec une grande nouveauté.",
+    "content": "Le Paris FC s'apprête à défier le PSG avec une grande nouveauté.",
+    "paragraphs": [
+      "Le Paris FC s'apprête à défier le PSG avec une grande nouveauté."
+    ],
+    "key_points": [
+      "Le Paris FC s'apprête à défier le PSG avec une grande nouveauté."
+    ],
+    "telegram_summary": "Le Paris FC s'apprête à défier le PSG avec une grande nouveauté.",
+    "link": "https://www.onzemondial.com/ligue-1/paris-fc-grande-nouveaute-annoncee-pour-le-derby-face-au-psg-1014714",
+    "source_url": "https://www.onzemondial.com/ligue-1/paris-fc-grande-nouveaute-annoncee-pour-le-derby-face-au-psg-1014714",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0979afd8d70560c",
+    "published": "2026-12-11T15:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014714/412462/1200-L-paris-fc-grande-nouveaut-annonce-pour-le-derby-face-au-psg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014714/412462/1200-L-paris-fc-grande-nouveaut-annonce-pour-le-derby-face-au-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "4ac3814ed7b7161c",
+    "title": "PSG : Nom, date de sortie, plateforme... le PSG annonce la diffusion prochaine de son docu-série sur le back-to-back",
+    "summary": "Le documentaire appelé PSG - Changing The Game, qui sera diffusé à partir du 29 janvier 2027 sur Disney+, retracera les deux sacres du club de la capitale en Ligue des Champions.",
+    "summary_short": "Le documentaire appelé PSG - Changing The Game, qui sera diffusé à partir du 29 janvier 2027 sur Disney+, retracera les deux sacres du club de la capitale en Ligue des Champions.",
+    "content": "Le documentaire appelé PSG - Changing The Game, qui sera diffusé à partir du 29 janvier 2027 sur Disney+, retracera les deux sacres du club de la capitale en Ligue des Champions.",
+    "paragraphs": [
+      "Le documentaire appelé PSG - Changing The Game, qui sera diffusé à partir du 29 janvier 2027 sur Disney+, retracera les deux sacres du club de la capitale en Ligue des Champions."
+    ],
+    "key_points": [
+      "Le documentaire appelé PSG - Changing The Game, qui sera diffusé à partir du 29 janvier 2027 sur Disney+, retracera les deux sacres du club de la capitale en Ligue des Champions."
+    ],
+    "telegram_summary": "Le documentaire appelé PSG - Changing The Game, qui sera diffusé à partir du 29 janvier 2027 sur Disney+, retracera les deux sacres du club de la capitale en Ligue des Champions.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-nom-date-de-sortie-plateforme-le-psg-annonce-la-diffusion-prochaine-de-son-docu-serie-sur-le-back-to-back-548823.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-nom-date-de-sortie-plateforme-le-psg-annonce-la-diffusion-prochaine-de-son-docu-serie-sur-le-back-to-back-548823.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ac3814ed7b7161c",
+    "published": "2026-12-11T15:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250601230451-3360.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250601230451-3360.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5891d4e789c9fff3",
+    "title": "Le PSG sort sa série sur le back-to-back !",
+    "summary": "Le club de la capitale a annoncé la sortie d'une série-documentaire sur l'exploit sportif accompli par les hommes de Luis Enrique.",
+    "summary_short": "Le club de la capitale a annoncé la sortie d'une série-documentaire sur l'exploit sportif accompli par les hommes de Luis Enrique.",
+    "content": "Le club de la capitale a annoncé la sortie d'une série-documentaire sur l'exploit sportif accompli par les hommes de Luis Enrique.",
+    "paragraphs": [
+      "Le club de la capitale a annoncé la sortie d'une série-documentaire sur l'exploit sportif accompli par les hommes de Luis Enrique."
+    ],
+    "key_points": [
+      "Le club de la capitale a annoncé la sortie d'une série-documentaire sur l'exploit sportif accompli par les hommes de Luis Enrique."
+    ],
+    "telegram_summary": "Le club de la capitale a annoncé la sortie d'une série-documentaire sur l'exploit sportif accompli par les hommes de Luis Enrique.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/le-psg-sort-sa-serie-sur-le-back-to-back-1014820",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-psg-sort-sa-serie-sur-le-back-to-back-1014820",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5891d4e789c9fff3",
+    "published": "2026-12-11T15:12:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014820/412491/1200-L-le-psg-sort-sa-srie-sur-le-back-to-back.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014820/412491/1200-L-le-psg-sort-sa-srie-sur-le-back-to-back.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "395c9eea74d72869",
+    "title": "Le rappeur SDM va commenter la Ligue 1",
+    "summary": "Grand fan de foot et en particulier du PSG, SDM sera au cœur du dispositif de Ligue1+ ce week-end alors que son club favori affrontera le Paris FC dans un derby opposant le premier du championnat au (…)",
+    "summary_short": "Grand fan de foot et en particulier du PSG, SDM sera au cœur du dispositif de Ligue1+ ce week-end alors que son club favori affrontera le Paris FC dans un derby opposant le premier du championnat au (…)",
+    "content": "Grand fan de foot et en particulier du PSG, SDM sera au cœur du dispositif de Ligue1+ ce week-end alors que son club favori affrontera le Paris FC dans un derby opposant le premier du championnat au (…)",
+    "paragraphs": [
+      "Grand fan de foot et en particulier du PSG, SDM sera au cœur du dispositif de Ligue1+ ce week-end alors que son club favori affrontera le Paris FC dans un derby opposant le premier du championnat au (…)"
+    ],
+    "key_points": [
+      "Grand fan de foot et en particulier du PSG, SDM sera au cœur du dispositif de Ligue1+ ce week-end alors que son club favori affrontera le Paris FC dans un derby opposant le premier du championnat au (…)"
+    ],
+    "telegram_summary": "Grand fan de foot et en particulier du PSG, SDM sera au cœur du dispositif de Ligue1+ ce week-end alors que son club favori affrontera le Paris FC dans un derby opposant le premier du championnat au (…)",
+    "link": "https://www.footmercato.net/a4038481074357445131-le-rappeur-sdm-va-commenter-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a4038481074357445131-le-rappeur-sdm-va-commenter-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=395c9eea74d72869",
+    "published": "2026-12-11T15:11:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo603725-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo603725-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "4add7e68172716ba",
@@ -1437,7 +1631,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1563,7 +1757,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1620,7 +1814,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1767,74 +1961,6 @@
     "quality_score": 80
   },
   {
-    "slug": "b07ec037250388cc",
-    "title": "Amical : Le PSG devrait défier ce cador de Premier League dans une enceinte totalement démesurée l'été prochain",
-    "summary": "D'après les informations de The Athletic, le PSG et Manchester United devraient s'affronter dans un match amical la saison prochaine au Vietnam.",
-    "summary_short": "D'après les informations de The Athletic, le PSG et Manchester United devraient s'affronter dans un match amical la saison prochaine au Vietnam.",
-    "content": "D'après les informations de The Athletic, le PSG et Manchester United devraient s'affronter dans un match amical la saison prochaine au Vietnam.",
-    "paragraphs": [
-      "D'après les informations de The Athletic, le PSG et Manchester United devraient s'affronter dans un match amical la saison prochaine au Vietnam."
-    ],
-    "key_points": [
-      "D'après les informations de The Athletic, le PSG et Manchester United devraient s'affronter dans un match amical la saison prochaine au Vietnam."
-    ],
-    "telegram_summary": "D'après les informations de The Athletic, le PSG et Manchester United devraient s'affronter dans un match amical la saison prochaine au Vietnam.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-amical-le-psg-devrait-defier-ce-cador-de-premier-league-dans-une-enceinte-totalement-demesuree-l-ete-prochain-548800.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-amical-le-psg-devrait-defier-ce-cador-de-premier-league-dans-une-enceinte-totalement-demesuree-l-ete-prochain-548800.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b07ec037250388cc",
-    "published": "2026-12-11T13:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230918081453-3663.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230918081453-3663.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "99ef3a232fb7e937",
-    "title": "Youth League : Le PSG, le LOSC et le RC Lens connaissent leur adversaire pour les 16èmes de finale",
-    "summary": "Le Paris Saint-Germain, le Lille OSC et le Racing Club de Lens, tous les trois qualifiés pour les 16èmes de finale de Youth League, connaissent leur futur adversaire.",
-    "summary_short": "Le Paris Saint-Germain, le Lille OSC et le Racing Club de Lens, tous les trois qualifiés pour les 16èmes de finale de Youth League, connaissent leur futur adversaire.",
-    "content": "Le Paris Saint-Germain, le Lille OSC et le Racing Club de Lens, tous les trois qualifiés pour les 16èmes de finale de Youth League, connaissent leur futur adversaire.",
-    "paragraphs": [
-      "Le Paris Saint-Germain, le Lille OSC et le Racing Club de Lens, tous les trois qualifiés pour les 16èmes de finale de Youth League, connaissent leur futur adversaire."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain, le Lille OSC et le Racing Club de Lens, tous les trois qualifiés pour les 16èmes de finale de Youth League, connaissent leur futur adversaire."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain, le Lille OSC et le Racing Club de Lens, tous les trois qualifiés pour les 16èmes de finale de Youth League, connaissent leur futur adversaire.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-youth-league-le-psg-le-losc-et-le-rc-lens-connaissent-leur-adversaire-pour-les-16emes-de-finale-548799.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-youth-league-le-psg-le-losc-et-le-rc-lens-connaissent-leur-adversaire-pour-les-16emes-de-finale-548799.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=99ef3a232fb7e937",
-    "published": "2026-12-11T13:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221031175321-1844.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221031175321-1844.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "efe0c4bcbfc4a1a4",
     "title": "PSG : Luis Enrique vole au secours de Maghnes Akliouche mais…",
     "summary": "En difficulté ces dernières semaines et remplacé dès la mi-temps face à Aston Villa, Maghnes Akliouche traverse une période délicate. Interrogé sur son cas avant le derby contre le Paris FC, Luis (…)",
@@ -1884,7 +2010,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T15:10:01.936425+00:00"
+      "checked_at": "2026-12-11T15:41:47.496285+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2161,109 +2287,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8af063919934cd5e",
-    "title": "Maroc : l’immense regret de Nayef Aguerd",
-    "summary": "Demi-finaliste de la Coupe du Monde 2022 avec le Maroc, Nayef Aguerd n’a malheureusement pas pu participer à l’édition 2026 en raison de ses problèmes physiques. Aujourd’hui de retour à son meilleur (…)",
-    "summary_short": "Demi-finaliste de la Coupe du Monde 2022 avec le Maroc, Nayef Aguerd n’a malheureusement pas pu participer à l’édition 2026 en raison de ses problèmes physiques. Aujourd’hui de retour à son meilleur (…)",
-    "content": "Demi-finaliste de la Coupe du Monde 2022 avec le Maroc, Nayef Aguerd n’a malheureusement pas pu participer à l’édition 2026 en raison de ses problèmes physiques. Aujourd’hui de retour à son meilleur (…)",
-    "paragraphs": [
-      "Demi-finaliste de la Coupe du Monde 2022 avec le Maroc, Nayef Aguerd n’a malheureusement pas pu participer à l’édition 2026 en raison de ses problèmes physiques. Aujourd’hui de retour à son meilleur (…)"
-    ],
-    "key_points": [
-      "Demi-finaliste de la Coupe du Monde 2022 avec le Maroc, Nayef Aguerd n’a malheureusement pas pu participer à l’édition 2026 en raison de ses problèmes physiques.",
-      "Aujourd’hui de retour à son meilleur (…)"
-    ],
-    "telegram_summary": "Demi-finaliste de la Coupe du Monde 2022 avec le Maroc, Nayef Aguerd n’a malheureusement pas pu participer à l’édition 2026 en raison de ses problèmes physiques. Aujourd’hui de retour à son meilleur (…)",
-    "link": "https://www.footmercato.net/a7792186357134132563-maroc-limmense-regret-de-nayef-aguerd",
-    "source_url": "https://www.footmercato.net/a7792186357134132563-maroc-limmense-regret-de-nayef-aguerd",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8af063919934cd5e",
-    "published": "2026-12-11T12:15:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-10-17t143549-620.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2025-10-17t143549-620.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "5ebde16c76e8672f",
-    "title": "« J’ai bu 70 bières en une soirée, j’ai voulu me jeter du 17e étage » : les terribles révélations de Fredy Guarín sur son alcoolisme",
-    "summary": "Ancien joueur de Saint-Etienne passé ensuite par Porto ou l’Inter Milan, Fredy Guarin s’est confié à la Gazzetta dello Sport sur l’impact négatif de l’alcool dans sa vie. L’ancien international (…)",
-    "summary_short": "Ancien joueur de Saint-Etienne passé ensuite par Porto ou l’Inter Milan, Fredy Guarin s’est confié à la Gazzetta dello Sport sur l’impact négatif de l’alcool dans sa vie. L’ancien international (…)",
-    "content": "Ancien joueur de Saint-Etienne passé ensuite par Porto ou l’Inter Milan, Fredy Guarin s’est confié à la Gazzetta dello Sport sur l’impact négatif de l’alcool dans sa vie. L’ancien international (…)",
-    "paragraphs": [
-      "Ancien joueur de Saint-Etienne passé ensuite par Porto ou l’Inter Milan, Fredy Guarin s’est confié à la Gazzetta dello Sport sur l’impact négatif de l’alcool dans sa vie. L’ancien international (…)"
-    ],
-    "key_points": [
-      "Ancien joueur de Saint-Etienne passé ensuite par Porto ou l’Inter Milan, Fredy Guarin s’est confié à la Gazzetta dello Sport sur l’impact négatif de l’alcool dans sa vie."
-    ],
-    "telegram_summary": "Ancien joueur de Saint-Etienne passé ensuite par Porto ou l’Inter Milan, Fredy Guarin s’est confié à la Gazzetta dello Sport sur l’impact négatif de l’alcool dans sa vie. L’ancien international (…)",
-    "link": "https://www.footmercato.net/a7823043113807389315-jai-bu-70-bieres-en-une-soiree-jai-voulu-me-jeter-du-17e-etage-les-terribles-revelations-de-fredy-guarin-sur-lalcoolisme",
-    "source_url": "https://www.footmercato.net/a7823043113807389315-jai-bu-70-bieres-en-une-soiree-jai-voulu-me-jeter-du-17e-etage-les-terribles-revelations-de-fredy-guarin-sur-lalcoolisme",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5ebde16c76e8672f",
-    "published": "2026-12-11T11:42:15+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/freddy-guarin.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/freddy-guarin.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b829ffc36b2648f1",
-    "title": "Barça : renfort, défenseur central... l'énorme mise au point de Laporta avant le mercato d'hiver",
-    "summary": "Joan Laporta s'est exprimé sur le mercato d'hiver qui se prépare au Barça, avec plusieurs rumeurs dans les tuyaux.",
-    "summary_short": "Joan Laporta s'est exprimé sur le mercato d'hiver qui se prépare au Barça, avec plusieurs rumeurs dans les tuyaux.",
-    "content": "Joan Laporta s'est exprimé sur le mercato d'hiver qui se prépare au Barça, avec plusieurs rumeurs dans les tuyaux.",
-    "paragraphs": [
-      "Joan Laporta s'est exprimé sur le mercato d'hiver qui se prépare au Barça, avec plusieurs rumeurs dans les tuyaux."
-    ],
-    "key_points": [
-      "Joan Laporta s'est exprimé sur le mercato d'hiver qui se prépare au Barça, avec plusieurs rumeurs dans les tuyaux."
-    ],
-    "telegram_summary": "Joan Laporta s'est exprimé sur le mercato d'hiver qui se prépare au Barça, avec plusieurs rumeurs dans les tuyaux.",
-    "link": "https://www.onzemondial.com/liga/barca-renfort-defenseur-central-lenorme-mise-au-point-de-laporta-avant-le-mercato-dhiver-1014674",
-    "source_url": "https://www.onzemondial.com/liga/barca-renfort-defenseur-central-lenorme-mise-au-point-de-laporta-avant-le-mercato-dhiver-1014674",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b829ffc36b2648f1",
-    "published": "2026-12-11T11:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014674/412454/1200-L-bara-renfort-dfenseur-central-l-norme-mise-au-point-de-laporta-avant-le-mercato-d-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014674/412454/1200-L-bara-renfort-dfenseur-central-l-norme-mise-au-point-de-laporta-avant-le-mercato-d-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
