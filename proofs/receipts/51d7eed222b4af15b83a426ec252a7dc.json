@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-97edfc73eb8f89ed:UNDER_35",
+    "recorded_at_utc": "2026-12-11T00:16:47+00:00",
+    "kickoff_utc": "2026-12-12T20:00:00+00:00",
+    "fixture": {
+      "home_team": "CODM Meknès",
+      "away_team": "Raja Club Athletic",
+      "league": "Botola Pro"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "038c8f1262e6137bf44a7d302e1afabcd145f31fefc38e1a6a3628aab567b6e3"
+}

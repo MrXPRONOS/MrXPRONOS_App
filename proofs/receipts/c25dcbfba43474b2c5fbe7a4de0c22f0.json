@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-5a19ee8df55fb5d6:UNDER_35",
+    "recorded_at_utc": "2026-12-11T00:16:47+00:00",
+    "kickoff_utc": "2026-12-12T13:45:00+00:00",
+    "fixture": {
+      "home_team": "Le Puy-en-Velay",
+      "away_team": "FC Rouen",
+      "league": "Ligue 3"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "18574a5b5ca0ab49ed46c562cb1bd6d4c2a32a63a7aaf1deebd36f67183a3552"
+}

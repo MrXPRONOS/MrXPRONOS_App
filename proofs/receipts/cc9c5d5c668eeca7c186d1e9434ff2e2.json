@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-fd388d997348a12e:1X",
+    "recorded_at_utc": "2026-12-11T00:16:47+00:00",
+    "kickoff_utc": "2026-12-12T17:00:00+00:00",
+    "fixture": {
+      "home_team": "FC Zürich",
+      "away_team": "Grasshopper Club Zürich",
+      "league": "Super League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 80.0,
+      "odds": 1.556,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "879149942856bb0f89f9af3e5c473ee851b1cc6360a3f4af2367b518a1e5b004"
+}
