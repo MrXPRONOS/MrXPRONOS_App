@@ -96,7 +96,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T05:10:33.702102+00:00"
+      "checked_at": "2026-12-11T05:40:16.030841+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -471,7 +471,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T05:10:33.702102+00:00"
+      "checked_at": "2026-12-11T05:40:16.030841+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -675,7 +675,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T05:10:33.702102+00:00"
+      "checked_at": "2026-12-11T05:40:16.030841+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -737,7 +737,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T05:10:33.702102+00:00"
+      "checked_at": "2026-12-11T05:40:16.030841+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -934,7 +934,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-11T05:02:53+00:00",
+    "published": "2026-12-11T05:37:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -951,6 +951,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "2a888de3df8a36fc",
+    "title": "Mercato - Barça : grosse décision déjà prise pour le crack Tunkara",
+    "summary": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
+    "summary_short": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
+    "content": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
+    "paragraphs": [
+      "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça."
+    ],
+    "key_points": [
+      "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça."
+    ],
+    "telegram_summary": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/mercato-barca-grosse-decision-deja-prise-pour-le-crack-tunkara-1014569",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/mercato-barca-grosse-decision-deja-prise-pour-le-crack-tunkara-1014569",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2a888de3df8a36fc",
+    "published": "2026-12-11T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014569/412428/1200-L-mercato-bara-grosse-dcision-dj-prise-pour-le-crack-tunkara.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014569/412428/1200-L-mercato-bara-grosse-dcision-dj-prise-pour-le-crack-tunkara.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "2f3a00db37fd29a0",
@@ -1108,7 +1142,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T05:10:33.702102+00:00"
+      "checked_at": "2026-12-11T05:40:16.030841+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1372,7 +1406,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T05:10:33.702102+00:00"
+      "checked_at": "2026-12-11T05:40:16.030841+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2191,40 +2225,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "8393b1b5048c047d",
-    "title": "OM : Jeffrey de Lange tire les enseignements du nul face au Celta Vigo et se tourne déjà vers l'OL",
-    "summary": "Jeffrey de Lange s'est exprimé au micro de Canal+.",
-    "summary_short": "Jeffrey de Lange s'est exprimé au micro de Canal+.",
-    "content": "Jeffrey de Lange s'est exprimé au micro de Canal+.",
-    "paragraphs": [
-      "Jeffrey de Lange s'est exprimé au micro de Canal+."
-    ],
-    "key_points": [
-      "Jeffrey de Lange s'est exprimé au micro de Canal+."
-    ],
-    "telegram_summary": "Jeffrey de Lange s'est exprimé au micro de Canal+.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-jeffrey-de-lange-tire-les-enseignements-du-nul-face-au-celta-vigo-et-se-tourne-deja-vers-l-ol-548726.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-jeffrey-de-lange-tire-les-enseignements-du-nul-face-au-celta-vigo-et-se-tourne-deja-vers-l-ol-548726.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8393b1b5048c047d",
-    "published": "2026-12-10T20:19:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261118084633-2493.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261118084633-2493.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
