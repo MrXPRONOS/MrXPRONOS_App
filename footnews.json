@@ -86,7 +86,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -258,7 +258,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -547,73 +547,6 @@
     "quality_score": 80
   },
   {
-    "slug": "7c7ccf61a15bfed5",
-    "title": "Real Madrid : José Mourinho s’enflamme pour Jude Bellingham",
-    "summary": "Depuis son arrivée sur le banc du Real Madrid, José Mourinho a fait de Jude Bellingham l’un des éléments incontournables de son dispositif. Le technicien portugais, qui entretient une relation (…)",
-    "summary_short": "Depuis son arrivée sur le banc du Real Madrid, José Mourinho a fait de Jude Bellingham l’un des éléments incontournables de son dispositif. Le technicien portugais, qui entretient une relation (…)",
-    "content": "Depuis son arrivée sur le banc du Real Madrid, José Mourinho a fait de Jude Bellingham l’un des éléments incontournables de son dispositif. Le technicien portugais, qui entretient une relation (…)",
-    "paragraphs": [
-      "Depuis son arrivée sur le banc du Real Madrid, José Mourinho a fait de Jude Bellingham l’un des éléments incontournables de son dispositif. Le technicien portugais, qui entretient une relation (…)"
-    ],
-    "key_points": [
-      "Depuis son arrivée sur le banc du Real Madrid, José Mourinho a fait de Jude Bellingham l’un des éléments incontournables de son dispositif.",
-      "Le technicien portugais, qui entretient une relation (…)"
-    ],
-    "telegram_summary": "Depuis son arrivée sur le banc du Real Madrid, José Mourinho a fait de Jude Bellingham l’un des éléments incontournables de son dispositif. Le technicien portugais, qui entretient une relation (…)",
-    "link": "https://www.footmercato.net/a807628407092271658-real-madrid-jose-mourinho-senflamme-pour-jude-bellingham",
-    "source_url": "https://www.footmercato.net/a807628407092271658-real-madrid-jose-mourinho-senflamme-pour-jude-bellingham",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c7ccf61a15bfed5",
-    "published": "2026-12-10T22:49:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bellingham2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bellingham2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50739936",
-      "url": "https://www.espn.com/soccer/story/_/id/50739936/jude-bellingham-jose-mourinho-real-madrid",
-      "published": "2026-12-10T09:57:56Z",
-      "score": 0.545,
-      "matched_terms": [
-        "bellingham",
-        "jose",
-        "jude",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Jude Bellingham"
-      ],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "feabac98fe807aa2",
     "title": "Mondial U17: battue par l’Italie, la France jouera la troisième place face au Sénégal",
     "summary": "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17. Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal.",
@@ -775,7 +708,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -837,7 +770,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1034,7 +967,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-11T10:08:37+00:00",
+    "published": "2026-12-11T10:36:21+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -1051,6 +984,132 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "d7a0524830647c9a",
+    "title": "Marseille : Jeffrey De Lange, le bouche-trou devenu dernier rempart indiscutable de l’OM",
+    "summary": "Et si c'était lui, le meilleur gardien de Ligue 1 ?",
+    "summary_short": "Et si c'était lui, le meilleur gardien de Ligue 1 ?",
+    "content": "Et si c'était lui, le meilleur gardien de Ligue 1 ?",
+    "paragraphs": [
+      "Et si c'était lui, le meilleur gardien de Ligue 1 ?"
+    ],
+    "key_points": [
+      "Et si c'était lui, le meilleur gardien de Ligue 1 ?"
+    ],
+    "telegram_summary": "Et si c'était lui, le meilleur gardien de Ligue 1 ?",
+    "link": "https://www.sofoot.com/articles/marseille-jeffrey-de-lange-le-bouche-trou-devenu-dernier-rempart-indiscutable-de-lom",
+    "source_url": "https://www.sofoot.com/articles/marseille-jeffrey-de-lange-le-bouche-trou-devenu-dernier-rempart-indiscutable-de-lom",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7a0524830647c9a",
+    "published": "2026-12-11T10:30:59+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11110500/15552179-e1796983575610.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11110500/15552179-e1796983575610.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "d79e1cc26837e772",
+    "title": "PSG : la déclaration amusante d’Éric Cantona sur Luis Enrique",
+    "summary": "Marseillais de naissance, Éric Cantona n’a jamais caché son attachement à la cité phocéenne. Présent à Barcelone ce jeudi pour présenter son documentaire La Retirada, qui retrace l’exil de ses (…)",
+    "summary_short": "Marseillais de naissance, Éric Cantona n’a jamais caché son attachement à la cité phocéenne. Présent à Barcelone ce jeudi pour présenter son documentaire La Retirada, qui retrace l’exil de ses (…)",
+    "content": "Marseillais de naissance, Éric Cantona n’a jamais caché son attachement à la cité phocéenne. Présent à Barcelone ce jeudi pour présenter son documentaire La Retirada, qui retrace l’exil de ses (…)",
+    "paragraphs": [
+      "Marseillais de naissance, Éric Cantona n’a jamais caché son attachement à la cité phocéenne. Présent à Barcelone ce jeudi pour présenter son documentaire La Retirada, qui retrace l’exil de ses (…)"
+    ],
+    "key_points": [
+      "Marseillais de naissance, Éric Cantona n’a jamais caché son attachement à la cité phocéenne.",
+      "Présent à Barcelone ce jeudi pour présenter son documentaire La Retirada, qui retrace l’exil de ses (…)"
+    ],
+    "telegram_summary": "Marseillais de naissance, Éric Cantona n’a jamais caché son attachement à la cité phocéenne. Présent à Barcelone ce jeudi pour présenter son documentaire La Retirada, qui retrace l’exil de ses (…)",
+    "link": "https://www.footmercato.net/a7615599054937699232-psg-la-declaration-amusante-deric-cantona-sur-luis-enrique",
+    "source_url": "https://www.footmercato.net/a7615599054937699232-psg-la-declaration-amusante-deric-cantona-sur-luis-enrique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d79e1cc26837e772",
+    "published": "2026-12-11T10:23:49+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cantona.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cantona.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "1a493eb07efd3fcf",
+    "title": "AS Monaco : Filipe Luis se prononce sur le statut de favori des Monégasques en Ligue Conférence",
+    "summary": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
+    "summary_short": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
+    "content": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
+    "paragraphs": [
+      "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton."
+    ],
+    "key_points": [
+      "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton."
+    ],
+    "telegram_summary": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-se-prononce-sur-le-statut-de-favori-des-monegasques-en-ligue-conference-548782.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-se-prononce-sur-le-statut-de-favori-des-monegasques-en-ligue-conference-548782.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a493eb07efd3fcf",
+    "published": "2026-12-11T10:17:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164057-3818.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164057-3818.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "27fbb2183d85d896",
@@ -1362,16 +1421,16 @@
   {
     "slug": "42d732433d7de8d3",
     "title": "Le PSG fait rêver Michael Olise, l’Europe s’incline devant le Real de Mourinho",
-    "summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "summary_short": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "content": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho impressionne l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les (…)",
+    "summary_short": "Michael Olise est sous le charme du PSG, le Real de Mourinho impressionne l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les (…)",
+    "content": "Michael Olise est sous le charme du PSG, le Real de Mourinho impressionne l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les (…)",
     "paragraphs": [
-      "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
+      "Michael Olise est sous le charme du PSG, le Real de Mourinho impressionne l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les (…)"
     ],
     "key_points": [
-      "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
+      "Michael Olise est sous le charme du PSG, le Real de Mourinho impressionne l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les (…)"
     ],
-    "telegram_summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho stupéfait l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
+    "telegram_summary": "Michael Olise est sous le charme du PSG, le Real de Mourinho impressionne l’Europe et Kevin De Bruyne proche de retourner dans le Bénélux, retrouvez dans votre revue de presse Foot Mercato les (…)",
     "link": "https://www.footmercato.net/a4292606437330501618-le-psg-fait-rever-michael-olise-leurope-sincline-devant-le-real-de-mourinho",
     "source_url": "https://www.footmercato.net/a4292606437330501618-le-psg-fait-rever-michael-olise-leurope-sincline-devant-le-real-de-mourinho",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42d732433d7de8d3",
@@ -1415,7 +1474,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1664,40 +1723,6 @@
     "quality_score": 82
   },
   {
-    "slug": "cfd7952e49055002",
-    "title": "OM : le geste fort de McCourt en vue de l'audition devant la DNCG",
-    "summary": "Frank McCourt se présentera bien devant la DNCG avec la délégation de l'OM pour un rendez-vous décisif.",
-    "summary_short": "Frank McCourt se présentera bien devant la DNCG avec la délégation de l'OM pour un rendez-vous décisif.",
-    "content": "Frank McCourt se présentera bien devant la DNCG avec la délégation de l'OM pour un rendez-vous décisif.",
-    "paragraphs": [
-      "Frank McCourt se présentera bien devant la DNCG avec la délégation de l'OM pour un rendez-vous décisif."
-    ],
-    "key_points": [
-      "Frank McCourt se présentera bien devant la DNCG avec la délégation de l'OM pour un rendez-vous décisif."
-    ],
-    "telegram_summary": "Frank McCourt se présentera bien devant la DNCG avec la délégation de l'OM pour un rendez-vous décisif.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-geste-fort-de-mccourt-en-vue-de-laudition-devant-la-dncg-1014654",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-geste-fort-de-mccourt-en-vue-de-laudition-devant-la-dncg-1014654",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cfd7952e49055002",
-    "published": "2026-12-11T08:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014654/412449/1200-L-om-le-geste-fort-de-mccourt-en-vue-de-l-audition-devant-la-dncg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014654/412449/1200-L-om-le-geste-fort-de-mccourt-en-vue-de-l-audition-devant-la-dncg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "aa3bebba7112b3c6",
     "title": "La stat encourageante pour les clubs français en Ligue Europa",
     "summary": "À deux journées de la fin de la phase de ligue de la Ligue Europa, les trois représentants français peuvent encore espérer poursuivre leur aventure européenne. Selon les projections de l’outil (…)",
@@ -1820,7 +1845,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2221,7 +2246,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T10:10:27.933120+00:00"
+      "checked_at": "2026-12-11T10:40:26.682689+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2262,39 +2287,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "2a888de3df8a36fc",
-    "title": "Mercato - Barça : grosse décision déjà prise pour le crack Tunkara",
-    "summary": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
-    "summary_short": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
-    "content": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
-    "paragraphs": [
-      "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça."
-    ],
-    "key_points": [
-      "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça."
-    ],
-    "telegram_summary": "Courtisé par plusieurs grands clubs européens, Ebrima Tunkara devrait prochainement faire l'objet d'un nouveau contrat pour sécuriser son avenir au Barça.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/mercato-barca-grosse-decision-deja-prise-pour-le-crack-tunkara-1014569",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/mercato-barca-grosse-decision-deja-prise-pour-le-crack-tunkara-1014569",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2a888de3df8a36fc",
-    "published": "2026-12-11T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014569/412428/1200-L-mercato-bara-grosse-dcision-dj-prise-pour-le-crack-tunkara.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014569/412428/1200-L-mercato-bara-grosse-dcision-dj-prise-pour-le-crack-tunkara.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
