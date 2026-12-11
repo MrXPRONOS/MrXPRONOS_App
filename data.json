@@ -9615,12 +9615,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 1,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -9718,7 +9718,12 @@
       "generated_at": "2026-12-10T00:07:02.486081+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-11T04:26:14.084268+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-11T20:21:25.915193+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:213780",
@@ -12972,7 +12977,8 @@
       "bsd:656628:UNDER_35:2026-12-10T00:30:00+00:00",
       "bsd:601235:1X:2026-12-10T17:45:00+00:00",
       "bsd:601275:1X:2026-12-10T17:45:00+00:00",
-      "bsd:601284:1X:2026-12-10T17:45:00+00:00"
+      "bsd:601284:1X:2026-12-10T17:45:00+00:00",
+      "bsd:604272:UNDER_35:2026-12-11T15:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
@@ -12992,12 +12998,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 202,
-        "wins": 168,
-        "sum_pred": 160.6320000000001,
+        "n": 203,
+        "wins": 169,
+        "sum_pred": 161.4560000000001,
         "penalty": 0.0,
-        "hit_rate": 0.831683,
-        "average_predicted": 0.795208
+        "hit_rate": 0.832512,
+        "average_predicted": 0.79535
       },
       "OVER_15": {
         "n": 109,
@@ -13050,16 +13056,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 312,
-        "wins": 254,
-        "sum_pred": 246.18500000000003,
+        "n": 313,
+        "wins": 255,
+        "sum_pred": 247.00900000000004,
         "penalty": 0.0,
-        "hit_rate": 0.814103,
-        "average_predicted": 0.789054
+        "hit_rate": 0.814696,
+        "average_predicted": 0.789166
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-11T16:22:10.875204+00:00",
+    "last_added": 1,
+    "updated_at": "2026-12-11T20:21:25.915193+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -14129,12 +14135,12 @@
         "average_predicted": 0.815
       },
       "Angolan Girabola League|UNDER_35": {
-        "n": 1,
-        "wins": 1,
-        "sum_pred": 0.828,
+        "n": 2,
+        "wins": 2,
+        "sum_pred": 1.6520000000000001,
         "penalty": 0.0,
         "hit_rate": 1.0,
-        "average_predicted": 0.828
+        "average_predicted": 0.826
       },
       "UEFA Champions League|1X": {
         "n": 1,
@@ -66366,14 +66372,14 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-11T16:22:10.875204+00:00",
-    "checked": 4,
-    "settled": 0,
-    "pending": 4,
-    "h4": 0,
+    "updated_at": "2026-12-11T20:21:25.915193+00:00",
+    "checked": 1,
+    "settled": 1,
+    "pending": 0,
+    "h4": 1,
     "h8": 0,
-    "fallback": 4,
-    "detail_hits": 3,
+    "fallback": 0,
+    "detail_hits": 0,
     "reconciled_finished": 0
   }
 }
