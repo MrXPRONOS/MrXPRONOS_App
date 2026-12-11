@@ -330,7 +330,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T12:40:27.326872+00:00"
+      "checked_at": "2026-12-11T13:10:36.274949+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -409,106 +409,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "64d59eab692ade2c",
-    "title": "Bournemouth : Amine Adli se casse une dent en marquant",
-    "summary": "Amine Adli aura payé de sa personne pour inscrire son but face au Viktoria Plzeň, jeudi soir en Ligue Europa. Lors de la défaite de Bournemouth face à la formation tchèque (2-3), l’international (…)",
-    "summary_short": "Amine Adli aura payé de sa personne pour inscrire son but face au Viktoria Plzeň, jeudi soir en Ligue Europa. Lors de la défaite de Bournemouth face à la formation tchèque (2-3), l’international (…)",
-    "content": "Amine Adli aura payé de sa personne pour inscrire son but face au Viktoria Plzeň, jeudi soir en Ligue Europa. Lors de la défaite de Bournemouth face à la formation tchèque (2-3), l’international (…)",
-    "paragraphs": [
-      "Amine Adli aura payé de sa personne pour inscrire son but face au Viktoria Plzeň, jeudi soir en Ligue Europa. Lors de la défaite de Bournemouth face à la formation tchèque (2-3), l’international (…)"
-    ],
-    "key_points": [
-      "Amine Adli aura payé de sa personne pour inscrire son but face au Viktoria Plzeň, jeudi soir en Ligue Europa.",
-      "Lors de la défaite de Bournemouth face à la formation tchèque (2-3), l’international (…)"
-    ],
-    "telegram_summary": "Amine Adli aura payé de sa personne pour inscrire son but face au Viktoria Plzeň, jeudi soir en Ligue Europa. Lors de la défaite de Bournemouth face à la formation tchèque (2-3), l’international (…)",
-    "link": "https://www.footmercato.net/a8537075996675736618-bournemouth-amine-adli-se-casse-une-dent-en-marquant",
-    "source_url": "https://www.footmercato.net/a8537075996675736618-bournemouth-amine-adli-se-casse-une-dent-en-marquant",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64d59eab692ade2c",
-    "published": "2026-12-11T08:52:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour787236-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour787236-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c508c49677702477",
-    "title": "Juventus : la réponse de Randal Kolo Muani après la polémique",
-    "summary": "Double buteur hier en Ligue Europa avec la Juventus, Randal Kolo Muani retrouve des sensations. La polémique de son carton rouge à Côme est maintenant derrière lui.La Juventus a fait un grand pas vers (…)",
-    "summary_short": "Double buteur hier en Ligue Europa avec la Juventus, Randal Kolo Muani retrouve des sensations. La polémique de son carton rouge à Côme est maintenant derrière lui.La Juventus a fait un grand pas vers (…)",
-    "content": "Double buteur hier en Ligue Europa avec la Juventus, Randal Kolo Muani retrouve des sensations. La polémique de son carton rouge à Côme est maintenant derrière lui.La Juventus a fait un grand pas vers (…)",
-    "paragraphs": [
-      "Double buteur hier en Ligue Europa avec la Juventus, Randal Kolo Muani retrouve des sensations. La polémique de son carton rouge à Côme est maintenant derrière lui.La Juventus a fait un grand pas vers (…)"
-    ],
-    "key_points": [
-      "Double buteur hier en Ligue Europa avec la Juventus, Randal Kolo Muani retrouve des sensations.",
-      "La polémique de son carton rouge à Côme est maintenant derrière lui.La Juventus a fait un grand pas vers (…)"
-    ],
-    "telegram_summary": "Double buteur hier en Ligue Europa avec la Juventus, Randal Kolo Muani retrouve des sensations. La polémique de son carton rouge à Côme est maintenant derrière lui.La Juventus a fait un grand pas vers (…)",
-    "link": "https://www.footmercato.net/a3593282481511891170-juventus-la-reponse-de-randal-kolo-muani-apres-la-polemique",
-    "source_url": "https://www.footmercato.net/a3593282481511891170-juventus-la-reponse-de-randal-kolo-muani-apres-la-polemique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c508c49677702477",
-    "published": "2026-12-11T08:35:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rkm-6b1bb46cdc0cb.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rkm-6b1bb46cdc0cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50638068",
-      "url": "https://www.espn.com/soccer/story/_/id/50638068/randal-kolo-muani-juventus-como",
-      "published": "2026-11-29T22:42:25Z",
-      "score": 0.333,
-      "matched_terms": [
-        "juventus",
-        "kolo",
-        "muani",
-        "randal"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Como",
-        "Juventus"
-      ],
-      "athletes": [
-        "Randal Kolo Muani"
-      ],
-      "leagues": [
-        "Italian Serie A",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T12:40:27.326872+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "0822761c051becdb",
@@ -774,7 +674,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T12:40:27.326872+00:00"
+      "checked_at": "2026-12-11T13:10:36.274949+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -836,7 +736,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T12:40:27.326872+00:00"
+      "checked_at": "2026-12-11T13:10:36.274949+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1018,19 +918,157 @@
     "quality_score": 83
   },
   {
+    "slug": "e5d878411cee8db3",
+    "title": "Frank McCourt présent pour OL-OM et la DNCG",
+    "summary": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
+    "summary_short": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
+    "content": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
+    "paragraphs": [
+      "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)"
+    ],
+    "key_points": [
+      "Sa présence est assez rare pour être soulignée.",
+      "Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)"
+    ],
+    "telegram_summary": "Sa présence est assez rare pour être soulignée. Jamais là dans les affaires quotidiennes de l’OM, et souvent taclé à coups de banderoles dans les tribunes du Vélodrome, Frank McCourt se rendra au (…)",
+    "link": "https://www.footmercato.net/a4667325875408135456-frank-mccourt-present-pour-ol-om-et-la-dncg",
+    "source_url": "https://www.footmercato.net/a4667325875408135456-frank-mccourt-present-pour-ol-om-et-la-dncg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5d878411cee8db3",
+    "published": "2026-12-11T13:07:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/frank-court-om.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/frank-court-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f140242a5d69b1e1",
+    "title": "La take de Scipion – La Ligue 1 et Canal+ : un mariage de raison pour arranger tout le monde ?",
+    "summary": "Les matchs du dimanche soir avec le duo Margotton-Dugarry, comment ne pas y repenser.",
+    "summary_short": "Les matchs du dimanche soir avec le duo Margotton-Dugarry, comment ne pas y repenser.",
+    "content": "Les matchs du dimanche soir avec le duo Margotton-Dugarry, comment ne pas y repenser.",
+    "paragraphs": [
+      "Les matchs du dimanche soir avec le duo Margotton-Dugarry, comment ne pas y repenser."
+    ],
+    "key_points": [
+      "Les matchs du dimanche soir avec le duo Margotton-Dugarry, comment ne pas y repenser."
+    ],
+    "telegram_summary": "Les matchs du dimanche soir avec le duo Margotton-Dugarry, comment ne pas y repenser.",
+    "link": "https://www.sofoot.com/articles/la-take-de-scipion-la-ligue-1-et-canal-un-mariage-de-raison-pour-arranger-tout-le-monde",
+    "source_url": "https://www.sofoot.com/articles/la-take-de-scipion-la-ligue-1-et-canal-un-mariage-de-raison-pour-arranger-tout-le-monde",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f140242a5d69b1e1",
+    "published": "2026-12-11T13:00:48+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11110908/ICONSPORT_016554_0017.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11110908/ICONSPORT_016554_0017.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "d8a6a8c301d70be3",
+    "title": "Resurgent Wirtz named Premier League player of month",
+    "summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+    "summary_short": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+    "content": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+    "paragraphs": [
+      "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form."
+    ],
+    "key_points": [
+      "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form."
+    ],
+    "telegram_summary": "Liverpool legend Steven Gerrard pinpoints the reasons for playmaker Florian Wirtz's improvement in form.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq4gny1mlnr8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d8a6a8c301d70be3",
+    "published": "2026-12-11T12:46:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f921/live/e38f2dc0-f556-11f1-a3b0-edb0cfb0b68a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d6656f0f7f0ca7f0",
+    "title": "PSG, Luis Enrique : « le PFC ? je pense que ce derby n’est pas encore spécial mais il le sera »",
+    "summary": "À l’approche du derby face au Paris FC (samedi, 17h15), Luis Enrique s’est montré enthousiaste à l’idée de cette confrontation entre les deux clubs de la capitale. Si le technicien espagnol estime que (…)",
+    "summary_short": "À l’approche du derby face au Paris FC (samedi, 17h15), Luis Enrique s’est montré enthousiaste à l’idée de cette confrontation entre les deux clubs de la capitale. Si le technicien espagnol estime que (…)",
+    "content": "À l’approche du derby face au Paris FC (samedi, 17h15), Luis Enrique s’est montré enthousiaste à l’idée de cette confrontation entre les deux clubs de la capitale. Si le technicien espagnol estime que (…)",
+    "paragraphs": [
+      "À l’approche du derby face au Paris FC (samedi, 17h15), Luis Enrique s’est montré enthousiaste à l’idée de cette confrontation entre les deux clubs de la capitale. Si le technicien espagnol estime que (…)"
+    ],
+    "key_points": [
+      "À l’approche du derby face au Paris FC (samedi, 17h15), Luis Enrique s’est montré enthousiaste à l’idée de cette confrontation entre les deux clubs de la capitale.",
+      "Si le technicien espagnol estime que (…)"
+    ],
+    "telegram_summary": "À l’approche du derby face au Paris FC (samedi, 17h15), Luis Enrique s’est montré enthousiaste à l’idée de cette confrontation entre les deux clubs de la capitale. Si le technicien espagnol estime que (…)",
+    "link": "https://www.footmercato.net/a586618471538505139-psg-luis-enrique-le-pfc-je-pense-que-ce-derby-nest-pas-encore-special-mais-il-le-sera",
+    "source_url": "https://www.footmercato.net/a586618471538505139-psg-luis-enrique-le-pfc-je-pense-que-ce-derby-nest-pas-encore-special-mais-il-le-sera",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6656f0f7f0ca7f0",
+    "published": "2026-12-11T12:46:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "2663b93aedc18194",
     "title": "Youth League : le PSG, Lens et Lille connaissent leurs adversaires pour les 16es de finale",
-    "summary": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés, le PSG, demi-finaliste l’an passé, le RC Lens (…)",
-    "summary_short": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés, le PSG, demi-finaliste l’an passé, le RC Lens (…)",
-    "content": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés, le PSG, demi-finaliste l’an passé, le RC Lens (…)",
+    "summary": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés : le PSG, demi-finaliste l’an passé, le RC (…)",
+    "summary_short": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés : le PSG, demi-finaliste l’an passé, le RC (…)",
+    "content": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés : le PSG, demi-finaliste l’an passé, le RC (…)",
     "paragraphs": [
-      "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés, le PSG, demi-finaliste l’an passé, le RC Lens (…)"
+      "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés : le PSG, demi-finaliste l’an passé, le RC (…)"
     ],
     "key_points": [
       "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse).",
-      "Trois clubs français étaient concernés, le PSG, demi-finaliste l’an passé, le RC Lens (…)"
+      "Trois clubs français étaient concernés : le PSG, demi-finaliste l’an passé, le RC (…)"
     ],
-    "telegram_summary": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés, le PSG, demi-finaliste l’an passé, le RC Lens (…)",
+    "telegram_summary": "L’UEFA a procédé ce vendredi au tirage au sort des 16es de finale de la Youth League à son siège de Nyon (Suisse). Trois clubs français étaient concernés : le PSG, demi-finaliste l’an passé, le RC (…)",
     "link": "https://www.footmercato.net/a7724396579018950823-youth-league-le-psg-lens-et-lille-connaissent-leurs-adversaires-pour-les-16es-de-finale",
     "source_url": "https://www.footmercato.net/a7724396579018950823-youth-league-le-psg-lens-et-lille-connaissent-leurs-adversaires-pour-les-16es-de-finale",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2663b93aedc18194",
@@ -1080,6 +1118,40 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "2eeac5f389a117b2",
+    "title": "FIFA The Best : énorme changement annoncé pour la distinction",
+    "summary": "La cérémonie THE BEST, organisée par la FIFA et censée concurrencer le Ballon d'Or n'aura pas lie cette année.",
+    "summary_short": "La cérémonie THE BEST, organisée par la FIFA et censée concurrencer le Ballon d'Or n'aura pas lie cette année.",
+    "content": "La cérémonie THE BEST, organisée par la FIFA et censée concurrencer le Ballon d'Or n'aura pas lie cette année.",
+    "paragraphs": [
+      "La cérémonie THE BEST, organisée par la FIFA et censée concurrencer le Ballon d'Or n'aura pas lie cette année."
+    ],
+    "key_points": [
+      "La cérémonie THE BEST, organisée par la FIFA et censée concurrencer le Ballon d'Or n'aura pas lie cette année."
+    ],
+    "telegram_summary": "La cérémonie THE BEST, organisée par la FIFA et censée concurrencer le Ballon d'Or n'aura pas lie cette année.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/fifa-the-best-enorme-changement-annonce-pour-la-distinction-1014767",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/fifa-the-best-enorme-changement-annonce-pour-la-distinction-1014767",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2eeac5f389a117b2",
+    "published": "2026-12-11T12:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014767/412477/1200-L-fifa-the-best-norme-changement-annonc-pour-la-distinction.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014767/412477/1200-L-fifa-the-best-norme-changement-annonc-pour-la-distinction.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
@@ -1484,7 +1556,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T12:40:27.326872+00:00"
+      "checked_at": "2026-12-11T13:10:36.274949+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1494,7 +1566,7 @@
   },
   {
     "slug": "1a493eb07efd3fcf",
-    "title": "AS Monaco : Filipe Luis se prononce sur le statut de favori des Monégasques en Ligue Conférence",
+    "title": "AS Monaco : Filipe Luis se prononce sur le statut de favori des Monégasques en Ligue Conference",
     "summary": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
     "summary_short": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
     "content": "Filipe Luís s'est exprimé en conférence de presse après le nul arraché sur la pelouse de Brighton.",
@@ -1889,7 +1961,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T12:40:27.326872+00:00"
+      "checked_at": "2026-12-11T13:10:36.274949+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2136,107 +2208,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "87bb2ad389d9d992",
-    "title": "OL : Vicens marche sur les pas de Grosso, les débuts très délicats de l'Espagnol",
-    "summary": "Encore accroché en Ligue Europa par l'Union Saint-Gilloise, l'OL peine à démarrer son nouveau cycle sous les commandes de Carlos Vicens.",
-    "summary_short": "Encore accroché en Ligue Europa par l'Union Saint-Gilloise, l'OL peine à démarrer son nouveau cycle sous les commandes de Carlos Vicens.",
-    "content": "Encore accroché en Ligue Europa par l'Union Saint-Gilloise, l'OL peine à démarrer son nouveau cycle sous les commandes de Carlos Vicens.",
-    "paragraphs": [
-      "Encore accroché en Ligue Europa par l'Union Saint-Gilloise, l'OL peine à démarrer son nouveau cycle sous les commandes de Carlos Vicens."
-    ],
-    "key_points": [
-      "Encore accroché en Ligue Europa par l'Union Saint-Gilloise, l'OL peine à démarrer son nouveau cycle sous les commandes de Carlos Vicens."
-    ],
-    "telegram_summary": "Encore accroché en Ligue Europa par l'Union Saint-Gilloise, l'OL peine à démarrer son nouveau cycle sous les commandes de Carlos Vicens.",
-    "link": "https://www.onzemondial.com/europa-league/ol-vicens-marche-sur-les-pas-de-grosso-les-debuts-tres-delicats-de-lespagnol-1014650",
-    "source_url": "https://www.onzemondial.com/europa-league/ol-vicens-marche-sur-les-pas-de-grosso-les-debuts-tres-delicats-de-lespagnol-1014650",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87bb2ad389d9d992",
-    "published": "2026-12-11T08:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014650/412448/1200-L-ol-vicens-marche-sur-les-pas-de-grosso-les-dbuts-trs-dlicats-de-l-espagnol.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014650/412448/1200-L-ol-vicens-marche-sur-les-pas-de-grosso-les-dbuts-trs-dlicats-de-l-espagnol.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3a5b6cb75d876a28",
-    "title": "Have Newcastle made a mistake letting Woltemade go?",
-    "summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
-    "summary_short": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
-    "content": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
-    "paragraphs": [
-      "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies."
-    ],
-    "key_points": [
-      "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies."
-    ],
-    "telegram_summary": "As Newcastle struggle to convert chances into wins, Nick Woltemade is making an impression at Juventus, the club he joined on loan from the Magpies.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6kgvpdy1jd9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a5b6cb75d876a28",
-    "published": "2026-12-11T07:45:43+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ddb0/live/17636040-f3a8-11f1-b64c-832f19e17473.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "de438f0099f4e1e5",
-    "title": "Indice UEFA : La Ligue 1 prend ses distances avec le Portugal grâce aux belles performances des clubs français",
-    "summary": "Les clubs français ont conforté leur avance sur les équipes portugaises, les principales rivales dans la lutte pour la cinquième place à l'indice UEFA.",
-    "summary_short": "Les clubs français ont conforté leur avance sur les équipes portugaises, les principales rivales dans la lutte pour la cinquième place à l'indice UEFA.",
-    "content": "Les clubs français ont conforté leur avance sur les équipes portugaises, les principales rivales dans la lutte pour la cinquième place à l'indice UEFA.",
-    "paragraphs": [
-      "Les clubs français ont conforté leur avance sur les équipes portugaises, les principales rivales dans la lutte pour la cinquième place à l'indice UEFA."
-    ],
-    "key_points": [
-      "Les clubs français ont conforté leur avance sur les équipes portugaises, les principales rivales dans la lutte pour la cinquième place à l'indice UEFA."
-    ],
-    "telegram_summary": "Les clubs français ont conforté leur avance sur les équipes portugaises, les principales rivales dans la lutte pour la cinquième place à l'indice UEFA.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-indice-uefa-la-ligue-1-prend-ses-distances-avec-le-portugal-grace-aux-belles-performances-des-clubs-francais-548765.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-indice-uefa-la-ligue-1-prend-ses-distances-avec-le-portugal-grace-aux-belles-performances-des-clubs-francais-548765.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=de438f0099f4e1e5",
-    "published": "2026-12-11T07:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250828121128-1240.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250828121128-1240.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
