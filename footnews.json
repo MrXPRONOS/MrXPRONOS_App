@@ -58,7 +58,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -433,7 +433,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -637,7 +637,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -699,7 +699,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -896,7 +896,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-11T00:07:34+00:00",
+    "published": "2026-12-11T00:39:06+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -913,6 +913,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "779b56bbe426a491",
+    "title": "Professional footballers face 'double the risk' of motor neurone disease",
+    "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+    "summary_short": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+    "content": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+    "paragraphs": [
+      "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it."
+    ],
+    "key_points": [
+      "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it."
+    ],
+    "telegram_summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
+    "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=779b56bbe426a491",
+    "published": "2026-12-11T00:18:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc06/live/2021cfe0-f494-11f1-95e4-7551c3b45a6e.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/bc06/live/2021cfe0-f494-11f1-95e4-7551c3b45a6e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "ff4f7c0ae128723a",
@@ -1002,7 +1036,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1266,7 +1300,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2217,47 +2251,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+      "checked_at": "2026-12-11T00:39:58.355132+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "adac9b98de003e56",
-    "title": "Rennes : ça se précise pour Walid Regragui",
-    "summary": "Les grandes manœuvres se poursuivent au Stade Rennais. Alors que Sébastien Tambouret a été maintenu en poste pour les prochaines échéances du club breton, les propriétaires rennais avancent sur la (…)",
-    "summary_short": "Les grandes manœuvres se poursuivent au Stade Rennais. Alors que Sébastien Tambouret a été maintenu en poste pour les prochaines échéances du club breton, les propriétaires rennais avancent sur la (…)",
-    "content": "Les grandes manœuvres se poursuivent au Stade Rennais. Alors que Sébastien Tambouret a été maintenu en poste pour les prochaines échéances du club breton, les propriétaires rennais avancent sur la (…)",
-    "paragraphs": [
-      "Les grandes manœuvres se poursuivent au Stade Rennais. Alors que Sébastien Tambouret a été maintenu en poste pour les prochaines échéances du club breton, les propriétaires rennais avancent sur la (…)"
-    ],
-    "key_points": [
-      "Les grandes manœuvres se poursuivent au Stade Rennais.",
-      "Alors que Sébastien Tambouret a été maintenu en poste pour les prochaines échéances du club breton, les propriétaires rennais avancent sur la (…)"
-    ],
-    "telegram_summary": "Les grandes manœuvres se poursuivent au Stade Rennais. Alors que Sébastien Tambouret a été maintenu en poste pour les prochaines échéances du club breton, les propriétaires rennais avancent sur la (…)",
-    "link": "https://www.footmercato.net/a8477576404571627085-rennes-ca-se-precise-pour-walid-regragui",
-    "source_url": "https://www.footmercato.net/a8477576404571627085-rennes-ca-se-precise-pour-walid-regragui",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=adac9b98de003e56",
-    "published": "2026-12-10T19:55:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/regragui-67dea5aeb9e49.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/regragui-67dea5aeb9e49.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
