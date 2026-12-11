@@ -58,7 +58,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:40:23.860630+00:00"
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -433,7 +433,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:40:23.860630+00:00"
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -637,7 +637,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:40:23.860630+00:00"
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -699,7 +699,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:40:23.860630+00:00"
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -896,7 +896,7 @@
     "link": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/directs/direct-aston-villa-psg-les-parisiens-veulent-avancer-vers-le-top-8-suivez-le-match-de-ligue-des-champions-avec-nous_8318571.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=362f1fa432b454b5",
-    "published": "2026-12-10T23:36:31+00:00",
+    "published": "2026-12-11T00:07:34+00:00",
     "image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/x9uF3dRSM1jdpayk9uUr1bE7NxA/0x0:3200x1800/432x243/filters:format(jpg)/2026/12/08/6b18836987a5b404087503.jpg",
     "image_origin": "source",
@@ -913,6 +913,102 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "ff4f7c0ae128723a",
+    "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
+    "summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
+    "summary_short": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
+    "content": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
+    "paragraphs": [
+      "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city."
+    ],
+    "key_points": [
+      "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city."
+    ],
+    "telegram_summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff4f7c0ae128723a",
+    "published": "2026-12-10T23:55:41+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c1f/live/46d4e890-f4f1-11f1-a5fc-d3cea71a83a2.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c1f/live/46d4e890-f4f1-11f1-a5fc-d3cea71a83a2.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "b8e9da584e5af516",
+    "title": "'Non-negotiable' - Frank rules out January Palace exit for Mateta",
+    "summary": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
+    "summary_short": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
+    "content": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
+    "paragraphs": [
+      "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January."
+    ],
+    "key_points": [
+      "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January."
+    ],
+    "telegram_summary": "Crystal Palace manager Thomas Frank has given a guarantee that striker Jean-Philippe Mateta will not leave the club in January.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6ewvqjw4keyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8e9da584e5af516",
+    "published": "2026-12-10T23:39:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef6/live/2b78c720-f4f0-11f1-a5fc-d3cea71a83a2.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8ef6/live/2b78c720-f4f0-11f1-a5fc-d3cea71a83a2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50745535",
+      "url": "https://www.espn.com/soccer/story/_/id/50745535/thomas-frank-crystal-palace-jean-philippe-mateta-january-transfers",
+      "published": "2026-12-10T22:30:13Z",
+      "score": 0.333,
+      "matched_terms": [
+        "frank",
+        "january",
+        "mateta",
+        "palace"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "Crystal Palace"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "74cc947966be4152",
@@ -1170,7 +1266,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:40:23.860630+00:00"
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2121,7 +2217,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-10T23:40:23.860630+00:00"
+      "checked_at": "2026-12-11T00:10:32.876763+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2149,75 +2245,6 @@
     "published": "2026-12-10T19:55:01+00:00",
     "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/regragui-67dea5aeb9e49.jpg",
     "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/regragui-67dea5aeb9e49.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d075b944232f001f",
-    "title": "OM - Celta Vigo : de Lange en sauveur, Gouiri et Aguerd en difficulté ... Les Tops et les Flops !",
-    "summary": "Découvrez les Tops et les Flops de la rencontre de Ligue Europa entre l'OM et le Celta Vigo !",
-    "summary_short": "Découvrez les Tops et les Flops de la rencontre de Ligue Europa entre l'OM et le Celta Vigo !",
-    "content": "Découvrez les Tops et les Flops de la rencontre de Ligue Europa entre l'OM et le Celta Vigo !",
-    "paragraphs": [
-      "Découvrez les Tops et les Flops de la rencontre de Ligue Europa entre l'OM et le Celta Vigo !"
-    ],
-    "key_points": [
-      "Découvrez les Tops et les Flops de la rencontre de Ligue Europa entre l'OM et le Celta Vigo !"
-    ],
-    "telegram_summary": "Découvrez les Tops et les Flops de la rencontre de Ligue Europa entre l'OM et le Celta Vigo !",
-    "link": "https://www.onzemondial.com/europa-league/om-celta-vigo-les-tops-et-les-flops-1014600",
-    "source_url": "https://www.onzemondial.com/europa-league/om-celta-vigo-les-tops-et-les-flops-1014600",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d075b944232f001f",
-    "published": "2026-12-10T19:46:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014600/412436/1200-L-om-celta-vigo-les-tops-et-les-flops.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014600/412436/1200-L-om-celta-vigo-les-tops-et-les-flops.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "585199b6ec3deaab",
-    "title": "OM : la réaction à chaud de De Lange",
-    "summary": "L’Olympique de Marseille n’est pas passé loin d’une nouvelle désillusion en Ligue Europa cette saison. Après une première période très décevante, le club phocéen s’en était remis à un penalty arrêté (…)",
-    "summary_short": "L’Olympique de Marseille n’est pas passé loin d’une nouvelle désillusion en Ligue Europa cette saison. Après une première période très décevante, le club phocéen s’en était remis à un penalty arrêté (…)",
-    "content": "L’Olympique de Marseille n’est pas passé loin d’une nouvelle désillusion en Ligue Europa cette saison. Après une première période très décevante, le club phocéen s’en était remis à un penalty arrêté (…)",
-    "paragraphs": [
-      "L’Olympique de Marseille n’est pas passé loin d’une nouvelle désillusion en Ligue Europa cette saison. Après une première période très décevante, le club phocéen s’en était remis à un penalty arrêté (…)"
-    ],
-    "key_points": [
-      "L’Olympique de Marseille n’est pas passé loin d’une nouvelle désillusion en Ligue Europa cette saison.",
-      "Après une première période très décevante, le club phocéen s’en était remis à un penalty arrêté (…)"
-    ],
-    "telegram_summary": "L’Olympique de Marseille n’est pas passé loin d’une nouvelle désillusion en Ligue Europa cette saison. Après une première période très décevante, le club phocéen s’en était remis à un penalty arrêté (…)",
-    "link": "https://www.footmercato.net/a1438054306720409246-om-la-reaction-a-chaud-de-de-lange",
-    "source_url": "https://www.footmercato.net/a1438054306720409246-om-la-reaction-a-chaud-de-de-lange",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=585199b6ec3deaab",
-    "published": "2026-12-10T19:44:23+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/de-lange-6a9aa9df389f8.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/de-lange-6a9aa9df389f8.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
