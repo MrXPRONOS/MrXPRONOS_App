@@ -335,7 +335,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -397,7 +397,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -631,7 +631,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -944,7 +944,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1006,7 +1006,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1117,6 +1117,74 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "b6b0097ed18f94f0",
+    "title": "Parkinson criticises referee in Wrexham loss by Bolton",
+    "summary": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+    "summary_short": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+    "content": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+    "paragraphs": [
+      "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium."
+    ],
+    "key_points": [
+      "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium."
+    ],
+    "telegram_summary": "Phil Parkinson delivered a scathing assessment of referee Gavin Ward's performance in Wrexham's 1-0 loss to Bolton Wanderers at Toughsheet Community Stadium.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60md7zdemw3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b6b0097ed18f94f0",
+    "published": "2026-12-11T23:08:22+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/872f/live/81cddbf0-f5af-11f1-a91f-914b36730f79.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/872f/live/81cddbf0-f5af-11f1-a91f-914b36730f79.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "06f797267f1b23d0",
+    "title": "Strasbourg : coup dur, trois grosses absences toujours de mise contre Angers",
+    "summary": "Le RC Strasbourg devra composer avec une infirmerie bien remplie pour son déplacement à Angers, avec plusieurs absences importantes confirmées par Vítor Matos.",
+    "summary_short": "Le RC Strasbourg devra composer avec une infirmerie bien remplie pour son déplacement à Angers, avec plusieurs absences importantes confirmées par Vítor Matos.",
+    "content": "Le RC Strasbourg devra composer avec une infirmerie bien remplie pour son déplacement à Angers, avec plusieurs absences importantes confirmées par Vítor Matos.",
+    "paragraphs": [
+      "Le RC Strasbourg devra composer avec une infirmerie bien remplie pour son déplacement à Angers, avec plusieurs absences importantes confirmées par Vítor Matos."
+    ],
+    "key_points": [
+      "Le RC Strasbourg devra composer avec une infirmerie bien remplie pour son déplacement à Angers, avec plusieurs absences importantes confirmées par Vítor Matos."
+    ],
+    "telegram_summary": "Le RC Strasbourg devra composer avec une infirmerie bien remplie pour son déplacement à Angers, avec plusieurs absences importantes confirmées par Vítor Matos.",
+    "link": "https://www.onzemondial.com/ligue-1/strasbourg-coup-dur-trois-grosses-absences-toujours-de-mise-contre-angers-1014563",
+    "source_url": "https://www.onzemondial.com/ligue-1/strasbourg-coup-dur-trois-grosses-absences-toujours-de-mise-contre-angers-1014563",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06f797267f1b23d0",
+    "published": "2026-12-11T23:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014563/412426/1200-L-strasbourg-coup-dur-trois-grosses-absences-toujours-de-mise-contre-angers.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014563/412426/1200-L-strasbourg-coup-dur-trois-grosses-absences-toujours-de-mise-contre-angers.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1a1aadc8f34fbf89",
@@ -1283,6 +1351,40 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4f84eae113c73f1a",
+    "title": "BBC Women's Football Weekly",
+    "summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+    "summary_short": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+    "content": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+    "paragraphs": [
+      "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!"
+    ],
+    "key_points": [
+      "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!"
+    ],
+    "telegram_summary": "Ellen White and Ben Haines react to the Brazil 2027 World Cup draw!",
+    "link": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sounds/play/p0pstq9r?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4f84eae113c73f1a",
+    "published": "2026-12-11T22:08:00+00:00",
+    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -1511,7 +1613,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1844,7 +1946,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2012,7 +2114,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2075,7 +2177,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
+      "checked_at": "2026-12-11T23:40:28.309264+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2219,135 +2321,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "975b1a86f3f30b0b",
-    "title": "Arsenal : Mikel Arteta toujours sous le choc face à la performance de Kylian Mbappé",
-    "summary": "Mikel Arteta ne s'est pas totalement remis de la performance exceptionnelle de Kylian Mbappé face à Arsenal en Ligue des Champions (2-4), mercredi soir dernier.",
-    "summary_short": "Mikel Arteta ne s'est pas totalement remis de la performance exceptionnelle de Kylian Mbappé face à Arsenal en Ligue des Champions (2-4), mercredi soir dernier.",
-    "content": "Mikel Arteta ne s'est pas totalement remis de la performance exceptionnelle de Kylian Mbappé face à Arsenal en Ligue des Champions (2-4), mercredi soir dernier.",
-    "paragraphs": [
-      "Mikel Arteta ne s'est pas totalement remis de la performance exceptionnelle de Kylian Mbappé face à Arsenal en Ligue des Champions (2-4), mercredi soir dernier."
-    ],
-    "key_points": [
-      "Mikel Arteta ne s'est pas totalement remis de la performance exceptionnelle de Kylian Mbappé face à Arsenal en Ligue des Champions (2-4), mercredi soir dernier."
-    ],
-    "telegram_summary": "Mikel Arteta ne s'est pas totalement remis de la performance exceptionnelle de Kylian Mbappé face à Arsenal en Ligue des Champions (2-4), mercredi soir dernier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-arsenal-mikel-arteta-toujours-sous-le-choc-face-a-la-performance-de-kylian-mbappe-548841.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-arsenal-mikel-arteta-toujours-sous-le-choc-face-a-la-performance-de-kylian-mbappe-548841.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=975b1a86f3f30b0b",
-    "published": "2026-12-11T19:05:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hjCzo1h748Xfcs0OD/x480",
-    "source_image": "https://s1.dmcdn.net/v/hjCzo1h748Xfcs0OD/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50720976",
-      "url": "https://www.espn.com/soccer/story/_/id/50720976/cesc-fabregas-arteta-arsenal-spain-premier-league",
-      "published": "2026-12-08T18:11:42Z",
-      "score": 0.214,
-      "matched_terms": [
-        "arsenal",
-        "arteta",
-        "mikel"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal",
-        "Como"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-11T23:10:14.627856+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "fb67fdaeb10bb8a5",
-    "title": "Lloris annonce sa retraite, les dix grands moments d'une carrière longue de 21 ans",
-    "summary": "Hugo Lloris a annoncé la fin de sa carrière ce vendredi à l'âge de 39 ans. Une carrière exceptionnelle de longévité pour laquelle on a retracé dix grands moments.",
-    "summary_short": "Hugo Lloris a annoncé la fin de sa carrière ce vendredi à l'âge de 39 ans. Une carrière exceptionnelle de longévité pour laquelle on a retracé dix grands moments.",
-    "content": "Hugo Lloris a annoncé la fin de sa carrière ce vendredi à l'âge de 39 ans. Une carrière exceptionnelle de longévité pour laquelle on a retracé dix grands moments.",
-    "paragraphs": [
-      "Hugo Lloris a annoncé la fin de sa carrière ce vendredi à l'âge de 39 ans. Une carrière exceptionnelle de longévité pour laquelle on a retracé dix grands moments."
-    ],
-    "key_points": [
-      "Hugo Lloris a annoncé la fin de sa carrière ce vendredi à l'âge de 39 ans.",
-      "Une carrière exceptionnelle de longévité pour laquelle on a retracé dix grands moments."
-    ],
-    "telegram_summary": "Hugo Lloris a annoncé la fin de sa carrière ce vendredi à l'âge de 39 ans. Une carrière exceptionnelle de longévité pour laquelle on a retracé dix grands moments.",
-    "link": "https://www.onzemondial.com/equipe-de-france/lloris-annonce-sa-retraite-les-dix-grands-moments-dune-carriere-longue-de-21-ans-1014877",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/lloris-annonce-sa-retraite-les-dix-grands-moments-dune-carriere-longue-de-21-ans-1014877",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb67fdaeb10bb8a5",
-    "published": "2026-12-11T19:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014877/412505/1200-L-lloris-annonce-sa-retraite-les-dix-grands-moments-d-une-carrire-longue-de-21-ans.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014877/412505/1200-L-lloris-annonce-sa-retraite-les-dix-grands-moments-d-une-carrire-longue-de-21-ans.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "0bf6f4e006b51c06",
-    "title": "Prix de la paix de la FIFA : Brahim Díaz, Cristiano Ronaldo, Nasser al-Khelaïfi, José Mourinho… Ces personnalités qui auraient mérité de gagner le trophée cette année",
-    "summary": "Le penalty raté par Brahim Díaz est peut-être le plus grand geste de l’année pour la paix.",
-    "summary_short": "Le penalty raté par Brahim Díaz est peut-être le plus grand geste de l’année pour la paix.",
-    "content": "Le penalty raté par Brahim Díaz est peut-être le plus grand geste de l’année pour la paix.",
-    "paragraphs": [
-      "Le penalty raté par Brahim Díaz est peut-être le plus grand geste de l’année pour la paix."
-    ],
-    "key_points": [
-      "Le penalty raté par Brahim Díaz est peut-être le plus grand geste de l’année pour la paix."
-    ],
-    "telegram_summary": "Le penalty raté par Brahim Díaz est peut-être le plus grand geste de l’année pour la paix.",
-    "link": "https://www.sofoot.com/articles/prix-de-la-paix-de-la-fifa-brahim-diaz-cristiano-ronaldo-nasser-al-khelaifi-jose-mourinho-ces-personnalites-qui-auraient-merite-de-gagner-le-trophee-cette-annee",
-    "source_url": "https://www.sofoot.com/articles/prix-de-la-paix-de-la-fifa-brahim-diaz-cristiano-ronaldo-nasser-al-khelaifi-jose-mourinho-ces-personnalites-qui-auraient-merite-de-gagner-le-trophee-cette-annee",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0bf6f4e006b51c06",
-    "published": "2026-12-11T19:00:25+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/07/30154457/12876837.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/07/30154457/12876837.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
