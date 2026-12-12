@@ -30,28 +30,30 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50743504",
-      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
-      "published": "2026-12-12T19:32:00Z",
+      "article_id": "50726044",
+      "url": "https://www.espn.com/soccer/story/_/id/50726044/enzo-fernandez-man-city-chelsea-celebrate",
+      "published": "2026-12-08T23:48:36Z",
       "score": 0.222,
       "matched_terms": [
         "chelsea",
         "city"
       ],
       "topics": [
-        "live blog"
+        "news"
       ],
       "teams": [
         "Chelsea",
         "Manchester City"
       ],
-      "athletes": [],
+      "athletes": [
+        "Enzo Fernández"
+      ],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -93,8 +95,8 @@
       "source": "ESPN News API",
       "article_id": "50743504",
       "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
-      "published": "2026-12-12T19:32:00Z",
-      "score": 0.5,
+      "published": "2026-12-12T20:07:31Z",
+      "score": 0.455,
       "matched_terms": [
         "chelsea",
         "city",
@@ -115,7 +117,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -364,67 +366,6 @@
     "quality_score": 80
   },
   {
-    "slug": "b020592ba49abc18",
-    "title": "Real Madrid : José Mourinho : \"Vinicius Junior mérite vraiment le respect\"",
-    "summary": "Invité à s'exprimer en conférence de presse, à la veille du match contre Osasuna (dimanche, 21 heures), sur les critiques à l'encontre de Vinícius Júnior, José Mourinho a fait front et pris la…",
-    "summary_short": "Invité à s'exprimer en conférence de presse, à la veille du match contre Osasuna (dimanche, 21 heures), sur les critiques à l'encontre de Vinícius Júnior, José Mourinho a fait front et pris la…",
-    "content": "Invité à s'exprimer en conférence de presse, à la veille du match contre Osasuna (dimanche, 21 heures), sur les critiques à l'encontre de Vinícius Júnior, José Mourinho a fait front et pris la…",
-    "paragraphs": [
-      "Invité à s'exprimer en conférence de presse, à la veille du match contre Osasuna (dimanche, 21 heures), sur les critiques à l'encontre de Vinícius Júnior, José Mourinho a fait front et pris la…"
-    ],
-    "key_points": [
-      "Invité à s'exprimer en conférence de presse, à la veille du match contre Osasuna (dimanche, 21 heures), sur les critiques à l'encontre de Vinícius Júnior, José Mourinho a fait front et pris la…"
-    ],
-    "telegram_summary": "Invité à s'exprimer en conférence de presse, à la veille du match contre Osasuna (dimanche, 21 heures), sur les critiques à l'encontre de Vinícius Júnior, José Mourinho a fait front et pris la…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-jose-mourinho-vinicius-junior-merite-vraiment-le-respect-548942.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-jose-mourinho-vinicius-junior-merite-vraiment-le-respect-548942.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b020592ba49abc18",
-    "published": "2026-12-12T17:45:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hl5pk1h7OavR_c54t/x480",
-    "source_image": "https://s1.dmcdn.net/v/hl5pk1h7OavR_c54t/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.333,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "6aa6833dbfd0d023",
     "title": "ASSE : un premier verdict tombe pour les blessés Bernauer, Ballo et Le Cardinal",
     "summary": "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau. Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal.",
@@ -653,7 +594,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -966,7 +907,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1028,13 +969,629 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "6442199b7b64e940",
+    "title": "PSG : le titi Quentin Ndjantou a tout fait face au Paris FC",
+    "summary": "Titulaire pour la première fois de la saison face au Paris FC, Quentin Ndjantou a crevé l’écran lors du derby parisien. Buteur et particulièrement remuant sur le front de l’attaque, le Titi de 19 ans (…)",
+    "summary_short": "Titulaire pour la première fois de la saison face au Paris FC, Quentin Ndjantou a crevé l’écran lors du derby parisien. Buteur et particulièrement remuant sur le front de l’attaque, le Titi de 19 ans (…)",
+    "content": "Titulaire pour la première fois de la saison face au Paris FC, Quentin Ndjantou a crevé l’écran lors du derby parisien. Buteur et particulièrement remuant sur le front de l’attaque, le Titi de 19 ans (…)",
+    "paragraphs": [
+      "Titulaire pour la première fois de la saison face au Paris FC, Quentin Ndjantou a crevé l’écran lors du derby parisien. Buteur et particulièrement remuant sur le front de l’attaque, le Titi de 19 ans (…)"
+    ],
+    "key_points": [
+      "Titulaire pour la première fois de la saison face au Paris FC, Quentin Ndjantou a crevé l’écran lors du derby parisien.",
+      "Buteur et particulièrement remuant sur le front de l’attaque, le Titi de 19 ans (…)"
+    ],
+    "telegram_summary": "Titulaire pour la première fois de la saison face au Paris FC, Quentin Ndjantou a crevé l’écran lors du derby parisien. Buteur et particulièrement remuant sur le front de l’attaque, le Titi de 19 ans (…)",
+    "link": "https://www.footmercato.net/a6352175878536937815-psg-le-titi-quentin-ndjantou-a-tout-fait-face-au-paris-fc",
+    "source_url": "https://www.footmercato.net/a6352175878536937815-psg-le-titi-quentin-ndjantou-a-tout-fait-face-au-paris-fc",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6442199b7b64e940",
+    "published": "2026-12-12T20:06:21+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523741-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523741-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "fb48a78a495a6d3e",
+    "title": "OM : Les confidences fortes de Nayef Aguerd sur sa relation privilégiée avec Bruno Genesio",
+    "summary": "Nayef Aguerd s'est longuement confié sur sa relation avec Bruno Genesio.",
+    "summary_short": "Nayef Aguerd s'est longuement confié sur sa relation avec Bruno Genesio.",
+    "content": "Nayef Aguerd s'est longuement confié sur sa relation avec Bruno Genesio.",
+    "paragraphs": [
+      "Nayef Aguerd s'est longuement confié sur sa relation avec Bruno Genesio."
+    ],
+    "key_points": [
+      "Nayef Aguerd s'est longuement confié sur sa relation avec Bruno Genesio."
+    ],
+    "telegram_summary": "Nayef Aguerd s'est longuement confié sur sa relation avec Bruno Genesio.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-les-confidences-fortes-de-nayef-aguerd-sur-sa-relation-privilegiee-avec-bruno-genesio-548961.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-les-confidences-fortes-de-nayef-aguerd-sur-sa-relation-privilegiee-avec-bruno-genesio-548961.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb48a78a495a6d3e",
+    "published": "2026-12-12T20:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816093630-1628.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816093630-1628.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ede981871599fcbe",
+    "title": "Ipswich drop into relegation zone as Newcastle ease to victory",
+    "summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+    "summary_short": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+    "content": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+    "paragraphs": [
+      "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone."
+    ],
+    "key_points": [
+      "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone."
+    ],
+    "telegram_summary": "Matias Fernandez-Pardo scores his first Premier League goals for Newcastle as the away side ease past Ipswich Town 3-0 at Portman Road - a defeat which sees Ipswich drop into the Premier League relegation zone.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cvx2x6drwgd4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ede981871599fcbe",
+    "published": "2026-12-12T19:59:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/492e/live/d64fe170-f64d-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/492e/live/d64fe170-f64d-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "65e2a83ebbf35e5a",
+    "title": "Brentford move into top four after comfortable win against Fulham",
+    "summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+    "summary_short": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+    "content": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+    "paragraphs": [
+      "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League."
+    ],
+    "key_points": [
+      "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League."
+    ],
+    "telegram_summary": "Jaidon Anthony and Keane Lewis-Potter score early to guide Brentford to a comfortable 2-0 win at local rivals Fulham - a victory which moves the away side into the top four of the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c3n0lwzrze90o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65e2a83ebbf35e5a",
+    "published": "2026-12-12T19:59:28+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa26/live/1522ce30-f65d-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fa26/live/1522ce30-f65d-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "65e8cced4a797f79",
+    "title": "Liverpool frustrated by Leeds in goalless draw at Anfield",
+    "summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "summary_short": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "content": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "paragraphs": [
+      "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League."
+    ],
+    "key_points": [
+      "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League."
+    ],
+    "telegram_summary": "Liverpool's indifferent form continues as they're held to a goalless draw by Leeds United at Anfield in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c9gkl02n066zo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65e8cced4a797f79",
+    "published": "2026-12-12T19:59:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dd48/live/7b0abfa0-f64e-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50762260",
+      "url": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos",
+      "published": "2026-12-12T20:02:46Z",
+      "score": 0.25,
+      "matched_terms": [
+        "draw",
+        "leeds",
+        "liverpool"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Leeds United",
+        "Liverpool"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "5ccf927f2abf0296",
+    "title": "PSG : l'adversaire en finale de la Coupe intercontinentale est connu",
+    "summary": "Palmeiras et les Mamelodi Sundowns s'affrontaient ce samedi pour déterminer l'adversaire du PSG en finale de la Coupe intercontinentale ce mercredi. C'est finalement l'équipe africaine qui défiera les Parisiens (0-0, 5-4 tab).",
+    "summary_short": "Palmeiras et les Mamelodi Sundowns s'affrontaient ce samedi pour déterminer l'adversaire du PSG en finale de la Coupe intercontinentale ce mercredi. C'est finalement l'équipe africaine qui défiera les Parisiens (0-0, 5-4 tab).",
+    "content": "Palmeiras et les Mamelodi Sundowns s'affrontaient ce samedi pour déterminer l'adversaire du PSG en finale de la Coupe intercontinentale ce mercredi. C'est finalement l'équipe africaine qui défiera les Parisiens (0-0, 5-4 tab).",
+    "paragraphs": [
+      "Palmeiras et les Mamelodi Sundowns s'affrontaient ce samedi pour déterminer l'adversaire du PSG en finale de la Coupe intercontinentale ce mercredi. C'est finalement l'équipe africaine qui défiera les Parisiens (0-0, 5-4 tab)."
+    ],
+    "key_points": [
+      "Palmeiras et les Mamelodi Sundowns s'affrontaient ce samedi pour déterminer l'adversaire du PSG en finale de la Coupe intercontinentale ce mercredi.",
+      "C'est finalement l'équipe africaine qui défiera les Parisiens (0-0, 5-4 tab)."
+    ],
+    "telegram_summary": "Palmeiras et les Mamelodi Sundowns s'affrontaient ce samedi pour déterminer l'adversaire du PSG en finale de la Coupe intercontinentale ce mercredi. C'est finalement l'équipe africaine qui défiera les Parisiens (0-0, 5-4 tab).",
+    "link": "https://www.onzemondial.com/autres-championnats/psg-ladversaire-en-finale-de-la-coupe-intercontinentale-est-connu-1015026",
+    "source_url": "https://www.onzemondial.com/autres-championnats/psg-ladversaire-en-finale-de-la-coupe-intercontinentale-est-connu-1015026",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5ccf927f2abf0296",
+    "published": "2026-12-12T19:56:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015026/412545/1200-L-psg-l-adversaire-en-finale-de-la-coupe-intercontinentale-est-connu.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015026/412545/1200-L-psg-l-adversaire-en-finale-de-la-coupe-intercontinentale-est-connu.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3eadda4687faade5",
+    "title": "Mercato OM : La sortie très énigmatique de Nayef Aguerd sur son avenir à Marseille",
+    "summary": "Interrogé par L'Equipe sur ses chances de quitter l'OM lors du mercato hivernal, Nayef Aguerd, le solide défenseur central marocain de l'écurie phocéenne, s'est fendu d'une réponse très mystérieuse…",
+    "summary_short": "Interrogé par L'Equipe sur ses chances de quitter l'OM lors du mercato hivernal, Nayef Aguerd, le solide défenseur central marocain de l'écurie phocéenne, s'est fendu d'une réponse très mystérieuse…",
+    "content": "Interrogé par L'Equipe sur ses chances de quitter l'OM lors du mercato hivernal, Nayef Aguerd, le solide défenseur central marocain de l'écurie phocéenne, s'est fendu d'une réponse très mystérieuse…",
+    "paragraphs": [
+      "Interrogé par L'Equipe sur ses chances de quitter l'OM lors du mercato hivernal, Nayef Aguerd, le solide défenseur central marocain de l'écurie phocéenne, s'est fendu d'une réponse très mystérieuse…"
+    ],
+    "key_points": [
+      "Interrogé par L'Equipe sur ses chances de quitter l'OM lors du mercato hivernal, Nayef Aguerd, le solide défenseur central marocain de l'écurie phocéenne, s'est fendu d'une réponse très mystérieuse…"
+    ],
+    "telegram_summary": "Interrogé par L'Equipe sur ses chances de quitter l'OM lors du mercato hivernal, Nayef Aguerd, le solide défenseur central marocain de l'écurie phocéenne, s'est fendu d'une réponse très mystérieuse…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-la-sortie-tres-enigmatique-de-nayef-aguerd-sur-son-avenir-a-marseille-548959.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-la-sortie-tres-enigmatique-de-nayef-aguerd-sur-son-avenir-a-marseille-548959.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3eadda4687faade5",
+    "published": "2026-12-12T19:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212205024-5301.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212205024-5301.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4b0b7ef7c8865afb",
+    "title": "Lewis-Potter catches the eye in front of Tuchel",
+    "summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+    "summary_short": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+    "content": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+    "paragraphs": [
+      "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel."
+    ],
+    "key_points": [
+      "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel."
+    ],
+    "telegram_summary": "Brentford defender Keane Lewis-Potter caps an eye-catching display against Fulham with a goal in front of England boss Thomas Tuchel.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3qj5x9r1w2yo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b0b7ef7c8865afb",
+    "published": "2026-12-12T19:54:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0a3/live/b1dbc860-f655-11f1-9ab6-f7189ec9eaff.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f0a3/live/b1dbc860-f655-11f1-9ab6-f7189ec9eaff.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "9141f68a26f432df",
+    "title": "Le PSG connaît son adversaire pour la finale de Coupe intercontinentale",
+    "summary": "Quelques heures après leur victoire maîtrisée lors du derby francilien face au Paris FC (2-0), les joueurs du Paris Saint-Germain ont appris l’identité de leur futur adversaire en finale de de Coupe (…)",
+    "summary_short": "Quelques heures après leur victoire maîtrisée lors du derby francilien face au Paris FC (2-0), les joueurs du Paris Saint-Germain ont appris l’identité de leur futur adversaire en finale de de Coupe (…)",
+    "content": "Quelques heures après leur victoire maîtrisée lors du derby francilien face au Paris FC (2-0), les joueurs du Paris Saint-Germain ont appris l’identité de leur futur adversaire en finale de de Coupe (…)",
+    "paragraphs": [
+      "Quelques heures après leur victoire maîtrisée lors du derby francilien face au Paris FC (2-0), les joueurs du Paris Saint-Germain ont appris l’identité de leur futur adversaire en finale de de Coupe (…)"
+    ],
+    "key_points": [
+      "Quelques heures après leur victoire maîtrisée lors du derby francilien face au Paris FC (2-0), les joueurs du Paris Saint-Germain ont appris l’identité de leur futur adversaire en finale de de Coupe (…)"
+    ],
+    "telegram_summary": "Quelques heures après leur victoire maîtrisée lors du derby francilien face au Paris FC (2-0), les joueurs du Paris Saint-Germain ont appris l’identité de leur futur adversaire en finale de de Coupe (…)",
+    "link": "https://www.footmercato.net/a551521624043992894-le-psg-connait-son-adversaire-pour-la-finale-de-coupe-intercontinentale",
+    "source_url": "https://www.footmercato.net/a551521624043992894-le-psg-connait-son-adversaire-pour-la-finale-de-coupe-intercontinentale",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9141f68a26f432df",
+    "published": "2026-12-12T19:52:39+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523738-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523738-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "edbe76ca2c96f29e",
+    "title": "PSG : Le très beau message des supporters parisiens à Luis Campos pour son retour au Parc des Princes",
+    "summary": "Luis Campos a fait son retour au Parc des Princes.",
+    "summary_short": "Luis Campos a fait son retour au Parc des Princes.",
+    "content": "Luis Campos a fait son retour au Parc des Princes.",
+    "paragraphs": [
+      "Luis Campos a fait son retour au Parc des Princes."
+    ],
+    "key_points": [
+      "Luis Campos a fait son retour au Parc des Princes."
+    ],
+    "telegram_summary": "Luis Campos a fait son retour au Parc des Princes.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-tres-beau-message-des-supporters-parisiens-a-luis-campos-pour-son-retour-au-parc-des-princes-548956.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-tres-beau-message-des-supporters-parisiens-a-luis-campos-pour-son-retour-au-parc-des-princes-548956.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edbe76ca2c96f29e",
+    "published": "2026-12-12T19:42:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2025/une/cdf-20250525121141-9887.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2025/une/cdf-20250525121141-9887.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b56aa031e294afe5",
+    "title": "Choc dingue entre Manchester City et Chelsea, pas de vainqueur à l'Etihad Stadium",
+    "summary": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
+    "summary_short": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
+    "content": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
+    "paragraphs": [
+      "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement."
+    ],
+    "key_points": [
+      "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3).",
+      "Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement."
+    ],
+    "telegram_summary": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
+    "link": "https://www.onzemondial.com/premier-league/choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-a-letihad-stadium-1015021",
+    "source_url": "https://www.onzemondial.com/premier-league/choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-a-letihad-stadium-1015021",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b56aa031e294afe5",
+    "published": "2026-12-12T19:38:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015021/412544/1200-L-choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-l-etihad-stadium.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015021/412544/1200-L-choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-l-etihad-stadium.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743504",
+      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "published": "2026-12-12T20:07:31Z",
+      "score": 0.214,
+      "matched_terms": [
+        "chelsea",
+        "city",
+        "manchester"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "271d806db4c959de",
+    "title": "Real Madrid : Vinicius sur le banc, Kroos comprend Mourinho",
+    "summary": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
+    "summary_short": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
+    "content": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
+    "paragraphs": [
+      "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais."
+    ],
+    "key_points": [
+      "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation.",
+      "Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais."
+    ],
+    "telegram_summary": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho-1014965",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho-1014965",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=271d806db4c959de",
+    "published": "2026-12-12T19:35:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014965/412530/1200-L-real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014965/412530/1200-L-real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.273,
+      "matched_terms": [
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "62b259cf0a8a7259",
+    "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
+    "summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+    "summary_short": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+    "content": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+    "paragraphs": [
+      "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match."
+    ],
+    "key_points": [
+      "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match."
+    ],
+    "telegram_summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=62b259cf0a8a7259",
+    "published": "2026-12-12T19:34:49+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4991/live/0cc63420-f662-11f1-9ab6-f7189ec9eaff.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4991/live/0cc63420-f662-11f1-9ab6-f7189ec9eaff.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50726044",
+      "url": "https://www.espn.com/soccer/story/_/id/50726044/enzo-fernandez-man-city-chelsea-celebrate",
+      "published": "2026-12-08T23:48:36Z",
+      "score": 0.231,
+      "matched_terms": [
+        "against",
+        "chelsea",
+        "city"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [
+        "Enzo Fernández"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "58e00f48c5da1ba8",
+    "title": "Premier League : Manchester City et Chelsea se séparent sur un nul complètement fou",
+    "summary": "Merci pour ce spectacle.",
+    "summary_short": "Merci pour ce spectacle.",
+    "content": "Merci pour ce spectacle.",
+    "paragraphs": [
+      "Merci pour ce spectacle."
+    ],
+    "key_points": [],
+    "telegram_summary": "Merci pour ce spectacle.",
+    "link": "https://www.sofoot.com/breves/premier-league-manchester-city-et-chelsea-se-separent-sur-un-nul-completement-fou",
+    "source_url": "https://www.sofoot.com/breves/premier-league-manchester-city-et-chelsea-se-separent-sur-un-nul-completement-fou",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58e00f48c5da1ba8",
+    "published": "2026-12-12T19:34:39+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12194723/15566761.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12194723/15566761.jpg",
+    "image_origin": "source",
+    "image_layout": "blur-contain",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743504",
+      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "published": "2026-12-12T20:07:31Z",
+      "score": 0.5,
+      "matched_terms": [
+        "chelsea",
+        "city",
+        "league",
+        "manchester",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "65a315b034d69d2d",
@@ -1174,6 +1731,40 @@
     "quality_score": 88
   },
   {
+    "slug": "4a3f880b1a0371b4",
+    "title": "What does league meeting tell us about Hibs v Rangers final?",
+    "summary": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+    "summary_short": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+    "content": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+    "paragraphs": [
+      "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final."
+    ],
+    "key_points": [
+      "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final."
+    ],
+    "telegram_summary": "Away from the VAR controversies, Hibs and Rangers' league meeting poses questions for Sunday's repeat contest in the League Cup final.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck0jx5ejden8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a3f880b1a0371b4",
+    "published": "2026-12-12T19:16:03+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a1/live/41d2f290-f282-11f1-8165-b54a730d8d42.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/60a1/live/41d2f290-f282-11f1-8165-b54a730d8d42.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "34dcf1af6b5fba1b",
     "title": "Nice, Lens, Strasbourg ... Les compos du Multiplex de la 14e journée de Ligue 1",
     "summary": "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1. Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes.",
@@ -1292,7 +1883,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1302,7 +1893,7 @@
   },
   {
     "slug": "4678419f834ed484",
-    "title": "Liverpool's goal-scoring problems prove costly for Iraola",
+    "title": "Liverpool's goalscoring problems prove costly for Iraola",
     "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
     "summary_short": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
     "content": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
@@ -1328,11 +1919,35 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50739643",
+      "url": "https://www.espn.com/video/clip/_/id/50739643/difficult-accept-liverpool-loss-porto",
+      "published": "2026-12-10T09:04:39Z",
+      "score": 0.2,
+      "matched_terms": [
+        "iraola",
+        "liverpool"
+      ],
+      "topics": [],
+      "teams": [
+        "FC Porto",
+        "Liverpool"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "0927b319fc602a0e",
@@ -1777,514 +2392,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "8d460dc768d8c8d0",
-    "title": "Ligue 1: le PSG remporte le derby parisien face au PFC",
-    "summary": "Le Paris Saint-Germain s’est imposé (2-0) au Parc des Princes ce samedi 12 décembre face au troisième, le Paris FC, lors de la 14e journée du championnat de France. Les hommes de Luis Enrique creusent l’écart en tête du championnat et comptent onze points d’avance sur leur adversaire du soir.",
-    "summary_short": "Le Paris Saint-Germain s’est imposé (2-0) au Parc des Princes ce samedi 12 décembre face au troisième, le Paris FC, lors de la 14e journée du championnat de France. Les hommes de Luis Enrique creusent l’écart en tête du championnat et comptent onze points d’avance sur leur adversaire du soir.",
-    "content": "Le Paris Saint-Germain s’est imposé (2-0) au Parc des Princes ce samedi 12 décembre face au troisième, le Paris FC, lors de la 14e journée du championnat de France. Les hommes de Luis Enrique creusent l’écart en tête du championnat et comptent onze points d’avance sur leur adversaire du soir.",
-    "paragraphs": [
-      "Le Paris Saint-Germain s’est imposé (2-0) au Parc des Princes ce samedi 12 décembre face au troisième, le Paris FC, lors de la 14e journée du championnat de France. Les hommes de Luis Enrique creusent l’écart en tête du championnat et comptent onze points d’avance sur leur adversaire du soir."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain s’est imposé (2-0) au Parc des Princes ce samedi 12 décembre face au troisième, le Paris FC, lors de la 14e journée du championnat de France.",
-      "Les hommes de Luis Enrique creusent l’écart en tête du championnat et comptent onze points d’avance sur leur adversaire du soir."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain s’est imposé (2-0) au Parc des Princes ce samedi 12 décembre face au troisième, le Paris FC, lors de la 14e journée du championnat de France. Les hommes de Luis Enrique creusent l’écart en tête du championnat et comptent onze points d’avance sur leur adversaire du soir.",
-    "link": "https://www.rfi.fr/fr/sports/20261212-ligue-1-le-psg-remporte-le-derby-parisien-face-au-pfc",
-    "source_url": "https://www.rfi.fr/fr/sports/20261212-ligue-1-le-psg-remporte-le-derby-parisien-face-au-pfc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8d460dc768d8c8d0",
-    "published": "2026-12-12T18:24:58+00:00",
-    "image": "https://s.rfi.fr/media/display/4c9ca92a-f659-11f1-86d2-2733bb4eb9ba/w:1024/p:16x9/AP26346636560777.jpg",
-    "source_image": "https://s.rfi.fr/media/display/4c9ca92a-f659-11f1-86d2-2733bb4eb9ba/w:1024/p:16x9/AP26346636560777.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "5673ece05ea6c087",
-    "title": "PSG - Paris FC : les notes du match",
-    "summary": "En maîtrise, le Paris Saint-Germain s’est imposé ce samedi lors du derby francilien face au Paris FC (2-0). Les hommes de Luis Enrique enchaînent un 11e succès en championnat et mettent provisoirement (…)",
-    "summary_short": "En maîtrise, le Paris Saint-Germain s’est imposé ce samedi lors du derby francilien face au Paris FC (2-0). Les hommes de Luis Enrique enchaînent un 11e succès en championnat et mettent provisoirement (…)",
-    "content": "En maîtrise, le Paris Saint-Germain s’est imposé ce samedi lors du derby francilien face au Paris FC (2-0). Les hommes de Luis Enrique enchaînent un 11e succès en championnat et mettent provisoirement (…)",
-    "paragraphs": [
-      "En maîtrise, le Paris Saint-Germain s’est imposé ce samedi lors du derby francilien face au Paris FC (2-0). Les hommes de Luis Enrique enchaînent un 11e succès en championnat et mettent provisoirement (…)"
-    ],
-    "key_points": [
-      "En maîtrise, le Paris Saint-Germain s’est imposé ce samedi lors du derby francilien face au Paris FC (2-0).",
-      "Les hommes de Luis Enrique enchaînent un 11e succès en championnat et mettent provisoirement (…)"
-    ],
-    "telegram_summary": "En maîtrise, le Paris Saint-Germain s’est imposé ce samedi lors du derby francilien face au Paris FC (2-0). Les hommes de Luis Enrique enchaînent un 11e succès en championnat et mettent provisoirement (…)",
-    "link": "https://www.footmercato.net/a609706417789634487-psg-paris-fc-les-notes-du-match",
-    "source_url": "https://www.footmercato.net/a609706417789634487-psg-paris-fc-les-notes-du-match",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5673ece05ea6c087",
-    "published": "2026-12-12T18:21:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523738-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523738-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50258584",
-      "url": "https://www.espn.com/soccer/story/_/id/50258584/psg-lyon-match-moved-monday-paris-protests-nfl-game",
-      "published": "2026-10-23T16:38:21Z",
-      "score": 0.222,
-      "matched_terms": [
-        "match",
-        "paris"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Lyon",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T19:39:58.583156+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "0b6d7eee631b3441",
-    "title": "PSG : Élu homme du match face au Paris FC, Quentin Ndjantou livre sa réaction après son beau derby parisien",
-    "summary": "La réaction de Quentin Ndjantou, attaquant du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "summary_short": "La réaction de Quentin Ndjantou, attaquant du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "content": "La réaction de Quentin Ndjantou, attaquant du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "paragraphs": [
-      "La réaction de Quentin Ndjantou, attaquant du PSG, après la victoire face au Paris FC (2-0, J14 L1)."
-    ],
-    "key_points": [
-      "La réaction de Quentin Ndjantou, attaquant du PSG, après la victoire face au Paris FC (2-0, J14 L1)."
-    ],
-    "telegram_summary": "La réaction de Quentin Ndjantou, attaquant du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-elu-homme-du-match-face-au-paris-fc-quentin-ndjantou-livre-sa-reaction-apres-son-beau-derby-parisien-548944.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-elu-homme-du-match-face-au-paris-fc-quentin-ndjantou-livre-sa-reaction-apres-son-beau-derby-parisien-548944.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0b6d7eee631b3441",
-    "published": "2026-12-12T18:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251006004608-1608.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251006004608-1608.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "56956d1b11a5a923",
-    "title": "OL : le groupe est toujours décimé pour l’Olympico",
-    "summary": "L’Olympique Lyonnais a dévoilé ce samedi son groupe pour la réception de l’Olympique de Marseille, dimanche soir (20h45), au Groupama Stadium. Pour cet Olympico très attendu, Carlos Vicens a décidé de (…)",
-    "summary_short": "L’Olympique Lyonnais a dévoilé ce samedi son groupe pour la réception de l’Olympique de Marseille, dimanche soir (20h45), au Groupama Stadium. Pour cet Olympico très attendu, Carlos Vicens a décidé de (…)",
-    "content": "L’Olympique Lyonnais a dévoilé ce samedi son groupe pour la réception de l’Olympique de Marseille, dimanche soir (20h45), au Groupama Stadium. Pour cet Olympico très attendu, Carlos Vicens a décidé de (…)",
-    "paragraphs": [
-      "L’Olympique Lyonnais a dévoilé ce samedi son groupe pour la réception de l’Olympique de Marseille, dimanche soir (20h45), au Groupama Stadium. Pour cet Olympico très attendu, Carlos Vicens a décidé de (…)"
-    ],
-    "key_points": [
-      "L’Olympique Lyonnais a dévoilé ce samedi son groupe pour la réception de l’Olympique de Marseille, dimanche soir (20h45), au Groupama Stadium.",
-      "Pour cet Olympico très attendu, Carlos Vicens a décidé de (…)"
-    ],
-    "telegram_summary": "L’Olympique Lyonnais a dévoilé ce samedi son groupe pour la réception de l’Olympique de Marseille, dimanche soir (20h45), au Groupama Stadium. Pour cet Olympico très attendu, Carlos Vicens a décidé de (…)",
-    "link": "https://www.footmercato.net/a6662908414905300186-ol-le-groupe-est-toujours-decime-pour-lolympico",
-    "source_url": "https://www.footmercato.net/a6662908414905300186-ol-le-groupe-est-toujours-decime-pour-lolympico",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56956d1b11a5a923",
-    "published": "2026-12-12T18:16:08+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lois-openda-2627-d.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lois-openda-2627-d.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "fde1ad52075a4110",
-    "title": "Le PSG étouffe son voisin le Paris FC et assoit sa domination sur la Ligue 1",
-    "summary": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
-    "summary_short": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
-    "content": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
-    "paragraphs": [
-      "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1."
-    ],
-    "key_points": [
-      "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1."
-    ],
-    "telegram_summary": "Le derby de la capitale a été dominé par le Paris Saint-Germain, vainqueur du PFC 2-0 samedi, la onzième victoire consécutive en championnat du leader de Ligue 1.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/le-psg-etouffe-son-voisin-le-paris-fc-et-assoit-sa-domination-sur-la-ligue-1_8326983.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fde1ad52075a4110",
-    "published": "2026-12-12T18:15:38+00:00",
-    "image": "https://www.franceinfo.fr/pictures/LxbERnvcjwSKgyZOWfoTU3kySkE/0x0:6588x3705/432x243/filters:format(jpg)/2026/12/12/6b1d8d4019f79832696317.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/LxbERnvcjwSKgyZOWfoTU3kySkE/0x0:6588x3705/432x243/filters:format(jpg)/2026/12/12/6b1d8d4019f79832696317.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "65b2d4ed91239ab5",
-    "title": "Ligue 1 : le PSG s’impose sans forcer face au PFC",
-    "summary": "Suite de la 14e journée de Ligue 1 avec le derby parisien entre le Paris Saint-Germain et le Paris FC. Un derby au sommet qui opposait le leader du classement au troisième. Pour ce match, Luis Enrique (…)",
-    "summary_short": "Suite de la 14e journée de Ligue 1 avec le derby parisien entre le Paris Saint-Germain et le Paris FC. Un derby au sommet qui opposait le leader du classement au troisième. Pour ce match, Luis Enrique (…)",
-    "content": "Suite de la 14e journée de Ligue 1 avec le derby parisien entre le Paris Saint-Germain et le Paris FC. Un derby au sommet qui opposait le leader du classement au troisième. Pour ce match, Luis Enrique (…)",
-    "paragraphs": [
-      "Suite de la 14e journée de Ligue 1 avec le derby parisien entre le Paris Saint-Germain et le Paris FC. Un derby au sommet qui opposait le leader du classement au troisième. Pour ce match, Luis Enrique (…)"
-    ],
-    "key_points": [
-      "Suite de la 14e journée de Ligue 1 avec le derby parisien entre le Paris Saint-Germain et le Paris FC.",
-      "Un derby au sommet qui opposait le leader du classement au troisième."
-    ],
-    "telegram_summary": "Suite de la 14e journée de Ligue 1 avec le derby parisien entre le Paris Saint-Germain et le Paris FC. Un derby au sommet qui opposait le leader du classement au troisième. Pour ce match, Luis Enrique (…)",
-    "link": "https://www.footmercato.net/a3317215288224931963-ligue-1-le-psg-simpose-sans-forcer-face-au-pfc",
-    "source_url": "https://www.footmercato.net/a3317215288224931963-ligue-1-le-psg-simpose-sans-forcer-face-au-pfc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65b2d4ed91239ab5",
-    "published": "2026-12-12T18:11:25+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523651-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523651-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3313ec1e0f99705c",
-    "title": "Ligue 1 : Les notes de PSG - Paris FC : sans forcer son talent, le PSG maîtrise le PFC et s'offre le derby parisien !",
-    "summary": "Devant ses supporters du Parc des Princes, le PSG a tranquillement maîtrisé le Paris FC (2-0), ce samedi 12 décembre, à l'occasion de la 14ème journée de Ligue 1.",
-    "summary_short": "Devant ses supporters du Parc des Princes, le PSG a tranquillement maîtrisé le Paris FC (2-0), ce samedi 12 décembre, à l'occasion de la 14ème journée de Ligue 1.",
-    "content": "Devant ses supporters du Parc des Princes, le PSG a tranquillement maîtrisé le Paris FC (2-0), ce samedi 12 décembre, à l'occasion de la 14ème journée de Ligue 1.",
-    "paragraphs": [
-      "Devant ses supporters du Parc des Princes, le PSG a tranquillement maîtrisé le Paris FC (2-0), ce samedi 12 décembre, à l'occasion de la 14ème journée de Ligue 1."
-    ],
-    "key_points": [
-      "Devant ses supporters du Parc des Princes, le PSG a tranquillement maîtrisé le Paris FC (2-0), ce samedi 12 décembre, à l'occasion de la 14ème journée de Ligue 1."
-    ],
-    "telegram_summary": "Devant ses supporters du Parc des Princes, le PSG a tranquillement maîtrisé le Paris FC (2-0), ce samedi 12 décembre, à l'occasion de la 14ème journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-psg-paris-fc-sans-forcer-son-talent-le-psg-maitrise-le-pfc-et-s-offre-le-derby-parisien-548940.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-psg-paris-fc-sans-forcer-son-talent-le-psg-maitrise-le-pfc-et-s-offre-le-derby-parisien-548940.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3313ec1e0f99705c",
-    "published": "2026-12-12T18:11:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212183933-1261.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212183933-1261.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a2c05a46fd3d8f75",
-    "title": "Le PSG s'impose tranquillement face au PFC et s'envole plus que jamais en tête de la Ligue 1",
-    "summary": "Le PSG s'est imposé fort logiquement ce samedi après-midi face au Paris FC (2-0). Les Parisiens ont provisoirement onze points d'avance sur l'Olympique de Marseille, leur dauphin.",
-    "summary_short": "Le PSG s'est imposé fort logiquement ce samedi après-midi face au Paris FC (2-0). Les Parisiens ont provisoirement onze points d'avance sur l'Olympique de Marseille, leur dauphin.",
-    "content": "Le PSG s'est imposé fort logiquement ce samedi après-midi face au Paris FC (2-0). Les Parisiens ont provisoirement onze points d'avance sur l'Olympique de Marseille, leur dauphin.",
-    "paragraphs": [
-      "Le PSG s'est imposé fort logiquement ce samedi après-midi face au Paris FC (2-0). Les Parisiens ont provisoirement onze points d'avance sur l'Olympique de Marseille, leur dauphin."
-    ],
-    "key_points": [
-      "Le PSG s'est imposé fort logiquement ce samedi après-midi face au Paris FC (2-0).",
-      "Les Parisiens ont provisoirement onze points d'avance sur l'Olympique de Marseille, leur dauphin."
-    ],
-    "telegram_summary": "Le PSG s'est imposé fort logiquement ce samedi après-midi face au Paris FC (2-0). Les Parisiens ont provisoirement onze points d'avance sur l'Olympique de Marseille, leur dauphin.",
-    "link": "https://www.onzemondial.com/ligue-1/le-psg-simpose-tranquillement-face-au-pfc-et-senvole-plus-que-jamais-en-tete-de-la-ligue-1-1015008",
-    "source_url": "https://www.onzemondial.com/ligue-1/le-psg-simpose-tranquillement-face-au-pfc-et-senvole-plus-que-jamais-en-tete-de-la-ligue-1-1015008",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2c05a46fd3d8f75",
-    "published": "2026-12-12T18:11:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015008/412540/1200-L-le-psg-s-impose-tranquillement-face-au-pfc-et-s-envole-plus-que-jamais-en-tte-de-la-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015008/412540/1200-L-le-psg-s-impose-tranquillement-face-au-pfc-et-s-envole-plus-que-jamais-en-tte-de-la-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "4875bc5d35682e3a",
-    "title": "Ligue 1 : Le PSG maître de Paris",
-    "summary": "Un derby, ça se gagne.",
-    "summary_short": "Un derby, ça se gagne.",
-    "content": "Un derby, ça se gagne.",
-    "paragraphs": [
-      "Un derby, ça se gagne."
-    ],
-    "key_points": [],
-    "telegram_summary": "Un derby, ça se gagne.",
-    "link": "https://www.sofoot.com/articles/ligue-1-le-psg-maitre-de-paris",
-    "source_url": "https://www.sofoot.com/articles/ligue-1-le-psg-maitre-de-paris",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4875bc5d35682e3a",
-    "published": "2026-12-12T18:10:52+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12185347/ICONSPORT_381957_0083-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12185347/ICONSPORT_381957_0083-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "6be07bf273dae55e",
-    "title": "Chelsea : coup dur pour Emmanuel Emegha",
-    "summary": "Chelsea a trouvé en Emmanuel Emegha un élément offensif particulièrement précieux cette saison. L’attaquant néerlandais réalise un exercice convaincant et profite pleinement de l’absence de Joao Pedro (…)",
-    "summary_short": "Chelsea a trouvé en Emmanuel Emegha un élément offensif particulièrement précieux cette saison. L’attaquant néerlandais réalise un exercice convaincant et profite pleinement de l’absence de Joao Pedro (…)",
-    "content": "Chelsea a trouvé en Emmanuel Emegha un élément offensif particulièrement précieux cette saison. L’attaquant néerlandais réalise un exercice convaincant et profite pleinement de l’absence de Joao Pedro (…)",
-    "paragraphs": [
-      "Chelsea a trouvé en Emmanuel Emegha un élément offensif particulièrement précieux cette saison. L’attaquant néerlandais réalise un exercice convaincant et profite pleinement de l’absence de Joao Pedro (…)"
-    ],
-    "key_points": [
-      "Chelsea a trouvé en Emmanuel Emegha un élément offensif particulièrement précieux cette saison.",
-      "L’attaquant néerlandais réalise un exercice convaincant et profite pleinement de l’absence de Joao Pedro (…)"
-    ],
-    "telegram_summary": "Chelsea a trouvé en Emmanuel Emegha un élément offensif particulièrement précieux cette saison. L’attaquant néerlandais réalise un exercice convaincant et profite pleinement de l’absence de Joao Pedro (…)",
-    "link": "https://www.footmercato.net/a8286284247809708122-chelsea-coup-dur-pour-emmanuel-emegha",
-    "source_url": "https://www.footmercato.net/a8286284247809708122-chelsea-coup-dur-pour-emmanuel-emegha",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6be07bf273dae55e",
-    "published": "2026-12-12T18:05:07+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine478095-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine478095-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "07915999f7fb147f",
-    "title": "Trop fort, tout simplement - Débrief et NOTES des joueurs (PSG 2-0 PFC)",
-    "summary": "Il n'y a pas eu match. Au terme d'une rencontre quasiment à sens unique, le Paris Saint-Germain a logiquement pris le dessus sur le Par...",
-    "summary_short": "Il n'y a pas eu match. Au terme d'une rencontre quasiment à sens unique, le Paris Saint-Germain a logiquement pris le dessus sur le Par...",
-    "content": "Il n'y a pas eu match. Au terme d'une rencontre quasiment à sens unique, le Paris Saint-Germain a logiquement pris le dessus sur le Par...",
-    "paragraphs": [
-      "Il n'y a pas eu match. Au terme d'une rencontre quasiment à sens unique, le Paris Saint-Germain a logiquement pris le dessus sur le Par..."
-    ],
-    "key_points": [
-      "Au terme d'une rencontre quasiment à sens unique, le Paris Saint-Germain a logiquement pris le dessus sur le Par..."
-    ],
-    "telegram_summary": "Il n'y a pas eu match. Au terme d'une rencontre quasiment à sens unique, le Paris Saint-Germain a logiquement pris le dessus sur le Par...",
-    "link": "https://m.maxifoot.fr/football/article-66847.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66847.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=07915999f7fb147f",
-    "published": "2026-12-12T18:02:13+00:00",
-    "image": "https://photo.maxifoot.fr/vitinha-paris-sg-joie-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/vitinha-paris-sg-joie-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "992d218347ba1829",
-    "title": "Al-Nassr : Cristiano Ronaldo s’embrouille avec un adversaire pour une poignée de main",
-    "summary": "Décidément, Cristiano Ronaldo connaît un fait marquant lors de chacune de ses apparitions. Ce samedi, Al-Nassr affronte Al-Shabab en championnat pour un derby qui s’annonçait brûlant.",
-    "summary_short": "Décidément, Cristiano Ronaldo connaît un fait marquant lors de chacune de ses apparitions. Ce samedi, Al-Nassr affronte Al-Shabab en championnat pour un derby qui s’annonçait brûlant.",
-    "content": "Décidément, Cristiano Ronaldo connaît un fait marquant lors de chacune de ses apparitions. Ce samedi, Al-Nassr affronte Al-Shabab en championnat pour un derby qui s’annonçait brûlant. Une rencontre (…)",
-    "paragraphs": [
-      "Décidément, Cristiano Ronaldo connaît un fait marquant lors de chacune de ses apparitions. Ce samedi, Al-Nassr affronte Al-Shabab en championnat pour un derby qui s’annonçait brûlant. Une rencontre (…)"
-    ],
-    "key_points": [
-      "Décidément, Cristiano Ronaldo connaît un fait marquant lors de chacune de ses apparitions.",
-      "Ce samedi, Al-Nassr affronte Al-Shabab en championnat pour un derby qui s’annonçait brûlant."
-    ],
-    "telegram_summary": "Décidément, Cristiano Ronaldo connaît un fait marquant lors de chacune de ses apparitions. Ce samedi, Al-Nassr affronte Al-Shabab en championnat pour un derby qui s’annonçait brûlant.",
-    "link": "https://www.footmercato.net/a7854872806397791912-al-nassr-cristiano-ronaldo-sembrouille-avec-un-adversaire-pour-une-poignee-de-main",
-    "source_url": "https://www.footmercato.net/a7854872806397791912-al-nassr-cristiano-ronaldo-sembrouille-avec-un-adversaire-pour-une-poignee-de-main",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=992d218347ba1829",
-    "published": "2026-12-12T17:53:55+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-ronaldo-2526trophy2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-ronaldo-2526trophy2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "73256899deb9f1fa",
-    "title": "PSG : la jolie banderole du CUP en soutien à Luis Campos",
-    "summary": "Luis Campos a révélé être malade il y a maintenant quelques semaines. Ce samedi après-midi, le Collectif Ultras Paris a tenu à lui apporter son soutien.",
-    "summary_short": "Luis Campos a révélé être malade il y a maintenant quelques semaines. Ce samedi après-midi, le Collectif Ultras Paris a tenu à lui apporter son soutien.",
-    "content": "Luis Campos a révélé être malade il y a maintenant quelques semaines. Ce samedi après-midi, le Collectif Ultras Paris a tenu à lui apporter son soutien.",
-    "paragraphs": [
-      "Luis Campos a révélé être malade il y a maintenant quelques semaines. Ce samedi après-midi, le Collectif Ultras Paris a tenu à lui apporter son soutien."
-    ],
-    "key_points": [
-      "Luis Campos a révélé être malade il y a maintenant quelques semaines.",
-      "Ce samedi après-midi, le Collectif Ultras Paris a tenu à lui apporter son soutien."
-    ],
-    "telegram_summary": "Luis Campos a révélé être malade il y a maintenant quelques semaines. Ce samedi après-midi, le Collectif Ultras Paris a tenu à lui apporter son soutien.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-la-jolie-banderole-du-cup-en-soutien-a-luis-campos-1015000",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-jolie-banderole-du-cup-en-soutien-a-luis-campos-1015000",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=73256899deb9f1fa",
-    "published": "2026-12-12T17:38:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015000/412538/1200-L-psg-la-jolie-banderole-du-cup-en-soutien-luis-campos.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015000/412538/1200-L-psg-la-jolie-banderole-du-cup-en-soutien-luis-campos.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c7a66d081bccb5b6",
-    "title": "Maroc : Lekjaa réélu à la tête de la Fédération pour un quatrième mandat",
-    "summary": "Sans surprise, Fouzi Lekjaa a été réélu à la tête de la Fédération marocaine. Il était le seul candidat en lice, lui qui occupe la fonction depuis maintenant plus de douze ans.",
-    "summary_short": "Sans surprise, Fouzi Lekjaa a été réélu à la tête de la Fédération marocaine. Il était le seul candidat en lice, lui qui occupe la fonction depuis maintenant plus de douze ans.",
-    "content": "Sans surprise, Fouzi Lekjaa a été réélu à la tête de la Fédération marocaine. Il était le seul candidat en lice, lui qui occupe la fonction depuis maintenant plus de douze ans.",
-    "paragraphs": [
-      "Sans surprise, Fouzi Lekjaa a été réélu à la tête de la Fédération marocaine. Il était le seul candidat en lice, lui qui occupe la fonction depuis maintenant plus de douze ans."
-    ],
-    "key_points": [
-      "Sans surprise, Fouzi Lekjaa a été réélu à la tête de la Fédération marocaine.",
-      "Il était le seul candidat en lice, lui qui occupe la fonction depuis maintenant plus de douze ans."
-    ],
-    "telegram_summary": "Sans surprise, Fouzi Lekjaa a été réélu à la tête de la Fédération marocaine. Il était le seul candidat en lice, lui qui occupe la fonction depuis maintenant plus de douze ans.",
-    "link": "https://www.onzemondial.com/can/maroc-lekjaa-reelu-a-la-tete-de-la-federation-pour-un-quatrieme-mandat-1014996",
-    "source_url": "https://www.onzemondial.com/can/maroc-lekjaa-reelu-a-la-tete-de-la-federation-pour-un-quatrieme-mandat-1014996",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c7a66d081bccb5b6",
-    "published": "2026-12-12T17:23:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014996/412537/1200-L-maroc-lekjaa-rlu-la-tte-de-la-fdration-pour-un-quatrime-mandat.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014996/412537/1200-L-maroc-lekjaa-rlu-la-tte-de-la-fdration-pour-un-quatrime-mandat.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
