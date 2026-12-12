@@ -408,7 +408,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
+      "checked_at": "2026-12-12T06:11:24.099810+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -470,7 +470,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
+      "checked_at": "2026-12-12T06:11:24.099810+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -704,7 +704,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
+      "checked_at": "2026-12-12T06:11:24.099810+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1017,7 +1017,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
+      "checked_at": "2026-12-12T06:11:24.099810+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1079,7 +1079,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
+      "checked_at": "2026-12-12T06:11:24.099810+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1190,6 +1190,151 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "abdc2be04df5bc0a",
+    "title": "Malaga-FC Barcelone : chaîne TV, streaming… À quelle heure et où suivre ce match des extrêmes de la 16ème journée de Liga ?",
+    "summary": "La 16ème journée de Liga nous réserve une confrontation particulièrement déséquilibrée sur le papier ce samedi. À 18h30, Malaga accueille le FC Barcelone pour une affiche entre deux formations aux ambitions diamétralement opposées.",
+    "summary_short": "La 16ème journée de Liga nous réserve une confrontation particulièrement déséquilibrée sur le papier ce samedi. À 18h30, Malaga accueille le FC Barcelone pour une affiche entre deux formations aux ambitions diamétralement opposées.",
+    "content": "La 16ème journée de Liga nous réserve une confrontation particulièrement déséquilibrée sur le papier ce samedi. À 18h30, Malaga accueille le FC Barcelone pour une affiche entre deux formations aux ambitions diamétralement opposées. Derniers du championnat, les Andalous sont plongés dans une situation très préoccupante. À l'autre bout du classement, les Catalans dominent largement les débats et affichent un bilan offensif impressionnant. Une opposition qui pourrait permettre aux hommes d'Hansi Flick de conforter encore un peu plus leur avance.",
+    "paragraphs": [
+      "La 16ème journée de Liga nous réserve une confrontation particulièrement déséquilibrée sur le papier ce samedi. À 18h30, Malaga accueille le FC Barcelone pour une affiche entre deux formations aux ambitions diamétralement opposées. Derniers du championnat, les Andalous sont plongés dans une situation très préoccupante.",
+      "À l'autre bout du classement, les Catalans dominent largement les débats et affichent un bilan offensif impressionnant. Une opposition qui pourrait permettre aux hommes d'Hansi Flick de conforter encore un peu plus leur avance."
+    ],
+    "key_points": [
+      "La 16ème journée de Liga nous réserve une confrontation particulièrement déséquilibrée sur le papier ce samedi.",
+      "À 18h30, Malaga accueille le FC Barcelone pour une affiche entre deux formations aux ambitions diamétralement opposées.",
+      "Derniers du championnat, les Andalous sont plongés dans une situation très préoccupante.",
+      "À l'autre bout du classement, les Catalans dominent largement les débats et affichent un bilan offensif impressionnant."
+    ],
+    "telegram_summary": "La 16ème journée de Liga nous réserve une confrontation particulièrement déséquilibrée sur le papier ce samedi. À 18h30, Malaga accueille le FC Barcelone pour une affiche entre deux formations aux ambitions diamétralement opposées.",
+    "link": "https://www.onzemondial.com/liga/malaga-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-des-extremes-de-la-16eme-journee-de-liga-1014293",
+    "source_url": "https://www.onzemondial.com/liga/malaga-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-des-extremes-de-la-16eme-journee-de-liga-1014293",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=abdc2be04df5bc0a",
+    "published": "2026-12-12T06:10:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014293/412359/1200-L-malaga-fc-barcelone-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-des-extrmes-de-la-16me-journe-de-liga.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014293/412359/1200-L-malaga-fc-barcelone-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-des-extrmes-de-la-16me-journe-de-liga.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f73ead9b9abb0ede",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (12/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-12-12-2026-548876.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-12-12-2026-548876.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f73ead9b9abb0ede",
+    "published": "2026-12-12T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "727a08b1b1c770c8",
+    "title": "Paris FC : la nouvelle bête-noire du PSG qui veut aussi conquérir Paris",
+    "summary": "Le Paris FC monte en flèche depuis deux ans, faisant de l'ombre au PSG dans la capitale. À quelques heures du choc francilien, retour sur un projet en pleine essor.",
+    "summary_short": "Le Paris FC monte en flèche depuis deux ans, faisant de l'ombre au PSG dans la capitale. À quelques heures du choc francilien, retour sur un projet en pleine essor.",
+    "content": "Le Paris FC monte en flèche depuis deux ans, faisant de l'ombre au PSG dans la capitale. À quelques heures du choc francilien, retour sur un projet en pleine essor.",
+    "paragraphs": [
+      "Le Paris FC monte en flèche depuis deux ans, faisant de l'ombre au PSG dans la capitale. À quelques heures du choc francilien, retour sur un projet en pleine essor."
+    ],
+    "key_points": [
+      "Le Paris FC monte en flèche depuis deux ans, faisant de l'ombre au PSG dans la capitale.",
+      "À quelques heures du choc francilien, retour sur un projet en pleine essor."
+    ],
+    "telegram_summary": "Le Paris FC monte en flèche depuis deux ans, faisant de l'ombre au PSG dans la capitale. À quelques heures du choc francilien, retour sur un projet en pleine essor.",
+    "link": "https://www.onzemondial.com/ligue-1/paris-fc-la-nouvelle-bete-noire-du-psg-qui-veut-aussi-conquerir-paris-1014800",
+    "source_url": "https://www.onzemondial.com/ligue-1/paris-fc-la-nouvelle-bete-noire-du-psg-qui-veut-aussi-conquerir-paris-1014800",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=727a08b1b1c770c8",
+    "published": "2026-12-12T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014800/412486/1200-L-paris-fc-la-nouvelle-bte-noire-du-psg-qui-veut-aussi-conqurir-paris.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014800/412486/1200-L-paris-fc-la-nouvelle-bte-noire-du-psg-qui-veut-aussi-conqurir-paris.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "6bc1246e1955e52a",
+    "title": "Le Havre-Le Mans : chaîne TV, streaming… À quelle heure et où suivre cette affiche de la 14ème journée de Ligue 1 ?",
+    "summary": "Le Havre et Le Mans s'affrontent ce samedi soir dans le cadre de la 14ème journée de Ligue 1. Les Normands, derniers du classement avec cinq points, viennent enfin de décrocher leur premier succès de la saison à Lens (0-1).",
+    "summary_short": "Le Havre et Le Mans s'affrontent ce samedi soir dans le cadre de la 14ème journée de Ligue 1. Les Normands, derniers du classement avec cinq points, viennent enfin de décrocher leur premier succès de la saison à Lens (0-1).",
+    "content": "Le Havre et Le Mans s'affrontent ce samedi soir dans le cadre de la 14ème journée de Ligue 1. Les Normands, derniers du classement avec cinq points, viennent enfin de décrocher leur premier succès de la saison à Lens (0-1). En face, le promu manceau réalise un parcours plutôt séduisant et occupe la 13ème place. Un écart de dix points sépare les deux formations avant ce duel au stade Océane.",
+    "paragraphs": [
+      "Le Havre et Le Mans s'affrontent ce samedi soir dans le cadre de la 14ème journée de Ligue 1. Les Normands, derniers du classement avec cinq points, viennent enfin de décrocher leur premier succès de la saison à Lens (0-1). En face, le promu manceau réalise un parcours plutôt séduisant et occupe la 13ème place.",
+      "Un écart de dix points sépare les deux formations avant ce duel au stade Océane."
+    ],
+    "key_points": [
+      "Le Havre et Le Mans s'affrontent ce samedi soir dans le cadre de la 14ème journée de Ligue 1.",
+      "Les Normands, derniers du classement avec cinq points, viennent enfin de décrocher leur premier succès de la saison à Lens (0-1).",
+      "En face, le promu manceau réalise un parcours plutôt séduisant et occupe la 13ème place.",
+      "Un écart de dix points sépare les deux formations avant ce duel au stade Océane."
+    ],
+    "telegram_summary": "Le Havre et Le Mans s'affrontent ce samedi soir dans le cadre de la 14ème journée de Ligue 1. Les Normands, derniers du classement avec cinq points, viennent enfin de décrocher leur premier succès de la saison à Lens (0-1).",
+    "link": "https://www.onzemondial.com/ligue-1/le-havre-le-mans-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-14eme-journee-de-ligue-1-1014099",
+    "source_url": "https://www.onzemondial.com/ligue-1/le-havre-le-mans-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-14eme-journee-de-ligue-1-1014099",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6bc1246e1955e52a",
+    "published": "2026-12-12T05:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014099/412308/1200-L-le-havre-le-mans-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-14me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014099/412308/1200-L-le-havre-le-mans-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-14me-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "333cfc742bad1d79",
@@ -1459,7 +1604,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
+      "checked_at": "2026-12-12T06:11:24.099810+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1979,40 +2124,6 @@
     "quality_score": 85
   },
   {
-    "slug": "64021ecab7538358",
-    "title": "« 70 bières par jour »… Les confessions dingues d'un ancien de l'ASSE sur son addiction à l'alcool",
-    "summary": "Ancien joueur de l'AS Saint-Étienne, de l'Inter Milan et du FC Porto, Fredy Guarín s'est livré sans filtre sur son addiction à l'alcool dans un entretien à la Gazzetta dello Sport.",
-    "summary_short": "Ancien joueur de l'AS Saint-Étienne, de l'Inter Milan et du FC Porto, Fredy Guarín s'est livré sans filtre sur son addiction à l'alcool dans un entretien à la Gazzetta dello Sport.",
-    "content": "Ancien joueur de l'AS Saint-Étienne, de l'Inter Milan et du FC Porto, Fredy Guarín s'est livré sans filtre sur son addiction à l'alcool dans un entretien à la Gazzetta dello Sport.",
-    "paragraphs": [
-      "Ancien joueur de l'AS Saint-Étienne, de l'Inter Milan et du FC Porto, Fredy Guarín s'est livré sans filtre sur son addiction à l'alcool dans un entretien à la Gazzetta dello Sport."
-    ],
-    "key_points": [
-      "Ancien joueur de l'AS Saint-Étienne, de l'Inter Milan et du FC Porto, Fredy Guarín s'est livré sans filtre sur son addiction à l'alcool dans un entretien à la Gazzetta dello Sport."
-    ],
-    "telegram_summary": "Ancien joueur de l'AS Saint-Étienne, de l'Inter Milan et du FC Porto, Fredy Guarín s'est livré sans filtre sur son addiction à l'alcool dans un entretien à la Gazzetta dello Sport.",
-    "link": "https://www.onzemondial.com/ligue-2/70-bieres-par-jour-les-confessions-dingues-dun-ancien-de-lasse-sur-son-addiction-a-lalcool-1014836",
-    "source_url": "https://www.onzemondial.com/ligue-2/70-bieres-par-jour-les-confessions-dingues-dun-ancien-de-lasse-sur-son-addiction-a-lalcool-1014836",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64021ecab7538358",
-    "published": "2026-12-11T21:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014836/412495/1200-L--70-bires-par-jour-les-confessions-dingues-d-un-ancien-de-l-asse-sur-son-addiction-l-alcool.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014836/412495/1200-L--70-bires-par-jour-les-confessions-dingues-d-un-ancien-de-l-asse-sur-son-addiction-l-alcool.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "2f5a956e3346872a",
     "title": "L’hommage touchant de l’Equipe de France pour Hugo Lloris",
     "summary": "Ce vendredi, c’est un monument du football français qui a tiré sa révérence. A 39 ans, Hugo Lloris a décidé de prendre sa retraite ce vendredi après une riche carrière passée entre Nice, Lyon, (…)",
@@ -2082,40 +2193,6 @@
     "quality_score": 88
   },
   {
-    "slug": "0c83188ce4e7c0d4",
-    "title": "Mercato : la nouvelle grosse sortie du Bayern sur l'avenir d'Olise",
-    "summary": "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise.",
-    "summary_short": "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise.",
-    "content": "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise.",
-    "paragraphs": [
-      "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise."
-    ],
-    "key_points": [
-      "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise."
-    ],
-    "telegram_summary": "Malgré les intérêts du Real Madrid et du PSG, le Bayern Munich compte bien verrouiller l'avenir de l'indispensable Michael Olise.",
-    "link": "https://www.onzemondial.com/transferts/mercato-la-nouvelle-grosse-sortie-du-bayern-sur-lavenir-dolise-1014847",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-la-nouvelle-grosse-sortie-du-bayern-sur-lavenir-dolise-1014847",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c83188ce4e7c0d4",
-    "published": "2026-12-11T20:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014847/412497/1200-L-mercato-la-nouvelle-grosse-sortie-du-bayern-sur-l-avenir-d-olise.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014847/412497/1200-L-mercato-la-nouvelle-grosse-sortie-du-bayern-sur-l-avenir-d-olise.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "c6369f0dcb2428e2",
     "title": "FC Barcelone : Hansi Flick tempère pour sa prolongation",
     "summary": "Le FC Barcelone est ravi du travail d’Hansi Flick, et Hansi Flick est ravi de travailler au FC Barcelone. Pour autant, l’Allemand tempère un peu au moment où le club souhaite le prolonger.",
@@ -2183,99 +2260,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "27e910b73f9c2f50",
-    "title": "Man City auditor investigated by finance regulator",
-    "summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-    "summary_short": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-    "content": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-    "paragraphs": [
-      "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator."
-    ],
-    "key_points": [
-      "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator."
-    ],
-    "telegram_summary": "The auditors of Manchester City's accounts during the period the club was found guilty of breaching Premier League financial rules is under investigation by a financial regulator.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm93r5p34ld0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27e910b73f9c2f50",
-    "published": "2026-12-11T20:17:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6f7e/live/449d2720-f598-11f1-8f17-fd95af60f585.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50713419",
-      "url": "https://www.espn.com/soccer/story/_/id/50713419/independent-football-regulator-man-city-958-report",
-      "published": "2026-12-07T15:10:11Z",
-      "score": 0.222,
-      "matched_terms": [
-        "city",
-        "regulator"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T05:40:35.255433+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "1f52d3fa9ff4ab80",
-    "title": "Un gros club européen veut relancer l’oublié Valentin Barco",
-    "summary": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
-    "summary_short": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
-    "content": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
-    "paragraphs": [
-      "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)"
-    ],
-    "key_points": [
-      "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver.",
-      "Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)"
-    ],
-    "telegram_summary": "Condamné à un rôle de second couteau à Chelsea, Valentín Barco pourrait déjà partir cet hiver. Un prêt est privilégié, et un gros club européen a déjà avancé ses pions pour l’ancien (…)",
-    "link": "https://www.footmercato.net/a3586395603701399576-un-gros-club-europeen-veut-relancer-loublie-valentin-barco",
-    "source_url": "https://www.footmercato.net/a3586395603701399576-un-gros-club-europeen-veut-relancer-loublie-valentin-barco",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f52d3fa9ff4ab80",
-    "published": "2026-12-11T20:03:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour728484-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour728484-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
