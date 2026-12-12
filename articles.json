@@ -23,7 +23,15 @@
     ],
     "editorial_role": "grande_affiche",
     "home_logo": "https://sports.bzzoiro.com/img/team/568/?bg=transparent",
-    "away_logo": "https://sports.bzzoiro.com/img/team/571/?bg=transparent"
+    "away_logo": "https://sports.bzzoiro.com/img/team/571/?bg=transparent",
+    "visual_variant": "v2",
+    "visual_hash": "6d3e26d4",
+    "visual_format": "webp",
+    "image_url": "assets/images/editorial/match-bsd-match-604654-6d3e26d4-og.webp",
+    "social_image": "assets/images/editorial/match-bsd-match-604654-6d3e26d4-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-604654-6d3e26d4-story.webp",
+    "og_image": "assets/images/editorial/match-bsd-match-604654-6d3e26d4-og.webp",
+    "ab_image_url": "assets/images/editorial/match-bsd-match-604654-6d3e26d4-ab.webp"
   },
   {
     "slug": "bsd-match-655581",
