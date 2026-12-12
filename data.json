@@ -9619,12 +9619,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 0,
+      "away_score": 1,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -9722,7 +9722,12 @@
       "generated_at": "2026-12-11T00:07:13.909452+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-12T04:12:54.955725+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-12T20:21:33.165578+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:604275",
@@ -9743,10 +9748,10 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 0,
+      "away_score": 4,
       "verified_prediction": false,
       "verified_double": false,
       "prediction": {
@@ -9846,7 +9851,12 @@
       "generated_at": "2026-12-11T00:07:13.909452+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-12T04:12:54.955725+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-12T20:21:33.165578+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:602373",
@@ -16672,7 +16682,9 @@
       "bsd:601275:1X:2026-12-10T17:45:00+00:00",
       "bsd:601284:1X:2026-12-10T17:45:00+00:00",
       "bsd:604272:UNDER_35:2026-12-11T15:00:00+00:00",
-      "bsd:213780:1X:2026-12-11T19:30:00+00:00"
+      "bsd:213780:1X:2026-12-11T19:30:00+00:00",
+      "bsd:607690:UNDER_35:2026-12-12T13:45:00+00:00",
+      "bsd:604275:UNDER_35:2026-12-12T14:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
@@ -16692,12 +16704,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 203,
-        "wins": 169,
-        "sum_pred": 161.4560000000001,
+        "n": 205,
+        "wins": 170,
+        "sum_pred": 163.05400000000012,
         "penalty": 0.0,
-        "hit_rate": 0.832512,
-        "average_predicted": 0.79535
+        "hit_rate": 0.829268,
+        "average_predicted": 0.795385
       },
       "OVER_15": {
         "n": 109,
@@ -16750,16 +16762,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 313,
-        "wins": 255,
-        "sum_pred": 247.00900000000004,
+        "n": 315,
+        "wins": 256,
+        "sum_pred": 248.60700000000006,
         "penalty": 0.0,
-        "hit_rate": 0.814696,
-        "average_predicted": 0.789166
+        "hit_rate": 0.812698,
+        "average_predicted": 0.789229
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-12T16:22:18.716499+00:00",
+    "last_added": 2,
+    "updated_at": "2026-12-12T20:21:33.165578+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -17149,12 +17161,12 @@
         "average_predicted": 0.79525
       },
       "Girabola|UNDER_35": {
-        "n": 9,
+        "n": 10,
         "wins": 8,
-        "sum_pred": 7.315000000000001,
+        "sum_pred": 8.114,
         "penalty": 0.0,
-        "hit_rate": 0.888889,
-        "average_predicted": 0.812778
+        "hit_rate": 0.8,
+        "average_predicted": 0.8114
       },
       "Taça de Portugal|1X": {
         "n": 6,
@@ -17859,6 +17871,14 @@
         "penalty": 0.0,
         "hit_rate": 0.0,
         "average_predicted": 0.796
+      },
+      "Ligue 3|UNDER_35": {
+        "n": 1,
+        "wins": 1,
+        "sum_pred": 0.799,
+        "penalty": 0.0,
+        "hit_rate": 1.0,
+        "average_predicted": 0.799
       }
     }
   },
@@ -88232,14 +88252,14 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-12T16:22:18.716499+00:00",
-    "checked": 3,
-    "settled": 0,
-    "pending": 3,
-    "h4": 0,
+    "updated_at": "2026-12-12T20:21:33.165578+00:00",
+    "checked": 2,
+    "settled": 2,
+    "pending": 0,
+    "h4": 2,
     "h8": 0,
-    "fallback": 3,
-    "detail_hits": 2,
+    "fallback": 0,
+    "detail_hits": 0,
     "reconciled_finished": 0
   }
 }

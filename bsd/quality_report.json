@@ -1,27 +1,27 @@
 {
   "schema": "bsd-v2-quality-report-1",
-  "generated_at": "2026-12-12T16:22:18.716499+00:00",
+  "generated_at": "2026-12-12T20:21:33.165578+00:00",
   "total_ever_observed": 661,
   "in_current_feed": 93,
   "absent_from_current_feed": 568,
   "unexplained_absences": 2,
-  "unsettled": 98,
-  "settled": 563,
+  "unsettled": 96,
+  "settled": 565,
   "primary": {
-    "n": 563,
-    "wins": 451,
-    "losses": 112,
-    "hit_rate": 0.8011,
+    "n": 565,
+    "wins": 452,
+    "losses": 113,
+    "hit_rate": 0.8,
     "wilson95": [
-      0.7661,
-      0.832
+      0.765,
+      0.8309
     ],
     "mean_forecast": 0.7975,
-    "brier": 0.15667,
-    "calibration_gap": -0.0036,
+    "brier": 0.15732,
+    "calibration_gap": -0.0025,
     "statistically_qualified": true,
     "priced_by_verified_source": 178,
-    "estimated_or_unpriced": 385,
+    "estimated_or_unpriced": 387,
     "theoretical_flat_stake_net_units_on_verified_quotes": 5.632,
     "theoretical_flat_stake_yield_on_verified_quotes": 0.0316
   },
@@ -45,20 +45,20 @@
   },
   "by_category": {
     "pro": {
-      "n": 346,
-      "wins": 289,
-      "losses": 57,
-      "hit_rate": 0.8353,
+      "n": 348,
+      "wins": 290,
+      "losses": 58,
+      "hit_rate": 0.8333,
       "wilson95": [
-        0.7925,
-        0.8706
+        0.7906,
+        0.8688
       ],
-      "mean_forecast": 0.8081,
-      "brier": 0.13907,
-      "calibration_gap": -0.0272,
+      "mean_forecast": 0.808,
+      "brier": 0.14022,
+      "calibration_gap": -0.0253,
       "statistically_qualified": true,
       "priced_by_verified_source": 80,
-      "estimated_or_unpriced": 266,
+      "estimated_or_unpriced": 268,
       "theoretical_flat_stake_net_units_on_verified_quotes": 11.137,
       "theoretical_flat_stake_yield_on_verified_quotes": 0.1392
     },
@@ -191,20 +191,20 @@
       "theoretical_flat_stake_yield_on_verified_quotes": -1.0
     },
     "UNDER_35": {
-      "n": 205,
-      "wins": 171,
-      "losses": 34,
-      "hit_rate": 0.8341,
+      "n": 207,
+      "wins": 172,
+      "losses": 35,
+      "hit_rate": 0.8309,
       "wilson95": [
-        0.7772,
-        0.8788
+        0.7739,
+        0.8758
       ],
-      "mean_forecast": 0.7952,
-      "brier": 0.1384,
-      "calibration_gap": -0.0389,
+      "mean_forecast": 0.7953,
+      "brier": 0.14034,
+      "calibration_gap": -0.0356,
       "statistically_qualified": true,
       "priced_by_verified_source": 55,
-      "estimated_or_unpriced": 150,
+      "estimated_or_unpriced": 152,
       "theoretical_flat_stake_net_units_on_verified_quotes": 3.837,
       "theoretical_flat_stake_yield_on_verified_quotes": 0.0698
     },
@@ -229,20 +229,20 @@
   },
   "by_signal_tier": {
     "INDICATIF": {
-      "n": 239,
-      "wins": 201,
-      "losses": 38,
-      "hit_rate": 0.841,
+      "n": 241,
+      "wins": 202,
+      "losses": 39,
+      "hit_rate": 0.8382,
       "wilson95": [
-        0.7893,
-        0.8819
+        0.7864,
+        0.8793
       ],
-      "mean_forecast": 0.8116,
-      "brier": 0.13405,
-      "calibration_gap": -0.0294,
+      "mean_forecast": 0.8115,
+      "brier": 0.13575,
+      "calibration_gap": -0.0267,
       "statistically_qualified": true,
       "priced_by_verified_source": 0,
-      "estimated_or_unpriced": 239,
+      "estimated_or_unpriced": 241,
       "theoretical_flat_stake_net_units_on_verified_quotes": null,
       "theoretical_flat_stake_yield_on_verified_quotes": null
     },
@@ -321,20 +321,20 @@
       "theoretical_flat_stake_yield_on_verified_quotes": 0.0316
     },
     "mrxpronos_model": {
-      "n": 368,
-      "wins": 308,
-      "losses": 60,
-      "hit_rate": 0.837,
+      "n": 370,
+      "wins": 309,
+      "losses": 61,
+      "hit_rate": 0.8351,
       "wilson95": [
-        0.7958,
-        0.8712
+        0.7939,
+        0.8695
       ],
       "mean_forecast": 0.8017,
-      "brier": 0.13662,
-      "calibration_gap": -0.0352,
+      "brier": 0.13772,
+      "calibration_gap": -0.0334,
       "statistically_qualified": true,
       "priced_by_verified_source": 0,
-      "estimated_or_unpriced": 368,
+      "estimated_or_unpriced": 370,
       "theoretical_flat_stake_net_units_on_verified_quotes": null,
       "theoretical_flat_stake_yield_on_verified_quotes": null
     },
@@ -395,20 +395,20 @@
       "theoretical_flat_stake_yield_on_verified_quotes": -0.3125
     },
     "0.70-0.80": {
-      "n": 247,
-      "wins": 193,
-      "losses": 54,
-      "hit_rate": 0.7814,
+      "n": 249,
+      "wins": 194,
+      "losses": 55,
+      "hit_rate": 0.7791,
       "wilson95": [
-        0.7257,
-        0.8284
+        0.7236,
+        0.8262
       ],
-      "mean_forecast": 0.7783,
-      "brier": 0.17056,
-      "calibration_gap": -0.0031,
+      "mean_forecast": 0.7784,
+      "brier": 0.17191,
+      "calibration_gap": -0.0007,
       "statistically_qualified": true,
       "priced_by_verified_source": 87,
-      "estimated_or_unpriced": 160,
+      "estimated_or_unpriced": 162,
       "theoretical_flat_stake_net_units_on_verified_quotes": 1.589,
       "theoretical_flat_stake_yield_on_verified_quotes": 0.0183
     },
