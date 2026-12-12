@@ -1,6 +1,6 @@
 {
   "schema": "bsd-v2-publication-ledger-1",
-  "updated_at": "2026-12-11T20:21:25.915193+00:00",
+  "updated_at": "2026-12-12T00:16:13.524740+00:00",
   "entries": [
     {
       "key": "7282|2026-10-08T22:30:00+00:00",
@@ -20289,11 +20289,12 @@
         "odds_verified": false
       },
       "secondary_picks": [],
-      "feed_state": "active",
+      "feed_state": "absent_from_current_feed",
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00",
+      "withdrawal_reason": "unexplained_absence_needs_review"
     },
     {
       "key": "655434|2026-11-27T23:00:00+00:00",
@@ -20316,7 +20317,7 @@
         "odds_verified": false
       },
       "secondary_picks": [],
-      "feed_state": "active",
+      "feed_state": "absent_from_current_feed",
       "settlement": {
         "status": "finished",
         "home_score": 2,
@@ -20324,7 +20325,8 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00",
+      "withdrawal_reason": "unexplained_absence_needs_review"
     },
     {
       "key": "224740|2026-11-28T12:30:00+00:00",
@@ -20366,7 +20368,7 @@
           true
         ]
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604259|2026-11-28T14:00:00+00:00",
@@ -20397,7 +20399,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603170|2026-11-28T15:00:00+00:00",
@@ -20428,7 +20430,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603173|2026-11-28T15:00:00+00:00",
@@ -20459,7 +20461,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603180|2026-11-28T15:00:00+00:00",
@@ -20490,7 +20492,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603822|2026-11-28T16:00:00+00:00",
@@ -20521,7 +20523,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "649330|2026-11-28T16:00:00+00:00",
@@ -20552,7 +20554,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "655570|2026-11-28T16:00:00+00:00",
@@ -20583,7 +20585,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "375413|2026-11-28T18:00:00+00:00",
@@ -20625,7 +20627,7 @@
           true
         ]
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "46538|2026-11-29T14:00:00+00:00",
@@ -20656,7 +20658,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604252|2026-11-29T14:30:00+00:00",
@@ -20687,7 +20689,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604635|2026-11-29T15:00:00+00:00",
@@ -20718,7 +20720,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604638|2026-11-29T15:00:00+00:00",
@@ -20749,7 +20751,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604642|2026-11-29T15:00:00+00:00",
@@ -20780,7 +20782,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "212832|2026-11-29T18:15:00+00:00",
@@ -20811,7 +20813,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656537|2026-11-29T23:30:00+00:00",
@@ -20842,7 +20844,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "214939|2026-11-29T15:15:00+00:00",
@@ -20873,7 +20875,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "375406|2026-11-30T18:00:00+00:00",
@@ -20904,7 +20906,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "211760|2026-11-30T15:00:00+00:00",
@@ -20931,7 +20933,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "224256|2026-12-01T19:00:00+00:00",
@@ -20962,7 +20964,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "211196|2026-12-02T19:45:00+00:00",
@@ -20993,7 +20995,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "211200|2026-12-02T19:45:00+00:00",
@@ -21024,7 +21026,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "7369|2026-12-03T00:30:00+00:00",
@@ -21055,7 +21057,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "209663|2026-12-02T20:15:00+00:00",
@@ -21086,7 +21088,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "655556|2026-12-03T18:00:00+00:00",
@@ -21117,7 +21119,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656550|2026-12-05T13:00:00+00:00",
@@ -21148,7 +21150,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604260|2026-12-05T14:00:00+00:00",
@@ -21175,7 +21177,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604266|2026-12-05T14:00:00+00:00",
@@ -21206,7 +21208,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603195|2026-12-05T15:00:00+00:00",
@@ -21237,7 +21239,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604264|2026-12-05T15:00:00+00:00",
@@ -21268,7 +21270,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "654199|2026-12-05T15:00:00+00:00",
@@ -21299,7 +21301,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "654200|2026-12-05T15:00:00+00:00",
@@ -21330,7 +21332,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "649751|2026-12-05T16:00:00+00:00",
@@ -21361,7 +21363,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603829|2026-12-05T18:30:00+00:00",
@@ -21392,7 +21394,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "211764|2026-12-05T15:30:00+00:00",
@@ -21423,7 +21425,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "654264|2026-12-06T12:15:00+00:00",
@@ -21454,7 +21456,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "602743|2026-12-06T12:30:00+00:00",
@@ -21485,7 +21487,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656552|2026-12-06T13:00:00+00:00",
@@ -21516,7 +21518,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656553|2026-12-06T13:00:00+00:00",
@@ -21558,7 +21560,7 @@
           true
         ]
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "210193|2026-12-06T14:00:00+00:00",
@@ -21589,7 +21591,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604261|2026-12-06T14:00:00+00:00",
@@ -21620,7 +21622,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603186|2026-12-06T15:00:00+00:00",
@@ -21651,7 +21653,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603189|2026-12-06T15:00:00+00:00",
@@ -21682,7 +21684,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603191|2026-12-06T15:00:00+00:00",
@@ -21713,7 +21715,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603199|2026-12-06T15:00:00+00:00",
@@ -21744,7 +21746,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603212|2026-12-06T15:00:00+00:00",
@@ -21775,7 +21777,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603560|2026-12-06T15:00:00+00:00",
@@ -21806,7 +21808,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "603964|2026-12-06T15:00:00+00:00",
@@ -21837,7 +21839,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604644|2026-12-06T15:00:00+00:00",
@@ -21868,7 +21870,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604647|2026-12-06T15:00:00+00:00",
@@ -21899,7 +21901,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "649547|2026-12-06T15:45:00+00:00",
@@ -21930,7 +21932,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "649336|2026-12-06T16:00:00+00:00",
@@ -21961,7 +21963,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "655574|2026-12-06T16:00:00+00:00",
@@ -21992,7 +21994,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656569|2026-12-06T22:00:00+00:00",
@@ -22034,7 +22036,7 @@
           false
         ]
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656636|2026-12-06T23:30:00+00:00",
@@ -22065,7 +22067,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "654197|2026-12-07T19:30:00+00:00",
@@ -22096,7 +22098,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656573|2026-12-06T23:30:00+00:00",
@@ -22127,7 +22129,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656664|2026-12-08T14:30:00+00:00",
@@ -22158,7 +22160,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604645|2026-12-08T15:00:00+00:00",
@@ -22189,7 +22191,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "601137|2026-12-08T17:45:00+00:00",
@@ -22220,7 +22222,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "215329|2026-12-08T18:00:00+00:00",
@@ -22251,7 +22253,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "629394|2026-12-09T10:00:00+00:00",
@@ -22282,7 +22284,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656513|2026-12-09T15:00:00+00:00",
@@ -22309,7 +22311,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "656628|2026-12-10T00:30:00+00:00",
@@ -22340,7 +22342,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "601235|2026-12-10T17:45:00+00:00",
@@ -22371,7 +22373,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "601275|2026-12-10T17:45:00+00:00",
@@ -22402,7 +22404,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "601284|2026-12-10T17:45:00+00:00",
@@ -22433,7 +22435,7 @@
         "primary_won": false,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604272|2026-12-11T15:00:00+00:00",
@@ -22464,7 +22466,7 @@
         "primary_won": true,
         "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604655|2026-12-11T15:00:00+00:00",
@@ -22517,9 +22519,13 @@
       "secondary_picks": [],
       "feed_state": "active",
       "settlement": {
-        "status": "pending"
+        "status": "finished",
+        "home_score": 1,
+        "away_score": 3,
+        "primary_won": false,
+        "secondary_won": []
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "607690|2026-12-12T13:45:00+00:00",
@@ -22546,7 +22552,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "604275|2026-12-12T14:00:00+00:00",
@@ -22573,7 +22579,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "602373|2026-12-12T17:00:00+00:00",
@@ -22600,7 +22606,7 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     },
     {
       "key": "655581|2026-12-12T20:00:00+00:00",
@@ -22627,13 +22633,562 @@
       "settlement": {
         "status": "pending"
       },
-      "last_observed_in_feed_at": "2026-12-11T20:21:25.915193+00:00"
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "212369|2026-12-13T06:00:00+00:00",
+      "id": "bsd:212369",
+      "source_event_id": "212369",
+      "event_date": "2026-12-13T06:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Nagoya Grampus",
+      "away_team": "Mito Hollyhock",
+      "league": "Japanese J1 League",
+      "category_original": "pro",
+      "signal_tier_original": "QUALIFIE",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.797,
+        "odds": 1.355,
+        "odds_source": "pinnwire",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "603221|2026-12-13T11:00:00+00:00",
+      "id": "bsd:603221",
+      "source_event_id": "603221",
+      "event_date": "2026-12-13T11:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "AD Castro Daire",
+      "away_team": "AD Machico",
+      "league": "Campeonato de Portugal",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.83,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "606436|2026-12-13T11:30:00+00:00",
+      "id": "bsd:606436",
+      "source_event_id": "606436",
+      "event_date": "2026-12-13T11:30:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Carpi",
+      "away_team": "Trento",
+      "league": "Serie C, Girone A",
+      "category_original": "pro",
+      "signal_tier_original": "QUALIFIE",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.804,
+        "odds": 1.312,
+        "odds_source": "bsd_consensus",
+        "odds_verified": true
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "605340|2026-12-13T12:00:00+00:00",
+      "id": "bsd:605340",
+      "source_event_id": "605340",
+      "event_date": "2026-12-13T12:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "SK Sigma Olomouc",
+      "away_team": "1. FC Slovácko",
+      "league": "Czech First League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "1X",
+        "market": "double_chance",
+        "confidence": 0.8059999999999999,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604653|2026-12-13T14:00:00+00:00",
+      "id": "bsd:604653",
+      "source_event_id": "604653",
+      "event_date": "2026-12-13T14:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Doma United FC",
+      "away_team": "Kwara United",
+      "league": "Nigeria Premier Football League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.823,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604274|2026-12-13T14:30:00+00:00",
+      "id": "bsd:604274",
+      "source_event_id": "604274",
+      "event_date": "2026-12-13T14:30:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Recreativo da Caala",
+      "away_team": "CD São Salvador",
+      "league": "Girabola",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.8190000000000001,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [
+        {
+          "selection_key": "1X",
+          "market": "double_chance",
+          "confidence": 0.8059999999999999,
+          "odds": 1.2,
+          "odds_source": "mrxpronos_model",
+          "odds_verified": false
+        }
+      ],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "220934|2026-12-13T15:00:00+00:00",
+      "id": "bsd:220934",
+      "source_event_id": "220934",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "GD Vitória Sernache",
+      "away_team": "UD Oliveirense",
+      "league": "Liga 3",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.8,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "603219|2026-12-13T15:00:00+00:00",
+      "id": "bsd:603219",
+      "source_event_id": "603219",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "SC Braga B",
+      "away_team": "CD Celoricense",
+      "league": "Campeonato de Portugal",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "1X",
+        "market": "double_chance",
+        "confidence": 0.813,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "603223|2026-12-13T15:00:00+00:00",
+      "id": "bsd:603223",
+      "source_event_id": "603223",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "CF União de Lamas",
+      "away_team": "CD Cinfães",
+      "league": "Campeonato de Portugal",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.795,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "603226|2026-12-13T15:00:00+00:00",
+      "id": "bsd:603226",
+      "source_event_id": "603226",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Sport Comércio e Salgueiros",
+      "away_team": "FC Alpendorada",
+      "league": "Campeonato de Portugal",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.82,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "603231|2026-12-13T15:00:00+00:00",
+      "id": "bsd:603231",
+      "source_event_id": "603231",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "CF Marialvas",
+      "away_team": "AD Nogueirense",
+      "league": "Campeonato de Portugal",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "1X",
+        "market": "double_chance",
+        "confidence": 0.816,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "603971|2026-12-13T15:00:00+00:00",
+      "id": "bsd:603971",
+      "source_event_id": "603971",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "FCV Dender",
+      "away_team": "Koninklijke Lierse Sportkring",
+      "league": "Challenger Pro League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "1X",
+        "market": "double_chance",
+        "confidence": 0.8079999999999999,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604654|2026-12-13T15:00:00+00:00",
+      "id": "bsd:604654",
+      "source_event_id": "604654",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Enyimba",
+      "away_team": "Enugu Rangers International",
+      "league": "Nigeria Premier Football League",
+      "category_original": "vip",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.831,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604657|2026-12-13T15:00:00+00:00",
+      "id": "bsd:604657",
+      "source_event_id": "604657",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Kano Pillars",
+      "away_team": "Bendel Insurance FC",
+      "league": "Nigeria Premier Football League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.815,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604660|2026-12-13T15:00:00+00:00",
+      "id": "bsd:604660",
+      "source_event_id": "604660",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Warri Wolves FC",
+      "away_team": "Ikorodu City",
+      "league": "Nigeria Premier Football League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.815,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604661|2026-12-13T15:00:00+00:00",
+      "id": "bsd:604661",
+      "source_event_id": "604661",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Nasarawa United",
+      "away_team": "Ranchers Bees",
+      "league": "Nigeria Premier Football League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.8029999999999999,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "604662|2026-12-13T15:00:00+00:00",
+      "id": "bsd:604662",
+      "source_event_id": "604662",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Kun Khalifat FC",
+      "away_team": "Sporting Lagos FC",
+      "league": "Nigeria Premier Football League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.7929999999999999,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "657136|2026-12-13T15:00:00+00:00",
+      "id": "bsd:657136",
+      "source_event_id": "657136",
+      "event_date": "2026-12-13T15:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Shooting Stars",
+      "away_team": "Niger Tornadoes",
+      "league": "Nigeria Premier Football League",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.8,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "655584|2026-12-13T20:00:00+00:00",
+      "id": "bsd:655584",
+      "source_event_id": "655584",
+      "event_date": "2026-12-13T20:00:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "Union Touarga Sport",
+      "away_team": "AS FAR Rabat",
+      "league": "Botola Pro",
+      "category_original": "vip",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "UNDER_35",
+        "market": "over_under_35",
+        "confidence": 0.826,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
+    },
+    {
+      "key": "649895|2026-12-13T20:30:00+00:00",
+      "id": "bsd:649895",
+      "source_event_id": "649895",
+      "event_date": "2026-12-13T20:30:00+00:00",
+      "first_observed_at": "2026-12-12T00:06:38.754302+00:00",
+      "origin": "site_feed",
+      "home_team": "USA",
+      "away_team": "Jamaica",
+      "league": "International Friendly Games",
+      "category_original": "pro",
+      "signal_tier_original": "INDICATIF",
+      "original_pick": {
+        "selection_key": "1X",
+        "market": "double_chance",
+        "confidence": 0.82,
+        "odds": 1.2,
+        "odds_source": "mrxpronos_model",
+        "odds_verified": false
+      },
+      "secondary_picks": [],
+      "feed_state": "active",
+      "settlement": {
+        "status": "pending"
+      },
+      "last_observed_in_feed_at": "2026-12-12T00:16:13.524740+00:00"
     }
   ],
   "last_run": {
     "new": 0,
-    "new_settlements": 1,
-    "active": 75,
-    "total": 641
+    "new_settlements": 0,
+    "active": 93,
+    "total": 661
   }
 }
