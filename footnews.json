@@ -335,7 +335,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -397,7 +397,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -631,7 +631,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -944,7 +944,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1006,7 +1006,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1119,6 +1119,79 @@
     "quality_score": 90
   },
   {
+    "slug": "777836b1e813988f",
+    "title": "Manchester City-Chelsea : chaîne TV, streaming… À quelle heure et où suivre l’affiche de la 15ème journée de Premier League ?",
+    "summary": "La 15ème journée de Premier League nous réserve une affiche alléchante ce samedi, en fin d’après-midi. Manchester City reçoit Chelsea à 18h30, à l'Etihad Stadium. Dauphins d’Arsenal, les Citizens doivent renouer avec la victoire après avoir été accrochés lors de leur dernière sortie en championnat.",
+    "summary_short": "La 15ème journée de Premier League nous réserve une affiche alléchante ce samedi, en fin d’après-midi. Manchester City reçoit Chelsea à 18h30, à l'Etihad Stadium. Dauphins d’Arsenal, les Citizens doivent renouer avec la victoire après avoir été accrochés lors de leur dernière sortie en championnat.",
+    "content": "La 15ème journée de Premier League nous réserve une affiche alléchante ce samedi, en fin d’après-midi. Manchester City reçoit Chelsea à 18h30, à l'Etihad Stadium. Dauphins d’Arsenal, les Citizens doivent renouer avec la victoire après avoir été accrochés lors de leur dernière sortie en championnat. De leur côté, les Blues occupent seulement la septième place mais débarquent dans le nord de l'Angleterre avec le plein de confiance, forts de deux succès consécutifs, dont une gifle infligée à Liverpool.",
+    "paragraphs": [
+      "La 15ème journée de Premier League nous réserve une affiche alléchante ce samedi, en fin d’après-midi. Manchester City reçoit Chelsea à 18h30, à l'Etihad Stadium. Dauphins d’Arsenal, les Citizens doivent renouer avec la victoire après avoir été accrochés lors de leur dernière sortie en championnat.",
+      "De leur côté, les Blues occupent seulement la septième place mais débarquent dans le nord de l'Angleterre avec le plein de confiance, forts de deux succès consécutifs, dont une gifle infligée à Liverpool."
+    ],
+    "key_points": [
+      "La 15ème journée de Premier League nous réserve une affiche alléchante ce samedi, en fin d’après-midi.",
+      "Manchester City reçoit Chelsea à 18h30, à l'Etihad Stadium.",
+      "Dauphins d’Arsenal, les Citizens doivent renouer avec la victoire après avoir été accrochés lors de leur dernière sortie en championnat.",
+      "De leur côté, les Blues occupent seulement la septième place mais débarquent dans le nord de l'Angleterre avec le plein de confiance, forts de deux succès consécutifs, dont une gifle infligée à Liverpool."
+    ],
+    "telegram_summary": "La 15ème journée de Premier League nous réserve une affiche alléchante ce samedi, en fin d’après-midi. Manchester City reçoit Chelsea à 18h30, à l'Etihad Stadium. Dauphins d’Arsenal, les Citizens doivent renouer avec la victoire après avoir été accrochés lors de leur dernière sortie en championnat.",
+    "link": "https://www.onzemondial.com/premier-league/manchester-city-chelsea-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-laffiche-de-la-15eme-journee-de-premier-league-1014328",
+    "source_url": "https://www.onzemondial.com/premier-league/manchester-city-chelsea-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-laffiche-de-la-15eme-journee-de-premier-league-1014328",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=777836b1e813988f",
+    "published": "2026-12-12T04:10:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014328/412367/1200-L-manchester-city-chelsea-chane-tv-streaming-quelle-heure-et-o-suivre-laffiche-de-la-15me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014328/412367/1200-L-manchester-city-chelsea-chane-tv-streaming-quelle-heure-et-o-suivre-laffiche-de-la-15me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "2ee508587ed6cea5",
+    "title": "Brest-Troyes : chaîne TV, streaming… À quelle heure et où suivre cette rencontre de la 14ème journée de Ligue 1 ?",
+    "summary": "Le Stade Brestois termine l’année 2026 à domicile, ce samedi soir, avec la réception de Troyes. Les deux équipes abordent cette 14ème journée avec des objectifs bien distincts : les Bretons, 7èmes, souhaitent rester au contact des places européennes, tandis que les Aubois, 16èmes, cherchent à sortir de la zone de relégation pour finir l’année un peu plus sereins.",
+    "summary_short": "Le Stade Brestois termine l’année 2026 à domicile, ce samedi soir, avec la réception de Troyes. Les deux équipes abordent cette 14ème journée avec des objectifs bien distincts : les Bretons, 7èmes, souhaitent rester au contact des places européennes, tandis que les Aubois, 16èmes, cherchent à sortir de la zone de relégation pour finir l’année un peu plus sereins.",
+    "content": "Le Stade Brestois termine l’année 2026 à domicile, ce samedi soir, avec la réception de Troyes. Les deux équipes abordent cette 14ème journée avec des objectifs bien distincts : les Bretons, 7èmes, souhaitent rester au contact des places européennes, tandis que les Aubois, 16èmes, cherchent à sortir de la zone de relégation pour finir l’année un peu plus sereins.",
+    "paragraphs": [
+      "Le Stade Brestois termine l’année 2026 à domicile, ce samedi soir, avec la réception de Troyes. Les deux équipes abordent cette 14ème journée avec des objectifs bien distincts : les Bretons, 7èmes, souhaitent rester au contact des places européennes, tandis que les Aubois, 16èmes, cherchent à sortir de la zone de relégation pour finir l’année un peu plus sereins."
+    ],
+    "key_points": [
+      "Le Stade Brestois termine l’année 2026 à domicile, ce samedi soir, avec la réception de Troyes.",
+      "Les deux équipes abordent cette 14ème journée avec des objectifs bien distincts : les Bretons, 7èmes, souhaitent rester au contact des places européennes, tandis que les Aubois, 16èmes, cherchent à sortir de la zone de relégation pour finir l’année un peu plus"
+    ],
+    "telegram_summary": "Le Stade Brestois termine l’année 2026 à domicile, ce samedi soir, avec la réception de Troyes.",
+    "link": "https://www.onzemondial.com/ligue-1/brest-troyes-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-14eme-journee-de-ligue-1-1014088",
+    "source_url": "https://www.onzemondial.com/ligue-1/brest-troyes-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-rencontre-de-la-14eme-journee-de-ligue-1-1014088",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ee508587ed6cea5",
+    "published": "2026-12-12T03:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014088/412306/1200-L-brest-troyes-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-de-la-14me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014088/412306/1200-L-brest-troyes-chane-tv-streaming-quelle-heure-et-o-suivre-cette-rencontre-de-la-14me-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "49505ed163193744",
     "title": "Burnham releases list of 54 events showing dealings with Manchester City",
     "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
@@ -1170,7 +1243,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1946,7 +2019,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2114,7 +2187,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2177,7 +2250,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-12T03:40:11.896715+00:00"
+      "checked_at": "2026-12-12T04:10:47.715442+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2253,73 +2326,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "a68a8f099f1c69d7",
-    "title": "RC Lens : Six absents dans le groupe des Sang-et-Or pour le match face à l'OGC Nice",
-    "summary": "Le groupe du RC Lens pour le match face à l'OGC Nice (J14 Ligue 1), prévu ce samedi 12 décembre.",
-    "summary_short": "Le groupe du RC Lens pour le match face à l'OGC Nice (J14 Ligue 1), prévu ce samedi 12 décembre.",
-    "content": "Le groupe du RC Lens pour le match face à l'OGC Nice (J14 Ligue 1), prévu ce samedi 12 décembre.",
-    "paragraphs": [
-      "Le groupe du RC Lens pour le match face à l'OGC Nice (J14 Ligue 1), prévu ce samedi 12 décembre."
-    ],
-    "key_points": [
-      "Le groupe du RC Lens pour le match face à l'OGC Nice (J14 Ligue 1), prévu ce samedi 12 décembre."
-    ],
-    "telegram_summary": "Le groupe du RC Lens pour le match face à l'OGC Nice (J14 Ligue 1), prévu ce samedi 12 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-six-absents-dans-le-groupe-des-sang-et-or-pour-le-match-face-a-l-ogc-nice-548844.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-six-absents-dans-le-groupe-des-sang-et-or-pour-le-match-face-a-l-ogc-nice-548844.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a68a8f099f1c69d7",
-    "published": "2026-12-11T19:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261024230102-3575.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261024230102-3575.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "6c1bb666bc752aa7",
-    "title": "L'ancien capitaine de l'équipe de France de football Hugo Lloris annonce sa retraite, à 39 ans",
-    "summary": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-    "summary_short": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-    "content": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-    "paragraphs": [
-      "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière."
-    ],
-    "key_points": [
-      "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière."
-    ],
-    "telegram_summary": "Le gardien qui évoluait ces trois dernières saisons en MLS, aux Etats-Unis, au Los Angeles FC a officialisé ce vendredi la fin d'une riche carrière.",
-    "link": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/l-ancien-capitaine-de-l-equipe-de-france-de-football-hugo-lloris-annonce-sa-retraite-a-39-ans_8325819.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c1bb666bc752aa7",
-    "published": "2026-12-11T19:06:36+00:00",
-    "image": "https://www.franceinfo.fr/pictures/TuMoD_Ol7w6VYERMjpMEOadAOkQ/0x0:4542x2553/432x243/filters:format(jpg)/2022/11/27/63839282afa46_066-dppi-40522022-076.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/TuMoD_Ol7w6VYERMjpMEOadAOkQ/0x0:4542x2553/432x243/filters:format(jpg)/2022/11/27/63839282afa46_066-dppi-40522022-076.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
