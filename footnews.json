@@ -50,7 +50,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -146,8 +146,8 @@
     "published": "2026-12-12T12:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260216083345-4640.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260216083345-4640.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -214,8 +214,8 @@
     "published": "2026-12-12T12:30:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261017213315-6383.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261017213315-6383.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -248,8 +248,8 @@
     "published": "2026-12-12T11:51:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251124102020-2176.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251124102020-2176.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -317,13 +317,48 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "a088a8f75e906a1f",
+    "title": "L'équipe de France fixée sur son sort après le tirage du Mondial féminin 2027",
+    "summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
+    "summary_short": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
+    "content": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin. Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun.",
+    "paragraphs": [
+      "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin. Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun."
+    ],
+    "key_points": [
+      "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
+      "Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun."
+    ],
+    "telegram_summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a088a8f75e906a1f",
+    "published": "2026-12-12T10:36:39+00:00",
+    "image": "https://s.france24.com/media/display/9eb172b6-f5e3-11f1-9155-f7e012e49acf/w:1024/p:16x9/J24-World-Cup-trophy.jpg",
+    "source_image": "https://s.france24.com/media/display/9eb172b6-f5e3-11f1-9155-f7e012e49acf/w:1024/p:16x9/J24-World-Cup-trophy.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "297ca4f5962412a4",
@@ -382,7 +417,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -443,48 +478,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "067513f724aff8f2",
-    "title": "PSG : le groupe pour la réception du Paris FC avec deux nouveaux absents",
-    "summary": "Le Paris Saint-Germain a dévoilé son groupe pour le derby face au Paris FC, prévu ce samedi au Parc des Princes (17h15). La principale nouveauté concerne la présence de Mouak, le jeune gardien appelé (…)",
-    "summary_short": "Le Paris Saint-Germain a dévoilé son groupe pour le derby face au Paris FC, prévu ce samedi au Parc des Princes (17h15). La principale nouveauté concerne la présence de Mouak, le jeune gardien appelé (…)",
-    "content": "Le Paris Saint-Germain a dévoilé son groupe pour le derby face au Paris FC, prévu ce samedi au Parc des Princes (17h15). La principale nouveauté concerne la présence de Mouak, le jeune gardien appelé (…)",
-    "paragraphs": [
-      "Le Paris Saint-Germain a dévoilé son groupe pour le derby face au Paris FC, prévu ce samedi au Parc des Princes (17h15). La principale nouveauté concerne la présence de Mouak, le jeune gardien appelé (…)"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain a dévoilé son groupe pour le derby face au Paris FC, prévu ce samedi au Parc des Princes (17h15).",
-      "La principale nouveauté concerne la présence de Mouak, le jeune gardien appelé (…)"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain a dévoilé son groupe pour le derby face au Paris FC, prévu ce samedi au Parc des Princes (17h15). La principale nouveauté concerne la présence de Mouak, le jeune gardien appelé (…)",
-    "link": "https://www.footmercato.net/a6169569270446175853-psg-le-groupe-pour-la-reception-du-paris-fc-avec-deux-nouveaux-absents",
-    "source_url": "https://www.footmercato.net/a6169569270446175853-psg-le-groupe-pour-la-reception-du-paris-fc-avec-deux-nouveaux-absents",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=067513f724aff8f2",
-    "published": "2026-12-12T09:47:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aston-villa-psg.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aston-villa-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "c42feaa2d8df0dc4",
@@ -668,6 +668,41 @@
     "quality_score": 82
   },
   {
+    "slug": "4d7da4e363424113",
+    "title": "Hugo Lloris, capitaine des Bleus lors du deuxième titre mondial, met fin à sa carrière",
+    "summary": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
+    "summary_short": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
+    "content": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans. Après trois dernières saisons avec le Los Angeles FC, le néo-retraité souhaite désormais se consacrer davantage à sa famille.",
+    "paragraphs": [
+      "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans. Après trois dernières saisons avec le Los Angeles FC, le néo-retraité souhaite désormais se consacrer davantage à sa famille."
+    ],
+    "key_points": [
+      "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
+      "Après trois dernières saisons avec le Los Angeles FC, le néo-retraité souhaite désormais se consacrer davantage à sa famille."
+    ],
+    "telegram_summary": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
+    "link": "https://www.france24.com/fr/sports/20261211-hugo-lloris-capitaine-des-bleus-lors-du-deuxi%C3%A8me-titre-mondial-met-fin-%C3%A0-sa-carri%C3%A8re",
+    "source_url": "https://www.france24.com/fr/sports/20261211-hugo-lloris-capitaine-des-bleus-lors-du-deuxi%C3%A8me-titre-mondial-met-fin-%C3%A0-sa-carri%C3%A8re",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d7da4e363424113",
+    "published": "2026-12-11T19:17:35+00:00",
+    "image": "https://s.france24.com/media/display/81138bba-0fb2-11e9-915a-005056bff430/w:1024/p:16x9/hugo-lloris-110718_0.jpeg",
+    "source_image": "https://s.france24.com/media/display/81138bba-0fb2-11e9-915a-005056bff430/w:1024/p:16x9/hugo-lloris-110718_0.jpeg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "077e53bab486dd0b",
     "title": "Le Café des Sports : le Real Madrid est sur une bonne dynamique",
     "summary": "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
@@ -721,13 +756,83 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "5dd3cae2290848dc",
+    "title": "Coupe du monde féminine 2027 : le tirage au sort se prépare au Brésil",
+    "summary": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
+    "summary_short": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
+    "content": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages. Le point avec Benoît Perrochais.",
+    "paragraphs": [
+      "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages. Le point avec Benoît Perrochais."
+    ],
+    "key_points": [
+      "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil.",
+      "Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages."
+    ],
+    "telegram_summary": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
+    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5dd3cae2290848dc",
+    "published": "2026-12-11T16:22:10+00:00",
+    "image": "https://s.france24.com/media/display/2d607ab8-f579-11f1-9c4d-efe0e62d6892/w:1024/p:16x9/FR-20261211-161212-161534-CS-01.jpg",
+    "source_image": "https://s.france24.com/media/display/2d607ab8-f579-11f1-9c4d-efe0e62d6892/w:1024/p:16x9/FR-20261211-161212-161534-CS-01.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "178b235b9e3bad6a",
+    "title": "La CAN 2027 s'ouvrira avec trois cérémonies, au Kenya, en Tanzanie et en Ouganda",
+    "summary": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "summary_short": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "content": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "paragraphs": [
+      "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet."
+    ],
+    "key_points": [
+      "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents.",
+      "Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet."
+    ],
+    "telegram_summary": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
+    "link": "https://www.france24.com/fr/sports/20261211-can-2027-premi%C3%A8re-trois-ceremonies-ouverture-kenya-ouganda-tanzanie-coupe-afrique-nations",
+    "source_url": "https://www.france24.com/fr/sports/20261211-can-2027-premi%C3%A8re-trois-ceremonies-ouverture-kenya-ouganda-tanzanie-coupe-afrique-nations",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=178b235b9e3bad6a",
+    "published": "2026-12-11T12:37:00+00:00",
+    "image": "https://s.france24.com/media/display/5af48492-f55b-11f1-a9a5-efe0e62d6892/w:1024/p:16x9/AP25355833118830.jpg",
+    "source_image": "https://s.france24.com/media/display/5af48492-f55b-11f1-a9a5-efe0e62d6892/w:1024/p:16x9/AP25355833118830.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "edd023acd758ebfa",
@@ -765,108 +870,42 @@
     "quality_score": 90
   },
   {
-    "slug": "d49871c4a1862722",
-    "title": "Manchester City : Fernandez vu comme son fils, Maresca répond aux critiques",
-    "summary": "Au cours des dernières semaines, le manager de Manchester City, Enzo Maresca, s'est passé des services de Rayan Cherki afin de privi...",
-    "summary_short": "Au cours des dernières semaines, le manager de Manchester City, Enzo Maresca, s'est passé des services de Rayan Cherki afin de privi...",
-    "content": "Au cours des dernières semaines, le manager de Manchester City, Enzo Maresca, s'est passé des services de Rayan Cherki afin de privi...",
+    "slug": "831c476d3f7e9bf6",
+    "title": "Un jeudi sans défaite qui profite à l’indice UEFA français",
+    "summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "summary_short": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "content": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1). En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal.",
     "paragraphs": [
-      "Au cours des dernières semaines, le manager de Manchester City, Enzo Maresca, s'est passé des services de Rayan Cherki afin de privi..."
+      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal."
     ],
     "key_points": [
-      "Au cours des dernières semaines, le manager de Manchester City, Enzo Maresca, s'est passé des services de Rayan Cherki afin de privi..."
+      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus.",
+      "En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1).",
+      "Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2)."
     ],
-    "telegram_summary": "Au cours des dernières semaines, le manager de Manchester City, Enzo Maresca, s'est passé des services de Rayan Cherki afin de privi...",
-    "link": "https://m.maxifoot.fr/football/article-66836.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66836.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d49871c4a1862722",
-    "published": "2026-12-11T12:00:11+00:00",
-    "image": "https://photo.maxifoot.fr/bug26-fernandezmaresca1.jpg",
-    "source_image": "https://photo.maxifoot.fr/bug26-fernandezmaresca1.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
+    "telegram_summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=831c476d3f7e9bf6",
+    "published": "2026-12-11T09:19:31+00:00",
+    "image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
+    "source_image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
     "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
     "espn_verification": {},
     "quality_sources": [
-      "Maxifoot"
+      "France 24"
     ],
-    "quality_score": 78
-  },
-  {
-    "slug": "9da84babcb9be4da",
-    "title": "Mercato : Arsenal a déjà sa priorité pour janvier !",
-    "summary": "A la recherche d'un renfort offensif sur le côté gauche cet hiver, Arsenal a décidé d'accélérer pour l'ailier du RB Leipzig Antonio Nusa. Malgré un dossier complexe, les Gunners ont désigné le Norvégien comme une priorité....",
-    "summary_short": "A la recherche d'un renfort offensif sur le côté gauche cet hiver, Arsenal a décidé d'accélérer pour l'ailier du RB Leipzig Antonio Nusa. Malgré un dossier complexe, les Gunners ont désigné le Norvégien comme une priorité....",
-    "content": "A la recherche d'un renfort offensif sur le côté gauche cet hiver, Arsenal a décidé d'accélérer pour l'ailier du RB Leipzig Antonio Nusa. Malgré un dossier complexe, les Gunners ont désigné le Norvégien comme une priorité....",
-    "paragraphs": [
-      "A la recherche d'un renfort offensif sur le côté gauche cet hiver, Arsenal a décidé d'accélérer pour l'ailier du RB Leipzig Antonio Nusa. Malgré un dossier complexe, les Gunners ont désigné le Norvégien comme une priorité...."
-    ],
-    "key_points": [
-      "A la recherche d'un renfort offensif sur le côté gauche cet hiver, Arsenal a décidé d'accélérer pour l'ailier du RB Leipzig Antonio Nusa.",
-      "Malgré un dossier complexe, les Gunners ont désigné le Norvégien comme une priorité...."
-    ],
-    "telegram_summary": "A la recherche d'un renfort offensif sur le côté gauche cet hiver, Arsenal a décidé d'accélérer pour l'ailier du RB Leipzig Antonio Nusa. Malgré un dossier complexe, les Gunners ont désigné le Norvégien comme une priorité....",
-    "link": "https://m.maxifoot.fr/football/article-66835.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66835.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9da84babcb9be4da",
-    "published": "2026-12-11T11:30:52+00:00",
-    "image": "https://photo.maxifoot.fr/bug26-arsenal-nusa1.jpg",
-    "source_image": "https://photo.maxifoot.fr/bug26-arsenal-nusa1.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "499dfc6e240572e5",
-    "title": "Juve : Kolo Muani sur le chemin du pardon",
-    "summary": "Depuis son carton rouge polémique, Randal Kolo Muani se rachète sur le terrain. Déjà décisif contre Sassuolo (2-1) en Coupe d'Italie, l'attaquant a remis ça contre Hapoël Beer Sheva (5-1) en Ligue Europa....",
-    "summary_short": "Depuis son carton rouge polémique, Randal Kolo Muani se rachète sur le terrain. Déjà décisif contre Sassuolo (2-1) en Coupe d'Italie, l'attaquant a remis ça contre Hapoël Beer Sheva (5-1) en Ligue Europa....",
-    "content": "Depuis son carton rouge polémique, Randal Kolo Muani se rachète sur le terrain. Déjà décisif contre Sassuolo (2-1) en Coupe d'Italie, l'attaquant a remis ça contre Hapoël Beer Sheva (5-1) en Ligue Europa....",
-    "paragraphs": [
-      "Depuis son carton rouge polémique, Randal Kolo Muani se rachète sur le terrain. Déjà décisif contre Sassuolo (2-1) en Coupe d'Italie, l'attaquant a remis ça contre Hapoël Beer Sheva (5-1) en Ligue Europa...."
-    ],
-    "key_points": [
-      "Depuis son carton rouge polémique, Randal Kolo Muani se rachète sur le terrain.",
-      "Déjà décisif contre Sassuolo (2-1) en Coupe d'Italie, l'attaquant a remis ça contre Hapoël Beer Sheva (5-1) en Ligue Europa...."
-    ],
-    "telegram_summary": "Depuis son carton rouge polémique, Randal Kolo Muani se rachète sur le terrain. Déjà décisif contre Sassuolo (2-1) en Coupe d'Italie, l'attaquant a remis ça contre Hapoël Beer Sheva (5-1) en Ligue Europa....",
-    "link": "https://m.maxifoot.fr/football/article-66833.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66833.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=499dfc6e240572e5",
-    "published": "2026-12-11T09:48:01+00:00",
-    "image": "https://photo.maxifoot.fr/bug26-kolomuani1.jpg",
-    "source_image": "https://photo.maxifoot.fr/bug26-kolomuani1.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
+    "quality_score": 83
   },
   {
     "slug": "feabac98fe807aa2",
@@ -939,6 +978,106 @@
     "quality_score": 90
   },
   {
+    "slug": "1ad757c3f09c5864",
+    "title": "Football en RD Congo : deux décès relancent le débat sur le suivi médical",
+    "summary": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+    "summary_short": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+    "content": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs. Les précisions d’Aurélie Bazzara-Kibangula.",
+    "paragraphs": [
+      "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs. Les précisions d’Aurélie Bazzara-Kibangula."
+    ],
+    "key_points": [
+      "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine.",
+      "Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+      "Les précisions d’Aurélie Bazzara-Kibangula."
+    ],
+    "telegram_summary": "En République démocratique du Congo, le football est endeuillé par le décès de deux joueurs, victimes de malaises en plein match en moins d’une semaine. Face à ces drames, le ministre des Sports convoque une réunion d’urgence et relance le débat sur le suivi médical et la prise en charge des joueurs.",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261210-football-en-rd-congo-deux-d%C3%A9c%C3%A8s-relancent-le-d%C3%A9bat-sur-le-suivi-m%C3%A9dical",
+    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261210-football-en-rd-congo-deux-d%C3%A9c%C3%A8s-relancent-le-d%C3%A9bat-sur-le-suivi-m%C3%A9dical",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ad757c3f09c5864",
+    "published": "2026-12-10T11:18:55+00:00",
+    "image": "https://s.france24.com/media/display/3944e5da-f489-11f1-b0af-af8654021c81/w:1024/p:16x9/FR-20261209-215237-215415-CS.jpg",
+    "source_image": "https://s.france24.com/media/display/3944e5da-f489-11f1-b0af-af8654021c81/w:1024/p:16x9/FR-20261209-215237-215415-CS.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "0857a065f47b41be",
+    "title": "Ligue des champions : le Real Madrid frappe fort face à Arsenal",
+    "summary": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "summary_short": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "content": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène. Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale. Arsenal, de son côté, quitte le top 8 et recule à la neuvième place.",
+    "paragraphs": [
+      "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+      "Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale. Arsenal, de son côté, quitte le top 8 et recule à la neuvième place."
+    ],
+    "key_points": [
+      "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2).",
+      "Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes.",
+      "Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+      "Avec six victoires en six matches, le Real reprend la tête du classement et assure sa qualification pour les huitièmes de finale."
+    ],
+    "telegram_summary": "Le Real Madrid a frappé un grand coup en s'imposant sur la pelouse d'Arsenal (4-2). Kylian Mbappé a signé un doublé, avec deux buts inscrits dans les vingt premières minutes. Yan Diomandé et Jude Bellingham ont également participé au festival offensif madrilène.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261210-ligue-champions-real-madrid-frappe-fort-arsenal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0857a065f47b41be",
+    "published": "2026-12-10T06:16:38+00:00",
+    "image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+    "source_image": "https://s.france24.com/media/display/39d8fd86-f445-11f1-aede-f11af202405b/w:1024/p:16x9/AFP-20261209-bretonhernandez-arsenalf261209-npC7v-v1-MidRes-ArsenalFcVRealMadri.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.25,
+      "matched_terms": [
+        "arsenal",
+        "madrid",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
     "slug": "81e26b6fa8b35220",
     "title": "Ligue des champions: le Real Madrid déchaîné face à Arsenal, Lens enchante le stade Bollaert",
     "summary": "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition.",
@@ -992,7 +1131,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1036,38 +1175,39 @@
     "quality_score": 90
   },
   {
-    "slug": "282b6c510f252642",
-    "title": "Le footballeur Christian Eriksen, victime de deux arrêts cardiaques en jouant, annonce sa retraite",
-    "summary": "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière.",
-    "summary_short": "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière.",
-    "content": "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière.",
+    "slug": "90995fb84004db1b",
+    "title": "Tolisso sur Genesio à l’OM : \"ça va me faire bizarre\"",
+    "summary": "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso. Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)",
+    "summary_short": "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso. Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)",
+    "content": "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso. Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)",
     "paragraphs": [
-      "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière."
+      "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso. Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)"
     ],
     "key_points": [
-      "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière."
+      "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso.",
+      "Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)"
     ],
-    "telegram_summary": "Le milieu de terrain danois Christian Eriksen, qui porte un stimulateur cardiaque depuis un malaise survenu en plein match à l'Euro de football en 2021 et qui s'était à nouveau effondré sur le terrain en juin, a annoncé mercredi arrêter sa carrière.",
-    "link": "https://www.franceinfo.fr/sports/foot/le-footballeur-christian-eriksen-victime-de-deux-arrets-cardiaques-en-plein-matchs-annonce-sa-retraite_8321694.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/le-footballeur-christian-eriksen-victime-de-deux-arrets-cardiaques-en-plein-matchs-annonce-sa-retraite_8321694.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=282b6c510f252642",
-    "published": "2026-12-09T13:43:53+00:00",
-    "image": "https://www.franceinfo.fr/pictures/QAyCLmO7vKXcYj8QyYNHtRssq7M/0x155:2526x1576/432x243/filters:format(jpg)/2022/05/30/phpW00dRk.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/QAyCLmO7vKXcYj8QyYNHtRssq7M/0x155:2526x1576/432x243/filters:format(jpg)/2022/05/30/phpW00dRk.jpg",
+    "telegram_summary": "L’Olympico de ce dimanche aura une saveur particulière pour Corentin Tolisso. Le milieu de terrain lyonnais retrouvera Bruno Genesio, son ancien entraîneur à l’OL, désormais installé sur le banc de (…)",
+    "link": "https://www.footmercato.net/a5909058184663765359-tolisso-sur-genesio-a-lom-ca-va-me-faire-bizarre",
+    "source_url": "https://www.footmercato.net/a5909058184663765359-tolisso-sur-genesio-a-lom-ca-va-me-faire-bizarre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90995fb84004db1b",
+    "published": "2026-12-12T14:01:54+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tolissool.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tolissool.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
+    "source": "Foot Mercato",
+    "source_priority": 92,
     "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "Franceinfo"
+      "Foot Mercato"
     ],
-    "quality_score": 82
+    "quality_score": 92
   },
   {
     "slug": "4d5fd220b5797c68",
@@ -1102,142 +1242,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "de5ae9ed88b0a221",
-    "title": "OGC Nice : Quatre absents dans le groupe des Aiglons pour la réception du RC Lens",
-    "summary": "Le groupe de l'OGC Nice pour la réception du RC Lens (J14 Ligue 1), prévue ce samedi 12 décembre.",
-    "summary_short": "Le groupe de l'OGC Nice pour la réception du RC Lens (J14 Ligue 1), prévue ce samedi 12 décembre.",
-    "content": "Le groupe de l'OGC Nice pour la réception du RC Lens (J14 Ligue 1), prévue ce samedi 12 décembre.",
-    "paragraphs": [
-      "Le groupe de l'OGC Nice pour la réception du RC Lens (J14 Ligue 1), prévue ce samedi 12 décembre."
-    ],
-    "key_points": [
-      "Le groupe de l'OGC Nice pour la réception du RC Lens (J14 Ligue 1), prévue ce samedi 12 décembre."
-    ],
-    "telegram_summary": "Le groupe de l'OGC Nice pour la réception du RC Lens (J14 Ligue 1), prévue ce samedi 12 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-quatre-absents-dans-le-groupe-des-aiglons-pour-la-reception-du-rc-lens-548907.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-quatre-absents-dans-le-groupe-des-aiglons-pour-la-reception-du-rc-lens-548907.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=de5ae9ed88b0a221",
-    "published": "2026-12-12T13:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260517223308-1718.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260517223308-1718.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ac89518baba61e0f",
-    "title": "OM : Bruno Genesio revient sur la fin douloureuse de son aventure à Lyon et son lien particulier avec le public marseillais",
-    "summary": "Bruno Genesio a tenu une conférence de presse pour s'exprimer sur le match contre l'OL.",
-    "summary_short": "Bruno Genesio a tenu une conférence de presse pour s'exprimer sur le match contre l'OL.",
-    "content": "Bruno Genesio a tenu une conférence de presse pour s'exprimer sur le match contre l'OL.",
-    "paragraphs": [
-      "Bruno Genesio a tenu une conférence de presse pour s'exprimer sur le match contre l'OL."
-    ],
-    "key_points": [
-      "Bruno Genesio a tenu une conférence de presse pour s'exprimer sur le match contre l'OL."
-    ],
-    "telegram_summary": "Bruno Genesio a tenu une conférence de presse pour s'exprimer sur le match contre l'OL.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-revient-sur-la-fin-douloureuse-de-son-aventure-a-lyon-et-son-lien-particulier-avec-le-public-marseillais-548906.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-revient-sur-la-fin-douloureuse-de-son-aventure-a-lyon-et-son-lien-particulier-avec-le-public-marseillais-548906.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac89518baba61e0f",
-    "published": "2026-12-12T13:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164223-2484.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164223-2484.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "82d6e145c554dfce",
-    "title": "OL : \"Mettre le curseur très haut\", l'OL prêt à batailler fort pour s'offrir l'Olympico face à l'OM",
-    "summary": "Alors que l'Olympique lyonnais reçoit l'Olympique de Marseille ce dimanche 13 décembre (20h45, J14 Ligue 1), Corentin Tolisso et Carlos Vicens, capitaine et entraîneur de l'OL, se disent prêts pour…",
-    "summary_short": "Alors que l'Olympique lyonnais reçoit l'Olympique de Marseille ce dimanche 13 décembre (20h45, J14 Ligue 1), Corentin Tolisso et Carlos Vicens, capitaine et entraîneur de l'OL, se disent prêts pour…",
-    "content": "Alors que l'Olympique lyonnais reçoit l'Olympique de Marseille ce dimanche 13 décembre (20h45, J14 Ligue 1), Corentin Tolisso et Carlos Vicens, capitaine et entraîneur de l'OL, se disent prêts pour…",
-    "paragraphs": [
-      "Alors que l'Olympique lyonnais reçoit l'Olympique de Marseille ce dimanche 13 décembre (20h45, J14 Ligue 1), Corentin Tolisso et Carlos Vicens, capitaine et entraîneur de l'OL, se disent prêts pour…"
-    ],
-    "key_points": [
-      "Alors que l'Olympique lyonnais reçoit l'Olympique de Marseille ce dimanche 13 décembre (20h45, J14 Ligue 1), Corentin Tolisso et Carlos Vicens, capitaine et entraîneur de l'OL, se disent prêts pour…"
-    ],
-    "telegram_summary": "Alors que l'Olympique lyonnais reçoit l'Olympique de Marseille ce dimanche 13 décembre (20h45, J14 Ligue 1), Corentin Tolisso et Carlos Vicens, capitaine et entraîneur de l'OL, se disent prêts pour…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-mettre-le-curseur-tres-haut-l-ol-pret-a-batailler-fort-pour-s-offrir-l-olympico-face-a-l-om-548905.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-mettre-le-curseur-tres-haut-l-ol-pret-a-batailler-fort-pour-s-offrir-l-olympico-face-a-l-om-548905.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82d6e145c554dfce",
-    "published": "2026-12-12T13:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261209122207-1628.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261209122207-1628.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2e745f9b15c8b591",
-    "title": "OM : Bruno Genesio donne des nouvelles peu rassurantes de Pierre-Emile Højbjerg à la veille de l'Olympico",
-    "summary": "Bruno Genesio s'est exprimé en conférence de presse à la veille de l'Olympico.",
-    "summary_short": "Bruno Genesio s'est exprimé en conférence de presse à la veille de l'Olympico.",
-    "content": "Bruno Genesio s'est exprimé en conférence de presse à la veille de l'Olympico.",
-    "paragraphs": [
-      "Bruno Genesio s'est exprimé en conférence de presse à la veille de l'Olympico."
-    ],
-    "key_points": [
-      "Bruno Genesio s'est exprimé en conférence de presse à la veille de l'Olympico."
-    ],
-    "telegram_summary": "Bruno Genesio s'est exprimé en conférence de presse à la veille de l'Olympico.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-donne-des-nouvelles-peu-rassurantes-de-pierre-emile-hojbjerg-a-la-veille-de-l-olympico-548904.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-donne-des-nouvelles-peu-rassurantes-de-pierre-emile-hojbjerg-a-la-veille-de-l-olympico-548904.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e745f9b15c8b591",
-    "published": "2026-12-12T13:02:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250730230451-6808.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250730230451-6808.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "1d06158d907821cd",
@@ -1307,40 +1311,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "107583b3d2bbed51",
-    "title": "OL : La date du passage devant la DNCG est connue, les Lyonnais peuvent se montrer optimistes",
-    "summary": "D'après les informations de L'Équipe, l'OL passera devant la DNCG le jeudi 17 décembre prochain.",
-    "summary_short": "D'après les informations de L'Équipe, l'OL passera devant la DNCG le jeudi 17 décembre prochain.",
-    "content": "D'après les informations de L'Équipe, l'OL passera devant la DNCG le jeudi 17 décembre prochain.",
-    "paragraphs": [
-      "D'après les informations de L'Équipe, l'OL passera devant la DNCG le jeudi 17 décembre prochain."
-    ],
-    "key_points": [
-      "D'après les informations de L'Équipe, l'OL passera devant la DNCG le jeudi 17 décembre prochain."
-    ],
-    "telegram_summary": "D'après les informations de L'Équipe, l'OL passera devant la DNCG le jeudi 17 décembre prochain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-date-du-passage-devant-la-dncg-est-connue-les-lyonnais-peuvent-se-montrer-optimistes-548903.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-date-du-passage-devant-la-dncg-est-connue-les-lyonnais-peuvent-se-montrer-optimistes-548903.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=107583b3d2bbed51",
-    "published": "2026-12-12T12:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261118192050-4454.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261118192050-4454.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "5f8c0455342f1a1a",
@@ -1446,40 +1416,6 @@
     "quality_score": 80
   },
   {
-    "slug": "1d6633aaed969426",
-    "title": "OL : Les belles paroles de Corentin Tolisso sur Amine Gouiri et le visage affiché par l'OM de Bruno Genesio",
-    "summary": "Corentin Tolisso a évoqué la très bonne forme d'Amine Gouiri en conférence de presse, à la veille de l'Olympico.",
-    "summary_short": "Corentin Tolisso a évoqué la très bonne forme d'Amine Gouiri en conférence de presse, à la veille de l'Olympico.",
-    "content": "Corentin Tolisso a évoqué la très bonne forme d'Amine Gouiri en conférence de presse, à la veille de l'Olympico.",
-    "paragraphs": [
-      "Corentin Tolisso a évoqué la très bonne forme d'Amine Gouiri en conférence de presse, à la veille de l'Olympico."
-    ],
-    "key_points": [
-      "Corentin Tolisso a évoqué la très bonne forme d'Amine Gouiri en conférence de presse, à la veille de l'Olympico."
-    ],
-    "telegram_summary": "Corentin Tolisso a évoqué la très bonne forme d'Amine Gouiri en conférence de presse, à la veille de l'Olympico.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-les-belles-paroles-de-corentin-tolisso-sur-amine-gouiri-et-le-visage-affiche-par-l-om-de-bruno-genesio-548900.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-les-belles-paroles-de-corentin-tolisso-sur-amine-gouiri-et-le-visage-affiche-par-l-om-de-bruno-genesio-548900.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d6633aaed969426",
-    "published": "2026-12-12T12:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "c599b9405003379f",
     "title": "Laval : l’arbitre oublie d’expulser un joueur après son deuxième carton jaune",
     "summary": "Le Stade Lavallois a vécu une situation pour le moins improbable face à Dunkerque (2-4), vendredi, lors de la 15e journée de Ligue 2. Averti une première fois à la 62e minute, Sidi Bane a reçu un (…)",
@@ -1513,40 +1449,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "e349cea826acd093",
-    "title": "OL : Corentin Tolisso se livre sans détour sur ses retrouvailles avec Bruno Genesio lors du choc des Olympiques",
-    "summary": "Corentin Tolisso s'est exprimé en conférence de presse sur Bruno Genesio.",
-    "summary_short": "Corentin Tolisso s'est exprimé en conférence de presse sur Bruno Genesio.",
-    "content": "Corentin Tolisso s'est exprimé en conférence de presse sur Bruno Genesio.",
-    "paragraphs": [
-      "Corentin Tolisso s'est exprimé en conférence de presse sur Bruno Genesio."
-    ],
-    "key_points": [
-      "Corentin Tolisso s'est exprimé en conférence de presse sur Bruno Genesio."
-    ],
-    "telegram_summary": "Corentin Tolisso s'est exprimé en conférence de presse sur Bruno Genesio.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-se-livre-sans-detour-sur-ses-retrouvailles-avec-bruno-genesio-lors-du-choc-des-olympiques-548899.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-se-livre-sans-detour-sur-ses-retrouvailles-avec-bruno-genesio-lors-du-choc-des-olympiques-548899.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e349cea826acd093",
-    "published": "2026-12-12T12:02:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129213518-8784.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129213518-8784.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "fa1be3b22c2a3aa0",
@@ -1600,7 +1502,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1746,40 +1648,6 @@
     "quality_score": 80
   },
   {
-    "slug": "e9c8752a578ad5ba",
-    "title": "OL : Carlos Vicens pourrait de nouveau innover offensivement lors de l'Olympico face à l'OM",
-    "summary": "Toujours privé de ses deux avant-centres titulaires pour l'Olympico face à l'OM ce dimanche 13 décembre (20h45, J14 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, devrait innover offensivement en…",
-    "summary_short": "Toujours privé de ses deux avant-centres titulaires pour l'Olympico face à l'OM ce dimanche 13 décembre (20h45, J14 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, devrait innover offensivement en…",
-    "content": "Toujours privé de ses deux avant-centres titulaires pour l'Olympico face à l'OM ce dimanche 13 décembre (20h45, J14 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, devrait innover offensivement en…",
-    "paragraphs": [
-      "Toujours privé de ses deux avant-centres titulaires pour l'Olympico face à l'OM ce dimanche 13 décembre (20h45, J14 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, devrait innover offensivement en…"
-    ],
-    "key_points": [
-      "Toujours privé de ses deux avant-centres titulaires pour l'Olympico face à l'OM ce dimanche 13 décembre (20h45, J14 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, devrait innover offensivement en…"
-    ],
-    "telegram_summary": "Toujours privé de ses deux avant-centres titulaires pour l'Olympico face à l'OM ce dimanche 13 décembre (20h45, J14 Ligue 1), Carlos Vicens, l'entraîneur de l'OL, devrait innover offensivement en…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-carlos-vicens-pourrait-de-nouveau-innover-offensivement-lors-de-l-olympico-face-a-l-om-548896.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-carlos-vicens-pourrait-de-nouveau-innover-offensivement-lors-de-l-olympico-face-a-l-om-548896.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9c8752a578ad5ba",
-    "published": "2026-12-12T11:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160250-9646.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "9a10e26ab0bf4c38",
     "title": "Bayern Munich : Vincent Kompany se justifie sur le cas Michael Olise",
     "summary": "Michael Olise va devoir lever le pied. L’international français traîne des douleurs au pied depuis plusieurs rencontres et sa présence pour le prochain match du Bayern Munich contre Hoffenheim est (…)",
@@ -1837,7 +1705,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1878,74 +1746,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "813b6d6b3a6f4d40",
-    "title": "TFC : La grosse colère de Jens Berthel Askou après le nul contre Auxerre",
-    "summary": "Jens Berthel Askou est \"furieux\" contre ses joueurs après le nul à Auxerre.",
-    "summary_short": "Jens Berthel Askou est \"furieux\" contre ses joueurs après le nul à Auxerre.",
-    "content": "Jens Berthel Askou est \"furieux\" contre ses joueurs après le nul à Auxerre.",
-    "paragraphs": [
-      "Jens Berthel Askou est \"furieux\" contre ses joueurs après le nul à Auxerre."
-    ],
-    "key_points": [
-      "Jens Berthel Askou est \"furieux\" contre ses joueurs après le nul à Auxerre."
-    ],
-    "telegram_summary": "Jens Berthel Askou est \"furieux\" contre ses joueurs après le nul à Auxerre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-tfc-la-grosse-colere-de-jens-berthel-askou-apres-le-nul-contre-auxerre-548895.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-tfc-la-grosse-colere-de-jens-berthel-askou-apres-le-nul-contre-auxerre-548895.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=813b6d6b3a6f4d40",
-    "published": "2026-12-12T11:01:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816113422-8196.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260816113422-8196.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2b7ed944f3c6149e",
-    "title": "OL : Aucun retour pour l'ultime entraînement avant d'affronter l'OM, 8 forfaits au programme",
-    "summary": "Ce samedi matin, l'OL dispute son ultime entraînement avant la réception de l'Olympique de Marseille ce dimanche en clôture de la 14ème journée de Ligue 1.",
-    "summary_short": "Ce samedi matin, l'OL dispute son ultime entraînement avant la réception de l'Olympique de Marseille ce dimanche en clôture de la 14ème journée de Ligue 1.",
-    "content": "Ce samedi matin, l'OL dispute son ultime entraînement avant la réception de l'Olympique de Marseille ce dimanche en clôture de la 14ème journée de Ligue 1.",
-    "paragraphs": [
-      "Ce samedi matin, l'OL dispute son ultime entraînement avant la réception de l'Olympique de Marseille ce dimanche en clôture de la 14ème journée de Ligue 1."
-    ],
-    "key_points": [
-      "Ce samedi matin, l'OL dispute son ultime entraînement avant la réception de l'Olympique de Marseille ce dimanche en clôture de la 14ème journée de Ligue 1."
-    ],
-    "telegram_summary": "Ce samedi matin, l'OL dispute son ultime entraînement avant la réception de l'Olympique de Marseille ce dimanche en clôture de la 14ème journée de Ligue 1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-aucun-retour-pour-l-ultime-entrainement-avant-d-affronter-l-om-8-forfaits-au-programme-548894.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-aucun-retour-pour-l-ultime-entrainement-avant-d-affronter-l-om-8-forfaits-au-programme-548894.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2b7ed944f3c6149e",
-    "published": "2026-12-12T10:42:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919225445-7455.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919225445-7455.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "a0dc0358e39647b0",
@@ -1998,7 +1798,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T13:40:09.790892+00:00"
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2075,40 +1875,6 @@
     "quality_score": 92
   },
   {
-    "slug": "3d1cc6ad48bcf452",
-    "title": "Angers SCO : Quatre forfaits mais deux retours dans le groupe du SCO pour affronter Strasbourg",
-    "summary": "Retrouvez le groupe d'Angers SCO pour affronter le RC Strasbourg.",
-    "summary_short": "Retrouvez le groupe d'Angers SCO pour affronter le RC Strasbourg.",
-    "content": "Retrouvez le groupe d'Angers SCO pour affronter le RC Strasbourg.",
-    "paragraphs": [
-      "Retrouvez le groupe d'Angers SCO pour affronter le RC Strasbourg."
-    ],
-    "key_points": [
-      "Retrouvez le groupe d'Angers SCO pour affronter le RC Strasbourg."
-    ],
-    "telegram_summary": "Retrouvez le groupe d'Angers SCO pour affronter le RC Strasbourg.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-angers-sco-quatre-forfaits-mais-deux-retours-dans-le-groupe-du-sco-pour-affronter-strasbourg-548893.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-angers-sco-quatre-forfaits-mais-deux-retours-dans-le-groupe-du-sco-pour-affronter-strasbourg-548893.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d1cc6ad48bcf452",
-    "published": "2026-12-12T10:14:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260829224345-3792.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260829224345-3792.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "c896f2fcca88365c",
     "title": "OL : Matthieu Louis-Jean confiant dans le dossier Adil Hamdani malgré le PSG",
     "summary": "Alors que l’Olympique Lyonnais prépare la réception de l’OM ce dimanche en Ligue 1, le directeur sportif Matthieu Louis-Jean a fait le point sur le dossier Adil Hamdani dans les colonnes de L’Équipe. (…)",
@@ -2177,74 +1943,6 @@
     "quality_score": 80
   },
   {
-    "slug": "30f09bea0bfe482f",
-    "title": "PSG : Lucas Beraldo forfait de dernière minute face au Paris FC",
-    "summary": "Lucas Beraldo n'est pas présent dans le groupe du PSG pour affronter le Paris FC ce samedi au Parc des Princes, dans le cadre de la 14ème journée de L1.",
-    "summary_short": "Lucas Beraldo n'est pas présent dans le groupe du PSG pour affronter le Paris FC ce samedi au Parc des Princes, dans le cadre de la 14ème journée de L1.",
-    "content": "Lucas Beraldo n'est pas présent dans le groupe du PSG pour affronter le Paris FC ce samedi au Parc des Princes, dans le cadre de la 14ème journée de L1.",
-    "paragraphs": [
-      "Lucas Beraldo n'est pas présent dans le groupe du PSG pour affronter le Paris FC ce samedi au Parc des Princes, dans le cadre de la 14ème journée de L1."
-    ],
-    "key_points": [
-      "Lucas Beraldo n'est pas présent dans le groupe du PSG pour affronter le Paris FC ce samedi au Parc des Princes, dans le cadre de la 14ème journée de L1."
-    ],
-    "telegram_summary": "Lucas Beraldo n'est pas présent dans le groupe du PSG pour affronter le Paris FC ce samedi au Parc des Princes, dans le cadre de la 14ème journée de L1.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-lucas-beraldo-forfait-de-derniere-minute-face-au-paris-fc-548892.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-lucas-beraldo-forfait-de-derniere-minute-face-au-paris-fc-548892.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=30f09bea0bfe482f",
-    "published": "2026-12-12T09:49:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260828222605-6175.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260828222605-6175.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4e5a42c152eaec9f",
-    "title": "PSG : Le groupe du PSG pour affronter le Paris FC avec un grand retour",
-    "summary": "Découvrez le groupe du PSG pour affronter le Paris FC.",
-    "summary_short": "Découvrez le groupe du PSG pour affronter le Paris FC.",
-    "content": "Découvrez le groupe du PSG pour affronter le Paris FC.",
-    "paragraphs": [
-      "Découvrez le groupe du PSG pour affronter le Paris FC."
-    ],
-    "key_points": [
-      "Découvrez le groupe du PSG pour affronter le Paris FC."
-    ],
-    "telegram_summary": "Découvrez le groupe du PSG pour affronter le Paris FC.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-du-psg-pour-affronter-le-paris-fc-avec-un-grand-retour-548891.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-du-psg-pour-affronter-le-paris-fc-avec-un-grand-retour-548891.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e5a42c152eaec9f",
-    "published": "2026-12-12T09:36:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "6badd6ae2d329e02",
     "title": "L’OL, l’OM, la Ligue 1 et le métier d’entraîneur, le Franco-Camerounais Jean-Alain Boumsong se livre",
     "summary": "Jean-Alain Boumsong, ancien défenseur central de l’Olympique lyonnais, qui a joué une partie de sa carrière dans l’élite française, se livre dans un entretien à RFI en collaboration avec la LFP avant le choc entre Lyon et Marseille dimanche 13 décembre.",
@@ -2311,5 +2009,372 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "0438f484182a2ac7",
+    "title": "OL-OM : encore un coup dur pour Vicens, Openda privé d'Olympico",
+    "summary": "Lois Openda, blessé, n'est toujours pas disponible avec l'OL.",
+    "summary_short": "Lois Openda, blessé, n'est toujours pas disponible avec l'OL.",
+    "content": "Lois Openda, blessé, n'est toujours pas disponible avec l'OL.",
+    "paragraphs": [
+      "Lois Openda, blessé, n'est toujours pas disponible avec l'OL."
+    ],
+    "key_points": [
+      "Lois Openda, blessé, n'est toujours pas disponible avec l'OL."
+    ],
+    "telegram_summary": "Lois Openda, blessé, n'est toujours pas disponible avec l'OL.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-om-encore-un-coup-dur-pour-vicens-openda-prive-dolympico-1014900",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-om-encore-un-coup-dur-pour-vicens-openda-prive-dolympico-1014900",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0438f484182a2ac7",
+    "published": "2026-12-12T08:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014900/412513/1200-L-ol-om-encore-un-coup-dur-pour-vicens-openda-priv-d-olympico.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014900/412513/1200-L-ol-om-encore-un-coup-dur-pour-vicens-openda-priv-d-olympico.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "49505ed163193744",
+    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+    "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "summary_short": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "content": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "paragraphs": [
+      "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    ],
+    "key_points": [
+      "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    ],
+    "telegram_summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49505ed163193744",
+    "published": "2026-12-12T08:06:20+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743423",
+      "url": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
+      "published": "2026-12-10T19:02:13Z",
+      "score": 0.231,
+      "matched_terms": [
+        "burnham",
+        "city",
+        "dealings"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T14:10:20.330673+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "e8ffd9ca331ed971",
+    "title": "Boxe: Martin Bakole terrasse Deontay Wilder par KO dès la 3e reprise",
+    "summary": "Foudroyant Martin Bakole ! Le Congolais a infligé un KO impressionnant à l'ancien champion du monde Deontay Wilder dès le 3e round. À 33 ans, le poids lourd de RDC clame haut et fort sa volonté de conquérir une ceinture mondiale.",
+    "summary_short": "Foudroyant Martin Bakole ! Le Congolais a infligé un KO impressionnant à l'ancien champion du monde Deontay Wilder dès le 3e round. À 33 ans, le poids lourd de RDC clame haut et fort sa volonté de conquérir une ceinture mondiale.",
+    "content": "Foudroyant Martin Bakole ! Le Congolais a infligé un KO impressionnant à l'ancien champion du monde Deontay Wilder dès le 3e round. À 33 ans, le poids lourd de RDC clame haut et fort sa volonté de conquérir une ceinture mondiale.",
+    "paragraphs": [
+      "Foudroyant Martin Bakole ! Le Congolais a infligé un KO impressionnant à l'ancien champion du monde Deontay Wilder dès le 3e round. À 33 ans, le poids lourd de RDC clame haut et fort sa volonté de conquérir une ceinture mondiale."
+    ],
+    "key_points": [
+      "Le Congolais a infligé un KO impressionnant à l'ancien champion du monde Deontay Wilder dès le 3e round.",
+      "À 33 ans, le poids lourd de RDC clame haut et fort sa volonté de conquérir une ceinture mondiale."
+    ],
+    "telegram_summary": "Foudroyant Martin Bakole ! Le Congolais a infligé un KO impressionnant à l'ancien champion du monde Deontay Wilder dès le 3e round. À 33 ans, le poids lourd de RDC clame haut et fort sa volonté de conquérir une ceinture mondiale.",
+    "link": "https://www.rfi.fr/fr/podcasts/journal-des-sports-afrique/20261212-boxe-martin-bakole-terrasse-deontay-wilder-par-ko-d%C3%A8s-la-3e-reprise",
+    "source_url": "https://www.rfi.fr/fr/podcasts/journal-des-sports-afrique/20261212-boxe-martin-bakole-terrasse-deontay-wilder-par-ko-d%C3%A8s-la-3e-reprise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e8ffd9ca331ed971",
+    "published": "2026-12-12T08:04:38+00:00",
+    "image": "https://s.rfi.fr/media/display/e8ea445c-f48f-11f1-b598-f11af202405b/w:1024/p:16x9/AP26343587977159.jpg",
+    "source_image": "https://s.rfi.fr/media/display/e8ea445c-f48f-11f1-b598-f11af202405b/w:1024/p:16x9/AP26343587977159.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "7117c9cdedb28cd5",
+    "title": "PSG - Paris FC : Luis Enrique prend une grande décision, un Titi met Dembélé sur le banc",
+    "summary": "Luis Enrique pourrait faire un choix fort dans sa composition contre le Paris FC ce samedi.",
+    "summary_short": "Luis Enrique pourrait faire un choix fort dans sa composition contre le Paris FC ce samedi.",
+    "content": "Luis Enrique pourrait faire un choix fort dans sa composition contre le Paris FC ce samedi.",
+    "paragraphs": [
+      "Luis Enrique pourrait faire un choix fort dans sa composition contre le Paris FC ce samedi."
+    ],
+    "key_points": [
+      "Luis Enrique pourrait faire un choix fort dans sa composition contre le Paris FC ce samedi."
+    ],
+    "telegram_summary": "Luis Enrique pourrait faire un choix fort dans sa composition contre le Paris FC ce samedi.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-paris-fc-luis-enrique-prend-une-grande-decision-un-titi-met-dembele-sur-le-banc-1014898",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-paris-fc-luis-enrique-prend-une-grande-decision-un-titi-met-dembele-sur-le-banc-1014898",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7117c9cdedb28cd5",
+    "published": "2026-12-12T08:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014898/412512/1200-L-psg-paris-fc-luis-enrique-prend-une-grande-dcision-un-titi-met-dembl-sur-le-banc.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014898/412512/1200-L-psg-paris-fc-luis-enrique-prend-une-grande-dcision-un-titi-met-dembl-sur-le-banc.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d2b5d8d00a07bbb9",
+    "title": "Maresca faces Chelsea reunion after bitter separation",
+    "summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+    "summary_short": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+    "content": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+    "paragraphs": [
+      "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday."
+    ],
+    "key_points": [
+      "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday."
+    ],
+    "telegram_summary": "Manchester City manager Enzo Maresca says he is \"very happy\" with his Chelsea experience but will celebrate if he beats his former club on Saturday.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c52e8y0gvp1ro?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2b5d8d00a07bbb9",
+    "published": "2026-12-12T07:54:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b218/live/1d872f20-f555-11f1-a3b0-edb0cfb0b68a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4ae5078f69137abd",
+    "title": "Busy schedule exposes Liverpool squad - will they act in January?",
+    "summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+    "summary_short": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+    "content": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+    "paragraphs": [
+      "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed."
+    ],
+    "key_points": [
+      "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed."
+    ],
+    "telegram_summary": "The past two weeks have highlighted the shallow nature of Liverpool's squad - and the weaknesses that must be addressed.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3ewvqjdznvyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ae5078f69137abd",
+    "published": "2026-12-12T07:33:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f2e/live/8ac42620-f577-11f1-bfbb-f7af3aca34ba.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "ca2998c3ef228ab5",
+    "title": "OM : une énorme nouvelle pour Genesio avant l'Olympico, l'OL est prévenu",
+    "summary": "Bruno Genesio va pouvoir compter sur un retour important pour défier l'OL dimanche.",
+    "summary_short": "Bruno Genesio va pouvoir compter sur un retour important pour défier l'OL dimanche.",
+    "content": "Bruno Genesio va pouvoir compter sur un retour important pour défier l'OL dimanche.",
+    "paragraphs": [
+      "Bruno Genesio va pouvoir compter sur un retour important pour défier l'OL dimanche."
+    ],
+    "key_points": [
+      "Bruno Genesio va pouvoir compter sur un retour important pour défier l'OL dimanche."
+    ],
+    "telegram_summary": "Bruno Genesio va pouvoir compter sur un retour important pour défier l'OL dimanche.",
+    "link": "https://www.onzemondial.com/ligue-1/om-une-enorme-nouvelle-pour-genesio-avant-lolympico-lol-est-prevenu-1014894",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-une-enorme-nouvelle-pour-genesio-avant-lolympico-lol-est-prevenu-1014894",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca2998c3ef228ab5",
+    "published": "2026-12-12T07:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014894/412511/1200-L-om-une-norme-nouvelle-pour-genesio-avant-l-olympico-l-ol-est-prvenu.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014894/412511/1200-L-om-une-norme-nouvelle-pour-genesio-avant-l-olympico-l-ol-est-prvenu.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9b771578efd064dd",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqgm3kgm4vxko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b771578efd064dd",
+    "published": "2026-12-12T07:01:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "1c2179d392c0d3c3",
+    "title": "How quiet man Morrison put the boing back in the Baggies",
+    "summary": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+    "summary_short": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+    "content": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+    "paragraphs": [
+      "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look."
+    ],
+    "key_points": [
+      "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison?"
+    ],
+    "telegram_summary": "What are the qualities that have so far made management seem comparatively simple for West Bromwich Albion's James Morrison? BBC Sport has taken a look.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm8794ey5d8xo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1c2179d392c0d3c3",
+    "published": "2026-12-12T06:11:05+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/4e6f1ad0-ed8a-11f1-97fd-45a1fb62e199.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/833b/live/4e6f1ad0-ed8a-11f1-97fd-45a1fb62e199.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "76f0237b7c525b4e",
+    "title": "Ligue 1 : Avant PSG-PFC, les derbys franciliens les plus marquants de l’histoire",
+    "summary": "Standard Athletic Club contre White Rovers, ça vous dit quelque chose ?",
+    "summary_short": "Standard Athletic Club contre White Rovers, ça vous dit quelque chose ?",
+    "content": "Standard Athletic Club contre White Rovers, ça vous dit quelque chose ?",
+    "paragraphs": [
+      "Standard Athletic Club contre White Rovers, ça vous dit quelque chose ?"
+    ],
+    "key_points": [
+      "Standard Athletic Club contre White Rovers, ça vous dit quelque chose ?"
+    ],
+    "telegram_summary": "Standard Athletic Club contre White Rovers, ça vous dit quelque chose ?",
+    "link": "https://www.sofoot.com/articles/ligue-1-avant-psg-pfc-les-derbys-franciliens-les-plus-marquants-de-lhistoire",
+    "source_url": "https://www.sofoot.com/articles/ligue-1-avant-psg-pfc-les-derbys-franciliens-les-plus-marquants-de-lhistoire",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76f0237b7c525b4e",
+    "published": "2026-12-12T05:00:48+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11180936/ICONSPORT_282221_0590-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/11180936/ICONSPORT_282221_0590-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   }
 ]
