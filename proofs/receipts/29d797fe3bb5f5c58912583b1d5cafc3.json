@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-fc0548f97d9df359:1X",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T14:30:00+00:00",
+    "fixture": {
+      "home_team": "Recreativo da Caala",
+      "away_team": "CD São Salvador",
+      "league": "Girabola"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 80.6,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "51b09e57e20c0aa96d8db210b97368e17a6be8e9b442b69370e041e2ccae669b"
+}

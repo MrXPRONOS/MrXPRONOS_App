@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-4e43a58105e19859:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Enyimba",
+      "away_team": "Enugu Rangers International",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.1,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "70267b177d4a47ddd86136615f15428049a6310ceb1dd2187355b882dd01e64b"
+}

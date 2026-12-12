@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-18a9c3acab5f46e4:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Sport Comércio e Salgueiros",
+      "away_team": "FC Alpendorada",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "214b4d41d2a88fc130196a1203d780579af3f0687c5d110e528be3a927a90b64"
+}

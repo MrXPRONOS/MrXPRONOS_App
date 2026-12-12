@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-eeb2306b83085187:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Kano Pillars",
+      "away_team": "Bendel Insurance FC",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "a63e02e4d2996275b6054ecc45138da7f1033ea87f189def00ec76b909aa3831"
+}

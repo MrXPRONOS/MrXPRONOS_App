@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-d1fceb95d7725748:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "CF União de Lamas",
+      "away_team": "CD Cinfães",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "c6cf6a7cbcd7c94a4592e2a8b292ee3bc9ea5c5f60825c0833bb41d10ea4ff52"
+}

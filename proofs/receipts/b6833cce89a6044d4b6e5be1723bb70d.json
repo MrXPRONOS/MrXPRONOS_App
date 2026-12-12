@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-31ed74b9a18066a9:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T14:00:00+00:00",
+    "fixture": {
+      "home_team": "Doma United FC",
+      "away_team": "Kwara United",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "f7d0c3c111ccea5797fac05cebedc582ba2ee5758ac81a0be6737ffcc60aac4a"
+}

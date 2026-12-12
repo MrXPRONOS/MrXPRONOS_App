@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-8f9d91ba4a2aa4b4:1X",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T20:30:00+00:00",
+    "fixture": {
+      "home_team": "USA",
+      "away_team": "Jamaica",
+      "league": "International Friendly Games"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 82.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "ad2c20e3dd6cf68a8afe9a86411859abb9ac47fc28d9c6254f8a72707089f78b"
+}

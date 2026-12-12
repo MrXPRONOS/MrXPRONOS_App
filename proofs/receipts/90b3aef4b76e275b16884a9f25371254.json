@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-ead0867b6f258bb5:1X",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "SC Braga B",
+      "away_team": "CD Celoricense",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "d32abc6b1a6bb6f60861454a5c01406799ddbd1f2cf5ceb49b5b089f5d77ddf0"
+}

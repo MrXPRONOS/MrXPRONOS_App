@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-b181ef8b7beda2b6:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Kun Khalifat FC",
+      "away_team": "Sporting Lagos FC",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "9344e7a16febd4426759a88ae7c506405d1ba6b0803775a470f3d46b5f0d7a2c"
+}

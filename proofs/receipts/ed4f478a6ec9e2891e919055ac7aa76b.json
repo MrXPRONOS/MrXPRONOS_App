@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-266d3e410145f2ea:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T20:00:00+00:00",
+    "fixture": {
+      "home_team": "Union Touarga Sport",
+      "away_team": "AS FAR Rabat",
+      "league": "Botola Pro"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.6,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "6ae726542877c3c2a02db5712e3025503f0902242b371ad7a26cb7a7c636e58c"
+}

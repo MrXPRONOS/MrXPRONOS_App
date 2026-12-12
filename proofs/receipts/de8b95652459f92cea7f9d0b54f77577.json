@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-17ddc1f22a0fe12d:1X",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T12:00:00+00:00",
+    "fixture": {
+      "home_team": "SK Sigma Olomouc",
+      "away_team": "1. FC Slovácko",
+      "league": "Czech First League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 80.6,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "847946a0161b8d2e65ec2fc0d37ebb76fea6d6086bff34fb75c61179c30356b3"
+}

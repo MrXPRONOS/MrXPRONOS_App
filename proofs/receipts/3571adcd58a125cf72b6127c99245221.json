@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-cf200a4715ccd860:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Nasarawa United",
+      "away_team": "Ranchers Bees",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "1907db5008ec05ad462fcd0eebb1e1ff223f02c9a1d00c69849fdae911a0c29f"
+}

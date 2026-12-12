@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-535f8ea5f1541abc:UNDER_35",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T06:00:00+00:00",
+    "fixture": {
+      "home_team": "Nagoya Grampus",
+      "away_team": "Mito Hollyhock",
+      "league": "Japanese J1 League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.7,
+      "odds": 1.355,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "2b9543767b594cad55765a773802ab1313b8ec6594a3526f72c9773b1c7a22ae"
+}

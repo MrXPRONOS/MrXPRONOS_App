@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-43c815a766d37288:1X",
+    "recorded_at_utc": "2026-12-12T00:16:31+00:00",
+    "kickoff_utc": "2026-12-13T15:00:00+00:00",
+    "fixture": {
+      "home_team": "FCV Dender",
+      "away_team": "Koninklijke Lierse Sportkring",
+      "league": "Challenger Pro League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 80.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "a28edeaee36d5678f06ae6ca9d837262dfbf99a4ced7dcbf7c9d752ac1acc2c7"
+}
