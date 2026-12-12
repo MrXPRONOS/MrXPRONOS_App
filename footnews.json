@@ -408,7 +408,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -470,7 +470,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -704,7 +704,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1017,7 +1017,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1079,7 +1079,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1190,6 +1190,78 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "333cfc742bad1d79",
+    "title": "Nice-Lens : Wahi-Thauvin, le duel à distance",
+    "summary": "L'OGC Nice reçoit le Racing Club de Lens pour le compte de la 14ème journée de championnat ce samedi (20h45).",
+    "summary_short": "L'OGC Nice reçoit le Racing Club de Lens pour le compte de la 14ème journée de championnat ce samedi (20h45).",
+    "content": "L'OGC Nice reçoit le Racing Club de Lens pour le compte de la 14ème journée de championnat ce samedi (20h45).",
+    "paragraphs": [
+      "L'OGC Nice reçoit le Racing Club de Lens pour le compte de la 14ème journée de championnat ce samedi (20h45)."
+    ],
+    "key_points": [
+      "L'OGC Nice reçoit le Racing Club de Lens pour le compte de la 14ème journée de championnat ce samedi (20h45)."
+    ],
+    "telegram_summary": "L'OGC Nice reçoit le Racing Club de Lens pour le compte de la 14ème journée de championnat ce samedi (20h45).",
+    "link": "https://www.onzemondial.com/ligue-1/nice-lens-wahi-thauvin-le-duel-a-distance-1014764",
+    "source_url": "https://www.onzemondial.com/ligue-1/nice-lens-wahi-thauvin-le-duel-a-distance-1014764",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=333cfc742bad1d79",
+    "published": "2026-12-12T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014764/412476/1200-L-nice-lens-wahi-thauvin-le-duel-distance.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014764/412476/1200-L-nice-lens-wahi-thauvin-le-duel-distance.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "b48c0eaa32a4c99a",
+    "title": "Angers-Strasbourg : chaîne TV, streaming… À quelle heure et où suivre ce duel de la peur de la 14ème journée de Ligue 1 ?",
+    "summary": "La lutte pour le maintien sera au centre de l'attention ce samedi soir au stade Raymond-Kopa. Angers reçoit Strasbourg pour une rencontre entre deux équipes qui doivent rapidement retrouver une dynamique positive.",
+    "summary_short": "La lutte pour le maintien sera au centre de l'attention ce samedi soir au stade Raymond-Kopa. Angers reçoit Strasbourg pour une rencontre entre deux équipes qui doivent rapidement retrouver une dynamique positive.",
+    "content": "La lutte pour le maintien sera au centre de l'attention ce samedi soir au stade Raymond-Kopa. Angers reçoit Strasbourg pour une rencontre entre deux équipes qui doivent rapidement retrouver une dynamique positive. Le SCO est actuellement 17ème alors que les Alsaciens occupent eux la 14ème place de Ligue 1. Deux équipes qui ont particulièrement besoin de points pour ne pas se retrouver en très grande difficulté.",
+    "paragraphs": [
+      "La lutte pour le maintien sera au centre de l'attention ce samedi soir au stade Raymond-Kopa. Angers reçoit Strasbourg pour une rencontre entre deux équipes qui doivent rapidement retrouver une dynamique positive. Le SCO est actuellement 17ème alors que les Alsaciens occupent eux la 14ème place de Ligue 1.",
+      "Deux équipes qui ont particulièrement besoin de points pour ne pas se retrouver en très grande difficulté."
+    ],
+    "key_points": [
+      "La lutte pour le maintien sera au centre de l'attention ce samedi soir au stade Raymond-Kopa.",
+      "Angers reçoit Strasbourg pour une rencontre entre deux équipes qui doivent rapidement retrouver une dynamique positive.",
+      "Le SCO est actuellement 17ème alors que les Alsaciens occupent eux la 14ème place de Ligue 1.",
+      "Deux équipes qui ont particulièrement besoin de points pour ne pas se retrouver en très grande difficulté."
+    ],
+    "telegram_summary": "La lutte pour le maintien sera au centre de l'attention ce samedi soir au stade Raymond-Kopa. Angers reçoit Strasbourg pour une rencontre entre deux équipes qui doivent rapidement retrouver une dynamique positive.",
+    "link": "https://www.onzemondial.com/ligue-1/angers-strasbourg-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-de-la-peur-de-la-14eme-journee-de-ligue-1-1014082",
+    "source_url": "https://www.onzemondial.com/ligue-1/angers-strasbourg-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-duel-de-la-peur-de-la-14eme-journee-de-ligue-1-1014082",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b48c0eaa32a4c99a",
+    "published": "2026-12-12T05:10:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014082/412304/1200-L-angers-strasbourg-chane-tv-streaming-quelle-heure-et-o-suivre-ce-duel-de-la-peur-de-la-14me-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014082/412304/1200-L-angers-strasbourg-chane-tv-streaming-quelle-heure-et-o-suivre-ce-duel-de-la-peur-de-la-14me-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "76f0237b7c525b4e",
@@ -1387,7 +1459,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2163,7 +2235,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T05:10:34.087898+00:00"
+      "checked_at": "2026-12-12T05:40:35.255433+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2205,73 +2277,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "1d0caa3cac6745fd",
-    "title": "OL : Corentin Tolisso entre dans un Top 5 ultra prestigieux en coupe d'Europe",
-    "summary": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
-    "summary_short": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
-    "content": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
-    "paragraphs": [
-      "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…"
-    ],
-    "key_points": [
-      "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…"
-    ],
-    "telegram_summary": "En inscrivant son troisième but de la saison en Ligue Europa face à l'Union Saint-Gilloise (2-2), ce jeudi 10 décembre, Corentin Tolisso, le capitaine de l'OL, est devenu le cinquième meilleur…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-entre-dans-un-top-5-ultra-prestigieux-en-coupe-d-europe-548851.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-corentin-tolisso-entre-dans-un-top-5-ultra-prestigieux-en-coupe-d-europe-548851.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d0caa3cac6745fd",
-    "published": "2026-12-11T20:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919224402-5237.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260919224402-5237.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "598ab2aecd80330c",
-    "title": "Coupe du monde : Netflix s'offre les droits des Mondiaux 2030 et 2034 !",
-    "summary": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
-    "summary_short": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
-    "content": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
-    "paragraphs": [
-      "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis."
-    ],
-    "key_points": [
-      "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis."
-    ],
-    "telegram_summary": "Netflix a remporté les droits exclusifs des Coupes du monde 2030 et 2034 aux États-Unis.",
-    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-netflix-soffre-les-droits-des-mondiaux-2030-et-2034-1014880",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-netflix-soffre-les-droits-des-mondiaux-2030-et-2034-1014880",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=598ab2aecd80330c",
-    "published": "2026-12-11T19:57:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014880/412507/1200-L-coupe-du-monde-netflix-s-offre-les-droits-des-mondiaux-2030-et-2034.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014880/412507/1200-L-coupe-du-monde-netflix-s-offre-les-droits-des-mondiaux-2030-et-2034.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
