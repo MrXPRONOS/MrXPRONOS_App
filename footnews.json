@@ -335,7 +335,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -397,7 +397,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -631,7 +631,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -944,7 +944,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1006,7 +1006,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1117,6 +1117,66 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "49505ed163193744",
+    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
+    "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "summary_short": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "content": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "paragraphs": [
+      "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    ],
+    "key_points": [
+      "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
+    ],
+    "telegram_summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
+    "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49505ed163193744",
+    "published": "2026-12-12T03:07:50+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743423",
+      "url": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
+      "published": "2026-12-10T19:02:13Z",
+      "score": 0.231,
+      "matched_terms": [
+        "burnham",
+        "city",
+        "dealings"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "b6b0097ed18f94f0",
@@ -1562,66 +1622,6 @@
     "quality_score": 88
   },
   {
-    "slug": "49505ed163193744",
-    "title": "Burnham releases list of 54 events showing dealings with Manchester City",
-    "summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "summary_short": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "content": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "paragraphs": [
-      "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
-    ],
-    "key_points": [
-      "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\"."
-    ],
-    "telegram_summary": "The prime minister has insisted details of his dealings with the club will show he \"acted in the right way\".",
-    "link": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckreglqz01e2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49505ed163193744",
-    "published": "2026-12-11T21:30:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ab10/live/2153d320-f487-11f1-82ed-d7a9ea026b70.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50743423",
-      "url": "https://www.espn.com/soccer/story/_/id/50743423/uk-prime-minister-andy-burnham-man-city-owners-premier-league",
-      "published": "2026-12-10T19:02:13Z",
-      "score": 0.231,
-      "matched_terms": [
-        "burnham",
-        "city",
-        "dealings"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "e6062d68a7300430",
     "title": "Equipe de France (F) : Laurent Bonadei : \"Un tirage athlétique, mais on est favorites, on le sait\"",
     "summary": "La France connaît ses adversaires pour la prochaine Coupe du Monde en 2027.",
@@ -1946,7 +1946,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2114,7 +2114,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2177,7 +2177,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-12T02:41:04.000550+00:00"
+      "checked_at": "2026-12-12T03:10:13.967382+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
