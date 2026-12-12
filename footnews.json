@@ -1,5 +1,197 @@
 [
   {
+    "slug": "32d33fca3b561992",
+    "title": "Ang. : match nul fou entre City et Chelsea",
+    "summary": "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......",
+    "summary_short": "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......",
+    "content": "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......",
+    "paragraphs": [
+      "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......"
+    ],
+    "key_points": [
+      "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......"
+    ],
+    "telegram_summary": "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......",
+    "link": "https://www.maxifoot.fr/angleterre/match-nul-fou-entre-city-et-chelsea-foot-469483.htm",
+    "source_url": "https://www.maxifoot.fr/angleterre/match-nul-fou-entre-city-et-chelsea-foot-469483.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=32d33fca3b561992",
+    "published": "2026-12-12T19:37:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/469483.webp",
+    "source_image": "https://news.maxifoot.fr/amp/469483.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743504",
+      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "published": "2026-12-12T19:32:00Z",
+      "score": 0.222,
+      "matched_terms": [
+        "chelsea",
+        "city"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "2e9c03aa3db62526",
+    "title": "Premier League : match nul de folie entre Manchester City et Chelsea !",
+    "summary": "Le choc de la 15e journée de Premier League entre les Cityzens et les Blues a accouché d’un match nul spectaculaire (3-3), notamment grâce à une fin de match de folie. Mais si le public de l’Etihad a (…)",
+    "summary_short": "Le choc de la 15e journée de Premier League entre les Cityzens et les Blues a accouché d’un match nul spectaculaire (3-3), notamment grâce à une fin de match de folie. Mais si le public de l’Etihad a (…)",
+    "content": "Le choc de la 15e journée de Premier League entre les Cityzens et les Blues a accouché d’un match nul spectaculaire (3-3), notamment grâce à une fin de match de folie. Mais si le public de l’Etihad a (…)",
+    "paragraphs": [
+      "Le choc de la 15e journée de Premier League entre les Cityzens et les Blues a accouché d’un match nul spectaculaire (3-3), notamment grâce à une fin de match de folie. Mais si le public de l’Etihad a (…)"
+    ],
+    "key_points": [
+      "Le choc de la 15e journée de Premier League entre les Cityzens et les Blues a accouché d’un match nul spectaculaire (3-3), notamment grâce à une fin de match de folie.",
+      "Mais si le public de l’Etihad a (…)"
+    ],
+    "telegram_summary": "Le choc de la 15e journée de Premier League entre les Cityzens et les Blues a accouché d’un match nul spectaculaire (3-3), notamment grâce à une fin de match de folie. Mais si le public de l’Etihad a (…)",
+    "link": "https://www.footmercato.net/a7868229281432001427-premier-league-match-nul-de-folie-entre-manchester-city-et-chelsea",
+    "source_url": "https://www.footmercato.net/a7868229281432001427-premier-league-match-nul-de-folie-entre-manchester-city-et-chelsea",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e9c03aa3db62526",
+    "published": "2026-12-12T19:37:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour832493-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour832493-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743504",
+      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "published": "2026-12-12T19:32:00Z",
+      "score": 0.5,
+      "matched_terms": [
+        "chelsea",
+        "city",
+        "league",
+        "manchester",
+        "premier"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "539c3edeafb1bfc0",
+    "title": "Paris FC : Kevin Trapp reconnaît la supériorité du PSG après la défaite dans le derby parisien",
+    "summary": "La réaction de Kevin Trapp, gardien de but du Paris FC, après la défaite face au PSG (2-0, J14 L1).",
+    "summary_short": "La réaction de Kevin Trapp, gardien de but du Paris FC, après la défaite face au PSG (2-0, J14 L1).",
+    "content": "La réaction de Kevin Trapp, gardien de but du Paris FC, après la défaite face au PSG (2-0, J14 L1).",
+    "paragraphs": [
+      "La réaction de Kevin Trapp, gardien de but du Paris FC, après la défaite face au PSG (2-0, J14 L1)."
+    ],
+    "key_points": [
+      "La réaction de Kevin Trapp, gardien de but du Paris FC, après la défaite face au PSG (2-0, J14 L1)."
+    ],
+    "telegram_summary": "La réaction de Kevin Trapp, gardien de but du Paris FC, après la défaite face au PSG (2-0, J14 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-kevin-trapp-reconnait-la-superiorite-du-psg-apres-la-defaite-dans-le-derby-parisien-548955.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-paris-fc-kevin-trapp-reconnait-la-superiorite-du-psg-apres-la-defaite-dans-le-derby-parisien-548955.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=539c3edeafb1bfc0",
+    "published": "2026-12-12T19:36:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260222201858-4851.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260222201858-4851.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e2e4abbeb13e0ef7",
+    "title": "Liverpool : le mea culpa brutal d’Arne Slot sur le départ de Luis Díaz au Bayern",
+    "summary": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
+    "summary_short": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
+    "content": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
+    "paragraphs": [
+      "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)"
+    ],
+    "key_points": [
+      "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)"
+    ],
+    "telegram_summary": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
+    "link": "https://www.footmercato.net/a2049867057342373704-liverpool-le-mea-culpa-brutal-darne-slot-sur-le-depart-de-luis-diaz-au-bayern",
+    "source_url": "https://www.footmercato.net/a2049867057342373704-liverpool-le-mea-culpa-brutal-darne-slot-sur-le-depart-de-luis-diaz-au-bayern",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e2e4abbeb13e0ef7",
+    "published": "2026-12-12T19:32:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arne-slot-2526-4.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arne-slot-2526-4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "2101b7cf9221fce8",
     "title": "Ligue 1 : Stade Brestois - ESTAC Troyes : les compos officielles",
     "summary": "Découvrez les compositions officielles du match entre le Stade Brestois et l'ESTAC Troyes (J14 L1), programmé ce vendredi 12 décembre.",
@@ -224,7 +416,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -266,107 +458,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "9881e76bd2c6e7bf",
-    "title": "Premier League : Liverpool cale encore contre Leeds, Newcastle et Brentford assurent",
-    "summary": "La 15e journée de Premier League a débuté sur un rythme animé ce samedi. Liverpool, qui reste sur une triste défaite contre Chelsea, en Championnat, puis contre Porto, en C1, a encore été tenu en (…)",
-    "summary_short": "La 15e journée de Premier League a débuté sur un rythme animé ce samedi. Liverpool, qui reste sur une triste défaite contre Chelsea, en Championnat, puis contre Porto, en C1, a encore été tenu en (…)",
-    "content": "La 15e journée de Premier League a débuté sur un rythme animé ce samedi. Liverpool, qui reste sur une triste défaite contre Chelsea, en Championnat, puis contre Porto, en C1, a encore été tenu en (…)",
-    "paragraphs": [
-      "La 15e journée de Premier League a débuté sur un rythme animé ce samedi. Liverpool, qui reste sur une triste défaite contre Chelsea, en Championnat, puis contre Porto, en C1, a encore été tenu en (…)"
-    ],
-    "key_points": [
-      "La 15e journée de Premier League a débuté sur un rythme animé ce samedi.",
-      "Liverpool, qui reste sur une triste défaite contre Chelsea, en Championnat, puis contre Porto, en C1, a encore été tenu en (…)"
-    ],
-    "telegram_summary": "La 15e journée de Premier League a débuté sur un rythme animé ce samedi. Liverpool, qui reste sur une triste défaite contre Chelsea, en Championnat, puis contre Porto, en C1, a encore été tenu en (…)",
-    "link": "https://www.footmercato.net/a7922002618518418657-premier-league-liverpool-cale-encore-contre-leeds-newcastle-et-brentford-assurent",
-    "source_url": "https://www.footmercato.net/a7922002618518418657-premier-league-liverpool-cale-encore-contre-leeds-newcastle-et-brentford-assurent",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9881e76bd2c6e7bf",
-    "published": "2026-12-12T16:55:16+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florian-wirtz-2627-6af16545e0bf9.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florian-wirtz-2627-6af16545e0bf9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50740239",
-      "url": "https://www.espn.com/soccer/story/_/id/50740239/ranked-new-premier-league-managers-arsenal-liverpool-man-city",
-      "published": "2026-12-11T14:48:44Z",
-      "score": 0.214,
-      "matched_terms": [
-        "league",
-        "liverpool",
-        "premier"
-      ],
-      "topics": [],
-      "teams": [
-        "AFC Bournemouth",
-        "Chelsea",
-        "Fulham",
-        "Ipswich Town",
-        "Liverpool",
-        "Manchester City",
-        "Newcastle United",
-        "Nottingham Forest"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "6070a8b1e6ac18c2",
-    "title": "PSG : le très bel hommage de Thiago Silva à Nasser Al-Khelaïfi",
-    "summary": "Six ans après son départ du Paris Saint-Germain, Thiago Silva va retrouver le public du Parc des Princes à l’occasion du derby face au Paris FC. Invité par Nasser Al-Khelaïfi pour le dernier (…)",
-    "summary_short": "Six ans après son départ du Paris Saint-Germain, Thiago Silva va retrouver le public du Parc des Princes à l’occasion du derby face au Paris FC. Invité par Nasser Al-Khelaïfi pour le dernier (…)",
-    "content": "Six ans après son départ du Paris Saint-Germain, Thiago Silva va retrouver le public du Parc des Princes à l’occasion du derby face au Paris FC. Invité par Nasser Al-Khelaïfi pour le dernier (…)",
-    "paragraphs": [
-      "Six ans après son départ du Paris Saint-Germain, Thiago Silva va retrouver le public du Parc des Princes à l’occasion du derby face au Paris FC. Invité par Nasser Al-Khelaïfi pour le dernier (…)"
-    ],
-    "key_points": [
-      "Six ans après son départ du Paris Saint-Germain, Thiago Silva va retrouver le public du Parc des Princes à l’occasion du derby face au Paris FC.",
-      "Invité par Nasser Al-Khelaïfi pour le dernier (…)"
-    ],
-    "telegram_summary": "Six ans après son départ du Paris Saint-Germain, Thiago Silva va retrouver le public du Parc des Princes à l’occasion du derby face au Paris FC. Invité par Nasser Al-Khelaïfi pour le dernier (…)",
-    "link": "https://www.footmercato.net/a8292885910372375730-psg-le-tres-bel-hommage-de-thiago-silva-a-nasser-al-khelaifi",
-    "source_url": "https://www.footmercato.net/a8292885910372375730-psg-le-tres-bel-hommage-de-thiago-silva-a-nasser-al-khelaifi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6070a8b1e6ac18c2",
-    "published": "2026-12-12T16:39:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-silva-neymar.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-silva-neymar.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "a088a8f75e906a1f",
@@ -562,7 +653,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -875,7 +966,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -937,13 +1028,219 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "65a315b034d69d2d",
+    "title": "Liga : le FC Barcelone désosse la lanterne rouge Malaga",
+    "summary": "Au terme d’une rencontre à sens unique, le FC Barcelone s’est amusé avec la lanterne rouge Malaga (0-6) et s’offre 11 points d’avance sur le Real Madrid en tête du classement !Ce samedi, le FC (…)",
+    "summary_short": "Au terme d’une rencontre à sens unique, le FC Barcelone s’est amusé avec la lanterne rouge Malaga (0-6) et s’offre 11 points d’avance sur le Real Madrid en tête du classement !Ce samedi, le FC (…)",
+    "content": "Au terme d’une rencontre à sens unique, le FC Barcelone s’est amusé avec la lanterne rouge Malaga (0-6) et s’offre 11 points d’avance sur le Real Madrid en tête du classement !Ce samedi, le FC (…)",
+    "paragraphs": [
+      "Au terme d’une rencontre à sens unique, le FC Barcelone s’est amusé avec la lanterne rouge Malaga (0-6) et s’offre 11 points d’avance sur le Real Madrid en tête du classement !Ce samedi, le FC (…)"
+    ],
+    "key_points": [
+      "Au terme d’une rencontre à sens unique, le FC Barcelone s’est amusé avec la lanterne rouge Malaga (0-6) et s’offre 11 points d’avance sur le Real Madrid en tête du classement !Ce samedi, le FC (…)"
+    ],
+    "telegram_summary": "Au terme d’une rencontre à sens unique, le FC Barcelone s’est amusé avec la lanterne rouge Malaga (0-6) et s’offre 11 points d’avance sur le Real Madrid en tête du classement !Ce samedi, le FC (…)",
+    "link": "https://www.footmercato.net/a7557292334728437961-liga-le-fc-barcelone-desosse-la-lanterne-rouge-malaga",
+    "source_url": "https://www.footmercato.net/a7557292334728437961-liga-le-fc-barcelone-desosse-la-lanterne-rouge-malaga",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65a315b034d69d2d",
+    "published": "2026-12-12T19:28:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodri-6a9916bb4d0bb.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodri-6a9916bb4d0bb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "941c51c821f63316",
+    "title": "Nouvelle démonstration contre Malaga, le Barça continue sa promenade de santé en Liga",
+    "summary": "Sans surprise, le FC Barcelone a humilié Malaga (6-0) ce samedi après-midi. Il compte provisoirement onze points d'avance sur le Real Madrid, qui reçoit Osasuna ce dimanche (21h).",
+    "summary_short": "Sans surprise, le FC Barcelone a humilié Malaga (6-0) ce samedi après-midi. Il compte provisoirement onze points d'avance sur le Real Madrid, qui reçoit Osasuna ce dimanche (21h).",
+    "content": "Sans surprise, le FC Barcelone a humilié Malaga (6-0) ce samedi après-midi. Il compte provisoirement onze points d'avance sur le Real Madrid, qui reçoit Osasuna ce dimanche (21h).",
+    "paragraphs": [
+      "Sans surprise, le FC Barcelone a humilié Malaga (6-0) ce samedi après-midi. Il compte provisoirement onze points d'avance sur le Real Madrid, qui reçoit Osasuna ce dimanche (21h)."
+    ],
+    "key_points": [
+      "Sans surprise, le FC Barcelone a humilié Malaga (6-0) ce samedi après-midi.",
+      "Il compte provisoirement onze points d'avance sur le Real Madrid, qui reçoit Osasuna ce dimanche (21h)."
+    ],
+    "telegram_summary": "Sans surprise, le FC Barcelone a humilié Malaga (6-0) ce samedi après-midi. Il compte provisoirement onze points d'avance sur le Real Madrid, qui reçoit Osasuna ce dimanche (21h).",
+    "link": "https://www.onzemondial.com/liga/nouvelle-demonstration-contre-malaga-le-barca-continue-sa-promenade-de-sante-en-liga-1015017",
+    "source_url": "https://www.onzemondial.com/liga/nouvelle-demonstration-contre-malaga-le-barca-continue-sa-promenade-de-sante-en-liga-1015017",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=941c51c821f63316",
+    "published": "2026-12-12T19:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015017/412543/1200-L-nouvelle-dmonstration-contre-malaga-le-bara-continue-sa-promenade-de-sant-en-liga.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015017/412543/1200-L-nouvelle-dmonstration-contre-malaga-le-bara-continue-sa-promenade-de-sant-en-liga.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "67b2e3de427f3a86",
+    "title": "PSG : Thiago Silva a fait son retour au Parc des Princes et rendu un bel hommage à Nasser Al-Khelaïfi",
+    "summary": "Alors que Thiago Silva a été célébré ce samedi 12 décembre au Parc des Princes, en marge du derby remporté par le PSG face au Paris FC (2-0), l'ancien défenseur central du club de la capitale a rendu…",
+    "summary_short": "Alors que Thiago Silva a été célébré ce samedi 12 décembre au Parc des Princes, en marge du derby remporté par le PSG face au Paris FC (2-0), l'ancien défenseur central du club de la capitale a rendu…",
+    "content": "Alors que Thiago Silva a été célébré ce samedi 12 décembre au Parc des Princes, en marge du derby remporté par le PSG face au Paris FC (2-0), l'ancien défenseur central du club de la capitale a rendu…",
+    "paragraphs": [
+      "Alors que Thiago Silva a été célébré ce samedi 12 décembre au Parc des Princes, en marge du derby remporté par le PSG face au Paris FC (2-0), l'ancien défenseur central du club de la capitale a rendu…"
+    ],
+    "key_points": [
+      "Alors que Thiago Silva a été célébré ce samedi 12 décembre au Parc des Princes, en marge du derby remporté par le PSG face au Paris FC (2-0), l'ancien défenseur central du club de la capitale a rendu…"
+    ],
+    "telegram_summary": "Alors que Thiago Silva a été célébré ce samedi 12 décembre au Parc des Princes, en marge du derby remporté par le PSG face au Paris FC (2-0), l'ancien défenseur central du club de la capitale a rendu…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-thiago-silva-a-fait-son-retour-au-parc-des-princes-et-rendu-un-bel-hommage-a-nasser-al-khelaifi-548954.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-thiago-silva-a-fait-son-retour-au-parc-des-princes-et-rendu-un-bel-hommage-a-nasser-al-khelaifi-548954.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67b2e3de427f3a86",
+    "published": "2026-12-12T19:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2020/une/-20200604115203-7227.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2020/une/-20200604115203-7227.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "8ad34ea411b06742",
+    "title": "OM : Des nouvelles rassurantes pour Pierre-Emile Højbjerg mais deux absences se confirment avant le choc face à l'OL",
+    "summary": "Pierre-Emile Højbjerg est présent à l'entraînement de l'OM à la veille de l'Olympico.",
+    "summary_short": "Pierre-Emile Højbjerg est présent à l'entraînement de l'OM à la veille de l'Olympico.",
+    "content": "Pierre-Emile Højbjerg est présent à l'entraînement de l'OM à la veille de l'Olympico.",
+    "paragraphs": [
+      "Pierre-Emile Højbjerg est présent à l'entraînement de l'OM à la veille de l'Olympico."
+    ],
+    "key_points": [
+      "Pierre-Emile Højbjerg est présent à l'entraînement de l'OM à la veille de l'Olympico."
+    ],
+    "telegram_summary": "Pierre-Emile Højbjerg est présent à l'entraînement de l'OM à la veille de l'Olympico.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-des-nouvelles-rassurantes-pour-pierre-emile-hojbjerg-mais-deux-absences-se-confirment-avant-le-choc-face-a-l-ol-548953.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-des-nouvelles-rassurantes-pour-pierre-emile-hojbjerg-mais-deux-absences-se-confirment-avant-le-choc-face-a-l-ol-548953.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8ad34ea411b06742",
+    "published": "2026-12-12T19:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093347-7738.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093347-7738.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "34dcf1af6b5fba1b",
+    "title": "Nice, Lens, Strasbourg ... Les compos du Multiplex de la 14e journée de Ligue 1",
+    "summary": "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1. Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes.",
+    "summary_short": "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1. Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes.",
+    "content": "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1. Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes.",
+    "paragraphs": [
+      "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1. Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes."
+    ],
+    "key_points": [
+      "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1.",
+      "Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes."
+    ],
+    "telegram_summary": "Découvrez les compositions officielles du Multiplex de la 14e journée de Ligue 1. Au programme : Nice-Lens, Angers-Strasbourg, Le Havre-Le Mans et Brest-Troyes.",
+    "link": "https://www.onzemondial.com/ligue-1/nice-lens-strasbourg-les-compos-du-multiplex-de-la-14e-journee-de-ligue-1-1014780",
+    "source_url": "https://www.onzemondial.com/ligue-1/nice-lens-strasbourg-les-compos-du-multiplex-de-la-14e-journee-de-ligue-1-1014780",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=34dcf1af6b5fba1b",
+    "published": "2026-12-12T19:16:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014780/412480/1200-L-nice-lens-strasbourg-les-compos-du-multiplex-de-la-14e-journe-de-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014780/412480/1200-L-nice-lens-strasbourg-les-compos-du-multiplex-de-la-14e-journe-de-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "b1677138ea791d17",
+    "title": "PSG - Paris FC : \"Un exemple pour nous\" ... Rosenior s'incline face au PSG",
+    "summary": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
+    "summary_short": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
+    "content": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
+    "paragraphs": [
+      "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0)."
+    ],
+    "key_points": [
+      "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0)."
+    ],
+    "telegram_summary": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
+    "link": "https://www.onzemondial.com/ligue-1/psg-paris-fc-un-exemple-pour-nous-rosenior-sincline-face-au-psg-1015013",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-paris-fc-un-exemple-pour-nous-rosenior-sincline-face-au-psg-1015013",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b1677138ea791d17",
+    "published": "2026-12-12T19:11:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015013/412542/1200-L-psg-paris-fc-un-exemple-pour-nous-rosenior-s-incline-face-au-psg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015013/412542/1200-L-psg-paris-fc-un-exemple-pour-nous-rosenior-s-incline-face-au-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "8f564b03a5f00ea1",
@@ -995,7 +1292,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1569,7 +1866,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T19:10:25.247634+00:00"
+      "checked_at": "2026-12-12T19:39:58.583156+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1984,281 +2281,6 @@
     "category": "Afrique",
     "category_emoji": "🌍",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d00447d169a03e4e",
-    "title": "JT Foot Mercato : plusieurs clubs de Ligue 1 intéressés par Abdelkarim",
-    "summary": "Au programme de ce JT Foot Mercato : Hamza Abdelkarim est pisté par plusieurs clubs de Ligue 1, Mourinho se livre sur l’ambiance dans son vestiaire et le choc entre l’OL et l’OM est lancé.",
-    "summary_short": "Au programme de ce JT Foot Mercato : Hamza Abdelkarim est pisté par plusieurs clubs de Ligue 1, Mourinho se livre sur l’ambiance dans son vestiaire et le choc entre l’OL et l’OM est lancé.",
-    "content": "Au programme de ce JT Foot Mercato : Hamza Abdelkarim est pisté par plusieurs clubs de Ligue 1, Mourinho se livre sur l’ambiance dans son vestiaire et le choc entre l’OL et l’OM est lancé.",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : Hamza Abdelkarim est pisté par plusieurs clubs de Ligue 1, Mourinho se livre sur l’ambiance dans son vestiaire et le choc entre l’OL et l’OM est lancé."
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : Hamza Abdelkarim est pisté par plusieurs clubs de Ligue 1, Mourinho se livre sur l’ambiance dans son vestiaire et le choc entre l’OL et l’OM est lancé."
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : Hamza Abdelkarim est pisté par plusieurs clubs de Ligue 1, Mourinho se livre sur l’ambiance dans son vestiaire et le choc entre l’OL et l’OM est lancé.",
-    "link": "https://www.footmercato.net/a8664282941148257925-jt-foot-mercato-plusieurs-clubs-de-ligue-1-interesses-par-abdelkarim",
-    "source_url": "https://www.footmercato.net/a8664282941148257925-jt-foot-mercato-plusieurs-clubs-de-ligue-1-interesses-par-abdelkarim",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d00447d169a03e4e",
-    "published": "2026-12-12T17:22:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour679810-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour679810-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "7c9d951b0b7e7c61",
-    "title": "PSG : l’ex-espoir Kays Ruiz se livre sans filtre sur son immense désillusion",
-    "summary": "Annoncé comme un futur grand du football mondial, Kays Ruiz-Atil évolue aujourd’hui en deuxième division belge, au RFC Liège. Dans un entretien, l’ancien espoir du PSG est revenu sur son parcours (…)",
-    "summary_short": "Annoncé comme un futur grand du football mondial, Kays Ruiz-Atil évolue aujourd’hui en deuxième division belge, au RFC Liège. Dans un entretien, l’ancien espoir du PSG est revenu sur son parcours (…)",
-    "content": "Annoncé comme un futur grand du football mondial, Kays Ruiz-Atil évolue aujourd’hui en deuxième division belge, au RFC Liège. Dans un entretien, l’ancien espoir du PSG est revenu sur son parcours (…)",
-    "paragraphs": [
-      "Annoncé comme un futur grand du football mondial, Kays Ruiz-Atil évolue aujourd’hui en deuxième division belge, au RFC Liège. Dans un entretien, l’ancien espoir du PSG est revenu sur son parcours (…)"
-    ],
-    "key_points": [
-      "Annoncé comme un futur grand du football mondial, Kays Ruiz-Atil évolue aujourd’hui en deuxième division belge, au RFC Liège.",
-      "Dans un entretien, l’ancien espoir du PSG est revenu sur son parcours (…)"
-    ],
-    "telegram_summary": "Annoncé comme un futur grand du football mondial, Kays Ruiz-Atil évolue aujourd’hui en deuxième division belge, au RFC Liège. Dans un entretien, l’ancien espoir du PSG est revenu sur son parcours (…)",
-    "link": "https://www.footmercato.net/a6487425190580010077-psg-lex-espoir-kays-ruiz-se-livre-sans-filtre-sur-son-immense-desillusion",
-    "source_url": "https://www.footmercato.net/a6487425190580010077-psg-lex-espoir-kays-ruiz-se-livre-sans-filtre-sur-son-immense-desillusion",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c9d951b0b7e7c61",
-    "published": "2026-12-12T17:13:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kays-ruiz-604fd30cd7ddd.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kays-ruiz-604fd30cd7ddd.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e886688db6f9ef5d",
-    "title": "OM : bonne nouvelle pour Pierre-Emile Hojbjerg avant l’Olympico",
-    "summary": "Bonne nouvelle pour l’Olympique de Marseille à la veille de l’Olympico. Absent jeudi lors de la rencontre face au Celta Vigo en raison d’une douleur au nerf sciatique, Pierre-Emile Hojbjerg a retrouvé (…)",
-    "summary_short": "Bonne nouvelle pour l’Olympique de Marseille à la veille de l’Olympico. Absent jeudi lors de la rencontre face au Celta Vigo en raison d’une douleur au nerf sciatique, Pierre-Emile Hojbjerg a retrouvé (…)",
-    "content": "Bonne nouvelle pour l’Olympique de Marseille à la veille de l’Olympico. Absent jeudi lors de la rencontre face au Celta Vigo en raison d’une douleur au nerf sciatique, Pierre-Emile Hojbjerg a retrouvé (…)",
-    "paragraphs": [
-      "Bonne nouvelle pour l’Olympique de Marseille à la veille de l’Olympico. Absent jeudi lors de la rencontre face au Celta Vigo en raison d’une douleur au nerf sciatique, Pierre-Emile Hojbjerg a retrouvé (…)"
-    ],
-    "key_points": [
-      "Bonne nouvelle pour l’Olympique de Marseille à la veille de l’Olympico.",
-      "Absent jeudi lors de la rencontre face au Celta Vigo en raison d’une douleur au nerf sciatique, Pierre-Emile Hojbjerg a retrouvé (…)"
-    ],
-    "telegram_summary": "Bonne nouvelle pour l’Olympique de Marseille à la veille de l’Olympico. Absent jeudi lors de la rencontre face au Celta Vigo en raison d’une douleur au nerf sciatique, Pierre-Emile Hojbjerg a retrouvé (…)",
-    "link": "https://www.footmercato.net/a5921920537887376492-om-bonne-nouvelle-pour-pierre-emile-hojbjerg-avant-lolympico",
-    "source_url": "https://www.footmercato.net/a5921920537887376492-om-bonne-nouvelle-pour-pierre-emile-hojbjerg-avant-lolympico",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e886688db6f9ef5d",
-    "published": "2026-12-12T17:09:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine488802-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine488802-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a0d7b8670006943a",
-    "title": "Malaga - Barça : Raphinha accompagné de Gordon et Adeyemi, les compositions officielles",
-    "summary": "Malaga affronte le FC Barcelone à l'occasion de la 16e journée. Découvrez les compositions officielles des deux équipes !",
-    "summary_short": "Malaga affronte le FC Barcelone à l'occasion de la 16e journée. Découvrez les compositions officielles des deux équipes !",
-    "content": "Malaga affronte le FC Barcelone à l'occasion de la 16e journée. Découvrez les compositions officielles des deux équipes !",
-    "paragraphs": [
-      "Malaga affronte le FC Barcelone à l'occasion de la 16e journée. Découvrez les compositions officielles des deux équipes !"
-    ],
-    "key_points": [
-      "Malaga affronte le FC Barcelone à l'occasion de la 16e journée.",
-      "Découvrez les compositions officielles des deux équipes !"
-    ],
-    "telegram_summary": "Malaga affronte le FC Barcelone à l'occasion de la 16e journée. Découvrez les compositions officielles des deux équipes !",
-    "link": "https://www.onzemondial.com/liga/malaga-barca-les-compositions-officielles-1014749",
-    "source_url": "https://www.onzemondial.com/liga/malaga-barca-les-compositions-officielles-1014749",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0d7b8670006943a",
-    "published": "2026-12-12T16:52:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014749/412472/1200-L-malaga-bara-les-compositions-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014749/412472/1200-L-malaga-bara-les-compositions-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3656448aba0b4e6d",
-    "title": "Chelsea ensure London remains royal blue",
-    "summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-    "summary_short": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-    "content": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-    "paragraphs": [
-      "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
-    ],
-    "key_points": [
-      "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital."
-    ],
-    "telegram_summary": "Chelsea teach London City Lionesses a bruising lesson about the top of the Women's Super League to keep bragging rights in the capital.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6wy0rp0levvo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3656448aba0b4e6d",
-    "published": "2026-12-12T16:36:17+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a4d/live/6ec2df70-f644-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "9581ed1792378a1e",
-    "title": "PSG : le magnifique hommage du Parc des Princes pour Thiago Silva",
-    "summary": "Thiago Silva, ancien capitaine du PSG et qui a passé huit ans au club entre 2012 et 2020, a été célébré comme il se doit par le public parisien avant le derby entre le PSG et le PFC.",
-    "summary_short": "Thiago Silva, ancien capitaine du PSG et qui a passé huit ans au club entre 2012 et 2020, a été célébré comme il se doit par le public parisien avant le derby entre le PSG et le PFC.",
-    "content": "Thiago Silva, ancien capitaine du PSG et qui a passé huit ans au club entre 2012 et 2020, a été célébré comme il se doit par le public parisien avant le derby entre le PSG et le PFC.",
-    "paragraphs": [
-      "Thiago Silva, ancien capitaine du PSG et qui a passé huit ans au club entre 2012 et 2020, a été célébré comme il se doit par le public parisien avant le derby entre le PSG et le PFC."
-    ],
-    "key_points": [
-      "Thiago Silva, ancien capitaine du PSG et qui a passé huit ans au club entre 2012 et 2020, a été célébré comme il se doit par le public parisien avant le derby entre le PSG et le PFC."
-    ],
-    "telegram_summary": "Thiago Silva, ancien capitaine du PSG et qui a passé huit ans au club entre 2012 et 2020, a été célébré comme il se doit par le public parisien avant le derby entre le PSG et le PFC.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-le-magnifique-hommage-du-parc-des-princes-pour-thiago-silva-1014970",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-le-magnifique-hommage-du-parc-des-princes-pour-thiago-silva-1014970",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9581ed1792378a1e",
-    "published": "2026-12-12T16:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014970/412531/1200-L-psg-le-magnifique-hommage-du-parc-des-princes-pour-thiago-silva.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014970/412531/1200-L-psg-le-magnifique-hommage-du-parc-des-princes-pour-thiago-silva.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "209238ccfb092d2c",
-    "title": "Ligue 2 : Le Red Star FC 93 arrache la victoire sur le gong face au Grenoble Foot 38",
-    "summary": "Le résumé du match entre le Red Star FC 93 et le Grenoble Foot 38 (1-0, J15 L2).",
-    "summary_short": "Le résumé du match entre le Red Star FC 93 et le Grenoble Foot 38 (1-0, J15 L2).",
-    "content": "Le résumé du match entre le Red Star FC 93 et le Grenoble Foot 38 (1-0, J15 L2).",
-    "paragraphs": [
-      "Le résumé du match entre le Red Star FC 93 et le Grenoble Foot 38 (1-0, J15 L2)."
-    ],
-    "key_points": [
-      "Le résumé du match entre le Red Star FC 93 et le Grenoble Foot 38 (1-0, J15 L2)."
-    ],
-    "telegram_summary": "Le résumé du match entre le Red Star FC 93 et le Grenoble Foot 38 (1-0, J15 L2).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-red-star-fc-93-arrache-la-victoire-sur-le-gong-face-au-grenoble-foot-38-548925.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-red-star-fc-93-arrache-la-victoire-sur-le-gong-face-au-grenoble-foot-38-548925.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=209238ccfb092d2c",
-    "published": "2026-12-12T16:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2025/une/l2-20250104084946-1681.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2025/une/l2-20250104084946-1681.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f0404a2c3f09830c",
-    "title": "PSG - Paris FC : Pagis apprend que sa femme va accoucher en plein échauffement, la décision sublime du PFC",
-    "summary": "Pablo Pagis ne sera finalement pas présent pour le derby entre le PSG et le PFC alors qu'il était à l'échauffement. Pour la plus belle des raisons.",
-    "summary_short": "Pablo Pagis ne sera finalement pas présent pour le derby entre le PSG et le PFC alors qu'il était à l'échauffement. Pour la plus belle des raisons.",
-    "content": "Pablo Pagis ne sera finalement pas présent pour le derby entre le PSG et le PFC alors qu'il était à l'échauffement. Pour la plus belle des raisons.",
-    "paragraphs": [
-      "Pablo Pagis ne sera finalement pas présent pour le derby entre le PSG et le PFC alors qu'il était à l'échauffement. Pour la plus belle des raisons."
-    ],
-    "key_points": [
-      "Pablo Pagis ne sera finalement pas présent pour le derby entre le PSG et le PFC alors qu'il était à l'échauffement."
-    ],
-    "telegram_summary": "Pablo Pagis ne sera finalement pas présent pour le derby entre le PSG et le PFC alors qu'il était à l'échauffement. Pour la plus belle des raisons.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-paris-fc-pagis-apprend-que-sa-femme-va-accoucher-en-plein-echauffement-la-decision-sublime-du-pfc-1014984",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-paris-fc-pagis-apprend-que-sa-femme-va-accoucher-en-plein-echauffement-la-decision-sublime-du-pfc-1014984",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f0404a2c3f09830c",
-    "published": "2026-12-12T16:04:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014984/412534/1200-L-psg-paris-fc-pagis-apprend-que-sa-femme-va-accoucher-en-plein-chauffement-la-dcision-sublime-du-pfc.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014984/412534/1200-L-psg-paris-fc-pagis-apprend-que-sa-femme-va-accoucher-en-plein-chauffement-la-dcision-sublime-du-pfc.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
