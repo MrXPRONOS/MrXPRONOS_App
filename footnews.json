@@ -88,7 +88,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -219,7 +219,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -283,7 +283,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -378,40 +378,6 @@
     "published": "2026-12-12T19:05:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260913205316-1017.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260913205316-1017.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9a9952c27d1c7091",
-    "title": "Ligue 1 : Le Havre AC - Le Mans FC : les compos officielles",
-    "summary": "Découvrez les compositions officielles du match entre Le Havre AC et Le Mans FC (J14 L1), programmé ce vendredi 12 décembre.",
-    "summary_short": "Découvrez les compositions officielles du match entre Le Havre AC et Le Mans FC (J14 L1), programmé ce vendredi 12 décembre.",
-    "content": "Découvrez les compositions officielles du match entre Le Havre AC et Le Mans FC (J14 L1), programmé ce vendredi 12 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du match entre Le Havre AC et Le Mans FC (J14 L1), programmé ce vendredi 12 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du match entre Le Havre AC et Le Mans FC (J14 L1), programmé ce vendredi 12 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du match entre Le Havre AC et Le Mans FC (J14 L1), programmé ce vendredi 12 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-le-havre-ac-le-mans-fc-les-compos-officielles-548950.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-le-havre-ac-le-mans-fc-les-compos-officielles-548950.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a9952c27d1c7091",
-    "published": "2026-12-12T18:57:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261108115255-1575.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261108115255-1575.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -690,7 +656,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1003,7 +969,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1012,66 +978,210 @@
     "quality_score": 91
   },
   {
-    "slug": "81e26b6fa8b35220",
-    "title": "Ligue des champions: le Real Madrid déchaîné face à Arsenal, Lens enchante le stade Bollaert",
-    "summary": "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition.",
-    "summary_short": "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition.",
-    "content": "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition. Lens qui demeurait sur quatre défaites consécutives s’est largement imposé à domicile face à Bodö/Glimt. Retrouvez tous les résultats de ce mercredi 9 décembre 2026 pour le compte de la sixième journée de la phase de Ligue.",
+    "slug": "a837bf3bd45b4d06",
+    "title": "RC Lens : La réaction pleine de satisfaction de Matthieu Udol après la victoire face à l'OGC Nice",
+    "summary": "Les mots de Matthieu Udol après le succès contre l'OGC Nice.",
+    "summary_short": "Les mots de Matthieu Udol après le succès contre l'OGC Nice.",
+    "content": "Les mots de Matthieu Udol après le succès contre l'OGC Nice.",
     "paragraphs": [
-      "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition. Lens qui demeurait sur quatre défaites consécutives s’est largement imposé à domicile face à Bodö/Glimt. Retrouvez tous les résultats de ce mercredi 9 décembre 2026 pour le compte de la sixième journée de la phase de Ligue."
+      "Les mots de Matthieu Udol après le succès contre l'OGC Nice."
     ],
     "key_points": [
-      "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition.",
-      "Lens qui demeurait sur quatre défaites consécutives s’est largement imposé à domicile face à Bodö/Glimt.",
-      "Retrouvez tous les résultats de ce mercredi 9 décembre 2026 pour le compte de la sixième journée de la phase de Ligue."
+      "Les mots de Matthieu Udol après le succès contre l'OGC Nice."
     ],
-    "telegram_summary": "Mené 2-0 après quatre minutes de jeu sur son terrain par le Real Madrid, Arsenal est devenue la toute première équipe à avoir cédé aussi vite à domicile dans l'histoire de la compétition.",
-    "link": "https://www.rfi.fr/fr/sports/20261209-ligue-des-champions-le-real-madrid-d%C3%A9cha%C3%AEn%C3%A9-face-%C3%A0-arsenal-lens-enchante-le-stade-bollaert",
-    "source_url": "https://www.rfi.fr/fr/sports/20261209-ligue-des-champions-le-real-madrid-d%C3%A9cha%C3%AEn%C3%A9-face-%C3%A0-arsenal-lens-enchante-le-stade-bollaert",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=81e26b6fa8b35220",
-    "published": "2026-12-09T22:02:34+00:00",
-    "image": "https://s.rfi.fr/media/display/c4f4b50e-f40e-11f1-87aa-efe0e62d6892/w:1024/p:16x9/GettyImages-2309058521.jpg",
-    "source_image": "https://s.rfi.fr/media/display/c4f4b50e-f40e-11f1-87aa-efe0e62d6892/w:1024/p:16x9/GettyImages-2309058521.jpg",
+    "telegram_summary": "Les mots de Matthieu Udol après le succès contre l'OGC Nice.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-reaction-pleine-de-satisfaction-de-matthieu-udol-apres-la-victoire-face-a-l-ogc-nice-548976.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-reaction-pleine-de-satisfaction-de-matthieu-udol-apres-la-victoire-face-a-l-ogc-nice-548976.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a837bf3bd45b4d06",
+    "published": "2026-12-12T22:03:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261024222251-8081.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261024222251-8081.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.2,
-      "matched_terms": [
-        "arsenal",
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
-    },
+    "editorial_score": 2,
+    "espn_verification": {},
     "quality_sources": [
-      "RFI",
-      "ESPN"
+      "MadeInFoot"
     ],
-    "quality_score": 94
+    "quality_score": 88
+  },
+  {
+    "slug": "cde085e8d09fdf85",
+    "title": "PSG : Luis Enrique complimente Quentin Ndjantou, buteur face au Paris FC",
+    "summary": "Un an après sa dernière titularisation, le jeune attaquant Quentin Ndjantou, buteur ce samedi 12 décembre avec le PSG face au Paris FC en Championnat (2-0 ; analyse et notes), a montré qu'il pouvait…",
+    "summary_short": "Un an après sa dernière titularisation, le jeune attaquant Quentin Ndjantou, buteur ce samedi 12 décembre avec le PSG face au Paris FC en Championnat (2-0 ; analyse et notes), a montré qu'il pouvait…",
+    "content": "Un an après sa dernière titularisation, le jeune attaquant Quentin Ndjantou, buteur ce samedi 12 décembre avec le PSG face au Paris FC en Championnat (2-0 ; analyse et notes), a montré qu'il pouvait…",
+    "paragraphs": [
+      "Un an après sa dernière titularisation, le jeune attaquant Quentin Ndjantou, buteur ce samedi 12 décembre avec le PSG face au Paris FC en Championnat (2-0 ; analyse et notes), a montré qu'il pouvait…"
+    ],
+    "key_points": [
+      "Un an après sa dernière titularisation, le jeune attaquant Quentin Ndjantou, buteur ce samedi 12 décembre avec le PSG face au Paris FC en Championnat (2-0 ; analyse et notes), a montré qu'il pouvait…"
+    ],
+    "telegram_summary": "Un an après sa dernière titularisation, le jeune attaquant Quentin Ndjantou, buteur ce samedi 12 décembre avec le PSG face au Paris FC en Championnat (2-0 ; analyse et notes), a montré qu'il pouvait…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-complimente-quentin-ndjantou-buteur-face-au-paris-fc-548970.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-complimente-quentin-ndjantou-buteur-face-au-paris-fc-548970.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cde085e8d09fdf85",
+    "published": "2026-12-12T22:01:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135726-6376.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260427135726-6376.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5a227acd18587d60",
+    "title": "RC Lens : La joie de Samson Baidoo après le succès lensois face à l'OGC Nice",
+    "summary": "Après la victoire du RC Lens face à l'OGC Nice (2-1, J14 Ligue 1), ce samedi 12 décembre, Samson Baidoo, buteur face au Gym, s'est exprimé au micro de Ligue 1+ et a livré sa réaction.",
+    "summary_short": "Après la victoire du RC Lens face à l'OGC Nice (2-1, J14 Ligue 1), ce samedi 12 décembre, Samson Baidoo, buteur face au Gym, s'est exprimé au micro de Ligue 1+ et a livré sa réaction.",
+    "content": "Après la victoire du RC Lens face à l'OGC Nice (2-1, J14 Ligue 1), ce samedi 12 décembre, Samson Baidoo, buteur face au Gym, s'est exprimé au micro de Ligue 1+ et a livré sa réaction.",
+    "paragraphs": [
+      "Après la victoire du RC Lens face à l'OGC Nice (2-1, J14 Ligue 1), ce samedi 12 décembre, Samson Baidoo, buteur face au Gym, s'est exprimé au micro de Ligue 1+ et a livré sa réaction."
+    ],
+    "key_points": [
+      "Après la victoire du RC Lens face à l'OGC Nice (2-1, J14 Ligue 1), ce samedi 12 décembre, Samson Baidoo, buteur face au Gym, s'est exprimé au micro de Ligue 1+ et a livré sa réaction."
+    ],
+    "telegram_summary": "Après la victoire du RC Lens face à l'OGC Nice (2-1, J14 Ligue 1), ce samedi 12 décembre, Samson Baidoo, buteur face au Gym, s'est exprimé au micro de Ligue 1+ et a livré sa réaction.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-joie-de-samson-baidoo-apres-le-succes-lensois-face-a-l-ogc-nice-548973.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-la-joie-de-samson-baidoo-apres-le-succes-lensois-face-a-l-ogc-nice-548973.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a227acd18587d60",
+    "published": "2026-12-12T21:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261028171140-4389.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261028171140-4389.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ce343661f5f28ea6",
+    "title": "Ligue 1 : Le Havre et Lens enchaînent, Angers enfonce Strasbourg, Brest surpris par Troyes",
+    "summary": "Le Multiplex de la 14e journée de Ligue 1 a rendu son verdict. Lens et Le Havre se sont imposés face à Nice (2-1) et Le Mans (2-0) tandis que Brest a été surpris à domicile par Troyes (0-1).",
+    "summary_short": "Le Multiplex de la 14e journée de Ligue 1 a rendu son verdict. Lens et Le Havre se sont imposés face à Nice (2-1) et Le Mans (2-0) tandis que Brest a été surpris à domicile par Troyes (0-1).",
+    "content": "Le Multiplex de la 14e journée de Ligue 1 a rendu son verdict. Lens et Le Havre se sont imposés face à Nice (2-1) et Le Mans (2-0) tandis que Brest a été surpris à domicile par Troyes (0-1).",
+    "paragraphs": [
+      "Le Multiplex de la 14e journée de Ligue 1 a rendu son verdict. Lens et Le Havre se sont imposés face à Nice (2-1) et Le Mans (2-0) tandis que Brest a été surpris à domicile par Troyes (0-1)."
+    ],
+    "key_points": [
+      "Le Multiplex de la 14e journée de Ligue 1 a rendu son verdict.",
+      "Lens et Le Havre se sont imposés face à Nice (2-1) et Le Mans (2-0) tandis que Brest a été surpris à domicile par Troyes (0-1)."
+    ],
+    "telegram_summary": "Le Multiplex de la 14e journée de Ligue 1 a rendu son verdict. Lens et Le Havre se sont imposés face à Nice (2-1) et Le Mans (2-0) tandis que Brest a été surpris à domicile par Troyes (0-1).",
+    "link": "https://www.onzemondial.com/ligue-1/ligue-1-le-havre-et-lens-enchainent-angers-enfonce-strasbourg-brest-surpris-par-troyes-1015042",
+    "source_url": "https://www.onzemondial.com/ligue-1/ligue-1-le-havre-et-lens-enchainent-angers-enfonce-strasbourg-brest-surpris-par-troyes-1015042",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce343661f5f28ea6",
+    "published": "2026-12-12T21:49:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015042/412549/1200-L-ligue-1-le-havre-et-lens-enchanent-angers-enfonce-strasbourg-brest-surpris-par-troyes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015042/412549/1200-L-ligue-1-le-havre-et-lens-enchanent-angers-enfonce-strasbourg-brest-surpris-par-troyes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "e63a6c02e8fe3588",
+    "title": "Ligue 1 : Angers SCO sort la tête de l'eau face au RC Strasbourg, le Stade Brestois piégé par l'ESTAC Troyes, Le Havre AC enchaîne face au Mans FC",
+    "summary": "Le résumé des matches Angers SCO - RC Strasbourg, Stade Brestois - ESTAC Troyes et Le Havre AC - Le Mans FC (J14 Ligue 1), disputés ce samedi 12 décembre.",
+    "summary_short": "Le résumé des matches Angers SCO - RC Strasbourg, Stade Brestois - ESTAC Troyes et Le Havre AC - Le Mans FC (J14 Ligue 1), disputés ce samedi 12 décembre.",
+    "content": "Le résumé des matches Angers SCO - RC Strasbourg, Stade Brestois - ESTAC Troyes et Le Havre AC - Le Mans FC (J14 Ligue 1), disputés ce samedi 12 décembre.",
+    "paragraphs": [
+      "Le résumé des matches Angers SCO - RC Strasbourg, Stade Brestois - ESTAC Troyes et Le Havre AC - Le Mans FC (J14 Ligue 1), disputés ce samedi 12 décembre."
+    ],
+    "key_points": [
+      "Le résumé des matches Angers SCO - RC Strasbourg, Stade Brestois - ESTAC Troyes et Le Havre AC - Le Mans FC (J14 Ligue 1), disputés ce samedi 12 décembre."
+    ],
+    "telegram_summary": "Le résumé des matches Angers SCO - RC Strasbourg, Stade Brestois - ESTAC Troyes et Le Havre AC - Le Mans FC (J14 Ligue 1), disputés ce samedi 12 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-angers-sco-sort-la-tete-de-l-eau-face-au-rc-strasbourg-le-stade-brestois-piege-par-l-estac-troyes-le-havre-ac-enchaine-face-au-mans-fc-548972.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-angers-sco-sort-la-tete-de-l-eau-face-au-rc-strasbourg-le-stade-brestois-piege-par-l-estac-troyes-le-havre-ac-enchaine-face-au-mans-fc-548972.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e63a6c02e8fe3588",
+    "published": "2026-12-12T21:47:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212222658-6163.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261212222658-6163.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "6f18f09a5e5c4646",
+    "title": "Ligue 1 : belle opération pour Lens, Strasbourg perd encore, Troyes sort de la zone rouge",
+    "summary": "Belle opération du RC Lens qui s’est imposé à Nice (2-1). Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)",
+    "summary_short": "Belle opération du RC Lens qui s’est imposé à Nice (2-1). Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)",
+    "content": "Belle opération du RC Lens qui s’est imposé à Nice (2-1). Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)",
+    "paragraphs": [
+      "Belle opération du RC Lens qui s’est imposé à Nice (2-1). Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)"
+    ],
+    "key_points": [
+      "Belle opération du RC Lens qui s’est imposé à Nice (2-1).",
+      "Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)"
+    ],
+    "telegram_summary": "Belle opération du RC Lens qui s’est imposé à Nice (2-1). Le Mans s’est fait piéger au Havre, tandis que Strasbourg a encore perdu.Après la victoire du Paris Saint-Germain face au Paris FC (2-0), (…)",
+    "link": "https://www.footmercato.net/a4906767262617492614-ligue-1-belle-operation-pour-lens-strasbourg-perd-encore-troyes-sort-de-la-zone-rouge",
+    "source_url": "https://www.footmercato.net/a4906767262617492614-ligue-1-belle-operation-pour-lens-strasbourg-perd-encore-troyes-sort-de-la-zone-rouge",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f18f09a5e5c4646",
+    "published": "2026-12-12T21:44:42+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo832169-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo832169-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "16e4de6690e76137",
@@ -1107,6 +1217,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "b94d8ae78b0f14f5",
+    "title": "Ligue 1 : Après la victoire en Ligue des champions contre Bodø/Glimt, Lens confirme contre Nice",
+    "summary": "Florian Thauvin est bien de retour.",
+    "summary_short": "Florian Thauvin est bien de retour.",
+    "content": "Florian Thauvin est bien de retour.",
+    "paragraphs": [
+      "Florian Thauvin est bien de retour."
+    ],
+    "key_points": [
+      "Florian Thauvin est bien de retour."
+    ],
+    "telegram_summary": "Florian Thauvin est bien de retour.",
+    "link": "https://www.sofoot.com/breves/ligue-1-apres-la-victoire-en-ligue-des-champions-contre-bodo-glimt-lens-confirme-contre-nice",
+    "source_url": "https://www.sofoot.com/breves/ligue-1-apres-la-victoire-en-ligue-des-champions-contre-bodo-glimt-lens-confirme-contre-nice",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b94d8ae78b0f14f5",
+    "published": "2026-12-12T21:37:09+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12223806/15568118.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12223806/15568118.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "451de7ffc1b84844",
@@ -1381,7 +1525,7 @@
       "source": "ESPN News API",
       "article_id": "50762482",
       "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
-      "published": "2026-12-12T20:39:23Z",
+      "published": "2026-12-12T22:08:05Z",
       "score": 0.4,
       "matched_terms": [
         "chelsea",
@@ -1402,7 +1546,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1599,7 +1743,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1746,7 +1890,7 @@
   },
   {
     "slug": "168989b135d7cec7",
-    "title": "Les 10 infos à savoir sur la journée : le Barça en colle six, City et Chelsea se déchaînent, PSG-Mamelodi en finale...",
+    "title": "Les 16 infos à savoir sur la journée : le Barça en colle six, City et Chelsea se déchaînent, PSG-Mamelodi en finale...",
     "summary": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
     "summary_short": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
     "content": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
@@ -2002,7 +2146,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
+      "checked_at": "2026-12-12T22:10:01.462177+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2146,286 +2290,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "edbe76ca2c96f29e",
-    "title": "PSG : Le très beau message des supporters parisiens à Luis Campos pour son retour au Parc des Princes",
-    "summary": "Luis Campos a fait son retour au Parc des Princes.",
-    "summary_short": "Luis Campos a fait son retour au Parc des Princes.",
-    "content": "Luis Campos a fait son retour au Parc des Princes.",
-    "paragraphs": [
-      "Luis Campos a fait son retour au Parc des Princes."
-    ],
-    "key_points": [
-      "Luis Campos a fait son retour au Parc des Princes."
-    ],
-    "telegram_summary": "Luis Campos a fait son retour au Parc des Princes.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-tres-beau-message-des-supporters-parisiens-a-luis-campos-pour-son-retour-au-parc-des-princes-548956.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-tres-beau-message-des-supporters-parisiens-a-luis-campos-pour-son-retour-au-parc-des-princes-548956.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edbe76ca2c96f29e",
-    "published": "2026-12-12T19:42:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2025/une/cdf-20250525121141-9887.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2025/une/cdf-20250525121141-9887.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b56aa031e294afe5",
-    "title": "Choc dingue entre Manchester City et Chelsea, pas de vainqueur à l'Etihad Stadium",
-    "summary": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
-    "summary_short": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
-    "content": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
-    "paragraphs": [
-      "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement."
-    ],
-    "key_points": [
-      "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3).",
-      "Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement."
-    ],
-    "telegram_summary": "Manchester City et Chelsea nous ont offert un magnifique spectacle ce samedi à l'Etihad Stadium (3-3). Mais ce nul n'arrange aucune des deux équipes, qui stagnent au classement.",
-    "link": "https://www.onzemondial.com/premier-league/choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-a-letihad-stadium-1015021",
-    "source_url": "https://www.onzemondial.com/premier-league/choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-a-letihad-stadium-1015021",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b56aa031e294afe5",
-    "published": "2026-12-12T19:38:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015021/412544/1200-L-choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-l-etihad-stadium.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015021/412544/1200-L-choc-dingue-entre-manchester-city-et-chelsea-pas-de-vainqueur-l-etihad-stadium.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50743504",
-      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
-      "published": "2026-12-12T20:07:31Z",
-      "score": 0.214,
-      "matched_terms": [
-        "chelsea",
-        "city",
-        "manchester"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Chelsea",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "271d806db4c959de",
-    "title": "Real Madrid : Vinicius sur le banc, Kroos comprend Mourinho",
-    "summary": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
-    "summary_short": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
-    "content": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
-    "paragraphs": [
-      "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais."
-    ],
-    "key_points": [
-      "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation.",
-      "Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais."
-    ],
-    "telegram_summary": "Sur le banc lors du choc contre Arsenal en Ligue des champions, Vinicius Jr a vu Toni Kroos commenter sa situation. Et l'Allemand, malgré toute son affection pour le Brésilien, ne désavoue pas le Portugais.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho-1014965",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho-1014965",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=271d806db4c959de",
-    "published": "2026-12-12T19:35:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014965/412530/1200-L-real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014965/412530/1200-L-real-madrid-vinicius-sur-le-banc-kroos-comprend-mourinho.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.273,
-      "matched_terms": [
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "62b259cf0a8a7259",
-    "title": "Rogers and Palmer shine against former club - Man City v Chelsea player ratings",
-    "summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
-    "summary_short": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
-    "content": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
-    "paragraphs": [
-      "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match."
-    ],
-    "key_points": [
-      "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match."
-    ],
-    "telegram_summary": "How Manchester City and Chelsea players rated in their thrilling 3-3 Premier League match.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cme394w56vr9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=62b259cf0a8a7259",
-    "published": "2026-12-12T19:34:49+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4991/live/0cc63420-f662-11f1-9ab6-f7189ec9eaff.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4991/live/0cc63420-f662-11f1-9ab6-f7189ec9eaff.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726044",
-      "url": "https://www.espn.com/soccer/story/_/id/50726044/enzo-fernandez-man-city-chelsea-celebrate",
-      "published": "2026-12-08T23:48:36Z",
-      "score": 0.231,
-      "matched_terms": [
-        "against",
-        "chelsea",
-        "city"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Chelsea",
-        "Manchester City"
-      ],
-      "athletes": [
-        "Enzo Fernández"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "58e00f48c5da1ba8",
-    "title": "Premier League : Manchester City et Chelsea se séparent sur un nul complètement fou",
-    "summary": "Merci pour ce spectacle.",
-    "summary_short": "Merci pour ce spectacle.",
-    "content": "Merci pour ce spectacle.",
-    "paragraphs": [
-      "Merci pour ce spectacle."
-    ],
-    "key_points": [],
-    "telegram_summary": "Merci pour ce spectacle.",
-    "link": "https://www.sofoot.com/breves/premier-league-manchester-city-et-chelsea-se-separent-sur-un-nul-completement-fou",
-    "source_url": "https://www.sofoot.com/breves/premier-league-manchester-city-et-chelsea-se-separent-sur-un-nul-completement-fou",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58e00f48c5da1ba8",
-    "published": "2026-12-12T19:34:39+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12194723/15566761.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12194723/15566761.jpg",
-    "image_origin": "source",
-    "image_layout": "blur-contain",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50743504",
-      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
-      "published": "2026-12-12T20:07:31Z",
-      "score": 0.5,
-      "matched_terms": [
-        "chelsea",
-        "city",
-        "league",
-        "manchester",
-        "premier"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Chelsea",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T21:41:03.357637+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
   }
 ]
