@@ -1,5 +1,74 @@
 [
   {
+    "slug": "63202e1d61d22a72",
+    "title": "Mercato Brest : Le Stade Brestois prolonge l'une de ses pépites défensives (officiel)",
+    "summary": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
+    "summary_short": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
+    "content": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
+    "paragraphs": [
+      "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…"
+    ],
+    "key_points": [
+      "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…"
+    ],
+    "telegram_summary": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-brest-le-stade-brestois-prolonge-l-une-de-ses-pepites-defensives-officiel-548963.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-brest-le-stade-brestois-prolonge-l-une-de-ses-pepites-defensives-officiel-548963.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63202e1d61d22a72",
+    "published": "2026-12-12T20:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220701-5664.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220701-5664.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "da34c34eeadfc2ef",
+    "title": "Football: le Mamelodi Sundowns affrontera le PSG en finale de la Coupe intercontinentale",
+    "summary": "Le Mamelodi Sundowns s’est qualifié pour la finale de la Coupe intercontinentale en battant Palmeiras aux tirs aux buts (0-0, 5-4 aux t.a.b) ce samedi 12 novembre au stade Jassim Bin Hamad.",
+    "summary_short": "Le Mamelodi Sundowns s’est qualifié pour la finale de la Coupe intercontinentale en battant Palmeiras aux tirs aux buts (0-0, 5-4 aux t.a.b) ce samedi 12 novembre au stade Jassim Bin Hamad.",
+    "content": "Le Mamelodi Sundowns s’est qualifié pour la finale de la Coupe intercontinentale en battant Palmeiras aux tirs aux buts (0-0, 5-4 aux t.a.b) ce samedi 12 novembre au stade Jassim Bin Hamad. Le club sud-africain a désormais rendez-vous avec le PSG en finale mercredi au Qatar.",
+    "paragraphs": [
+      "Le Mamelodi Sundowns s’est qualifié pour la finale de la Coupe intercontinentale en battant Palmeiras aux tirs aux buts (0-0, 5-4 aux t.a.b) ce samedi 12 novembre au stade Jassim Bin Hamad. Le club sud-africain a désormais rendez-vous avec le PSG en finale mercredi au Qatar."
+    ],
+    "key_points": [
+      "Le Mamelodi Sundowns s’est qualifié pour la finale de la Coupe intercontinentale en battant Palmeiras aux tirs aux buts (0-0, 5-4 aux t.a.b) ce samedi 12 novembre au stade Jassim Bin Hamad.",
+      "Le club sud-africain a désormais rendez-vous avec le PSG en finale mercredi au Qatar."
+    ],
+    "telegram_summary": "Le Mamelodi Sundowns s’est qualifié pour la finale de la Coupe intercontinentale en battant Palmeiras aux tirs aux buts (0-0, 5-4 aux t.a.b) ce samedi 12 novembre au stade Jassim Bin Hamad.",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261212-football-le-mamelodi-sundowns-affrontera-le-psg-en-finale-de-la-coupe-intercontinentale",
+    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261212-football-le-mamelodi-sundowns-affrontera-le-psg-en-finale-de-la-coupe-intercontinentale",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da34c34eeadfc2ef",
+    "published": "2026-12-12T20:17:52+00:00",
+    "image": "https://s.rfi.fr/media/display/d02edef2-f668-11f1-9515-af8654021c81/w:1024/p:16x9/AP26346719217873.jpg",
+    "source_image": "https://s.rfi.fr/media/display/d02edef2-f668-11f1-9515-af8654021c81/w:1024/p:16x9/AP26346719217873.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI Afrique Foot",
+    "source_priority": 90,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI Afrique Foot"
+    ],
+    "quality_score": 90
+  },
+  {
     "slug": "32d33fca3b561992",
     "title": "Ang. : match nul fou entre City et Chelsea",
     "summary": "Au terme d'un choc spectaculaire, Manchester City et Chelsea se sont quittés sur un score de parité (3-3), ce samedi, lors de la 15e journée de ......",
@@ -53,7 +122,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -117,7 +186,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -594,7 +663,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -907,7 +976,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -969,13 +1038,150 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "5fbe1132f7a51074",
+    "title": "Verbruggen on Man Utd radar - Sunday's gossip",
+    "summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+    "summary_short": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+    "content": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+    "paragraphs": [
+      "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more."
+    ],
+    "key_points": [
+      "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more."
+    ],
+    "telegram_summary": "Brighton goalkeeper Bart Verbruggen is a target for Manchester United, Juventus are eyeing Nottingham Forest's Liam Delap, plus more.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqkgm3z54dg1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fbe1132f7a51074",
+    "published": "2026-12-12T20:33:13+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6d1/live/4bb05cc0-f64d-11f1-a11e-7d1d67700488.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f6d1/live/4bb05cc0-f64d-11f1-a11e-7d1d67700488.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "613bc2d3fc72c8ca",
+    "title": "Paulo Dybala a d’énormes regrets sur sa carrière",
+    "summary": "Longtemps considéré comme l’un des joueurs les plus talentueux de sa génération, Paulo Dybala n’a jamais totalement pu exprimer son immense potentiel. Freiné tout au long de sa carrière par de (…)",
+    "summary_short": "Longtemps considéré comme l’un des joueurs les plus talentueux de sa génération, Paulo Dybala n’a jamais totalement pu exprimer son immense potentiel. Freiné tout au long de sa carrière par de (…)",
+    "content": "Longtemps considéré comme l’un des joueurs les plus talentueux de sa génération, Paulo Dybala n’a jamais totalement pu exprimer son immense potentiel. Freiné tout au long de sa carrière par de (…)",
+    "paragraphs": [
+      "Longtemps considéré comme l’un des joueurs les plus talentueux de sa génération, Paulo Dybala n’a jamais totalement pu exprimer son immense potentiel. Freiné tout au long de sa carrière par de (…)"
+    ],
+    "key_points": [
+      "Longtemps considéré comme l’un des joueurs les plus talentueux de sa génération, Paulo Dybala n’a jamais totalement pu exprimer son immense potentiel.",
+      "Freiné tout au long de sa carrière par de (…)"
+    ],
+    "telegram_summary": "Longtemps considéré comme l’un des joueurs les plus talentueux de sa génération, Paulo Dybala n’a jamais totalement pu exprimer son immense potentiel. Freiné tout au long de sa carrière par de (…)",
+    "link": "https://www.footmercato.net/a7477908917580108442-paulo-dybala-a-denormes-regrets-sur-sa-carriere",
+    "source_url": "https://www.footmercato.net/a7477908917580108442-paulo-dybala-a-denormes-regrets-sur-sa-carriere",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=613bc2d3fc72c8ca",
+    "published": "2026-12-12T20:16:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paulo-dybala-2526-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/paulo-dybala-2526-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "aee35b5935f7d4ee",
+    "title": "Coupe Intercontinentale : Le PSG est fixé sur son adversaire en finale !",
+    "summary": "Vainqueur de Palmeiras ce samedi 12 décembre (0-0, 5 TAB à 4), le club sud-africain des Mamelodi Sundowns affrontera le PSG en finale de Coupe Intercontinentale dans quatre jours, à Doha (16/12, 17…",
+    "summary_short": "Vainqueur de Palmeiras ce samedi 12 décembre (0-0, 5 TAB à 4), le club sud-africain des Mamelodi Sundowns affrontera le PSG en finale de Coupe Intercontinentale dans quatre jours, à Doha (16/12, 17…",
+    "content": "Vainqueur de Palmeiras ce samedi 12 décembre (0-0, 5 TAB à 4), le club sud-africain des Mamelodi Sundowns affrontera le PSG en finale de Coupe Intercontinentale dans quatre jours, à Doha (16/12, 17…",
+    "paragraphs": [
+      "Vainqueur de Palmeiras ce samedi 12 décembre (0-0, 5 TAB à 4), le club sud-africain des Mamelodi Sundowns affrontera le PSG en finale de Coupe Intercontinentale dans quatre jours, à Doha (16/12, 17…"
+    ],
+    "key_points": [
+      "Vainqueur de Palmeiras ce samedi 12 décembre (0-0, 5 TAB à 4), le club sud-africain des Mamelodi Sundowns affrontera le PSG en finale de Coupe Intercontinentale dans quatre jours, à Doha (16/12, 17…"
+    ],
+    "telegram_summary": "Vainqueur de Palmeiras ce samedi 12 décembre (0-0, 5 TAB à 4), le club sud-africain des Mamelodi Sundowns affrontera le PSG en finale de Coupe Intercontinentale dans quatre jours, à Doha (16/12, 17…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-le-psg-est-fixe-sur-son-adversaire-en-finale-548962.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-le-psg-est-fixe-sur-son-adversaire-en-finale-548962.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aee35b5935f7d4ee",
+    "published": "2026-12-12T20:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207112256-3234.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207112256-3234.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "168989b135d7cec7",
+    "title": "Les 10 infos à savoir sur la journée : le Barça en colle six, City et Chelsea se déchaînent, PSG-Mamelodi en finale...",
+    "summary": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
+    "summary_short": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
+    "content": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
+    "paragraphs": [
+      "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu..."
+    ],
+    "key_points": [
+      "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu..."
+    ],
+    "telegram_summary": "Le Barça en colle six à Malaga, un choc spectaculaire entre Manchester City et Chelsea, un scénario inédit en Liga, Dortmu...",
+    "link": "https://m.maxifoot.fr/football/article-66848.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66848.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=168989b135d7cec7",
+    "published": "2026-12-12T20:09:23+00:00",
+    "image": "https://photo.maxifoot.fr/fc-barcelone-lopez-joie-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/fc-barcelone-lopez-joie-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "6442199b7b64e940",
@@ -1045,6 +1251,40 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "43ff27d4838e0533",
+    "title": "Barça : la Ligue 1 se manifeste pour relancer un énorme crack, une belle opportunité en prêt",
+    "summary": "Un jeune joueur du Barça pourrait atterrir en France pour la seconde partie de saison.",
+    "summary_short": "Un jeune joueur du Barça pourrait atterrir en France pour la seconde partie de saison.",
+    "content": "Un jeune joueur du Barça pourrait atterrir en France pour la seconde partie de saison.",
+    "paragraphs": [
+      "Un jeune joueur du Barça pourrait atterrir en France pour la seconde partie de saison."
+    ],
+    "key_points": [
+      "Un jeune joueur du Barça pourrait atterrir en France pour la seconde partie de saison."
+    ],
+    "telegram_summary": "Un jeune joueur du Barça pourrait atterrir en France pour la seconde partie de saison.",
+    "link": "https://www.onzemondial.com/ligue-1/barca-la-ligue-1-se-manifeste-pour-relancer-un-enorme-crack-une-belle-opportunite-en-pret-1014947",
+    "source_url": "https://www.onzemondial.com/ligue-1/barca-la-ligue-1-se-manifeste-pour-relancer-un-enorme-crack-une-belle-opportunite-en-pret-1014947",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43ff27d4838e0533",
+    "published": "2026-12-12T20:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014947/412525/1200-L-bara-la-ligue-1-se-manifeste-pour-relancer-un-norme-crack-une-belle-opportunit-en-prt.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014947/412525/1200-L-bara-la-ligue-1-se-manifeste-pour-relancer-un-norme-crack-une-belle-opportunit-en-prt.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "ede981871599fcbe",
@@ -1167,7 +1407,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1400,7 +1640,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1461,7 +1701,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1524,7 +1764,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1585,7 +1825,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1883,7 +2123,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1908,8 +2148,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4678419f834ed484",
     "published": "2026-12-12T19:03:24+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1935/live/68b8b550-f653-11f1-9ab6-f7189ec9eaff.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1941,7 +2181,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:10:07.616089+00:00"
+      "checked_at": "2026-12-12T20:39:56.361367+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2148,244 +2388,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9e243ea0d36401da",
-    "title": "AS Monaco : Quatre forfaits dans le groupe monégasque pour le match face au Stade Rennais",
-    "summary": "Le groupe de l'AS Monaco pour le match face au Stade Rennais FC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "summary_short": "Le groupe de l'AS Monaco pour le match face au Stade Rennais FC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "content": "Le groupe de l'AS Monaco pour le match face au Stade Rennais FC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "paragraphs": [
-      "Le groupe de l'AS Monaco pour le match face au Stade Rennais FC (J14 Ligue 1), prévu ce dimanche 13 décembre."
-    ],
-    "key_points": [
-      "Le groupe de l'AS Monaco pour le match face au Stade Rennais FC (J14 Ligue 1), prévu ce dimanche 13 décembre."
-    ],
-    "telegram_summary": "Le groupe de l'AS Monaco pour le match face au Stade Rennais FC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-quatre-forfaits-dans-le-groupe-monegasque-pour-le-match-face-au-stade-rennais-548947.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-quatre-forfaits-dans-le-groupe-monegasque-pour-le-match-face-au-stade-rennais-548947.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e243ea0d36401da",
-    "published": "2026-12-12T18:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250927181732-8741.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250927181732-8741.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "47538b0afbb844eb",
-    "title": "PSG : Dro Fernandez est fier de ses gros progrès",
-    "summary": "Titulaire face au Paris FC ce samedi soir (2-0), Dro Fernandez a livré un match plutôt prometteur pour la suite. Le milieu de 18 ans va encore devoir s’étoffer physiquement, mais on remarque quand (…)",
-    "summary_short": "Titulaire face au Paris FC ce samedi soir (2-0), Dro Fernandez a livré un match plutôt prometteur pour la suite. Le milieu de 18 ans va encore devoir s’étoffer physiquement, mais on remarque quand (…)",
-    "content": "Titulaire face au Paris FC ce samedi soir (2-0), Dro Fernandez a livré un match plutôt prometteur pour la suite. Le milieu de 18 ans va encore devoir s’étoffer physiquement, mais on remarque quand (…)",
-    "paragraphs": [
-      "Titulaire face au Paris FC ce samedi soir (2-0), Dro Fernandez a livré un match plutôt prometteur pour la suite. Le milieu de 18 ans va encore devoir s’étoffer physiquement, mais on remarque quand (…)"
-    ],
-    "key_points": [
-      "Titulaire face au Paris FC ce samedi soir (2-0), Dro Fernandez a livré un match plutôt prometteur pour la suite.",
-      "Le milieu de 18 ans va encore devoir s’étoffer physiquement, mais on remarque quand (…)"
-    ],
-    "telegram_summary": "Titulaire face au Paris FC ce samedi soir (2-0), Dro Fernandez a livré un match plutôt prometteur pour la suite. Le milieu de 18 ans va encore devoir s’étoffer physiquement, mais on remarque quand (…)",
-    "link": "https://www.footmercato.net/a8620771361134037016-psg-dro-fernandez-est-fier-de-ses-gros-progres",
-    "source_url": "https://www.footmercato.net/a8620771361134037016-psg-dro-fernandez-est-fier-de-ses-gros-progres",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=47538b0afbb844eb",
-    "published": "2026-12-12T18:36:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dro-6ad79f5c04c76.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dro-6ad79f5c04c76.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b492e3ced6236921",
-    "title": "PSG : Dro Fernandez rend hommage à ses coéquipiers après la victoire dans le derby face au Paris FC",
-    "summary": "La réaction de Dro Fernandez, milieu de terrain du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "summary_short": "La réaction de Dro Fernandez, milieu de terrain du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "content": "La réaction de Dro Fernandez, milieu de terrain du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "paragraphs": [
-      "La réaction de Dro Fernandez, milieu de terrain du PSG, après la victoire face au Paris FC (2-0, J14 L1)."
-    ],
-    "key_points": [
-      "La réaction de Dro Fernandez, milieu de terrain du PSG, après la victoire face au Paris FC (2-0, J14 L1)."
-    ],
-    "telegram_summary": "La réaction de Dro Fernandez, milieu de terrain du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-dro-fernandez-rend-hommage-a-ses-coequipiers-apres-la-victoire-dans-le-derby-face-au-paris-fc-548946.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-dro-fernandez-rend-hommage-a-ses-coequipiers-apres-la-victoire-dans-le-derby-face-au-paris-fc-548946.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b492e3ced6236921",
-    "published": "2026-12-12T18:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820162904-7195.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820162904-7195.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c9976d07248eef8c",
-    "title": "PSG - Paris FC : Ndjantou crève l'écran, Ferran Torres encore maladroit ... Les Tops et les Flops !",
-    "summary": "Découvrez les Tops et les Flops du derby parisien entre le PSG et le PFC qui avait lieu ce samedi après-midi à l'occasion de la 14e journée de Ligue 1 !",
-    "summary_short": "Découvrez les Tops et les Flops du derby parisien entre le PSG et le PFC qui avait lieu ce samedi après-midi à l'occasion de la 14e journée de Ligue 1 !",
-    "content": "Découvrez les Tops et les Flops du derby parisien entre le PSG et le PFC qui avait lieu ce samedi après-midi à l'occasion de la 14e journée de Ligue 1 !",
-    "paragraphs": [
-      "Découvrez les Tops et les Flops du derby parisien entre le PSG et le PFC qui avait lieu ce samedi après-midi à l'occasion de la 14e journée de Ligue 1 !"
-    ],
-    "key_points": [
-      "Découvrez les Tops et les Flops du derby parisien entre le PSG et le PFC qui avait lieu ce samedi après-midi à l'occasion de la 14e journée de Ligue 1 !"
-    ],
-    "telegram_summary": "Découvrez les Tops et les Flops du derby parisien entre le PSG et le PFC qui avait lieu ce samedi après-midi à l'occasion de la 14e journée de Ligue 1 !",
-    "link": "https://www.onzemondial.com/ligue-1/psg-paris-fc-les-tops-et-les-flops-2-1014981",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-paris-fc-les-tops-et-les-flops-2-1014981",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c9976d07248eef8c",
-    "published": "2026-12-12T18:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014981/412533/1200-L-psg-paris-fc-ndjantou-crve-l-cran-ferran-torres-encore-maladroit-les-tops-et-les-flops.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014981/412533/1200-L-psg-paris-fc-ndjantou-crve-l-cran-ferran-torres-encore-maladroit-les-tops-et-les-flops.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5cf54fe092e906d5",
-    "title": "PSG-PFC, Trapp : « peu de personnes croyaient qu’on serait aussi haut au classement »",
-    "summary": "Le Paris FC n’a pas pesé bien lourd cet après-midi face au Paris Saint-Germain. Venu disputer le derby parisien au Parc des Princes en tant que troisième de L1, le PFC s’est logiquement incliné 2-0.",
-    "summary_short": "Le Paris FC n’a pas pesé bien lourd cet après-midi face au Paris Saint-Germain. Venu disputer le derby parisien au Parc des Princes en tant que troisième de L1, le PFC s’est logiquement incliné 2-0.",
-    "content": "Le Paris FC n’a pas pesé bien lourd cet après-midi face au Paris Saint-Germain. Venu disputer le derby parisien au Parc des Princes en tant que troisième de L1, le PFC s’est logiquement incliné 2-0. À (…)",
-    "paragraphs": [
-      "Le Paris FC n’a pas pesé bien lourd cet après-midi face au Paris Saint-Germain. Venu disputer le derby parisien au Parc des Princes en tant que troisième de L1, le PFC s’est logiquement incliné 2-0. À (…)"
-    ],
-    "key_points": [
-      "Le Paris FC n’a pas pesé bien lourd cet après-midi face au Paris Saint-Germain.",
-      "Venu disputer le derby parisien au Parc des Princes en tant que troisième de L1, le PFC s’est logiquement incliné 2-0."
-    ],
-    "telegram_summary": "Le Paris FC n’a pas pesé bien lourd cet après-midi face au Paris Saint-Germain. Venu disputer le derby parisien au Parc des Princes en tant que troisième de L1, le PFC s’est logiquement incliné 2-0.",
-    "link": "https://www.footmercato.net/a296739438441158152-psg-pfc-trapp-peu-de-personnes-croyaient-quon-serait-aussi-haut-au-classement",
-    "source_url": "https://www.footmercato.net/a296739438441158152-psg-pfc-trapp-peu-de-personnes-croyaient-quon-serait-aussi-haut-au-classement",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5cf54fe092e906d5",
-    "published": "2026-12-12T18:30:22+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kevin-trapp-2526-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kevin-trapp-2526-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9ee04b1987da2bae",
-    "title": "Ndjantou, Vitinha, Kebbal, Trapp… Les notes de PSG-Paris FC",
-    "summary": "Belle défaite des voisins.",
-    "summary_short": "Belle défaite des voisins.",
-    "content": "Belle défaite des voisins.",
-    "paragraphs": [
-      "Belle défaite des voisins."
-    ],
-    "key_points": [],
-    "telegram_summary": "Belle défaite des voisins.",
-    "link": "https://www.sofoot.com/articles/ndjantou-vitinha-kebbal-trapp-les-notes-de-psg-paris-fc",
-    "source_url": "https://www.sofoot.com/articles/ndjantou-vitinha-kebbal-trapp-les-notes-de-psg-paris-fc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ee04b1987da2bae",
-    "published": "2026-12-12T18:25:58+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12192514/ICONSPORT_381957_0119-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/12192514/ICONSPORT_381957_0119-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "979d088f080259c9",
-    "title": "OL : Le groupe lyonnais pour l'Olympico face à l'OM, huit absences actées",
-    "summary": "Le groupe de l'OL pour l'Olympico face à l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "summary_short": "Le groupe de l'OL pour l'Olympico face à l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "content": "Le groupe de l'OL pour l'Olympico face à l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "paragraphs": [
-      "Le groupe de l'OL pour l'Olympico face à l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre."
-    ],
-    "key_points": [
-      "Le groupe de l'OL pour l'Olympico face à l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre."
-    ],
-    "telegram_summary": "Le groupe de l'OL pour l'Olympico face à l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-groupe-lyonnais-pour-l-olympico-face-a-l-om-huit-absences-actees-548945.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-groupe-lyonnais-pour-l-olympico-face-a-l-om-huit-absences-actees-548945.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=979d088f080259c9",
-    "published": "2026-12-12T18:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260319210523-6976.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-league/2026/une/el-20260319210523-6976.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
