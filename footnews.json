@@ -1,5 +1,67 @@
 [
   {
+    "slug": "3c83db416c42016d",
+    "title": "Football: Manchester City et Chelsea se quittent sur un match nul spectaculaire, Liverpool freiné par Leeds",
+    "summary": "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League.",
+    "summary_short": "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League.",
+    "content": "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League. Liverpool a de son côté a été tenu en échec à Anfield (1-1) contre Leeds.",
+    "paragraphs": [
+      "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League. Liverpool a de son côté a été tenu en échec à Anfield (1-1) contre Leeds."
+    ],
+    "key_points": [
+      "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League.",
+      "Liverpool a de son côté a été tenu en échec à Anfield (1-1) contre Leeds."
+    ],
+    "telegram_summary": "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League.",
+    "link": "https://www.rfi.fr/fr/sports/20261212-football-manchester-city-et-chelsea-se-quittent-sur-un-match-nul-spectaculaire-liverpool-frein%C3%A9-par-leeds",
+    "source_url": "https://www.rfi.fr/fr/sports/20261212-football-manchester-city-et-chelsea-se-quittent-sur-un-match-nul-spectaculaire-liverpool-frein%C3%A9-par-leeds",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c83db416c42016d",
+    "published": "2026-12-12T20:45:13+00:00",
+    "image": "https://s.rfi.fr/media/display/e76db0c6-f66c-11f1-8005-79671445f994/w:1024/p:16x9/AP26346709605607.jpg",
+    "source_image": "https://s.rfi.fr/media/display/e76db0c6-f66c-11f1-8005-79671445f994/w:1024/p:16x9/AP26346709605607.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50743504",
+      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
+      "published": "2026-12-12T20:07:31Z",
+      "score": 0.214,
+      "matched_terms": [
+        "chelsea",
+        "city",
+        "manchester"
+      ],
+      "topics": [
+        "live blog"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
+    },
+    "quality_sources": [
+      "RFI",
+      "ESPN"
+    ],
+    "quality_score": 94
+  },
+  {
     "slug": "63202e1d61d22a72",
     "title": "Mercato Brest : Le Stade Brestois prolonge l'une de ses pépites défensives (officiel)",
     "summary": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
@@ -99,30 +161,28 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50726044",
-      "url": "https://www.espn.com/soccer/story/_/id/50726044/enzo-fernandez-man-city-chelsea-celebrate",
-      "published": "2026-12-08T23:48:36Z",
+      "article_id": "50762439",
+      "url": "https://www.espn.com/soccer/story/_/id/50762439/manchester-city-chelsea-var-premier-league-reaction",
+      "published": "2026-12-12T21:06:48Z",
       "score": 0.222,
       "matched_terms": [
         "chelsea",
         "city"
       ],
       "topics": [
-        "news"
+        "blog - the match"
       ],
       "teams": [
         "Chelsea",
         "Manchester City"
       ],
-      "athletes": [
-        "Enzo Fernández"
-      ],
+      "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -186,7 +246,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -435,41 +495,6 @@
     "quality_score": 80
   },
   {
-    "slug": "6aa6833dbfd0d023",
-    "title": "ASSE : un premier verdict tombe pour les blessés Bernauer, Ballo et Le Cardinal",
-    "summary": "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau. Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal.",
-    "summary_short": "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau. Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal.",
-    "content": "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau. Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal.",
-    "paragraphs": [
-      "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau. Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal."
-    ],
-    "key_points": [
-      "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau.",
-      "Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal."
-    ],
-    "telegram_summary": "L'ASSE a vécu un après-midi mouvementé ce samedi à Pau. Outre le scénario dingue de la rencontre (3-3), trois joueurs sont sortis sur blessure : Maxime Bernauer, Thierno Ballo et Julien Le Cardinal.",
-    "link": "https://www.onzemondial.com/ligue-2/asse-un-premier-verdict-tombe-pour-les-blesses-bernauer-ballo-et-le-cardinal-1014988",
-    "source_url": "https://www.onzemondial.com/ligue-2/asse-un-premier-verdict-tombe-pour-les-blesses-bernauer-ballo-et-le-cardinal-1014988",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6aa6833dbfd0d023",
-    "published": "2026-12-12T17:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014988/412535/1200-L-asse-un-premier-verdict-tombe-pour-les-blesss-bernauer-ballo-et-le-cardinal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014988/412535/1200-L-asse-un-premier-verdict-tombe-pour-les-blesss-bernauer-ballo-et-le-cardinal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "a088a8f75e906a1f",
     "title": "L'équipe de France fixée sur son sort après le tirage du Mondial féminin 2027",
     "summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
@@ -663,7 +688,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -976,7 +1001,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1038,13 +1063,341 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "04bf606bce6d4ee9",
+    "title": "OM : Pierre-Emile Højbjerg titulaire ? Le onze de l'OM pour l'Olympico contre l'OL a fuité !",
+    "summary": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
+    "summary_short": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
+    "content": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
+    "paragraphs": [
+      "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1)."
+    ],
+    "key_points": [
+      "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1)."
+    ],
+    "telegram_summary": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-pierre-emile-hojbjerg-titulaire-le-onze-de-l-om-pour-l-olympico-contre-l-ol-a-fuite-548966.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-pierre-emile-hojbjerg-titulaire-le-onze-de-l-om-pour-l-olympico-contre-l-ol-a-fuite-548966.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=04bf606bce6d4ee9",
+    "published": "2026-12-12T21:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093342-6116.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093342-6116.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "13173331515db00d",
+    "title": "Entre le PSG et le Paris FC, la rivalité n’a jamais existé",
+    "summary": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
+    "summary_short": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
+    "content": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
+    "paragraphs": [
+      "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)"
+    ],
+    "key_points": [
+      "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0).",
+      "Au-delà du résultat, cette rencontre a surtout mis en lumière (…)"
+    ],
+    "telegram_summary": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
+    "link": "https://www.footmercato.net/a4869538145082554159-entre-le-psg-et-le-paris-fc-la-rivalite-na-jamais-existe",
+    "source_url": "https://www.footmercato.net/a4869538145082554159-entre-le-psg-et-le-paris-fc-la-rivalite-na-jamais-existe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13173331515db00d",
+    "published": "2026-12-12T21:02:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523652-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523652-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2efde2b9efbe9239",
+    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
+    "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+    "summary_short": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+    "content": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+    "paragraphs": [
+      "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium."
+    ],
+    "key_points": [
+      "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium."
+    ],
+    "telegram_summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2efde2b9efbe9239",
+    "published": "2026-12-12T21:01:48+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50762482",
+      "url": "https://www.espn.com/soccer/story/_/id/50762482/man-city-chelsea-premier-league",
+      "published": "2026-12-12T20:39:23Z",
+      "score": 0.4,
+      "matched_terms": [
+        "chelsea",
+        "city",
+        "draw",
+        "goal"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "2d3ed212d7ec6d8c",
+    "title": "OL : Louis-Jean explique pourquoi la piste Sage n'a pas été creusée",
+    "summary": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
+    "summary_short": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
+    "content": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
+    "paragraphs": [
+      "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup."
+    ],
+    "key_points": [
+      "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps.",
+      "Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup."
+    ],
+    "telegram_summary": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-louis-jean-explique-pourquoi-la-piste-sage-na-pas-ete-creusee-1015031",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-louis-jean-explique-pourquoi-la-piste-sage-na-pas-ete-creusee-1015031",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d3ed212d7ec6d8c",
+    "published": "2026-12-12T20:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015031/412546/1200-L-ol-louis-jean-explique-pourquoi-la-piste-sage-n-a-pas-t-creuse.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015031/412546/1200-L-ol-louis-jean-explique-pourquoi-la-piste-sage-n-a-pas-t-creuse.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "dc6691880c01e8d6",
+    "title": "Ligue 2 : Le Stade de Reims arrache la victoire face au FC Metz et fait une belle opération comptable (résumé)",
+    "summary": "Le résumé du match entre le FC Metz et le Stade de Reims (1-2, J15 Ligue 2), disputé ce samedi 12 décembre.",
+    "summary_short": "Le résumé du match entre le FC Metz et le Stade de Reims (1-2, J15 Ligue 2), disputé ce samedi 12 décembre.",
+    "content": "Le résumé du match entre le FC Metz et le Stade de Reims (1-2, J15 Ligue 2), disputé ce samedi 12 décembre.",
+    "paragraphs": [
+      "Le résumé du match entre le FC Metz et le Stade de Reims (1-2, J15 Ligue 2), disputé ce samedi 12 décembre."
+    ],
+    "key_points": [
+      "Le résumé du match entre le FC Metz et le Stade de Reims (1-2, J15 Ligue 2), disputé ce samedi 12 décembre."
+    ],
+    "telegram_summary": "Le résumé du match entre le FC Metz et le Stade de Reims (1-2, J15 Ligue 2), disputé ce samedi 12 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-stade-de-reims-arrache-la-victoire-face-au-fc-metz-et-fait-une-belle-operation-comptable-resume-548965.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-le-stade-de-reims-arrache-la-victoire-face-au-fc-metz-et-fait-une-belle-operation-comptable-resume-548965.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc6691880c01e8d6",
+    "published": "2026-12-12T20:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261212215325-6618.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261212215325-6618.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1511961bed35be03",
+    "title": "Ligue 2 : Reims s'adjuge le choc face à Metz et monte provisoirement sur le podium",
+    "summary": "Le Stade de Reims a frappé un immense coup pour le compte de la 15e journée de Ligue 2 en s'imposant sur le terrain de Metz (2-1). Les Rémois sont provisoirement troisièmes, Metz est sixième.",
+    "summary_short": "Le Stade de Reims a frappé un immense coup pour le compte de la 15e journée de Ligue 2 en s'imposant sur le terrain de Metz (2-1). Les Rémois sont provisoirement troisièmes, Metz est sixième.",
+    "content": "Le Stade de Reims a frappé un immense coup pour le compte de la 15e journée de Ligue 2 en s'imposant sur le terrain de Metz (2-1). Les Rémois sont provisoirement troisièmes, Metz est sixième.",
+    "paragraphs": [
+      "Le Stade de Reims a frappé un immense coup pour le compte de la 15e journée de Ligue 2 en s'imposant sur le terrain de Metz (2-1). Les Rémois sont provisoirement troisièmes, Metz est sixième."
+    ],
+    "key_points": [
+      "Le Stade de Reims a frappé un immense coup pour le compte de la 15e journée de Ligue 2 en s'imposant sur le terrain de Metz (2-1).",
+      "Les Rémois sont provisoirement troisièmes, Metz est sixième."
+    ],
+    "telegram_summary": "Le Stade de Reims a frappé un immense coup pour le compte de la 15e journée de Ligue 2 en s'imposant sur le terrain de Metz (2-1). Les Rémois sont provisoirement troisièmes, Metz est sixième.",
+    "link": "https://www.onzemondial.com/ligue-2/ligue-2-reims-sadjuge-le-choc-face-a-metz-et-monte-provisoirement-sur-le-podium-1015037",
+    "source_url": "https://www.onzemondial.com/ligue-2/ligue-2-reims-sadjuge-le-choc-face-a-metz-et-monte-provisoirement-sur-le-podium-1015037",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1511961bed35be03",
+    "published": "2026-12-12T20:56:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015037/412548/1200-L-ligue-2-reims-s-adjuge-le-choc-face-metz-et-monte-provisoirement-sur-le-podium.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015037/412548/1200-L-ligue-2-reims-s-adjuge-le-choc-face-metz-et-monte-provisoirement-sur-le-podium.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "1e068b414a604c90",
+    "title": "Liga : Yassir Zabiri dépasse Lamine Yamal et se rapproche de Kylian Mbappé",
+    "summary": "Yassir Zabiri ne s’arrête plus ! Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)",
+    "summary_short": "Yassir Zabiri ne s’arrête plus ! Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)",
+    "content": "Yassir Zabiri ne s’arrête plus ! Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)",
+    "paragraphs": [
+      "Yassir Zabiri ne s’arrête plus ! Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)"
+    ],
+    "key_points": [
+      "Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)"
+    ],
+    "telegram_summary": "Yassir Zabiri ne s’arrête plus ! Alors que le Racing Santander se déplace sur la pelouse du Real Betis ce samedi à l’occasion de la 14e journée de Liga, l’attaquant marocain, prêté par le Stade (…)",
+    "link": "https://www.footmercato.net/a7861264067428127833-liga-yassir-zabiri-depasse-lamine-yamal-et-se-rapproche-de-kylian-mbappe",
+    "source_url": "https://www.footmercato.net/a7861264067428127833-liga-yassir-zabiri-depasse-lamine-yamal-et-se-rapproche-de-kylian-mbappe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1e068b414a604c90",
+    "published": "2026-12-12T20:45:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2579159bd33aa562",
+    "title": "Jesus scores double as Barcelona put six past Malaga",
+    "summary": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+    "summary_short": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+    "content": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+    "paragraphs": [
+      "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga."
+    ],
+    "key_points": [
+      "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga."
+    ],
+    "telegram_summary": "Fermin Lopez and Gabriel Jesus both score twice as Barcelona demolish bottom club Malaga to go 11 points clear at the top of La Liga.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c38x0n7d09glo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2579159bd33aa562",
+    "published": "2026-12-12T20:42:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13be/live/9c17b910-f66b-11f1-8195-9b194497d3ab.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/13be/live/9c17b910-f66b-11f1-8195-9b194497d3ab.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50762685",
+      "url": "https://www.espn.com/video/clip/_/id/50762685/brilliant-barcelona-smash-six-malaga",
+      "published": "2026-12-12T19:57:23Z",
+      "score": 0.375,
+      "matched_terms": [
+        "barcelona",
+        "malaga",
+        "past"
+      ],
+      "topics": [],
+      "teams": [
+        "Barcelona",
+        "Málaga"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "5fbe1132f7a51074",
@@ -1079,6 +1432,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "698a715a7a746600",
+    "title": "OL-OM : la liste affolante des blessés lyonnais avant l'Olympico",
+    "summary": "L'OL subit une véritable hécatombe à la veille de défier l'OM.",
+    "summary_short": "L'OL subit une véritable hécatombe à la veille de défier l'OM.",
+    "content": "L'OL subit une véritable hécatombe à la veille de défier l'OM.",
+    "paragraphs": [
+      "L'OL subit une véritable hécatombe à la veille de défier l'OM."
+    ],
+    "key_points": [
+      "L'OL subit une véritable hécatombe à la veille de défier l'OM."
+    ],
+    "telegram_summary": "L'OL subit une véritable hécatombe à la veille de défier l'OM.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-om-la-liste-affolante-des-blesses-lyonnais-avant-lolympico-1014923",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-om-la-liste-affolante-des-blesses-lyonnais-avant-lolympico-1014923",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=698a715a7a746600",
+    "published": "2026-12-12T20:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014923/412520/1200-L-ol-om-la-liste-affolante-des-blesss-lyonnais-avant-l-olympico.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014923/412520/1200-L-ol-om-la-liste-affolante-des-blesss-lyonnais-avant-l-olympico.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "613bc2d3fc72c8ca",
@@ -1385,29 +1772,29 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50762260",
-      "url": "https://www.espn.com/soccer/story/_/id/50762260/andoni-iraola-liverpool-leeds-boos",
-      "published": "2026-12-12T20:02:46Z",
-      "score": 0.25,
+      "article_id": "50763211",
+      "url": "https://www.espn.com/video/clip/_/id/50763211/nicol-slams-isak-liverpool-goalless-leeds-draw",
+      "published": "2026-12-12T20:50:05Z",
+      "score": 0.444,
       "matched_terms": [
         "draw",
+        "goalless",
         "leeds",
         "liverpool"
       ],
-      "topics": [
-        "news"
-      ],
+      "topics": [],
       "teams": [
-        "Leeds United",
         "Liverpool"
       ],
-      "athletes": [],
+      "athletes": [
+        "Alexander Isak"
+      ],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1640,7 +2027,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1701,7 +2088,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1764,7 +2151,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1825,7 +2212,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
+      "checked_at": "2026-12-12T21:10:21.203760+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2038,361 +2425,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "b1677138ea791d17",
-    "title": "PSG - Paris FC : \"Un exemple pour nous\" ... Rosenior s'incline face au PSG",
-    "summary": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
-    "summary_short": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
-    "content": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
-    "paragraphs": [
-      "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0)."
-    ],
-    "key_points": [
-      "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0)."
-    ],
-    "telegram_summary": "Liam Rosenior, l'entraîneur du Paris FC, n'a eu aucun mal à reconnaître la supériorité du PSG dans le derby de ce samedi après-midi (2-0).",
-    "link": "https://www.onzemondial.com/ligue-1/psg-paris-fc-un-exemple-pour-nous-rosenior-sincline-face-au-psg-1015013",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-paris-fc-un-exemple-pour-nous-rosenior-sincline-face-au-psg-1015013",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b1677138ea791d17",
-    "published": "2026-12-12T19:11:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015013/412542/1200-L-psg-paris-fc-un-exemple-pour-nous-rosenior-s-incline-face-au-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015013/412542/1200-L-psg-paris-fc-un-exemple-pour-nous-rosenior-s-incline-face-au-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8f564b03a5f00ea1",
-    "title": "PSG-PFC : Luis Enrique a été comblé par ses joueurs",
-    "summary": "Le Paris Saint-Germain a remporté le derby de la capitale face au Paris FC (2-0). Une victoire sans forcer qui permet aux Rouge et Bleu d’enchaîner un onzième succès consécutif en championnat.",
-    "summary_short": "Le Paris Saint-Germain a remporté le derby de la capitale face au Paris FC (2-0). Une victoire sans forcer qui permet aux Rouge et Bleu d’enchaîner un onzième succès consécutif en championnat.",
-    "content": "Le Paris Saint-Germain a remporté le derby de la capitale face au Paris FC (2-0). Une victoire sans forcer qui permet aux Rouge et Bleu d’enchaîner un onzième succès consécutif en championnat. Leaders (…)",
-    "paragraphs": [
-      "Le Paris Saint-Germain a remporté le derby de la capitale face au Paris FC (2-0). Une victoire sans forcer qui permet aux Rouge et Bleu d’enchaîner un onzième succès consécutif en championnat. Leaders (…)"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain a remporté le derby de la capitale face au Paris FC (2-0).",
-      "Une victoire sans forcer qui permet aux Rouge et Bleu d’enchaîner un onzième succès consécutif en championnat."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain a remporté le derby de la capitale face au Paris FC (2-0). Une victoire sans forcer qui permet aux Rouge et Bleu d’enchaîner un onzième succès consécutif en championnat.",
-    "link": "https://www.footmercato.net/a7092194214837698694-psg-pfc-luis-enrique-a-ete-comble-par-ses-joueurs",
-    "source_url": "https://www.footmercato.net/a7092194214837698694-psg-pfc-luis-enrique-a-ete-comble-par-ses-joueurs",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8f564b03a5f00ea1",
-    "published": "2026-12-12T19:10:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.286,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "4678419f834ed484",
-    "title": "Liverpool's goalscoring problems prove costly for Iraola",
-    "summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
-    "summary_short": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
-    "content": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
-    "paragraphs": [
-      "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?"
-    ],
-    "key_points": [
-      "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds."
-    ],
-    "telegram_summary": "Liverpool failed to score at Anfield for the fourth time in the Premier League this season in the draw with Leeds. Do they have a goal problem?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx5y102nv08ro?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4678419f834ed484",
-    "published": "2026-12-12T19:03:24+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a6ea/live/5df31740-f668-11f1-87da-8f7c42777607.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50739643",
-      "url": "https://www.espn.com/video/clip/_/id/50739643/difficult-accept-liverpool-loss-porto",
-      "published": "2026-12-10T09:04:39Z",
-      "score": 0.2,
-      "matched_terms": [
-        "iraola",
-        "liverpool"
-      ],
-      "topics": [],
-      "teams": [
-        "FC Porto",
-        "Liverpool"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-12T20:39:56.361367+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "0927b319fc602a0e",
-    "title": "PSG-PFC, Rosenior : «On a joué contre la meilleure équipe du monde »",
-    "summary": "Cet après-midi, le Paris FC avait l’occasion de réaliser un gros coup face au PSG et de prendre seul la deuxième place du classement de Ligue 1. Malheureusement pour les hommes de Liam Rosenior, les (…)",
-    "summary_short": "Cet après-midi, le Paris FC avait l’occasion de réaliser un gros coup face au PSG et de prendre seul la deuxième place du classement de Ligue 1. Malheureusement pour les hommes de Liam Rosenior, les (…)",
-    "content": "Cet après-midi, le Paris FC avait l’occasion de réaliser un gros coup face au PSG et de prendre seul la deuxième place du classement de Ligue 1. Malheureusement pour les hommes de Liam Rosenior, les (…)",
-    "paragraphs": [
-      "Cet après-midi, le Paris FC avait l’occasion de réaliser un gros coup face au PSG et de prendre seul la deuxième place du classement de Ligue 1. Malheureusement pour les hommes de Liam Rosenior, les (…)"
-    ],
-    "key_points": [
-      "Cet après-midi, le Paris FC avait l’occasion de réaliser un gros coup face au PSG et de prendre seul la deuxième place du classement de Ligue 1.",
-      "Malheureusement pour les hommes de Liam Rosenior, les (…)"
-    ],
-    "telegram_summary": "Cet après-midi, le Paris FC avait l’occasion de réaliser un gros coup face au PSG et de prendre seul la deuxième place du classement de Ligue 1. Malheureusement pour les hommes de Liam Rosenior, les (…)",
-    "link": "https://www.footmercato.net/a405384221791261180-psg-pfc-rosenior-des-regrets-pour-le-resultat-on-a-joue-contre-la-meilleure-equipe-du-monde",
-    "source_url": "https://www.footmercato.net/a405384221791261180-psg-pfc-rosenior-des-regrets-pour-le-resultat-on-a-joue-contre-la-meilleure-equipe-du-monde",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0927b319fc602a0e",
-    "published": "2026-12-12T18:56:27+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/liam-rosenior-2526-6a4cb4d8462f6.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/liam-rosenior-2526-6a4cb4d8462f6.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "bab349181da3fa8b",
-    "title": "Ligue 1 : Angers SCO - RC Strasbourg : les compos officielles",
-    "summary": "Les compos officielles du match entre Angers SCO et le RC Strasbourg Alsace (J14 L1).",
-    "summary_short": "Les compos officielles du match entre Angers SCO et le RC Strasbourg Alsace (J14 L1).",
-    "content": "Les compos officielles du match entre Angers SCO et le RC Strasbourg Alsace (J14 L1).",
-    "paragraphs": [
-      "Les compos officielles du match entre Angers SCO et le RC Strasbourg Alsace (J14 L1)."
-    ],
-    "key_points": [
-      "Les compos officielles du match entre Angers SCO et le RC Strasbourg Alsace (J14 L1)."
-    ],
-    "telegram_summary": "Les compos officielles du match entre Angers SCO et le RC Strasbourg Alsace (J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-angers-sco-rc-strasbourg-les-compos-officielles-548937.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-angers-sco-rc-strasbourg-les-compos-officielles-548937.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bab349181da3fa8b",
-    "published": "2026-12-12T18:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260906183322-7524.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260906183322-7524.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9f97166cd6819116",
-    "title": "PSG - Paris FC : \"C'est pas mal mais\" ... Luis Enrique s'exprime sur l'énorme avance en Ligue 1",
-    "summary": "Le PSG s'est imposé face au PFC et s'envole plus que jamais en tête de la Ligue 1. Luis Enrique a réagi à cette grosse avance prise en championnat.",
-    "summary_short": "Le PSG s'est imposé face au PFC et s'envole plus que jamais en tête de la Ligue 1. Luis Enrique a réagi à cette grosse avance prise en championnat.",
-    "content": "Le PSG s'est imposé face au PFC et s'envole plus que jamais en tête de la Ligue 1. Luis Enrique a réagi à cette grosse avance prise en championnat.",
-    "paragraphs": [
-      "Le PSG s'est imposé face au PFC et s'envole plus que jamais en tête de la Ligue 1. Luis Enrique a réagi à cette grosse avance prise en championnat."
-    ],
-    "key_points": [
-      "Le PSG s'est imposé face au PFC et s'envole plus que jamais en tête de la Ligue 1.",
-      "Luis Enrique a réagi à cette grosse avance prise en championnat."
-    ],
-    "telegram_summary": "Le PSG s'est imposé face au PFC et s'envole plus que jamais en tête de la Ligue 1. Luis Enrique a réagi à cette grosse avance prise en championnat.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-paris-fc-cest-pas-mal-mais-luis-enrique-sexprime-sur-lenorme-avance-en-ligue-1-1015011",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-paris-fc-cest-pas-mal-mais-luis-enrique-sexprime-sur-lenorme-avance-en-ligue-1-1015011",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f97166cd6819116",
-    "published": "2026-12-12T18:53:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015011/412541/1200-L-psg-paris-fc-c-est-pas-mal-mais-luis-enrique-s-exprime-sur-l-norme-avance-en-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015011/412541/1200-L-psg-paris-fc-c-est-pas-mal-mais-luis-enrique-s-exprime-sur-l-norme-avance-en-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7bc2566b85892b2d",
-    "title": "'Pathetic' and 'humiliating' - pressure increases on O'Neil after loss",
-    "summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-    "summary_short": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-    "content": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-    "paragraphs": [
-      "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss."
-    ],
-    "key_points": [
-      "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss."
-    ],
-    "telegram_summary": "Ipswich's defending against Newcastle is described as \"pathetic\" and \"humiliating\" as pressure increases on boss Gary O'Neil following their latest loss.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx7v2g0p706zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7bc2566b85892b2d",
-    "published": "2026-12-12T18:51:30+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb1/live/095be100-f657-11f1-9ab6-f7189ec9eaff.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/deb1/live/095be100-f657-11f1-9ab6-f7189ec9eaff.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "83e662817e62668e",
-    "title": "Ligue 1 : OGC Nice - RC Lens : les compos officielles",
-    "summary": "Les compos officielles du match entre l'OGC Nice et le RC Lens (J14 L1).",
-    "summary_short": "Les compos officielles du match entre l'OGC Nice et le RC Lens (J14 L1).",
-    "content": "Les compos officielles du match entre l'OGC Nice et le RC Lens (J14 L1).",
-    "paragraphs": [
-      "Les compos officielles du match entre l'OGC Nice et le RC Lens (J14 L1)."
-    ],
-    "key_points": [
-      "Les compos officielles du match entre l'OGC Nice et le RC Lens (J14 L1)."
-    ],
-    "telegram_summary": "Les compos officielles du match entre l'OGC Nice et le RC Lens (J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-ogc-nice-rc-lens-les-compos-officielles-548933.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-ogc-nice-rc-lens-les-compos-officielles-548933.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=83e662817e62668e",
-    "published": "2026-12-12T18:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260502224908-6251.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260502224908-6251.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d5db2b6102f927d5",
-    "title": "PSG : La première réaction de Luis Enrique après le beau succès parisien dans le derby face au Paris FC",
-    "summary": "La réaction de Luis Enrique, entraîneur du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "summary_short": "La réaction de Luis Enrique, entraîneur du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "content": "La réaction de Luis Enrique, entraîneur du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "paragraphs": [
-      "La réaction de Luis Enrique, entraîneur du PSG, après la victoire face au Paris FC (2-0, J14 L1)."
-    ],
-    "key_points": [
-      "La réaction de Luis Enrique, entraîneur du PSG, après la victoire face au Paris FC (2-0, J14 L1)."
-    ],
-    "telegram_summary": "La réaction de Luis Enrique, entraîneur du PSG, après la victoire face au Paris FC (2-0, J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-premiere-reaction-de-luis-enrique-apres-le-beau-succes-parisien-dans-le-derby-face-au-paris-fc-548949.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-premiere-reaction-de-luis-enrique-apres-le-beau-succes-parisien-dans-le-derby-face-au-paris-fc-548949.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5db2b6102f927d5",
-    "published": "2026-12-12T18:43:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164254-6163.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164254-6163.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
