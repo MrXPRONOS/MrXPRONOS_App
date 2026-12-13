@@ -200,7 +200,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -265,7 +265,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -431,7 +431,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -564,7 +564,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -800,7 +800,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1056,6 +1056,98 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "6aa234d26cbf2969",
+    "title": "PSG : « Je suis très content de ce que j'ai vu », la sortie forte de Luis Enrique sur Ndjantou et Godts",
+    "summary": "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts.",
+    "summary_short": "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts.",
+    "content": "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts.",
+    "paragraphs": [
+      "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts."
+    ],
+    "key_points": [
+      "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts."
+    ],
+    "telegram_summary": "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-je-suis-tres-content-de-ce-que-jai-vu-la-sortie-forte-de-luis-enrique-sur-ndjantou-et-godts-1015047",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-je-suis-tres-content-de-ce-que-jai-vu-la-sortie-forte-de-luis-enrique-sur-ndjantou-et-godts-1015047",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6aa234d26cbf2969",
+    "published": "2026-12-13T07:04:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015047/412550/1200-L-psg-je-suis-trs-content-de-ce-que-j-ai-vu-la-sortie-forte-de-luis-enrique-sur-ndjantou-et-godts.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015047/412550/1200-L-psg-je-suis-trs-content-de-ce-que-j-ai-vu-la-sortie-forte-de-luis-enrique-sur-ndjantou-et-godts.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5fbc8b399cf6956d",
+    "title": "Liga : Real Madrid - CA Osasuna : les compos probables",
+    "summary": "Les compos probables du match entre le Real Madrid et le CA Osasuna (J16 Liga).",
+    "summary_short": "Les compos probables du match entre le Real Madrid et le CA Osasuna (J16 Liga).",
+    "content": "Les compos probables du match entre le Real Madrid et le CA Osasuna (J16 Liga).",
+    "paragraphs": [
+      "Les compos probables du match entre le Real Madrid et le CA Osasuna (J16 Liga)."
+    ],
+    "key_points": [
+      "Les compos probables du match entre le Real Madrid et le CA Osasuna (J16 Liga)."
+    ],
+    "telegram_summary": "Les compos probables du match entre le Real Madrid et le CA Osasuna (J16 Liga).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-real-madrid-ca-osasuna-les-compos-probables-548960.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-real-madrid-ca-osasuna-les-compos-probables-548960.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fbc8b399cf6956d",
+    "published": "2026-12-13T06:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261128225712-6983.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261128225712-6983.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50704414",
+      "url": "https://www.espn.com/video/clip/_/id/50704414/10-man-real-madrid-salvage-point-vs-athletic-club",
+      "published": "2026-12-06T18:27:35Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
   },
   {
     "slug": "fea0d06fd8fc1fd3",
@@ -2011,7 +2103,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
+      "checked_at": "2026-12-13T07:10:51.920361+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2189,100 +2281,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "2efde2b9efbe9239",
-    "title": "Man City draw with Chelsea in six-goal thriller after late own goal",
-    "summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-    "summary_short": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-    "content": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-    "paragraphs": [
-      "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium."
-    ],
-    "key_points": [
-      "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium."
-    ],
-    "telegram_summary": "An own goal from Levi Colwill six minutes from time helps Manchester City secure a 3-3 draw against Chelsea in the Premier League, in an eventful and contentious match at Etihad Stadium.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/ck1ewq93n71zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2efde2b9efbe9239",
-    "published": "2026-12-12T21:01:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/244e/live/84302920-f663-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50764264",
-      "url": "https://www.espn.com/video/clip/_/id/50764264/man-city-snatch-late-point-contentious-draw-chelsea",
-      "published": "2026-12-12T22:42:08Z",
-      "score": 0.444,
-      "matched_terms": [
-        "chelsea",
-        "city",
-        "draw",
-        "late"
-      ],
-      "topics": [],
-      "teams": [
-        "Chelsea",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-13T06:40:06.597045+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "2d3ed212d7ec6d8c",
-    "title": "OL : Louis-Jean explique pourquoi la piste Sage n'a pas été creusée",
-    "summary": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
-    "summary_short": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
-    "content": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
-    "paragraphs": [
-      "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup."
-    ],
-    "key_points": [
-      "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps.",
-      "Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup."
-    ],
-    "telegram_summary": "Pierre Sage aurait pu faire son retour à l'Olympique lyonnais alors que Paulo Fonseca quittait son poste à peu près au même temps. Matthieu Louis-Jean a révélé pourquoi l'OL n'a pas tenté le coup.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-louis-jean-explique-pourquoi-la-piste-sage-na-pas-ete-creusee-1015031",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-louis-jean-explique-pourquoi-la-piste-sage-na-pas-ete-creusee-1015031",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d3ed212d7ec6d8c",
-    "published": "2026-12-12T20:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015031/412546/1200-L-ol-louis-jean-explique-pourquoi-la-piste-sage-n-a-pas-t-creuse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015031/412546/1200-L-ol-louis-jean-explique-pourquoi-la-piste-sage-n-a-pas-t-creuse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
