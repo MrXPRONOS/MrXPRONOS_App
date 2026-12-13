@@ -8866,12 +8866,12 @@
       "badge": "BSD V2",
       "signal_tier": "QUALIFIE",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 1,
+      "away_score": 1,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -8988,7 +8988,12 @@
         "odds_updated_at": "2026-12-12T00:11:35.114000+00:00"
       },
       "revalidated_at": "2026-12-13T02:52:59.999194+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-13T12:21:38.343724+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:603221",
@@ -14053,7 +14058,8 @@
       "bsd:607690:UNDER_35:2026-12-12T13:45:00+00:00",
       "bsd:604275:UNDER_35:2026-12-12T14:00:00+00:00",
       "bsd:602373:1X:2026-12-12T17:00:00+00:00",
-      "bsd:655581:UNDER_35:2026-12-12T20:00:00+00:00"
+      "bsd:655581:UNDER_35:2026-12-12T20:00:00+00:00",
+      "bsd:212369:UNDER_35:2026-12-13T06:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
@@ -14073,12 +14079,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 206,
-        "wins": 170,
-        "sum_pred": 163.8730000000001,
+        "n": 207,
+        "wins": 171,
+        "sum_pred": 164.6700000000001,
         "penalty": 0.0,
-        "hit_rate": 0.825243,
-        "average_predicted": 0.7955
+        "hit_rate": 0.826087,
+        "average_predicted": 0.795507
       },
       "OVER_15": {
         "n": 109,
@@ -14131,16 +14137,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 316,
-        "wins": 256,
-        "sum_pred": 249.42600000000004,
+        "n": 317,
+        "wins": 257,
+        "sum_pred": 250.22300000000004,
         "penalty": 0.0,
-        "hit_rate": 0.810127,
-        "average_predicted": 0.789323
+        "hit_rate": 0.810726,
+        "average_predicted": 0.789347
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-13T08:21:58.914614+00:00",
+    "last_added": 1,
+    "updated_at": "2026-12-13T12:21:38.343724+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -15256,6 +15262,14 @@
         "penalty": 0.0,
         "hit_rate": 1.0,
         "average_predicted": 0.8
+      },
+      "Japanese J1 League|UNDER_35": {
+        "n": 1,
+        "wins": 1,
+        "sum_pred": 0.797,
+        "penalty": 0.0,
+        "hit_rate": 1.0,
+        "average_predicted": 0.797
       }
     }
   },
@@ -59764,14 +59778,14 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-13T08:21:58.914614+00:00",
-    "checked": 3,
-    "settled": 0,
-    "pending": 3,
-    "h4": 0,
+    "updated_at": "2026-12-13T12:21:38.343724+00:00",
+    "checked": 1,
+    "settled": 1,
+    "pending": 0,
+    "h4": 1,
     "h8": 0,
-    "fallback": 3,
-    "detail_hits": 2,
+    "fallback": 0,
+    "detail_hits": 0,
     "reconciled_finished": 0
   }
 }
