@@ -1,5 +1,39 @@
 [
   {
+    "slug": "30b0dddf7113bbde",
+    "title": "Ligue 1 : Stade Rennais - AS Monaco : les compos probables",
+    "summary": "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "summary_short": "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "content": "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-stade-rennais-as-monaco-les-compos-probables-548989.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-stade-rennais-as-monaco-les-compos-probables-548989.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=30b0dddf7113bbde",
+    "published": "2026-12-13T07:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/europa-conference-league/2026/une/ecl-20261022224822-5495.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-conference-league/2026/une/ecl-20261022224822-5495.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "69852c9536ab4201",
     "title": "OL-OM : tensions avec les supporters, règlement de compte après son départ... quel accueil pour Genesio au Groupama Stadium ?",
     "summary": "Bruno Genesio s'apprête à retrouver l'OL 7 ans plus tard, dans un contexte qui s'annonce forcément très particulier pour l'ancien Lyonnais.",
@@ -200,7 +234,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -265,7 +299,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -343,41 +377,6 @@
     "quality_score": 92
   },
   {
-    "slug": "0a3e431d17fba283",
-    "title": "Mercato - OM : la petite phrase de Genesio qui pourrait relancer l'avenir d'un indésirable",
-    "summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, est revenu sur un joueur annoncé sur le départ cet hiver. Il ne lui a pas totalement fermé la porte.",
-    "summary_short": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, est revenu sur un joueur annoncé sur le départ cet hiver. Il ne lui a pas totalement fermé la porte.",
-    "content": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, est revenu sur un joueur annoncé sur le départ cet hiver. Il ne lui a pas totalement fermé la porte.",
-    "paragraphs": [
-      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, est revenu sur un joueur annoncé sur le départ cet hiver. Il ne lui a pas totalement fermé la porte."
-    ],
-    "key_points": [
-      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, est revenu sur un joueur annoncé sur le départ cet hiver.",
-      "Il ne lui a pas totalement fermé la porte."
-    ],
-    "telegram_summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, est revenu sur un joueur annoncé sur le départ cet hiver. Il ne lui a pas totalement fermé la porte.",
-    "link": "https://www.onzemondial.com/transferts/mercato-om-la-petite-phrase-de-genesio-qui-pourrait-relancer-lavenir-dun-indesirable-1014954",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-om-la-petite-phrase-de-genesio-qui-pourrait-relancer-lavenir-dun-indesirable-1014954",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a3e431d17fba283",
-    "published": "2026-12-12T21:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014954/412528/1200-L-mercato-om-la-petite-phrase-de-genesio-qui-pourrait-relancer-l-avenir-d-un-indsirable.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014954/412528/1200-L-mercato-om-la-petite-phrase-de-genesio-qui-pourrait-relancer-l-avenir-d-un-indsirable.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "3c83db416c42016d",
     "title": "Football: Manchester City et Chelsea se quittent sur un match nul spectaculaire, Liverpool freiné par Leeds",
     "summary": "Manchester City a évité le pire en égalisant en fin de rencontre pour arracher le match nul (3-3) ce samedi 12 décembre à domicile face à Chelsea lors de la 15e journée de Premier League.",
@@ -431,7 +430,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -564,7 +563,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -800,7 +799,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1058,6 +1057,169 @@
     "quality_score": 83
   },
   {
+    "slug": "89d6c8cc887cb45d",
+    "title": "Real Madrid : le message puissant de José Mourinho sur la situation de Vinicius Jr",
+    "summary": "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)",
+    "summary_short": "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)",
+    "content": "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)",
+    "paragraphs": [
+      "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)"
+    ],
+    "key_points": [
+      "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)"
+    ],
+    "telegram_summary": "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)",
+    "link": "https://www.footmercato.net/a1718629197598774821-real-madrid-le-message-puissant-de-jose-mourinho-sur-la-situation-de-vinicius-jr",
+    "source_url": "https://www.footmercato.net/a1718629197598774821-real-madrid-le-message-puissant-de-jose-mourinho-sur-la-situation-de-vinicius-jr",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89d6c8cc887cb45d",
+    "published": "2026-12-13T07:35:36+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-und-vinicius-junior-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jose-mourinho-und-vinicius-junior-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.364,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "b4097fb2b243e11c",
+    "title": "OM : Højbjerg finalement présent... énorme nouvelle pour Bruno Genesio avant le choc face à l'OL !",
+    "summary": "Pierre-Emile Højbjerg pourrait finalement être titulaire face à l'Olympique Lyonnais, ce dimanche 13 décembre à 20h45.",
+    "summary_short": "Pierre-Emile Højbjerg pourrait finalement être titulaire face à l'Olympique Lyonnais, ce dimanche 13 décembre à 20h45.",
+    "content": "Pierre-Emile Højbjerg pourrait finalement être titulaire face à l'Olympique Lyonnais, ce dimanche 13 décembre à 20h45.",
+    "paragraphs": [
+      "Pierre-Emile Højbjerg pourrait finalement être titulaire face à l'Olympique Lyonnais, ce dimanche 13 décembre à 20h45."
+    ],
+    "key_points": [
+      "Pierre-Emile Højbjerg pourrait finalement être titulaire face à l'Olympique Lyonnais, ce dimanche 13 décembre à 20h45."
+    ],
+    "telegram_summary": "Pierre-Emile Højbjerg pourrait finalement être titulaire face à l'Olympique Lyonnais, ce dimanche 13 décembre à 20h45.",
+    "link": "https://www.onzemondial.com/ligue-1/om-hojbjerg-finalement-present-enorme-nouvelle-pour-bruno-genesio-avant-le-choc-face-a-lol-1015052",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-hojbjerg-finalement-present-enorme-nouvelle-pour-bruno-genesio-avant-le-choc-face-a-lol-1015052",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4097fb2b243e11c",
+    "published": "2026-12-13T07:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015052/412551/1200-L-om-hjbjerg-finalement-prsent-norme-nouvelle-pour-bruno-genesio-avant-le-choc-face-l-ol.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015052/412551/1200-L-om-hjbjerg-finalement-prsent-norme-nouvelle-pour-bruno-genesio-avant-le-choc-face-l-ol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "cd650902389f46ce",
+    "title": "Ligue 1 : OL - OM : les compos probables de l'Olympico",
+    "summary": "Découvrez les compositions probables de l'Olympico entre l'OL et l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "summary_short": "Découvrez les compositions probables de l'Olympico entre l'OL et l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "content": "Découvrez les compositions probables de l'Olympico entre l'OL et l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables de l'Olympico entre l'OL et l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables de l'Olympico entre l'OL et l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables de l'Olympico entre l'OL et l'OM (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-ol-om-les-compos-probables-de-l-olympico-548988.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-ol-om-les-compos-probables-de-l-olympico-548988.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cd650902389f46ce",
+    "published": "2026-12-13T07:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250831222927-4854.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250831222927-4854.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ff343353b165bead",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff343353b165bead",
+    "published": "2026-12-13T07:10:23+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "6aa234d26cbf2969",
     "title": "PSG : « Je suis très content de ce que j'ai vu », la sortie forte de Luis Enrique sur Ndjantou et Godts",
     "summary": "Après le succès du PSG face au Paris FC, Luis Enrique a tenu à saluer les prestations de Quentin Ndjantou et Mika Godts.",
@@ -1141,7 +1303,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1456,40 +1618,6 @@
     "published": "2026-12-12T23:30:45+00:00",
     "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr1by.jpg",
     "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr1by.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "6868162ba5ca3442",
-    "title": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
-    "summary": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "summary_short": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "content": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "paragraphs": [
-      "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City."
-    ],
-    "key_points": [
-      "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City."
-    ],
-    "telegram_summary": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6868162ba5ca3442",
-    "published": "2026-12-12T23:30:45+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5df/live/70eefa80-f681-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5df/live/70eefa80-f681-11f1-a11e-7d1d67700488.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -2103,7 +2231,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:10:51.920361+00:00"
+      "checked_at": "2026-12-13T07:40:46.664430+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2172,109 +2300,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "04bf606bce6d4ee9",
-    "title": "OM : Pierre-Emile Højbjerg titulaire ? Le onze de l'OM pour l'Olympico contre l'OL a fuité !",
-    "summary": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
-    "summary_short": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
-    "content": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
-    "paragraphs": [
-      "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1)."
-    ],
-    "key_points": [
-      "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1)."
-    ],
-    "telegram_summary": "Longtemps incertain, Pierre-Emile Højbjerg, le milieu de terrain danois de l'OM, devrait pouvoir tenir sa place face à l'OL lors de l'Olympico, ce dimanche 13 décembre (20h45, J14 Ligue 1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-pierre-emile-hojbjerg-titulaire-le-onze-de-l-om-pour-l-olympico-contre-l-ol-a-fuite-548966.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-pierre-emile-hojbjerg-titulaire-le-onze-de-l-om-pour-l-olympico-contre-l-ol-a-fuite-548966.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=04bf606bce6d4ee9",
-    "published": "2026-12-12T21:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093342-6116.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093342-6116.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "573083140de6f6c9",
-    "title": "No Lankshear, no problem for Boro - Sam Parkin's EFL takeaways",
-    "summary": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
-    "summary_short": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
-    "content": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
-    "paragraphs": [
-      "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two."
-    ],
-    "key_points": [
-      "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two."
-    ],
-    "telegram_summary": "Final score pundit and former Swindon, Luton and Northampton striker Sam Parkin selects his takeaways from the Championship, League One and League Two.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm93r5x3r766o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=573083140de6f6c9",
-    "published": "2026-12-12T21:04:19+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93db/live/2d4a1790-801e-11f0-ab3e-bd52082cd0ae.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/93db/live/2d4a1790-801e-11f0-ab3e-bd52082cd0ae.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "13173331515db00d",
-    "title": "Entre le PSG et le Paris FC, la rivalité n’a jamais existé",
-    "summary": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
-    "summary_short": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
-    "content": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
-    "paragraphs": [
-      "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)"
-    ],
-    "key_points": [
-      "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0).",
-      "Au-delà du résultat, cette rencontre a surtout mis en lumière (…)"
-    ],
-    "telegram_summary": "Très attendu entre deux formations installées sur le podium de Ligue 1, le derby parisien a finalement tourné à l’avantage du PSG (2-0). Au-delà du résultat, cette rencontre a surtout mis en lumière (…)",
-    "link": "https://www.footmercato.net/a4869538145082554159-entre-le-psg-et-le-paris-fc-la-rivalite-na-jamais-existe",
-    "source_url": "https://www.footmercato.net/a4869538145082554159-entre-le-psg-et-le-paris-fc-la-rivalite-na-jamais-existe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13173331515db00d",
-    "published": "2026-12-12T21:02:48+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523652-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523652-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
