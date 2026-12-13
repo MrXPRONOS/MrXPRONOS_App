@@ -1,5 +1,75 @@
 [
   {
+    "slug": "bbedb2fce81d64ab",
+    "title": "Manchester City, Algérie : rien ne va plus pour Rayan Aït-Nouri !",
+    "summary": "Placardisé à Manchester City et plus convoqué avec l’Algérie, Rayan Aït-Nouri traverse une sale période. Pire encore, le latéral gauche de 25 ans aurait perdu un courtisan de poids pour le mercato (…)",
+    "summary_short": "Placardisé à Manchester City et plus convoqué avec l’Algérie, Rayan Aït-Nouri traverse une sale période. Pire encore, le latéral gauche de 25 ans aurait perdu un courtisan de poids pour le mercato (…)",
+    "content": "Placardisé à Manchester City et plus convoqué avec l’Algérie, Rayan Aït-Nouri traverse une sale période. Pire encore, le latéral gauche de 25 ans aurait perdu un courtisan de poids pour le mercato (…)",
+    "paragraphs": [
+      "Placardisé à Manchester City et plus convoqué avec l’Algérie, Rayan Aït-Nouri traverse une sale période. Pire encore, le latéral gauche de 25 ans aurait perdu un courtisan de poids pour le mercato (…)"
+    ],
+    "key_points": [
+      "Placardisé à Manchester City et plus convoqué avec l’Algérie, Rayan Aït-Nouri traverse une sale période.",
+      "Pire encore, le latéral gauche de 25 ans aurait perdu un courtisan de poids pour le mercato (…)"
+    ],
+    "telegram_summary": "Placardisé à Manchester City et plus convoqué avec l’Algérie, Rayan Aït-Nouri traverse une sale période. Pire encore, le latéral gauche de 25 ans aurait perdu un courtisan de poids pour le mercato (…)",
+    "link": "https://www.footmercato.net/a7099647582119077554-manchester-city-algerie-rien-ne-va-plus-pour-rayan-ait-nouri",
+    "source_url": "https://www.footmercato.net/a7099647582119077554-manchester-city-algerie-rien-ne-va-plus-pour-rayan-ait-nouri",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbedb2fce81d64ab",
+    "published": "2026-12-13T15:01:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ait-nouri-6aea2df82fd36.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ait-nouri-6aea2df82fd36.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "825aaff176b7e10a",
+    "title": "La FFF touchée par une nouvelle polémique",
+    "summary": "Nouvelle polémique pour la Fédération française de football (FFF) en marge du Mondial féminin 2027 au Brésil. Quelques heures après le tirage au sort, qui a placé les Bleues face à l’Islande, au (…)",
+    "summary_short": "Nouvelle polémique pour la Fédération française de football (FFF) en marge du Mondial féminin 2027 au Brésil. Quelques heures après le tirage au sort, qui a placé les Bleues face à l’Islande, au (…)",
+    "content": "Nouvelle polémique pour la Fédération française de football (FFF) en marge du Mondial féminin 2027 au Brésil. Quelques heures après le tirage au sort, qui a placé les Bleues face à l’Islande, au (…)",
+    "paragraphs": [
+      "Nouvelle polémique pour la Fédération française de football (FFF) en marge du Mondial féminin 2027 au Brésil. Quelques heures après le tirage au sort, qui a placé les Bleues face à l’Islande, au (…)"
+    ],
+    "key_points": [
+      "Nouvelle polémique pour la Fédération française de football (FFF) en marge du Mondial féminin 2027 au Brésil.",
+      "Quelques heures après le tirage au sort, qui a placé les Bleues face à l’Islande, au (…)"
+    ],
+    "telegram_summary": "Nouvelle polémique pour la Fédération française de football (FFF) en marge du Mondial féminin 2027 au Brésil. Quelques heures après le tirage au sort, qui a placé les Bleues face à l’Islande, au (…)",
+    "link": "https://www.footmercato.net/a3159299827656009813-la-fff-touchee-par-une-nouvelle-polemique",
+    "source_url": "https://www.footmercato.net/a3159299827656009813-la-fff-touchee-par-une-nouvelle-polemique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=825aaff176b7e10a",
+    "published": "2026-12-13T14:57:26+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/logo-fff.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/logo-fff.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "cebfcb6f51771872",
     "title": "CDM U17 : La France battue par le Sénégal lors de la petite finale",
     "summary": "L’équipe de France U17 achève son parcours en Coupe du monde à la quatrième place après sa courte défaite face au Sénégal (0-1), ce dimanche, lors du match pour la troisième place.",
@@ -244,42 +314,6 @@
     "quality_score": 92
   },
   {
-    "slug": "d277d065e75f5294",
-    "title": "OM : tous fans de Genesio !",
-    "summary": "À l'Olympique de Marseille, Bruno Genesio fait l'unanimité depuis son arrivée sur le banc l'été dernier. Protecteur, le technicien français apporte calme et sérénité à un groupe qui en avait cruellement besoin.",
-    "summary_short": "À l'Olympique de Marseille, Bruno Genesio fait l'unanimité depuis son arrivée sur le banc l'été dernier. Protecteur, le technicien français apporte calme et sérénité à un groupe qui en avait cruellement besoin.",
-    "content": "À l'Olympique de Marseille, Bruno Genesio fait l'unanimité depuis son arrivée sur le banc l'été dernier. Protecteur, le technicien français apporte calme et sérénité à un groupe qui en avait cruellement besoin. Et tous les cadres du vestiaire sont sous le charme…...",
-    "paragraphs": [
-      "À l'Olympique de Marseille, Bruno Genesio fait l'unanimité depuis son arrivée sur le banc l'été dernier. Protecteur, le technicien français apporte calme et sérénité à un groupe qui en avait cruellement besoin. Et tous les cadres du vestiaire sont sous le charme…..."
-    ],
-    "key_points": [
-      "À l'Olympique de Marseille, Bruno Genesio fait l'unanimité depuis son arrivée sur le banc l'été dernier.",
-      "Protecteur, le technicien français apporte calme et sérénité à un groupe qui en avait cruellement besoin.",
-      "Et tous les cadres du vestiaire sont sous le charme…..."
-    ],
-    "telegram_summary": "À l'Olympique de Marseille, Bruno Genesio fait l'unanimité depuis son arrivée sur le banc l'été dernier. Protecteur, le technicien français apporte calme et sérénité à un groupe qui en avait cruellement besoin.",
-    "link": "https://m.maxifoot.fr/football/article-66851.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66851.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d277d065e75f5294",
-    "published": "2026-12-13T11:38:44+00:00",
-    "image": "https://photo.maxifoot.fr/genesio-81.jpg",
-    "source_image": "https://photo.maxifoot.fr/genesio-81.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "254f2f8accbb0c48",
     "title": "Ex-LOSC : énorme malaise pour Burak Yilmaz, les journalistes quittent la salle sous ses yeux",
     "summary": "Après une cinquième défaite consécutive avec Çorum FK, Burak Yilmaz a vécu une scène lunaire en conférence de presse, où plusieurs journalistes ont quitté la salle dès son arrivée.",
@@ -314,41 +348,6 @@
     "quality_score": 80
   },
   {
-    "slug": "02da8f184578d8c9",
-    "title": "FC Barcelone : les folles révélations de Joan Laporta sur le transfert d’Erling Haaland",
-    "summary": "Après avoir tenté de recruter Erling Haaland en 2022, le FC Barcelone pourrait-il revenir à la charge pour le buteur de Manchester City ? Joan Laporta est revenu sur cet échec face au club anglais et (…)",
-    "summary_short": "Après avoir tenté de recruter Erling Haaland en 2022, le FC Barcelone pourrait-il revenir à la charge pour le buteur de Manchester City ? Joan Laporta est revenu sur cet échec face au club anglais et (…)",
-    "content": "Après avoir tenté de recruter Erling Haaland en 2022, le FC Barcelone pourrait-il revenir à la charge pour le buteur de Manchester City ? Joan Laporta est revenu sur cet échec face au club anglais et (…)",
-    "paragraphs": [
-      "Après avoir tenté de recruter Erling Haaland en 2022, le FC Barcelone pourrait-il revenir à la charge pour le buteur de Manchester City ? Joan Laporta est revenu sur cet échec face au club anglais et (…)"
-    ],
-    "key_points": [
-      "Après avoir tenté de recruter Erling Haaland en 2022, le FC Barcelone pourrait-il revenir à la charge pour le buteur de Manchester City ?",
-      "Joan Laporta est revenu sur cet échec face au club anglais et (…)"
-    ],
-    "telegram_summary": "Après avoir tenté de recruter Erling Haaland en 2022, le FC Barcelone pourrait-il revenir à la charge pour le buteur de Manchester City ? Joan Laporta est revenu sur cet échec face au club anglais et (…)",
-    "link": "https://www.footmercato.net/a2841974040385435705-fc-barcelone-les-folles-revelations-de-joan-laporta-sur-le-transfert-derling-haaland",
-    "source_url": "https://www.footmercato.net/a2841974040385435705-fc-barcelone-les-folles-revelations-de-joan-laporta-sur-le-transfert-derling-haaland",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=02da8f184578d8c9",
-    "published": "2026-12-13T11:02:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "c04d1141aeb8dbe8",
     "title": "Mercato OM : Pierre-Emile Højbjerg explique pourquoi il a refusé de quitter Marseille l'été dernier et se prononce sur son avenir",
     "summary": "Au micro de Téléfoot, Pierre-Emile Højbjerg, le milieu de terrain de l'OM, est revenu sur son départ annulé de justesse par choix personnel, l'été dernier.",
@@ -367,8 +366,8 @@
     "published": "2026-12-13T10:50:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093347-7738.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207093347-7738.jpg",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -584,7 +583,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T14:40:15.060440+00:00"
+      "checked_at": "2026-12-13T15:10:27.960839+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -821,7 +820,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T14:40:15.060440+00:00"
+      "checked_at": "2026-12-13T15:10:27.960839+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1043,6 +1042,75 @@
     "quality_score": 90
   },
   {
+    "slug": "e96fd348dbaac9fc",
+    "title": "La Ligue 2 s’arrache Luc Essiena",
+    "summary": "Formé à Bordeaux qu’il avait quitté en 2024 pour Lausanne, Luc Essiana fait aujourd’hui les beaux jours de l’Etoile Carouge, club de D2 suisse. Titulaire 16 fois sur 17 cette saison, le milieu de 22 (…)",
+    "summary_short": "Formé à Bordeaux qu’il avait quitté en 2024 pour Lausanne, Luc Essiana fait aujourd’hui les beaux jours de l’Etoile Carouge, club de D2 suisse. Titulaire 16 fois sur 17 cette saison, le milieu de 22 (…)",
+    "content": "Formé à Bordeaux qu’il avait quitté en 2024 pour Lausanne, Luc Essiana fait aujourd’hui les beaux jours de l’Etoile Carouge, club de D2 suisse. Titulaire 16 fois sur 17 cette saison, le milieu de 22 (…)",
+    "paragraphs": [
+      "Formé à Bordeaux qu’il avait quitté en 2024 pour Lausanne, Luc Essiana fait aujourd’hui les beaux jours de l’Etoile Carouge, club de D2 suisse. Titulaire 16 fois sur 17 cette saison, le milieu de 22 (…)"
+    ],
+    "key_points": [
+      "Formé à Bordeaux qu’il avait quitté en 2024 pour Lausanne, Luc Essiana fait aujourd’hui les beaux jours de l’Etoile Carouge, club de D2 suisse.",
+      "Titulaire 16 fois sur 17 cette saison, le milieu de 22 (…)"
+    ],
+    "telegram_summary": "Formé à Bordeaux qu’il avait quitté en 2024 pour Lausanne, Luc Essiana fait aujourd’hui les beaux jours de l’Etoile Carouge, club de D2 suisse. Titulaire 16 fois sur 17 cette saison, le milieu de 22 (…)",
+    "link": "https://www.footmercato.net/a4108234883075095131-la-ligue-2-sarrache-luc-essiena",
+    "source_url": "https://www.footmercato.net/a4108234883075095131-la-ligue-2-sarrache-luc-essiena",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e96fd348dbaac9fc",
+    "published": "2026-12-13T14:58:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "85b987db6d8db50a",
+    "title": "PSG : Vietnam, Japon... le PSG peaufine sa tournée asiatique pour l'été prochain",
+    "summary": "Le PSG devrait passer plusieurs jours en Asie l'été prochain.",
+    "summary_short": "Le PSG devrait passer plusieurs jours en Asie l'été prochain.",
+    "content": "Le PSG devrait passer plusieurs jours en Asie l'été prochain.",
+    "paragraphs": [
+      "Le PSG devrait passer plusieurs jours en Asie l'été prochain."
+    ],
+    "key_points": [
+      "Le PSG devrait passer plusieurs jours en Asie l'été prochain."
+    ],
+    "telegram_summary": "Le PSG devrait passer plusieurs jours en Asie l'été prochain.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-vietnam-japon-le-psg-peaufine-sa-tournee-asiatique-pour-l-ete-prochain-549021.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-vietnam-japon-le-psg-peaufine-sa-tournee-asiatique-pour-l-ete-prochain-549021.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=85b987db6d8db50a",
+    "published": "2026-12-13T14:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220717-3649.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220717-3649.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "6bdaca9746af4770",
     "title": "OL-OM : Lyon déjà perdant avant même le coup d'envoi ?",
     "summary": "L'Olympique Lyonnais devra composer avec huit absences pour recevoir l'OM, qui se présente au Groupama Stadium avec un effectif presque au complet.",
@@ -1145,6 +1213,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "92a33f55e7fb5fe1",
+    "title": "LOSC : Ethan Mbappé ne jouera pas face au FC Lorient !",
+    "summary": "Ethan Mbappé, le milieu de terrain offensif du LOSC, n'est pas inscrit sur la feuille du match face au FC Lorient (J14 L1).",
+    "summary_short": "Ethan Mbappé, le milieu de terrain offensif du LOSC, n'est pas inscrit sur la feuille du match face au FC Lorient (J14 L1).",
+    "content": "Ethan Mbappé, le milieu de terrain offensif du LOSC, n'est pas inscrit sur la feuille du match face au FC Lorient (J14 L1).",
+    "paragraphs": [
+      "Ethan Mbappé, le milieu de terrain offensif du LOSC, n'est pas inscrit sur la feuille du match face au FC Lorient (J14 L1)."
+    ],
+    "key_points": [
+      "Ethan Mbappé, le milieu de terrain offensif du LOSC, n'est pas inscrit sur la feuille du match face au FC Lorient (J14 L1)."
+    ],
+    "telegram_summary": "Ethan Mbappé, le milieu de terrain offensif du LOSC, n'est pas inscrit sur la feuille du match face au FC Lorient (J14 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-ethan-mbappe-ne-jouera-pas-face-au-fc-lorient-549020.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-ethan-mbappe-ne-jouera-pas-face-au-fc-lorient-549020.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92a33f55e7fb5fe1",
+    "published": "2026-12-13T13:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261030224754-7001.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261030224754-7001.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "f2f719801fb7c9b5",
@@ -1423,6 +1525,40 @@
     "quality_score": 80
   },
   {
+    "slug": "0c03f34a605dce68",
+    "title": "Ligue 1 : FC Lorient - LOSC : les compos officielles",
+    "summary": "Les compos officielles du match entre le FC Lorient et le LOSC (J14 L1).",
+    "summary_short": "Les compos officielles du match entre le FC Lorient et le LOSC (J14 L1).",
+    "content": "Les compos officielles du match entre le FC Lorient et le LOSC (J14 L1).",
+    "paragraphs": [
+      "Les compos officielles du match entre le FC Lorient et le LOSC (J14 L1)."
+    ],
+    "key_points": [
+      "Les compos officielles du match entre le FC Lorient et le LOSC (J14 L1)."
+    ],
+    "telegram_summary": "Les compos officielles du match entre le FC Lorient et le LOSC (J14 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-fc-lorient-losc-les-compos-officielles-549017.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-fc-lorient-losc-les-compos-officielles-549017.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c03f34a605dce68",
+    "published": "2026-12-13T13:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250830182700-4480.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250830182700-4480.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "7f96c68498559d65",
     "title": "Al Nassr : Cristiano Ronaldo marque et renverse le score face à Al-Shabab (vidéo)",
     "summary": "Al-Nassr a renversé la situation pour s'imposer (2-1) face à Al-Shabab, Cristiano Ronaldo ayant inscrit le but égalisateur à la 58ème minute.",
@@ -1698,39 +1834,72 @@
     "quality_score": 92
   },
   {
-    "slug": "ef9b2f2d245e9b11",
-    "title": "River Plate : les mots de Pablo Longoria après son premier titre en Argentine",
-    "summary": "Premier sacre en Argentine pour Pablo Longoria. Dans la nuit de samedi à dimanche, River Plate a décroché le tournoi de clôture en dominant Rosario Central aux tirs au but (0-0, 4-2 t.a.b.), (…)",
-    "summary_short": "Premier sacre en Argentine pour Pablo Longoria. Dans la nuit de samedi à dimanche, River Plate a décroché le tournoi de clôture en dominant Rosario Central aux tirs au but (0-0, 4-2 t.a.b.), (…)",
-    "content": "Premier sacre en Argentine pour Pablo Longoria. Dans la nuit de samedi à dimanche, River Plate a décroché le tournoi de clôture en dominant Rosario Central aux tirs au but (0-0, 4-2 t.a.b.), (…)",
+    "slug": "3d394eb3f0aad3a3",
+    "title": "OM : \"On craint dégun !\", Pierre-Emile Højbjerg lance l'Olympico face à l'OL !",
+    "summary": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
+    "summary_short": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
+    "content": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
     "paragraphs": [
-      "Premier sacre en Argentine pour Pablo Longoria. Dans la nuit de samedi à dimanche, River Plate a décroché le tournoi de clôture en dominant Rosario Central aux tirs au but (0-0, 4-2 t.a.b.), (…)"
+      "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1)."
     ],
     "key_points": [
-      "Premier sacre en Argentine pour Pablo Longoria.",
-      "Dans la nuit de samedi à dimanche, River Plate a décroché le tournoi de clôture en dominant Rosario Central aux tirs au but (0-0, 4-2 t.a.b.), (…)"
+      "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1)."
     ],
-    "telegram_summary": "Premier sacre en Argentine pour Pablo Longoria. Dans la nuit de samedi à dimanche, River Plate a décroché le tournoi de clôture en dominant Rosario Central aux tirs au but (0-0, 4-2 t.a.b.), (…)",
-    "link": "https://www.footmercato.net/a1515988079018875724-river-plate-les-mots-de-pablo-longoria-apres-son-premier-titre-en-argentine",
-    "source_url": "https://www.footmercato.net/a1515988079018875724-river-plate-les-mots-de-pablo-longoria-apres-son-premier-titre-en-argentine",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ef9b2f2d245e9b11",
-    "published": "2026-12-13T11:24:23+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pablo-longoria-2026.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/pablo-longoria-2026.jpg",
+    "telegram_summary": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-on-craint-degun-pierre-emile-hojbjerg-lance-l-olympico-face-a-l-ol-549009.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-on-craint-degun-pierre-emile-hojbjerg-lance-l-olympico-face-a-l-ol-549009.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d394eb3f0aad3a3",
+    "published": "2026-12-13T11:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260821235307-4139.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260821235307-4139.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "Foot Mercato"
+      "MadeInFoot"
     ],
-    "quality_score": 92
+    "quality_score": 88
+  },
+  {
+    "slug": "6909173753f35916",
+    "title": "Coupe Intercontinentale : Qui sont les Mamelodi Sundowns, futur adversaire du PSG en finale de Coupe Intercontinentale",
+    "summary": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
+    "summary_short": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
+    "content": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
+    "paragraphs": [
+      "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-qui-sont-les-mamelodi-sundowns-futur-adversaire-du-psg-en-finale-de-coupe-intercontinentale-549010.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-qui-sont-les-mamelodi-sundowns-futur-adversaire-du-psg-en-finale-de-coupe-intercontinentale-549010.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6909173753f35916",
+    "published": "2026-12-13T11:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261213120425-5856.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261213120425-5856.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "36006224ff529eec",
@@ -1767,40 +1936,6 @@
     "quality_score": 80
   },
   {
-    "slug": "26341e5beddf160d",
-    "title": "Barça : Hansi Flick s’enflamme après le grand retour en forme de Jules Koundé",
-    "summary": "Dans le sillage de la démonstration du FC Barcelone sur la pelouse de la lanterne rouge Málaga (0-6), qui permet aux Blaugranas de creuser un écart de 11 points sur le Real Madrid en tête de la Liga, (…)",
-    "summary_short": "Dans le sillage de la démonstration du FC Barcelone sur la pelouse de la lanterne rouge Málaga (0-6), qui permet aux Blaugranas de creuser un écart de 11 points sur le Real Madrid en tête de la Liga, (…)",
-    "content": "Dans le sillage de la démonstration du FC Barcelone sur la pelouse de la lanterne rouge Málaga (0-6), qui permet aux Blaugranas de creuser un écart de 11 points sur le Real Madrid en tête de la Liga, (…)",
-    "paragraphs": [
-      "Dans le sillage de la démonstration du FC Barcelone sur la pelouse de la lanterne rouge Málaga (0-6), qui permet aux Blaugranas de creuser un écart de 11 points sur le Real Madrid en tête de la Liga, (…)"
-    ],
-    "key_points": [
-      "Dans le sillage de la démonstration du FC Barcelone sur la pelouse de la lanterne rouge Málaga (0-6), qui permet aux Blaugranas de creuser un écart de 11 points sur le Real Madrid en tête de la Liga, (…)"
-    ],
-    "telegram_summary": "Dans le sillage de la démonstration du FC Barcelone sur la pelouse de la lanterne rouge Málaga (0-6), qui permet aux Blaugranas de creuser un écart de 11 points sur le Real Madrid en tête de la Liga, (…)",
-    "link": "https://www.footmercato.net/a264142712719246922-barca-hansi-flick-senflamme-apres-le-grand-retour-en-forme-de-jules-kounde",
-    "source_url": "https://www.footmercato.net/a264142712719246922-barca-hansi-flick-senflamme-apres-le-grand-retour-en-forme-de-jules-kounde",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=26341e5beddf160d",
-    "published": "2026-12-13T10:48:56+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kounde-6aca80fe14b6f.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kounde-6aca80fe14b6f.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "f5b53b3eb4bd9666",
     "title": "Le PSG s'offre le derby de la capitale et une onzième victoire d'affilée en Ligue 1",
     "summary": "Le leader du championnat s'est facilement imposé contre le Paris FC samedi au Parc des Princes, grâce aux buts de Vitinha et de Quentin Ndjantou en première mi-temps.",
@@ -1833,6 +1968,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "37f8de7a69d0e538",
+    "title": "Stade Rennais : Le groupe rennais pour le choc contre l'AS Monaco",
+    "summary": "Le groupe du Stade Rennais pour affronter l'AS Monaco (J14 Ligue 1).",
+    "summary_short": "Le groupe du Stade Rennais pour affronter l'AS Monaco (J14 Ligue 1).",
+    "content": "Le groupe du Stade Rennais pour affronter l'AS Monaco (J14 Ligue 1).",
+    "paragraphs": [
+      "Le groupe du Stade Rennais pour affronter l'AS Monaco (J14 Ligue 1)."
+    ],
+    "key_points": [
+      "Le groupe du Stade Rennais pour affronter l'AS Monaco (J14 Ligue 1)."
+    ],
+    "telegram_summary": "Le groupe du Stade Rennais pour affronter l'AS Monaco (J14 Ligue 1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-groupe-rennais-pour-le-choc-contre-l-as-monaco-549006.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-groupe-rennais-pour-le-choc-contre-l-as-monaco-549006.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37f8de7a69d0e538",
+    "published": "2026-12-13T10:33:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129212252-6072.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129212252-6072.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "f92310e71b1e1413",
@@ -1869,6 +2038,74 @@
     "quality_score": 80
   },
   {
+    "slug": "407a2b02d89a8a69",
+    "title": "OM : Les joueurs de l'OM ne prennent pas l'avion pour se rendre à Lyon et affronter l'OL",
+    "summary": "Ce dimanche 13 décembre, au matin, l'effectif de l'OM a pris la direction de Lyon pour y affronter l'OL en clôture de la 14ème journée de Ligue 1.",
+    "summary_short": "Ce dimanche 13 décembre, au matin, l'effectif de l'OM a pris la direction de Lyon pour y affronter l'OL en clôture de la 14ème journée de Ligue 1.",
+    "content": "Ce dimanche 13 décembre, au matin, l'effectif de l'OM a pris la direction de Lyon pour y affronter l'OL en clôture de la 14ème journée de Ligue 1.",
+    "paragraphs": [
+      "Ce dimanche 13 décembre, au matin, l'effectif de l'OM a pris la direction de Lyon pour y affronter l'OL en clôture de la 14ème journée de Ligue 1."
+    ],
+    "key_points": [
+      "Ce dimanche 13 décembre, au matin, l'effectif de l'OM a pris la direction de Lyon pour y affronter l'OL en clôture de la 14ème journée de Ligue 1."
+    ],
+    "telegram_summary": "Ce dimanche 13 décembre, au matin, l'effectif de l'OM a pris la direction de Lyon pour y affronter l'OL en clôture de la 14ème journée de Ligue 1.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-les-joueurs-de-l-om-ne-prennent-pas-l-avion-pour-se-rendre-a-lyon-et-affronter-l-ol-549005.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-les-joueurs-de-l-om-ne-prennent-pas-l-avion-pour-se-rendre-a-lyon-et-affronter-l-ol-549005.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=407a2b02d89a8a69",
+    "published": "2026-12-13T10:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129164846-3200.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129164846-3200.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "db86c8b1c16cd67c",
+    "title": "FC Lorient : Un retour dans le groupe lorientais pour affronter le LOSC",
+    "summary": "Le groupe du FC Lorient pour affronter le LOSC (J14 L1).",
+    "summary_short": "Le groupe du FC Lorient pour affronter le LOSC (J14 L1).",
+    "content": "Le groupe du FC Lorient pour affronter le LOSC (J14 L1).",
+    "paragraphs": [
+      "Le groupe du FC Lorient pour affronter le LOSC (J14 L1)."
+    ],
+    "key_points": [
+      "Le groupe du FC Lorient pour affronter le LOSC (J14 L1)."
+    ],
+    "telegram_summary": "Le groupe du FC Lorient pour affronter le LOSC (J14 L1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-lorient-un-retour-dans-le-groupe-lorientais-pour-affronter-le-losc-549003.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-lorient-un-retour-dans-le-groupe-lorientais-pour-affronter-le-losc-549003.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=db86c8b1c16cd67c",
+    "published": "2026-12-13T10:08:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164154-7541.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164154-7541.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "358be72eef9f3b23",
     "title": "Argentine : River Plate sacré au bout de la nuit face à Rosario Central !",
     "summary": "Après une finale accrochée face à Rosario Central, River Plate le Tournoi Clausura 2026, soit le titre de champion d'argentine, à l'issue de la séance des tirs au but (0-0, 4-2 t.a.b.), ce samedi 12 décembre, à La Plata.",
@@ -1902,244 +2139,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "2e4ac707f53b7074",
-    "title": "Paris FC : trois matchs sans victoire, la disette inquiétante des hommes de Liam Rosenior",
-    "summary": "Toujours à la recherche d'un succès depuis le 22 novembre, le Paris FC traverse une période délicate avec trois rencontres consécutives sans la moindre victoire.",
-    "summary_short": "Toujours à la recherche d'un succès depuis le 22 novembre, le Paris FC traverse une période délicate avec trois rencontres consécutives sans la moindre victoire.",
-    "content": "Toujours à la recherche d'un succès depuis le 22 novembre, le Paris FC traverse une période délicate avec trois rencontres consécutives sans la moindre victoire.",
-    "paragraphs": [
-      "Toujours à la recherche d'un succès depuis le 22 novembre, le Paris FC traverse une période délicate avec trois rencontres consécutives sans la moindre victoire."
-    ],
-    "key_points": [
-      "Toujours à la recherche d'un succès depuis le 22 novembre, le Paris FC traverse une période délicate avec trois rencontres consécutives sans la moindre victoire."
-    ],
-    "telegram_summary": "Toujours à la recherche d'un succès depuis le 22 novembre, le Paris FC traverse une période délicate avec trois rencontres consécutives sans la moindre victoire.",
-    "link": "https://www.onzemondial.com/ligue-1/paris-fc-trois-matchs-sans-victoire-la-disette-inquietante-des-hommes-de-liam-rosenior-1015065",
-    "source_url": "https://www.onzemondial.com/ligue-1/paris-fc-trois-matchs-sans-victoire-la-disette-inquietante-des-hommes-de-liam-rosenior-1015065",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e4ac707f53b7074",
-    "published": "2026-12-13T09:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015065/412555/1200-L-paris-fc-trois-matchs-sans-victoire-la-disette-inquitante-des-hommes-de-liam-rosenior.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015065/412555/1200-L-paris-fc-trois-matchs-sans-victoire-la-disette-inquitante-des-hommes-de-liam-rosenior.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "297b88e96f3e14b1",
-    "title": "Have Hayes' once-intimidating USA lost their aura?",
-    "summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
-    "summary_short": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
-    "content": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
-    "paragraphs": [
-      "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?"
-    ],
-    "key_points": [
-      "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?"
-    ],
-    "telegram_summary": "The United States are powerhouses of women's football and head into the 2027 Women's World Cup as record four-time winners - but have they lost their aura?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq4gn396924zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=297b88e96f3e14b1",
-    "published": "2026-12-13T08:42:42+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d144/live/3bf624d0-f6d5-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d144/live/3bf624d0-f6d5-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "88be79d4081a03f1",
-    "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
-    "summary": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
-    "summary_short": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
-    "content": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
-    "paragraphs": [
-      "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too."
-    ],
-    "key_points": [
-      "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too."
-    ],
-    "telegram_summary": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88be79d4081a03f1",
-    "published": "2026-12-13T07:39:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5502/live/86ba6420-f4bb-11f1-adce-d13ac0b54061.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5502/live/86ba6420-f4bb-11f1-adce-d13ac0b54061.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "ff343353b165bead",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm62pvewx9w0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff343353b165bead",
-    "published": "2026-12-13T07:10:23+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "ef14e17b9d489866",
-    "title": "Catch up on Saturday's Match of the Day",
-    "summary": "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.",
-    "summary_short": "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.",
-    "content": "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.",
-    "paragraphs": [
-      "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich."
-    ],
-    "key_points": [
-      "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City.",
-      "Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich."
-    ],
-    "telegram_summary": "Highlights from four Premier League matches, including Chelsea’s trip to Manchester City. Liverpool welcome Leeds to Anfield, Fulham host Brentford, and Newcastle make the long trip to Ipswich.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035m4p?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ef14e17b9d489866",
-    "published": "2026-12-12T23:30:45+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr1by.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr1by.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "6868162ba5ca3442",
-    "title": "MacPhee proves key as Chelsea enjoy set-piece success - analysis",
-    "summary": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "summary_short": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "content": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "paragraphs": [
-      "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City."
-    ],
-    "key_points": [
-      "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City."
-    ],
-    "telegram_summary": "Speaking on Match of the Day, Conor Coady and Thomas Hitzlsperger analyse how impressive Chelsea's set-piece routines were, and the impact of coach Austin MacPhee, following their 3-3 draw at Manchester City.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqp9delrkm3po?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6868162ba5ca3442",
-    "published": "2026-12-12T23:30:45+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5df/live/70eefa80-f681-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a5df/live/70eefa80-f681-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "0c276088acf69173",
-    "title": "Drama, chaos and uncertainty - a game to sum up Man City's season",
-    "summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
-    "summary_short": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
-    "content": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
-    "paragraphs": [
-      "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch."
-    ],
-    "key_points": [
-      "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch."
-    ],
-    "telegram_summary": "Manchester City's dramatic 3-3 draw against Chelsea sums up Enzo Maresca's side's chaotic season and 101 minutes of action encapsulates the lack of control they possess both on and off the pitch.",
-    "link": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/articles/cm782gl93d3yo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c276088acf69173",
-    "published": "2026-12-12T21:19:01+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8477/live/de1ba2d0-f66c-11f1-87da-8f7c42777607.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
