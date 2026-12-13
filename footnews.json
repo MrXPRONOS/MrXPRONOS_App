@@ -1,5 +1,65 @@
 [
   {
+    "slug": "3f0551c93fa1e550",
+    "title": "Arsenal : Arteta félicite ses joueurs",
+    "summary": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth.",
+    "summary_short": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth.",
+    "content": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth. Et cette fois, les (…)",
+    "paragraphs": [
+      "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth. Et cette fois, les (…)"
+    ],
+    "key_points": [
+      "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth."
+    ],
+    "telegram_summary": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth.",
+    "link": "https://www.footmercato.net/a4542635352989175597-arsenal-arteta-felicite-ses-joueurs",
+    "source_url": "https://www.footmercato.net/a4542635352989175597-arsenal-arteta-felicite-ses-joueurs",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f0551c93fa1e550",
+    "published": "2026-12-13T20:22:50+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2526fist.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2526fist.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50770648",
+      "url": "https://www.espn.com/soccer/story/_/id/50770648/mikel-arteta-arsenal-bournemouth-premier-league",
+      "published": "2026-12-13T17:47:47Z",
+      "score": 0.2,
+      "matched_terms": [
+        "arsenal",
+        "arteta"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "8d36bef306df3fe3",
     "title": "Sénégal : la CAN, Thiaw ne regrette rien",
     "summary": "Finalement déclaré vainqueur par le TAS, dix mois après sa victoire sur le terrain contre le Maroc (1-0, ap), le Sénégal est et demeurera le champion ......",
@@ -121,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -420,7 +480,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -601,7 +661,7 @@
   },
   {
     "slug": "87d73008bb52c9de",
-    "title": "Mondial U17: le Sénégal termine sur le podium en battant la France",
+    "title": "Mondial U17: le Sénégal termine sur le podium après sa victoire contre la France",
     "summary": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
     "summary_short": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
     "content": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
@@ -633,68 +693,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "518c21ca44db0b05",
-    "title": "Premier League : Arsenal rebondit et écrase Bournemouth, Brighton passe 3e",
-    "summary": "Arsenal sort la tête du guidon. Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)",
-    "summary_short": "Arsenal sort la tête du guidon. Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)",
-    "content": "Arsenal sort la tête du guidon. Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)",
-    "paragraphs": [
-      "Arsenal sort la tête du guidon. Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)"
-    ],
-    "key_points": [
-      "Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)"
-    ],
-    "telegram_summary": "Arsenal sort la tête du guidon. Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)",
-    "link": "https://www.footmercato.net/a5337022193417461062-premier-league-arsenal-rebondit-et-ecrase-bournemouth-brighton-passe-3e",
-    "source_url": "https://www.footmercato.net/a5337022193417461062-premier-league-arsenal-rebondit-et-ecrase-bournemouth-brighton-passe-3e",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=518c21ca44db0b05",
-    "published": "2026-12-13T15:57:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour826223-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour826223-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50744502",
-      "url": "https://www.espn.com/soccer/story/_/id/50744502/premier-league-live-updates-arsenal-bournemouth",
-      "published": "2026-12-13T16:31:17Z",
-      "score": 0.308,
-      "matched_terms": [
-        "arsenal",
-        "bournemouth",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "3c83db416c42016d",
@@ -750,7 +748,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -792,41 +790,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "a088a8f75e906a1f",
-    "title": "L'équipe de France fixée sur son sort après le tirage du Mondial féminin 2027",
-    "summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-    "summary_short": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-    "content": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin. Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun.",
-    "paragraphs": [
-      "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin. Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun."
-    ],
-    "key_points": [
-      "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-      "Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun."
-    ],
-    "telegram_summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a088a8f75e906a1f",
-    "published": "2026-12-12T10:36:39+00:00",
-    "image": "https://s.france24.com/media/display/9eb172b6-f5e3-11f1-9155-f7e012e49acf/w:1024/p:16x9/J24-World-Cup-trophy.jpg",
-    "source_image": "https://s.france24.com/media/display/9eb172b6-f5e3-11f1-9155-f7e012e49acf/w:1024/p:16x9/J24-World-Cup-trophy.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "3ecea07487accae0",
@@ -899,41 +862,6 @@
     "quality_score": 82
   },
   {
-    "slug": "4d7da4e363424113",
-    "title": "Hugo Lloris, capitaine des Bleus lors du deuxième titre mondial, met fin à sa carrière",
-    "summary": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
-    "summary_short": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
-    "content": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans. Après trois dernières saisons avec le Los Angeles FC, le néo-retraité souhaite désormais se consacrer davantage à sa famille.",
-    "paragraphs": [
-      "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans. Après trois dernières saisons avec le Los Angeles FC, le néo-retraité souhaite désormais se consacrer davantage à sa famille."
-    ],
-    "key_points": [
-      "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
-      "Après trois dernières saisons avec le Los Angeles FC, le néo-retraité souhaite désormais se consacrer davantage à sa famille."
-    ],
-    "telegram_summary": "Champion du monde en 2018 et finaliste du Mondial-2022, leader \"tranquille\" et \"fiable\", l'ancien capitaine des Bleus Hugo Lloris a annoncé, vendredi, sa retraite, à bientôt 40 ans.",
-    "link": "https://www.france24.com/fr/sports/20261211-hugo-lloris-capitaine-des-bleus-lors-du-deuxi%C3%A8me-titre-mondial-met-fin-%C3%A0-sa-carri%C3%A8re",
-    "source_url": "https://www.france24.com/fr/sports/20261211-hugo-lloris-capitaine-des-bleus-lors-du-deuxi%C3%A8me-titre-mondial-met-fin-%C3%A0-sa-carri%C3%A8re",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d7da4e363424113",
-    "published": "2026-12-11T19:17:35+00:00",
-    "image": "https://s.france24.com/media/display/81138bba-0fb2-11e9-915a-005056bff430/w:1024/p:16x9/hugo-lloris-110718_0.jpeg",
-    "source_image": "https://s.france24.com/media/display/81138bba-0fb2-11e9-915a-005056bff430/w:1024/p:16x9/hugo-lloris-110718_0.jpeg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
-  },
-  {
     "slug": "077e53bab486dd0b",
     "title": "Le Café des Sports : le Real Madrid est sur une bonne dynamique",
     "summary": "Le Café des Sports – vendredi 11 décembre 2026. Direct à 16h10 TU / 17h10 à Paris sur RFI. En direct sur YouTube Live et Facebook Live.",
@@ -987,83 +915,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
-  },
-  {
-    "slug": "5dd3cae2290848dc",
-    "title": "Coupe du monde féminine 2027 : le tirage au sort se prépare au Brésil",
-    "summary": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
-    "summary_short": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
-    "content": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages. Le point avec Benoît Perrochais.",
-    "paragraphs": [
-      "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages. Le point avec Benoît Perrochais."
-    ],
-    "key_points": [
-      "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil.",
-      "Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages."
-    ],
-    "telegram_summary": "Le tirage au sort de la Coupe du monde féminine 2027 doit déterminer la composition des groupes du tournoi organisé au Brésil. Sur les 32 équipes attendues, 29 sont déjà qualifiées, tandis que trois dernières places seront attribuées à l’issue des barrages.",
-    "link": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
-    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261211-coupe-du-monde-f%C3%A9minine-2027-le-tirage-au-sort-se-pr%C3%A9pare-au-br%C3%A9sil",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5dd3cae2290848dc",
-    "published": "2026-12-11T16:22:10+00:00",
-    "image": "https://s.france24.com/media/display/2d607ab8-f579-11f1-9c4d-efe0e62d6892/w:1024/p:16x9/FR-20261211-161212-161534-CS-01.jpg",
-    "source_image": "https://s.france24.com/media/display/2d607ab8-f579-11f1-9c4d-efe0e62d6892/w:1024/p:16x9/FR-20261211-161212-161534-CS-01.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
-  },
-  {
-    "slug": "178b235b9e3bad6a",
-    "title": "La CAN 2027 s'ouvrira avec trois cérémonies, au Kenya, en Tanzanie et en Ouganda",
-    "summary": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
-    "summary_short": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
-    "content": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
-    "paragraphs": [
-      "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet."
-    ],
-    "key_points": [
-      "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents.",
-      "Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet."
-    ],
-    "telegram_summary": "Pour la première fois dans l'histoire de la Coupe d'Afrique des nations, la cérémonie d'ouverture aura lieu dans trois pays différents. Le Kenya, la Tanzanie et l’Ouganda vont chacun avoir le droit de célébrer le début de l'édition 2027, qui se déroulera du 19 juin au 17 juillet.",
-    "link": "https://www.france24.com/fr/sports/20261211-can-2027-premi%C3%A8re-trois-ceremonies-ouverture-kenya-ouganda-tanzanie-coupe-afrique-nations",
-    "source_url": "https://www.france24.com/fr/sports/20261211-can-2027-premi%C3%A8re-trois-ceremonies-ouverture-kenya-ouganda-tanzanie-coupe-afrique-nations",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=178b235b9e3bad6a",
-    "published": "2026-12-11T12:37:00+00:00",
-    "image": "https://s.france24.com/media/display/5af48492-f55b-11f1-a9a5-efe0e62d6892/w:1024/p:16x9/AP25355833118830.jpg",
-    "source_image": "https://s.france24.com/media/display/5af48492-f55b-11f1-a9a5-efe0e62d6892/w:1024/p:16x9/AP25355833118830.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "edd023acd758ebfa",
@@ -1101,42 +959,245 @@
     "quality_score": 90
   },
   {
-    "slug": "831c476d3f7e9bf6",
-    "title": "Un jeudi sans défaite qui profite à l’indice UEFA français",
-    "summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
-    "summary_short": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
-    "content": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1). En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal.",
+    "slug": "1a9e8d97f71f0cb3",
+    "title": "Coupe Gambardella : Tous les résultats du premier tour fédéral",
+    "summary": "Les résultats du premier tour fédéral de la Coupe Gambardella.",
+    "summary_short": "Les résultats du premier tour fédéral de la Coupe Gambardella.",
+    "content": "Les résultats du premier tour fédéral de la Coupe Gambardella.",
     "paragraphs": [
-      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
-      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2). Ces résultats permettent à la France de consolider sa 5e place à l’indice UEFA et de creuser l’écart avec le Portugal."
+      "Les résultats du premier tour fédéral de la Coupe Gambardella."
     ],
     "key_points": [
-      "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus.",
-      "En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1).",
-      "Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
-      "En Ligue Conférence, Monaco (1er) a arraché le nul à Brighton (2-2)."
+      "Les résultats du premier tour fédéral de la Coupe Gambardella."
     ],
-    "telegram_summary": "Les quatre clubs français engagés en Coupes d’Europe jeudi sont restés invaincus. En Ligue Europa, Marseille (24e) a concédé le nul face au Celta Vigo (1-1). Lyon (18e) a également partagé les points avec l’Union Saint-Gilloise (2-2), tandis que Rennes (17e) a, de son côté, renversé le Dinamo Zagreb (2-1).",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261211-un-jeudi-sans-d%C3%A9faite-qui-profite-%C3%A0-l-indice-uefa-fran%C3%A7ais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=831c476d3f7e9bf6",
-    "published": "2026-12-11T09:19:31+00:00",
-    "image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
-    "source_image": "https://s.france24.com/media/display/af19d7fa-f50d-11f1-8efa-f7e012e49acf/w:1024/p:16x9/om1-1.jpg",
+    "telegram_summary": "Les résultats du premier tour fédéral de la Coupe Gambardella.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-gambardella-tous-les-resultats-du-premier-tour-federal-549051.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-gambardella-tous-les-resultats-du-premier-tour-federal-549051.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a9e8d97f71f0cb3",
+    "published": "2026-12-13T20:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240118140525-6998.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240118140525-6998.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
+    "source": "MadeInFoot",
+    "source_priority": 88,
     "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "France 24"
+      "MadeInFoot"
     ],
-    "quality_score": 83
+    "quality_score": 88
+  },
+  {
+    "slug": "962d0e9ef9241f7b",
+    "title": "Stade Rennais : Sébastien Tambouret met Walid Regragui dans l’embarras",
+    "summary": "En battant Monaco ce dimanche (4-2), Sébastien Tambouret a achevé son intérim avec une troisième victoire consécutive. L’habituel coach de la réserve rennaise semblait avoir obtenu l’adhésion de son (…)",
+    "summary_short": "En battant Monaco ce dimanche (4-2), Sébastien Tambouret a achevé son intérim avec une troisième victoire consécutive. L’habituel coach de la réserve rennaise semblait avoir obtenu l’adhésion de son (…)",
+    "content": "En battant Monaco ce dimanche (4-2), Sébastien Tambouret a achevé son intérim avec une troisième victoire consécutive. L’habituel coach de la réserve rennaise semblait avoir obtenu l’adhésion de son (…)",
+    "paragraphs": [
+      "En battant Monaco ce dimanche (4-2), Sébastien Tambouret a achevé son intérim avec une troisième victoire consécutive. L’habituel coach de la réserve rennaise semblait avoir obtenu l’adhésion de son (…)"
+    ],
+    "key_points": [
+      "En battant Monaco ce dimanche (4-2), Sébastien Tambouret a achevé son intérim avec une troisième victoire consécutive.",
+      "L’habituel coach de la réserve rennaise semblait avoir obtenu l’adhésion de son (…)"
+    ],
+    "telegram_summary": "En battant Monaco ce dimanche (4-2), Sébastien Tambouret a achevé son intérim avec une troisième victoire consécutive. L’habituel coach de la réserve rennaise semblait avoir obtenu l’adhésion de son (…)",
+    "link": "https://www.footmercato.net/a2185446402384350106-stade-rennais-sebastien-tambouret-met-walid-regragui-dans-lembarras",
+    "source_url": "https://www.footmercato.net/a2185446402384350106-stade-rennais-sebastien-tambouret-met-walid-regragui-dans-lembarras",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=962d0e9ef9241f7b",
+    "published": "2026-12-13T20:34:55+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2024-03-27t101945-399.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2024-03-27t101945-399.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "fb8c71b7ed0ef583",
+    "title": "L1 : la belle égalisation d’Athekame face à l’OM",
+    "summary": "C’est un Olympico animé qui se tient ce soir, avec deux buts avant la demi-heure de jeu. Amine Gouiri a ouvert la marque, après un beau pressing collectif et une frappe croisée qui a fait mouche.",
+    "summary_short": "C’est un Olympico animé qui se tient ce soir, avec deux buts avant la demi-heure de jeu. Amine Gouiri a ouvert la marque, après un beau pressing collectif et une frappe croisée qui a fait mouche.",
+    "content": "C’est un Olympico animé qui se tient ce soir, avec deux buts avant la demi-heure de jeu. Amine Gouiri a ouvert la marque, après un beau pressing collectif et une frappe croisée qui a fait mouche. Mais (…)",
+    "paragraphs": [
+      "C’est un Olympico animé qui se tient ce soir, avec deux buts avant la demi-heure de jeu. Amine Gouiri a ouvert la marque, après un beau pressing collectif et une frappe croisée qui a fait mouche. Mais (…)"
+    ],
+    "key_points": [
+      "C’est un Olympico animé qui se tient ce soir, avec deux buts avant la demi-heure de jeu.",
+      "Amine Gouiri a ouvert la marque, après un beau pressing collectif et une frappe croisée qui a fait mouche."
+    ],
+    "telegram_summary": "C’est un Olympico animé qui se tient ce soir, avec deux buts avant la demi-heure de jeu. Amine Gouiri a ouvert la marque, après un beau pressing collectif et une frappe croisée qui a fait mouche.",
+    "link": "https://www.footmercato.net/a8257934435844486272-l1-la-belle-egalisation-dathekame-face-a-lom",
+    "source_url": "https://www.footmercato.net/a8257934435844486272-l1-la-belle-egalisation-dathekame-face-a-lom",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb8c71b7ed0ef583",
+    "published": "2026-12-13T20:33:43+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zachary-athekame.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zachary-athekame.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1077feabc27620c4",
+    "title": "Ligue 1 : OL - OM : Amine Gouiri s'offre déjà un doublé et l'OM mène au Groupama Stadium ! (vidéos)",
+    "summary": "Ce dimanche 13 décembre, au Groupama Stadium, l'Olympico entre l'OL et l'OM est parti très fort ! Amine Gouiri a ouvert le score à la 19ème minute, mais Zachary Athekame a égalisé huit minutes plus…",
+    "summary_short": "Ce dimanche 13 décembre, au Groupama Stadium, l'Olympico entre l'OL et l'OM est parti très fort ! Amine Gouiri a ouvert le score à la 19ème minute, mais Zachary Athekame a égalisé huit minutes plus…",
+    "content": "Ce dimanche 13 décembre, au Groupama Stadium, l'Olympico entre l'OL et l'OM est parti très fort ! Amine Gouiri a ouvert le score à la 19ème minute, mais Zachary Athekame a égalisé huit minutes plus…",
+    "paragraphs": [
+      "Ce dimanche 13 décembre, au Groupama Stadium, l'Olympico entre l'OL et l'OM est parti très fort ! Amine Gouiri a ouvert le score à la 19ème minute, mais Zachary Athekame a égalisé huit minutes plus…"
+    ],
+    "key_points": [
+      "Ce dimanche 13 décembre, au Groupama Stadium, l'Olympico entre l'OL et l'OM est parti très fort !",
+      "Amine Gouiri a ouvert le score à la 19ème minute, mais Zachary Athekame a égalisé huit minutes plus…"
+    ],
+    "telegram_summary": "Ce dimanche 13 décembre, au Groupama Stadium, l'Olympico entre l'OL et l'OM est parti très fort ! Amine Gouiri a ouvert le score à la 19ème minute, mais Zachary Athekame a égalisé huit minutes plus…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-ol-om-amine-gouiri-s-offre-deja-un-double-et-l-om-mene-au-groupama-stadium-videos-549052.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-ol-om-amine-gouiri-s-offre-deja-un-double-et-l-om-mene-au-groupama-stadium-videos-549052.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1077feabc27620c4",
+    "published": "2026-12-13T20:32:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260906234238-9101.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260906234238-9101.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4c9dcc44e90f40a9",
+    "title": "Kane wins inaugural Men's Footballer of the Year award",
+    "summary": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+    "summary_short": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+    "content": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+    "paragraphs": [
+      "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards."
+    ],
+    "key_points": [
+      "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards."
+    ],
+    "telegram_summary": "After an incredible year for England and Bayern Munich, Harry Kane wins the inaugural Men's Footballer of the Year at 2026 BBC Sports Personality of the Year awards.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/crvg2yeplx2wo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c9dcc44e90f40a9",
+    "published": "2026-12-13T20:21:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30f7/live/929412d0-f72e-11f1-a177-cdd300155b36.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/30f7/live/929412d0-f72e-11f1-a177-cdd300155b36.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "31e559ae22d50f99",
+    "title": "Manchester City plus fort avec Cherki ? Ce que les chiffres disent",
+    "summary": "Le meneur de jeu formé à l'OL traverse une période délicate à Manchester City où il semble s'être brouillé avec Maresca.",
+    "summary_short": "Le meneur de jeu formé à l'OL traverse une période délicate à Manchester City où il semble s'être brouillé avec Maresca.",
+    "content": "Le meneur de jeu formé à l'OL traverse une période délicate à Manchester City où il semble s'être brouillé avec Maresca.",
+    "paragraphs": [
+      "Le meneur de jeu formé à l'OL traverse une période délicate à Manchester City où il semble s'être brouillé avec Maresca."
+    ],
+    "key_points": [
+      "Le meneur de jeu formé à l'OL traverse une période délicate à Manchester City où il semble s'être brouillé avec Maresca."
+    ],
+    "telegram_summary": "Le meneur de jeu formé à l'OL traverse une période délicate à Manchester City où il semble s'être brouillé avec Maresca.",
+    "link": "https://www.onzemondial.com/premier-league/manchester-city-plus-fort-avec-cherki-ce-que-les-chiffres-disent-1015132",
+    "source_url": "https://www.onzemondial.com/premier-league/manchester-city-plus-fort-avec-cherki-ce-que-les-chiffres-disent-1015132",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31e559ae22d50f99",
+    "published": "2026-12-13T20:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015132/412572/1200-L-manchester-city-plus-fort-avec-cherki-ce-que-les-chiffres-disent.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015132/412572/1200-L-manchester-city-plus-fort-avec-cherki-ce-que-les-chiffres-disent.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "984a5cc22da65910",
+    "title": "Kane is crowned BBC's Sports Personality of the Year",
+    "summary": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+    "summary_short": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+    "content": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+    "paragraphs": [
+      "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third."
+    ],
+    "key_points": [
+      "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third."
+    ],
+    "telegram_summary": "England captain Harry Kane ends the year with another award, as he's crowned BBC Sports Personality of the Year 2026, with British sprinter Amy Hunt in second and Team GB's skeleton racer Matt Weston in third.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cwz0kz3gjlp5o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=984a5cc22da65910",
+    "published": "2026-12-13T20:11:30+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d81c/live/7090d6e0-f72f-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d81c/live/7090d6e0-f72f-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "cce79688b1e4b0e0",
@@ -1275,6 +1336,40 @@
     "quality_score": 80
   },
   {
+    "slug": "cb35bae4e0631115",
+    "title": "Villa thrashing can't define Coventry - Lampard",
+    "summary": "Coventry City head coach Frank Lampard says he side's 6-0 loss to Aston Villa can't define the rest of the season.",
+    "summary_short": "Coventry City head coach Frank Lampard says he side's 6-0 loss to Aston Villa can't define the rest of the season.",
+    "content": "Coventry City head coach Frank Lampard says he side's 6-0 loss to Aston Villa can't define the rest of the season.",
+    "paragraphs": [
+      "Coventry City head coach Frank Lampard says he side's 6-0 loss to Aston Villa can't define the rest of the season."
+    ],
+    "key_points": [
+      "Coventry City head coach Frank Lampard says he side's 6-0 loss to Aston Villa can't define the rest of the season."
+    ],
+    "telegram_summary": "Coventry City head coach Frank Lampard says he side's 6-0 loss to Aston Villa can't define the rest of the season.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c9x2e310l2pno?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c9x2e310l2pno?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb35bae4e0631115",
+    "published": "2026-12-13T19:44:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e301/live/f53e6140-f726-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e301/live/f53e6140-f726-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "077c5e885ef87a78",
     "title": "Kane wins BBC Sports Personality of the Year 2026",
     "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
@@ -1291,8 +1386,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=077c5e885ef87a78",
     "published": "2026-12-13T19:42:44+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ac6/live/2e7d4040-f72f-11f1-ac9a-e18c64ac7917.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7ac6/live/2e7d4040-f72f-11f1-ac9a-e18c64ac7917.png",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8d8b/live/315beed0-f732-11f1-9ee2-43aa62252482.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1398,7 +1493,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1490,7 +1585,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1656,7 +1751,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T20:10:22.427737+00:00"
+      "checked_at": "2026-12-13T20:40:15.198924+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1969,40 +2064,6 @@
     "quality_score": 80
   },
   {
-    "slug": "9171f70e7fbcc8ab",
-    "title": "Régalade au Roazhon Park ! - Débrief et NOTES des joueurs (Rennes 4-2 Monaco)",
-    "summary": "Semaine de rêve pour les Bretons. Au terme d'une rencontre tout simplement exquise, le Stade Rennais a confirmé son excellente forme ...",
-    "summary_short": "Semaine de rêve pour les Bretons. Au terme d'une rencontre tout simplement exquise, le Stade Rennais a confirmé son excellente forme ...",
-    "content": "Semaine de rêve pour les Bretons. Au terme d'une rencontre tout simplement exquise, le Stade Rennais a confirmé son excellente forme ...",
-    "paragraphs": [
-      "Semaine de rêve pour les Bretons. Au terme d'une rencontre tout simplement exquise, le Stade Rennais a confirmé son excellente forme ..."
-    ],
-    "key_points": [
-      "Au terme d'une rencontre tout simplement exquise, le Stade Rennais a confirmé son excellente forme ..."
-    ],
-    "telegram_summary": "Semaine de rêve pour les Bretons. Au terme d'une rencontre tout simplement exquise, le Stade Rennais a confirmé son excellente forme ...",
-    "link": "https://m.maxifoot.fr/football/article-66854.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66854.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9171f70e7fbcc8ab",
-    "published": "2026-12-13T18:10:13+00:00",
-    "image": "https://photo.maxifoot.fr/lepaul-rennes-joie-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/lepaul-rennes-joie-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "afc50dd2f6cbc6cf",
     "title": "Le Tissier scores at both ends as Man Utd held by Brighton",
     "summary": "Manchester United captain Maya le Tissier scores at both ends of the pitch as her side miss the chance to go third in the Women's Super League in a draw with Brighton & Hove Albion.",
@@ -2207,74 +2268,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "dab35b24da6863ef",
-    "title": "Rennes : prêté en Liga, Zabiri qui affole les compteurs et se bat avec Raphinha et Mbappé",
-    "summary": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
-    "summary_short": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
-    "content": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
-    "paragraphs": [
-      "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs."
-    ],
-    "key_points": [
-      "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs."
-    ],
-    "telegram_summary": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
-    "link": "https://www.onzemondial.com/liga/rennes-prete-en-liga-zabiri-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbappe-1015097",
-    "source_url": "https://www.onzemondial.com/liga/rennes-prete-en-liga-zabiri-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbappe-1015097",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dab35b24da6863ef",
-    "published": "2026-12-13T16:58:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015097/412563/1200-L-rennes-prt-en-liga-zabiri-qui-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbapp.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015097/412563/1200-L-rennes-prt-en-liga-zabiri-qui-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbapp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "f91ca7f6a6813ce2",
-    "title": "L’Espagne avait ciblé Jules Koundé pour la demi contre la France",
-    "summary": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
-    "summary_short": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
-    "content": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
-    "paragraphs": [
-      "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)"
-    ],
-    "key_points": [
-      "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026.",
-      "Couronnée, la Roja avait laissé, (…)"
-    ],
-    "telegram_summary": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
-    "link": "https://www.footmercato.net/a6224603074433065581-lespagne-avait-cible-jules-kounde-pour-la-demi-contre-la-france",
-    "source_url": "https://www.footmercato.net/a6224603074433065581-lespagne-avait-cible-jules-kounde-pour-la-demi-contre-la-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f91ca7f6a6813ce2",
-    "published": "2026-12-13T16:55:10+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jules-kounde-2026.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jules-kounde-2026.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
