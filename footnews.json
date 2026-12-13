@@ -1,5 +1,39 @@
 [
   {
+    "slug": "cf2181a7d45619ba",
+    "title": "Ligue 1 : FC Lorient - LOSC : les compos probables",
+    "summary": "Découvrez les compositions probables du match entre le FC Lorient et le LOSC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "summary_short": "Découvrez les compositions probables du match entre le FC Lorient et le LOSC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "content": "Découvrez les compositions probables du match entre le FC Lorient et le LOSC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du match entre le FC Lorient et le LOSC (J14 Ligue 1), prévu ce dimanche 13 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du match entre le FC Lorient et le LOSC (J14 Ligue 1), prévu ce dimanche 13 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du match entre le FC Lorient et le LOSC (J14 Ligue 1), prévu ce dimanche 13 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-fc-lorient-losc-les-compos-probables-548987.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-fc-lorient-losc-les-compos-probables-548987.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf2181a7d45619ba",
+    "published": "2026-12-13T08:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261125224931-7278.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261125224931-7278.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "30b0dddf7113bbde",
     "title": "Ligue 1 : Stade Rennais - AS Monaco : les compos probables",
     "summary": "Découvrez les compositions probables du match entre le Stade Rennais et l'AS Monaco (J14 Ligue 1), prévu ce dimanche 13 décembre.",
@@ -142,40 +176,6 @@
     "quality_score": 80
   },
   {
-    "slug": "599565b14e478f24",
-    "title": "Should Liverpool be concerned about a lack of goals at home?",
-    "summary": "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League.",
-    "summary_short": "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League.",
-    "content": "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League.",
-    "paragraphs": [
-      "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League."
-    ],
-    "key_points": [
-      "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League."
-    ],
-    "telegram_summary": "Speaking on Match of the Day, Thomas Hitzlsperger discusses whether Liverpool should be concerned about their home form after another match in which they failed to score at Anfield in the Premier League.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmzx9eq01kv4o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=599565b14e478f24",
-    "published": "2026-12-13T00:08:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e96/live/cf315290-f687-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4e96/live/cf315290-f687-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "2412f689d7d5085e",
     "title": "Chelsea : Morgan Rogers explique sa célébration polémique avec Cole Palmer",
     "summary": "Cet après-midi, Manchester City et Chelsea nous ont offert un match nul spectaculaire (3-3). Buteur, Morgan Rogers a fait parler de lui en mimant une arrestation avec Cole Palmer pour célébrer son (…)",
@@ -234,7 +234,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -299,7 +299,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -430,47 +430,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
-  },
-  {
-    "slug": "63202e1d61d22a72",
-    "title": "Mercato Brest : Le Stade Brestois prolonge l'une de ses pépites défensives (officiel)",
-    "summary": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
-    "summary_short": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
-    "content": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
-    "paragraphs": [
-      "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…"
-    ],
-    "key_points": [
-      "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…"
-    ],
-    "telegram_summary": "Victime d'une fracture du péroné à la fin du mois de septembre dernier, Raphaël Le Guen, qui se rapproche malgré tout d'un retour à la compétition, vient de prolonger son contrat avec le Stade…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-brest-le-stade-brestois-prolonge-l-une-de-ses-pepites-defensives-officiel-548963.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-brest-le-stade-brestois-prolonge-l-une-de-ses-pepites-defensives-officiel-548963.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63202e1d61d22a72",
-    "published": "2026-12-12T20:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220701-5664.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220701-5664.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "da34c34eeadfc2ef",
@@ -563,47 +529,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "e2e4abbeb13e0ef7",
-    "title": "Liverpool : le mea culpa brutal d’Arne Slot sur le départ de Luis Díaz au Bayern",
-    "summary": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
-    "summary_short": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
-    "content": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
-    "paragraphs": [
-      "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)"
-    ],
-    "key_points": [
-      "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)"
-    ],
-    "telegram_summary": "Passé sur le banc de Liverpool avant d’être remercié au terme d’un exercice particulièrement éprouvant, malgré un titre de champion de Premier League décroché la saison précédente, Arne Slot a livré (…)",
-    "link": "https://www.footmercato.net/a2049867057342373704-liverpool-le-mea-culpa-brutal-darne-slot-sur-le-depart-de-luis-diaz-au-bayern",
-    "source_url": "https://www.footmercato.net/a2049867057342373704-liverpool-le-mea-culpa-brutal-darne-slot-sur-le-depart-de-luis-diaz-au-bayern",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e2e4abbeb13e0ef7",
-    "published": "2026-12-12T19:32:33+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arne-slot-2526-4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arne-slot-2526-4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "a088a8f75e906a1f",
@@ -799,7 +731,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1057,6 +989,74 @@
     "quality_score": 83
   },
   {
+    "slug": "a90f925f2b44969b",
+    "title": "Ligue 1 : Florian Thauvin sur les traces du record de passes décisives d’Angel Di Maria",
+    "summary": "Florian Thauvin peut légitimement rêver de faire tomber le record historique de passes décisives en Ligue 1, détenu par Ángel Di María avec 18 unités lors de la saison 2015-2016. Déjà en feu mercredi (…)",
+    "summary_short": "Florian Thauvin peut légitimement rêver de faire tomber le record historique de passes décisives en Ligue 1, détenu par Ángel Di María avec 18 unités lors de la saison 2015-2016. Déjà en feu mercredi (…)",
+    "content": "Florian Thauvin peut légitimement rêver de faire tomber le record historique de passes décisives en Ligue 1, détenu par Ángel Di María avec 18 unités lors de la saison 2015-2016. Déjà en feu mercredi (…)",
+    "paragraphs": [
+      "Florian Thauvin peut légitimement rêver de faire tomber le record historique de passes décisives en Ligue 1, détenu par Ángel Di María avec 18 unités lors de la saison 2015-2016. Déjà en feu mercredi (…)"
+    ],
+    "key_points": [
+      "Florian Thauvin peut légitimement rêver de faire tomber le record historique de passes décisives en Ligue 1, détenu par Ángel Di María avec 18 unités lors de la saison 2015-2016."
+    ],
+    "telegram_summary": "Florian Thauvin peut légitimement rêver de faire tomber le record historique de passes décisives en Ligue 1, détenu par Ángel Di María avec 18 unités lors de la saison 2015-2016. Déjà en feu mercredi (…)",
+    "link": "https://www.footmercato.net/a2770011575378002137-ligue-1-florian-thauvin-sur-les-traces-du-record-de-passes-decisives-dangel-di-maria",
+    "source_url": "https://www.footmercato.net/a2770011575378002137-ligue-1-florian-thauvin-sur-les-traces-du-record-de-passes-decisives-dangel-di-maria",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a90f925f2b44969b",
+    "published": "2026-12-13T08:09:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824654-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo824654-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "88be79d4081a03f1",
+    "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
+    "summary": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+    "summary_short": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+    "content": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+    "paragraphs": [
+      "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too."
+    ],
+    "key_points": [
+      "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too."
+    ],
+    "telegram_summary": "BBC Sport columnist Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists, sometimes they have to be politicians and peacemakers too.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88be79d4081a03f1",
+    "published": "2026-12-13T07:39:01+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5502/live/86ba6420-f4bb-11f1-adce-d13ac0b54061.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5502/live/86ba6420-f4bb-11f1-adce-d13ac0b54061.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "89d6c8cc887cb45d",
     "title": "Real Madrid : le message puissant de José Mourinho sur la situation de Vinicius Jr",
     "summary": "Alors que Vinícius Júnior a perdu sa place de titulaire indiscutable acquise de haute lutte ces dernières années, notamment au profit de Yan Diomandé, le Real Madrid reste sur une démonstration en (…)",
@@ -1109,7 +1109,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1303,7 +1303,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2231,7 +2231,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T07:40:46.664430+00:00"
+      "checked_at": "2026-12-13T08:10:07.232494+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
