@@ -205,66 +205,6 @@
     "quality_score": 88
   },
   {
-    "slug": "3f0551c93fa1e550",
-    "title": "Arsenal : Arteta félicite ses joueurs",
-    "summary": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth.",
-    "summary_short": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth.",
-    "content": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth. Et cette fois, les (…)",
-    "paragraphs": [
-      "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth. Et cette fois, les (…)"
-    ],
-    "key_points": [
-      "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth."
-    ],
-    "telegram_summary": "Sèchement battu par le Real Madrid cette semaine en Ligue des Champions, Arsenal retrouvait l’Emirates Stadium ce dimanche pour la 15e journée de Premier League, face à Bournemouth.",
-    "link": "https://www.footmercato.net/a4542635352989175597-arsenal-arteta-felicite-ses-joueurs",
-    "source_url": "https://www.footmercato.net/a4542635352989175597-arsenal-arteta-felicite-ses-joueurs",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f0551c93fa1e550",
-    "published": "2026-12-13T20:22:50+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2526fist.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mikel-arteta-2526fist.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50770648",
-      "url": "https://www.espn.com/soccer/story/_/id/50770648/mikel-arteta-arsenal-bournemouth-premier-league",
-      "published": "2026-12-13T17:47:47Z",
-      "score": 0.2,
-      "matched_terms": [
-        "arsenal",
-        "arteta"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "42f27a4b9edbcea9",
     "title": "Maroc - Sénégal : pas de regrets pour Niakhaté avant le choc face à l'OM",
     "summary": "Le défenseur central sénégalais est revenu sur la dernière finale de la CAN qui s'est terminé dans la confusion la plus totale.",
@@ -422,7 +362,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -665,7 +605,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -851,6 +791,108 @@
     "quality_score": 85
   },
   {
+    "slug": "a5dad09f0afaca39",
+    "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+    "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+    "summary_short": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+    "content": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+    "paragraphs": [
+      "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day."
+    ],
+    "key_points": [
+      "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day."
+    ],
+    "telegram_summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5dad09f0afaca39",
+    "published": "2026-12-13T23:23:53+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33a7/live/bdb57300-f747-11f1-b2c3-0597e7915f29.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/33a7/live/bdb57300-f747-11f1-b2c3-0597e7915f29.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "cda2bc66e937eb98",
+    "title": "OM : Bruno Genesio encense CJ Egan-Riley",
+    "summary": "Vainqueur de l’Olympico sur la pelouse de l’Olympique Lyonnais (2-1) ce dimanche soir, l’Olympique de Marseille poursuit son redressement sous les ordres de Bruno Genesio. Et parmi les joueurs qui (…)",
+    "summary_short": "Vainqueur de l’Olympico sur la pelouse de l’Olympique Lyonnais (2-1) ce dimanche soir, l’Olympique de Marseille poursuit son redressement sous les ordres de Bruno Genesio. Et parmi les joueurs qui (…)",
+    "content": "Vainqueur de l’Olympico sur la pelouse de l’Olympique Lyonnais (2-1) ce dimanche soir, l’Olympique de Marseille poursuit son redressement sous les ordres de Bruno Genesio. Et parmi les joueurs qui (…)",
+    "paragraphs": [
+      "Vainqueur de l’Olympico sur la pelouse de l’Olympique Lyonnais (2-1) ce dimanche soir, l’Olympique de Marseille poursuit son redressement sous les ordres de Bruno Genesio. Et parmi les joueurs qui (…)"
+    ],
+    "key_points": [
+      "Vainqueur de l’Olympico sur la pelouse de l’Olympique Lyonnais (2-1) ce dimanche soir, l’Olympique de Marseille poursuit son redressement sous les ordres de Bruno Genesio."
+    ],
+    "telegram_summary": "Vainqueur de l’Olympico sur la pelouse de l’Olympique Lyonnais (2-1) ce dimanche soir, l’Olympique de Marseille poursuit son redressement sous les ordres de Bruno Genesio. Et parmi les joueurs qui (…)",
+    "link": "https://www.footmercato.net/a4015438186018621687-om-bruno-genesio-encense-cj-egan-riley",
+    "source_url": "https://www.footmercato.net/a4015438186018621687-om-bruno-genesio-encense-cj-egan-riley",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cda2bc66e937eb98",
+    "published": "2026-12-13T23:19:08+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten105598-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten105598-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "3b6a2bffe3d5a1e9",
+    "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+    "summary": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+    "summary_short": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+    "content": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+    "paragraphs": [
+      "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues."
+    ],
+    "key_points": [
+      "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues."
+    ],
+    "telegram_summary": "Match of the Day pundit Danny Murphy explains why he is confident Aston Villa's new-look team will improve dramatically as the season continues.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b6a2bffe3d5a1e9",
+    "published": "2026-12-13T23:19:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36ab/live/f08e5cd0-f71d-11f1-a177-cdd300155b36.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/36ab/live/f08e5cd0-f71d-11f1-a177-cdd300155b36.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "8f6b77e4467ab8ef",
     "title": "Liga : José Mourinho bat le record de victoires de Pep Guardiola",
     "summary": "La large victoire du Real Madrid face à Osasuna (5-0) ce dimanche a permis à José Mourinho de s’offrir un nouveau record. Le technicien portugais a atteint la barre symbolique des 100 victoires en (…)",
@@ -888,16 +930,16 @@
   {
     "slug": "a8462e08937ae6f8",
     "title": "Sébastien Tambouret, l’intérim à la joie de l’entraîneur qui a redonné vie au Stade rennais avant Walid Regragui",
-    "summary": "Walid Regragui n'a plus qu'à se mettre dans les soyeux chaussons du coach Tambouret.",
-    "summary_short": "Walid Regragui n'a plus qu'à se mettre dans les soyeux chaussons du coach Tambouret.",
-    "content": "Walid Regragui n'a plus qu'à se mettre dans les soyeux chaussons du coach Tambouret.",
+    "summary": "Walid Regragui n’a plus qu’à se mettre dans les soyeux chaussons du coach Tambouret.",
+    "summary_short": "Walid Regragui n’a plus qu’à se mettre dans les soyeux chaussons du coach Tambouret.",
+    "content": "Walid Regragui n’a plus qu’à se mettre dans les soyeux chaussons du coach Tambouret.",
     "paragraphs": [
-      "Walid Regragui n'a plus qu'à se mettre dans les soyeux chaussons du coach Tambouret."
+      "Walid Regragui n’a plus qu’à se mettre dans les soyeux chaussons du coach Tambouret."
     ],
     "key_points": [
-      "Walid Regragui n'a plus qu'à se mettre dans les soyeux chaussons du coach Tambouret."
+      "Walid Regragui n’a plus qu’à se mettre dans les soyeux chaussons du coach Tambouret."
     ],
-    "telegram_summary": "Walid Regragui n'a plus qu'à se mettre dans les soyeux chaussons du coach Tambouret.",
+    "telegram_summary": "Walid Regragui n’a plus qu’à se mettre dans les soyeux chaussons du coach Tambouret.",
     "link": "https://www.sofoot.com/articles/sebastien-tambouret-linterim-a-la-joie-de-lentraineur-qui-a-redonne-vie-au-stade-rennais-avant-walid-regragui",
     "source_url": "https://www.sofoot.com/articles/sebastien-tambouret-linterim-a-la-joie-de-lentraineur-qui-a-redonne-vie-au-stade-rennais-avant-walid-regragui",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8462e08937ae6f8",
@@ -918,6 +960,40 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "270a54dd118d6662",
+    "title": "OM : Amine Harit savoure la victoire de l'OM dans l'Olympico face à l'OL",
+    "summary": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
+    "summary_short": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
+    "content": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
+    "paragraphs": [
+      "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance."
+    ],
+    "key_points": [
+      "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance."
+    ],
+    "telegram_summary": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-harit-savoure-la-victoire-de-l-om-dans-l-olympico-face-a-l-ol-549071.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-harit-savoure-la-victoire-de-l-om-dans-l-olympico-face-a-l-ol-549071.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=270a54dd118d6662",
+    "published": "2026-12-13T22:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026105618-1728.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026105618-1728.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "958d9e316ae2852f",
@@ -1417,7 +1493,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1482,7 +1558,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1547,7 +1623,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1709,7 +1785,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2010,7 +2086,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2073,7 +2149,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2139,7 +2215,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2268,168 +2344,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
+      "checked_at": "2026-12-13T23:39:58.175848+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "12658107bb60254d",
-    "title": "Who 'blended into the bleakness'? Player ratings for Crystal Palace v Man Utd",
-    "summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-    "summary_short": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-    "content": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-    "paragraphs": [
-      "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings"
-    ],
-    "key_points": [
-      "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings"
-    ],
-    "telegram_summary": "Crystal Palace beat Man Utd in the battle of the Premier League's bottom two - player ratings",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gnvw975nyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12658107bb60254d",
-    "published": "2026-12-13T21:01:31+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd0/live/130ac8f0-f734-11f1-8195-9b194497d3ab.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4fd0/live/130ac8f0-f734-11f1-8195-9b194497d3ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "cdb09cc3f2677b0f",
-    "title": "Real Madrid : \"L'important, c'est l'entente sur le terrain\", le secret de Mourinho pour tenir son vestiaire",
-    "summary": "Le coach madrilène est revenu en conférence de presse sur la bonne ambiance qui règne dans le vestiaire madrilène après les dernières saisons compliquées.",
-    "summary_short": "Le coach madrilène est revenu en conférence de presse sur la bonne ambiance qui règne dans le vestiaire madrilène après les dernières saisons compliquées.",
-    "content": "Le coach madrilène est revenu en conférence de presse sur la bonne ambiance qui règne dans le vestiaire madrilène après les dernières saisons compliquées.",
-    "paragraphs": [
-      "Le coach madrilène est revenu en conférence de presse sur la bonne ambiance qui règne dans le vestiaire madrilène après les dernières saisons compliquées."
-    ],
-    "key_points": [
-      "Le coach madrilène est revenu en conférence de presse sur la bonne ambiance qui règne dans le vestiaire madrilène après les dernières saisons compliquées."
-    ],
-    "telegram_summary": "Le coach madrilène est revenu en conférence de presse sur la bonne ambiance qui règne dans le vestiaire madrilène après les dernières saisons compliquées.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-limportant-cest-lentente-sur-le-terrain-le-secret-de-mourinho-pour-tenir-son-vestiaire-1015128",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-limportant-cest-lentente-sur-le-terrain-le-secret-de-mourinho-pour-tenir-son-vestiaire-1015128",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdb09cc3f2677b0f",
-    "published": "2026-12-13T21:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015128/412571/1200-L-real-madrid-l-important-c-est-l-entente-sur-le-terrain-le-secret-de-mourinho-pour-tenir-son-vestiaire.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015128/412571/1200-L-real-madrid-l-important-c-est-l-entente-sur-le-terrain-le-secret-de-mourinho-pour-tenir-son-vestiaire.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "dcae8bec37d46d03",
-    "title": "Premier League : Manchester United sombre face à Crystal Palace",
-    "summary": "Duel de mal classés ce dimanche à Selhurst Park, où Crystal Palace, lanterne rouge de Premier League avec huit points, recevait Manchester United, 19e avec seulement onze unités, à l’occasion de la (…)",
-    "summary_short": "Duel de mal classés ce dimanche à Selhurst Park, où Crystal Palace, lanterne rouge de Premier League avec huit points, recevait Manchester United, 19e avec seulement onze unités, à l’occasion de la (…)",
-    "content": "Duel de mal classés ce dimanche à Selhurst Park, où Crystal Palace, lanterne rouge de Premier League avec huit points, recevait Manchester United, 19e avec seulement onze unités, à l’occasion de la (…)",
-    "paragraphs": [
-      "Duel de mal classés ce dimanche à Selhurst Park, où Crystal Palace, lanterne rouge de Premier League avec huit points, recevait Manchester United, 19e avec seulement onze unités, à l’occasion de la (…)"
-    ],
-    "key_points": [
-      "Duel de mal classés ce dimanche à Selhurst Park, où Crystal Palace, lanterne rouge de Premier League avec huit points, recevait Manchester United, 19e avec seulement onze unités, à l’occasion de la (…)"
-    ],
-    "telegram_summary": "Duel de mal classés ce dimanche à Selhurst Park, où Crystal Palace, lanterne rouge de Premier League avec huit points, recevait Manchester United, 19e avec seulement onze unités, à l’occasion de la (…)",
-    "link": "https://www.footmercato.net/a9009421873918492518-premier-league-manchester-united-sombre-face-a-crystal-palace",
-    "source_url": "https://www.footmercato.net/a9009421873918492518-premier-league-manchester-united-sombre-face-a-crystal-palace",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dcae8bec37d46d03",
-    "published": "2026-12-13T20:53:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine508511-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine508511-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726029",
-      "url": "https://www.espn.com/soccer/story/_/id/50726029/manchester-united-champions-league-mauricio-pochettino",
-      "published": "2026-12-08T23:54:31Z",
-      "score": 0.333,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-13T23:10:02.188939+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
