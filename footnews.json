@@ -1,5 +1,40 @@
 [
   {
+    "slug": "87d73008bb52c9de",
+    "title": "Mondial U17: le Sénégal termine sur le podium en battant la France",
+    "summary": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
+    "summary_short": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
+    "content": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
+    "paragraphs": [
+      "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte."
+    ],
+    "key_points": [
+      "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17.",
+      "Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte."
+    ],
+    "telegram_summary": "Les Lionceaux de la Teranga ont dominé l’équipe de France (1-0) ce dimanche 13 décembre à Doha dans le match de la troisième place du Mondial U17. Les Sénégalais réalisent le meilleur résultat de leur histoire alors que les Français quittent la compétition par la petite porte.",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261213-mondial-u17-le-s%C3%A9n%C3%A9gal-termine-sur-le-podium-en-battant-la-france",
+    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261213-mondial-u17-le-s%C3%A9n%C3%A9gal-termine-sur-le-podium-en-battant-la-france",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87d73008bb52c9de",
+    "published": "2026-12-13T16:39:49+00:00",
+    "image": "https://s.rfi.fr/media/display/775f298e-f713-11f1-a551-af8654021c81/w:1024/p:16x9/Screenshot-2026-12-13-at-17-35-25-R%C3%A9sum%C3%A9-de-la-finale-de-bronze-Coupe-du-Monde-U-17-2026.png",
+    "source_image": "https://s.rfi.fr/media/display/775f298e-f713-11f1-a551-af8654021c81/w:1024/p:16x9/Screenshot-2026-12-13-at-17-35-25-R%C3%A9sum%C3%A9-de-la-finale-de-bronze-Coupe-du-Monde-U-17-2026.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI Afrique Foot",
+    "source_priority": 90,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI Afrique Foot"
+    ],
+    "quality_score": 90
+  },
+  {
     "slug": "518c21ca44db0b05",
     "title": "Premier League : Arsenal rebondit et écrase Bournemouth, Brighton passe 3e",
     "summary": "Arsenal sort la tête du guidon. Après six matchs sans victoire et une grosse défaite face au Real Madrid cette semaine en Ligue des Champions (2-4), les Gunners ont retrouvé le sourire en écrasant ce (…)",
@@ -32,7 +67,7 @@
       "source": "ESPN News API",
       "article_id": "50744502",
       "url": "https://www.espn.com/soccer/story/_/id/50744502/premier-league-live-updates-arsenal-bournemouth",
-      "published": "2026-12-13T15:55:06Z",
+      "published": "2026-12-13T16:31:17Z",
       "score": 0.308,
       "matched_terms": [
         "arsenal",
@@ -53,7 +88,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:10:22.075156+00:00"
+      "checked_at": "2026-12-13T16:40:40.213659+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -598,7 +633,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:10:22.075156+00:00"
+      "checked_at": "2026-12-13T16:40:40.213659+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -835,7 +870,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:10:22.075156+00:00"
+      "checked_at": "2026-12-13T16:40:40.213659+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1022,8 +1057,179 @@
     "quality_score": 86
   },
   {
+    "slug": "a2c41c7766ec64af",
+    "title": "PSG : Le groupe parisien pour la finale de la Coupe Intercontinentale face au Mamelodi Sundows FC",
+    "summary": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
+    "summary_short": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
+    "content": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
+    "paragraphs": [
+      "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale)."
+    ],
+    "key_points": [
+      "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale)."
+    ],
+    "telegram_summary": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-parisien-pour-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundows-fc-549029.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-parisien-pour-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundows-fc-549029.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2c41c7766ec64af",
+    "published": "2026-12-13T16:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620090104-9020.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620090104-9020.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "275e45ffb3c07432",
+    "title": "R1 : les Girondins assurent face à Saint-Paul-lès-Dax",
+    "summary": "Accrochés par Marmande (1-1) la semaine dernière après six victoires consécutives en championnat, les Girondins de Bordeaux ont renoué avec le succès ce dimanche à l’occasion de la 12e journée de (…)",
+    "summary_short": "Accrochés par Marmande (1-1) la semaine dernière après six victoires consécutives en championnat, les Girondins de Bordeaux ont renoué avec le succès ce dimanche à l’occasion de la 12e journée de (…)",
+    "content": "Accrochés par Marmande (1-1) la semaine dernière après six victoires consécutives en championnat, les Girondins de Bordeaux ont renoué avec le succès ce dimanche à l’occasion de la 12e journée de (…)",
+    "paragraphs": [
+      "Accrochés par Marmande (1-1) la semaine dernière après six victoires consécutives en championnat, les Girondins de Bordeaux ont renoué avec le succès ce dimanche à l’occasion de la 12e journée de (…)"
+    ],
+    "key_points": [
+      "Accrochés par Marmande (1-1) la semaine dernière après six victoires consécutives en championnat, les Girondins de Bordeaux ont renoué avec le succès ce dimanche à l’occasion de la 12e journée de (…)"
+    ],
+    "telegram_summary": "Accrochés par Marmande (1-1) la semaine dernière après six victoires consécutives en championnat, les Girondins de Bordeaux ont renoué avec le succès ce dimanche à l’occasion de la 12e journée de (…)",
+    "link": "https://www.footmercato.net/a5080090061498598538-r1-les-girondins-assurent-face-a-saint-paul-les-dax",
+    "source_url": "https://www.footmercato.net/a5080090061498598538-r1-les-girondins-assurent-face-a-saint-paul-les-dax",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=275e45ffb3c07432",
+    "published": "2026-12-13T16:29:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree542887-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree542887-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f71d175a2f8768f0",
+    "title": "11 buts dont 3 dans le temps additionnel, 3 doublés… match surréaliste entre Groningen et Feyenoord",
+    "summary": "Le public de l’Euroborg en a eu pour son argent cet après-midi. L’enceinte du FC Groningen, pensionnaire de première division néerlandaise, a été le théâtre d’un spectacle exceptionnel qui fera date (…)",
+    "summary_short": "Le public de l’Euroborg en a eu pour son argent cet après-midi. L’enceinte du FC Groningen, pensionnaire de première division néerlandaise, a été le théâtre d’un spectacle exceptionnel qui fera date (…)",
+    "content": "Le public de l’Euroborg en a eu pour son argent cet après-midi. L’enceinte du FC Groningen, pensionnaire de première division néerlandaise, a été le théâtre d’un spectacle exceptionnel qui fera date (…)",
+    "paragraphs": [
+      "Le public de l’Euroborg en a eu pour son argent cet après-midi. L’enceinte du FC Groningen, pensionnaire de première division néerlandaise, a été le théâtre d’un spectacle exceptionnel qui fera date (…)"
+    ],
+    "key_points": [
+      "Le public de l’Euroborg en a eu pour son argent cet après-midi.",
+      "L’enceinte du FC Groningen, pensionnaire de première division néerlandaise, a été le théâtre d’un spectacle exceptionnel qui fera date (…)"
+    ],
+    "telegram_summary": "Le public de l’Euroborg en a eu pour son argent cet après-midi. L’enceinte du FC Groningen, pensionnaire de première division néerlandaise, a été le théâtre d’un spectacle exceptionnel qui fera date (…)",
+    "link": "https://www.footmercato.net/a578876637603447464-11-buts-dont-3-dans-le-temps-additionnel-3-doubles-match-surrealiste-entre-groningen-et-feyenoord",
+    "source_url": "https://www.footmercato.net/a578876637603447464-11-buts-dont-3-dans-le-temps-additionnel-3-doubles-match-surrealiste-entre-groningen-et-feyenoord",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f71d175a2f8768f0",
+    "published": "2026-12-13T16:28:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/van-bronckhorst.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/van-bronckhorst.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "70d3e0257c70956a",
+    "title": "JT Foot Mercato : Michael Olise pose question",
+    "summary": "Au programme de ce JT Foot Mercato : les mots inquiétants sur Michael Olise, le Barça lorgne des Skyblues et l’adversaire du PSG en finale de Coupe Intercontinentale.",
+    "summary_short": "Au programme de ce JT Foot Mercato : les mots inquiétants sur Michael Olise, le Barça lorgne des Skyblues et l’adversaire du PSG en finale de Coupe Intercontinentale.",
+    "content": "Au programme de ce JT Foot Mercato : les mots inquiétants sur Michael Olise, le Barça lorgne des Skyblues et l’adversaire du PSG en finale de Coupe Intercontinentale.",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : les mots inquiétants sur Michael Olise, le Barça lorgne des Skyblues et l’adversaire du PSG en finale de Coupe Intercontinentale."
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : les mots inquiétants sur Michael Olise, le Barça lorgne des Skyblues et l’adversaire du PSG en finale de Coupe Intercontinentale."
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : les mots inquiétants sur Michael Olise, le Barça lorgne des Skyblues et l’adversaire du PSG en finale de Coupe Intercontinentale.",
+    "link": "https://www.footmercato.net/a4742676766544882798-jt-foot-mercato-michael-olise-pose-question",
+    "source_url": "https://www.footmercato.net/a4742676766544882798-jt-foot-mercato-michael-olise-pose-question",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70d3e0257c70956a",
+    "published": "2026-12-13T16:22:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6b0142cbc770f.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6b0142cbc770f.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ca5b0b060754b776",
+    "title": "PSG - Sundowns : le groupe parisien ... au complet !",
+    "summary": "Le club de la capitale affrontera les Mamelodi Sundowns en finale de la Coupe Intercontinentale ce mercredi à Doha (17h).",
+    "summary_short": "Le club de la capitale affrontera les Mamelodi Sundowns en finale de la Coupe Intercontinentale ce mercredi à Doha (17h).",
+    "content": "Le club de la capitale affrontera les Mamelodi Sundowns en finale de la Coupe Intercontinentale ce mercredi à Doha (17h).",
+    "paragraphs": [
+      "Le club de la capitale affrontera les Mamelodi Sundowns en finale de la Coupe Intercontinentale ce mercredi à Doha (17h)."
+    ],
+    "key_points": [
+      "Le club de la capitale affrontera les Mamelodi Sundowns en finale de la Coupe Intercontinentale ce mercredi à Doha (17h)."
+    ],
+    "telegram_summary": "Le club de la capitale affrontera les Mamelodi Sundowns en finale de la Coupe Intercontinentale ce mercredi à Doha (17h).",
+    "link": "https://www.onzemondial.com/coupe-du-monde-des-clubs/psg-sundowns-le-groupe-parisien-au-complet-1015159",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde-des-clubs/psg-sundowns-le-groupe-parisien-au-complet-1015159",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca5b0b060754b776",
+    "published": "2026-12-13T16:14:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015159/412578/1200-L-psg-sundowns-le-groupe-parisien-au-complet.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015159/412578/1200-L-psg-sundowns-le-groupe-parisien-au-complet.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "f83446acc6d699ed",
-    "title": "Trop dur pour les Dogues - Débrief et NOTES des joueurs (FCL 2-0 LOSC)",
+    "title": "Trop dur pour les Dogues - Débrief et NOTES des joueurs (Lorient 2-0 Lille)",
     "summary": "Longtemps accroché par un Lille réduit à dix, Lorient a fini par s'imposer (2-0), ce dimanche, lors de la 14e journée ...",
     "summary_short": "Longtemps accroché par un Lille réduit à dix, Lorient a fini par s'imposer (2-0), ce dimanche, lors de la 14e journée ...",
     "content": "Longtemps accroché par un Lille réduit à dix, Lorient a fini par s'imposer (2-0), ce dimanche, lors de la 14e journée ...",
@@ -1122,7 +1328,7 @@
       "source": "ESPN News API",
       "article_id": "50768432",
       "url": "https://www.espn.com/soccer/story/_/id/50768432/arsenal-bournemouth-premier-league-player-ratings",
-      "published": "2026-12-13T16:02:28Z",
+      "published": "2026-12-13T16:31:30Z",
       "score": 0.333,
       "matched_terms": [
         "arsenal",
@@ -1140,7 +1346,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:10:22.075156+00:00"
+      "checked_at": "2026-12-13T16:40:40.213659+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1696,41 +1902,6 @@
     "quality_score": 80
   },
   {
-    "slug": "7e023a76848c460e",
-    "title": "Serie A : la Lazio s’offre le derby face à la Roma et prend le large en tête",
-    "summary": "La Lazio a frappé un grand coup en s’adjugeant le choc au sommet de la Serie A face à son grand rival, l’AS Roma (2-1), lors d’un derby électrique. Pourtant idéalement lancés à domicile grâce à (…)",
-    "summary_short": "La Lazio a frappé un grand coup en s’adjugeant le choc au sommet de la Serie A face à son grand rival, l’AS Roma (2-1), lors d’un derby électrique. Pourtant idéalement lancés à domicile grâce à (…)",
-    "content": "La Lazio a frappé un grand coup en s’adjugeant le choc au sommet de la Serie A face à son grand rival, l’AS Roma (2-1), lors d’un derby électrique. Pourtant idéalement lancés à domicile grâce à (…)",
-    "paragraphs": [
-      "La Lazio a frappé un grand coup en s’adjugeant le choc au sommet de la Serie A face à son grand rival, l’AS Roma (2-1), lors d’un derby électrique. Pourtant idéalement lancés à domicile grâce à (…)"
-    ],
-    "key_points": [
-      "La Lazio a frappé un grand coup en s’adjugeant le choc au sommet de la Serie A face à son grand rival, l’AS Roma (2-1), lors d’un derby électrique.",
-      "Pourtant idéalement lancés à domicile grâce à (…)"
-    ],
-    "telegram_summary": "La Lazio a frappé un grand coup en s’adjugeant le choc au sommet de la Serie A face à son grand rival, l’AS Roma (2-1), lors d’un derby électrique. Pourtant idéalement lancés à domicile grâce à (…)",
-    "link": "https://www.footmercato.net/a6020269032947679784-serie-a-la-lazio-soffre-le-derby-face-a-la-roma-et-prend-le-large-en-tete",
-    "source_url": "https://www.footmercato.net/a6020269032947679784-serie-a-la-lazio-soffre-le-derby-face-a-la-roma-et-prend-le-large-en-tete",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e023a76848c460e",
-    "published": "2026-12-13T13:34:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine418369-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine418369-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "f9a21657ba17face",
     "title": "La Lazio gagne contre la Roma dans le derby et reste en tête de la Serie A",
     "summary": "Gennaro Gattuso a battu Gian Piero Gasperini !",
@@ -1797,75 +1968,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "a5a018768831d4c8",
-    "title": "Le FC Barcelone veut piller Manchester City !",
-    "summary": "Alors que les deux clubs entretiennent de superbes relations et que des nombreux joueurs ont déjà évolué des deux côtés, le FC Barcelone serait sur les traces de nombreux joueurs qui évoluent (…)",
-    "summary_short": "Alors que les deux clubs entretiennent de superbes relations et que des nombreux joueurs ont déjà évolué des deux côtés, le FC Barcelone serait sur les traces de nombreux joueurs qui évoluent (…)",
-    "content": "Alors que les deux clubs entretiennent de superbes relations et que des nombreux joueurs ont déjà évolué des deux côtés, le FC Barcelone serait sur les traces de nombreux joueurs qui évoluent (…)",
-    "paragraphs": [
-      "Alors que les deux clubs entretiennent de superbes relations et que des nombreux joueurs ont déjà évolué des deux côtés, le FC Barcelone serait sur les traces de nombreux joueurs qui évoluent (…)"
-    ],
-    "key_points": [
-      "Alors que les deux clubs entretiennent de superbes relations et que des nombreux joueurs ont déjà évolué des deux côtés, le FC Barcelone serait sur les traces de nombreux joueurs qui évoluent (…)"
-    ],
-    "telegram_summary": "Alors que les deux clubs entretiennent de superbes relations et que des nombreux joueurs ont déjà évolué des deux côtés, le FC Barcelone serait sur les traces de nombreux joueurs qui évoluent (…)",
-    "link": "https://www.footmercato.net/a3236477848201453068-le-fc-barcelone-veut-piller-manchester-city",
-    "source_url": "https://www.footmercato.net/a3236477848201453068-le-fc-barcelone-veut-piller-manchester-city",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5a018768831d4c8",
-    "published": "2026-12-13T13:16:18+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joan-laporta-68904f181b309.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joan-laporta-68904f181b309.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "42826cea10c005b3",
-    "title": "AS Rome : l’énorme coup de sang de Gian Piero Gasperini contre l’arbitre face à la Lazio",
-    "summary": "Face à la Lazio ce dimanche, Gian Piero Gasperini a complètement perdu son sang-froid après le but refusé de Matias Soulé. Furieux contre la décision de Fabio Maresca, l’arbitre du derby romain, (…)",
-    "summary_short": "Face à la Lazio ce dimanche, Gian Piero Gasperini a complètement perdu son sang-froid après le but refusé de Matias Soulé. Furieux contre la décision de Fabio Maresca, l’arbitre du derby romain, (…)",
-    "content": "Face à la Lazio ce dimanche, Gian Piero Gasperini a complètement perdu son sang-froid après le but refusé de Matias Soulé. Furieux contre la décision de Fabio Maresca, l’arbitre du derby romain, (…)",
-    "paragraphs": [
-      "Face à la Lazio ce dimanche, Gian Piero Gasperini a complètement perdu son sang-froid après le but refusé de Matias Soulé. Furieux contre la décision de Fabio Maresca, l’arbitre du derby romain, (…)"
-    ],
-    "key_points": [
-      "Face à la Lazio ce dimanche, Gian Piero Gasperini a complètement perdu son sang-froid après le but refusé de Matias Soulé.",
-      "Furieux contre la décision de Fabio Maresca, l’arbitre du derby romain, (…)"
-    ],
-    "telegram_summary": "Face à la Lazio ce dimanche, Gian Piero Gasperini a complètement perdu son sang-froid après le but refusé de Matias Soulé. Furieux contre la décision de Fabio Maresca, l’arbitre du derby romain, (…)",
-    "link": "https://www.footmercato.net/a7936800372170486865-as-rome-lenorme-coup-de-sang-de-gian-piero-gasperini-contre-larbitre-face-a-la-lazio",
-    "source_url": "https://www.footmercato.net/a7936800372170486865-as-rome-lenorme-coup-de-sang-de-gian-piero-gasperini-contre-larbitre-face-a-la-lazio",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42826cea10c005b3",
-    "published": "2026-12-13T13:04:50+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight678698.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight678698.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "35c786fab9154fb5",
@@ -2065,108 +2167,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3d394eb3f0aad3a3",
-    "title": "OM : \"On craint dégun !\", Pierre-Emile Højbjerg lance l'Olympico face à l'OL !",
-    "summary": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
-    "summary_short": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
-    "content": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
-    "paragraphs": [
-      "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1)."
-    ],
-    "key_points": [
-      "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1)."
-    ],
-    "telegram_summary": "Pierre-Emile Højbjerg, le milieu de terrain de l'OM, s'est exprimé au micro de Téléfoot sur l'Olympico de ce dimanche 13 décembre, face à l'OL (20h45, J14 Ligue 1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-on-craint-degun-pierre-emile-hojbjerg-lance-l-olympico-face-a-l-ol-549009.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-on-craint-degun-pierre-emile-hojbjerg-lance-l-olympico-face-a-l-ol-549009.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d394eb3f0aad3a3",
-    "published": "2026-12-13T11:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260821235307-4139.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260821235307-4139.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "6909173753f35916",
-    "title": "Coupe Intercontinentale : Qui sont les Mamelodi Sundowns, futur adversaire du PSG en finale de Coupe Intercontinentale",
-    "summary": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
-    "summary_short": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
-    "content": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
-    "paragraphs": [
-      "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain va retrouver les Mamelodi Sundowns, mercredi 16 décembre, en Coupe Intercontinentale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-qui-sont-les-mamelodi-sundowns-futur-adversaire-du-psg-en-finale-de-coupe-intercontinentale-549010.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-qui-sont-les-mamelodi-sundowns-futur-adversaire-du-psg-en-finale-de-coupe-intercontinentale-549010.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6909173753f35916",
-    "published": "2026-12-13T11:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261213120425-5856.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261213120425-5856.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "36006224ff529eec",
-    "title": "Équipe de France : Clauss peut-il convaincre Zidane ?",
-    "summary": "Le latéral droit de l'OGC Nice incarne le symbole d'une équipe azuréenne qui a retrouvé des couleurs après un dernier exercice compliqué.",
-    "summary_short": "Le latéral droit de l'OGC Nice incarne le symbole d'une équipe azuréenne qui a retrouvé des couleurs après un dernier exercice compliqué.",
-    "content": "Le latéral droit de l'OGC Nice incarne le symbole d'une équipe azuréenne qui a retrouvé des couleurs après un dernier exercice compliqué.",
-    "paragraphs": [
-      "Le latéral droit de l'OGC Nice incarne le symbole d'une équipe azuréenne qui a retrouvé des couleurs après un dernier exercice compliqué."
-    ],
-    "key_points": [
-      "Le latéral droit de l'OGC Nice incarne le symbole d'une équipe azuréenne qui a retrouvé des couleurs après un dernier exercice compliqué."
-    ],
-    "telegram_summary": "Le latéral droit de l'OGC Nice incarne le symbole d'une équipe azuréenne qui a retrouvé des couleurs après un dernier exercice compliqué.",
-    "link": "https://www.onzemondial.com/ligue-1/equipe-de-france-clauss-peut-il-convaincre-zidane-1015095",
-    "source_url": "https://www.onzemondial.com/ligue-1/equipe-de-france-clauss-peut-il-convaincre-zidane-1015095",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36006224ff529eec",
-    "published": "2026-12-13T10:57:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015095/412562/1200-L-quipe-de-france-clauss-peut-il-convaincre-zidane.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015095/412562/1200-L-quipe-de-france-clauss-peut-il-convaincre-zidane.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
