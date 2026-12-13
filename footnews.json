@@ -88,7 +88,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:40:40.213659+00:00"
+      "checked_at": "2026-12-13T17:10:00.757859+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -633,7 +633,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:40:40.213659+00:00"
+      "checked_at": "2026-12-13T17:10:00.757859+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -870,7 +870,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:40:40.213659+00:00"
+      "checked_at": "2026-12-13T17:10:00.757859+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1022,56 +1022,90 @@
     "quality_score": 83
   },
   {
-    "slug": "feabac98fe807aa2",
-    "title": "Mondial U17: battue par l’Italie, la France jouera la troisième place face au Sénégal",
-    "summary": "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17. Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal.",
-    "summary_short": "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17. Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal.",
-    "content": "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17. Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal.",
+    "slug": "dab35b24da6863ef",
+    "title": "Rennes : prêté en Liga, Zabiri qui affole les compteurs et se bat avec Raphinha et Mbappé",
+    "summary": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
+    "summary_short": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
+    "content": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
     "paragraphs": [
-      "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17. Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal."
+      "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs."
     ],
     "key_points": [
-      "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17.",
-      "Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal."
+      "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs."
     ],
-    "telegram_summary": "Les Bleuets  de l'équipe de France des moins de 17 ans ne disputeront pas la finale du Mondial U17. Battus (3-0) par une Italie plus efficace, ils tenteront de terminer le tournoi sur le podium dimanche face au Sénégal.",
-    "link": "https://www.rfi.fr/fr/sports/20261210-mondial-u17-battue-par-l-italie-la-france-jouera-la-troisi%C3%A8me-place-face-au-s%C3%A9n%C3%A9gal",
-    "source_url": "https://www.rfi.fr/fr/sports/20261210-mondial-u17-battue-par-l-italie-la-france-jouera-la-troisi%C3%A8me-place-face-au-s%C3%A9n%C3%A9gal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=feabac98fe807aa2",
-    "published": "2026-12-10T17:09:55+00:00",
-    "image": "https://s.rfi.fr/media/display/d7df4f8c-f4bb-11f1-9bc5-f7e012e49acf/w:1024/p:16x9/AFP-20261210-E2637RG-v1-HighRes-FblWcU172026FifaFraIta.jpg",
-    "source_image": "https://s.rfi.fr/media/display/d7df4f8c-f4bb-11f1-9bc5-f7e012e49acf/w:1024/p:16x9/AFP-20261210-E2637RG-v1-HighRes-FblWcU172026FifaFraIta.jpg",
+    "telegram_summary": "Le jeune Yassir Zabiri est prêté par Rennes au Racing Santander où ses statistiques affolent les compteurs.",
+    "link": "https://www.onzemondial.com/liga/rennes-prete-en-liga-zabiri-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbappe-1015097",
+    "source_url": "https://www.onzemondial.com/liga/rennes-prete-en-liga-zabiri-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbappe-1015097",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dab35b24da6863ef",
+    "published": "2026-12-13T16:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015097/412563/1200-L-rennes-prt-en-liga-zabiri-qui-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbapp.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015097/412563/1200-L-rennes-prt-en-liga-zabiri-qui-affole-les-compteurs-et-se-bat-avec-raphinha-et-mbapp.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "RFI"
+      "Onze Mondial"
     ],
-    "quality_score": 86
+    "quality_score": 80
   },
   {
-    "slug": "a2c41c7766ec64af",
-    "title": "PSG : Le groupe parisien pour la finale de la Coupe Intercontinentale face au Mamelodi Sundows FC",
-    "summary": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
-    "summary_short": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
-    "content": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
+    "slug": "f91ca7f6a6813ce2",
+    "title": "L’Espagne avait ciblé Jules Koundé pour la demi contre la France",
+    "summary": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
+    "summary_short": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
+    "content": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
     "paragraphs": [
-      "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale)."
+      "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)"
     ],
     "key_points": [
-      "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale)."
+      "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026.",
+      "Couronnée, la Roja avait laissé, (…)"
     ],
-    "telegram_summary": "Le groupe du PSG pour le match face au Mamelodi Sundows FC (finale Coupe Intercontinentale).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-parisien-pour-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundows-fc-549029.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-parisien-pour-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundows-fc-549029.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2c41c7766ec64af",
+    "telegram_summary": "Vous avez peut-être déjà pu en voir certains extraits, Prime Vidéo a sorti un documentaire, le 11 décembre, sur l’épopée de l’Espagne lors de la Coupe du Monde 2026. Couronnée, la Roja avait laissé, (…)",
+    "link": "https://www.footmercato.net/a6224603074433065581-lespagne-avait-cible-jules-kounde-pour-la-demi-contre-la-france",
+    "source_url": "https://www.footmercato.net/a6224603074433065581-lespagne-avait-cible-jules-kounde-pour-la-demi-contre-la-france",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f91ca7f6a6813ce2",
+    "published": "2026-12-13T16:55:10+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jules-kounde-2026.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jules-kounde-2026.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "dd2a9a76d9225756",
+    "title": "PSG : Le groupe parisien pour la finale de la Coupe Intercontinentale face au Mamelodi Sundowns FC",
+    "summary": "Le groupe du PSG pour le match face au Mamelodi Sundowns FC (finale Coupe Intercontinentale).",
+    "summary_short": "Le groupe du PSG pour le match face au Mamelodi Sundowns FC (finale Coupe Intercontinentale).",
+    "content": "Le groupe du PSG pour le match face au Mamelodi Sundowns FC (finale Coupe Intercontinentale).",
+    "paragraphs": [
+      "Le groupe du PSG pour le match face au Mamelodi Sundowns FC (finale Coupe Intercontinentale)."
+    ],
+    "key_points": [
+      "Le groupe du PSG pour le match face au Mamelodi Sundowns FC (finale Coupe Intercontinentale)."
+    ],
+    "telegram_summary": "Le groupe du PSG pour le match face au Mamelodi Sundowns FC (finale Coupe Intercontinentale).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-parisien-pour-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundowns-fc-549029.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-groupe-parisien-pour-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundowns-fc-549029.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd2a9a76d9225756",
     "published": "2026-12-13T16:30:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620090104-9020.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620090104-9020.jpg",
@@ -1346,7 +1380,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T16:40:40.213659+00:00"
+      "checked_at": "2026-12-13T17:10:00.757859+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1762,41 +1796,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7bfa75ceeb536092",
-    "title": "Fenerbahce veut se débarrasser de Romelu Lukaku !",
-    "summary": "Romelu Lukaku pourrait déjà quitter Fenerbahçe lors du prochain mercato hivernal. Selon les dernières informations de Matteo Moretto, l’attaquant belge aurait pris sa décision et serait ouvert à un (…)",
-    "summary_short": "Romelu Lukaku pourrait déjà quitter Fenerbahçe lors du prochain mercato hivernal. Selon les dernières informations de Matteo Moretto, l’attaquant belge aurait pris sa décision et serait ouvert à un (…)",
-    "content": "Romelu Lukaku pourrait déjà quitter Fenerbahçe lors du prochain mercato hivernal. Selon les dernières informations de Matteo Moretto, l’attaquant belge aurait pris sa décision et serait ouvert à un (…)",
-    "paragraphs": [
-      "Romelu Lukaku pourrait déjà quitter Fenerbahçe lors du prochain mercato hivernal. Selon les dernières informations de Matteo Moretto, l’attaquant belge aurait pris sa décision et serait ouvert à un (…)"
-    ],
-    "key_points": [
-      "Romelu Lukaku pourrait déjà quitter Fenerbahçe lors du prochain mercato hivernal.",
-      "Selon les dernières informations de Matteo Moretto, l’attaquant belge aurait pris sa décision et serait ouvert à un (…)"
-    ],
-    "telegram_summary": "Romelu Lukaku pourrait déjà quitter Fenerbahçe lors du prochain mercato hivernal. Selon les dernières informations de Matteo Moretto, l’attaquant belge aurait pris sa décision et serait ouvert à un (…)",
-    "link": "https://www.footmercato.net/a703757220762028651-fenerbahce-veut-se-debarrasser-de-romelu-lukaku",
-    "source_url": "https://www.footmercato.net/a703757220762028651-fenerbahce-veut-se-debarrasser-de-romelu-lukaku",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7bfa75ceeb536092",
-    "published": "2026-12-13T13:52:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lukaku-fener.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lukaku-fener.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "3adcc55f7635b15b",
