@@ -1,7 +1,7 @@
 {
   "version": 2,
   "source": "SampleAPIs + TVmaze",
-  "updated_at": "2026-12-06T13:47:44.567090+00:00",
+  "updated_at": "2026-12-13T19:20:25.476861+00:00",
   "notice": "Images originales de fiches films/séries pour l'ambiance visuelle. Leur présence ne garantit pas la disponibilité dans un canal Telegram.",
   "items": [
     {
@@ -155,7 +155,7 @@
       "id": "series-53647",
       "title": "Wednesday",
       "type": "series",
-      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/586/1466410.jpg",
+      "poster": "https://static.tvmaze.com/uploads/images/medium_portrait/657/1643958.jpg",
       "tmdb": "https://www.tvmaze.com/shows/53647/wednesday"
     },
     {
