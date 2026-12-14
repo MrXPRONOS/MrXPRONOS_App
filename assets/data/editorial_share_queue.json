@@ -1,5 +1,1034 @@
 [
   {
+    "id": "584e2bca46bd556c3db9d3b6",
+    "kind": "news",
+    "title": "OL : Khalis Merah garde un discours positif après la défaite de l'OL dans l'Olympico face à l'OM (vidéo)",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ol-khalis-merah-garde-un-discours-positif-apres-la-defaite-de-l-ol-dans-l-olympico-face-a-l-om-video-549068.html",
+    "source_date": "2026-12-13T22:45:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f9ef3fa1eeed247277784231",
+    "kind": "news",
+    "title": "OL : Zachary Athekame partage sa déception après défaite de l'OL dans l'Olympico face à l'OM (vidéo)",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ol-zachary-athekame-partage-sa-deception-apres-defaite-de-l-ol-dans-l-olympico-face-a-l-om-video-549067.html",
+    "source_date": "2026-12-13T22:35:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2b39ff9be81836a89fd93b48",
+    "kind": "news",
+    "title": "Atletico : Oblak tire la sonnette d'alarme",
+    "url": "https://www.maxifoot.fr/atletico/oblak-tire-la-sonnette-d-alarme-foot-469564.htm",
+    "source_date": "2026-12-13T22:25:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "24f7993c37f2976296a8859e",
+    "kind": "news",
+    "title": "Lyon : la déception d'Athekame",
+    "url": "https://www.maxifoot.fr/lyon/la-deception-d-athekame-foot-469594.htm",
+    "source_date": "2026-12-13T22:12:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "77eca0d83c0ed948ebad8ae5",
+    "kind": "news",
+    "title": "OL - OM : les notes du match",
+    "url": "https://www.footmercato.net/a4592973181489132003-ol-om-les-notes-du-match",
+    "source_date": "2026-12-13T21:51:41+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "63793ba90e60d92c7a8f1275",
+    "kind": "news",
+    "title": "OM : Ulisses Garcia sort sur blessure face à l'OL !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-sort-sur-blessure-face-a-l-ol-549056.html",
+    "source_date": "2026-12-13T21:17:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "dcae4f7e595021e9088e3fc4",
+    "kind": "news",
+    "title": "Maroc - Sénégal : pas de regrets pour Niakhaté avant le choc face à l'OM",
+    "url": "https://www.onzemondial.com/can/maroc-senegal-pas-de-regrets-pour-niakhate-avant-le-choc-face-a-lom-1015153",
+    "source_date": "2026-12-13T18:56:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "225197afe89619fe8da94e4e",
+    "kind": "news",
+    "title": "Mondial U17: l’Italie s’offre le titre face à l’Espagne",
+    "url": "https://www.rfi.fr/fr/sports/20261213-mondial-u17-l-italie-s-offre-le-titre-face-%C3%A0-l-espagne",
+    "source_date": "2026-12-13T18:53:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ae1bbfcf7cc746329b1ff473",
+    "kind": "news",
+    "title": "Mondial U17: le Sénégal termine sur le podium après sa victoire contre la France",
+    "url": "https://www.rfi.fr/fr/afrique-foot/20261213-mondial-u17-le-s%C3%A9n%C3%A9gal-termine-sur-le-podium-en-battant-la-france",
+    "source_date": "2026-12-13T16:39:49+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5bd4cb854b9cefc00c027140",
+    "kind": "news",
+    "title": "Après Rodri, le Barça proche d'un nouveau braquage à Manchester City ?",
+    "url": "https://www.onzemondial.com/liga/apres-rodri-le-barca-proche-dun-nouveau-braquage-a-manchester-city-1015139",
+    "source_date": "2026-12-14T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "73e9034a0953a05424ff63c5",
+    "kind": "news",
+    "title": "Harry Potter : Lionel Messi ferait-il un bon joueur de Quidditch ?",
+    "url": "https://www.sofoot.com/articles/harry-potter-lionel-messi-ferait-il-un-bon-joueur-de-quidditch",
+    "source_date": "2026-12-14T05:00:29+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ef17e448b561858f6b9ac59c",
+    "kind": "news",
+    "title": "Le PSG déroule, Lou Jeanmonnot et l'UBB se lancent... Le récap sport du week-end",
+    "url": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-14T05:00:02+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "8ad9656ef482c65f87258eae",
+    "kind": "news",
+    "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-13T23:42:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "17b96caff69f32823a268a7d",
+    "kind": "news",
+    "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-13T23:23:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1d2ad52bd55bf880bf170d7f",
+    "kind": "news",
+    "title": "OM : Bruno Genesio encense CJ Egan-Riley",
+    "url": "https://www.footmercato.net/a4015438186018621687-om-bruno-genesio-encense-cj-egan-riley",
+    "source_date": "2026-12-13T23:19:08+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "952de72da30b797dda217f67",
+    "kind": "news",
+    "title": "'Inconsistent but electric' - why future looks bright for Emery's new Villa",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmp86d7w44wpo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-13T23:19:04+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "edd38b7545ae423f6b6403fb",
+    "kind": "news",
+    "title": "Une impuissance qui devient très préoccupante pour l’OL !",
+    "url": "https://www.footmercato.net/a8475063756459196823-une-impuissance-qui-devient-tres-preoccupante-pour-lol",
+    "source_date": "2026-12-13T23:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2064576ab00aea6cedde441f",
+    "kind": "news",
+    "title": "Liga : José Mourinho bat le record de victoires de Pep Guardiola",
+    "url": "https://www.footmercato.net/a1619752243018588157-liga-jose-mourinho-bat-le-record-de-victoires-de-pep-guardiola",
+    "source_date": "2026-12-13T22:51:35+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "fdbc9f3ad0bba36a88b9da22",
+    "kind": "news",
+    "title": "Sébastien Tambouret, l’intérim à la joie de l’entraîneur qui a redonné vie au Stade rennais avant Walid Regragui",
+    "url": "https://www.sofoot.com/articles/sebastien-tambouret-linterim-a-la-joie-de-lentraineur-qui-a-redonne-vie-au-stade-rennais-avant-walid-regragui",
+    "source_date": "2026-12-13T22:45:36+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9ec472b87330cce32503dc82",
+    "kind": "news",
+    "title": "OM : Amine Harit savoure la victoire de l'OM dans l'Olympico face à l'OL",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-harit-savoure-la-victoire-de-l-om-dans-l-olympico-face-a-l-ol-549071.html",
+    "source_date": "2026-12-13T22:45:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "24c8f3629049624dd9d2bad5",
+    "kind": "news",
+    "title": "OL-OM : \"Souffrir ensemble\", Genesio dévoile comment son groupe s'est relevé",
+    "url": "https://www.onzemondial.com/ligue-1/ol-om-souffrir-ensemble-genesio-devoile-comment-son-groupe-s-est-releve-1015173",
+    "source_date": "2026-12-13T22:38:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a65ba101121ba29938f222ae",
+    "kind": "news",
+    "title": "OL : la révélation de Carlos Vicens sur le mercato",
+    "url": "https://www.footmercato.net/a1972571046729888328-ol-la-revelation-de-carlos-vicens-sur-le-mercato",
+    "source_date": "2026-12-13T22:35:41+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "654fbb3ebfc365602ed05e63",
+    "kind": "news",
+    "title": "OM : Genesio donne la la feuille de route du mercato hivernal",
+    "url": "https://www.footmercato.net/a4733905867166717787-om-genesio-donne-la-la-feuille-de-route-du-mercato-hivernal",
+    "source_date": "2026-12-13T22:26:27+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d4ebaf0bb0d4bb0f33b49ab5",
+    "kind": "news",
+    "title": "OL-OM : \"On s'en fout de bien jouer\", Harit dévoile ce qui fait la force du groupe de Genesio",
+    "url": "https://www.onzemondial.com/ligue-1/ol-om-on-s-en-fou-de-bien-jouer-harit-devoile-ce-qui-fait-la-force-du-groupe-de-genesio-1015168",
+    "source_date": "2026-12-13T22:23:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "eae2f72b6b3dc5f229d23925",
+    "kind": "news",
+    "title": "OM : Amine Gouiri décrypte la victoire lors de l'Olympico et dévoile ce qu'il avait anticipé face à Nicolás Tagliafico",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-gouiri-decrypte-la-victoire-lors-de-l-olympico-et-devoile-ce-qu-il-avait-anticipe-face-a-nicolas-tagliafico-549063.html",
+    "source_date": "2026-12-13T22:20:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2dbead507dd185c08ce3cea0",
+    "kind": "news",
+    "title": "« Franchement, personne ne croyait en nous, mais nous on savait » : Amine Gouiri se régale avec l’OM",
+    "url": "https://www.footmercato.net/a2198130453759225390-franchement-personne-ne-croyait-en-nous-mais-nous-on-savait-amine-gouiri-se-regale-avec-lom",
+    "source_date": "2026-12-13T22:17:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f7f720c097753b721f8977df",
+    "kind": "news",
+    "title": "Pochettino 'not surprised' by Man Utd issues after defeat at Palace",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cj62p4xgkwnvo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-13T22:16:16+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9c03c1661fe0293cbab15c61",
+    "kind": "news",
+    "title": "PSG : Joan Laporta révèle une offre colossale pour Lamine Yamal",
+    "url": "https://www.footmercato.net/a9130212020310771026-psg-joan-laporta-revele-une-offre-colossale-pour-lamine-yamal",
+    "source_date": "2026-12-13T22:15:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9a3e238f9dd0061552ca798d",
+    "kind": "news",
+    "title": "OL : L'immense frustration de Felix Bacher après la défaite face à l'OM lors de l'Olympico",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ol-l-immense-frustration-de-felix-bacher-apres-la-defaite-face-a-l-om-lors-de-l-olympico-549062.html",
+    "source_date": "2026-12-13T22:09:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "42cd85c4bdd84c25f69454a9",
+    "kind": "news",
+    "title": "Ligue 1 : Gouiri, De Lange, Tolisso… les notes de OL-OM",
+    "url": "https://www.sofoot.com/articles/ligue-1-gouiri-de-lange-tolisso-les-notes-de-ol-om",
+    "source_date": "2026-12-13T22:05:58+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "836bb8fa4d3af9a13a260d2d",
+    "kind": "news",
+    "title": "L'équipe type de L1 - 14e journée",
+    "url": "https://m.maxifoot.fr/football/article-66858.htm",
+    "source_date": "2026-12-13T22:05:08+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5bb760636752500aa007ffe2",
+    "kind": "news",
+    "title": "OL-OM : \"Personne ne croyait en nous\", Gouiri revanchard après son doublé dans l'Olympico !",
+    "url": "https://www.onzemondial.com/ligue-1/ol-om-personne-ne-croyait-en-nous-gouiri-revanchard-apres-son-double-dans-l-olympico-1015178",
+    "source_date": "2026-12-13T22:02:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "efdf78d40eb8bf421154c140",
+    "kind": "news",
+    "title": "OM : \"On a un mental d'acier\", Amine Harit savoure la victoire des Marseillais lors de l'Olympico",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-on-a-un-mental-d-acier-amine-harit-savoure-la-victoire-des-marseillais-lors-de-l-olympico-549061.html",
+    "source_date": "2026-12-13T22:01:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "996ad40ad9f19aaf6d3cb4a9",
+    "kind": "news",
+    "title": "Liga : le Real Madrid atomise Osasuna avec un bombazo de Vinicius Jr",
+    "url": "https://www.footmercato.net/a2031641765459144806-liga-le-real-madrid-atomise-osasuna-avec-un-bombazo-de-vinicius-jr",
+    "source_date": "2026-12-13T21:57:29+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "952b4517dd7cbe6444aad9aa",
+    "kind": "news",
+    "title": "Mbappé encore buteur, le Real Madrid en balade contre Osasuna !",
+    "url": "https://www.onzemondial.com/liga/mbappe-encore-buteur-le-real-madrid-en-balade-contre-osasuna-1015209",
+    "source_date": "2026-12-13T21:56:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "60fc6dc6a87fbede38b1dd8c",
+    "kind": "news",
+    "title": "Liga : Le Real Madrid s'impose tranquillement face au CA Osasuna et conforte sa deuxième place (résumé)",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-liga-le-real-madrid-s-impose-tranquillement-face-au-ca-osasuna-et-conforte-sa-deuxieme-place-resume-549053.html",
+    "source_date": "2026-12-13T21:55:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b1e70b89a02a07d81c057fc4",
+    "kind": "news",
+    "title": "L'OM frappe un grand coup en s'imposant à Lyon en Ligue 1 et devient seul dauphin du PSG",
+    "url": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-frappe-un-grand-coup-en-s-imposant-a-lyon-en-ligue-1-et-devient-seul-dauphin-du-psg_8328081.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-13T21:54:58+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0105094af106e7835d373b89",
+    "kind": "news",
+    "title": "OL-OM : 27 tirs à 6, 17 cadrés à 4, 46 centres 9 ... les chiffres fous du braquage marseillais !",
+    "url": "https://www.onzemondial.com/ligue-1/ol-om-27-tirs-a-6-17-a-4-46-centres-9-les-chiffres-fous-du-braquage-marseillais-1015217",
+    "source_date": "2026-12-13T21:51:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e9e62b1510b50a5abe809400",
+    "kind": "news",
+    "title": "Amine Harit savoure la victoire de l’OM dans l’Olympico",
+    "url": "https://www.footmercato.net/a2809167120819310645-amine-harit-savoure-la-victoire-de-lom-dans-lolympico",
+    "source_date": "2026-12-13T21:49:07+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "55bc3d422aa98911d652d230",
+    "kind": "news",
+    "title": "Real Madrid : le bombazo exceptionnel de Vinicius Jr !",
+    "url": "https://www.footmercato.net/a4294383558982977706-real-madrid-le-bombazo-exceptionnel-de-vinicius-jr",
+    "source_date": "2026-12-13T21:46:17+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "cc132230e473052593c3b94e",
+    "kind": "news",
+    "title": "OL : la réaction à chaud de Bacher",
+    "url": "https://www.footmercato.net/a3791001689683088048-ol-la-reaction-a-chaud-de-bacher",
+    "source_date": "2026-12-13T21:44:51+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b459bc58f596ea84cbd08477",
+    "kind": "news",
+    "title": "OL-OM : Gouiri hors providentiel, Abner n'y arrive pas, les Tops et les Flops !",
+    "url": "https://www.onzemondial.com/ligue-1/ol-om-les-tops-et-les-flops-2-1015164",
+    "source_date": "2026-12-13T21:42:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "03d0237403f7659fa7297b85",
+    "kind": "news",
+    "title": "Ligue 1 : L’Olympique de Marseille remporte le 112e Olympico de l’histoire et passera les fêtes à la deuxième place du classement",
+    "url": "https://www.sofoot.com/articles/ligue-1-lolympique-de-marseille-remporte-le-112e-olympico-de-lhistoire-et-passera-les-fetes-a-la-deuxieme-place-du-classement",
+    "source_date": "2026-12-13T21:41:01+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5ee84e1a7a71f9be71bff611",
+    "kind": "news",
+    "title": "Le très vilain tour de Gouiri - Débrief et NOTES des joueurs (OL 1-2 OM)",
+    "url": "https://m.maxifoot.fr/football/article-66857.htm",
+    "source_date": "2026-12-13T21:41:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "854c7adc6a88fa2f57d9899a",
+    "kind": "news",
+    "title": "Avec un Gouiri de gala, l'OM s'offre l'Olympico face à l'OL et confirme sa place de dauphin !",
+    "url": "https://www.onzemondial.com/ligue-1/avec-un-gouiri-de-gala-lom-soffre-lolympico-face-a-lol-et-confirme-sa-place-de-dauphin-1015215",
+    "source_date": "2026-12-13T21:39:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "83b50e4e0953152d43febf30",
+    "kind": "news",
+    "title": "Ligue 1 : l’OM réalise un gros coup à Lyon !",
+    "url": "https://www.footmercato.net/a3368077245385973940-ligue-1-lom-realise-un-gros-coup-a-lyon",
+    "source_date": "2026-12-13T21:38:59+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5cdc61753c963837e81e8756",
+    "kind": "news",
+    "title": "Ligue 1 : Les notes de OL - OM : Marseille remporte l'Olympico à Lyon et conforte sa deuxième place",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-notes-de-ol-om-marseille-remporte-l-olympico-a-lyon-et-conforte-sa-deuxieme-place-549058.html",
+    "source_date": "2026-12-13T21:38:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e0113a51f85a2e7eb21403ba",
+    "kind": "news",
+    "title": "Man Utd stay in relegation zone after defeat by bottom side Palace",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cr5y199ld370o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-13T21:37:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "57223fa99182b520273ecf67",
+    "kind": "news",
+    "title": "Inter Milan : la lourde sanction infligée à Yann Bisseck",
+    "url": "https://www.footmercato.net/a1171040590948895403-inter-milan-la-lourde-sanction-infligee-a-yann-bisseck",
+    "source_date": "2026-12-13T21:31:01+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-14T05:42:35.737399+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
     "id": "b4ac949ca32eaf7c531be26d",
     "kind": "news",
     "title": "Arsenal-Bournemouth : chaîne TV, streaming… À quelle heure et où suivre le match du leader, comptant pour la 15ème journée de Premier League ?",
@@ -18,7 +1047,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "04a39398afa35ae595880550",
@@ -39,7 +1068,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "67329153751e20b51bfbc098",
@@ -60,7 +1089,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1dc1235150a6b3043d112a99",
@@ -81,7 +1110,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ea456d019977e31cf37e14f6",
@@ -102,7 +1131,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c492a31af8413581bd407657",
@@ -123,7 +1152,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a7a73846c2ae6f61c9a2d1fb",
@@ -144,7 +1173,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2dc30917b0894c579c15f510",
@@ -165,7 +1194,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "dcd6d4b13e1dd746618bdbfb",
@@ -207,7 +1236,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "698f1fd5084db34ba7b5b435",
@@ -249,7 +1278,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "febc158a516722fc7c2e1b0d",
@@ -270,7 +1299,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "cde79c8949872db277072d00",
@@ -333,7 +1362,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6ca023dd40f703779e5253df",
@@ -354,7 +1383,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e72bce0acf187f3fee27a702",
@@ -375,7 +1404,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b2f4afe00060cae7a95ed23a",
@@ -396,7 +1425,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e34a555b47a7c83df16550ca",
@@ -417,7 +1446,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c9b42d9d589545eaf7480c92",
@@ -438,7 +1467,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4c228fead6e654f6bfcca63a",
@@ -459,7 +1488,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e27c29cdedfb8bc1b97f4fef",
@@ -480,7 +1509,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e98e4b2f9f4462b814611ce6",
@@ -501,7 +1530,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "fdd0abe91df23d3f3e2c422f",
@@ -522,7 +1551,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "0dc110ebef4e450b6ba32474",
@@ -543,7 +1572,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "bcd735ca308e5bf63d663064",
@@ -564,7 +1593,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "7229e78c943ddd5531b3cf1b",
@@ -585,7 +1614,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "877849eeded755536993ba35",
@@ -606,7 +1635,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "508d45d011c5438c0ec733d4",
@@ -627,7 +1656,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4ed96ad079d974dcd3f8b82c",
@@ -648,7 +1677,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c611013bfa7c18f1ad1775ca",
@@ -669,7 +1698,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "239b0aee97d4d118c1954eec",
@@ -690,7 +1719,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4537892561e15f0bb9ecfa31",
@@ -711,7 +1740,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "8e0e24fbe4f55832a7706f37",
@@ -732,7 +1761,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "178528e4cf1702aed8af857b",
@@ -753,7 +1782,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6da11f7f597efd922333c8de",
@@ -774,7 +1803,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "eaa92ccaa6e15edac80dd8b4",
@@ -795,7 +1824,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a9f7385814caa35cb55d702f",
@@ -816,7 +1845,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "228fbb5a1a6c5d6784cd347d",
@@ -837,7 +1866,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e00327c33fdbe6b19156bf60",
@@ -858,7 +1887,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b32a80f49407429e330d8e2c",
@@ -879,7 +1908,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "839f5edfff39aec1408ea0a3",
@@ -900,7 +1929,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a9cba89523e83c49a8415102",
@@ -921,7 +1950,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "81298797637976d53f12ce31",
@@ -942,7 +1971,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "bec0c9943acf4a895ce89bbb",
@@ -963,7 +1992,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "92fafb096cff865a0e7a0813",
@@ -984,7 +2013,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "dc34a8d788834d5e566342b3",
@@ -1005,7 +2034,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "55c9c68df6b426076fc04fcc",
@@ -1026,7 +2055,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2fb6636ba1045cf6e01778e3",
@@ -2456,7 +3485,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3ac94f89973d06df8e744133",
@@ -2477,7 +3506,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c12a7a68c4959d42d0c6b755",
@@ -2498,7 +3527,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ec0a39da48d569ad646f1f71",
@@ -2519,7 +3548,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "dadd81dc0393395986d5f007",
