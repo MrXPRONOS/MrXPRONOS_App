@@ -1,5 +1,97 @@
 [
   {
+    "slug": "8479c6bc7023d219",
+    "title": "Mercato - OL : Lyon passe à l'action pour une pépite du Barça !",
+    "summary": "Alors que plusieurs clubs étaient sur les rangs, l'Olympique Lyonnais aurait formulé une offre pour s'offrir Hamza Abdelkarim en prêt cet hiver.",
+    "summary_short": "Alors que plusieurs clubs étaient sur les rangs, l'Olympique Lyonnais aurait formulé une offre pour s'offrir Hamza Abdelkarim en prêt cet hiver.",
+    "content": "Alors que plusieurs clubs étaient sur les rangs, l'Olympique Lyonnais aurait formulé une offre pour s'offrir Hamza Abdelkarim en prêt cet hiver.",
+    "paragraphs": [
+      "Alors que plusieurs clubs étaient sur les rangs, l'Olympique Lyonnais aurait formulé une offre pour s'offrir Hamza Abdelkarim en prêt cet hiver."
+    ],
+    "key_points": [
+      "Alors que plusieurs clubs étaient sur les rangs, l'Olympique Lyonnais aurait formulé une offre pour s'offrir Hamza Abdelkarim en prêt cet hiver."
+    ],
+    "telegram_summary": "Alors que plusieurs clubs étaient sur les rangs, l'Olympique Lyonnais aurait formulé une offre pour s'offrir Hamza Abdelkarim en prêt cet hiver.",
+    "link": "https://www.onzemondial.com/transferts/mercato-ol-lyon-passe-a-laction-pour-une-pepite-du-barca-1015369",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-ol-lyon-passe-a-laction-pour-une-pepite-du-barca-1015369",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8479c6bc7023d219",
+    "published": "2026-12-14T22:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015369/412637/1200-L-mercato-ol-lyon-passe-l-action-pour-une-ppite-du-bara.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015369/412637/1200-L-mercato-ol-lyon-passe-l-action-pour-une-ppite-du-bara.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "a3b61ff098df1fe0",
+    "title": "PSG : Jérôme Rothen critique la méthode Luis Enrique",
+    "summary": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
+    "summary_short": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
+    "content": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
+    "paragraphs": [
+      "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)"
+    ],
+    "key_points": [
+      "Malgré tous les succès du monde, vous pouvez toujours être critiqués.",
+      "Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)"
+    ],
+    "telegram_summary": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
+    "link": "https://www.footmercato.net/a7207687413661212286-psg-jerome-rothen-critique-la-methode-luis-enrique",
+    "source_url": "https://www.footmercato.net/a7207687413661212286-psg-jerome-rothen-critique-la-methode-luis-enrique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a3b61ff098df1fe0",
+    "published": "2026-12-14T22:21:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rothen.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rothen.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-14T22:40:45.465361+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "f2aa0227a501e6e1",
     "title": "PL : Hull City fait chuter Tottenham et grimpe à la 6e place",
     "summary": "Ce lundi soir, Tottenham s’est fait piéger sur la pelouse de Hull City et s’est incliné logiquement (2-0) après quatre matches sans défaite en championnat. Les Spurs ont d’abord encaissé un but contre (…)",
@@ -226,7 +318,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T22:10:42.229538+00:00"
+      "checked_at": "2026-12-14T22:40:45.465361+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -369,41 +461,6 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "5fc8e46ec45c6d06",
-    "title": "EXCLU - Cheick Keita : « Je suis quelqu'un de simple, je n'ai que le foot dans la vie »",
-    "summary": "Cadre du Royal Charleroi Sporting Club, nouveau visage de la sélection malienne et déjà suivi de près par plusieurs clubs, Cheick Keita se confie. Formation à Reims, prêt électrique à Bastia, attachement à son département du 95 et ambitions pour la suite de sa carrière : le défenseur central passe à table.",
-    "summary_short": "Cadre du Royal Charleroi Sporting Club, nouveau visage de la sélection malienne et déjà suivi de près par plusieurs clubs, Cheick Keita se confie. Formation à Reims, prêt électrique à Bastia, attachement à son département du 95 et ambitions pour la suite de sa carrière : le défenseur central passe à table.",
-    "content": "Cadre du Royal Charleroi Sporting Club, nouveau visage de la sélection malienne et déjà suivi de près par plusieurs clubs, Cheick Keita se confie. Formation à Reims, prêt électrique à Bastia, attachement à son département du 95 et ambitions pour la suite de sa carrière : le défenseur central passe à table.",
-    "paragraphs": [
-      "Cadre du Royal Charleroi Sporting Club, nouveau visage de la sélection malienne et déjà suivi de près par plusieurs clubs, Cheick Keita se confie. Formation à Reims, prêt électrique à Bastia, attachement à son département du 95 et ambitions pour la suite de sa carrière : le défenseur central passe à table."
-    ],
-    "key_points": [
-      "Cadre du Royal Charleroi Sporting Club, nouveau visage de la sélection malienne et déjà suivi de près par plusieurs clubs, Cheick Keita se confie.",
-      "Formation à Reims, prêt électrique à Bastia, attachement à son département du 95 et ambitions pour la suite de sa carrière : le défenseur central passe à table."
-    ],
-    "telegram_summary": "Cadre du Royal Charleroi Sporting Club, nouveau visage de la sélection malienne et déjà suivi de près par plusieurs clubs, Cheick Keita se confie. Formation à Reims, prêt électrique à Bastia, attachement à son département du 95 et ambitions pour la suite de sa carrière : le défenseur central passe à table.",
-    "link": "https://www.onzemondial.com/autres-championnats/exclu-cheick-keita-je-suis-quelquun-de-simple-je-nai-que-le-foot-dans-la-vie-1015330",
-    "source_url": "https://www.onzemondial.com/autres-championnats/exclu-cheick-keita-je-suis-quelquun-de-simple-je-nai-que-le-foot-dans-la-vie-1015330",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fc8e46ec45c6d06",
-    "published": "2026-12-14T15:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015330/412626/1200-L-exclu-cheick-keita-je-suis-quelqu-un-de-simple-je-n-ai-que-le-foot-dans-la-vie-.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015330/412626/1200-L-exclu-cheick-keita-je-suis-quelqu-un-de-simple-je-n-ai-que-le-foot-dans-la-vie-.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "ff3da8a016d159ca",
@@ -633,7 +690,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T22:10:42.229538+00:00"
+      "checked_at": "2026-12-14T22:40:45.465361+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -782,6 +839,167 @@
     "quality_score": 82
   },
   {
+    "slug": "90ef12f1a827c0af",
+    "title": "Hull punish Spurs' early errors to extend unbeaten run",
+    "summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+    "summary_short": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+    "content": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+    "paragraphs": [
+      "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball."
+    ],
+    "key_points": [
+      "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches.",
+      "Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball."
+    ],
+    "telegram_summary": "Hull climb to sixth in the Premier League after capitalising on two first-half errors to beat Tottenham 2-0, extending their unbeaten run to five matches. Goalkeeper Antonin Kinsky's 10th-minute own goal was followed by an Oli McBurnie penalty after a Mohammed Kudus handball.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90ef12f1a827c0af",
+    "published": "2026-12-14T22:32:57+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/82dafda0-f809-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/412f/live/82dafda0-f809-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "31da4ac972d70d16",
+    "title": "Al Nassr : Jorge Mendes : \"Avec 1 000 buts, Cristiano Ronaldo sera le plus grand joueur de l'histoire\"",
+    "summary": "Jorge Mendes, l'ancien agent de Cristiano Ronaldo, estime qu'atteindre la barre des 1 000 buts équivaut à devenir le meilleur joueur de l'histoire.",
+    "summary_short": "Jorge Mendes, l'ancien agent de Cristiano Ronaldo, estime qu'atteindre la barre des 1 000 buts équivaut à devenir le meilleur joueur de l'histoire.",
+    "content": "Jorge Mendes, l'ancien agent de Cristiano Ronaldo, estime qu'atteindre la barre des 1 000 buts équivaut à devenir le meilleur joueur de l'histoire.",
+    "paragraphs": [
+      "Jorge Mendes, l'ancien agent de Cristiano Ronaldo, estime qu'atteindre la barre des 1 000 buts équivaut à devenir le meilleur joueur de l'histoire."
+    ],
+    "key_points": [
+      "Jorge Mendes, l'ancien agent de Cristiano Ronaldo, estime qu'atteindre la barre des 1 000 buts équivaut à devenir le meilleur joueur de l'histoire."
+    ],
+    "telegram_summary": "Jorge Mendes, l'ancien agent de Cristiano Ronaldo, estime qu'atteindre la barre des 1 000 buts équivaut à devenir le meilleur joueur de l'histoire.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-jorge-mendes-avec-1-000-buts-cristiano-ronaldo-sera-le-plus-grand-joueur-de-l-histoire-549174.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-jorge-mendes-avec-1-000-buts-cristiano-ronaldo-sera-le-plus-grand-joueur-de-l-histoire-549174.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31da4ac972d70d16",
+    "published": "2026-12-14T22:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/hokAE1h86HGMdsW0G/x480",
+    "source_image": "https://s1.dmcdn.net/v/hokAE1h86HGMdsW0G/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "bbbb530ae87cdfd1",
+    "title": "Barça : Koundé redevient à la mode",
+    "summary": "Rétrogradé en début de saison, Jules Koundé a remis les pendules à l'heure. Le latéral droit du FC Barcelone a regagné les faveurs d'Hansi Flick, ravi de récupérer la meilleure version du Français....",
+    "summary_short": "Rétrogradé en début de saison, Jules Koundé a remis les pendules à l'heure. Le latéral droit du FC Barcelone a regagné les faveurs d'Hansi Flick, ravi de récupérer la meilleure version du Français....",
+    "content": "Rétrogradé en début de saison, Jules Koundé a remis les pendules à l'heure. Le latéral droit du FC Barcelone a regagné les faveurs d'Hansi Flick, ravi de récupérer la meilleure version du Français....",
+    "paragraphs": [
+      "Rétrogradé en début de saison, Jules Koundé a remis les pendules à l'heure. Le latéral droit du FC Barcelone a regagné les faveurs d'Hansi Flick, ravi de récupérer la meilleure version du Français...."
+    ],
+    "key_points": [
+      "Rétrogradé en début de saison, Jules Koundé a remis les pendules à l'heure.",
+      "Le latéral droit du FC Barcelone a regagné les faveurs d'Hansi Flick, ravi de récupérer la meilleure version du Français...."
+    ],
+    "telegram_summary": "Rétrogradé en début de saison, Jules Koundé a remis les pendules à l'heure. Le latéral droit du FC Barcelone a regagné les faveurs d'Hansi Flick, ravi de récupérer la meilleure version du Français....",
+    "link": "https://m.maxifoot.fr/football/article-66868.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66868.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbbb530ae87cdfd1",
+    "published": "2026-12-14T22:17:52+00:00",
+    "image": "https://photo.maxifoot.fr/kounde-fc-barcelone-101.jpg",
+    "source_image": "https://photo.maxifoot.fr/kounde-fc-barcelone-101.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "cc48f2fc8b874fb4",
+    "title": "PSG : Jérôme Rothen s'en prend à Luis Enrique et au PSG !",
+    "summary": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
+    "summary_short": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
+    "content": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
+    "paragraphs": [
+      "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique."
+    ],
+    "key_points": [
+      "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique."
+    ],
+    "telegram_summary": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-s-en-prend-a-luis-enrique-et-au-psg-549177.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-s-en-prend-a-luis-enrique-et-au-psg-549177.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc48f2fc8b874fb4",
+    "published": "2026-12-14T22:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143942-4299.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143942-4299.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.25,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-14T22:40:45.465361+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "ed9ee7824596bb96",
     "title": "Coupe Intercontinentale 2026 : qui est le Mamelodi Sundowns, futur adversaire du PSG",
     "summary": "A Doha, le PSG retrouvera le Mamelodi Sundowns en finale de la Coupe Intercontinentale 20206. Présentation d’un géant sud-africain, habitué aux titres et porté par une forte identité de jeu qui (…)",
@@ -815,6 +1033,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "f59a1c3c00a43b84",
+    "title": "Ligue 1 : 800 millions d’euros de chiffre d’affaires, le PSG soigne sa santé financière",
+    "summary": "Le Paris Saint-Germain a enregistré un chiffre d’affaires de plus de 800 millions d’euros pour la quatrième saison consécutive. En 2025-2026, ce nombre était proche de son record absolu atteint la saison précédente.",
+    "summary_short": "Le Paris Saint-Germain a enregistré un chiffre d’affaires de plus de 800 millions d’euros pour la quatrième saison consécutive. En 2025-2026, ce nombre était proche de son record absolu atteint la saison précédente.",
+    "content": "Le Paris Saint-Germain a enregistré un chiffre d’affaires de plus de 800 millions d’euros pour la quatrième saison consécutive. En 2025-2026, ce nombre était proche de son record absolu atteint la saison précédente.",
+    "paragraphs": [
+      "Le Paris Saint-Germain a enregistré un chiffre d’affaires de plus de 800 millions d’euros pour la quatrième saison consécutive. En 2025-2026, ce nombre était proche de son record absolu atteint la saison précédente."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain a enregistré un chiffre d’affaires de plus de 800 millions d’euros pour la quatrième saison consécutive.",
+      "En 2025-2026, ce nombre était proche de son record absolu atteint la saison précédente."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain a enregistré un chiffre d’affaires de plus de 800 millions d’euros pour la quatrième saison consécutive. En 2025-2026, ce nombre était proche de son record absolu atteint la saison précédente.",
+    "link": "https://www.onzemondial.com/psg/ligue-1--800-millions-d-euros-de-chiffre-d-affaires--le-psg-soigne-sa-sante-financiere-1015365",
+    "source_url": "https://www.onzemondial.com/psg/ligue-1--800-millions-d-euros-de-chiffre-d-affaires--le-psg-soigne-sa-sante-financiere-1015365",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f59a1c3c00a43b84",
+    "published": "2026-12-14T22:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015365/412636/1200-L-ligue-1-800-millions-deuros-de-chiffre-daffaires-le-psg-soigne-sa-sant-financire.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015365/412636/1200-L-ligue-1-800-millions-deuros-de-chiffre-daffaires-le-psg-soigne-sa-sant-financire.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "4cbf0e26f497eb3a",
@@ -1710,64 +1963,6 @@
     "quality_score": 92
   },
   {
-    "slug": "9ffe451021c49f68",
-    "title": "Champions League jeopardy - Women's Football Weekly podcast",
-    "summary": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-    "summary_short": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-    "content": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-    "paragraphs": [
-      "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?"
-    ],
-    "key_points": [
-      "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?"
-    ],
-    "telegram_summary": "Was WSL rivalry between Chelsea and London City Lionesses built up too soon?",
-    "link": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sounds/play/p0pt7dsp?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ffe451021c49f68",
-    "published": "2026-12-14T18:09:00+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0pmwzp4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50726000",
-      "url": "https://www.espn.com/video/clip/_/id/50726000/klinsmann-backs-barcelona-favorites-win-champions-league",
-      "published": "2026-12-10T00:35:40Z",
-      "score": 0.2,
-      "matched_terms": [
-        "champions",
-        "league"
-      ],
-      "topics": [],
-      "teams": [
-        "Barcelona",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-14T22:10:42.229538+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
     "slug": "7095dfa5b4418b2c",
     "title": "Mercato Rennes : Le Stade Rennais dévoile la durée du contrat signée par Walid Regragui",
     "summary": "Walid Regragui est le nouvel entraîneur du Stade Rennais FC.",
@@ -1800,41 +1995,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "34a89c9bdb42df1f",
-    "title": "Vente OM : Frank McCourt réclame 400 M€ pour céder 30% du club !",
-    "summary": "À la recherche d’un actionnaire minoritaire, le propriétaire américain de l’OM, Frank McCourt, serait prêt à céder 30% du club contre 400 millions d’euros. En parallèle, Stéphane Richard a reçu une (…)",
-    "summary_short": "À la recherche d’un actionnaire minoritaire, le propriétaire américain de l’OM, Frank McCourt, serait prêt à céder 30% du club contre 400 millions d’euros. En parallèle, Stéphane Richard a reçu une (…)",
-    "content": "À la recherche d’un actionnaire minoritaire, le propriétaire américain de l’OM, Frank McCourt, serait prêt à céder 30% du club contre 400 millions d’euros. En parallèle, Stéphane Richard a reçu une (…)",
-    "paragraphs": [
-      "À la recherche d’un actionnaire minoritaire, le propriétaire américain de l’OM, Frank McCourt, serait prêt à céder 30% du club contre 400 millions d’euros. En parallèle, Stéphane Richard a reçu une (…)"
-    ],
-    "key_points": [
-      "À la recherche d’un actionnaire minoritaire, le propriétaire américain de l’OM, Frank McCourt, serait prêt à céder 30% du club contre 400 millions d’euros.",
-      "En parallèle, Stéphane Richard a reçu une (…)"
-    ],
-    "telegram_summary": "À la recherche d’un actionnaire minoritaire, le propriétaire américain de l’OM, Frank McCourt, serait prêt à céder 30% du club contre 400 millions d’euros. En parallèle, Stéphane Richard a reçu une (…)",
-    "link": "https://www.footmercato.net/a8571066353884237335-vente-om-frank-mccourt-reclame-400-meur-pour-ceder-30-du-club",
-    "source_url": "https://www.footmercato.net/a8571066353884237335-vente-om-frank-mccourt-reclame-400-meur-pour-ceder-30-du-club",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=34a89c9bdb42df1f",
-    "published": "2026-12-14T18:03:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/frank-mc-court-om.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/frank-mc-court-om.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "47b701330087d900",
@@ -2003,7 +2163,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T22:10:42.229538+00:00"
+      "checked_at": "2026-12-14T22:40:45.465361+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2044,143 +2204,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "67a0e06e59882777",
-    "title": "Ligue 1 : Les stats marquantes de la 14ème journée de L1",
-    "summary": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
-    "summary_short": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
-    "content": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
-    "paragraphs": [
-      "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…"
-    ],
-    "key_points": [
-      "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…"
-    ],
-    "telegram_summary": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-stats-marquantes-de-la-14eme-journee-de-l1-549122.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-stats-marquantes-de-la-14eme-journee-de-l1-549122.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67a0e06e59882777",
-    "published": "2026-12-14T16:30:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hnuuI1h7zytX_3kak/x480",
-    "source_image": "https://s2.dmcdn.net/v/hnuuI1h7zytX_3kak/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "557b27ebc03cdc79",
-    "title": "Le PSG toujours candidat au titre en C1 malgré les blessures de Doué et Kvaratskhelia, une star du Barça en est persuadée",
-    "summary": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
-    "summary_short": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
-    "content": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
-    "paragraphs": [
-      "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines.",
-      "De quoi effriter un peu son statut de grand favori à la victoire finale."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/le-psg-toujours-candidat-au-titre-en-c1-malgre-les-blessures-de-doue-et-kvaratskhelia-une-star-du-barca-en-est-persuadee-1015313",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-psg-toujours-candidat-au-titre-en-c1-malgre-les-blessures-de-doue-et-kvaratskhelia-une-star-du-barca-en-est-persuadee-1015313",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=557b27ebc03cdc79",
-    "published": "2026-12-14T16:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015313/412620/1200-L-le-psg-toujours-candidat-au-titre-en-c1-malgr-les-blessures-de-dou-et-kvaratskhelia-une-star-du-bara-en-est-persuade.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015313/412620/1200-L-le-psg-toujours-candidat-au-titre-en-c1-malgr-les-blessures-de-dou-et-kvaratskhelia-une-star-du-bara-en-est-persuade.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "39b4d87a6e68ecd9",
-    "title": "Mercato OL : Les Gones à la lutte avec deux clubs européens pour s'attacher les services d'un joyau du Barça",
-    "summary": "D'après les informations de Sport, l'OL aurait formulé une offre de prêt pour Hamza Abdelkarim, joueur du FC Barcelone.",
-    "summary_short": "D'après les informations de Sport, l'OL aurait formulé une offre de prêt pour Hamza Abdelkarim, joueur du FC Barcelone.",
-    "content": "D'après les informations de Sport, l'OL aurait formulé une offre de prêt pour Hamza Abdelkarim, joueur du FC Barcelone.",
-    "paragraphs": [
-      "D'après les informations de Sport, l'OL aurait formulé une offre de prêt pour Hamza Abdelkarim, joueur du FC Barcelone."
-    ],
-    "key_points": [
-      "D'après les informations de Sport, l'OL aurait formulé une offre de prêt pour Hamza Abdelkarim, joueur du FC Barcelone."
-    ],
-    "telegram_summary": "D'après les informations de Sport, l'OL aurait formulé une offre de prêt pour Hamza Abdelkarim, joueur du FC Barcelone.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-les-gones-a-la-lutte-avec-deux-clubs-europeens-pour-s-attacher-les-services-d-un-joyau-du-barca-549149.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-les-gones-a-la-lutte-avec-deux-clubs-europeens-pour-s-attacher-les-services-d-un-joyau-du-barca-549149.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39b4d87a6e68ecd9",
-    "published": "2026-12-14T16:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151923-8376.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151923-8376.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ee17475e3e3080f7",
-    "title": "Mercato : Guardiola, l'arme fatale du Barça face au Real pour Haaland ?",
-    "summary": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "summary_short": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "content": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "paragraphs": [
-      "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !"
-    ],
-    "key_points": [
-      "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City.",
-      "Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !"
-    ],
-    "telegram_summary": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "link": "https://www.onzemondial.com/transferts/mercato-guardiola-larme-fatale-du-barca-face-au-real-pour-haaland-1015304",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-guardiola-larme-fatale-du-barca-face-au-real-pour-haaland-1015304",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee17475e3e3080f7",
-    "published": "2026-12-14T16:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015304/412616/1200-L-mercato-guardiola-l-arme-fatale-du-bara-face-au-real-pour-haaland.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015304/412616/1200-L-mercato-guardiola-l-arme-fatale-du-bara-face-au-real-pour-haaland.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
