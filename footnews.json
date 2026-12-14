@@ -189,7 +189,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -353,7 +353,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -535,40 +535,6 @@
     "quality_score": 83
   },
   {
-    "slug": "3a3bdef0c14c9103",
-    "title": "TFC : Le Toulouse FC confirme le départ d'Olivier Cloarec et annonce le nom de son successeur (officiel)",
-    "summary": "Dans un communiqué publié ce lundi 14 décembre, le TFC a annoncé le nom de son nouveau président, en remplacement d'Olivier Cloarec.",
-    "summary_short": "Dans un communiqué publié ce lundi 14 décembre, le TFC a annoncé le nom de son nouveau président, en remplacement d'Olivier Cloarec.",
-    "content": "Dans un communiqué publié ce lundi 14 décembre, le TFC a annoncé le nom de son nouveau président, en remplacement d'Olivier Cloarec.",
-    "paragraphs": [
-      "Dans un communiqué publié ce lundi 14 décembre, le TFC a annoncé le nom de son nouveau président, en remplacement d'Olivier Cloarec."
-    ],
-    "key_points": [
-      "Dans un communiqué publié ce lundi 14 décembre, le TFC a annoncé le nom de son nouveau président, en remplacement d'Olivier Cloarec."
-    ],
-    "telegram_summary": "Dans un communiqué publié ce lundi 14 décembre, le TFC a annoncé le nom de son nouveau président, en remplacement d'Olivier Cloarec.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-tfc-le-toulouse-fc-confirme-le-depart-d-olivier-cloarec-et-annonce-le-nom-de-son-successeur-officiel-549099.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-tfc-le-toulouse-fc-confirme-le-depart-d-olivier-cloarec-et-annonce-le-nom-de-son-successeur-officiel-549099.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a3bdef0c14c9103",
-    "published": "2026-12-14T09:17:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231213090628-6569.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231213090628-6569.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "da5fbe79634f479f",
     "title": "Mondial U17: l’Italie s’offre le titre face à l’Espagne",
     "summary": "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition.",
@@ -692,7 +658,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -935,7 +901,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -977,6 +943,110 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "52d8a2c8015bf532",
+    "title": "PSG : Les chiffres colossaux du bilan financier du club de la capitale malgré un nouvel exercice déficitaire",
+    "summary": "Le PSG a terminé la saison 2025-2026 avec un chiffre d'affaires de 802,1 millions d'euros, à en croire les informations de L'Équipe.",
+    "summary_short": "Le PSG a terminé la saison 2025-2026 avec un chiffre d'affaires de 802,1 millions d'euros, à en croire les informations de L'Équipe.",
+    "content": "Le PSG a terminé la saison 2025-2026 avec un chiffre d'affaires de 802,1 millions d'euros, à en croire les informations de L'Équipe.",
+    "paragraphs": [
+      "Le PSG a terminé la saison 2025-2026 avec un chiffre d'affaires de 802,1 millions d'euros, à en croire les informations de L'Équipe."
+    ],
+    "key_points": [
+      "Le PSG a terminé la saison 2025-2026 avec un chiffre d'affaires de 802,1 millions d'euros, à en croire les informations de L'Équipe."
+    ],
+    "telegram_summary": "Le PSG a terminé la saison 2025-2026 avec un chiffre d'affaires de 802,1 millions d'euros, à en croire les informations de L'Équipe.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-chiffres-colossaux-du-bilan-financier-du-club-de-la-capitale-malgre-un-nouvel-exercice-deficitaire-549134.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-chiffres-colossaux-du-bilan-financier-du-club-de-la-capitale-malgre-un-nouvel-exercice-deficitaire-549134.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52d8a2c8015bf532",
+    "published": "2026-12-14T14:31:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250518121015-5539.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250518121015-5539.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3ea25ede6cd1c8a6",
+    "title": "Adriano Galliani nouveau président de la Fédération italienne de football",
+    "summary": "Adriano Galliani est le nouveau président de la Fédération italienne de football (FIGC). L’ancien directeur général de l’AC Milan a été élu par l’assemblée de la Fédération, devançant Giovanni Malagò, (…)",
+    "summary_short": "Adriano Galliani est le nouveau président de la Fédération italienne de football (FIGC). L’ancien directeur général de l’AC Milan a été élu par l’assemblée de la Fédération, devançant Giovanni Malagò, (…)",
+    "content": "Adriano Galliani est le nouveau président de la Fédération italienne de football (FIGC). L’ancien directeur général de l’AC Milan a été élu par l’assemblée de la Fédération, devançant Giovanni Malagò, (…)",
+    "paragraphs": [
+      "Adriano Galliani est le nouveau président de la Fédération italienne de football (FIGC). L’ancien directeur général de l’AC Milan a été élu par l’assemblée de la Fédération, devançant Giovanni Malagò, (…)"
+    ],
+    "key_points": [
+      "Adriano Galliani est le nouveau président de la Fédération italienne de football (FIGC).",
+      "L’ancien directeur général de l’AC Milan a été élu par l’assemblée de la Fédération, devançant Giovanni Malagò, (…)"
+    ],
+    "telegram_summary": "Adriano Galliani est le nouveau président de la Fédération italienne de football (FIGC). L’ancien directeur général de l’AC Milan a été élu par l’assemblée de la Fédération, devançant Giovanni Malagò, (…)",
+    "link": "https://www.footmercato.net/a1926293722515803351-adriano-galliani-nouveau-president-de-la-federation-italienne-de-football",
+    "source_url": "https://www.footmercato.net/a1926293722515803351-adriano-galliani-nouveau-president-de-la-federation-italienne-de-football",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ea25ede6cd1c8a6",
+    "published": "2026-12-14T14:29:11+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/adriano-galliani.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/adriano-galliani.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1594d85b8099d92d",
+    "title": "Monaco : 13pts en 5 matchs et 10 en 9 matchs, la dégringolade de l'ASM en Ligue 1",
+    "summary": "Alors qu'elle avait si bien démarré la saison, l'AS Monaco connaît une vraie période de moins bien. Les chiffes sont sans appel pour les Monégasques.",
+    "summary_short": "Alors qu'elle avait si bien démarré la saison, l'AS Monaco connaît une vraie période de moins bien. Les chiffes sont sans appel pour les Monégasques.",
+    "content": "Alors qu'elle avait si bien démarré la saison, l'AS Monaco connaît une vraie période de moins bien. Les chiffes sont sans appel pour les Monégasques.",
+    "paragraphs": [
+      "Alors qu'elle avait si bien démarré la saison, l'AS Monaco connaît une vraie période de moins bien. Les chiffes sont sans appel pour les Monégasques."
+    ],
+    "key_points": [
+      "Alors qu'elle avait si bien démarré la saison, l'AS Monaco connaît une vraie période de moins bien.",
+      "Les chiffes sont sans appel pour les Monégasques."
+    ],
+    "telegram_summary": "Alors qu'elle avait si bien démarré la saison, l'AS Monaco connaît une vraie période de moins bien. Les chiffes sont sans appel pour les Monégasques.",
+    "link": "https://www.onzemondial.com/ligue-1/monaco-13pts-en-5-matchs-et-10-en-9-matchs-la-degringolade-de-lasm-en-ligue-1-1015296",
+    "source_url": "https://www.onzemondial.com/ligue-1/monaco-13pts-en-5-matchs-et-10-en-9-matchs-la-degringolade-de-lasm-en-ligue-1-1015296",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1594d85b8099d92d",
+    "published": "2026-12-14T14:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015296/412614/1200-L-monaco-13pts-en-5-matchs-et-10-en-9-matchs-la-dgringolade-de-l-asm-en-ligue-1.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015296/412614/1200-L-monaco-13pts-en-5-matchs-et-10-en-9-matchs-la-dgringolade-de-l-asm-en-ligue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "6bee18e544976df5",
@@ -1440,7 +1510,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1502,7 +1572,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1562,7 +1632,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1691,7 +1761,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1988,7 +2058,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T14:10:16.738295+00:00"
+      "checked_at": "2026-12-14T14:40:28.449993+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2236,73 +2306,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "dcec79b01cf7dcc4",
-    "title": "Ligue 1 : L'OM désormais favori pour la 2e place, la course à la Ligue des Champions et à l'Europe complètement relancée... le classement projeté après la 14e journée de L1",
-    "summary": "Découvrez les enseignements de cette 14e journée de Ligue 1 grâce à notre simulateur MadeInFOOT.",
-    "summary_short": "Découvrez les enseignements de cette 14e journée de Ligue 1 grâce à notre simulateur MadeInFOOT.",
-    "content": "Découvrez les enseignements de cette 14e journée de Ligue 1 grâce à notre simulateur MadeInFOOT.",
-    "paragraphs": [
-      "Découvrez les enseignements de cette 14e journée de Ligue 1 grâce à notre simulateur MadeInFOOT."
-    ],
-    "key_points": [
-      "Découvrez les enseignements de cette 14e journée de Ligue 1 grâce à notre simulateur MadeInFOOT."
-    ],
-    "telegram_summary": "Découvrez les enseignements de cette 14e journée de Ligue 1 grâce à notre simulateur MadeInFOOT.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-l-om-desormais-favori-pour-la-2e-place-la-course-a-la-ligue-des-champions-et-a-l-europe-completement-relancee-le-classement-projete-apres-la-14e-journee-de-l1-549108.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-l-om-desormais-favori-pour-la-2e-place-la-course-a-la-ligue-des-champions-et-a-l-europe-completement-relancee-le-classement-projete-apres-la-14e-journee-de-l1-549108.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dcec79b01cf7dcc4",
-    "published": "2026-12-14T10:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261213223607-7430.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261213223607-7430.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "029e13e40b7a3969",
-    "title": "OL : Zachary Athekame hausse le ton après la défaite lors de l'Olympico",
-    "summary": "Zachary Athekame n'a pas caché sa déception en zone mixte après le revers face à l'OM.",
-    "summary_short": "Zachary Athekame n'a pas caché sa déception en zone mixte après le revers face à l'OM.",
-    "content": "Zachary Athekame n'a pas caché sa déception en zone mixte après le revers face à l'OM.",
-    "paragraphs": [
-      "Zachary Athekame n'a pas caché sa déception en zone mixte après le revers face à l'OM."
-    ],
-    "key_points": [
-      "Zachary Athekame n'a pas caché sa déception en zone mixte après le revers face à l'OM."
-    ],
-    "telegram_summary": "Zachary Athekame n'a pas caché sa déception en zone mixte après le revers face à l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-zachary-athekame-hausse-le-ton-apres-la-defaite-lors-de-l-olympico-549109.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-zachary-athekame-hausse-le-ton-apres-la-defaite-lors-de-l-olympico-549109.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=029e13e40b7a3969",
-    "published": "2026-12-14T10:26:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260905012548-8368.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260905012548-8368.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
