@@ -1,5 +1,39 @@
 [
   {
+    "slug": "1fc2f19a54153f0c",
+    "title": "Serie A : l'incroyable coup de gueule d'Allegri contre les médias après le choc Naples-Milan",
+    "summary": "Après le match nul concédé face à l’AC Milan, l’entraîneur de Naples Massimiliano Allegri s’est emporté contre les journalistes, estimant qu’ils l’ont fait trop attendre au micro du diffuseur DAZN.",
+    "summary_short": "Après le match nul concédé face à l’AC Milan, l’entraîneur de Naples Massimiliano Allegri s’est emporté contre les journalistes, estimant qu’ils l’ont fait trop attendre au micro du diffuseur DAZN.",
+    "content": "Après le match nul concédé face à l’AC Milan, l’entraîneur de Naples Massimiliano Allegri s’est emporté contre les journalistes, estimant qu’ils l’ont fait trop attendre au micro du diffuseur DAZN.",
+    "paragraphs": [
+      "Après le match nul concédé face à l’AC Milan, l’entraîneur de Naples Massimiliano Allegri s’est emporté contre les journalistes, estimant qu’ils l’ont fait trop attendre au micro du diffuseur DAZN."
+    ],
+    "key_points": [
+      "Après le match nul concédé face à l’AC Milan, l’entraîneur de Naples Massimiliano Allegri s’est emporté contre les journalistes, estimant qu’ils l’ont fait trop attendre au micro du diffuseur DAZN."
+    ],
+    "telegram_summary": "Après le match nul concédé face à l’AC Milan, l’entraîneur de Naples Massimiliano Allegri s’est emporté contre les journalistes, estimant qu’ils l’ont fait trop attendre au micro du diffuseur DAZN.",
+    "link": "https://www.onzemondial.com/serie-a/serie-a--l-incroyable-coup-de-gueule-d-allegri-contre-les-medias-apres-le-choc-naples-milan-1015321",
+    "source_url": "https://www.onzemondial.com/serie-a/serie-a--l-incroyable-coup-de-gueule-d-allegri-contre-les-medias-apres-le-choc-naples-milan-1015321",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fc2f19a54153f0c",
+    "published": "2026-12-14T18:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015321/412623/1200-L-serie-a-l-incroyable-coup-de-gueule-d-allegri-contre-les-mdias-aprs-le-choc-naples-milan.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015321/412623/1200-L-serie-a-l-incroyable-coup-de-gueule-d-allegri-contre-les-mdias-aprs-le-choc-naples-milan.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "247003513f7805d4",
     "title": "Walid Regragui, l'ancien sélectionneur du Maroc, nommé entraîneur du Stade Rennais",
     "summary": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
@@ -468,7 +502,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T18:10:36.633646+00:00"
+      "checked_at": "2026-12-14T18:40:32.494561+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -650,6 +684,75 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "a90a85cc387733ab",
+    "title": "Charity renews calls for temporary concussion subs",
+    "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "summary_short": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "content": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "paragraphs": [
+      "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes."
+    ],
+    "key_points": [
+      "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes."
+    ],
+    "telegram_summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a90a85cc387733ab",
+    "published": "2026-12-14T18:33:28+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "578980a613c1cf4b",
+    "title": "PSG : Zaïre-Emery refuse l’excès de confiance avant Mamelodi",
+    "summary": "À quelques jours de la finale de la Coupe Intercontinentale 2026, le Paris Saint-Germain s’apprête à retrouver la scène internationale au Qatar. Ce mercredi soir, à 19 heures (heure en France), les (…)",
+    "summary_short": "À quelques jours de la finale de la Coupe Intercontinentale 2026, le Paris Saint-Germain s’apprête à retrouver la scène internationale au Qatar. Ce mercredi soir, à 19 heures (heure en France), les (…)",
+    "content": "À quelques jours de la finale de la Coupe Intercontinentale 2026, le Paris Saint-Germain s’apprête à retrouver la scène internationale au Qatar. Ce mercredi soir, à 19 heures (heure en France), les (…)",
+    "paragraphs": [
+      "À quelques jours de la finale de la Coupe Intercontinentale 2026, le Paris Saint-Germain s’apprête à retrouver la scène internationale au Qatar. Ce mercredi soir, à 19 heures (heure en France), les (…)"
+    ],
+    "key_points": [
+      "À quelques jours de la finale de la Coupe Intercontinentale 2026, le Paris Saint-Germain s’apprête à retrouver la scène internationale au Qatar.",
+      "Ce mercredi soir, à 19 heures (heure en France), les (…)"
+    ],
+    "telegram_summary": "À quelques jours de la finale de la Coupe Intercontinentale 2026, le Paris Saint-Germain s’apprête à retrouver la scène internationale au Qatar. Ce mercredi soir, à 19 heures (heure en France), les (…)",
+    "link": "https://www.footmercato.net/a5656344688971906054-psg-zaire-emery-refuse-lexces-de-confiance-avant-mamelodi",
+    "source_url": "https://www.footmercato.net/a5656344688971906054-psg-zaire-emery-refuse-lexces-de-confiance-avant-mamelodi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=578980a613c1cf4b",
+    "published": "2026-12-14T18:23:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine784939-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine784939-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "7095dfa5b4418b2c",
@@ -1025,7 +1128,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T18:10:36.633646+00:00"
+      "checked_at": "2026-12-14T18:40:32.494561+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1636,7 +1739,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T18:10:36.633646+00:00"
+      "checked_at": "2026-12-14T18:40:32.494561+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1818,41 +1921,6 @@
     "quality_score": 80
   },
   {
-    "slug": "6bee18e544976df5",
-    "title": "De la peur de la Ligue 2 au fauteuil de dauphin du PSG… comment l’OM a renversé la table",
-    "summary": "De la zone rouge à la deuxième place de Ligue 1, l’Olympique de Marseille a complètement renversé sa saison. Porté par Bruno Genesio, un collectif retrouvé, une jeunesse qui prend de l’épaisseur et un (…)",
-    "summary_short": "De la zone rouge à la deuxième place de Ligue 1, l’Olympique de Marseille a complètement renversé sa saison. Porté par Bruno Genesio, un collectif retrouvé, une jeunesse qui prend de l’épaisseur et un (…)",
-    "content": "De la zone rouge à la deuxième place de Ligue 1, l’Olympique de Marseille a complètement renversé sa saison. Porté par Bruno Genesio, un collectif retrouvé, une jeunesse qui prend de l’épaisseur et un (…)",
-    "paragraphs": [
-      "De la zone rouge à la deuxième place de Ligue 1, l’Olympique de Marseille a complètement renversé sa saison. Porté par Bruno Genesio, un collectif retrouvé, une jeunesse qui prend de l’épaisseur et un (…)"
-    ],
-    "key_points": [
-      "De la zone rouge à la deuxième place de Ligue 1, l’Olympique de Marseille a complètement renversé sa saison.",
-      "Porté par Bruno Genesio, un collectif retrouvé, une jeunesse qui prend de l’épaisseur et un (…)"
-    ],
-    "telegram_summary": "De la zone rouge à la deuxième place de Ligue 1, l’Olympique de Marseille a complètement renversé sa saison. Porté par Bruno Genesio, un collectif retrouvé, une jeunesse qui prend de l’épaisseur et un (…)",
-    "link": "https://www.footmercato.net/a1634848226864378897-de-la-peur-de-la-ligue-2-au-fauteuil-de-dauphin-du-psg-comment-lom-a-renverse-la-table",
-    "source_url": "https://www.footmercato.net/a1634848226864378897-de-la-peur-de-la-ligue-2-au-fauteuil-de-dauphin-du-psg-comment-lom-a-renverse-la-table",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6bee18e544976df5",
-    "published": "2026-12-14T14:07:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gouiri-6b1f0f850793a.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gouiri-6b1f0f850793a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "e1897253ff98e9c2",
     "title": "OM : La magnifique déclaration d'Amine Harit à Bruno Genesio !",
     "summary": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
@@ -1919,40 +1987,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "d6fe4bbfbc4394cb",
-    "title": "Manchester United : au fond du trou, les Red Devils creusent encore...",
-    "summary": "Pourtant dominateur sur l'ensemble de la partie, Manchester United a encore chuté contre Crystal Palace (1-2) dimanche en Premier League. U...",
-    "summary_short": "Pourtant dominateur sur l'ensemble de la partie, Manchester United a encore chuté contre Crystal Palace (1-2) dimanche en Premier League. U...",
-    "content": "Pourtant dominateur sur l'ensemble de la partie, Manchester United a encore chuté contre Crystal Palace (1-2) dimanche en Premier League. U...",
-    "paragraphs": [
-      "Pourtant dominateur sur l'ensemble de la partie, Manchester United a encore chuté contre Crystal Palace (1-2) dimanche en Premier League. U..."
-    ],
-    "key_points": [
-      "Pourtant dominateur sur l'ensemble de la partie, Manchester United a encore chuté contre Crystal Palace (1-2) dimanche en Premier League."
-    ],
-    "telegram_summary": "Pourtant dominateur sur l'ensemble de la partie, Manchester United a encore chuté contre Crystal Palace (1-2) dimanche en Premier League. U...",
-    "link": "https://m.maxifoot.fr/football/article-66865.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66865.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d6fe4bbfbc4394cb",
-    "published": "2026-12-14T13:31:28+00:00",
-    "image": "https://photo.maxifoot.fr/pochettino-manchest-utd-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/pochettino-manchest-utd-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "465e6e7a012dbc16",
@@ -2125,67 +2159,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "cbd7c7254fe47924",
-    "title": "Man City lawyer Pannick 'confident' as appeal begins",
-    "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-    "summary_short": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-    "content": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-    "paragraphs": [
-      "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London."
-    ],
-    "key_points": [
-      "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London."
-    ],
-    "telegram_summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cbd7c7254fe47924",
-    "published": "2026-12-14T12:46:18+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50778535",
-      "url": "https://www.espn.com/soccer/story/_/id/50778535/man-city-lawyer-confident-appeal-guilty-verdict",
-      "published": "2026-12-14T10:30:06Z",
-      "score": 0.5,
-      "matched_terms": [
-        "appeal",
-        "begins",
-        "city",
-        "confident",
-        "lawyer"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-14T18:10:36.633646+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
