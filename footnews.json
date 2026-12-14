@@ -362,7 +362,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -605,7 +605,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -757,33 +757,33 @@
     "quality_score": 83
   },
   {
-    "slug": "e9fac5cde5e538e0",
-    "title": "Match of the Day",
-    "summary": "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.",
-    "summary_short": "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.",
-    "content": "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.",
+    "slug": "97144fd55b3eae6d",
+    "title": "'They're in a relegation fight' - Rooney's warning to Man Utd",
+    "summary": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
+    "summary_short": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
+    "content": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
     "paragraphs": [
-      "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League."
+      "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\"."
     ],
     "key_points": [
-      "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League."
+      "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\"."
     ],
-    "telegram_summary": "Leaders Arsenal face Bournemouth, and the bottom two sides meet when Manchester United go to Crystal Palace on a busy Sunday in the Premier League.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035lq3?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9fac5cde5e538e0",
-    "published": "2026-12-13T23:42:55+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr244.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0psr244.jpg",
+    "telegram_summary": "Former Manchester United striker Wayne Rooney says the club have \"problems at both ends of the pitch\" and \"are in a relegation fight\".",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c6742kq01832o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97144fd55b3eae6d",
+    "published": "2026-12-13T23:42:53+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbc/live/0721cea0-f74b-11f1-8195-9b194497d3ab.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dcbc/live/0721cea0-f74b-11f1-8195-9b194497d3ab.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
     "source_priority": 85,
     "source_region": "international",
     "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -891,6 +891,41 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "fb208ec691236f7c",
+    "title": "Une impuissance qui devient très préoccupante pour l’OL !",
+    "summary": "Malgré une domination contre l’Olympique de Marseille, l’Olympique Lyonnais a subi une vraie leçon de réalisme. Un scénario déjà bien connu des Gones qui n’arrivent pas à avoir de la continuité dans (…)",
+    "summary_short": "Malgré une domination contre l’Olympique de Marseille, l’Olympique Lyonnais a subi une vraie leçon de réalisme. Un scénario déjà bien connu des Gones qui n’arrivent pas à avoir de la continuité dans (…)",
+    "content": "Malgré une domination contre l’Olympique de Marseille, l’Olympique Lyonnais a subi une vraie leçon de réalisme. Un scénario déjà bien connu des Gones qui n’arrivent pas à avoir de la continuité dans (…)",
+    "paragraphs": [
+      "Malgré une domination contre l’Olympique de Marseille, l’Olympique Lyonnais a subi une vraie leçon de réalisme. Un scénario déjà bien connu des Gones qui n’arrivent pas à avoir de la continuité dans (…)"
+    ],
+    "key_points": [
+      "Malgré une domination contre l’Olympique de Marseille, l’Olympique Lyonnais a subi une vraie leçon de réalisme.",
+      "Un scénario déjà bien connu des Gones qui n’arrivent pas à avoir de la continuité dans (…)"
+    ],
+    "telegram_summary": "Malgré une domination contre l’Olympique de Marseille, l’Olympique Lyonnais a subi une vraie leçon de réalisme. Un scénario déjà bien connu des Gones qui n’arrivent pas à avoir de la continuité dans (…)",
+    "link": "https://www.footmercato.net/a8475063756459196823-une-impuissance-qui-devient-tres-preoccupante-pour-lol",
+    "source_url": "https://www.footmercato.net/a8475063756459196823-une-impuissance-qui-devient-tres-preoccupante-pour-lol",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb208ec691236f7c",
+    "published": "2026-12-13T23:10:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833383.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833383.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "8f6b77e4467ab8ef",
@@ -1493,7 +1528,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1558,7 +1593,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1623,7 +1658,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1785,7 +1820,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2086,7 +2121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2149,7 +2184,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2215,7 +2250,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
+      "checked_at": "2026-12-14T00:10:03.049107+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2290,66 +2325,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "b018daaac120efcc",
-    "title": "O'Nien gets first Premier League goal as Sunderland draw with Forest",
-    "summary": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-    "summary_short": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-    "content": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-    "paragraphs": [
-      "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest."
-    ],
-    "key_points": [
-      "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest."
-    ],
-    "telegram_summary": "Centre-back Luke O'Nien pops up with a rare strike to earn Sunderland a draw in an entertaining four-goal encounter with fellow strugglers Nottingham Forest.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/ck053dd930rpo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b018daaac120efcc",
-    "published": "2026-12-13T21:27:54+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06c1/live/e7c776f0-f71c-11f1-8195-9b194497d3ab.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/06c1/live/e7c776f0-f71c-11f1-8195-9b194497d3ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50743504",
-      "url": "https://www.espn.com/soccer/story/_/id/50743504/premier-league-live-updates-liverpool-man-city-chelsea",
-      "published": "2026-12-12T20:07:31Z",
-      "score": 0.214,
-      "matched_terms": [
-        "draw",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Chelsea",
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-13T23:39:58.175848+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
