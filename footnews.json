@@ -86,7 +86,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T19:40:28.714685+00:00"
+      "checked_at": "2026-12-14T20:10:03.245192+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -291,41 +291,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Afrique",
     "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f5e44804a51b7c0a",
-    "title": "L’arbitrage français dans la tourmente après des propos choc de Benoît Bastien sur Clément Turpin",
-    "summary": "Grosse polémique au sein de l’arbitrage français. Comme révélé par L’Equipe, Benoît Bastien, ancien arbitre devenu directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, (…)",
-    "summary_short": "Grosse polémique au sein de l’arbitrage français. Comme révélé par L’Equipe, Benoît Bastien, ancien arbitre devenu directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, (…)",
-    "content": "Grosse polémique au sein de l’arbitrage français. Comme révélé par L’Equipe, Benoît Bastien, ancien arbitre devenu directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, (…)",
-    "paragraphs": [
-      "Grosse polémique au sein de l’arbitrage français. Comme révélé par L’Equipe, Benoît Bastien, ancien arbitre devenu directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, (…)"
-    ],
-    "key_points": [
-      "Grosse polémique au sein de l’arbitrage français.",
-      "Comme révélé par L’Equipe, Benoît Bastien, ancien arbitre devenu directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, (…)"
-    ],
-    "telegram_summary": "Grosse polémique au sein de l’arbitrage français. Comme révélé par L’Equipe, Benoît Bastien, ancien arbitre devenu directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, (…)",
-    "link": "https://www.footmercato.net/a5801773267020436035-larbitrage-francais-dans-la-tourmente-apres-des-propos-choc-de-benoit-bastien-sur-clement-turpin",
-    "source_url": "https://www.footmercato.net/a5801773267020436035-larbitrage-francais-dans-la-tourmente-apres-des-propos-choc-de-benoit-bastien-sur-clement-turpin",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5e44804a51b7c0a",
-    "published": "2026-12-14T15:34:43+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arbitres-de-ligue-1-mcdonalds.jpeg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arbitres-de-ligue-1-mcdonalds.jpeg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -665,7 +630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T19:40:28.714685+00:00"
+      "checked_at": "2026-12-14T20:10:03.245192+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -812,6 +777,144 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "9b9f1e84c580cf70",
+    "title": "Mercato : malgré son déclin, Romelu Lukaku pourrait bien affoler le marché",
+    "summary": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
+    "summary_short": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
+    "content": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
+    "paragraphs": [
+      "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)"
+    ],
+    "key_points": [
+      "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver.",
+      "Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)"
+    ],
+    "telegram_summary": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
+    "link": "https://www.footmercato.net/a4929535369365840311-mercato-malgre-son-declin-romelu-lukaku-pourrait-bien-affoler-le-marche",
+    "source_url": "https://www.footmercato.net/a4929535369365840311-mercato-malgre-son-declin-romelu-lukaku-pourrait-bien-affoler-le-marche",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b9f1e84c580cf70",
+    "published": "2026-12-14T20:01:57+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/romelu-lukaku-2627-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/romelu-lukaku-2627-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2ff783d3b8075f62",
+    "title": "Mercato : le PSG fait le tri, une piste se détache",
+    "summary": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
+    "summary_short": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
+    "content": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
+    "paragraphs": [
+      "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac..."
+    ],
+    "key_points": [
+      "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac..."
+    ],
+    "telegram_summary": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
+    "link": "https://m.maxifoot.fr/football/article-66867.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66867.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ff783d3b8075f62",
+    "published": "2026-12-14T19:49:42+00:00",
+    "image": "https://photo.maxifoot.fr/nusa-rb-leipzig-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/nusa-rb-leipzig-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "cadb8c6ea9f397e7",
+    "title": "Vente OM : La somme colossale demandée par Frank McCourt pour céder une partie de l'OM !",
+    "summary": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
+    "summary_short": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
+    "content": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
+    "paragraphs": [
+      "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir."
+    ],
+    "key_points": [
+      "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir."
+    ],
+    "telegram_summary": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cadb8c6ea9f397e7",
+    "published": "2026-12-14T19:48:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114241-3767.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114241-3767.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "f84643ac236f6459",
+    "title": "Ballon d’Or : le coup de gueule de l’agent de Lamine Yamal",
+    "summary": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
+    "summary_short": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
+    "content": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
+    "paragraphs": [
+      "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)"
+    ],
+    "key_points": [
+      "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive.",
+      "Une petite déception pour la star du FC Barcelone, âgée de 19 (…)"
+    ],
+    "telegram_summary": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
+    "link": "https://www.footmercato.net/a2675155678046898299-ballon-dor-le-coup-de-gueule-de-lagent-de-lamine-yamal",
+    "source_url": "https://www.footmercato.net/a2675155678046898299-ballon-dor-le-coup-de-gueule-de-lagent-de-lamine-yamal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f84643ac236f6459",
+    "published": "2026-12-14T19:45:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamine-yamal-2627-ballon-dor.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamine-yamal-2627-ballon-dor.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "90a1aa0d8a258e2d",
@@ -1428,7 +1531,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T19:40:28.714685+00:00"
+      "checked_at": "2026-12-14T20:10:03.245192+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1851,40 +1954,6 @@
     "quality_score": 80
   },
   {
-    "slug": "d381bcb7dfe7dd60",
-    "title": "Droits TV, CDF : la FFF proche d’un accord avec France Télévisions",
-    "summary": "Selon les dernières informations de RMC Sport, la Fédération française de football serait proche de trouver un accord avec France Télévisions pour la diffusion de la Coupe de France.",
-    "summary_short": "Selon les dernières informations de RMC Sport, la Fédération française de football serait proche de trouver un accord avec France Télévisions pour la diffusion de la Coupe de France.",
-    "content": "Selon les dernières informations de RMC Sport, la Fédération française de football serait proche de trouver un accord avec France Télévisions pour la diffusion de la Coupe de France. Alors que le (…)",
-    "paragraphs": [
-      "Selon les dernières informations de RMC Sport, la Fédération française de football serait proche de trouver un accord avec France Télévisions pour la diffusion de la Coupe de France. Alors que le (…)"
-    ],
-    "key_points": [
-      "Selon les dernières informations de RMC Sport, la Fédération française de football serait proche de trouver un accord avec France Télévisions pour la diffusion de la Coupe de France."
-    ],
-    "telegram_summary": "Selon les dernières informations de RMC Sport, la Fédération française de football serait proche de trouver un accord avec France Télévisions pour la diffusion de la Coupe de France.",
-    "link": "https://www.footmercato.net/a2189440362086949194-droits-tv-cdf-la-fff-proche-dun-accord-avec-france-televisions",
-    "source_url": "https://www.footmercato.net/a2189440362086949194-droits-tv-cdf-la-fff-proche-dun-accord-avec-france-televisions",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d381bcb7dfe7dd60",
-    "published": "2026-12-14T15:15:07+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "6b86771d280a0f2a",
     "title": "Stade Rennais : Romain Saïss décrypte en profondeur la méthode Walid Regragui et déconstruit les idées reçues sur son jeu",
     "summary": "Walid Regragui a été officialisé par le Stade Rennais ce lundi 14 décembre.",
@@ -2088,73 +2157,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "e1897253ff98e9c2",
-    "title": "OM : La magnifique déclaration d'Amine Harit à Bruno Genesio !",
-    "summary": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
-    "summary_short": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
-    "content": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
-    "paragraphs": [
-      "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL."
-    ],
-    "key_points": [
-      "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL."
-    ],
-    "telegram_summary": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-la-magnifique-declaration-d-amine-harit-a-bruno-genesio-549132.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-la-magnifique-declaration-d-amine-harit-a-bruno-genesio-549132.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1897253ff98e9c2",
-    "published": "2026-12-14T14:07:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012083026-3838.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012083026-3838.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c6e564956b9764a0",
-    "title": "Rangers lose £14.7m despite profit on player sales",
-    "summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
-    "summary_short": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
-    "content": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
-    "paragraphs": [
-      "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales."
-    ],
-    "key_points": [
-      "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales."
-    ],
-    "telegram_summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6e564956b9764a0",
-    "published": "2026-12-14T13:55:11+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
