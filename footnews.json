@@ -362,7 +362,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -605,7 +605,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -755,6 +755,104 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "371b000348cbbc18",
+    "title": "Harry Potter : Lionel Messi ferait-il un bon joueur de Quidditch ?",
+    "summary": "Bon courage à lui pour attraper le Vif d’or.",
+    "summary_short": "Bon courage à lui pour attraper le Vif d’or.",
+    "content": "Bon courage à lui pour attraper le Vif d’or.",
+    "paragraphs": [
+      "Bon courage à lui pour attraper le Vif d’or."
+    ],
+    "key_points": [
+      "Bon courage à lui pour attraper le Vif d’or."
+    ],
+    "telegram_summary": "Bon courage à lui pour attraper le Vif d’or.",
+    "link": "https://www.sofoot.com/articles/harry-potter-lionel-messi-ferait-il-un-bon-joueur-de-quidditch",
+    "source_url": "https://www.sofoot.com/articles/harry-potter-lionel-messi-ferait-il-un-bon-joueur-de-quidditch",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=371b000348cbbc18",
+    "published": "2026-12-14T05:00:29+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/13093445/ICONSPORT_369817_0640-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/13093445/ICONSPORT_369817_0640-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50761712",
+      "url": "https://www.espn.com/soccer/story/_/id/50761712/harry-kane-jose-mourinho-messi-ronaldo",
+      "published": "2026-12-12T22:08:31Z",
+      "score": 0.214,
+      "matched_terms": [
+        "harry",
+        "lionel",
+        "messi"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "England",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [
+        "Harry Kane"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "1478fff4546ea7c0",
+    "title": "Le PSG déroule, Lou Jeanmonnot et l'UBB se lancent... Le récap sport du week-end",
+    "summary": "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin.",
+    "summary_short": "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin.",
+    "content": "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin.",
+    "paragraphs": [
+      "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin."
+    ],
+    "key_points": [
+      "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin."
+    ],
+    "telegram_summary": "Déjà assuré de terminer 2026 leader de Ligue 1, le PSG a poursuivi sa folle série, alors que les Bleus des sports d'hiver ont été à leur avantage en biathlon comme en ski alpin.",
+    "link": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/le-psg-deroule-lou-jeanmonnot-et-l-ubb-se-lancent-le-recap-sport-du-week-end_8327451.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1478fff4546ea7c0",
+    "published": "2026-12-14T05:00:02+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nNdCdDuiEcI6Fpvqfbv0YBY-LzE/0x0:2560x1440/432x243/filters:format(jpg)/2026/12/13/6b1f22b713383907500327.png",
+    "source_image": "https://www.franceinfo.fr/pictures/nNdCdDuiEcI6Fpvqfbv0YBY-LzE/0x0:2560x1440/432x243/filters:format(jpg)/2026/12/13/6b1f22b713383907500327.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
   },
   {
     "slug": "97144fd55b3eae6d",
@@ -1528,7 +1626,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1593,7 +1691,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1658,7 +1756,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1820,7 +1918,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2121,7 +2219,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2184,7 +2282,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2250,80 +2348,12 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-14T04:40:30.530487+00:00"
+      "checked_at": "2026-12-14T05:10:23.926199+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "0aaa6fd50a19c45e",
-    "title": "Jackson hits hat-trick as Aston Villa demolish Coventry",
-    "summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-    "summary_short": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-    "content": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-    "paragraphs": [
-      "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years."
-    ],
-    "key_points": [
-      "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years."
-    ],
-    "telegram_summary": "Nicolas Jackson scores a hat-trick as Aston Villa thrash Coventry City in the first Premier League game between the clubs for 25 years.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cq808mmg0k5no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0aaa6fd50a19c45e",
-    "published": "2026-12-13T21:28:12+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fdc/live/05d71b70-f725-11f1-8195-9b194497d3ab.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9fdc/live/05d71b70-f725-11f1-8195-9b194497d3ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "fa5c6ca1ce30d6e3",
-    "title": "Brighton end winless run with victory against Everton",
-    "summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-    "summary_short": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-    "content": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-    "paragraphs": [
-      "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton."
-    ],
-    "key_points": [
-      "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton."
-    ],
-    "telegram_summary": "Pascal Gross and Charalampos Kostoulas were on target as Brighton ende a four-match winless run in the Premier League with a deserved victory over a tepid Everton.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cmr4g11qy16go?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa5c6ca1ce30d6e3",
-    "published": "2026-12-13T21:28:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c256/live/3c35ff40-f71d-11f1-a177-cdd300155b36.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c256/live/3c35ff40-f71d-11f1-a177-cdd300155b36.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
