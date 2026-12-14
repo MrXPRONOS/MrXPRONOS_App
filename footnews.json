@@ -1,5 +1,40 @@
 [
   {
+    "slug": "6b18e4390b626795",
+    "title": "Une entreprise a eu le temps de vendre près de 33 millions de pizzas le temps d’un triste record de MU",
+    "summary": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement.",
+    "summary_short": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement.",
+    "content": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement. Menacé de (…)",
+    "paragraphs": [
+      "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement. Menacé de (…)"
+    ],
+    "key_points": [
+      "Un monument du football anglais est en grand danger.",
+      "Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement."
+    ],
+    "telegram_summary": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement.",
+    "link": "https://www.footmercato.net/a5255283273923104435-une-entreprise-a-eu-le-temps-de-vendre-pres-de-33-millions-de-pizzas-le-temps-dun-triste-record-de-mu",
+    "source_url": "https://www.footmercato.net/a5255283273923104435-une-entreprise-a-eu-le-temps-de-vendre-pres-de-33-millions-de-pizzas-le-temps-dun-triste-record-de-mu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b18e4390b626795",
+    "published": "2026-12-14T20:13:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour815789-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "eb08f5988e6a0d41",
     "title": "OM, Algérie : les chiffres de fou de Gouiri, devant Mahrez mais juste derrière Slimani",
     "summary": "En feu depuis le début de la saison, Amine Gouiri empile les buts. Des performances qui lui permettent de se placer parmi les meilleurs buteurs algériens sur une année civile lors des dix dernières saisons.",
@@ -86,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T20:10:03.245192+00:00"
+      "checked_at": "2026-12-14T20:41:00.985080+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -403,41 +438,6 @@
     "quality_score": 88
   },
   {
-    "slug": "ff3da8a016d159ca",
-    "title": "Du Maroc au Stade rennais : Walid Regragui va retrouver un banc",
-    "summary": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
-    "summary_short": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
-    "content": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
-    "paragraphs": [
-      "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025."
-    ],
-    "key_points": [
-      "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur.",
-      "L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025."
-    ],
-    "telegram_summary": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
-    "link": "https://www.france24.com/fr/sports/20261214-maroc-stade-rennais-walid-regragui-va-retrouver-banc-football",
-    "source_url": "https://www.france24.com/fr/sports/20261214-maroc-stade-rennais-walid-regragui-va-retrouver-banc-football",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff3da8a016d159ca",
-    "published": "2026-12-14T12:51:17+00:00",
-    "image": "https://s.france24.com/media/display/93fa7ff4-f137-11f0-93a8-005056bfb2b6/w:1024/p:16x9/AP26009712166397.jpg",
-    "source_image": "https://s.france24.com/media/display/93fa7ff4-f137-11f0-93a8-005056bfb2b6/w:1024/p:16x9/AP26009712166397.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
-  },
-  {
     "slug": "6475a01ce4108f72",
     "title": "Football: l'ex-sélectionneur marocain Walid Regragui nommé entraîneur de Rennes",
     "summary": "L'ancien sélectionneur du Maroc, Walid Regragui, a été nommé lundi entraîneur du Stade Rennais, qui a aussi confirmé le départ de son président exécutif Arnaud Pouille pour laisser la place à Olivier Cloarec, lui-même en partance du Toulouse FC.",
@@ -470,41 +470,6 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "729280412c9b9b2e",
-    "title": "Ligue 1 : Marseille domine Lyon et consolide sa deuxième place",
-    "summary": "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1.",
-    "summary_short": "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1.",
-    "content": "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1. L'OM est dauphin du PSG, à huit points du leader.",
-    "paragraphs": [
-      "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1. L'OM est dauphin du PSG, à huit points du leader."
-    ],
-    "key_points": [
-      "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1.",
-      "L'OM est dauphin du PSG, à huit points du leader."
-    ],
-    "telegram_summary": "Portée par un doublé de l'international algérien Amine Gouiri, ancien Lyonnais, l'Olympique de Marseille s'est imposé sur la pelouse de l'Olympique lyonnais (2-1) dimanche, en clôture de la 14e journée de Ligue 1.",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261214-ligue-1-marseille-domine-lyon-et-consolide-sa-deuxi%C3%A8me-place",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261214-ligue-1-marseille-domine-lyon-et-consolide-sa-deuxi%C3%A8me-place",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=729280412c9b9b2e",
-    "published": "2026-12-14T09:23:35+00:00",
-    "image": "https://s.france24.com/media/display/9f09d236-f786-11f1-b26d-2733bb4eb9ba/w:1024/p:16x9/Photo-sports.jpg",
-    "source_image": "https://s.france24.com/media/display/9f09d236-f786-11f1-b26d-2733bb4eb9ba/w:1024/p:16x9/Photo-sports.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "da5fbe79634f479f",
@@ -630,7 +595,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T20:10:03.245192+00:00"
+      "checked_at": "2026-12-14T20:41:00.985080+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -672,41 +637,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "a088a8f75e906a1f",
-    "title": "Les Bleues fixées sur leur sort après le tirage du Mondial de football 2027",
-    "summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-    "summary_short": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-    "content": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin. Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun.",
-    "paragraphs": [
-      "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin. Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun."
-    ],
-    "key_points": [
-      "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-      "Les Bleues affronteront l'Islande, la Jamaïque, et le Cameroun."
-    ],
-    "telegram_summary": "Le tirage au sort des groupes de la Coupe du monde féminine 2027 a eu lieu vendredi à Rio, où se jouera le match d'ouverture entre le Brésil et la Nouvelle-Zélande au stade Maracanã en juin.",
-    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon",
-    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261212-%C3%A9quipe-de-france-fix%C3%A9e-sort-apr%C3%A8s-tirage-mondial-f%C3%A9minin-2027-football-lloris-biathlon",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a088a8f75e906a1f",
-    "published": "2026-12-12T10:36:39+00:00",
-    "image": "https://s.france24.com/media/display/9eb172b6-f5e3-11f1-9155-f7e012e49acf/w:1024/p:16x9/J24-World-Cup-trophy.jpg",
-    "source_image": "https://s.france24.com/media/display/9eb172b6-f5e3-11f1-9155-f7e012e49acf/w:1024/p:16x9/J24-World-Cup-trophy.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "3ecea07487accae0",
@@ -777,6 +707,111 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "5db17ca0fafad995",
+    "title": "Droits TV : le Sénat a toujours la LFP dans le viseur après l’attribution de la Ligue 1 à beIN SPORTS",
+    "summary": "La semaine dernière, beIN SPORTS a obtenu les droits de diffusion de la Ligue 1 pour la période 2027-2032. Toutefois, le Sénat espère obtenir quelques réponses au sujet des modalités d’attribution d’un tel lot.",
+    "summary_short": "La semaine dernière, beIN SPORTS a obtenu les droits de diffusion de la Ligue 1 pour la période 2027-2032. Toutefois, le Sénat espère obtenir quelques réponses au sujet des modalités d’attribution d’un tel lot.",
+    "content": "La semaine dernière, beIN SPORTS a obtenu les droits de diffusion de la Ligue 1 pour la période 2027-2032. Toutefois, le Sénat espère obtenir quelques réponses au sujet des modalités d’attribution d’un tel lot.",
+    "paragraphs": [
+      "La semaine dernière, beIN SPORTS a obtenu les droits de diffusion de la Ligue 1 pour la période 2027-2032. Toutefois, le Sénat espère obtenir quelques réponses au sujet des modalités d’attribution d’un tel lot."
+    ],
+    "key_points": [
+      "La semaine dernière, beIN SPORTS a obtenu les droits de diffusion de la Ligue 1 pour la période 2027-2032.",
+      "Toutefois, le Sénat espère obtenir quelques réponses au sujet des modalités d’attribution d’un tel lot."
+    ],
+    "telegram_summary": "La semaine dernière, beIN SPORTS a obtenu les droits de diffusion de la Ligue 1 pour la période 2027-2032. Toutefois, le Sénat espère obtenir quelques réponses au sujet des modalités d’attribution d’un tel lot.",
+    "link": "https://www.onzemondial.com/ligue-1/droits-tv--le-senat-a-toujours-la-lfp-dans-le-viseur-apres-l-attribution-de-la-ligue-1-a-bein-sports-1015346",
+    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv--le-senat-a-toujours-la-lfp-dans-le-viseur-apres-l-attribution-de-la-ligue-1-a-bein-sports-1015346",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5db17ca0fafad995",
+    "published": "2026-12-14T20:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015346/412630/1200-L-droits-tv-le-snat-a-toujours-la-lfp-dans-le-viseur-aprs-lattribution-de-la-ligue-1-bein-sports.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015346/412630/1200-L-droits-tv-le-snat-a-toujours-la-lfp-dans-le-viseur-aprs-lattribution-de-la-ligue-1-bein-sports.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "855b5abda9ff2c86",
+    "title": "« C’est comme ça que Turpin en achète certains » : la vidéo des propos chocs de Benoît Bastien contre Clément Turpin fait scandale !",
+    "summary": "L’arbitrage français doit faire face à un énorme scandale. Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin. Ce soir, le journaliste Romain (…)",
+    "summary_short": "L’arbitrage français doit faire face à un énorme scandale. Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin. Ce soir, le journaliste Romain (…)",
+    "content": "L’arbitrage français doit faire face à un énorme scandale. Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin. Ce soir, le journaliste Romain (…)",
+    "paragraphs": [
+      "L’arbitrage français doit faire face à un énorme scandale. Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin. Ce soir, le journaliste Romain (…)"
+    ],
+    "key_points": [
+      "L’arbitrage français doit faire face à un énorme scandale.",
+      "Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin."
+    ],
+    "telegram_summary": "L’arbitrage français doit faire face à un énorme scandale. Benoît Bastien et Philippe Jeanne ont été enregistrés en train de tenir des propos durs contre Clément Turpin. Ce soir, le journaliste Romain (…)",
+    "link": "https://www.footmercato.net/a5807265265692544597-cest-comme-ca-que-turpin-en-achete-certains-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-fait-scandale",
+    "source_url": "https://www.footmercato.net/a5807265265692544597-cest-comme-ca-que-turpin-en-achete-certains-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-fait-scandale",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=855b5abda9ff2c86",
+    "published": "2026-12-14T20:30:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833773-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833773-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "31a849f16b4a42f2",
+    "title": "Le nouveau projet fou de Florentino Pérez, qui veut une Super League … en Espagne",
+    "summary": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
+    "summary_short": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
+    "content": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne. Celle-ci ne ferait pas l’unanimité auprès des clubs.",
+    "paragraphs": [
+      "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne. Celle-ci ne ferait pas l’unanimité auprès des clubs."
+    ],
+    "key_points": [
+      "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
+      "Celle-ci ne ferait pas l’unanimité auprès des clubs."
+    ],
+    "telegram_summary": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
+    "link": "https://www.onzemondial.com/real-madrid/le-nouveau-projet-fou-de-florentino-perez--qui-veut-une-super-league-en-espagne-1015341",
+    "source_url": "https://www.onzemondial.com/real-madrid/le-nouveau-projet-fou-de-florentino-perez--qui-veut-une-super-league-en-espagne-1015341",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31a849f16b4a42f2",
+    "published": "2026-12-14T20:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015341/412628/1200-L-le-nouveau-projet-fou-de-florentino-prez-qui-veut-une-super-league-en-espagne.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015341/412628/1200-L-le-nouveau-projet-fou-de-florentino-prez-qui-veut-une-super-league-en-espagne.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "9b9f1e84c580cf70",
@@ -1531,7 +1566,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T20:10:03.245192+00:00"
+      "checked_at": "2026-12-14T20:41:00.985080+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1746,75 +1781,6 @@
     "quality_score": 80
   },
   {
-    "slug": "52ece0e7d1564ad5",
-    "title": "L’Olympique Lyonnais fonce sur la pépite du Barça Hamza Abdelkarim !",
-    "summary": "L’Olympique Lyonnais s’intéresse à Hamza Abdelkarim, jeune attaquant du FC Barcelone susceptible d’être prêté dès janvier. Mais pour attirer le talent égyptien, le club rhodanien devra notamment faire (…)",
-    "summary_short": "L’Olympique Lyonnais s’intéresse à Hamza Abdelkarim, jeune attaquant du FC Barcelone susceptible d’être prêté dès janvier. Mais pour attirer le talent égyptien, le club rhodanien devra notamment faire (…)",
-    "content": "L’Olympique Lyonnais s’intéresse à Hamza Abdelkarim, jeune attaquant du FC Barcelone susceptible d’être prêté dès janvier. Mais pour attirer le talent égyptien, le club rhodanien devra notamment faire (…)",
-    "paragraphs": [
-      "L’Olympique Lyonnais s’intéresse à Hamza Abdelkarim, jeune attaquant du FC Barcelone susceptible d’être prêté dès janvier. Mais pour attirer le talent égyptien, le club rhodanien devra notamment faire (…)"
-    ],
-    "key_points": [
-      "L’Olympique Lyonnais s’intéresse à Hamza Abdelkarim, jeune attaquant du FC Barcelone susceptible d’être prêté dès janvier.",
-      "Mais pour attirer le talent égyptien, le club rhodanien devra notamment faire (…)"
-    ],
-    "telegram_summary": "L’Olympique Lyonnais s’intéresse à Hamza Abdelkarim, jeune attaquant du FC Barcelone susceptible d’être prêté dès janvier. Mais pour attirer le talent égyptien, le club rhodanien devra notamment faire (…)",
-    "link": "https://www.footmercato.net/a8659411613008401947-lolympique-lyonnais-fonce-sur-la-pepite-du-barca-hamza-abdelkarim",
-    "source_url": "https://www.footmercato.net/a8659411613008401947-lolympique-lyonnais-fonce-sur-la-pepite-du-barca-hamza-abdelkarim",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52ece0e7d1564ad5",
-    "published": "2026-12-14T15:55:31+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hamza-abdelkarim-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a5f070d3598b8a40",
-    "title": "PSG : Warren Zaïre-Emery impressionné par les supporters parisiens",
-    "summary": "Présent à Doha pour disputer la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, ce mercredi soir à l’Ahmad bin Ali Stadium, le Paris Saint-Germain pourra compter sur le soutien de ses (…)",
-    "summary_short": "Présent à Doha pour disputer la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, ce mercredi soir à l’Ahmad bin Ali Stadium, le Paris Saint-Germain pourra compter sur le soutien de ses (…)",
-    "content": "Présent à Doha pour disputer la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, ce mercredi soir à l’Ahmad bin Ali Stadium, le Paris Saint-Germain pourra compter sur le soutien de ses (…)",
-    "paragraphs": [
-      "Présent à Doha pour disputer la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, ce mercredi soir à l’Ahmad bin Ali Stadium, le Paris Saint-Germain pourra compter sur le soutien de ses (…)"
-    ],
-    "key_points": [
-      "Présent à Doha pour disputer la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, ce mercredi soir à l’Ahmad bin Ali Stadium, le Paris Saint-Germain pourra compter sur le soutien de ses (…)"
-    ],
-    "telegram_summary": "Présent à Doha pour disputer la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, ce mercredi soir à l’Ahmad bin Ali Stadium, le Paris Saint-Germain pourra compter sur le soutien de ses (…)",
-    "link": "https://www.footmercato.net/a1981022184036063159-psg-warren-zaire-emery-impressionne-par-les-supporters-parisiens",
-    "source_url": "https://www.footmercato.net/a1981022184036063159-psg-warren-zaire-emery-impressionne-par-les-supporters-parisiens",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5f070d3598b8a40",
-    "published": "2026-12-14T15:55:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/wze-2026.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/wze-2026.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "5d21b90f9f1a9b13",
     "title": "Ligue 1: Malgré les contraintes, l'OM est au rendez-vous",
     "summary": "Ce week-end marquait la fin des matchs de cette année 2026. Même s'il reste encore deux journées avant la fin de la phase aller, un premier bilan peut déjà être dressé.",
@@ -1848,41 +1814,6 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "5b3a2ccd6e4650ff",
-    "title": "OM : Egan-Riley, l'autre belle surprise",
-    "summary": "En difficulté lors de sa première saison à l'Olympique de Marseille, le défenseur central CJ Egan-Riley a été installé comme titulaire par Bruno Genesio. Après un début d'exercice poussif, l'Anglais a connu une belle montée en puissance....",
-    "summary_short": "En difficulté lors de sa première saison à l'Olympique de Marseille, le défenseur central CJ Egan-Riley a été installé comme titulaire par Bruno Genesio. Après un début d'exercice poussif, l'Anglais a connu une belle montée en puissance....",
-    "content": "En difficulté lors de sa première saison à l'Olympique de Marseille, le défenseur central CJ Egan-Riley a été installé comme titulaire par Bruno Genesio. Après un début d'exercice poussif, l'Anglais a connu une belle montée en puissance....",
-    "paragraphs": [
-      "En difficulté lors de sa première saison à l'Olympique de Marseille, le défenseur central CJ Egan-Riley a été installé comme titulaire par Bruno Genesio. Après un début d'exercice poussif, l'Anglais a connu une belle montée en puissance...."
-    ],
-    "key_points": [
-      "En difficulté lors de sa première saison à l'Olympique de Marseille, le défenseur central CJ Egan-Riley a été installé comme titulaire par Bruno Genesio.",
-      "Après un début d'exercice poussif, l'Anglais a connu une belle montée en puissance...."
-    ],
-    "telegram_summary": "En difficulté lors de sa première saison à l'Olympique de Marseille, le défenseur central CJ Egan-Riley a été installé comme titulaire par Bruno Genesio. Après un début d'exercice poussif, l'Anglais a connu une belle montée en puissance....",
-    "link": "https://m.maxifoot.fr/football/article-66866.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66866.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5b3a2ccd6e4650ff",
-    "published": "2026-12-14T15:38:26+00:00",
-    "image": "https://photo.maxifoot.fr/egan-riley-marseille-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/egan-riley-marseille-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "ad63cd53d343b315",
@@ -2157,5 +2088,73 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "e1897253ff98e9c2",
+    "title": "OM : La magnifique déclaration d'Amine Harit à Bruno Genesio !",
+    "summary": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
+    "summary_short": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
+    "content": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
+    "paragraphs": [
+      "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL."
+    ],
+    "key_points": [
+      "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL."
+    ],
+    "telegram_summary": "Amine Harit s'est exprimé sur Bruno Genesio en zone mixte après le succès contre l'OL.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-la-magnifique-declaration-d-amine-harit-a-bruno-genesio-549132.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-la-magnifique-declaration-d-amine-harit-a-bruno-genesio-549132.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e1897253ff98e9c2",
+    "published": "2026-12-14T14:07:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012083026-3838.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012083026-3838.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c6e564956b9764a0",
+    "title": "Rangers lose £14.7m despite profit on player sales",
+    "summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
+    "summary_short": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
+    "content": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
+    "paragraphs": [
+      "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales."
+    ],
+    "key_points": [
+      "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales."
+    ],
+    "telegram_summary": "Rangers post a loss of £14.7m to the year ending in June - almost identical to the previous year - despite enjoying a £10.9m profit on player sales.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6kgd89ygxnqo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6e564956b9764a0",
+    "published": "2026-12-14T13:55:11+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3572/live/9fd67a00-f7c4-11f1-9602-df1e2a6c7f07.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   }
 ]
