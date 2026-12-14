@@ -1,5 +1,40 @@
 [
   {
+    "slug": "91c9ea286f623b6f",
+    "title": "TFC : Declaude va succéder à Cloarec (off.)",
+    "summary": "Comme attendu, le président Olivier Cloarec va quitter Toulouse pour effectuer son retour au Stade Rennais. Dans un communiqué officiel ce lundi, les ......",
+    "summary_short": "Comme attendu, le président Olivier Cloarec va quitter Toulouse pour effectuer son retour au Stade Rennais. Dans un communiqué officiel ce lundi, les ......",
+    "content": "Comme attendu, le président Olivier Cloarec va quitter Toulouse pour effectuer son retour au Stade Rennais. Dans un communiqué officiel ce lundi, les ......",
+    "paragraphs": [
+      "Comme attendu, le président Olivier Cloarec va quitter Toulouse pour effectuer son retour au Stade Rennais. Dans un communiqué officiel ce lundi, les ......"
+    ],
+    "key_points": [
+      "Comme attendu, le président Olivier Cloarec va quitter Toulouse pour effectuer son retour au Stade Rennais.",
+      "Dans un communiqué officiel ce lundi, les ......"
+    ],
+    "telegram_summary": "Comme attendu, le président Olivier Cloarec va quitter Toulouse pour effectuer son retour au Stade Rennais. Dans un communiqué officiel ce lundi, les ......",
+    "link": "https://www.maxifoot.fr/tfc/declaude-va-succeder-a-cloarec-off-foot-469613.htm",
+    "source_url": "https://www.maxifoot.fr/tfc/declaude-va-succeder-a-cloarec-off-foot-469613.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=91c9ea286f623b6f",
+    "published": "2026-12-14T09:05:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/469613.webp",
+    "source_image": "https://news.maxifoot.fr/amp/469613.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "484a5da2bec6484f",
     "title": "Manchester United : Pochettino veut peser sur le choix du futur directeur sportif",
     "summary": "Alors que Manchester United est en quête d’un nouveau directeur sportif depuis le licenciement de Jason Wilcox le mois dernier, seulement 13 jours après l’arrivée de Mauricio Pochettino sur le banc, (…)",
@@ -50,7 +85,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -298,40 +333,6 @@
     "quality_score": 78
   },
   {
-    "slug": "33c6eefd07e46885",
-    "title": "OM : Ulisses Garcia sort sur blessure face à l'OL !",
-    "summary": "Touché à la jambe droite lors de l'Olympico face à l'OL, ce dimanche 13 décembre, Ulisses Garcia, le latéral gauche de l'OM, s'est écroulé au sol et a dû céder sa place à la 65ème minute de jeu.",
-    "summary_short": "Touché à la jambe droite lors de l'Olympico face à l'OL, ce dimanche 13 décembre, Ulisses Garcia, le latéral gauche de l'OM, s'est écroulé au sol et a dû céder sa place à la 65ème minute de jeu.",
-    "content": "Touché à la jambe droite lors de l'Olympico face à l'OL, ce dimanche 13 décembre, Ulisses Garcia, le latéral gauche de l'OM, s'est écroulé au sol et a dû céder sa place à la 65ème minute de jeu.",
-    "paragraphs": [
-      "Touché à la jambe droite lors de l'Olympico face à l'OL, ce dimanche 13 décembre, Ulisses Garcia, le latéral gauche de l'OM, s'est écroulé au sol et a dû céder sa place à la 65ème minute de jeu."
-    ],
-    "key_points": [
-      "Touché à la jambe droite lors de l'Olympico face à l'OL, ce dimanche 13 décembre, Ulisses Garcia, le latéral gauche de l'OM, s'est écroulé au sol et a dû céder sa place à la 65ème minute de jeu."
-    ],
-    "telegram_summary": "Touché à la jambe droite lors de l'Olympico face à l'OL, ce dimanche 13 décembre, Ulisses Garcia, le latéral gauche de l'OM, s'est écroulé au sol et a dû céder sa place à la 65ème minute de jeu.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-sort-sur-blessure-face-a-l-ol-549056.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-sort-sur-blessure-face-a-l-ol-549056.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33c6eefd07e46885",
-    "published": "2026-12-13T21:17:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251106001927-3604.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251106001927-3604.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "da5fbe79634f479f",
     "title": "Mondial U17: l’Italie s’offre le titre face à l’Espagne",
     "summary": "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition.",
@@ -455,7 +456,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -698,7 +699,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -850,6 +851,201 @@
     "quality_score": 83
   },
   {
+    "slug": "a432a8c8de20e796",
+    "title": "Real Madrid : la story remarquée de JJ Gabriel au Bernabéu",
+    "summary": "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)",
+    "summary_short": "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)",
+    "content": "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)",
+    "paragraphs": [
+      "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)"
+    ],
+    "key_points": [
+      "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)"
+    ],
+    "telegram_summary": "Alors que son transfert en provenance de Manchester United attend encore l’aval réglementaire de la FIFA pour les joueurs mineurs, le jeune talent anglais JJ Gabriel a affiché sa présence au Santiago (…)",
+    "link": "https://www.footmercato.net/a1897767523203437402-real-madrid-la-story-remarquee-de-jj-gabriel-au-bernabeu",
+    "source_url": "https://www.footmercato.net/a1897767523203437402-real-madrid-la-story-remarquee-de-jj-gabriel-au-bernabeu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a432a8c8de20e796",
+    "published": "2026-12-14T09:08:45+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jj-gabriel-2627-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "0b4a502aaee170ee",
+    "title": "Rennes : le bilan fou de Tambouret, Regragui aura déjà la pression",
+    "summary": "Walid Regragui est attendu ce lundi à Rennes pour officiellement prendre place sur le banc. Il va ainsi remplacer Sébastien Tambouret, auteur d'un intérim incroyable.",
+    "summary_short": "Walid Regragui est attendu ce lundi à Rennes pour officiellement prendre place sur le banc. Il va ainsi remplacer Sébastien Tambouret, auteur d'un intérim incroyable.",
+    "content": "Walid Regragui est attendu ce lundi à Rennes pour officiellement prendre place sur le banc. Il va ainsi remplacer Sébastien Tambouret, auteur d'un intérim incroyable.",
+    "paragraphs": [
+      "Walid Regragui est attendu ce lundi à Rennes pour officiellement prendre place sur le banc. Il va ainsi remplacer Sébastien Tambouret, auteur d'un intérim incroyable."
+    ],
+    "key_points": [
+      "Walid Regragui est attendu ce lundi à Rennes pour officiellement prendre place sur le banc.",
+      "Il va ainsi remplacer Sébastien Tambouret, auteur d'un intérim incroyable."
+    ],
+    "telegram_summary": "Walid Regragui est attendu ce lundi à Rennes pour officiellement prendre place sur le banc. Il va ainsi remplacer Sébastien Tambouret, auteur d'un intérim incroyable.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-le-bilan-fou-de-tambouret-regragui-aura-deja-la-pression-1015243",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-le-bilan-fou-de-tambouret-regragui-aura-deja-la-pression-1015243",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0b4a502aaee170ee",
+    "published": "2026-12-14T09:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015243/412599/1200-L-rennes-le-bilan-fou-de-tambouret-regragui-aura-dj-la-pression.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015243/412599/1200-L-rennes-le-bilan-fou-de-tambouret-regragui-aura-dj-la-pression.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d0a7edd4d61a377a",
+    "title": "Ligue 1 : La statistique impressionnante de la nouvelle domination de l'OM dans les Olympicos face à l'OL",
+    "summary": "L’OM confirme son ascendant sur l’OL dans les Olympicos, comme le montre cette statistique d'Opta.",
+    "summary_short": "L’OM confirme son ascendant sur l’OL dans les Olympicos, comme le montre cette statistique d'Opta.",
+    "content": "L’OM confirme son ascendant sur l’OL dans les Olympicos, comme le montre cette statistique d'Opta.",
+    "paragraphs": [
+      "L’OM confirme son ascendant sur l’OL dans les Olympicos, comme le montre cette statistique d'Opta."
+    ],
+    "key_points": [
+      "L’OM confirme son ascendant sur l’OL dans les Olympicos, comme le montre cette statistique d'Opta."
+    ],
+    "telegram_summary": "L’OM confirme son ascendant sur l’OL dans les Olympicos, comme le montre cette statistique d'Opta.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-la-statistique-impressionnante-de-la-nouvelle-domination-de-l-om-dans-les-olympicos-face-a-l-ol-549094.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-la-statistique-impressionnante-de-la-nouvelle-domination-de-l-om-dans-les-olympicos-face-a-l-ol-549094.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d0a7edd4d61a377a",
+    "published": "2026-12-14T08:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261214090817-8964.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261214090817-8964.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "cbd7c7254fe47924",
+    "title": "Man City appeal against financial breaches verdict under way",
+    "summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+    "summary_short": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+    "content": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+    "paragraphs": [
+      "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London."
+    ],
+    "key_points": [
+      "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London."
+    ],
+    "telegram_summary": "Manchester City's appeal against an independent commission's verdict that they breached Premier League financial rules begins in central London.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj7520vd4pvgo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cbd7c7254fe47924",
+    "published": "2026-12-14T08:44:40+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4626/live/a44ae160-f793-11f1-a177-cdd300155b36.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50769808",
+      "url": "https://www.espn.com/soccer/story/_/id/50769808/man-city-appeal-guilty-verdict",
+      "published": "2026-12-13T16:07:05Z",
+      "score": 0.455,
+      "matched_terms": [
+        "against",
+        "appeal",
+        "city",
+        "financial",
+        "verdict"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
     "slug": "97d2ebd1e230e5c4",
     "title": "OM : Les mots très lucides d'Himad Abdelli après la victoire de l'OM face à l'OL",
     "summary": "L'OM a décroché une précieuse victoire dimanche sur le terrain de l'OL (1-2, analyse et notes), qui lui permet de consolider sa place de dauphin du Paris SG, alors que l'OL reste 4e.",
@@ -882,6 +1078,41 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "429210cce3e7699a",
+    "title": "OL - OM : longtemps malmené, comment Marseille a inversé la tendance dans les Olympicos",
+    "summary": "L'OM a longtemps souffert face à l'OL dans les Olympicos. Mais depuis quatre ans, la donne s'est largement inversée, Marseille l'emportant presque à chaque fois contre son rival rhodanien.",
+    "summary_short": "L'OM a longtemps souffert face à l'OL dans les Olympicos. Mais depuis quatre ans, la donne s'est largement inversée, Marseille l'emportant presque à chaque fois contre son rival rhodanien.",
+    "content": "L'OM a longtemps souffert face à l'OL dans les Olympicos. Mais depuis quatre ans, la donne s'est largement inversée, Marseille l'emportant presque à chaque fois contre son rival rhodanien.",
+    "paragraphs": [
+      "L'OM a longtemps souffert face à l'OL dans les Olympicos. Mais depuis quatre ans, la donne s'est largement inversée, Marseille l'emportant presque à chaque fois contre son rival rhodanien."
+    ],
+    "key_points": [
+      "L'OM a longtemps souffert face à l'OL dans les Olympicos.",
+      "Mais depuis quatre ans, la donne s'est largement inversée, Marseille l'emportant presque à chaque fois contre son rival rhodanien."
+    ],
+    "telegram_summary": "L'OM a longtemps souffert face à l'OL dans les Olympicos. Mais depuis quatre ans, la donne s'est largement inversée, Marseille l'emportant presque à chaque fois contre son rival rhodanien.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-om-longtemps-malmene-comment-marseille-a-inverse-la-tendance-dans-les-olympicos-1015239",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-om-longtemps-malmene-comment-marseille-a-inverse-la-tendance-dans-les-olympicos-1015239",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=429210cce3e7699a",
+    "published": "2026-12-14T08:34:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015239/412598/1200-L-ol-om-longtemps-malmen-comment-marseille-a-invers-la-tendance-dans-les-olympicos.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015239/412598/1200-L-ol-om-longtemps-malmen-comment-marseille-a-invers-la-tendance-dans-les-olympicos.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "bd547cb4291bf5e4",
@@ -1175,7 +1406,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1309,7 +1540,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1369,7 +1600,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1430,7 +1661,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1624,7 +1855,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1790,7 +2021,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1854,7 +2085,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T08:40:43.383197+00:00"
+      "checked_at": "2026-12-14T09:11:05.506204+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -2169,176 +2400,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "270a54dd118d6662",
-    "title": "OM : Amine Harit savoure la victoire de l'OM dans l'Olympico face à l'OL",
-    "summary": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
-    "summary_short": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
-    "content": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
-    "paragraphs": [
-      "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance."
-    ],
-    "key_points": [
-      "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance."
-    ],
-    "telegram_summary": "En zone mixte après l'Olympico remporté par l'OM sur la pelouse de l'OL (1-2, analyse et notes), Amine Harit exprime sa joie et assume une victoire obtenue dans la souffrance.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-harit-savoure-la-victoire-de-l-om-dans-l-olympico-face-a-l-ol-549071.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-amine-harit-savoure-la-victoire-de-l-om-dans-l-olympico-face-a-l-ol-549071.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=270a54dd118d6662",
-    "published": "2026-12-13T22:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026105618-1728.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026105618-1728.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "958d9e316ae2852f",
-    "title": "OL-OM : \"Souffrir ensemble\", Genesio dévoile comment son groupe s'est relevé",
-    "summary": "Après le duel attendu entre l'Olympique Lyonnais et l'Olympique de Marseille, Bruno Genesio a livré son analyse sur la rencontre.",
-    "summary_short": "Après le duel attendu entre l'Olympique Lyonnais et l'Olympique de Marseille, Bruno Genesio a livré son analyse sur la rencontre.",
-    "content": "Après le duel attendu entre l'Olympique Lyonnais et l'Olympique de Marseille, Bruno Genesio a livré son analyse sur la rencontre.",
-    "paragraphs": [
-      "Après le duel attendu entre l'Olympique Lyonnais et l'Olympique de Marseille, Bruno Genesio a livré son analyse sur la rencontre."
-    ],
-    "key_points": [
-      "Après le duel attendu entre l'Olympique Lyonnais et l'Olympique de Marseille, Bruno Genesio a livré son analyse sur la rencontre."
-    ],
-    "telegram_summary": "Après le duel attendu entre l'Olympique Lyonnais et l'Olympique de Marseille, Bruno Genesio a livré son analyse sur la rencontre.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-om-souffrir-ensemble-genesio-devoile-comment-son-groupe-s-est-releve-1015173",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-om-souffrir-ensemble-genesio-devoile-comment-son-groupe-s-est-releve-1015173",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=958d9e316ae2852f",
-    "published": "2026-12-13T22:38:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015173/412581/1200-L-ol-om-souffrir-ensemble-genesio-dvoile-comment-son-groupe-s-est-relev.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015173/412581/1200-L-ol-om-souffrir-ensemble-genesio-dvoile-comment-son-groupe-s-est-relev.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "429f620ec266fe65",
-    "title": "OL : la révélation de Carlos Vicens sur le mercato",
-    "summary": "En proie à de sérieux problèmes d’efficacité en Ligue 1 avec seulement 20 buts inscrits en 14 journées, l’Olympique Lyonnais ne dispose que de la 10e attaque du championnat. Des problèmes offensifs (…)",
-    "summary_short": "En proie à de sérieux problèmes d’efficacité en Ligue 1 avec seulement 20 buts inscrits en 14 journées, l’Olympique Lyonnais ne dispose que de la 10e attaque du championnat. Des problèmes offensifs (…)",
-    "content": "En proie à de sérieux problèmes d’efficacité en Ligue 1 avec seulement 20 buts inscrits en 14 journées, l’Olympique Lyonnais ne dispose que de la 10e attaque du championnat. Des problèmes offensifs (…)",
-    "paragraphs": [
-      "En proie à de sérieux problèmes d’efficacité en Ligue 1 avec seulement 20 buts inscrits en 14 journées, l’Olympique Lyonnais ne dispose que de la 10e attaque du championnat. Des problèmes offensifs (…)"
-    ],
-    "key_points": [
-      "En proie à de sérieux problèmes d’efficacité en Ligue 1 avec seulement 20 buts inscrits en 14 journées, l’Olympique Lyonnais ne dispose que de la 10e attaque du championnat."
-    ],
-    "telegram_summary": "En proie à de sérieux problèmes d’efficacité en Ligue 1 avec seulement 20 buts inscrits en 14 journées, l’Olympique Lyonnais ne dispose que de la 10e attaque du championnat. Des problèmes offensifs (…)",
-    "link": "https://www.footmercato.net/a1972571046729888328-ol-la-revelation-de-carlos-vicens-sur-le-mercato",
-    "source_url": "https://www.footmercato.net/a1972571046729888328-ol-la-revelation-de-carlos-vicens-sur-le-mercato",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=429f620ec266fe65",
-    "published": "2026-12-13T22:35:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "a583248f335cc6a3",
-    "title": "OM : Genesio donne la la feuille de route du mercato hivernal",
-    "summary": "Frank McCourt a souvent quitté le stade avec la grise mine mais ce dimanche, il a apprécié son escapade lyonnaise, au Groupama Stadium. En effet, son OM l’a emporté et est 2e du classement de Ligue 1. (…)",
-    "summary_short": "Frank McCourt a souvent quitté le stade avec la grise mine mais ce dimanche, il a apprécié son escapade lyonnaise, au Groupama Stadium. En effet, son OM l’a emporté et est 2e du classement de Ligue 1. (…)",
-    "content": "Frank McCourt a souvent quitté le stade avec la grise mine mais ce dimanche, il a apprécié son escapade lyonnaise, au Groupama Stadium. En effet, son OM l’a emporté et est 2e du classement de Ligue 1. (…)",
-    "paragraphs": [
-      "Frank McCourt a souvent quitté le stade avec la grise mine mais ce dimanche, il a apprécié son escapade lyonnaise, au Groupama Stadium. En effet, son OM l’a emporté et est 2e du classement de Ligue 1. (…)"
-    ],
-    "key_points": [
-      "Frank McCourt a souvent quitté le stade avec la grise mine mais ce dimanche, il a apprécié son escapade lyonnaise, au Groupama Stadium.",
-      "En effet, son OM l’a emporté et est 2e du classement de Ligue 1. (…)"
-    ],
-    "telegram_summary": "Frank McCourt a souvent quitté le stade avec la grise mine mais ce dimanche, il a apprécié son escapade lyonnaise, au Groupama Stadium. En effet, son OM l’a emporté et est 2e du classement de Ligue 1. (…)",
-    "link": "https://www.footmercato.net/a4733905867166717787-om-genesio-donne-la-la-feuille-de-route-du-mercato-hivernal",
-    "source_url": "https://www.footmercato.net/a4733905867166717787-om-genesio-donne-la-la-feuille-de-route-du-mercato-hivernal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a583248f335cc6a3",
-    "published": "2026-12-13T22:26:27+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/genesio-6ad1440998560.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/genesio-6ad1440998560.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "5d360d52385b5484",
-    "title": "OL-OM : \"On s'en fout de bien jouer\", Harit dévoile ce qui fait la force du groupe de Genesio",
-    "summary": "Après le choc majuscule entre l'Olympique Lyonnais et l'Olympique de Marseille, Amine Harit a pris la parole pour évoquer la performance des siens.",
-    "summary_short": "Après le choc majuscule entre l'Olympique Lyonnais et l'Olympique de Marseille, Amine Harit a pris la parole pour évoquer la performance des siens.",
-    "content": "Après le choc majuscule entre l'Olympique Lyonnais et l'Olympique de Marseille, Amine Harit a pris la parole pour évoquer la performance des siens.",
-    "paragraphs": [
-      "Après le choc majuscule entre l'Olympique Lyonnais et l'Olympique de Marseille, Amine Harit a pris la parole pour évoquer la performance des siens."
-    ],
-    "key_points": [
-      "Après le choc majuscule entre l'Olympique Lyonnais et l'Olympique de Marseille, Amine Harit a pris la parole pour évoquer la performance des siens."
-    ],
-    "telegram_summary": "Après le choc majuscule entre l'Olympique Lyonnais et l'Olympique de Marseille, Amine Harit a pris la parole pour évoquer la performance des siens.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-om-on-s-en-fou-de-bien-jouer-harit-devoile-ce-qui-fait-la-force-du-groupe-de-genesio-1015168",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-om-on-s-en-fou-de-bien-jouer-harit-devoile-ce-qui-fait-la-force-du-groupe-de-genesio-1015168",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5d360d52385b5484",
-    "published": "2026-12-13T22:23:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015168/412580/1200-L-ol-om-on-s-en-fout-de-bien-jouer-harit-dvoile-ce-qui-fait-la-force-du-groupe-de-genesio.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015168/412580/1200-L-ol-om-on-s-en-fout-de-bien-jouer-harit-dvoile-ce-qui-fait-la-force-du-groupe-de-genesio.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
