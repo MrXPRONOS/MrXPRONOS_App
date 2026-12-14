@@ -362,7 +362,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -605,7 +605,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -757,6 +757,69 @@
     "quality_score": 83
   },
   {
+    "slug": "076f4fbfd23bddb9",
+    "title": "Après Rodri, le Barça proche d'un nouveau braquage à Manchester City ?",
+    "summary": "Le Barça prépare l'avenir et pourrait de nouveau regarder du côté de Manchester City pour acter un gros coup sur le mercato.",
+    "summary_short": "Le Barça prépare l'avenir et pourrait de nouveau regarder du côté de Manchester City pour acter un gros coup sur le mercato.",
+    "content": "Le Barça prépare l'avenir et pourrait de nouveau regarder du côté de Manchester City pour acter un gros coup sur le mercato.",
+    "paragraphs": [
+      "Le Barça prépare l'avenir et pourrait de nouveau regarder du côté de Manchester City pour acter un gros coup sur le mercato."
+    ],
+    "key_points": [
+      "Le Barça prépare l'avenir et pourrait de nouveau regarder du côté de Manchester City pour acter un gros coup sur le mercato."
+    ],
+    "telegram_summary": "Le Barça prépare l'avenir et pourrait de nouveau regarder du côté de Manchester City pour acter un gros coup sur le mercato.",
+    "link": "https://www.onzemondial.com/liga/apres-rodri-le-barca-proche-dun-nouveau-braquage-a-manchester-city-1015139",
+    "source_url": "https://www.onzemondial.com/liga/apres-rodri-le-barca-proche-dun-nouveau-braquage-a-manchester-city-1015139",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=076f4fbfd23bddb9",
+    "published": "2026-12-14T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015139/412573/1200-L-aprs-rodri-le-bara-proche-d-un-nouveau-braquage-manchester-city.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015139/412573/1200-L-aprs-rodri-le-bara-proche-d-un-nouveau-braquage-manchester-city.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50726043",
+      "url": "https://www.espn.com/soccer/story/_/id/50726043/rodri-barcelona-manchester-city-champions-league",
+      "published": "2026-12-08T23:41:50Z",
+      "score": 0.25,
+      "matched_terms": [
+        "barca",
+        "city",
+        "rodri"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Barcelona",
+        "Manchester City"
+      ],
+      "athletes": [
+        "Rodri"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "371b000348cbbc18",
     "title": "Harry Potter : Lionel Messi ferait-il un bon joueur de Quidditch ?",
     "summary": "Bon courage à lui pour attraper le Vif d’or.",
@@ -812,7 +875,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1626,7 +1689,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1691,7 +1754,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1756,7 +1819,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1918,7 +1981,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2219,7 +2282,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2282,78 +2345,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
+      "checked_at": "2026-12-14T05:40:23.547253+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "2af4c51e04a132b5",
-    "title": "Arsenal thrash Bournemouth to extend lead at top of table",
-    "summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-    "summary_short": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-    "content": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-    "paragraphs": [
-      "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium."
-    ],
-    "key_points": [
-      "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium."
-    ],
-    "telegram_summary": "Martin Odegaard scores twice as Arsenal get their Premier League title defence back on track with an emphatic win against Bournemouth at Emirates Stadium.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c8e39dd2w1x4o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2af4c51e04a132b5",
-    "published": "2026-12-13T21:29:13+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecd9/live/e8e7ed00-f71a-11f1-a11e-7d1d67700488.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ecd9/live/e8e7ed00-f71a-11f1-a11e-7d1d67700488.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50366900",
-      "url": "https://www.espn.com/soccer/story/_/id/50366900/transfer-rumors-news-real-madrid-tracking-arsenal-calafiori",
-      "published": "2026-11-04T04:58:15Z",
-      "score": 0.222,
-      "matched_terms": [
-        "arsenal",
-        "bournemouth"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Bayern Munich",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Junior Kroupi"
-      ],
-      "leagues": [
-        "English Premier League",
-        "French Ligue 1",
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-14T05:10:23.926199+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
