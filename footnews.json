@@ -125,7 +125,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T21:40:22.259275+00:00"
+      "checked_at": "2026-12-15T22:10:27.639308+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -235,41 +235,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d64af74a11900e16",
-    "title": "Rennes : Regragui, l'explication de Désiré",
-    "summary": "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion. En conférence de presse ce mardi, le dir......",
-    "summary_short": "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion. En conférence de presse ce mardi, le dir......",
-    "content": "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion. En conférence de presse ce mardi, le dir......",
-    "paragraphs": [
-      "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion. En conférence de presse ce mardi, le dir......"
-    ],
-    "key_points": [
-      "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion.",
-      "En conférence de presse ce mardi, le dir......"
-    ],
-    "telegram_summary": "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion. En conférence de presse ce mardi, le dir......",
-    "link": "https://www.maxifoot.fr/rennes/regragui-l-explication-de-desire-foot-469681.htm",
-    "source_url": "https://www.maxifoot.fr/rennes/regragui-l-explication-de-desire-foot-469681.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d64af74a11900e16",
-    "published": "2026-12-15T17:41:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/469681.webp",
-    "source_image": "https://news.maxifoot.fr/amp/469681.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "4da913112acca04f",
@@ -686,6 +651,279 @@
     "quality_score": 90
   },
   {
+    "slug": "0c096176f8556c15",
+    "title": "OM : Frank McCourt a tenté le gros coup Arsène Wenger !",
+    "summary": "Frank McCourt a proposé à Arsène Wenger de devenir conseiller de l'OM en 2018, selon le nouveau récit de L'Équipe Explore intitulé \"Le mystère McCourt\".",
+    "summary_short": "Frank McCourt a proposé à Arsène Wenger de devenir conseiller de l'OM en 2018, selon le nouveau récit de L'Équipe Explore intitulé \"Le mystère McCourt\".",
+    "content": "Frank McCourt a proposé à Arsène Wenger de devenir conseiller de l'OM en 2018, selon le nouveau récit de L'Équipe Explore intitulé \"Le mystère McCourt\".",
+    "paragraphs": [
+      "Frank McCourt a proposé à Arsène Wenger de devenir conseiller de l'OM en 2018, selon le nouveau récit de L'Équipe Explore intitulé \"Le mystère McCourt\"."
+    ],
+    "key_points": [
+      "Frank McCourt a proposé à Arsène Wenger de devenir conseiller de l'OM en 2018, selon le nouveau récit de L'Équipe Explore intitulé \"Le mystère McCourt\"."
+    ],
+    "telegram_summary": "Frank McCourt a proposé à Arsène Wenger de devenir conseiller de l'OM en 2018, selon le nouveau récit de L'Équipe Explore intitulé \"Le mystère McCourt\".",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-frank-mccourt-a-tente-le-gros-coup-arsene-wenger-549342.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-frank-mccourt-a-tente-le-gros-coup-arsene-wenger-549342.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0c096176f8556c15",
+    "published": "2026-12-15T22:06:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2021/une/-20210909154954-5813.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2021/une/-20210909154954-5813.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3b6b63f27ac2aaf8",
+    "title": "West Ham co-owner Sullivan faces new sexual misconduct claims",
+    "summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+    "summary_short": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+    "content": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+    "paragraphs": [
+      "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+    ],
+    "key_points": [
+      "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies."
+    ],
+    "telegram_summary": "The women accuse the billionaire businessman of sexual abuse and predatory behaviour - claims he denies.",
+    "link": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cqdjvv8zgrzdo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b6b63f27ac2aaf8",
+    "published": "2026-12-15T22:00:03+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e22f/live/9d26c050-f7e5-11f1-a11e-7d1d67700488.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "aa644c4319d1ffaa",
+    "title": "Mercato Rennes : Le Stade Rennais peut remercier ce joueur de l'OM pour la signature de Walid Regragui !",
+    "summary": "Walid Regragui, le nouvel entraîneur du Stade Rennais FC, a pris conseil auprès de Nayef Aguerd, ancien défenseur central des Rouge-et-Noir, avant de dire oui à l'écurie bretonne.",
+    "summary_short": "Walid Regragui, le nouvel entraîneur du Stade Rennais FC, a pris conseil auprès de Nayef Aguerd, ancien défenseur central des Rouge-et-Noir, avant de dire oui à l'écurie bretonne.",
+    "content": "Walid Regragui, le nouvel entraîneur du Stade Rennais FC, a pris conseil auprès de Nayef Aguerd, ancien défenseur central des Rouge-et-Noir, avant de dire oui à l'écurie bretonne.",
+    "paragraphs": [
+      "Walid Regragui, le nouvel entraîneur du Stade Rennais FC, a pris conseil auprès de Nayef Aguerd, ancien défenseur central des Rouge-et-Noir, avant de dire oui à l'écurie bretonne."
+    ],
+    "key_points": [
+      "Walid Regragui, le nouvel entraîneur du Stade Rennais FC, a pris conseil auprès de Nayef Aguerd, ancien défenseur central des Rouge-et-Noir, avant de dire oui à l'écurie bretonne."
+    ],
+    "telegram_summary": "Walid Regragui, le nouvel entraîneur du Stade Rennais FC, a pris conseil auprès de Nayef Aguerd, ancien défenseur central des Rouge-et-Noir, avant de dire oui à l'écurie bretonne.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-peut-remercier-ce-joueur-de-l-om-pour-la-signature-de-walid-regragui-549338.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-peut-remercier-ce-joueur-de-l-om-pour-la-signature-de-walid-regragui-549338.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa644c4319d1ffaa",
+    "published": "2026-12-15T21:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261215145524-8728.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261215145524-8728.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "eb18f150a0da4e78",
+    "title": "Swansea City stronger after Matos exit - Gorringe",
+    "summary": "Swansea City stronger after Matos departure says Gorringe",
+    "summary_short": "Swansea City stronger after Matos departure says Gorringe",
+    "content": "Swansea City stronger after Matos departure says Gorringe",
+    "paragraphs": [
+      "Swansea City stronger after Matos departure says Gorringe"
+    ],
+    "key_points": [
+      "Swansea City stronger after Matos departure says Gorringe"
+    ],
+    "telegram_summary": "Swansea City stronger after Matos departure says Gorringe",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb18f150a0da4e78",
+    "published": "2026-12-15T21:57:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3224/live/9db2b750-f8cf-11f1-9c22-6372077a69e0.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3224/live/9db2b750-f8cf-11f1-9c22-6372077a69e0.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "2832fbadfdfe6bfa",
+    "title": "Coupe du Roi : le FC Barcelone se promène contre Saragosse",
+    "summary": "Le FC Barcelone verra les 8es de finale de la Coupe du Roi. En déplacement sur la pelouse du Real Saragosse, le leader de la Liga n’a pas tremblé en s’imposant (3-0) avec une équipe remaniée, grâce à (…)",
+    "summary_short": "Le FC Barcelone verra les 8es de finale de la Coupe du Roi. En déplacement sur la pelouse du Real Saragosse, le leader de la Liga n’a pas tremblé en s’imposant (3-0) avec une équipe remaniée, grâce à (…)",
+    "content": "Le FC Barcelone verra les 8es de finale de la Coupe du Roi. En déplacement sur la pelouse du Real Saragosse, le leader de la Liga n’a pas tremblé en s’imposant (3-0) avec une équipe remaniée, grâce à (…)",
+    "paragraphs": [
+      "Le FC Barcelone verra les 8es de finale de la Coupe du Roi. En déplacement sur la pelouse du Real Saragosse, le leader de la Liga n’a pas tremblé en s’imposant (3-0) avec une équipe remaniée, grâce à (…)"
+    ],
+    "key_points": [
+      "Le FC Barcelone verra les 8es de finale de la Coupe du Roi.",
+      "En déplacement sur la pelouse du Real Saragosse, le leader de la Liga n’a pas tremblé en s’imposant (3-0) avec une équipe remaniée, grâce à (…)"
+    ],
+    "telegram_summary": "Le FC Barcelone verra les 8es de finale de la Coupe du Roi. En déplacement sur la pelouse du Real Saragosse, le leader de la Liga n’a pas tremblé en s’imposant (3-0) avec une équipe remaniée, grâce à (…)",
+    "link": "https://www.footmercato.net/a5729196175985031375-coupe-du-roi-le-fc-barcelone-se-promene-contre-saragosse",
+    "source_url": "https://www.footmercato.net/a5729196175985031375-coupe-du-roi-le-fc-barcelone-se-promene-contre-saragosse",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2832fbadfdfe6bfa",
+    "published": "2026-12-15T21:57:06+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gabriel-jesus-2627-6ad4aefb46322.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gabriel-jesus-2627-6ad4aefb46322.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "d5ed80fce07cdce3",
+    "title": "Terrains à Valdebebas, parkings à Santiago Bernabéu : le Real Madrid serait dans le viseur de la justice européenne !",
+    "summary": "Le Real Madrid pourrait très prochainement faire l’objet d’une enquête de la part de la commission européenne de Bruxelles. Deux dossiers seraient la cause de la vigilance de l’organe exécutif de l’Union Européenne.",
+    "summary_short": "Le Real Madrid pourrait très prochainement faire l’objet d’une enquête de la part de la commission européenne de Bruxelles. Deux dossiers seraient la cause de la vigilance de l’organe exécutif de l’Union Européenne.",
+    "content": "Le Real Madrid pourrait très prochainement faire l’objet d’une enquête de la part de la commission européenne de Bruxelles. Deux dossiers seraient la cause de la vigilance de l’organe exécutif de l’Union Européenne.",
+    "paragraphs": [
+      "Le Real Madrid pourrait très prochainement faire l’objet d’une enquête de la part de la commission européenne de Bruxelles. Deux dossiers seraient la cause de la vigilance de l’organe exécutif de l’Union Européenne."
+    ],
+    "key_points": [
+      "Le Real Madrid pourrait très prochainement faire l’objet d’une enquête de la part de la commission européenne de Bruxelles.",
+      "Deux dossiers seraient la cause de la vigilance de l’organe exécutif de l’Union Européenne."
+    ],
+    "telegram_summary": "Le Real Madrid pourrait très prochainement faire l’objet d’une enquête de la part de la commission européenne de Bruxelles. Deux dossiers seraient la cause de la vigilance de l’organe exécutif de l’Union Européenne.",
+    "link": "https://www.onzemondial.com/real-madrid/terrains-a-valdebebas--parkings-a-santiago-bernabeu--le-real-madrid-serait-dans-le-viseur-de-la-justice-europeenne---1015500",
+    "source_url": "https://www.onzemondial.com/real-madrid/terrains-a-valdebebas--parkings-a-santiago-bernabeu--le-real-madrid-serait-dans-le-viseur-de-la-justice-europeenne---1015500",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5ed80fce07cdce3",
+    "published": "2026-12-15T21:57:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015500/412675/1200-L-.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015500/412675/1200-L-.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "b430af69de271d65",
+    "title": "League Cup : Manchester City s’impose face à Bradford grâce à un grand Rayan Cherki",
+    "summary": "Rayan Cherki est de retour !",
+    "summary_short": "Rayan Cherki est de retour !",
+    "content": "Rayan Cherki est de retour !",
+    "paragraphs": [
+      "Rayan Cherki est de retour !"
+    ],
+    "key_points": [],
+    "telegram_summary": "Rayan Cherki est de retour !",
+    "link": "https://www.sofoot.com/breves/league-cup-manchester-city-simpose-face-a-bradford-grace-a-un-grand-rayan-cherki",
+    "source_url": "https://www.sofoot.com/breves/league-cup-manchester-city-simpose-face-a-bradford-grace-a-un-grand-rayan-cherki",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b430af69de271d65",
+    "published": "2026-12-15T21:55:00+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/15225431/15598502.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/15225431/15598502.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "06023c57f374ff43",
+    "title": "League Cup : Manchester City étrille Bradford avec un énorme Rayan Cherki",
+    "summary": "En quart de finale de League Cup, Manchester City a surclassé Bradford (League One) dans une rencontre pliée dès l’entame. Nico O’Reilly a ouvert le score de la tête dès la 3e minute sur un corner de (…)",
+    "summary_short": "En quart de finale de League Cup, Manchester City a surclassé Bradford (League One) dans une rencontre pliée dès l’entame. Nico O’Reilly a ouvert le score de la tête dès la 3e minute sur un corner de (…)",
+    "content": "En quart de finale de League Cup, Manchester City a surclassé Bradford (League One) dans une rencontre pliée dès l’entame. Nico O’Reilly a ouvert le score de la tête dès la 3e minute sur un corner de (…)",
+    "paragraphs": [
+      "En quart de finale de League Cup, Manchester City a surclassé Bradford (League One) dans une rencontre pliée dès l’entame. Nico O’Reilly a ouvert le score de la tête dès la 3e minute sur un corner de (…)"
+    ],
+    "key_points": [
+      "En quart de finale de League Cup, Manchester City a surclassé Bradford (League One) dans une rencontre pliée dès l’entame.",
+      "Nico O’Reilly a ouvert le score de la tête dès la 3e minute sur un corner de (…)"
+    ],
+    "telegram_summary": "En quart de finale de League Cup, Manchester City a surclassé Bradford (League One) dans une rencontre pliée dès l’entame. Nico O’Reilly a ouvert le score de la tête dès la 3e minute sur un corner de (…)",
+    "link": "https://www.footmercato.net/a8274075387673651778-league-cup-manchester-city-etrille-bradford-avec-un-enorme-rayan-cherki",
+    "source_url": "https://www.footmercato.net/a8274075387673651778-league-cup-manchester-city-etrille-bradford-avec-un-enorme-rayan-cherki",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06023c57f374ff43",
+    "published": "2026-12-15T21:52:50+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rayan-cherki-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rayan-cherki-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "6bfa967070d93966",
     "title": "OM : Un journaliste espagnol bluffé par l'incroyable transformation des Marseillais sous Bruno Genesio",
     "summary": "Bruno Genesio a reçu les éloges d'un journaliste espagnol.",
@@ -804,7 +1042,7 @@
     "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-arsenal-compte-bien-contrecarrer-les-plans-du-psg-dans-le-dossier-antonio-nusa-549333.html",
     "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-arsenal-compte-bien-contrecarrer-les-plans-du-psg-dans-le-dossier-antonio-nusa-549333.html",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8225cd453e627eff",
-    "published": "2026-12-15T21:25:00+00:00",
+    "published": "2026-12-15T21:26:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224422-5902.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224422-5902.jpg",
     "image_origin": "source",
@@ -1287,7 +1525,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T21:40:22.259275+00:00"
+      "checked_at": "2026-12-15T22:10:27.639308+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1779,40 +2017,6 @@
     "quality_score": 80
   },
   {
-    "slug": "55278ac6c2ea2661",
-    "title": "PSG : Vitinha : \"Continuer à marquer l'histoire\"",
-    "summary": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
-    "summary_short": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
-    "content": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
-    "paragraphs": [
-      "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale."
-    ],
-    "key_points": [
-      "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale."
-    ],
-    "telegram_summary": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-vitinha-continuer-a-marquer-l-histoire-549315.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-vitinha-continuer-a-marquer-l-histoire-549315.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=55278ac6c2ea2661",
-    "published": "2026-12-15T18:30:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hqO8M1h8OkURBd65C/x480",
-    "source_image": "https://s1.dmcdn.net/v/hqO8M1h8OkURBd65C/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "1cc5bc0e4ff44efa",
     "title": "PSG : Luis Campos bien présent à Doha malgré son traitement médical",
     "summary": "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)",
@@ -1846,97 +2050,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "77a7735d3a9be5ba",
-    "title": "Mercato : le PSG en bataille avec Arsenal pour Nusa !",
-    "summary": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
-    "summary_short": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
-    "content": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
-    "paragraphs": [
-      "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans..."
-    ],
-    "key_points": [
-      "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans..."
-    ],
-    "telegram_summary": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
-    "link": "https://m.maxifoot.fr/football/article-66876.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66876.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77a7735d3a9be5ba",
-    "published": "2026-12-15T18:19:32+00:00",
-    "image": "https://photo.maxifoot.fr/nusa-rb-leipzig-11.jpg",
-    "source_image": "https://photo.maxifoot.fr/nusa-rb-leipzig-11.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "567b9ee81eee8b53",
-    "title": "PSG : Luis Enrique : \"Il n'y a pas de favori dans le football\"",
-    "summary": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
-    "summary_short": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
-    "content": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
-    "paragraphs": [
-      "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…"
-    ],
-    "key_points": [
-      "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…"
-    ],
-    "telegram_summary": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-il-n-y-a-pas-de-favori-dans-le-football-549313.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-il-n-y-a-pas-de-favori-dans-le-football-549313.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=567b9ee81eee8b53",
-    "published": "2026-12-15T18:15:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hqL8g1h8ODqryV8oD/x480",
-    "source_image": "https://s2.dmcdn.net/v/hqL8g1h8ODqryV8oD/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.333,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-15T21:40:22.259275+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "19b57f61b5a70bab",
@@ -2001,147 +2114,6 @@
     "category": "Polémique",
     "category_emoji": "🔥",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "cc25a14467860c31",
-    "title": "Quand Amine Gouiri préférait «être sur le banc à Lyon» que meilleur buteur à l’OM",
-    "summary": "Internet est parfois cruel. Deux jours après la victoire de l’OM (2-1) au Groupama Stadium face à l’OL grâce à un doublé d’Amine Gouiri (11 buts en Ligue 1 cette saison, 2e meilleur buteur derrière (…)",
-    "summary_short": "Internet est parfois cruel. Deux jours après la victoire de l’OM (2-1) au Groupama Stadium face à l’OL grâce à un doublé d’Amine Gouiri (11 buts en Ligue 1 cette saison, 2e meilleur buteur derrière (…)",
-    "content": "Internet est parfois cruel. Deux jours après la victoire de l’OM (2-1) au Groupama Stadium face à l’OL grâce à un doublé d’Amine Gouiri (11 buts en Ligue 1 cette saison, 2e meilleur buteur derrière (…)",
-    "paragraphs": [
-      "Internet est parfois cruel. Deux jours après la victoire de l’OM (2-1) au Groupama Stadium face à l’OL grâce à un doublé d’Amine Gouiri (11 buts en Ligue 1 cette saison, 2e meilleur buteur derrière (…)"
-    ],
-    "key_points": [
-      "Deux jours après la victoire de l’OM (2-1) au Groupama Stadium face à l’OL grâce à un doublé d’Amine Gouiri (11 buts en Ligue 1 cette saison, 2e meilleur buteur derrière (…)"
-    ],
-    "telegram_summary": "Internet est parfois cruel. Deux jours après la victoire de l’OM (2-1) au Groupama Stadium face à l’OL grâce à un doublé d’Amine Gouiri (11 buts en Ligue 1 cette saison, 2e meilleur buteur derrière (…)",
-    "link": "https://www.footmercato.net/a3437164350339041132-quand-amine-gouiri-preferait-etre-sur-le-banc-a-lyon-que-meilleur-buteur-a-lom",
-    "source_url": "https://www.footmercato.net/a3437164350339041132-quand-amine-gouiri-preferait-etre-sur-le-banc-a-lyon-que-meilleur-buteur-a-lom",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc25a14467860c31",
-    "published": "2026-12-15T17:58:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833379-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833379-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4e001d1f0e18689d",
-    "title": "Le FC Barcelone déroule en Liga, porté par son extraordinaire buteur Raphinha",
-    "summary": "Le Barça se balade en tête du championnat d'Espagne. Dans le sillage de son capitaine Raphinha, les Blaugranas ont déja marqué 68 buts en 17 matchs de Liga. Du jamais vu.",
-    "summary_short": "Le Barça se balade en tête du championnat d'Espagne. Dans le sillage de son capitaine Raphinha, les Blaugranas ont déja marqué 68 buts en 17 matchs de Liga. Du jamais vu.",
-    "content": "Le Barça se balade en tête du championnat d'Espagne. Dans le sillage de son capitaine Raphinha, les Blaugranas ont déja marqué 68 buts en 17 matchs de Liga. Du jamais vu. Derrière, le Real Madrid peine à suivre la cadence... Radio Foot porte un bilan de cette première partie de saison en Espagne. Radio Foot mardi 15 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI). Rediffusion 21h10 T.U.",
-    "paragraphs": [
-      "Le Barça se balade en tête du championnat d'Espagne. Dans le sillage de son capitaine Raphinha, les Blaugranas ont déja marqué 68 buts en 17 matchs de Liga. Du jamais vu.",
-      "Derrière, le Real Madrid peine à suivre la cadence... Radio Foot porte un bilan de cette première partie de saison en Espagne. Radio Foot mardi 15 décembre en direct à 16h10 T.U, (également sur YouTube Live RFI).",
-      "Rediffusion 21h10 T.U."
-    ],
-    "key_points": [
-      "Le Barça se balade en tête du championnat d'Espagne.",
-      "Dans le sillage de son capitaine Raphinha, les Blaugranas ont déja marqué 68 buts en 17 matchs de Liga.",
-      "Derrière, le Real Madrid peine à suivre la cadence...",
-      "Radio Foot porte un bilan de cette première partie de saison en Espagne."
-    ],
-    "telegram_summary": "Le Barça se balade en tête du championnat d'Espagne. Dans le sillage de son capitaine Raphinha, les Blaugranas ont déja marqué 68 buts en 17 matchs de Liga. Du jamais vu.",
-    "link": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261215-le-fc-barcelone-d%C3%A9roule-en-liga-port%C3%A9-par-son-extraordinaire-buteur-raphinha",
-    "source_url": "https://www.rfi.fr/fr/podcasts/radio-foot-internationale/20261215-le-fc-barcelone-d%C3%A9roule-en-liga-port%C3%A9-par-son-extraordinaire-buteur-raphinha",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e001d1f0e18689d",
-    "published": "2026-12-15T17:48:10+00:00",
-    "image": "https://s.rfi.fr/media/display/7dda05b8-5380-11f1-b47d-005056a97e36/w:1024/p:16x9/AP26137716975838.jpg",
-    "source_image": "https://s.rfi.fr/media/display/7dda05b8-5380-11f1-b47d-005056a97e36/w:1024/p:16x9/AP26137716975838.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "cef2095b65b46e6b",
-    "title": "What now as Dundee search for eighth manager in eight years?",
-    "summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-    "summary_short": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-    "content": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-    "paragraphs": [
-      "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
-    ],
-    "key_points": [
-      "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?"
-    ],
-    "telegram_summary": "Where does Steven Pressley’s shock resignation leave Dundee as the Dens Park club begin their search for an eighth manager in eight years?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmj4r72j25z8o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cef2095b65b46e6b",
-    "published": "2026-12-15T17:39:54+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9941/live/54cc45a0-f8ad-11f1-94a5-a7bbb50a8a75.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9941/live/54cc45a0-f8ad-11f1-94a5-a7bbb50a8a75.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "37c74fa886791354",
-    "title": "Barça : « Je ne voulais plus sortir de chez moi », Samuel Umtiti se livre sur ses moments compliqués en Catalogne",
-    "summary": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
-    "summary_short": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
-    "content": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
-    "paragraphs": [
-      "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons."
-    ],
-    "key_points": [
-      "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons."
-    ],
-    "telegram_summary": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
-    "link": "https://www.onzemondial.com/fc-barcelone/barca---je-ne-voulais-plus-sortir-de-chez-moi---samuel-umtiti-se-livre-sur-ses-moments-compliques-en-catalogne-1015485",
-    "source_url": "https://www.onzemondial.com/fc-barcelone/barca---je-ne-voulais-plus-sortir-de-chez-moi---samuel-umtiti-se-livre-sur-ses-moments-compliques-en-catalogne-1015485",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37c74fa886791354",
-    "published": "2026-12-15T17:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015485/412668/1200-L-bara-je-ne-voulais-plus-sortir-de-chez-moi-samuel-umtiti-se-livre-sur-ses-moments-compliqus-en-catalogne.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015485/412668/1200-L-bara-je-ne-voulais-plus-sortir-de-chez-moi-samuel-umtiti-se-livre-sur-ses-moments-compliqus-en-catalogne.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
