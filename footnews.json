@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -181,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -296,7 +296,7 @@
   },
   {
     "slug": "6b18e4390b626795",
-    "title": "Une entreprise a eu le temps de vendre près de 33 millions de pizzas le temps d’un triste record de MU",
+    "title": "Une entreprise a vendu près de 33 millions de pizzas le temps d’un triste record de MU",
     "summary": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement.",
     "summary_short": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement.",
     "content": "Un monument du football anglais est en grand danger. Malgré l’arrivée de Mauricio Pochettino, Manchester United n’y arrive pas en Premier League et pointe à la 19e place du classement. Menacé de (…)",
@@ -416,7 +416,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -788,7 +788,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -900,6 +900,177 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "130c4cbe4c3af730",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=130c4cbe4c3af730",
+    "published": "2026-12-15T06:34:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "6c0dcc9c26a05d36",
+    "title": "L’Inter veut déjà se débarrasser de John Stones",
+    "summary": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
+    "summary_short": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
+    "content": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
+    "paragraphs": [
+      "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)"
+    ],
+    "key_points": [
+      "John Stones pourrait déjà faire ses valises à Milan.",
+      "Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)"
+    ],
+    "telegram_summary": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
+    "link": "https://www.footmercato.net/a1962378557218444385-linter-veut-deja-se-debarrasser-de-john-stones",
+    "source_url": "https://www.footmercato.net/a1962378557218444385-linter-veut-deja-se-debarrasser-de-john-stones",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c0dcc9c26a05d36",
+    "published": "2026-12-15T06:33:02+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stones.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stones.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "0d6afdb494000517",
+    "title": "Real Madrid : avec 5 buts au compteur, Espí entre déjà dans l'histoire !",
+    "summary": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
+    "summary_short": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
+    "content": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
+    "paragraphs": [
+      "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène."
+    ],
+    "key_points": [
+      "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène."
+    ],
+    "telegram_summary": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-avec-5-buts-au-compteur-espi-entre-deja-dans-lhistoire-1015335",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-avec-5-buts-au-compteur-espi-entre-deja-dans-lhistoire-1015335",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d6afdb494000517",
+    "published": "2026-12-15T06:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015335/412627/1200-L-real-madrid-avec-5-buts-au-compteur-esp-entre-dj-dans-l-histoire.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015335/412627/1200-L-real-madrid-avec-5-buts-au-compteur-esp-entre-dj-dans-l-histoire.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "bb27f36a92393656",
+    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "summary": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
+    "summary_short": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
+    "content": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
+    "paragraphs": [
+      "The accusations relate to the actions of coaches at Gartcairn Women FC."
+    ],
+    "key_points": [
+      "The accusations relate to the actions of coaches at Gartcairn Women FC."
+    ],
+    "telegram_summary": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
+    "link": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bb27f36a92393656",
+    "published": "2026-12-15T06:21:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e8/live/52b7b4d0-f7ad-11f1-b26d-ad117c60d271.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e8/live/52b7b4d0-f7ad-11f1-b26d-ad117c60d271.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "c674c85d04936010",
+    "title": "Bayern Munich : 729 jours plus tard, une incroyable série prend fin !",
+    "summary": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
+    "summary_short": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
+    "content": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
+    "paragraphs": [
+      "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim."
+    ],
+    "key_points": [
+      "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim."
+    ],
+    "telegram_summary": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
+    "link": "https://www.onzemondial.com/bundesliga/bayern-munich-729-jours-plus-tard-une-incroyable-serie-prend-fin-1015363",
+    "source_url": "https://www.onzemondial.com/bundesliga/bayern-munich-729-jours-plus-tard-une-incroyable-serie-prend-fin-1015363",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c674c85d04936010",
+    "published": "2026-12-15T06:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015363/412635/1200-L-bayern-munich-729-jours-plus-tard-une-incroyable-srie-prend-fin.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015363/412635/1200-L-bayern-munich-729-jours-plus-tard-une-incroyable-srie-prend-fin.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "3301c21ac51ed55a",
@@ -1144,16 +1315,16 @@
   {
     "slug": "b755e89cf5bfc465",
     "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
-    "summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
-    "summary_short": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
-    "content": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+    "summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
+    "summary_short": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
+    "content": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
     "paragraphs": [
-      "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?"
+      "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?"
     ],
     "key_points": [
-      "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable."
+      "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable."
     ],
-    "telegram_summary": "Taking away Premier League leaders Arsenal, England's top-flight has rarely been more unpredictable. But why?",
+    "telegram_summary": "Taking away Premier League leaders Arsenal, England's top flight has rarely been more unpredictable. But why?",
     "link": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b755e89cf5bfc465",
@@ -1228,7 +1399,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1286,47 +1457,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "bb27f36a92393656",
-    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
-    "summary": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
-    "summary_short": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
-    "content": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
-    "paragraphs": [
-      "The accusations relate to the actions of coaches at Gartcairn Women FC."
-    ],
-    "key_points": [
-      "The accusations relate to the actions of coaches at Gartcairn Women FC."
-    ],
-    "telegram_summary": "The accusations relate to the actions of coaches at Gartcairn Women FC.",
-    "link": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bb27f36a92393656",
-    "published": "2026-12-14T22:50:52+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e8/live/52b7b4d0-f7ad-11f1-b26d-ad117c60d271.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e8/live/52b7b4d0-f7ad-11f1-b26d-ad117c60d271.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "82d89c3f0e9fe2d2",
@@ -1550,7 +1687,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:10:17.598929+00:00"
+      "checked_at": "2026-12-15T06:40:28.399769+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2107,143 +2244,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "9b9f1e84c580cf70",
-    "title": "Mercato : malgré son déclin, Romelu Lukaku pourrait bien affoler le marché",
-    "summary": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
-    "summary_short": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
-    "content": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
-    "paragraphs": [
-      "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)"
-    ],
-    "key_points": [
-      "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver.",
-      "Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)"
-    ],
-    "telegram_summary": "En grande difficulté à Fenerbahçe, Romelu Lukaku pourrait déjà faire ses valises cet hiver. Et malgré son déclin sportif, l’attaquant belge de 33 ans pourrait profiter de la pénurie de véritables (…)",
-    "link": "https://www.footmercato.net/a4929535369365840311-mercato-malgre-son-declin-romelu-lukaku-pourrait-bien-affoler-le-marche",
-    "source_url": "https://www.footmercato.net/a4929535369365840311-mercato-malgre-son-declin-romelu-lukaku-pourrait-bien-affoler-le-marche",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b9f1e84c580cf70",
-    "published": "2026-12-14T20:01:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/romelu-lukaku-2627-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/romelu-lukaku-2627-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "2ff783d3b8075f62",
-    "title": "Mercato : le PSG fait le tri, une piste se détache",
-    "summary": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
-    "summary_short": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
-    "content": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
-    "paragraphs": [
-      "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac..."
-    ],
-    "key_points": [
-      "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac..."
-    ],
-    "telegram_summary": "A la recherche d'un ailier pour compenser les absences de Khvicha Kvaratskhelia et Désiré Doué, le Paris Saint-Germain a &eac...",
-    "link": "https://m.maxifoot.fr/football/article-66867.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66867.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ff783d3b8075f62",
-    "published": "2026-12-14T19:49:42+00:00",
-    "image": "https://photo.maxifoot.fr/nusa-rb-leipzig-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/nusa-rb-leipzig-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "cadb8c6ea9f397e7",
-    "title": "Vente OM : La somme colossale demandée par Frank McCourt pour céder une partie de l'OM !",
-    "summary": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "summary_short": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "content": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "paragraphs": [
-      "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir."
-    ],
-    "key_points": [
-      "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir."
-    ],
-    "telegram_summary": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cadb8c6ea9f397e7",
-    "published": "2026-12-14T19:48:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114241-3767.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114241-3767.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f84643ac236f6459",
-    "title": "Ballon d’Or : le coup de gueule de l’agent de Lamine Yamal",
-    "summary": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
-    "summary_short": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
-    "content": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
-    "paragraphs": [
-      "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)"
-    ],
-    "key_points": [
-      "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive.",
-      "Une petite déception pour la star du FC Barcelone, âgée de 19 (…)"
-    ],
-    "telegram_summary": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
-    "link": "https://www.footmercato.net/a2675155678046898299-ballon-dor-le-coup-de-gueule-de-lagent-de-lamine-yamal",
-    "source_url": "https://www.footmercato.net/a2675155678046898299-ballon-dor-le-coup-de-gueule-de-lagent-de-lamine-yamal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f84643ac236f6459",
-    "published": "2026-12-14T19:45:59+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamine-yamal-2627-ballon-dor.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamine-yamal-2627-ballon-dor.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
