@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -181,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -416,7 +416,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -788,7 +788,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -900,6 +900,40 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "3301c21ac51ed55a",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (15/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-15-12-2026-549191.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-15-12-2026-549191.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3301c21ac51ed55a",
+    "published": "2026-12-15T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "c67b17d4190a68b0",
@@ -1194,7 +1228,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1252,7 +1286,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1516,7 +1550,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T05:42:17.671605+00:00"
+      "checked_at": "2026-12-15T06:10:17.598929+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2211,39 +2245,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "90a1aa0d8a258e2d",
-    "title": "OM : L'énorme indemnité versée par Frank McCourt à Pablo Longoria !",
-    "summary": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "summary_short": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "content": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "paragraphs": [
-      "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe."
-    ],
-    "key_points": [
-      "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe."
-    ],
-    "telegram_summary": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-l-enorme-indemnite-versee-par-frank-mccourt-a-pablo-longoria-549161.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-enorme-indemnite-versee-par-frank-mccourt-a-pablo-longoria-549161.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90a1aa0d8a258e2d",
-    "published": "2026-12-14T19:27:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220930111740-5316.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220930111740-5316.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
