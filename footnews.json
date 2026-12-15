@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-15T10:40:07.569273+00:00"
+      "checked_at": "2026-12-15T11:10:52.321424+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -201,7 +201,7 @@
       "source": "ESPN News API",
       "article_id": "50787460",
       "url": "https://www.espn.com/soccer/story/_/id/50787460/transfer-rumors-news-bayern-arsenal-havertz-kane",
-      "published": "2026-12-15T08:40:11Z",
+      "published": "2026-12-15T10:51:53Z",
       "score": 0.3,
       "matched_terms": [
         "bayern",
@@ -224,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-15T10:40:07.569273+00:00"
+      "checked_at": "2026-12-15T11:10:52.321424+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -319,7 +319,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T10:40:07.569273+00:00"
+      "checked_at": "2026-12-15T11:10:52.321424+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -360,64 +360,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "a3b61ff098df1fe0",
-    "title": "PSG : Jérôme Rothen critique la méthode Luis Enrique",
-    "summary": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
-    "summary_short": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
-    "content": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
-    "paragraphs": [
-      "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)"
-    ],
-    "key_points": [
-      "Malgré tous les succès du monde, vous pouvez toujours être critiqués.",
-      "Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)"
-    ],
-    "telegram_summary": "Malgré tous les succès du monde, vous pouvez toujours être critiqués. C’est la dure loi du football. Malgré la première place du PSG en Ligue 1 et ses bons débuts en Ligue des Champions, le large (…)",
-    "link": "https://www.footmercato.net/a7207687413661212286-psg-jerome-rothen-critique-la-methode-luis-enrique",
-    "source_url": "https://www.footmercato.net/a7207687413661212286-psg-jerome-rothen-critique-la-methode-luis-enrique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a3b61ff098df1fe0",
-    "published": "2026-12-14T22:21:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rothen.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rothen.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.222,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-15T10:40:07.569273+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "247003513f7805d4",
@@ -687,7 +629,7 @@
       "RFI",
       "ESPN"
     ],
-    "quality_score": 94
+    "quality_score": 91
   },
   {
     "slug": "da34c34eeadfc2ef",
@@ -725,6 +667,281 @@
     "quality_score": 90
   },
   {
+    "slug": "c7e3a20a07fb1358",
+    "title": "Bordeaux annonce le retour d’un sponsor historique",
+    "summary": "Les Girondins de Bordeaux continuent de renouer avec leur glorieux passé. Après avoir ressorti l’écusson de la saison 1986-1987 sur leur maillot extérieur et annoncé leur retour au stade Chaban-Delmas (…)",
+    "summary_short": "Les Girondins de Bordeaux continuent de renouer avec leur glorieux passé. Après avoir ressorti l’écusson de la saison 1986-1987 sur leur maillot extérieur et annoncé leur retour au stade Chaban-Delmas (…)",
+    "content": "Les Girondins de Bordeaux continuent de renouer avec leur glorieux passé. Après avoir ressorti l’écusson de la saison 1986-1987 sur leur maillot extérieur et annoncé leur retour au stade Chaban-Delmas (…)",
+    "paragraphs": [
+      "Les Girondins de Bordeaux continuent de renouer avec leur glorieux passé. Après avoir ressorti l’écusson de la saison 1986-1987 sur leur maillot extérieur et annoncé leur retour au stade Chaban-Delmas (…)"
+    ],
+    "key_points": [
+      "Les Girondins de Bordeaux continuent de renouer avec leur glorieux passé.",
+      "Après avoir ressorti l’écusson de la saison 1986-1987 sur leur maillot extérieur et annoncé leur retour au stade Chaban-Delmas (…)"
+    ],
+    "telegram_summary": "Les Girondins de Bordeaux continuent de renouer avec leur glorieux passé. Après avoir ressorti l’écusson de la saison 1986-1987 sur leur maillot extérieur et annoncé leur retour au stade Chaban-Delmas (…)",
+    "link": "https://www.footmercato.net/a6316680552935624753-bordeaux-annonce-le-retour-dun-sponsor-historique",
+    "source_url": "https://www.footmercato.net/a6316680552935624753-bordeaux-annonce-le-retour-dun-sponsor-historique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c7e3a20a07fb1358",
+    "published": "2026-12-15T11:10:04+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree542887-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree542887-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ddafbdf96e90a372",
+    "title": "Rennes : la première sortie tant attendue de Walid Regragui",
+    "summary": "Officiellement présenté comme le nouvel entraîneur du Stade Rennais ce mardi, Walid Regragui a dévoilé les grandes lignes de son projet. De son choix de rejoindre la Bretagne à ses ambitions (…)",
+    "summary_short": "Officiellement présenté comme le nouvel entraîneur du Stade Rennais ce mardi, Walid Regragui a dévoilé les grandes lignes de son projet. De son choix de rejoindre la Bretagne à ses ambitions (…)",
+    "content": "Officiellement présenté comme le nouvel entraîneur du Stade Rennais ce mardi, Walid Regragui a dévoilé les grandes lignes de son projet. De son choix de rejoindre la Bretagne à ses ambitions (…)",
+    "paragraphs": [
+      "Officiellement présenté comme le nouvel entraîneur du Stade Rennais ce mardi, Walid Regragui a dévoilé les grandes lignes de son projet. De son choix de rejoindre la Bretagne à ses ambitions (…)"
+    ],
+    "key_points": [
+      "Officiellement présenté comme le nouvel entraîneur du Stade Rennais ce mardi, Walid Regragui a dévoilé les grandes lignes de son projet.",
+      "De son choix de rejoindre la Bretagne à ses ambitions (…)"
+    ],
+    "telegram_summary": "Officiellement présenté comme le nouvel entraîneur du Stade Rennais ce mardi, Walid Regragui a dévoilé les grandes lignes de son projet. De son choix de rejoindre la Bretagne à ses ambitions (…)",
+    "link": "https://www.footmercato.net/a7849009796347509650-rennes-la-premiere-sortie-tant-attendue-de-walid-regragui",
+    "source_url": "https://www.footmercato.net/a7849009796347509650-rennes-la-premiere-sortie-tant-attendue-de-walid-regragui",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ddafbdf96e90a372",
+    "published": "2026-12-15T11:03:26+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2024-03-27t101945-399.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2024-03-27t101945-399.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "76e4529efc929b35",
+    "title": "De retour en Colombie à Medellín, James Rodríguez plus vraiment prophète en son pays",
+    "summary": "Le début d’aventure de James à l’Atlético Nacional de Medellín met un coup à son statut de légende.",
+    "summary_short": "Le début d’aventure de James à l’Atlético Nacional de Medellín met un coup à son statut de légende.",
+    "content": "Le début d’aventure de James à l’Atlético Nacional de Medellín met un coup à son statut de légende.",
+    "paragraphs": [
+      "Le début d’aventure de James à l’Atlético Nacional de Medellín met un coup à son statut de légende."
+    ],
+    "key_points": [
+      "Le début d’aventure de James à l’Atlético Nacional de Medellín met un coup à son statut de légende."
+    ],
+    "telegram_summary": "Le début d’aventure de James à l’Atlético Nacional de Medellín met un coup à son statut de légende.",
+    "link": "https://www.sofoot.com/articles/de-retour-en-colombie-a-medellin-james-rodriguez-plus-vraiment-prophete-en-son-pays",
+    "source_url": "https://www.sofoot.com/articles/de-retour-en-colombie-a-medellin-james-rodriguez-plus-vraiment-prophete-en-son-pays",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76e4529efc929b35",
+    "published": "2026-12-15T11:00:08+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/15111131/ICONSPORT_368524_0039-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/15111131/ICONSPORT_368524_0039-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "883e09b910edaef2",
+    "title": "PSG : comment la NBA pourrait faire basculer l'avenir du futur stade",
+    "summary": "Alors que le Paris Saint-Germain devait trancher en fin d'année pour son futur stade, la décision pourrait être repoussée et la NBA deviendrait un acteur majoritaire du choix.",
+    "summary_short": "Alors que le Paris Saint-Germain devait trancher en fin d'année pour son futur stade, la décision pourrait être repoussée et la NBA deviendrait un acteur majoritaire du choix.",
+    "content": "Alors que le Paris Saint-Germain devait trancher en fin d'année pour son futur stade, la décision pourrait être repoussée et la NBA deviendrait un acteur majoritaire du choix.",
+    "paragraphs": [
+      "Alors que le Paris Saint-Germain devait trancher en fin d'année pour son futur stade, la décision pourrait être repoussée et la NBA deviendrait un acteur majoritaire du choix."
+    ],
+    "key_points": [
+      "Alors que le Paris Saint-Germain devait trancher en fin d'année pour son futur stade, la décision pourrait être repoussée et la NBA deviendrait un acteur majoritaire du choix."
+    ],
+    "telegram_summary": "Alors que le Paris Saint-Germain devait trancher en fin d'année pour son futur stade, la décision pourrait être repoussée et la NBA deviendrait un acteur majoritaire du choix.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-comment-la-nba-pourrait-faire-basculer-lavenir-du-futur-stade-1015418",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-comment-la-nba-pourrait-faire-basculer-lavenir-du-futur-stade-1015418",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=883e09b910edaef2",
+    "published": "2026-12-15T11:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015418/412648/1200-L-psg-comment-la-nba-pourrait-faire-basculer-l-avenir-du-futur-stade.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015418/412648/1200-L-psg-comment-la-nba-pourrait-faire-basculer-l-avenir-du-futur-stade.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "58731bc0f3cc7611",
+    "title": "Stade Rennais : Loïc Désiré commet une sacrée boulette lors de la présentation de Walid Regragui",
+    "summary": "Loïc Désiré, le directeur sportif du Stade Rennais, a commis une énorme boulette lors de la présentation de Walid Regragui en conférence de presse.",
+    "summary_short": "Loïc Désiré, le directeur sportif du Stade Rennais, a commis une énorme boulette lors de la présentation de Walid Regragui en conférence de presse.",
+    "content": "Loïc Désiré, le directeur sportif du Stade Rennais, a commis une énorme boulette lors de la présentation de Walid Regragui en conférence de presse.",
+    "paragraphs": [
+      "Loïc Désiré, le directeur sportif du Stade Rennais, a commis une énorme boulette lors de la présentation de Walid Regragui en conférence de presse."
+    ],
+    "key_points": [
+      "Loïc Désiré, le directeur sportif du Stade Rennais, a commis une énorme boulette lors de la présentation de Walid Regragui en conférence de presse."
+    ],
+    "telegram_summary": "Loïc Désiré, le directeur sportif du Stade Rennais, a commis une énorme boulette lors de la présentation de Walid Regragui en conférence de presse.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-loic-desire-commet-une-sacree-boulette-lors-de-la-presentation-de-walid-regragui-549209.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-loic-desire-commet-une-sacree-boulette-lors-de-la-presentation-de-walid-regragui-549209.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58731bc0f3cc7611",
+    "published": "2026-12-15T10:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260218141910-8996.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260218141910-8996.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "deb29d4f1a396698",
+    "title": "European football agrees deal to protect player welfare",
+    "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "summary_short": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "content": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "paragraphs": [
+      "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare."
+    ],
+    "key_points": [
+      "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare."
+    ],
+    "telegram_summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=deb29d4f1a396698",
+    "published": "2026-12-15T10:46:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c66/live/a70798e0-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3c66/live/a70798e0-f86e-11f1-9530-a1ac7bb3bb16.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "e4ae020a66f21c18",
+    "title": "Rennes : Loïc Désiré fait une annonce sur l’avenir de Yassir Zabiri",
+    "summary": "Auteur de 13 buts en 16 rencontres de Liga avec le Racing Santander, où il est prêté par le Stade Rennais, Yassir Zabiri affole les compteurs en Espagne. Les performances impressionnantes de (…)",
+    "summary_short": "Auteur de 13 buts en 16 rencontres de Liga avec le Racing Santander, où il est prêté par le Stade Rennais, Yassir Zabiri affole les compteurs en Espagne. Les performances impressionnantes de (…)",
+    "content": "Auteur de 13 buts en 16 rencontres de Liga avec le Racing Santander, où il est prêté par le Stade Rennais, Yassir Zabiri affole les compteurs en Espagne. Les performances impressionnantes de (…)",
+    "paragraphs": [
+      "Auteur de 13 buts en 16 rencontres de Liga avec le Racing Santander, où il est prêté par le Stade Rennais, Yassir Zabiri affole les compteurs en Espagne. Les performances impressionnantes de (…)"
+    ],
+    "key_points": [
+      "Auteur de 13 buts en 16 rencontres de Liga avec le Racing Santander, où il est prêté par le Stade Rennais, Yassir Zabiri affole les compteurs en Espagne.",
+      "Les performances impressionnantes de (…)"
+    ],
+    "telegram_summary": "Auteur de 13 buts en 16 rencontres de Liga avec le Racing Santander, où il est prêté par le Stade Rennais, Yassir Zabiri affole les compteurs en Espagne. Les performances impressionnantes de (…)",
+    "link": "https://www.footmercato.net/a3196362187206487166-rennes-loic-desire-fait-une-annonce-sur-lavenir-de-yassir-zabiri",
+    "source_url": "https://www.footmercato.net/a3196362187206487166-rennes-loic-desire-fait-une-annonce-sur-lavenir-de-yassir-zabiri",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4ae020a66f21c18",
+    "published": "2026-12-15T10:45:36+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "cb7b73fbbbf00516",
+    "title": "Ligue 1 : 14 joueurs de Ligue 1 dans les nommés pour l'équipe de l'année sur FC27",
+    "summary": "14 joueurs de Ligue 1 figurent parmi les nommés pour la \"team of the year\" de FC27.",
+    "summary_short": "14 joueurs de Ligue 1 figurent parmi les nommés pour la \"team of the year\" de FC27.",
+    "content": "14 joueurs de Ligue 1 figurent parmi les nommés pour la \"team of the year\" de FC27.",
+    "paragraphs": [
+      "14 joueurs de Ligue 1 figurent parmi les nommés pour la \"team of the year\" de FC27."
+    ],
+    "key_points": [
+      "14 joueurs de Ligue 1 figurent parmi les nommés pour la \"team of the year\" de FC27."
+    ],
+    "telegram_summary": "14 joueurs de Ligue 1 figurent parmi les nommés pour la \"team of the year\" de FC27.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-14-joueurs-de-ligue-1-dans-les-nommes-pour-l-equipe-de-l-annee-sur-fc27-549208.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-14-joueurs-de-ligue-1-dans-les-nommes-pour-l-equipe-de-l-annee-sur-fc27-549208.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb7b73fbbbf00516",
+    "published": "2026-12-15T10:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014212933-3720.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014212933-3720.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "b5c13fb92410f98b",
     "title": "Mercato PSG : Les dirigeants parisiens connaissent le prix XXL à débourser pour s'offrir Antonio Nusa",
     "summary": "Pisté par le PSG, Antonio Nusa est valorisé à 100 millions d'euros selon les échos de Sky Sports.",
@@ -757,6 +974,40 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "ebb9330bd00ed1c7",
+    "title": "Mercato : l'OL prêt à vendre son meilleur buteur ?",
+    "summary": "Toujours contraint de vendre certains de ses atouts les mieux valorisés sur le marché, l'Olympique Lyonnais envisage de se sé...",
+    "summary_short": "Toujours contraint de vendre certains de ses atouts les mieux valorisés sur le marché, l'Olympique Lyonnais envisage de se sé...",
+    "content": "Toujours contraint de vendre certains de ses atouts les mieux valorisés sur le marché, l'Olympique Lyonnais envisage de se sé...",
+    "paragraphs": [
+      "Toujours contraint de vendre certains de ses atouts les mieux valorisés sur le marché, l'Olympique Lyonnais envisage de se sé..."
+    ],
+    "key_points": [
+      "Toujours contraint de vendre certains de ses atouts les mieux valorisés sur le marché, l'Olympique Lyonnais envisage de se sé..."
+    ],
+    "telegram_summary": "Toujours contraint de vendre certains de ses atouts les mieux valorisés sur le marché, l'Olympique Lyonnais envisage de se sé...",
+    "link": "https://m.maxifoot.fr/football/article-66872.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66872.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ebb9330bd00ed1c7",
+    "published": "2026-12-15T10:35:04+00:00",
+    "image": "https://photo.maxifoot.fr/appiah-nuamah-lyon-joie-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/appiah-nuamah-lyon-joie-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "497f3397ead98d80",
@@ -1189,7 +1440,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T10:40:07.569273+00:00"
+      "checked_at": "2026-12-15T11:10:52.321424+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1833,7 +2084,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T10:40:07.569273+00:00"
+      "checked_at": "2026-12-15T11:10:52.321424+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1977,279 +2228,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "36a2719260b84ab4",
-    "title": "Patrice Evra porte une lourde accusation contre Manchester City et QPR !",
-    "summary": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
-    "summary_short": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
-    "content": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
-    "paragraphs": [
-      "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)"
-    ],
-    "key_points": [
-      "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored.",
-      "Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)"
-    ],
-    "telegram_summary": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
-    "link": "https://www.footmercato.net/a3400900892024809163-patrice-evra-porte-une-lourde-accusation-contre-manchester-city-et-qpr",
-    "source_url": "https://www.footmercato.net/a3400900892024809163-patrice-evra-porte-une-lourde-accusation-contre-manchester-city-et-qpr",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36a2719260b84ab4",
-    "published": "2026-12-15T06:56:07+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "130c4cbe4c3af730",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqn704rkepv3o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=130c4cbe4c3af730",
-    "published": "2026-12-15T06:34:04+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "6c0dcc9c26a05d36",
-    "title": "L’Inter veut déjà se débarrasser de John Stones",
-    "summary": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
-    "summary_short": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
-    "content": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
-    "paragraphs": [
-      "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)"
-    ],
-    "key_points": [
-      "John Stones pourrait déjà faire ses valises à Milan.",
-      "Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)"
-    ],
-    "telegram_summary": "John Stones pourrait déjà faire ses valises à Milan. Arrivé libre de Manchester City l’été dernier, le défenseur anglais serait susceptible de quitter l’Inter dès le prochain mercato hivernal, (…)",
-    "link": "https://www.footmercato.net/a1962378557218444385-linter-veut-deja-se-debarrasser-de-john-stones",
-    "source_url": "https://www.footmercato.net/a1962378557218444385-linter-veut-deja-se-debarrasser-de-john-stones",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c0dcc9c26a05d36",
-    "published": "2026-12-15T06:33:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stones.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stones.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "0d6afdb494000517",
-    "title": "Real Madrid : avec 5 buts au compteur, Espí entre déjà dans l'histoire !",
-    "summary": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
-    "summary_short": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
-    "content": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
-    "paragraphs": [
-      "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène."
-    ],
-    "key_points": [
-      "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène."
-    ],
-    "telegram_summary": "Avec seulement 110 minutes de jeu, le jeune attaquant espagnol a déjà inscrit cinq buts et signé une performance historique sous le maillot madrilène.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-avec-5-buts-au-compteur-espi-entre-deja-dans-lhistoire-1015335",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-avec-5-buts-au-compteur-espi-entre-deja-dans-lhistoire-1015335",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d6afdb494000517",
-    "published": "2026-12-15T06:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015335/412627/1200-L-real-madrid-avec-5-buts-au-compteur-esp-entre-dj-dans-l-histoire.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015335/412627/1200-L-real-madrid-avec-5-buts-au-compteur-esp-entre-dj-dans-l-histoire.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c674c85d04936010",
-    "title": "Bayern Munich : 729 jours plus tard, une incroyable série prend fin !",
-    "summary": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
-    "summary_short": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
-    "content": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
-    "paragraphs": [
-      "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim."
-    ],
-    "key_points": [
-      "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim."
-    ],
-    "telegram_summary": "Après 32 déplacements consécutifs sans défaite en Bundesliga, le Bayern Munich de Vincent Kompany voit son incroyable série prendre fin sur la pelouse d'Hoffenheim.",
-    "link": "https://www.onzemondial.com/bundesliga/bayern-munich-729-jours-plus-tard-une-incroyable-serie-prend-fin-1015363",
-    "source_url": "https://www.onzemondial.com/bundesliga/bayern-munich-729-jours-plus-tard-une-incroyable-serie-prend-fin-1015363",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c674c85d04936010",
-    "published": "2026-12-15T06:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015363/412635/1200-L-bayern-munich-729-jours-plus-tard-une-incroyable-srie-prend-fin.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015363/412635/1200-L-bayern-munich-729-jours-plus-tard-une-incroyable-srie-prend-fin.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3301c21ac51ed55a",
-    "title": "Foot ce soir : Le programme TV complet des matchs du jour (15/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-15-12-2026-549191.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-15-12-2026-549191.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3301c21ac51ed55a",
-    "published": "2026-12-15T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c67b17d4190a68b0",
-    "title": "RC Lens : 56 % de victoires… Florian Sotoca, le porte-bonheur des Sang et Or",
-    "summary": "Avec Florian Sotoca titulaire, le RC Lens affiche 56 % de victoires cette saison, faisant de l'attaquant de 36 ans un porte-bonheur inattendu des Sang et Or.",
-    "summary_short": "Avec Florian Sotoca titulaire, le RC Lens affiche 56 % de victoires cette saison, faisant de l'attaquant de 36 ans un porte-bonheur inattendu des Sang et Or.",
-    "content": "Avec Florian Sotoca titulaire, le RC Lens affiche 56 % de victoires cette saison, faisant de l'attaquant de 36 ans un porte-bonheur inattendu des Sang et Or.",
-    "paragraphs": [
-      "Avec Florian Sotoca titulaire, le RC Lens affiche 56 % de victoires cette saison, faisant de l'attaquant de 36 ans un porte-bonheur inattendu des Sang et Or."
-    ],
-    "key_points": [
-      "Avec Florian Sotoca titulaire, le RC Lens affiche 56 % de victoires cette saison, faisant de l'attaquant de 36 ans un porte-bonheur inattendu des Sang et Or."
-    ],
-    "telegram_summary": "Avec Florian Sotoca titulaire, le RC Lens affiche 56 % de victoires cette saison, faisant de l'attaquant de 36 ans un porte-bonheur inattendu des Sang et Or.",
-    "link": "https://www.onzemondial.com/rc-lens-56-%-de-victoires-florian-sotoca-le-porte-bonheur-des-sang-et-or-1015338",
-    "source_url": "https://www.onzemondial.com/rc-lens-56-%-de-victoires-florian-sotoca-le-porte-bonheur-des-sang-et-or-1015338",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c67b17d4190a68b0",
-    "published": "2026-12-15T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015338/412629/1200-L-rc-lens-56-de-victoires-florian-sotoca-le-porte-bonheur-des-sang-et-or.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015338/412629/1200-L-rc-lens-56-de-victoires-florian-sotoca-le-porte-bonheur-des-sang-et-or.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "f20dc658c6443cb6",
-    "title": "Noël : Pourquoi les footballeurs ne cèdent-ils pas aux sirènes du Secret Santa ?",
-    "summary": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
-    "summary_short": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
-    "content": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
-    "paragraphs": [
-      "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas."
-    ],
-    "key_points": [
-      "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas."
-    ],
-    "telegram_summary": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
-    "link": "https://www.sofoot.com/articles/noel-pourquoi-les-footballeurs-ne-cedent-ils-pas-aux-sirenes-du-secret-santa",
-    "source_url": "https://www.sofoot.com/articles/noel-pourquoi-les-footballeurs-ne-cedent-ils-pas-aux-sirenes-du-secret-santa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f20dc658c6443cb6",
-    "published": "2026-12-15T05:00:43+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/14153805/ICONSPORT_247692_0217-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/14153805/ICONSPORT_247692_0217-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
