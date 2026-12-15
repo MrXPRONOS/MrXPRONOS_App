@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -181,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -416,7 +416,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -525,40 +525,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "247003513f7805d4",
-    "title": "Walid Regragui, l'ancien sélectionneur du Maroc, nommé entraîneur du Stade Rennais",
-    "summary": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "summary_short": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "content": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "paragraphs": [
-      "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi."
-    ],
-    "key_points": [
-      "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi."
-    ],
-    "telegram_summary": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "link": "https://www.franceinfo.fr/sports/foot/walid-regragui-l-ancien-selectionneur-du-maroc-nomme-entraineur-du-stade-rennais_8328492.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/walid-regragui-l-ancien-selectionneur-du-maroc-nomme-entraineur-du-stade-rennais_8328492.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=247003513f7805d4",
-    "published": "2026-12-14T17:33:31+00:00",
-    "image": "https://www.franceinfo.fr/pictures/lvHL7SJZcK0IsQmyfZS785DwxGM/0x0:4172x2346/432x243/filters:format(jpg)/2026/12/14/6b1fc18f6ba9a732248335.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/lvHL7SJZcK0IsQmyfZS785DwxGM/0x0:4172x2346/432x243/filters:format(jpg)/2026/12/14/6b1fc18f6ba9a732248335.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "ff3da8a016d159ca",
@@ -788,7 +754,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -902,39 +868,108 @@
     "quality_score": 86
   },
   {
-    "slug": "40f051e087035c2b",
-    "title": "PSG-Paris FC : Lassine Sinayoko, la révélation tardive décidée à faire tomber le club de son enfance",
-    "summary": "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison. Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15).",
-    "summary_short": "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison. Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15).",
-    "content": "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison. Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15).",
+    "slug": "f20dc658c6443cb6",
+    "title": "Noël : Pourquoi les footballeurs ne cèdent-ils pas aux sirènes du Secret Santa ?",
+    "summary": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
+    "summary_short": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
+    "content": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
     "paragraphs": [
-      "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison. Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15)."
+      "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas."
     ],
     "key_points": [
-      "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison.",
-      "Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15)."
+      "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas."
     ],
-    "telegram_summary": "Auteur de neuf buts en douze matchs, l'attaquant malien a franchi un cap avec Auxerre l'an passé, puis un autre avec le PFC cette saison. Il sera la menace principale sur le but du PSG, samedi, dans le derby de la capitale (17h15).",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/psg-paris-fc-lassine-sinayoko-la-revelation-tardive-decidee-a-faire-tomber-le-club-de-son-enfance_8325525.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/psg-paris-fc-lassine-sinayoko-la-revelation-tardive-decidee-a-faire-tomber-le-club-de-son-enfance_8325525.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40f051e087035c2b",
-    "published": "2026-12-12T05:00:02+00:00",
-    "image": "https://www.franceinfo.fr/pictures/CDvSlnFYhuRSZiFByPKcK0oK0OI/0x0:3348x1883/432x243/filters:format(jpg)/2026/12/11/6b1c1fc648e41029975259.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/CDvSlnFYhuRSZiFByPKcK0oK0OI/0x0:3348x1883/432x243/filters:format(jpg)/2026/12/11/6b1c1fc648e41029975259.jpg",
+    "telegram_summary": "Ouf, enfin une mode à laquelle les footballeurs ne cèdent pas.",
+    "link": "https://www.sofoot.com/articles/noel-pourquoi-les-footballeurs-ne-cedent-ils-pas-aux-sirenes-du-secret-santa",
+    "source_url": "https://www.sofoot.com/articles/noel-pourquoi-les-footballeurs-ne-cedent-ils-pas-aux-sirenes-du-secret-santa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f20dc658c6443cb6",
+    "published": "2026-12-15T05:00:43+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/14153805/ICONSPORT_247692_0217-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/14153805/ICONSPORT_247692_0217-scaled.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
+    "source": "So Foot",
+    "source_priority": 77,
     "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "Franceinfo"
+      "So Foot"
     ],
-    "quality_score": 82
+    "quality_score": 77
+  },
+  {
+    "slug": "ecfc0aba79568d37",
+    "title": "Coupe intercontinentale : Avec l’instauration du vainqueur de la Ligue des champions en finale, la compétition revêt-elle un quelconque intérêt ?",
+    "summary": "Un trophée de plus dans la vitrine, et après ?",
+    "summary_short": "Un trophée de plus dans la vitrine, et après ?",
+    "content": "Un trophée de plus dans la vitrine, et après ?",
+    "paragraphs": [
+      "Un trophée de plus dans la vitrine, et après ?"
+    ],
+    "key_points": [
+      "Un trophée de plus dans la vitrine, et après ?"
+    ],
+    "telegram_summary": "Un trophée de plus dans la vitrine, et après ?",
+    "link": "https://www.sofoot.com/articles/coupe-intercontinentale-avec-linstauration-du-vainqueur-de-la-ligue-des-champions-en-finale-la-competition-revet-elle-un-quelconque-interet",
+    "source_url": "https://www.sofoot.com/articles/coupe-intercontinentale-avec-linstauration-du-vainqueur-de-la-ligue-des-champions-en-finale-la-competition-revet-elle-un-quelconque-interet",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ecfc0aba79568d37",
+    "published": "2026-12-15T05:00:17+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/14171946/ICONSPORT_381957_0482-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/14171946/ICONSPORT_381957_0482-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "84087714125e3c13",
+    "title": "Saragosse-FC Barcelone : chaîne TV, streaming… À quelle heure et où suivre ce 16ème de finale de Coupe du Roi ?",
+    "summary": "Le Real Saragosse, désormais pensionnaire de troisième division espagnole, accueille le FC Barcelone à l'occasion des 16èmes de finale de la Coupe du Roi, ce mardi. Si l'écart de niveau semble important sur le papier, les Aragonais ont des arguments à faire valoir et réalisent une excellente saison dans leur championnat.",
+    "summary_short": "Le Real Saragosse, désormais pensionnaire de troisième division espagnole, accueille le FC Barcelone à l'occasion des 16èmes de finale de la Coupe du Roi, ce mardi. Si l'écart de niveau semble important sur le papier, les Aragonais ont des arguments à faire valoir et réalisent une excellente saison dans leur championnat.",
+    "content": "Le Real Saragosse, désormais pensionnaire de troisième division espagnole, accueille le FC Barcelone à l'occasion des 16èmes de finale de la Coupe du Roi, ce mardi. Si l'écart de niveau semble important sur le papier, les Aragonais ont des arguments à faire valoir et réalisent une excellente saison dans leur championnat. Leaders de leur groupe de Primera RFEF, ils s'apprêtent à défier un géant du football espagnol, actuel patron de la Liga.",
+    "paragraphs": [
+      "Le Real Saragosse, désormais pensionnaire de troisième division espagnole, accueille le FC Barcelone à l'occasion des 16èmes de finale de la Coupe du Roi, ce mardi. Si l'écart de niveau semble important sur le papier, les Aragonais ont des arguments à faire valoir et réalisent une excellente saison dans leur championnat. Leaders de leur groupe de Primera RFEF, ils s'apprêtent à défier un géant du football espagnol, actuel patron de la Liga."
+    ],
+    "key_points": [
+      "Le Real Saragosse, désormais pensionnaire de troisième division espagnole, accueille le FC Barcelone à l'occasion des 16èmes de finale de la Coupe du Roi, ce mardi.",
+      "Si l'écart de niveau semble important sur le papier, les Aragonais ont des arguments à faire valoir et réalisent une excellente saison dans leur championnat.",
+      "Leaders de leur groupe de Primera RFEF, ils s'apprêtent à défier un géant du football espagnol, actuel patron de la Liga."
+    ],
+    "telegram_summary": "Le Real Saragosse, désormais pensionnaire de troisième division espagnole, accueille le FC Barcelone à l'occasion des 16èmes de finale de la Coupe du Roi, ce mardi. Si l'écart de niveau semble important sur le papier, les Aragonais ont des arguments à faire valoir et réalisent une excellente saison dans leur championnat.",
+    "link": "https://www.onzemondial.com/liga/saragosse-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-16eme-de-finale-de-coupe-du-roi-1015295",
+    "source_url": "https://www.onzemondial.com/liga/saragosse-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-16eme-de-finale-de-coupe-du-roi-1015295",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84087714125e3c13",
+    "published": "2026-12-15T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015295/412613/1200-L-saragosse-fc-barcelone-chane-tv-streaming-quelle-heure-et-o-suivre-ce-16me-de-finale-de-coupe-du-roi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015295/412613/1200-L-saragosse-fc-barcelone-chane-tv-streaming-quelle-heure-et-o-suivre-ce-16me-de-finale-de-coupe-du-roi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "64191d20feda2051",
@@ -1091,7 +1126,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1149,7 +1184,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2153,7 +2188,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T04:40:46.428629+00:00"
+      "checked_at": "2026-12-15T05:10:19.288670+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2223,41 +2258,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ee17475e3e3080f7",
-    "title": "Mercato : Guardiola, l'arme fatale du Barça face au Real pour Haaland ?",
-    "summary": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "summary_short": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "content": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "paragraphs": [
-      "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !"
-    ],
-    "key_points": [
-      "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City.",
-      "Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !"
-    ],
-    "telegram_summary": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
-    "link": "https://www.onzemondial.com/transferts/mercato-guardiola-larme-fatale-du-barca-face-au-real-pour-haaland-1015304",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-guardiola-larme-fatale-du-barca-face-au-real-pour-haaland-1015304",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee17475e3e3080f7",
-    "published": "2026-12-14T16:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015304/412616/1200-L-mercato-guardiola-l-arme-fatale-du-bara-face-au-real-pour-haaland.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015304/412616/1200-L-mercato-guardiola-l-arme-fatale-du-bara-face-au-real-pour-haaland.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
