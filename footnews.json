@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -181,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -416,47 +416,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "6b713f4cbec07479",
-    "title": "Manchester United peut-il vraiment être relégué en fin de saison ?",
-    "summary": "Avec seulement 11 points après 15 journées de Premier League, Manchester United s’enfonce dans une crise historique que l’arrivée de Mauricio Pochettino n’a pas permis d’enrayer. Longtemps impensable, (…)",
-    "summary_short": "Avec seulement 11 points après 15 journées de Premier League, Manchester United s’enfonce dans une crise historique que l’arrivée de Mauricio Pochettino n’a pas permis d’enrayer. Longtemps impensable, (…)",
-    "content": "Avec seulement 11 points après 15 journées de Premier League, Manchester United s’enfonce dans une crise historique que l’arrivée de Mauricio Pochettino n’a pas permis d’enrayer. Longtemps impensable, (…)",
-    "paragraphs": [
-      "Avec seulement 11 points après 15 journées de Premier League, Manchester United s’enfonce dans une crise historique que l’arrivée de Mauricio Pochettino n’a pas permis d’enrayer. Longtemps impensable, (…)"
-    ],
-    "key_points": [
-      "Avec seulement 11 points après 15 journées de Premier League, Manchester United s’enfonce dans une crise historique que l’arrivée de Mauricio Pochettino n’a pas permis d’enrayer."
-    ],
-    "telegram_summary": "Avec seulement 11 points après 15 journées de Premier League, Manchester United s’enfonce dans une crise historique que l’arrivée de Mauricio Pochettino n’a pas permis d’enrayer. Longtemps impensable, (…)",
-    "link": "https://www.footmercato.net/a9168485256267530765-manchester-united-peut-il-vraiment-etre-relegue-en-fin-de-saison",
-    "source_url": "https://www.footmercato.net/a9168485256267530765-manchester-united-peut-il-vraiment-etre-relegue-en-fin-de-saison",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b713f4cbec07479",
-    "published": "2026-12-14T19:01:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "ea670ce35854dbfc",
@@ -788,7 +754,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -900,6 +866,75 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "96218babd3b09039",
+    "title": "How positions are losing meaning in modern football",
+    "summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
+    "summary_short": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
+    "content": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
+    "paragraphs": [
+      "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach."
+    ],
+    "key_points": [
+      "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach."
+    ],
+    "telegram_summary": "BBC Sport aims to highlight the weird and wonderful phenomenon of 'positionless' players and the thinking behind this approach.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cvlyjp46gjgzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=96218babd3b09039",
+    "published": "2026-12-15T07:03:21+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04b8/live/e2eb0a60-f3e9-11f1-8b6e-afff613566be.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04b8/live/e2eb0a60-f3e9-11f1-8b6e-afff613566be.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "36a2719260b84ab4",
+    "title": "Patrice Evra porte une lourde accusation contre Manchester City et QPR !",
+    "summary": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
+    "summary_short": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
+    "content": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
+    "paragraphs": [
+      "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)"
+    ],
+    "key_points": [
+      "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored.",
+      "Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)"
+    ],
+    "telegram_summary": "Décidément, Patrice Evra était en forme ce lundi soir au micro de Piers Morgan dans l’émission Sports Uncensored. Après sa diatribe acide face aux joueurs actuels de Manchester United, Patrice Evra a (…)",
+    "link": "https://www.footmercato.net/a3400900892024809163-patrice-evra-porte-une-lourde-accusation-contre-manchester-city-et-qpr",
+    "source_url": "https://www.footmercato.net/a3400900892024809163-patrice-evra-porte-une-lourde-accusation-contre-manchester-city-et-qpr",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36a2719260b84ab4",
+    "published": "2026-12-15T06:56:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "130c4cbe4c3af730",
@@ -1399,7 +1434,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1457,7 +1492,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1687,7 +1722,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T06:40:28.399769+00:00"
+      "checked_at": "2026-12-15T07:10:04.134705+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2209,40 +2244,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "31a849f16b4a42f2",
-    "title": "Le nouveau projet fou de Florentino Pérez, qui veut une Super League … en Espagne",
-    "summary": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
-    "summary_short": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
-    "content": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne. Celle-ci ne ferait pas l’unanimité auprès des clubs.",
-    "paragraphs": [
-      "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne. Celle-ci ne ferait pas l’unanimité auprès des clubs."
-    ],
-    "key_points": [
-      "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
-      "Celle-ci ne ferait pas l’unanimité auprès des clubs."
-    ],
-    "telegram_summary": "Après le projet européen de la Super League qui avait avorté en 2021, Florentino Pérez veut retenter sa chance avec une idée similaire, mais qui ne concernerait que le championnat d’Espagne.",
-    "link": "https://www.onzemondial.com/real-madrid/le-nouveau-projet-fou-de-florentino-perez--qui-veut-une-super-league-en-espagne-1015341",
-    "source_url": "https://www.onzemondial.com/real-madrid/le-nouveau-projet-fou-de-florentino-perez--qui-veut-une-super-league-en-espagne-1015341",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31a849f16b4a42f2",
-    "published": "2026-12-14T20:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015341/412628/1200-L-le-nouveau-projet-fou-de-florentino-prez-qui-veut-une-super-league-en-espagne.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015341/412628/1200-L-le-nouveau-projet-fou-de-florentino-prez-qui-veut-une-super-league-en-espagne.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
