@@ -1,5 +1,39 @@
 [
   {
+    "slug": "cd7705b6a8c57b56",
+    "title": "Mercato Nice : L'OGC Nice annonce une signature importante pour l'avenir (officiel)",
+    "summary": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
+    "summary_short": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
+    "content": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
+    "paragraphs": [
+      "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres."
+    ],
+    "key_points": [
+      "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres."
+    ],
+    "telegram_summary": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-importante-pour-l-avenir-officiel-549317.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-importante-pour-l-avenir-officiel-549317.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cd7705b6a8c57b56",
+    "published": "2026-12-15T18:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085134-3682.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085134-3682.jpg",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "d64af74a11900e16",
     "title": "Rennes : Regragui, l'explication de Désiré",
     "summary": "Avant de nommer Walid Regragui, officiellement signé lundi, le Stade Rennais a pris le temps de la réflexion. En conférence de presse ce mardi, le dir......",
@@ -91,7 +125,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -238,40 +272,6 @@
     "quality_score": 80
   },
   {
-    "slug": "98f50986deb9dcae",
-    "title": "PSG : Les mots de Luis Enrique sur l'importance de remporter une nouvelle Coupe Intercontinentale",
-    "summary": "En conférence de presse à la veille de la finale de Coupe Intercontinentale entre le PSG et les Mamelodi Sundowns, Luis Enrique s'est confié sur l'importance de remporter un nouveau trophée.",
-    "summary_short": "En conférence de presse à la veille de la finale de Coupe Intercontinentale entre le PSG et les Mamelodi Sundowns, Luis Enrique s'est confié sur l'importance de remporter un nouveau trophée.",
-    "content": "En conférence de presse à la veille de la finale de Coupe Intercontinentale entre le PSG et les Mamelodi Sundowns, Luis Enrique s'est confié sur l'importance de remporter un nouveau trophée.",
-    "paragraphs": [
-      "En conférence de presse à la veille de la finale de Coupe Intercontinentale entre le PSG et les Mamelodi Sundowns, Luis Enrique s'est confié sur l'importance de remporter un nouveau trophée."
-    ],
-    "key_points": [
-      "En conférence de presse à la veille de la finale de Coupe Intercontinentale entre le PSG et les Mamelodi Sundowns, Luis Enrique s'est confié sur l'importance de remporter un nouveau trophée."
-    ],
-    "telegram_summary": "En conférence de presse à la veille de la finale de Coupe Intercontinentale entre le PSG et les Mamelodi Sundowns, Luis Enrique s'est confié sur l'importance de remporter un nouveau trophée.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-mots-de-luis-enrique-sur-l-importance-de-remporter-une-nouvelle-coupe-intercontinentale-549245.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-mots-de-luis-enrique-sur-l-importance-de-remporter-une-nouvelle-coupe-intercontinentale-549245.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=98f50986deb9dcae",
-    "published": "2026-12-15T14:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164254-6163.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164254-6163.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "cbcc68416f6b6956",
     "title": "Ligue 1: Walid Regragui a «beaucoup d'énergie à donner» à Rennes",
     "summary": "Le nouvel entraîneur du Stade Rennais, le Marocain Walid Regragui, a déclaré mardi avoir « beaucoup d’énergie à donner », lors de sa présentation à la presse, soulignant son envie d’entraîner en France.",
@@ -304,74 +304,6 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "864459492179998a",
-    "title": "Mercato Brest : Le Stade Brestois annonce un départ (officiel)",
-    "summary": "Le Stade Brestois 29 a officialisé le départ, temporaire, de Mathis Lainé, son jeune attaquant.",
-    "summary_short": "Le Stade Brestois 29 a officialisé le départ, temporaire, de Mathis Lainé, son jeune attaquant.",
-    "content": "Le Stade Brestois 29 a officialisé le départ, temporaire, de Mathis Lainé, son jeune attaquant.",
-    "paragraphs": [
-      "Le Stade Brestois 29 a officialisé le départ, temporaire, de Mathis Lainé, son jeune attaquant."
-    ],
-    "key_points": [
-      "Le Stade Brestois 29 a officialisé le départ, temporaire, de Mathis Lainé, son jeune attaquant."
-    ],
-    "telegram_summary": "Le Stade Brestois 29 a officialisé le départ, temporaire, de Mathis Lainé, son jeune attaquant.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-brest-le-stade-brestois-annonce-un-depart-officiel-549230.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-brest-le-stade-brestois-annonce-un-depart-officiel-549230.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=864459492179998a",
-    "published": "2026-12-15T14:09:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085154-9537.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085154-9537.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "7164e02640bf4081",
-    "title": "Stade Rennais : Walid Regragui : \"Aujourd'hui, ça ressemble plus à ce qu'on attend du Stade Rennais\"",
-    "summary": "Présenté à la presse ce mardi, Walid Regragui a répondu aux questions des médias lors de sa première conférence de presse à la tête du Stade Rennais.",
-    "summary_short": "Présenté à la presse ce mardi, Walid Regragui a répondu aux questions des médias lors de sa première conférence de presse à la tête du Stade Rennais.",
-    "content": "Présenté à la presse ce mardi, Walid Regragui a répondu aux questions des médias lors de sa première conférence de presse à la tête du Stade Rennais.",
-    "paragraphs": [
-      "Présenté à la presse ce mardi, Walid Regragui a répondu aux questions des médias lors de sa première conférence de presse à la tête du Stade Rennais."
-    ],
-    "key_points": [
-      "Présenté à la presse ce mardi, Walid Regragui a répondu aux questions des médias lors de sa première conférence de presse à la tête du Stade Rennais."
-    ],
-    "telegram_summary": "Présenté à la presse ce mardi, Walid Regragui a répondu aux questions des médias lors de sa première conférence de presse à la tête du Stade Rennais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-walid-regragui-aujourd-hui-ca-ressemble-plus-a-ce-qu-on-attend-du-stade-rennais-549221.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-walid-regragui-aujourd-hui-ca-ressemble-plus-a-ce-qu-on-attend-du-stade-rennais-549221.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7164e02640bf4081",
-    "published": "2026-12-15T13:55:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hpsho1h8JUuNYQM5S/x480",
-    "source_image": "https://s2.dmcdn.net/v/hpsho1h8JUuNYQM5S/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "66ccbcd2a1825653",
@@ -408,40 +340,6 @@
     "quality_score": 83
   },
   {
-    "slug": "57f7d4224a08595f",
-    "title": "Benoît Bastien dans la tourmente, Clément Turpin jugé \"très politique\"... On vous explique la polémique qui secoue l'arbitrage français",
-    "summary": "Une vidéo d'un enregistrement de Benoît Bastien et Philippe Jeanne, deux responsables de l'arbitrage, fait scandale dans le football français.",
-    "summary_short": "Une vidéo d'un enregistrement de Benoît Bastien et Philippe Jeanne, deux responsables de l'arbitrage, fait scandale dans le football français.",
-    "content": "Une vidéo d'un enregistrement de Benoît Bastien et Philippe Jeanne, deux responsables de l'arbitrage, fait scandale dans le football français.",
-    "paragraphs": [
-      "Une vidéo d'un enregistrement de Benoît Bastien et Philippe Jeanne, deux responsables de l'arbitrage, fait scandale dans le football français."
-    ],
-    "key_points": [
-      "Une vidéo d'un enregistrement de Benoît Bastien et Philippe Jeanne, deux responsables de l'arbitrage, fait scandale dans le football français."
-    ],
-    "telegram_summary": "Une vidéo d'un enregistrement de Benoît Bastien et Philippe Jeanne, deux responsables de l'arbitrage, fait scandale dans le football français.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/benoit-bastien-dans-la-tourmente-clement-turpin-juge-tres-politique-on-vous-explique-la-polemique-qui-secoue-l-arbitrage-francais_8330010.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/benoit-bastien-dans-la-tourmente-clement-turpin-juge-tres-politique-on-vous-explique-la-polemique-qui-secoue-l-arbitrage-francais_8330010.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=57f7d4224a08595f",
-    "published": "2026-12-15T12:55:36+00:00",
-    "image": "https://www.franceinfo.fr/pictures/Iy7g2lAWMI_q1tu6P5QIvwmC1L8/0x0:3980x2238/432x243/filters:format(jpg)/2026/12/15/6b211007705db599088507.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/Iy7g2lAWMI_q1tu6P5QIvwmC1L8/0x0:3980x2238/432x243/filters:format(jpg)/2026/12/15/6b211007705db599088507.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
     "slug": "2c69c3a1e10688c3",
     "title": "EXCLU - Loïc Badé : « Défenseur, c’est le poste qui m'a vraiment fait me sentir important dans l'équipe »",
     "summary": "Dans la dense hiérarchie des axiaux tricolores, Loïc Badé joue des coudes pour s'imposer aux yeux de Zinédine Zidane. Du Havre à la Bundesliga en passant par l'Angleterre et l'Espagne, le défenseur du Bayer Leverkusen s’est forgé, à 26 ans, une expérience solide et des principes affirmés.",
@@ -476,40 +374,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "247003513f7805d4",
-    "title": "Walid Regragui, l'ancien sélectionneur du Maroc, nommé entraîneur du Stade Rennais",
-    "summary": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "summary_short": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "content": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "paragraphs": [
-      "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi."
-    ],
-    "key_points": [
-      "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi."
-    ],
-    "telegram_summary": "Le technicien, qui avait mené les Lions de l'Atlas en demi-finale de la Coupe 2022, a été officiellement annoncé sur le banc du club breton, lundi.",
-    "link": "https://www.franceinfo.fr/sports/foot/walid-regragui-l-ancien-selectionneur-du-maroc-nomme-entraineur-du-stade-rennais_8328492.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/walid-regragui-l-ancien-selectionneur-du-maroc-nomme-entraineur-du-stade-rennais_8328492.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=247003513f7805d4",
-    "published": "2026-12-14T17:33:31+00:00",
-    "image": "https://www.franceinfo.fr/pictures/lvHL7SJZcK0IsQmyfZS785DwxGM/0x0:4172x2346/432x243/filters:format(jpg)/2026/12/14/6b1fc18f6ba9a732248335.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/lvHL7SJZcK0IsQmyfZS785DwxGM/0x0:4172x2346/432x243/filters:format(jpg)/2026/12/14/6b1fc18f6ba9a732248335.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "ff3da8a016d159ca",
@@ -783,6 +647,143 @@
     "quality_score": 90
   },
   {
+    "slug": "1f4c597eb8400a04",
+    "title": "Droits TV : bientôt plus de magazines en clair sur la Ligue 1",
+    "summary": "La LFP a obtenu le minimum de ce qu’elle attendait. beIN Sports a remporté l’appel d’offres relatif aux droits de diffusion de la Ligue 1 sur la période 2027-2032 pour une somme d’environ 300 M€ par (…)",
+    "summary_short": "La LFP a obtenu le minimum de ce qu’elle attendait. beIN Sports a remporté l’appel d’offres relatif aux droits de diffusion de la Ligue 1 sur la période 2027-2032 pour une somme d’environ 300 M€ par (…)",
+    "content": "La LFP a obtenu le minimum de ce qu’elle attendait. beIN Sports a remporté l’appel d’offres relatif aux droits de diffusion de la Ligue 1 sur la période 2027-2032 pour une somme d’environ 300 M€ par (…)",
+    "paragraphs": [
+      "La LFP a obtenu le minimum de ce qu’elle attendait. beIN Sports a remporté l’appel d’offres relatif aux droits de diffusion de la Ligue 1 sur la période 2027-2032 pour une somme d’environ 300 M€ par (…)"
+    ],
+    "key_points": [
+      "La LFP a obtenu le minimum de ce qu’elle attendait. beIN Sports a remporté l’appel d’offres relatif aux droits de diffusion de la Ligue 1 sur la période 2027-2032 pour une somme d’environ 300 M€ par (…)"
+    ],
+    "telegram_summary": "La LFP a obtenu le minimum de ce qu’elle attendait. beIN Sports a remporté l’appel d’offres relatif aux droits de diffusion de la Ligue 1 sur la période 2027-2032 pour une somme d’environ 300 M€ par (…)",
+    "link": "https://www.footmercato.net/a3636065488105970279-droits-tv-bientot-plus-de-magazines-en-clair-sur-la-ligue-1",
+    "source_url": "https://www.footmercato.net/a3636065488105970279-droits-tv-bientot-plus-de-magazines-en-clair-sur-la-ligue-1",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f4c597eb8400a04",
+    "published": "2026-12-15T19:40:14+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f517002dfda2c3f9",
+    "title": "Historique récent compliqué, terrain gelé : le Real Madrid en danger en Coupe du Roi ?",
+    "summary": "Jeudi soir, le Real Madrid dispute les 32es de finale de la Coupe du Roi sur la pelouse d’une formation de quatrième division. Les Madrilènes ne devront toutefois pas s’attendre à un terrain idéal pour ce match.",
+    "summary_short": "Jeudi soir, le Real Madrid dispute les 32es de finale de la Coupe du Roi sur la pelouse d’une formation de quatrième division. Les Madrilènes ne devront toutefois pas s’attendre à un terrain idéal pour ce match.",
+    "content": "Jeudi soir, le Real Madrid dispute les 32es de finale de la Coupe du Roi sur la pelouse d’une formation de quatrième division. Les Madrilènes ne devront toutefois pas s’attendre à un terrain idéal pour ce match.",
+    "paragraphs": [
+      "Jeudi soir, le Real Madrid dispute les 32es de finale de la Coupe du Roi sur la pelouse d’une formation de quatrième division. Les Madrilènes ne devront toutefois pas s’attendre à un terrain idéal pour ce match."
+    ],
+    "key_points": [
+      "Jeudi soir, le Real Madrid dispute les 32es de finale de la Coupe du Roi sur la pelouse d’une formation de quatrième division.",
+      "Les Madrilènes ne devront toutefois pas s’attendre à un terrain idéal pour ce match."
+    ],
+    "telegram_summary": "Jeudi soir, le Real Madrid dispute les 32es de finale de la Coupe du Roi sur la pelouse d’une formation de quatrième division. Les Madrilènes ne devront toutefois pas s’attendre à un terrain idéal pour ce match.",
+    "link": "https://www.onzemondial.com/coupe-du-roi/historique-recent-complique--terrain-gele--le-real-madrid-en-danger-en-coupe-du-roi---1015480",
+    "source_url": "https://www.onzemondial.com/coupe-du-roi/historique-recent-complique--terrain-gele--le-real-madrid-en-danger-en-coupe-du-roi---1015480",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f517002dfda2c3f9",
+    "published": "2026-12-15T19:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015480/412665/1200-L-historique-rcent-compliqu-terrain-gel-le-real-madrid-en-danger-en-coupe-du-roi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015480/412665/1200-L-historique-rcent-compliqu-terrain-gel-le-real-madrid-en-danger-en-coupe-du-roi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "12bad61cb4d7a217",
+    "title": "Aymeric Laporte tacle Didier Deschamps",
+    "summary": "Longtemps frustré par une équipe de France qui s’est toujours (ou presque) refusée à lui, Aymeric Laporte ne doit pas regretter son choix d’avoir opté pour la sélection espagnole. Devenu international (…)",
+    "summary_short": "Longtemps frustré par une équipe de France qui s’est toujours (ou presque) refusée à lui, Aymeric Laporte ne doit pas regretter son choix d’avoir opté pour la sélection espagnole. Devenu international (…)",
+    "content": "Longtemps frustré par une équipe de France qui s’est toujours (ou presque) refusée à lui, Aymeric Laporte ne doit pas regretter son choix d’avoir opté pour la sélection espagnole. Devenu international (…)",
+    "paragraphs": [
+      "Longtemps frustré par une équipe de France qui s’est toujours (ou presque) refusée à lui, Aymeric Laporte ne doit pas regretter son choix d’avoir opté pour la sélection espagnole. Devenu international (…)"
+    ],
+    "key_points": [
+      "Longtemps frustré par une équipe de France qui s’est toujours (ou presque) refusée à lui, Aymeric Laporte ne doit pas regretter son choix d’avoir opté pour la sélection espagnole."
+    ],
+    "telegram_summary": "Longtemps frustré par une équipe de France qui s’est toujours (ou presque) refusée à lui, Aymeric Laporte ne doit pas regretter son choix d’avoir opté pour la sélection espagnole. Devenu international (…)",
+    "link": "https://www.footmercato.net/a424395665677437621-aymeric-laporte-tacle-didier-deschamps",
+    "source_url": "https://www.footmercato.net/a424395665677437621-aymeric-laporte-tacle-didier-deschamps",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12bad61cb4d7a217",
+    "published": "2026-12-15T19:22:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aymeric-laporte-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/aymeric-laporte-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "73b48ddfadb48a98",
+    "title": "PSG : Marquinhos : \"Ici, il n'y a que des joueurs de haut niveau\"",
+    "summary": "Marquinhos, le capitaine du PSG, assure bien vivre la concurrence avec son coéquipier Illia Zabarnyi.",
+    "summary_short": "Marquinhos, le capitaine du PSG, assure bien vivre la concurrence avec son coéquipier Illia Zabarnyi.",
+    "content": "Marquinhos, le capitaine du PSG, assure bien vivre la concurrence avec son coéquipier Illia Zabarnyi.",
+    "paragraphs": [
+      "Marquinhos, le capitaine du PSG, assure bien vivre la concurrence avec son coéquipier Illia Zabarnyi."
+    ],
+    "key_points": [
+      "Marquinhos, le capitaine du PSG, assure bien vivre la concurrence avec son coéquipier Illia Zabarnyi."
+    ],
+    "telegram_summary": "Marquinhos, le capitaine du PSG, assure bien vivre la concurrence avec son coéquipier Illia Zabarnyi.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-ici-il-n-y-a-que-des-joueurs-de-haut-niveau-549314.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-ici-il-n-y-a-que-des-joueurs-de-haut-niveau-549314.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=73b48ddfadb48a98",
+    "published": "2026-12-15T19:05:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hqPSA1h8OyZw4hPSv/x480",
+    "source_image": "https://s2.dmcdn.net/v/hqPSA1h8OyZw4hPSv/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "7aeae62389347092",
     "title": "« Le PSG doit faire très attention à nous » : Lebo Mothiba veut écrire l’histoire avec le Mamelodi Sundowns",
     "summary": "À la veille de la finale face au PSG, Lebo Mothiba s’est confié à Foot Mercato sur les ambitions des Mamelodi Sundowns, son passage en Ligue 1 et les chances de créer la surprise à Doha.À la veille de (…)",
@@ -958,6 +959,40 @@
     "quality_score": 80
   },
   {
+    "slug": "55278ac6c2ea2661",
+    "title": "PSG : Vitinha : \"Continuer à marquer l'histoire\"",
+    "summary": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
+    "summary_short": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
+    "content": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
+    "paragraphs": [
+      "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale."
+    ],
+    "key_points": [
+      "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale."
+    ],
+    "telegram_summary": "Vitinha, le milieu de terrain du PSG, n'est pas encore rassasié et compte bien ajouter une nouvelle ligne à son palmarès ce mercredi face aux Mamelodi Sundowns en finale de la Coupe intercontinentale.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-vitinha-continuer-a-marquer-l-histoire-549315.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-vitinha-continuer-a-marquer-l-histoire-549315.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=55278ac6c2ea2661",
+    "published": "2026-12-15T18:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/hqO8M1h8OkURBd65C/x480",
+    "source_image": "https://s1.dmcdn.net/v/hqO8M1h8OkURBd65C/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "1cc5bc0e4ff44efa",
     "title": "PSG : Luis Campos bien présent à Doha malgré son traitement médical",
     "summary": "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)",
@@ -1075,7 +1110,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1274,7 +1309,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1373,7 +1408,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1465,47 +1500,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "31e2706eb07b56de",
-    "title": "Mamelodi Sundonws FC : Miguel Cardoso affiche une ambition claire pour la finale de la Coupe Intercontinentale face au PSG",
-    "summary": "Miguel Cardoso, l'entraîneur du Mamelodi Sundowns FC, s'est exprimé sur le match à venir face au PSG (finale Coupe Intercontinentale).",
-    "summary_short": "Miguel Cardoso, l'entraîneur du Mamelodi Sundowns FC, s'est exprimé sur le match à venir face au PSG (finale Coupe Intercontinentale).",
-    "content": "Miguel Cardoso, l'entraîneur du Mamelodi Sundowns FC, s'est exprimé sur le match à venir face au PSG (finale Coupe Intercontinentale).",
-    "paragraphs": [
-      "Miguel Cardoso, l'entraîneur du Mamelodi Sundowns FC, s'est exprimé sur le match à venir face au PSG (finale Coupe Intercontinentale)."
-    ],
-    "key_points": [
-      "Miguel Cardoso, l'entraîneur du Mamelodi Sundowns FC, s'est exprimé sur le match à venir face au PSG (finale Coupe Intercontinentale)."
-    ],
-    "telegram_summary": "Miguel Cardoso, l'entraîneur du Mamelodi Sundowns FC, s'est exprimé sur le match à venir face au PSG (finale Coupe Intercontinentale).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mamelodi-sundonws-fc-miguel-cardoso-affiche-une-ambition-claire-pour-la-finale-de-la-coupe-intercontinentale-face-au-psg-549309.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mamelodi-sundonws-fc-miguel-cardoso-affiche-une-ambition-claire-pour-la-finale-de-la-coupe-intercontinentale-face-au-psg-549309.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31e2706eb07b56de",
-    "published": "2026-12-15T17:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180930133032-7814.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2018/une/l1-20180930133032-7814.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "e27a4f84a55dd5ac",
@@ -1611,132 +1612,6 @@
     "quality_score": 92
   },
   {
-    "slug": "c2dc884ae3545fe0",
-    "title": "Trois semaines de repos pendant l'intersaison, un jour off par semaine... Que contient l'accord conclu entre les représentants du foot européen sur la récupération ?",
-    "summary": "L'UEFA, la FIFPRO - le syndicat des joueurs - les clubs et ligues européennes ont annoncé, mardi, avoir trouvé une résolution commune concernant la protection de la santé et de la charge de travail des footballeurs professionnels.",
-    "summary_short": "L'UEFA, la FIFPRO - le syndicat des joueurs - les clubs et ligues européennes ont annoncé, mardi, avoir trouvé une résolution commune concernant la protection de la santé et de la charge de travail des footballeurs professionnels.",
-    "content": "L'UEFA, la FIFPRO - le syndicat des joueurs - les clubs et ligues européennes ont annoncé, mardi, avoir trouvé une résolution commune concernant la protection de la santé et de la charge de travail des footballeurs professionnels.",
-    "paragraphs": [
-      "L'UEFA, la FIFPRO - le syndicat des joueurs - les clubs et ligues européennes ont annoncé, mardi, avoir trouvé une résolution commune concernant la protection de la santé et de la charge de travail des footballeurs professionnels."
-    ],
-    "key_points": [
-      "L'UEFA, la FIFPRO - le syndicat des joueurs - les clubs et ligues européennes ont annoncé, mardi, avoir trouvé une résolution commune concernant la protection de la santé et de la charge de travail des footballeurs professionnels."
-    ],
-    "telegram_summary": "L'UEFA, la FIFPRO - le syndicat des joueurs - les clubs et ligues européennes ont annoncé, mardi, avoir trouvé une résolution commune concernant la protection de la santé et de la charge de travail des footballeurs professionnels.",
-    "link": "https://www.franceinfo.fr/sports/foot/trois-semaines-de-repos-pendant-l-intersaison-un-jour-off-par-semaine-que-contient-l-accord-conclu-entre-les-representants-du-foot-europeen-sur-la-recuperation_8330433.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/trois-semaines-de-repos-pendant-l-intersaison-un-jour-off-par-semaine-que-contient-l-accord-conclu-entre-les-representants-du-foot-europeen-sur-la-recuperation_8330433.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c2dc884ae3545fe0",
-    "published": "2026-12-15T16:47:42+00:00",
-    "image": "https://www.franceinfo.fr/pictures/94n1nyq-t70Bz7gNvDKl_S6fiWM/0x201:3859x2371/432x243/filters:format(jpg)/2026/12/15/6b2169903a87f338509231.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/94n1nyq-t70Bz7gNvDKl_S6fiWM/0x201:3859x2371/432x243/filters:format(jpg)/2026/12/15/6b2169903a87f338509231.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "98c0e5828756c40c",
-    "title": "\"C'est encore très douloureux\" : l'émotion de l’entraîneur de Lorient, Alexandre Dujeux, au moment d'évoquer la disparition de sa femme",
-    "summary": "Après avoir connu trois saisons sur le banc d'Angers, Alexandre Dujeux a pris le chemin de Lorient. \"J'ai connu des choses fantastiques et des choses dramatiques\", a-t-il confié à Fabien Lévèque dans l'émission Live club Stade 2 Ligue 1.",
-    "summary_short": "Après avoir connu trois saisons sur le banc d'Angers, Alexandre Dujeux a pris le chemin de Lorient. \"J'ai connu des choses fantastiques et des choses dramatiques\", a-t-il confié à Fabien Lévèque dans l'émission Live club Stade 2 Ligue 1.",
-    "content": "Après avoir connu trois saisons sur le banc d'Angers, Alexandre Dujeux a pris le chemin de Lorient. \"J'ai connu des choses fantastiques et des choses dramatiques\", a-t-il confié à Fabien Lévèque dans l'émission Live club Stade 2 Ligue 1. Le décès de sa femme, il y a trois ans, juste avant Noël, est évidemment \"encore très douloureux. On n'est pas prêt\", ajoute-t-il.",
-    "paragraphs": [
-      "Après avoir connu trois saisons sur le banc d'Angers, Alexandre Dujeux a pris le chemin de Lorient. \"J'ai connu des choses fantastiques et des choses dramatiques\", a-t-il confié à Fabien Lévèque dans l'émission Live club Stade 2 Ligue 1. Le décès de sa femme, il y a trois ans, juste avant Noël, est évidemment \"encore très douloureux. On n'est pas prêt\", ajoute-t-il."
-    ],
-    "key_points": [
-      "Après avoir connu trois saisons sur le banc d'Angers, Alexandre Dujeux a pris le chemin de Lorient. \"J'ai connu des choses fantastiques et des choses dramatiques\", a-t-il confié à Fabien Lévèque dans l'émission Live club Stade 2 Ligue 1.",
-      "Le décès de sa femme, il y a trois ans, juste avant Noël, est évidemment \"encore très douloureux."
-    ],
-    "telegram_summary": "Après avoir connu trois saisons sur le banc d'Angers, Alexandre Dujeux a pris le chemin de Lorient. \"J'ai connu des choses fantastiques et des choses dramatiques\", a-t-il confié à Fabien Lévèque dans l'émission Live club Stade 2 Ligue 1.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/c-est-encore-tres-douloureux-l-emotion-de-l-entraineur-de-lorient-alexandre-dujeux-au-moment-d-evoquer-la-disparition-de-sa-femme_8330607.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/c-est-encore-tres-douloureux-l-emotion-de-l-entraineur-de-lorient-alexandre-dujeux-au-moment-d-evoquer-la-disparition-de-sa-femme_8330607.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=98c0e5828756c40c",
-    "published": "2026-12-15T16:43:58+00:00",
-    "image": "https://www.franceinfo.fr/pictures/Sia4JHWJ7s1GBq0apxvP87M3gro/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/06/10/6a292f35ca56b480111808.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/Sia4JHWJ7s1GBq0apxvP87M3gro/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/06/10/6a292f35ca56b480111808.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "aa492a6cd195a922",
-    "title": "PSG : Jérôme Rothen en remet une couche sur Luis Enrique !",
-    "summary": "Jérôme Rothen, le consultant de RMC, ne comprend pas vraiment la gestion opérée par Luis Enrique, l'entraîneur du PSG.",
-    "summary_short": "Jérôme Rothen, le consultant de RMC, ne comprend pas vraiment la gestion opérée par Luis Enrique, l'entraîneur du PSG.",
-    "content": "Jérôme Rothen, le consultant de RMC, ne comprend pas vraiment la gestion opérée par Luis Enrique, l'entraîneur du PSG.",
-    "paragraphs": [
-      "Jérôme Rothen, le consultant de RMC, ne comprend pas vraiment la gestion opérée par Luis Enrique, l'entraîneur du PSG."
-    ],
-    "key_points": [
-      "Jérôme Rothen, le consultant de RMC, ne comprend pas vraiment la gestion opérée par Luis Enrique, l'entraîneur du PSG."
-    ],
-    "telegram_summary": "Jérôme Rothen, le consultant de RMC, ne comprend pas vraiment la gestion opérée par Luis Enrique, l'entraîneur du PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-en-remet-une-couche-sur-luis-enrique-549306.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-en-remet-une-couche-sur-luis-enrique-549306.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa492a6cd195a922",
-    "published": "2026-12-15T16:43:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143942-8729.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143942-8729.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.222,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "b00241685f795a8d",
     "title": "QPR boss wants VAR in Championship for specific scenarios",
     "summary": "QPR boss Julien Stephan says he would like video assistant referees used in Championship games for \"specific situations\".",
@@ -1840,74 +1715,6 @@
     "quality_score": 92
   },
   {
-    "slug": "f50edf58c289a5b6",
-    "title": "PSG : Luis Enrique dévoile les clés de la finale de la Coupe Intercontinentale face au Mamelodi Sundowns FC",
-    "summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur la rencontre à venir face au Mamelodi Sundowns Football Club (finale Coupe Intercontinentale).",
-    "summary_short": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur la rencontre à venir face au Mamelodi Sundowns Football Club (finale Coupe Intercontinentale).",
-    "content": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur la rencontre à venir face au Mamelodi Sundowns Football Club (finale Coupe Intercontinentale).",
-    "paragraphs": [
-      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur la rencontre à venir face au Mamelodi Sundowns Football Club (finale Coupe Intercontinentale)."
-    ],
-    "key_points": [
-      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur la rencontre à venir face au Mamelodi Sundowns Football Club (finale Coupe Intercontinentale)."
-    ],
-    "telegram_summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur la rencontre à venir face au Mamelodi Sundowns Football Club (finale Coupe Intercontinentale).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-devoile-les-cles-de-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundowns-fc-549305.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-devoile-les-cles-de-la-finale-de-la-coupe-intercontinentale-face-au-mamelodi-sundowns-fc-549305.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f50edf58c289a5b6",
-    "published": "2026-12-15T16:24:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250629011036-7313.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250629011036-7313.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "3e9ebe30943e0fa1",
-    "title": "PSG : Luis Enrique franchit un nouveau cap symbolique avec le PSG et rend hommage à ses collaborateurs !",
-    "summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur sa magnifique aventure à la tête des Rouge-et-Bleu.",
-    "summary_short": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur sa magnifique aventure à la tête des Rouge-et-Bleu.",
-    "content": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur sa magnifique aventure à la tête des Rouge-et-Bleu.",
-    "paragraphs": [
-      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur sa magnifique aventure à la tête des Rouge-et-Bleu."
-    ],
-    "key_points": [
-      "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur sa magnifique aventure à la tête des Rouge-et-Bleu."
-    ],
-    "telegram_summary": "Luis Enrique, l'entraîneur du PSG, s'est exprimé sur sa magnifique aventure à la tête des Rouge-et-Bleu.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-franchit-un-nouveau-cap-symbolique-avec-le-psg-et-rend-hommage-a-ses-collaborateurs-549304.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-franchit-un-nouveau-cap-symbolique-avec-le-psg-et-rend-hommage-a-ses-collaborateurs-549304.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e9ebe30943e0fa1",
-    "published": "2026-12-15T16:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164239-2225.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164239-2225.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "43dbfa17b899d4da",
     "title": "Mercato : Eliesse Ben Seghir, le pari qui pourrait séduire la Ligue 1",
     "summary": "En manque cruel de temps de jeu au Bayer Leverkusen, Eliesse Ben Seghir devrait faire ses valises cet hiver. Désireux de relancer sa carrière, le milieu offensif de 21 ans conserve une belle cote en (…)",
@@ -1941,74 +1748,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "f9aad211f4dfa738",
-    "title": "LOSC : Benjamin André reçoit une très belle distinction honorifique !",
-    "summary": "Benjamin André a reçu une distinction qui vient récompenser son empreinte dans l'histoire du LOSC.",
-    "summary_short": "Benjamin André a reçu une distinction qui vient récompenser son empreinte dans l'histoire du LOSC.",
-    "content": "Benjamin André a reçu une distinction qui vient récompenser son empreinte dans l'histoire du LOSC.",
-    "paragraphs": [
-      "Benjamin André a reçu une distinction qui vient récompenser son empreinte dans l'histoire du LOSC."
-    ],
-    "key_points": [
-      "Benjamin André a reçu une distinction qui vient récompenser son empreinte dans l'histoire du LOSC."
-    ],
-    "telegram_summary": "Benjamin André a reçu une distinction qui vient récompenser son empreinte dans l'histoire du LOSC.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-recoit-une-tres-belle-distinction-honorifique-549300.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-benjamin-andre-recoit-une-tres-belle-distinction-honorifique-549300.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9aad211f4dfa738",
-    "published": "2026-12-15T15:54:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261030224803-9067.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261030224803-9067.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "27ff2ae7582a7469",
-    "title": "RC Strasbourg : Une très bonne nouvelle tombe pour le RCSA et Vitor Matos !",
-    "summary": "Joaquin Panichelli, l'attaquant du RC Strasbourg Alsace, a retrouvé les séances collectives.",
-    "summary_short": "Joaquin Panichelli, l'attaquant du RC Strasbourg Alsace, a retrouvé les séances collectives.",
-    "content": "Joaquin Panichelli, l'attaquant du RC Strasbourg Alsace, a retrouvé les séances collectives.",
-    "paragraphs": [
-      "Joaquin Panichelli, l'attaquant du RC Strasbourg Alsace, a retrouvé les séances collectives."
-    ],
-    "key_points": [
-      "Joaquin Panichelli, l'attaquant du RC Strasbourg Alsace, a retrouvé les séances collectives."
-    ],
-    "telegram_summary": "Joaquin Panichelli, l'attaquant du RC Strasbourg Alsace, a retrouvé les séances collectives.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-strasbourg-une-tres-bonne-nouvelle-tombe-pour-le-rcsa-et-vitor-matos-549301.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-strasbourg-une-tres-bonne-nouvelle-tombe-pour-le-rcsa-et-vitor-matos-549301.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27ff2ae7582a7469",
-    "published": "2026-12-15T15:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119110625-8669.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119110625-8669.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "37d0f7500e7fb35b",
@@ -2060,7 +1799,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T19:10:05.404318+00:00"
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2088,110 +1827,6 @@
     "published": "2026-12-15T15:12:35+00:00",
     "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-2627.jpg",
     "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b5374fbe6a56a697",
-    "title": "PSG : L'émir du Qatar présent pour l'entraînement du PSG",
-    "summary": "Selon les informations de RMC Sport, l'émir du Qatar va assister à la séance d'entraînement du PSG à la veille de la finale de Coupe Intercontinentale.",
-    "summary_short": "Selon les informations de RMC Sport, l'émir du Qatar va assister à la séance d'entraînement du PSG à la veille de la finale de Coupe Intercontinentale.",
-    "content": "Selon les informations de RMC Sport, l'émir du Qatar va assister à la séance d'entraînement du PSG à la veille de la finale de Coupe Intercontinentale.",
-    "paragraphs": [
-      "Selon les informations de RMC Sport, l'émir du Qatar va assister à la séance d'entraînement du PSG à la veille de la finale de Coupe Intercontinentale."
-    ],
-    "key_points": [
-      "Selon les informations de RMC Sport, l'émir du Qatar va assister à la séance d'entraînement du PSG à la veille de la finale de Coupe Intercontinentale."
-    ],
-    "telegram_summary": "Selon les informations de RMC Sport, l'émir du Qatar va assister à la séance d'entraînement du PSG à la veille de la finale de Coupe Intercontinentale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-l-emir-du-qatar-present-pour-l-entrainement-du-psg-549299.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-l-emir-du-qatar-present-pour-l-entrainement-du-psg-549299.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b5374fbe6a56a697",
-    "published": "2026-12-15T15:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251218123429-5448.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251218123429-5448.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "6f463607129c59a0",
-    "title": "Mamelodi : Cardoso veut rendre fier l’Afrique du Sud",
-    "summary": "À la veille de la finale de la Coupe Intercontinentale face au Paris Saint-Germain, Miguel Cardoso a insisté sur l’importance de l’état d’esprit de ses joueurs. L’entraîneur de Mamelodi Sundowns sait (…)",
-    "summary_short": "À la veille de la finale de la Coupe Intercontinentale face au Paris Saint-Germain, Miguel Cardoso a insisté sur l’importance de l’état d’esprit de ses joueurs. L’entraîneur de Mamelodi Sundowns sait (…)",
-    "content": "À la veille de la finale de la Coupe Intercontinentale face au Paris Saint-Germain, Miguel Cardoso a insisté sur l’importance de l’état d’esprit de ses joueurs. L’entraîneur de Mamelodi Sundowns sait (…)",
-    "paragraphs": [
-      "À la veille de la finale de la Coupe Intercontinentale face au Paris Saint-Germain, Miguel Cardoso a insisté sur l’importance de l’état d’esprit de ses joueurs. L’entraîneur de Mamelodi Sundowns sait (…)"
-    ],
-    "key_points": [
-      "À la veille de la finale de la Coupe Intercontinentale face au Paris Saint-Germain, Miguel Cardoso a insisté sur l’importance de l’état d’esprit de ses joueurs.",
-      "L’entraîneur de Mamelodi Sundowns sait (…)"
-    ],
-    "telegram_summary": "À la veille de la finale de la Coupe Intercontinentale face au Paris Saint-Germain, Miguel Cardoso a insisté sur l’importance de l’état d’esprit de ses joueurs. L’entraîneur de Mamelodi Sundowns sait (…)",
-    "link": "https://www.footmercato.net/a2143645419941741657-mamelodi-cardoso-veut-rendre-fier-lafrique-du-sud",
-    "source_url": "https://www.footmercato.net/a2143645419941741657-mamelodi-cardoso-veut-rendre-fier-lafrique-du-sud",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f463607129c59a0",
-    "published": "2026-12-15T15:07:50+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine102606-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine102606-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b688396efc679e93",
-    "title": "« C’est un petit peu bizarre » : Luis Enrique veut absolument éviter le piège de la Coupe Intercontinentale",
-    "summary": "Face à Mamelodi Sundowns, le PSG de Luis Enrique devra éviter tout excès de confiance pour décrocher la Coupe Intercontinentale. Le technicien espagnol se méfie de ce rendez-vous particulier.La Coupe (…)",
-    "summary_short": "Face à Mamelodi Sundowns, le PSG de Luis Enrique devra éviter tout excès de confiance pour décrocher la Coupe Intercontinentale. Le technicien espagnol se méfie de ce rendez-vous particulier.La Coupe (…)",
-    "content": "Face à Mamelodi Sundowns, le PSG de Luis Enrique devra éviter tout excès de confiance pour décrocher la Coupe Intercontinentale. Le technicien espagnol se méfie de ce rendez-vous particulier.La Coupe (…)",
-    "paragraphs": [
-      "Face à Mamelodi Sundowns, le PSG de Luis Enrique devra éviter tout excès de confiance pour décrocher la Coupe Intercontinentale. Le technicien espagnol se méfie de ce rendez-vous particulier.La Coupe (…)"
-    ],
-    "key_points": [
-      "Face à Mamelodi Sundowns, le PSG de Luis Enrique devra éviter tout excès de confiance pour décrocher la Coupe Intercontinentale.",
-      "Le technicien espagnol se méfie de ce rendez-vous particulier.La Coupe (…)"
-    ],
-    "telegram_summary": "Face à Mamelodi Sundowns, le PSG de Luis Enrique devra éviter tout excès de confiance pour décrocher la Coupe Intercontinentale. Le technicien espagnol se méfie de ce rendez-vous particulier.La Coupe (…)",
-    "link": "https://www.footmercato.net/a249962098060644708-cest-un-petit-peu-bizarre-luis-enrique-veut-absolument-eviter-le-piege-de-la-coupe-intercontinentale",
-    "source_url": "https://www.footmercato.net/a249962098060644708-cest-un-petit-peu-bizarre-luis-enrique-veut-absolument-eviter-le-piege-de-la-coupe-intercontinentale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b688396efc679e93",
-    "published": "2026-12-15T15:07:13+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-6b07639652964.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Foot Mercato",
@@ -2274,5 +1909,426 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "e5dea12cd626abab",
+    "title": "Is Man City appeal the beginning of the end or just the end of the beginning?",
+    "summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+    "summary_short": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+    "content": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+    "paragraphs": [
+      "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?"
+    ],
+    "key_points": [
+      "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?"
+    ],
+    "telegram_summary": "It is the story that seemingly has no definitive end point - but when will we finally find out what is going to happen to Man City?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cjr4gy66nn0eo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5dea12cd626abab",
+    "published": "2026-12-15T14:48:37+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fe6b/live/0b76a950-f889-11f1-9640-53a78e398cb4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50778722",
+      "url": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches",
+      "published": "2026-12-14T10:51:42Z",
+      "score": 0.2,
+      "matched_terms": [
+        "appeal",
+        "city"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "f3c8d43d688eb3ba",
+    "title": "PSG-Mamelodi : \"Les Titis sont là tout le temps\", Luis Enrique prêt à un gros turn-over pour la finale ?",
+    "summary": "Avant la finale de la Coupe Intercontinentale face au Mamelodi Sundowns, Luis Enrique, l'entraîneur du Paris Saint-Germain, était présent en conférence de presse.",
+    "summary_short": "Avant la finale de la Coupe Intercontinentale face au Mamelodi Sundowns, Luis Enrique, l'entraîneur du Paris Saint-Germain, était présent en conférence de presse.",
+    "content": "Avant la finale de la Coupe Intercontinentale face au Mamelodi Sundowns, Luis Enrique, l'entraîneur du Paris Saint-Germain, était présent en conférence de presse.",
+    "paragraphs": [
+      "Avant la finale de la Coupe Intercontinentale face au Mamelodi Sundowns, Luis Enrique, l'entraîneur du Paris Saint-Germain, était présent en conférence de presse."
+    ],
+    "key_points": [
+      "Avant la finale de la Coupe Intercontinentale face au Mamelodi Sundowns, Luis Enrique, l'entraîneur du Paris Saint-Germain, était présent en conférence de presse."
+    ],
+    "telegram_summary": "Avant la finale de la Coupe Intercontinentale face au Mamelodi Sundowns, Luis Enrique, l'entraîneur du Paris Saint-Germain, était présent en conférence de presse.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-mamelodi-les-titis-sont-la-tout-le-temps-luis-enrique-pret-a-un-gros-turn-over-pour-la-finale-1015477",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-mamelodi-les-titis-sont-la-tout-le-temps-luis-enrique-pret-a-un-gros-turn-over-pour-la-finale-1015477",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3c8d43d688eb3ba",
+    "published": "2026-12-15T14:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015477/412664/1200-L-psg-mamelodi-les-titis-sont-l-tout-le-temps-luis-enrique-prt-un-gros-turn-over-pour-la-finale.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015477/412664/1200-L-psg-mamelodi-les-titis-sont-l-tout-le-temps-luis-enrique-prt-un-gros-turn-over-pour-la-finale.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9b4abeb6100d93c9",
+    "title": "Rennes : Yassir Zabiri de retour cet hiver grâce à Regragui, le dossier déjà tranché",
+    "summary": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
+    "summary_short": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
+    "content": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
+    "paragraphs": [
+      "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander."
+    ],
+    "key_points": [
+      "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander."
+    ],
+    "telegram_summary": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-yassir-zabiri-de-retour-cet-hiver-grace-a-regragui-le-dossier-deja-tranche-1015446",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-yassir-zabiri-de-retour-cet-hiver-grace-a-regragui-le-dossier-deja-tranche-1015446",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b4abeb6100d93c9",
+    "published": "2026-12-15T14:06:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015446/412655/1200-L-rennes-yassir-zabiri-de-retour-cet-hiver-grce-regragui-le-dossier-dj-tranch.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015446/412655/1200-L-rennes-yassir-zabiri-de-retour-cet-hiver-grce-regragui-le-dossier-dj-tranch.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9774e674c2645262",
+    "title": "Barça, Real Madrid : pour régner sur 2026, l'exploit fou que doit réaliser Mbappé pour battre Raphinha",
+    "summary": "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison.",
+    "summary_short": "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison.",
+    "content": "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison.",
+    "paragraphs": [
+      "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison."
+    ],
+    "key_points": [
+      "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison."
+    ],
+    "telegram_summary": "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison.",
+    "link": "https://www.onzemondial.com/liga/barca-real-madrid-pour-regner-sur-2026-lexploit-fou-que-doit-realiser-mbappe-pour-battre-raphinha-1015436",
+    "source_url": "https://www.onzemondial.com/liga/barca-real-madrid-pour-regner-sur-2026-lexploit-fou-que-doit-realiser-mbappe-pour-battre-raphinha-1015436",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9774e674c2645262",
+    "published": "2026-12-15T13:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015436/412652/1200-L-bara-real-madrid-pour-rgner-sur-2026-l-exploit-fou-que-doit-raliser-mbapp-pour-battre-raphinha.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015436/412652/1200-L-bara-real-madrid-pour-rgner-sur-2026-l-exploit-fou-que-doit-raliser-mbapp-pour-battre-raphinha.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50703987",
+      "url": "https://www.espn.com/video/clip/_/id/50703987/real-madrid-cannot-play-mbappe",
+      "published": "2026-12-06T17:55:56Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Athletic Club",
+        "France",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1dbb440c22e7491e",
+    "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
+    "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+    "summary_short": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+    "content": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+    "paragraphs": [
+      "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
+    ],
+    "key_points": [
+      "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
+    ],
+    "telegram_summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1dbb440c22e7491e",
+    "published": "2026-12-15T12:55:52+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50788015",
+      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
+      "published": "2026-12-15T11:28:31Z",
+      "score": 0.273,
+      "matched_terms": [
+        "fernandes",
+        "liability",
+        "rooney"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [
+        "Bruno Fernandes"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T19:41:01.487702+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "aebbdecd6a9db7f9",
+    "title": "OM : quand Gouiri préférait le banc de l'OL au titre de meilleur buteur avec... Marseille !",
+    "summary": "Si Amine Gouiri fait rêver les supporters marseillais, il ne s'imaginait pourtant pas avoir un tel destin, lui le Lyonnais de formation.",
+    "summary_short": "Si Amine Gouiri fait rêver les supporters marseillais, il ne s'imaginait pourtant pas avoir un tel destin, lui le Lyonnais de formation.",
+    "content": "Si Amine Gouiri fait rêver les supporters marseillais, il ne s'imaginait pourtant pas avoir un tel destin, lui le Lyonnais de formation.",
+    "paragraphs": [
+      "Si Amine Gouiri fait rêver les supporters marseillais, il ne s'imaginait pourtant pas avoir un tel destin, lui le Lyonnais de formation."
+    ],
+    "key_points": [
+      "Si Amine Gouiri fait rêver les supporters marseillais, il ne s'imaginait pourtant pas avoir un tel destin, lui le Lyonnais de formation."
+    ],
+    "telegram_summary": "Si Amine Gouiri fait rêver les supporters marseillais, il ne s'imaginait pourtant pas avoir un tel destin, lui le Lyonnais de formation.",
+    "link": "https://www.onzemondial.com/ligue-1/om-quand-gouiri-preferait-le-banc-de-lol-au-titre-de-meilleur-buteur-avec-marseille-1015407",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-quand-gouiri-preferait-le-banc-de-lol-au-titre-de-meilleur-buteur-avec-marseille-1015407",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aebbdecd6a9db7f9",
+    "published": "2026-12-15T12:53:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015407/412646/1200-L-om-quand-gouiri-prfrait-le-banc-de-l-ol-au-titre-de-meilleur-buteur-avec-marseille.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015407/412646/1200-L-om-quand-gouiri-prfrait-le-banc-de-l-ol-au-titre-de-meilleur-buteur-avec-marseille.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "e10ad8a8735b76cf",
+    "title": "Cushing leading candidate to become Arsenal head coach",
+    "summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+    "summary_short": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+    "content": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+    "paragraphs": [
+      "Nick Cushing is the leading candidate to become Arsenal Women head coach."
+    ],
+    "key_points": [
+      "Nick Cushing is the leading candidate to become Arsenal Women head coach."
+    ],
+    "telegram_summary": "Nick Cushing is the leading candidate to become Arsenal Women head coach.",
+    "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e10ad8a8735b76cf",
+    "published": "2026-12-15T12:29:24+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "3b0b4fe509fc327b",
+    "title": "Why McBurnie got yellow card for mask celebration - and Crooks didn't",
+    "summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+    "summary_short": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+    "content": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+    "paragraphs": [
+      "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham."
+    ],
+    "key_points": [
+      "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham."
+    ],
+    "telegram_summary": "Why striker Oli McBurnie was shown a yellow card for celebrating with a mask of Jamie O'Hara's face on it during Hull City's win over Tottenham.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqpv9gm1dlvpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b0b4fe509fc327b",
+    "published": "2026-12-15T12:08:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/62ce/live/02cdc600-f878-11f1-8602-43a0ec90194e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "6877569d9e887d30",
+    "title": "PSG - Mamelodi Sundowns : 5 millions de dollars pour 90 minutes, un titre davantage financier que sportif ?",
+    "summary": "Le Paris Saint-Germain pourrait empocher jusqu'à 5 millions de dollars en cas de victoire face aux Mamelodi Sundowns, demain à 17 heures en finale de Coupe intercontinentale.",
+    "summary_short": "Le Paris Saint-Germain pourrait empocher jusqu'à 5 millions de dollars en cas de victoire face aux Mamelodi Sundowns, demain à 17 heures en finale de Coupe intercontinentale.",
+    "content": "Le Paris Saint-Germain pourrait empocher jusqu'à 5 millions de dollars en cas de victoire face aux Mamelodi Sundowns, demain à 17 heures en finale de Coupe intercontinentale.",
+    "paragraphs": [
+      "Le Paris Saint-Germain pourrait empocher jusqu'à 5 millions de dollars en cas de victoire face aux Mamelodi Sundowns, demain à 17 heures en finale de Coupe intercontinentale."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain pourrait empocher jusqu'à 5 millions de dollars en cas de victoire face aux Mamelodi Sundowns, demain à 17 heures en finale de Coupe intercontinentale."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain pourrait empocher jusqu'à 5 millions de dollars en cas de victoire face aux Mamelodi Sundowns, demain à 17 heures en finale de Coupe intercontinentale.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-5-millions-de-dollars-pour-90-minutes-un-titre-davantage-financier-que-sportif-1015443",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/psg-mamelodi-sundowns-5-millions-de-dollars-pour-90-minutes-un-titre-davantage-financier-que-sportif-1015443",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6877569d9e887d30",
+    "published": "2026-12-15T12:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015443/412654/1200-L-psg-mamelodi-sundowns-5-millions-de-dollars-pour-90-minutes-un-titre-davantage-financier-que-sportif.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015443/412654/1200-L-psg-mamelodi-sundowns-5-millions-de-dollars-pour-90-minutes-un-titre-davantage-financier-que-sportif.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "deb29d4f1a396698",
+    "title": "Iraola wants month off for players to maximise performance",
+    "summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "summary_short": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "content": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "paragraphs": [
+      "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare."
+    ],
+    "key_points": [
+      "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare."
+    ],
+    "telegram_summary": "European governing bodies say players should have three consecutive weeks of protected off-season rest as part of a new deal agreed to improve player welfare.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw0743g5v053o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=deb29d4f1a396698",
+    "published": "2026-12-15T10:46:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df34/live/284b0650-f89f-11f1-bf9a-b5a2f62eb40e.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/df34/live/284b0650-f89f-11f1-bf9a-b5a2f62eb40e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   }
 ]
