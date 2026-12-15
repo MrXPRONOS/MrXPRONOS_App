@@ -31,9 +31,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50773596",
-      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
-      "published": "2026-12-13T22:06:48Z",
+      "article_id": "50773850",
+      "url": "https://www.espn.com/video/clip/_/id/50773850/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-15T17:37:47Z",
       "score": 0.25,
       "matched_terms": [
         "madrid",
@@ -45,18 +45,26 @@
         "Real Madrid"
       ],
       "athletes": [
+        "Aimar Oroz",
+        "Alejandro Catena",
         "Arda Güler",
         "Bernardo Silva",
         "Carlos Espí",
+        "Eduardo Camavinga",
+        "Federico Valverde",
         "Kylian Mbappé",
-        "Vinícius Júnior"
+        "Lucas Torró",
+        "Raúl Moro",
+        "Valentin Rosier",
+        "Vinícius Júnior",
+        "Álvaro Carreras"
       ],
       "leagues": [
         "Soccer",
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -475,40 +483,6 @@
     "quality_score": 82
   },
   {
-    "slug": "a82f6f5456411af3",
-    "title": "Stade Rennais : Walid Regragui explique pourquoi il a choisi de rejoindre Rennes",
-    "summary": "Lors de sa conférence de presse de présentation, Walid Regragui a dévoilé les raisons qui l'ont poussé à signer au Stade Rennais.",
-    "summary_short": "Lors de sa conférence de presse de présentation, Walid Regragui a dévoilé les raisons qui l'ont poussé à signer au Stade Rennais.",
-    "content": "Lors de sa conférence de presse de présentation, Walid Regragui a dévoilé les raisons qui l'ont poussé à signer au Stade Rennais.",
-    "paragraphs": [
-      "Lors de sa conférence de presse de présentation, Walid Regragui a dévoilé les raisons qui l'ont poussé à signer au Stade Rennais."
-    ],
-    "key_points": [
-      "Lors de sa conférence de presse de présentation, Walid Regragui a dévoilé les raisons qui l'ont poussé à signer au Stade Rennais."
-    ],
-    "telegram_summary": "Lors de sa conférence de presse de présentation, Walid Regragui a dévoilé les raisons qui l'ont poussé à signer au Stade Rennais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-walid-regragui-explique-pourquoi-il-a-choisi-de-rejoindre-rennes-549218.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-walid-regragui-explique-pourquoi-il-a-choisi-de-rejoindre-rennes-549218.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a82f6f5456411af3",
-    "published": "2026-12-15T12:51:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221114232849-6011.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221114232849-6011.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "2c69c3a1e10688c3",
     "title": "EXCLU - Loïc Badé : « Défenseur, c’est le poste qui m'a vraiment fait me sentir important dans l'équipe »",
     "summary": "Dans la dense hiérarchie des axiaux tricolores, Loïc Badé joue des coudes pour s'imposer aux yeux de Zinédine Zidane. Du Havre à la Bundesliga en passant par l'Angleterre et l'Espagne, le défenseur du Bayer Leverkusen s’est forgé, à 26 ans, une expérience solide et des principes affirmés.",
@@ -884,6 +858,163 @@
     "quality_score": 90
   },
   {
+    "slug": "96f3a13d0028e9aa",
+    "title": "Atlético Madrid : Diego Simeone heureux de revoir Antoine Griezmann",
+    "summary": "Antoine Griezmann est de passage à Madrid et en a profité pour venir saluer ses coéquipiers dans son ancien club.",
+    "summary_short": "Antoine Griezmann est de passage à Madrid et en a profité pour venir saluer ses coéquipiers dans son ancien club.",
+    "content": "Antoine Griezmann est de passage à Madrid et en a profité pour venir saluer ses coéquipiers dans son ancien club.",
+    "paragraphs": [
+      "Antoine Griezmann est de passage à Madrid et en a profité pour venir saluer ses coéquipiers dans son ancien club."
+    ],
+    "key_points": [
+      "Antoine Griezmann est de passage à Madrid et en a profité pour venir saluer ses coéquipiers dans son ancien club."
+    ],
+    "telegram_summary": "Antoine Griezmann est de passage à Madrid et en a profité pour venir saluer ses coéquipiers dans son ancien club.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-atletico-madrid-diego-simeone-heureux-de-revoir-antoine-griezmann-549302.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-atletico-madrid-diego-simeone-heureux-de-revoir-antoine-griezmann-549302.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=96f3a13d0028e9aa",
+    "published": "2026-12-15T17:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/hq6mg1h8M5jjNMEfN/x480",
+    "source_image": "https://s1.dmcdn.net/v/hq6mg1h8M5jjNMEfN/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50769650",
+      "url": "https://www.espn.com/video/clip/_/id/50769650/atletico-madrid-valencia-draw-2-2",
+      "published": "2026-12-13T17:33:33Z",
+      "score": 0.2,
+      "matched_terms": [
+        "atletico",
+        "madrid"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Valencia"
+      ],
+      "athletes": [
+        "Alejandro Grimaldo",
+        "Arnaut Danjuma",
+        "Copete",
+        "José Gayà",
+        "Pablo Barrios",
+        "Umar Sadiq"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "37c74fa886791354",
+    "title": "Barça : « Je ne voulais plus sortir de chez moi », Samuel Umtiti se livre sur ses moments compliqués en Catalogne",
+    "summary": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
+    "summary_short": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
+    "content": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
+    "paragraphs": [
+      "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons."
+    ],
+    "key_points": [
+      "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons."
+    ],
+    "telegram_summary": "Après avoir sacrifié une partie de sa santé pendant le Mondial 2018, Samuel Umtiti a évoqué la période difficile qu’il a vécue physiquement et psychologiquement au Barça, où il est resté sept saisons.",
+    "link": "https://www.onzemondial.com/fc-barcelone/barca---je-ne-voulais-plus-sortir-de-chez-moi---samuel-umtiti-se-livre-sur-ses-moments-compliques-en-catalogne-1015485",
+    "source_url": "https://www.onzemondial.com/fc-barcelone/barca---je-ne-voulais-plus-sortir-de-chez-moi---samuel-umtiti-se-livre-sur-ses-moments-compliques-en-catalogne-1015485",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=37c74fa886791354",
+    "published": "2026-12-15T17:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015485/412668/1200-L-bara-je-ne-voulais-plus-sortir-de-chez-moi-samuel-umtiti-se-livre-sur-ses-moments-compliqus-en-catalogne.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015485/412668/1200-L-bara-je-ne-voulais-plus-sortir-de-chez-moi-samuel-umtiti-se-livre-sur-ses-moments-compliqus-en-catalogne.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "dd596a12f99a3942",
+    "title": "PSG : Luis Enrique se plaît au Qatar",
+    "summary": "À la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, Luis Enrique a évoqué son attachement au Qatar. L’entraîneur du PSG a retrouvé un pays qu’il connaît bien, puisqu’il y (…)",
+    "summary_short": "À la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, Luis Enrique a évoqué son attachement au Qatar. L’entraîneur du PSG a retrouvé un pays qu’il connaît bien, puisqu’il y (…)",
+    "content": "À la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, Luis Enrique a évoqué son attachement au Qatar. L’entraîneur du PSG a retrouvé un pays qu’il connaît bien, puisqu’il y (…)",
+    "paragraphs": [
+      "À la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, Luis Enrique a évoqué son attachement au Qatar. L’entraîneur du PSG a retrouvé un pays qu’il connaît bien, puisqu’il y (…)"
+    ],
+    "key_points": [
+      "À la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, Luis Enrique a évoqué son attachement au Qatar.",
+      "L’entraîneur du PSG a retrouvé un pays qu’il connaît bien, puisqu’il y (…)"
+    ],
+    "telegram_summary": "À la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns, Luis Enrique a évoqué son attachement au Qatar. L’entraîneur du PSG a retrouvé un pays qu’il connaît bien, puisqu’il y (…)",
+    "link": "https://www.footmercato.net/a4606118582849959893-psg-luis-enrique-se-plait-au-qatar",
+    "source_url": "https://www.footmercato.net/a4606118582849959893-psg-luis-enrique-se-plait-au-qatar",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd596a12f99a3942",
+    "published": "2026-12-15T17:24:25+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine317328-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.286,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "e27a4f84a55dd5ac",
     "title": "OM : le montant dérisoire de la clause libératoire d'Højbjerg dévoilé",
     "summary": "Une clause libératoire d'un million d'euros seulement pourrait permettre à Pierre-Emile Højbjerg de quitter l'OM dès l'été 2027.",
@@ -934,8 +1065,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c3702l1rr5k0o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4d51dfe1475be7f",
     "published": "2026-12-15T16:58:53+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e95/live/a6320980-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1e95/live/a6320980-f8a7-11f1-94a5-a7bbb50a8a75.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5d71/live/007161d0-f8ac-11f1-94a5-a7bbb50a8a75.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1104,7 +1235,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1402,7 +1533,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1703,7 +1834,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1935,7 +2066,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2081,40 +2212,6 @@
     "quality_score": 88
   },
   {
-    "slug": "8e12d28a4c3809a0",
-    "title": "Équipe de France : le témoignage fort de Samuel Umtiti sur le Mondial 2018",
-    "summary": "Aujourd’hui consultant, Samuel Umtiti est revenu avec une émotion rare sur le tournant de sa carrière lors de son passage dans le podcast El Camino de Mario, animé par l’ancien joueur Mario Suárez. (…)",
-    "summary_short": "Aujourd’hui consultant, Samuel Umtiti est revenu avec une émotion rare sur le tournant de sa carrière lors de son passage dans le podcast El Camino de Mario, animé par l’ancien joueur Mario Suárez. (…)",
-    "content": "Aujourd’hui consultant, Samuel Umtiti est revenu avec une émotion rare sur le tournant de sa carrière lors de son passage dans le podcast El Camino de Mario, animé par l’ancien joueur Mario Suárez. (…)",
-    "paragraphs": [
-      "Aujourd’hui consultant, Samuel Umtiti est revenu avec une émotion rare sur le tournant de sa carrière lors de son passage dans le podcast El Camino de Mario, animé par l’ancien joueur Mario Suárez. (…)"
-    ],
-    "key_points": [
-      "Aujourd’hui consultant, Samuel Umtiti est revenu avec une émotion rare sur le tournant de sa carrière lors de son passage dans le podcast El Camino de Mario, animé par l’ancien joueur Mario Suárez. (…)"
-    ],
-    "telegram_summary": "Aujourd’hui consultant, Samuel Umtiti est revenu avec une émotion rare sur le tournant de sa carrière lors de son passage dans le podcast El Camino de Mario, animé par l’ancien joueur Mario Suárez. (…)",
-    "link": "https://www.footmercato.net/a130831783165189606-equipe-de-france-le-temoignage-fort-de-samuel-umtiti-sur-le-mondial-2018",
-    "source_url": "https://www.footmercato.net/a130831783165189606-equipe-de-france-le-temoignage-fort-de-samuel-umtiti-sur-le-mondial-2018",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8e12d28a4c3809a0",
-    "published": "2026-12-15T13:26:26+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/umtiti-cdm-2026.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/umtiti-cdm-2026.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "9774e674c2645262",
     "title": "Barça, Real Madrid : pour régner sur 2026, l'exploit fou que doit réaliser Mbappé pour battre Raphinha",
     "summary": "Pour terminer meilleur buteur de l'année 2026, Kylian Mbappé va devoir s'employer dans la dernière ligne droite de la saison.",
@@ -2168,7 +2265,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
+      "checked_at": "2026-12-15T17:40:03.216893+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2209,67 +2306,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1dbb440c22e7491e",
-    "title": "'Liability' Fernandes among those who should not be at Man Utd - Rooney",
-    "summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-    "summary_short": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-    "content": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-    "paragraphs": [
-      "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
-    ],
-    "key_points": [
-      "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club."
-    ],
-    "telegram_summary": "Former Manchester United forward Wayne Rooney says captain Bruno Fernandes, Marcus Rashford, Luke Shaw and Harry Maguire should not still be at the club.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmn90r30nj5wo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1dbb440c22e7491e",
-    "published": "2026-12-15T12:55:52+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3a25/live/6b439a00-f884-11f1-9aef-8f395e25563d.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50788015",
-      "url": "https://www.espn.com/soccer/story/_/id/50788015/wayne-rooney-man-united-bruno-fernandes",
-      "published": "2026-12-15T11:28:31Z",
-      "score": 0.273,
-      "matched_terms": [
-        "fernandes",
-        "liability",
-        "rooney"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [
-        "Bruno Fernandes"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-15T17:10:25.494442+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
