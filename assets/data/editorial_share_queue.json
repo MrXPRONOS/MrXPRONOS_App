@@ -1,5 +1,1139 @@
 [
   {
+    "id": "b2973469bd1fd2cd3b578156",
+    "kind": "news",
+    "title": "RDC : Félix Tshisekedi relance l’appel au dialogue national",
+    "url": "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+    "source_date": "2026-12-14T23:13:51+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "294675f114de0fcd7d5a3730",
+    "kind": "news",
+    "title": "Mercato - Real Madrid : \"Non\"... Mourinho ferme la porte à un départ de l'un de ses joueurs",
+    "url": "https://www.onzemondial.com/liga/mercato-real-madrid-non-mourinho-ferme-la-porte-a-un-depart-de-lun-de-ses-joueurs-1015324",
+    "source_date": "2026-12-14T22:56:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d1ed0f28b1b747db4228c0b1",
+    "kind": "news",
+    "title": "Mercato - OL : Lyon passe à l'action pour une pépite du Barça !",
+    "url": "https://www.onzemondial.com/transferts/mercato-ol-lyon-passe-a-laction-pour-une-pepite-du-barca-1015369",
+    "source_date": "2026-12-14T22:33:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "bc4392954f2bba9457382839",
+    "kind": "news",
+    "title": "PSG : Jérôme Rothen critique la méthode Luis Enrique",
+    "url": "https://www.footmercato.net/a7207687413661212286-psg-jerome-rothen-critique-la-methode-luis-enrique",
+    "source_date": "2026-12-14T22:21:29+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e7ef46169680a7fcb8188487",
+    "kind": "news",
+    "title": "PL : Hull City fait chuter Tottenham et grimpe à la 6e place",
+    "url": "https://www.footmercato.net/a865992704965391707-pl-hull-city-fait-chuter-tottenham-et-grimpe-a-la-6e-place",
+    "source_date": "2026-12-14T21:57:22+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9a4141a3493aa5ad9fd80e85",
+    "kind": "news",
+    "title": "Serie A : la Juventus battue à domicile par Monza",
+    "url": "https://www.footmercato.net/a8708282262463437617-serie-a-la-juventus-battue-a-domicile-par-monza",
+    "source_date": "2026-12-14T21:39:52+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "fc72d7b01b5f3c0b75e42b87",
+    "kind": "news",
+    "title": "« On n’a jamais eu de relation » : Pape Thiaw met à plat ses rapports avec Patrick Vieira",
+    "url": "https://www.onzemondial.com/can/-on-n-a-jamais-eu-de-relation---pape-thiaw-met-a-plat-ses-rapports-avec-patrick-vieira-1015360",
+    "source_date": "2026-12-14T21:29:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "042c5a2457cc0b006ae3223f",
+    "kind": "news",
+    "title": "Une entreprise a eu le temps de vendre près de 33 millions de pizzas le temps d’un triste record de MU",
+    "url": "https://www.footmercato.net/a5255283273923104435-une-entreprise-a-eu-le-temps-de-vendre-pres-de-33-millions-de-pizzas-le-temps-dun-triste-record-de-mu",
+    "source_date": "2026-12-14T20:13:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ec1b604639e6b5cf7b177074",
+    "kind": "news",
+    "title": "OM, Algérie : les chiffres de fou de Gouiri, devant Mahrez mais juste derrière Slimani",
+    "url": "https://www.onzemondial.com/om/om--algerie--les-chiffres-de-fou-de-gouiri--devant-mahrez-mais-juste-derriere-slimani-1015326",
+    "source_date": "2026-12-14T19:29:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "997b28cef7f87c2e7cc99338",
+    "kind": "news",
+    "title": "Manchester City : Enzo Maresca assure avoir une bonne relation avec Rayan Cherki",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-enzo-maresca-assure-avoir-une-bonne-relation-avec-rayan-cherki-549128.html",
+    "source_date": "2026-12-14T19:15:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "72ef4bae6e62b94499e13ea9",
+    "kind": "news",
+    "title": "Manchester United peut-il vraiment être relégué en fin de saison ?",
+    "url": "https://www.footmercato.net/a9168485256267530765-manchester-united-peut-il-vraiment-etre-relegue-en-fin-de-saison",
+    "source_date": "2026-12-14T19:01:53+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c2d2a05a53f57b36af2f699b",
+    "kind": "news",
+    "title": "Arbitrage : Arabie saoudite, soupçons de favoritisme… Clément Turpin plus que jamais dans la tourmente",
+    "url": "https://www.onzemondial.com/ligue-1/arbitrage-arabie-saoudite-soupcons-de-favoritisme-clement-turpin-plus-que-jamais-dans-la-tourmente-1015373",
+    "source_date": "2026-12-14T19:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "36698a186f3ad88d3c264b69",
+    "kind": "news",
+    "title": "Serie A : l'incroyable coup de gueule d'Allegri contre les médias après le choc Naples-Milan",
+    "url": "https://www.onzemondial.com/serie-a/serie-a--l-incroyable-coup-de-gueule-d-allegri-contre-les-medias-apres-le-choc-naples-milan-1015321",
+    "source_date": "2026-12-14T18:29:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ff8417ae58e64ec5c5a11826",
+    "kind": "news",
+    "title": "Walid Regragui, l'ancien sélectionneur du Maroc, nommé entraîneur du Stade Rennais",
+    "url": "https://www.franceinfo.fr/sports/foot/walid-regragui-l-ancien-selectionneur-du-maroc-nomme-entraineur-du-stade-rennais_8328492.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-14T17:33:31+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ec0fbf6e5c3eed8805065683",
+    "kind": "news",
+    "title": "Du Maroc au Stade rennais : Walid Regragui va retrouver un banc",
+    "url": "https://www.france24.com/fr/sports/20261214-maroc-stade-rennais-walid-regragui-va-retrouver-banc-football",
+    "source_date": "2026-12-14T12:51:17+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "ba514572bf7e2033d9e03f54",
+    "kind": "news",
+    "title": "Football: l'ex-sélectionneur marocain Walid Regragui nommé entraîneur de Rennes",
+    "url": "https://www.rfi.fr/fr/sports/20261214-football-l-ex-s%C3%A9lectionneur-marocain-walid-regragui-nomm%C3%A9-nouvel-entra%C3%AEneur-rennes",
+    "source_date": "2026-12-14T09:50:03+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "002d59c6673eb130ec2a6640",
+    "kind": "news",
+    "title": "Ligue 1 : Marseille domine Lyon et consolide sa deuxième place",
+    "url": "https://www.france24.com/fr/%C3%A9missions/sports/20261214-ligue-1-marseille-domine-lyon-et-consolide-sa-deuxi%C3%A8me-place",
+    "source_date": "2026-12-14T09:23:35+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "cdcca4cd8b5f98c32dbc13dd",
+    "kind": "news",
+    "title": "RC Lens : 56 % de victoires… Florian Sotoca, le porte-bonheur des Sang et Or",
+    "url": "https://www.onzemondial.com/rc-lens-56-%-de-victoires-florian-sotoca-le-porte-bonheur-des-sang-et-or-1015338",
+    "source_date": "2026-12-15T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9049f59f001d740b6e527d4f",
+    "kind": "news",
+    "title": "Noël : Pourquoi les footballeurs ne cèdent-ils pas aux sirènes du Secret Santa ?",
+    "url": "https://www.sofoot.com/articles/noel-pourquoi-les-footballeurs-ne-cedent-ils-pas-aux-sirenes-du-secret-santa",
+    "source_date": "2026-12-15T05:00:43+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9dccae36a2300059c072358c",
+    "kind": "news",
+    "title": "Coupe intercontinentale : Avec l’instauration du vainqueur de la Ligue des champions en finale, la compétition revêt-elle un quelconque intérêt ?",
+    "url": "https://www.sofoot.com/articles/coupe-intercontinentale-avec-linstauration-du-vainqueur-de-la-ligue-des-champions-en-finale-la-competition-revet-elle-un-quelconque-interet",
+    "source_date": "2026-12-15T05:00:17+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "460fc5bf24a2fef9cf8f75a1",
+    "kind": "news",
+    "title": "Saragosse-FC Barcelone : chaîne TV, streaming… À quelle heure et où suivre ce 16ème de finale de Coupe du Roi ?",
+    "url": "https://www.onzemondial.com/liga/saragosse-fc-barcelone-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-16eme-de-finale-de-coupe-du-roi-1015295",
+    "source_date": "2026-12-15T05:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "67e8134b4c86656de92b29b6",
+    "kind": "news",
+    "title": "De Zerbi's January dilemma as Tottenham striker problems laid bare",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmlyjld7l890o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T23:43:46+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "96342f113138ecf615c55cf9",
+    "kind": "news",
+    "title": "PSG rival Arsenal for Nusa - Tuesday's gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cw5y1merldkvo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T23:25:21+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "7004d71dcb918fc47a08570b",
+    "kind": "news",
+    "title": "A 'weird' and 'chaotic' Premier League - low quality or harder than ever?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cmkg5wwpe4z8o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T23:10:23+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "aab691dcfaa5dcff282c4e49",
+    "kind": "news",
+    "title": "Two big mistakes cost Spurs in defeat by Hull - De Zerbi",
+    "url": "https://www.bbc.co.uk/sport/football/videos/cmkg5xp2r0wxo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T23:06:09+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "6843e34d3c8e5038b1f923b7",
+    "kind": "news",
+    "title": "Who has made Troy's Premier League team of the week?",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c64gnvvz0j12o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T23:05:20+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "3c9508a731aecbc086b863d6",
+    "kind": "news",
+    "title": "Scottish Women's Football reported to Uefa over handling of bullying claims at club",
+    "url": "https://www.bbc.co.uk/news/articles/ckvg2yp69y56o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T22:50:52+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1dd93717641ca4a2cda9f657",
+    "kind": "news",
+    "title": "Ligue 1 – On en sait plus sur l’attaque de Benoît Bastien envers Clément Turpin et Brice Parinet",
+    "url": "https://www.sofoot.com/breves/ligue-1-on-en-sait-plus-sur-lattaque-de-bastien-bastien-envers-clement-turpin",
+    "source_date": "2026-12-14T22:49:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "47780f839dc27719ffeccc4e",
+    "kind": "news",
+    "title": "\"Même pas le droit de nettoyer nos crampons\" : Patrice Evra détruit les joueurs de Manchester United !",
+    "url": "https://www.footmercato.net/a1549120902183305279-meme-pas-le-droit-de-nettoyer-nos-crampons-patrice-evra-detruit-les-joueurs-de-manchester-united",
+    "source_date": "2026-12-14T22:49:27+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "6b70701e0de578e6e673b792",
+    "kind": "news",
+    "title": "Hull punish Spurs' early errors to extend unbeaten run",
+    "url": "https://www.bbc.co.uk/sport/football/videos/c98r7440xzgyo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T22:32:57+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0d56d565ec4714069d0975dc",
+    "kind": "news",
+    "title": "Al Nassr : Jorge Mendes : \"Avec 1 000 buts, Cristiano Ronaldo sera le plus grand joueur de l'histoire\"",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-jorge-mendes-avec-1-000-buts-cristiano-ronaldo-sera-le-plus-grand-joueur-de-l-histoire-549174.html",
+    "source_date": "2026-12-14T22:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f5ddd51f10da43b50f953eba",
+    "kind": "news",
+    "title": "Barça : Koundé redevient à la mode",
+    "url": "https://m.maxifoot.fr/football/article-66868.htm",
+    "source_date": "2026-12-14T22:17:52+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4c78596ae950a9e29e4be2d1",
+    "kind": "news",
+    "title": "PSG : Jérôme Rothen s'en prend à Luis Enrique et au PSG !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-s-en-prend-a-luis-enrique-et-au-psg-549177.html",
+    "source_date": "2026-12-14T22:15:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d00cfb30ed0e12fed18ef28f",
+    "kind": "news",
+    "title": "Coupe Intercontinentale 2026 : qui est le Mamelodi Sundowns, futur adversaire du PSG",
+    "url": "https://www.footmercato.net/a3360779498655016868-coupe-intercontinentale-2026-qui-est-le-mamelodi-sundowns-futur-adversaire-du-psg",
+    "source_date": "2026-12-14T22:02:03+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0a11ce735d087917de10e332",
+    "kind": "news",
+    "title": "Ligue 1 : 800 millions d’euros de chiffre d’affaires, le PSG soigne sa santé financière",
+    "url": "https://www.onzemondial.com/psg/ligue-1--800-millions-d-euros-de-chiffre-d-affaires--le-psg-soigne-sa-sante-financiere-1015365",
+    "source_date": "2026-12-14T22:02:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "22f73d6088034c19a1d9b58d",
+    "kind": "news",
+    "title": "'Brain team & the professor' - how Hull City are defying the odds",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cvkg50wd413ko?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-14T22:00:38+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b4cf1e0b9cb8ee12976f210d",
+    "kind": "news",
+    "title": "Mercato Monaco : Signature imminente pour le nouveau contrat de Paris Brunner !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-signature-imminente-pour-le-nouveau-contrat-de-paris-brunner-549176.html",
+    "source_date": "2026-12-14T21:58:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c29f1e0a94ba8408bba69554",
+    "kind": "news",
+    "title": "Serie A – Monza crée la sensation en renversant la Juventus",
+    "url": "https://www.sofoot.com/breves/serie-a-monza-cree-la-sensation-en-renversant-la-juventus",
+    "source_date": "2026-12-14T21:42:04+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a29a6ff12734367e5336c16b",
+    "kind": "news",
+    "title": "Ligue 2 : pas de vainqueur entre Sochaux et Montpellier",
+    "url": "https://www.footmercato.net/a1333550177807209789-ligue-2-pas-de-vainqueur-entre-sochaux-et-montpellier",
+    "source_date": "2026-12-14T21:38:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9f5741e371dc92f29f5cd5b5",
+    "kind": "news",
+    "title": "Ligue 2 : Sochaux et Montpellier se quittent dos à dos après une rencontre fermée",
+    "url": "https://www.onzemondial.com/ligue-2/ligue-2-sochaux-et-montpellier-se-quittent-dos-a-dos-apres-une-rencontre-fermee-1015377",
+    "source_date": "2026-12-14T21:38:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "42c07addb885a110ea3866ea",
+    "kind": "news",
+    "title": "Ligue 2 : Les notes de FC Sochaux-Montbéliard - MHSC : tenu en échec, Montpellier rate le podium !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-les-notes-de-fc-sochaux-montbeliard-mhsc-tenu-en-echec-montpellier-rate-le-podium-549171.html",
+    "source_date": "2026-12-14T21:35:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "964dbd004408b2d2bd25786b",
+    "kind": "news",
+    "title": "Ligue 1 : Scandale dans l'arbitrage français : la vidéo des propos chocs de Benoît Bastien contre Clément Turpin !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-scandale-dans-l-arbitrage-francais-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-549170.html",
+    "source_date": "2026-12-14T21:25:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4c8e170fc52f0cdfecf5c9c2",
+    "kind": "news",
+    "title": "Le classement des top buteurs européens",
+    "url": "https://www.footmercato.net/a1545287527968971058-le-classement-des-top-buteurs-europeens",
+    "source_date": "2026-12-14T21:18:24+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "3e55c29b33eb13d4cb2934ac",
+    "kind": "news",
+    "title": "L’AS Monaco va blinder Paris Brunner",
+    "url": "https://www.footmercato.net/a42073560023503155-las-monaco-va-blinder-paris-brunner",
+    "source_date": "2026-12-14T21:11:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "073594effce11501f3ec3385",
+    "kind": "news",
+    "title": "Manchester City : le geste magnifique de Rayan Cherki envers des enfants malades",
+    "url": "https://www.onzemondial.com/manchester-city-le-geste-magnifique-de-rayan-cherki-envers-des-enfants-malades-1015343",
+    "source_date": "2026-12-14T21:01:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "30d3e179e22c663cf2a9f835",
+    "kind": "news",
+    "title": "Un vainqueur de l’Euro 2021 prend sa retraite",
+    "url": "https://www.footmercato.net/a5884308324413686497-un-vainqueur-de-leuro-2021-prend-sa-retraite",
+    "source_date": "2026-12-14T20:51:27+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4141a1125bf1b0614c73bd90",
+    "kind": "news",
+    "title": "Droits TV : le Sénat a toujours la LFP dans le viseur après l’attribution de la Ligue 1 à beIN SPORTS",
+    "url": "https://www.onzemondial.com/ligue-1/droits-tv--le-senat-a-toujours-la-lfp-dans-le-viseur-apres-l-attribution-de-la-ligue-1-a-bein-sports-1015346",
+    "source_date": "2026-12-14T20:31:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a42a8a920811e1f0dd76f6bc",
+    "kind": "news",
+    "title": "« C’est comme ça que Turpin en achète certains » : la vidéo des propos chocs de Benoît Bastien contre Clément Turpin fait scandale !",
+    "url": "https://www.footmercato.net/a5807265265692544597-cest-comme-ca-que-turpin-en-achete-certains-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-fait-scandale",
+    "source_date": "2026-12-14T20:30:31+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b3017008e918f516adade947",
+    "kind": "news",
+    "title": "Le nouveau projet fou de Florentino Pérez, qui veut une Super League … en Espagne",
+    "url": "https://www.onzemondial.com/real-madrid/le-nouveau-projet-fou-de-florentino-perez--qui-veut-une-super-league-en-espagne-1015341",
+    "source_date": "2026-12-14T20:02:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b877b9ffb099b1c8d81d67fb",
+    "kind": "news",
+    "title": "Mercato : malgré son déclin, Romelu Lukaku pourrait bien affoler le marché",
+    "url": "https://www.footmercato.net/a4929535369365840311-mercato-malgre-son-declin-romelu-lukaku-pourrait-bien-affoler-le-marche",
+    "source_date": "2026-12-14T20:01:57+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "eeb392c2c8946cc099b1282c",
+    "kind": "news",
+    "title": "Mercato : le PSG fait le tri, une piste se détache",
+    "url": "https://m.maxifoot.fr/football/article-66867.htm",
+    "source_date": "2026-12-14T19:49:42+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "82608a7637d70e6ae0c10b8b",
+    "kind": "news",
+    "title": "Vente OM : La somme colossale demandée par Frank McCourt pour céder une partie de l'OM !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
+    "source_date": "2026-12-14T19:48:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c42bc3e9356cb625ae168f27",
+    "kind": "news",
+    "title": "Ballon d’Or : le coup de gueule de l’agent de Lamine Yamal",
+    "url": "https://www.footmercato.net/a2675155678046898299-ballon-dor-le-coup-de-gueule-de-lagent-de-lamine-yamal",
+    "source_date": "2026-12-14T19:45:59+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "8acb6d1cf60f35bfeadcbb00",
+    "kind": "news",
+    "title": "OM : L'énorme indemnité versée par Frank McCourt à Pablo Longoria !",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-enorme-indemnite-versee-par-frank-mccourt-a-pablo-longoria-549161.html",
+    "source_date": "2026-12-14T19:27:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-15T05:42:43.720500+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
     "id": "584e2bca46bd556c3db9d3b6",
     "kind": "news",
     "title": "OL : Khalis Merah garde un discours positif après la défaite de l'OL dans l'Olympico face à l'OM (vidéo)",
@@ -18,7 +1152,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f9ef3fa1eeed247277784231",
@@ -39,7 +1173,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2b39ff9be81836a89fd93b48",
@@ -60,7 +1194,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "24f7993c37f2976296a8859e",
@@ -81,7 +1215,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "77eca0d83c0ed948ebad8ae5",
@@ -102,7 +1236,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "63793ba90e60d92c7a8f1275",
@@ -123,7 +1257,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "dcae4f7e595021e9088e3fc4",
@@ -144,7 +1278,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "225197afe89619fe8da94e4e",
@@ -207,7 +1341,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "73e9034a0953a05424ff63c5",
@@ -228,7 +1362,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ef17e448b561858f6b9ac59c",
@@ -249,7 +1383,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "8ad9656ef482c65f87258eae",
@@ -270,7 +1404,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "17b96caff69f32823a268a7d",
@@ -291,7 +1425,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1d2ad52bd55bf880bf170d7f",
@@ -312,7 +1446,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "952de72da30b797dda217f67",
@@ -333,7 +1467,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "edd38b7545ae423f6b6403fb",
@@ -354,7 +1488,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2064576ab00aea6cedde441f",
@@ -375,7 +1509,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "fdbc9f3ad0bba36a88b9da22",
@@ -396,7 +1530,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9ec472b87330cce32503dc82",
@@ -417,7 +1551,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "24c8f3629049624dd9d2bad5",
@@ -438,7 +1572,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a65ba101121ba29938f222ae",
@@ -459,7 +1593,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "654fbb3ebfc365602ed05e63",
@@ -480,7 +1614,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d4ebaf0bb0d4bb0f33b49ab5",
@@ -501,7 +1635,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "eae2f72b6b3dc5f229d23925",
@@ -522,7 +1656,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2dbead507dd185c08ce3cea0",
@@ -543,7 +1677,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f7f720c097753b721f8977df",
@@ -564,7 +1698,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9c03c1661fe0293cbab15c61",
@@ -585,7 +1719,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9a3e238f9dd0061552ca798d",
@@ -606,7 +1740,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "42cd85c4bdd84c25f69454a9",
@@ -627,7 +1761,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "836bb8fa4d3af9a13a260d2d",
@@ -648,7 +1782,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5bb760636752500aa007ffe2",
@@ -669,7 +1803,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "efdf78d40eb8bf421154c140",
@@ -690,7 +1824,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "996ad40ad9f19aaf6d3cb4a9",
@@ -711,7 +1845,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "952b4517dd7cbe6444aad9aa",
@@ -732,7 +1866,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "60fc6dc6a87fbede38b1dd8c",
@@ -753,7 +1887,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b1e70b89a02a07d81c057fc4",
@@ -774,7 +1908,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "0105094af106e7835d373b89",
@@ -795,7 +1929,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e9e62b1510b50a5abe809400",
@@ -816,7 +1950,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "55bc3d422aa98911d652d230",
@@ -837,7 +1971,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "cc132230e473052593c3b94e",
@@ -858,7 +1992,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b459bc58f596ea84cbd08477",
@@ -879,7 +2013,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "03d0237403f7659fa7297b85",
@@ -900,7 +2034,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5ee84e1a7a71f9be71bff611",
@@ -921,7 +2055,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "854c7adc6a88fa2f57d9899a",
@@ -942,7 +2076,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "83b50e4e0953152d43febf30",
@@ -963,7 +2097,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5cdc61753c963837e81e8756",
@@ -984,7 +2118,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e0113a51f85a2e7eb21403ba",
@@ -1005,7 +2139,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "57223fa99182b520273ecf67",
@@ -1026,7 +2160,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b4ac949ca32eaf7c531be26d",
@@ -2098,7 +3232,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ef4fc7a13b64a46e6fcd963c",
@@ -2371,7 +3505,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d115f95db12ded7a9e93546a",
@@ -2455,7 +3589,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9207174354a6a5b7253b6d43",
@@ -2476,7 +3610,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6f4bcc48960132e3c03c80e2",
@@ -2497,7 +3631,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f38593f934abd9af13704696",
@@ -2518,7 +3652,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "abf86b221aaa82a7bbe76663",
@@ -2539,7 +3673,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "6c6889b572b29d830e4d3bfe",
