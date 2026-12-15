@@ -89,7 +89,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -181,7 +181,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -416,7 +416,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -788,7 +788,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1091,7 +1091,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1149,7 +1149,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1365,63 +1365,6 @@
     "quality_score": 78
   },
   {
-    "slug": "cc48f2fc8b874fb4",
-    "title": "PSG : Jérôme Rothen s'en prend à Luis Enrique et au PSG !",
-    "summary": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
-    "summary_short": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
-    "content": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
-    "paragraphs": [
-      "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique."
-    ],
-    "key_points": [
-      "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique."
-    ],
-    "telegram_summary": "Jérôme Rothen, le célèbre consultant de RMC, s'en est pris au PSG et à son entraîneur, Luis Enrique.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-s-en-prend-a-luis-enrique-et-au-psg-549177.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-jerome-rothen-s-en-prend-a-luis-enrique-et-au-psg-549177.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cc48f2fc8b874fb4",
-    "published": "2026-12-14T22:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143942-4299.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143942-4299.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.25,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-15T03:40:35.248188+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "ed9ee7824596bb96",
     "title": "Coupe Intercontinentale 2026 : qui est le Mamelodi Sundowns, futur adversaire du PSG",
     "summary": "A Doha, le PSG retrouvera le Mamelodi Sundowns en finale de la Coupe Intercontinentale 2026. Présentation d’un géant sud-africain, habitué aux titres et porté par une forte identité de jeu qui (…)",
@@ -1526,40 +1469,6 @@
     "quality_score": 85
   },
   {
-    "slug": "8685a0fe426e4322",
-    "title": "Mercato Monaco : Signature imminente pour le nouveau contrat de Paris Brunner !",
-    "summary": "L'AS Monaco a décidé de miser sur la continuité avec Paris Brunner.",
-    "summary_short": "L'AS Monaco a décidé de miser sur la continuité avec Paris Brunner.",
-    "content": "L'AS Monaco a décidé de miser sur la continuité avec Paris Brunner.",
-    "paragraphs": [
-      "L'AS Monaco a décidé de miser sur la continuité avec Paris Brunner."
-    ],
-    "key_points": [
-      "L'AS Monaco a décidé de miser sur la continuité avec Paris Brunner."
-    ],
-    "telegram_summary": "L'AS Monaco a décidé de miser sur la continuité avec Paris Brunner.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-signature-imminente-pour-le-nouveau-contrat-de-paris-brunner-549176.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-signature-imminente-pour-le-nouveau-contrat-de-paris-brunner-549176.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8685a0fe426e4322",
-    "published": "2026-12-14T21:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260918223509-7538.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260918223509-7538.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "5f0abed0b462d87d",
     "title": "Serie A – Monza crée la sensation en renversant la Juventus",
     "summary": "Surprise !",
@@ -1659,74 +1568,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "0f4de21f2e64b976",
-    "title": "Ligue 2 : Les notes de FC Sochaux-Montbéliard - MHSC : tenu en échec, Montpellier rate le podium !",
-    "summary": "Le FC Sochaux-Montbéliard et le MHSC se sont quittés sur un match nul (0-0), ce lundi 14 décembre, en clôture de la 15e journée de Ligue 2.",
-    "summary_short": "Le FC Sochaux-Montbéliard et le MHSC se sont quittés sur un match nul (0-0), ce lundi 14 décembre, en clôture de la 15e journée de Ligue 2.",
-    "content": "Le FC Sochaux-Montbéliard et le MHSC se sont quittés sur un match nul (0-0), ce lundi 14 décembre, en clôture de la 15e journée de Ligue 2.",
-    "paragraphs": [
-      "Le FC Sochaux-Montbéliard et le MHSC se sont quittés sur un match nul (0-0), ce lundi 14 décembre, en clôture de la 15e journée de Ligue 2."
-    ],
-    "key_points": [
-      "Le FC Sochaux-Montbéliard et le MHSC se sont quittés sur un match nul (0-0), ce lundi 14 décembre, en clôture de la 15e journée de Ligue 2."
-    ],
-    "telegram_summary": "Le FC Sochaux-Montbéliard et le MHSC se sont quittés sur un match nul (0-0), ce lundi 14 décembre, en clôture de la 15e journée de Ligue 2.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-les-notes-de-fc-sochaux-montbeliard-mhsc-tenu-en-echec-montpellier-rate-le-podium-549171.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-les-notes-de-fc-sochaux-montbeliard-mhsc-tenu-en-echec-montpellier-rate-le-podium-549171.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0f4de21f2e64b976",
-    "published": "2026-12-14T21:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261214222440-5641.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261214222440-5641.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9d7b6f33bd8b37c8",
-    "title": "Ligue 1 : Scandale dans l'arbitrage français : la vidéo des propos chocs de Benoît Bastien contre Clément Turpin !",
-    "summary": "Benoît Bastien, manager des arbitres professionnels, et Philippe Jeanne, instructeur-manager au sein de la direction de l'arbitrage, ont été enregistrés en train de tenir des propos virulents contre…",
-    "summary_short": "Benoît Bastien, manager des arbitres professionnels, et Philippe Jeanne, instructeur-manager au sein de la direction de l'arbitrage, ont été enregistrés en train de tenir des propos virulents contre…",
-    "content": "Benoît Bastien, manager des arbitres professionnels, et Philippe Jeanne, instructeur-manager au sein de la direction de l'arbitrage, ont été enregistrés en train de tenir des propos virulents contre…",
-    "paragraphs": [
-      "Benoît Bastien, manager des arbitres professionnels, et Philippe Jeanne, instructeur-manager au sein de la direction de l'arbitrage, ont été enregistrés en train de tenir des propos virulents contre…"
-    ],
-    "key_points": [
-      "Benoît Bastien, manager des arbitres professionnels, et Philippe Jeanne, instructeur-manager au sein de la direction de l'arbitrage, ont été enregistrés en train de tenir des propos virulents contre…"
-    ],
-    "telegram_summary": "Benoît Bastien, manager des arbitres professionnels, et Philippe Jeanne, instructeur-manager au sein de la direction de l'arbitrage, ont été enregistrés en train de tenir des propos virulents contre…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-scandale-dans-l-arbitrage-francais-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-549170.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-scandale-dans-l-arbitrage-francais-la-video-des-propos-chocs-de-benoit-bastien-contre-clement-turpin-549170.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d7b6f33bd8b37c8",
-    "published": "2026-12-14T21:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2019/une/l1-20190422083327-2173.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2019/une/l1-20190422083327-2173.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "0a59f03698b8bdfa",
@@ -2041,40 +1882,6 @@
     "quality_score": 78
   },
   {
-    "slug": "cadb8c6ea9f397e7",
-    "title": "Vente OM : La somme colossale demandée par Frank McCourt pour céder une partie de l'OM !",
-    "summary": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "summary_short": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "content": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "paragraphs": [
-      "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir."
-    ],
-    "key_points": [
-      "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir."
-    ],
-    "telegram_summary": "Frank McCourt, le propriétaire américain de l'OM, chercherait un actionnaire minoritaire prêt à investir.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-vente-om-la-somme-colossale-demandee-par-frank-mccourt-pour-ceder-une-partie-de-l-om-549162.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cadb8c6ea9f397e7",
-    "published": "2026-12-14T19:48:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114241-3767.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114241-3767.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "f84643ac236f6459",
     "title": "Ballon d’Or : le coup de gueule de l’agent de Lamine Yamal",
     "summary": "Cette année encore, Lamine Yamal est reparti de la cérémonie du Ballon d’Or avec le trophée Kopa, pour la troisième année consécutive. Une petite déception pour la star du FC Barcelone, âgée de 19 (…)",
@@ -2108,40 +1915,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "90a1aa0d8a258e2d",
-    "title": "OM : L'énorme indemnité versée par Frank McCourt à Pablo Longoria !",
-    "summary": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "summary_short": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "content": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "paragraphs": [
-      "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe."
-    ],
-    "key_points": [
-      "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe."
-    ],
-    "telegram_summary": "La séparation entre Pablo Longoria et l'Olympique de Marseille s'est accompagnée d'une indemnité de départ conséquente, selon les informations de L'Équipe.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-l-enorme-indemnite-versee-par-frank-mccourt-a-pablo-longoria-549161.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-enorme-indemnite-versee-par-frank-mccourt-a-pablo-longoria-549161.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=90a1aa0d8a258e2d",
-    "published": "2026-12-14T19:27:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220930111740-5316.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220930111740-5316.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "cc7f0287fb470454",
@@ -2179,40 +1952,6 @@
     "quality_score": 92
   },
   {
-    "slug": "8a480ba05afaeaf3",
-    "title": "Ligue 2 : FC Sochaux-Montbéliard - MHSC : les compos officielles",
-    "summary": "Les compos officielles du match entre le FC Sochaux-Montbéliard et le MHSC (J15 L2).",
-    "summary_short": "Les compos officielles du match entre le FC Sochaux-Montbéliard et le MHSC (J15 L2).",
-    "content": "Les compos officielles du match entre le FC Sochaux-Montbéliard et le MHSC (J15 L2).",
-    "paragraphs": [
-      "Les compos officielles du match entre le FC Sochaux-Montbéliard et le MHSC (J15 L2)."
-    ],
-    "key_points": [
-      "Les compos officielles du match entre le FC Sochaux-Montbéliard et le MHSC (J15 L2)."
-    ],
-    "telegram_summary": "Les compos officielles du match entre le FC Sochaux-Montbéliard et le MHSC (J15 L2).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-fc-sochaux-montbeliard-mhsc-les-compos-officielles-549160.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-2-fc-sochaux-montbeliard-mhsc-les-compos-officielles-549160.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a480ba05afaeaf3",
-    "published": "2026-12-14T18:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261009210510-3385.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261009210510-3385.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "49d3df1ca4f36d1d",
     "title": "Un club allemand au cœur d’un scandale de blanchiment à 50 millions d’euros !",
     "summary": "Une affaire pour le moins incroyable secoue le football allemand. Deux dirigeants du GU-Türkischer SV Pforzheim, club évoluant en sixième division, sont jugés depuis jeudi au tribunal de Mannheim pour (…)",
@@ -2246,5 +1985,284 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "a90a85cc387733ab",
+    "title": "Charity renews calls for temporary concussion subs",
+    "summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "summary_short": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "content": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "paragraphs": [
+      "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes."
+    ],
+    "key_points": [
+      "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes."
+    ],
+    "telegram_summary": "Head injury charity Headway reiterates its call for football to introduce temporary concussion substitutes.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cvze7z958wpjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a90a85cc387733ab",
+    "published": "2026-12-14T18:33:28+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1d9f/live/b7a7a120-f7df-11f1-82c2-513f66e982ef.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "47b701330087d900",
+    "title": "« Je ne peux pas laisser passer ça sous silence » : clash inattendu entre João Félix et Daniel Podence en Saudi Pro League",
+    "summary": "Anciens coéquipiers en sélection, João Félix et Daniel Podence ont eu une altercation ce week-end en Saudi Pro League. Le deuxième reproche ainsi au premier de l’avoir insulté pendant la partie.",
+    "summary_short": "Anciens coéquipiers en sélection, João Félix et Daniel Podence ont eu une altercation ce week-end en Saudi Pro League. Le deuxième reproche ainsi au premier de l’avoir insulté pendant la partie.",
+    "content": "Anciens coéquipiers en sélection, João Félix et Daniel Podence ont eu une altercation ce week-end en Saudi Pro League. Le deuxième reproche ainsi au premier de l’avoir insulté pendant la partie.",
+    "paragraphs": [
+      "Anciens coéquipiers en sélection, João Félix et Daniel Podence ont eu une altercation ce week-end en Saudi Pro League. Le deuxième reproche ainsi au premier de l’avoir insulté pendant la partie."
+    ],
+    "key_points": [
+      "Anciens coéquipiers en sélection, João Félix et Daniel Podence ont eu une altercation ce week-end en Saudi Pro League.",
+      "Le deuxième reproche ainsi au premier de l’avoir insulté pendant la partie."
+    ],
+    "telegram_summary": "Anciens coéquipiers en sélection, João Félix et Daniel Podence ont eu une altercation ce week-end en Saudi Pro League. Le deuxième reproche ainsi au premier de l’avoir insulté pendant la partie.",
+    "link": "https://www.onzemondial.com/autres-championnats/je-ne-peux-pas-laisser-passer-ca-sous-silence-clash-inattendu-entre-joao-felix-et-daniel-podence-en-saudi-pro-league-1015306",
+    "source_url": "https://www.onzemondial.com/autres-championnats/je-ne-peux-pas-laisser-passer-ca-sous-silence-clash-inattendu-entre-joao-felix-et-daniel-podence-en-saudi-pro-league-1015306",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=47b701330087d900",
+    "published": "2026-12-14T18:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015306/412618/1200-L-.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015306/412618/1200-L-.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "70593e4ff9998897",
+    "title": "Mercato : un joueur de l'OL aurait pu signer à l'OM cet été",
+    "summary": "Un joueur de l'Olympique lyonnais aurait très bien pu porter les couleurs marseillaises cette saison. Mais la situation de l'OM a bien évidemment fait capoter le deal.",
+    "summary_short": "Un joueur de l'Olympique lyonnais aurait très bien pu porter les couleurs marseillaises cette saison. Mais la situation de l'OM a bien évidemment fait capoter le deal.",
+    "content": "Un joueur de l'Olympique lyonnais aurait très bien pu porter les couleurs marseillaises cette saison. Mais la situation de l'OM a bien évidemment fait capoter le deal.",
+    "paragraphs": [
+      "Un joueur de l'Olympique lyonnais aurait très bien pu porter les couleurs marseillaises cette saison. Mais la situation de l'OM a bien évidemment fait capoter le deal."
+    ],
+    "key_points": [
+      "Un joueur de l'Olympique lyonnais aurait très bien pu porter les couleurs marseillaises cette saison.",
+      "Mais la situation de l'OM a bien évidemment fait capoter le deal."
+    ],
+    "telegram_summary": "Un joueur de l'Olympique lyonnais aurait très bien pu porter les couleurs marseillaises cette saison. Mais la situation de l'OM a bien évidemment fait capoter le deal.",
+    "link": "https://www.onzemondial.com/transferts/mercato-un-joueur-de-lol-aurait-pu-signer-a-lom-cet-ete-1015320",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-un-joueur-de-lol-aurait-pu-signer-a-lom-cet-ete-1015320",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70593e4ff9998897",
+    "published": "2026-12-14T17:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015320/412622/1200-L-mercato-un-joueur-de-l-ol-aurait-pu-signer-l-om-cet-t.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015320/412622/1200-L-mercato-un-joueur-de-l-ol-aurait-pu-signer-l-om-cet-t.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "411640ce76b3ad2c",
+    "title": "Huit ans après, le Real Madrid trouve enfin un successeur à Cristiano Ronaldo",
+    "summary": "Buteur pour la première fois de la saison en championnat, Bernardo Silva a réalisé une performance qui n’avait plus été réussie à la Maison Blanche depuis plus de huit ans pour son pays.",
+    "summary_short": "Buteur pour la première fois de la saison en championnat, Bernardo Silva a réalisé une performance qui n’avait plus été réussie à la Maison Blanche depuis plus de huit ans pour son pays.",
+    "content": "Buteur pour la première fois de la saison en championnat, Bernardo Silva a réalisé une performance qui n’avait plus été réussie à la Maison Blanche depuis plus de huit ans pour son pays.",
+    "paragraphs": [
+      "Buteur pour la première fois de la saison en championnat, Bernardo Silva a réalisé une performance qui n’avait plus été réussie à la Maison Blanche depuis plus de huit ans pour son pays."
+    ],
+    "key_points": [
+      "Buteur pour la première fois de la saison en championnat, Bernardo Silva a réalisé une performance qui n’avait plus été réussie à la Maison Blanche depuis plus de huit ans pour son pays."
+    ],
+    "telegram_summary": "Buteur pour la première fois de la saison en championnat, Bernardo Silva a réalisé une performance qui n’avait plus été réussie à la Maison Blanche depuis plus de huit ans pour son pays.",
+    "link": "https://www.onzemondial.com/real-madrid/huit-ans-apres--le-real-madrid-trouve-enfin-un-successeur-a-cristiano-ronaldo-1015308",
+    "source_url": "https://www.onzemondial.com/real-madrid/huit-ans-apres--le-real-madrid-trouve-enfin-un-successeur-a-cristiano-ronaldo-1015308",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=411640ce76b3ad2c",
+    "published": "2026-12-14T16:58:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015308/412619/1200-L-huit-ans-aprs-le-real-madrid-trouve-enfin-un-successeur-cristiano-ronaldo.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015308/412619/1200-L-huit-ans-aprs-le-real-madrid-trouve-enfin-un-successeur-cristiano-ronaldo.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50075485",
+      "url": "https://www.espn.com/soccer/story/_/id/50075485/cristiano-ronaldo-long-history-rows-portugal-manchester-united-real-madrid-juventus-coaches",
+      "published": "2026-11-05T16:21:16Z",
+      "score": 0.267,
+      "matched_terms": [
+        "cristiano",
+        "madrid",
+        "real",
+        "ronaldo"
+      ],
+      "topics": [
+        "blog - the toe poke"
+      ],
+      "teams": [
+        "Al Nassr",
+        "Juventus",
+        "Manchester United",
+        "Portugal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Cristiano Ronaldo"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Italian Serie A",
+        "Saudi Pro League",
+        "Soccer",
+        "Spanish LALIGA",
+        "UEFA Nations League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T04:10:25.439437+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "67a0e06e59882777",
+    "title": "Ligue 1 : Les stats marquantes de la 14ème journée de L1",
+    "summary": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
+    "summary_short": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
+    "content": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
+    "paragraphs": [
+      "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…"
+    ],
+    "key_points": [
+      "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…"
+    ],
+    "telegram_summary": "Une journée de Ligue 1 riche en performances : Amine Gouiri brille, Luis Enrique franchit un cap, Florian Thauvin se rapproche de Messi, Estéban Lepaul affole les compteurs et les remplaçants du…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-stats-marquantes-de-la-14eme-journee-de-l1-549122.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-les-stats-marquantes-de-la-14eme-journee-de-l1-549122.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67a0e06e59882777",
+    "published": "2026-12-14T16:30:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hnuuI1h7zytX_3kak/x480",
+    "source_image": "https://s2.dmcdn.net/v/hnuuI1h7zytX_3kak/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "557b27ebc03cdc79",
+    "title": "Le PSG toujours candidat au titre en C1 malgré les blessures de Doué et Kvaratskhelia, une star du Barça en est persuadée",
+    "summary": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
+    "summary_short": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
+    "content": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
+    "paragraphs": [
+      "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines.",
+      "De quoi effriter un peu son statut de grand favori à la victoire finale."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain n'a pas été épargné par les blessures ces dernières semaines. De quoi effriter un peu son statut de grand favori à la victoire finale. Un joueur du Barça reste méfiant.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/le-psg-toujours-candidat-au-titre-en-c1-malgre-les-blessures-de-doue-et-kvaratskhelia-une-star-du-barca-en-est-persuadee-1015313",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/le-psg-toujours-candidat-au-titre-en-c1-malgre-les-blessures-de-doue-et-kvaratskhelia-une-star-du-barca-en-est-persuadee-1015313",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=557b27ebc03cdc79",
+    "published": "2026-12-14T16:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015313/412620/1200-L-le-psg-toujours-candidat-au-titre-en-c1-malgr-les-blessures-de-dou-et-kvaratskhelia-une-star-du-bara-en-est-persuade.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015313/412620/1200-L-le-psg-toujours-candidat-au-titre-en-c1-malgr-les-blessures-de-dou-et-kvaratskhelia-une-star-du-bara-en-est-persuade.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ee17475e3e3080f7",
+    "title": "Mercato : Guardiola, l'arme fatale du Barça face au Real pour Haaland ?",
+    "summary": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
+    "summary_short": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
+    "content": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
+    "paragraphs": [
+      "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !"
+    ],
+    "key_points": [
+      "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City.",
+      "Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !"
+    ],
+    "telegram_summary": "Erling Haaland fait la Une des rumeurs ces derniers mois suite aux possibles sanctions contre Manchester City. Le FC Barcelone serait bel et bien dans le coup pour tenter de le récupérer !",
+    "link": "https://www.onzemondial.com/transferts/mercato-guardiola-larme-fatale-du-barca-face-au-real-pour-haaland-1015304",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-guardiola-larme-fatale-du-barca-face-au-real-pour-haaland-1015304",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee17475e3e3080f7",
+    "published": "2026-12-14T16:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015304/412616/1200-L-mercato-guardiola-l-arme-fatale-du-bara-face-au-real-pour-haaland.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015304/412616/1200-L-mercato-guardiola-l-arme-fatale-du-bara-face-au-real-pour-haaland.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
