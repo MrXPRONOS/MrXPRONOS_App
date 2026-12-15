@@ -91,7 +91,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -406,40 +406,6 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "89d4b791821e361e",
-    "title": "Mercato Rennes : Loïc Désiré explique le choix Walid Regragui",
-    "summary": "Walid Regragui est désormais l'entraîneur du Stade Rennais et ce dernier a été présenté à la presse ce mardi accompagné de son directeur sportif, Loïc Désiré, qui a expliqué son choix d'avoir recruté…",
-    "summary_short": "Walid Regragui est désormais l'entraîneur du Stade Rennais et ce dernier a été présenté à la presse ce mardi accompagné de son directeur sportif, Loïc Désiré, qui a expliqué son choix d'avoir recruté…",
-    "content": "Walid Regragui est désormais l'entraîneur du Stade Rennais et ce dernier a été présenté à la presse ce mardi accompagné de son directeur sportif, Loïc Désiré, qui a expliqué son choix d'avoir recruté…",
-    "paragraphs": [
-      "Walid Regragui est désormais l'entraîneur du Stade Rennais et ce dernier a été présenté à la presse ce mardi accompagné de son directeur sportif, Loïc Désiré, qui a expliqué son choix d'avoir recruté…"
-    ],
-    "key_points": [
-      "Walid Regragui est désormais l'entraîneur du Stade Rennais et ce dernier a été présenté à la presse ce mardi accompagné de son directeur sportif, Loïc Désiré, qui a expliqué son choix d'avoir recruté…"
-    ],
-    "telegram_summary": "Walid Regragui est désormais l'entraîneur du Stade Rennais et ce dernier a été présenté à la presse ce mardi accompagné de son directeur sportif, Loïc Désiré, qui a expliqué son choix d'avoir recruté…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-loic-desire-explique-le-choix-walid-regragui-549224.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-loic-desire-explique-le-choix-walid-regragui-549224.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89d4b791821e361e",
-    "published": "2026-12-15T13:25:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hpvzI1h8J_njCExfi/x480",
-    "source_image": "https://s1.dmcdn.net/v/hpvzI1h8J_njCExfi/x480",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "57f7d4224a08595f",
@@ -817,6 +783,167 @@
     "quality_score": 90
   },
   {
+    "slug": "1cc5bc0e4ff44efa",
+    "title": "PSG : Luis Campos bien présent à Doha malgré son traitement médical",
+    "summary": "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)",
+    "summary_short": "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)",
+    "content": "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)",
+    "paragraphs": [
+      "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)"
+    ],
+    "key_points": [
+      "La séance parisienne a reçu une visite de marque à la veille de la finale.",
+      "Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)"
+    ],
+    "telegram_summary": "La séance parisienne a reçu une visite de marque à la veille de la finale. Comme souvent lors des grands rendez-vous disputés au Qatar, l’Émir Tamim ben Hamad Al Thani était présent pour assister à (…)",
+    "link": "https://www.footmercato.net/a6999058100458788743-psg-luis-campos-bien-present-a-doha-malgre-son-traitement-medical",
+    "source_url": "https://www.footmercato.net/a6999058100458788743-psg-luis-campos-bien-present-a-doha-malgre-son-traitement-medical",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cc5bc0e4ff44efa",
+    "published": "2026-12-15T18:25:10+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-17-6a1b50ee1a533.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-17-6a1b50ee1a533.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "77a7735d3a9be5ba",
+    "title": "Mercato : le PSG en bataille avec Arsenal pour Nusa !",
+    "summary": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
+    "summary_short": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
+    "content": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
+    "paragraphs": [
+      "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans..."
+    ],
+    "key_points": [
+      "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans..."
+    ],
+    "telegram_summary": "Désigné comme l'une des priorités du Paris Saint-Germain cet hiver, l'ailier du RB Leipzig Antonio Nusa figure aussi dans...",
+    "link": "https://m.maxifoot.fr/football/article-66876.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66876.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77a7735d3a9be5ba",
+    "published": "2026-12-15T18:19:32+00:00",
+    "image": "https://photo.maxifoot.fr/nusa-rb-leipzig-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/nusa-rb-leipzig-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "567b9ee81eee8b53",
+    "title": "PSG : Luis Enrique : \"Il n'y a pas de favori dans le football\"",
+    "summary": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
+    "summary_short": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
+    "content": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
+    "paragraphs": [
+      "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…"
+    ],
+    "key_points": [
+      "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…"
+    ],
+    "telegram_summary": "Surpris par la victoire des Mamelodi Sundowns au tour précédent face à Palmeiras, l'entraîneur du PSG Luis Enrique rappelle l'importance de ne pas se croire supérieur avant la finale de la Coupe…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-il-n-y-a-pas-de-favori-dans-le-football-549313.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-il-n-y-a-pas-de-favori-dans-le-football-549313.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=567b9ee81eee8b53",
+    "published": "2026-12-15T18:15:00+00:00",
+    "image": "https://s2.dmcdn.net/v/hqL8g1h8ODqryV8oD/x480",
+    "source_image": "https://s2.dmcdn.net/v/hqL8g1h8ODqryV8oD/x480",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.333,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "19b57f61b5a70bab",
+    "title": "Lamine Yamal est le joueur le plus côté de tous les temps !",
+    "summary": "Dans le dernier bilan de Transfermarkt, Lamine Yamal est le joueur le plus côté de tous les temps. Derrière, plusieurs stars actuelles montrent que le football a pris une autre dimension (…)",
+    "summary_short": "Dans le dernier bilan de Transfermarkt, Lamine Yamal est le joueur le plus côté de tous les temps. Derrière, plusieurs stars actuelles montrent que le football a pris une autre dimension (…)",
+    "content": "Dans le dernier bilan de Transfermarkt, Lamine Yamal est le joueur le plus côté de tous les temps. Derrière, plusieurs stars actuelles montrent que le football a pris une autre dimension (…)",
+    "paragraphs": [
+      "Dans le dernier bilan de Transfermarkt, Lamine Yamal est le joueur le plus côté de tous les temps. Derrière, plusieurs stars actuelles montrent que le football a pris une autre dimension (…)"
+    ],
+    "key_points": [
+      "Dans le dernier bilan de Transfermarkt, Lamine Yamal est le joueur le plus côté de tous les temps.",
+      "Derrière, plusieurs stars actuelles montrent que le football a pris une autre dimension (…)"
+    ],
+    "telegram_summary": "Dans le dernier bilan de Transfermarkt, Lamine Yamal est le joueur le plus côté de tous les temps. Derrière, plusieurs stars actuelles montrent que le football a pris une autre dimension (…)",
+    "link": "https://www.footmercato.net/a7731732129014635090-lamine-yamal-est-le-joueur-le-plus-cote-de-tous-les-temps",
+    "source_url": "https://www.footmercato.net/a7731732129014635090-lamine-yamal-est-le-joueur-le-plus-cote-de-tous-les-temps",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=19b57f61b5a70bab",
+    "published": "2026-12-15T18:12:14+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496397-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496397-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "344aa667cd046dd4",
     "title": "Barça : l'opération Haaland est lancée, les détails déjà dévoilés",
     "summary": "Le Barça ne veut pas perdre de temps et se tient prêt à agir pour Erling Haaland si jamais Manchester City venait à être lourdement sanctionné.",
@@ -972,7 +1099,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1071,7 +1198,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1163,7 +1290,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1426,7 +1553,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1724,7 +1851,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2025,7 +2152,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
+      "checked_at": "2026-12-15T18:40:01.846826+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2163,136 +2290,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Compétitions",
     "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9b4abeb6100d93c9",
-    "title": "Rennes : Yassir Zabiri de retour cet hiver grâce à Regragui, le dossier déjà tranché",
-    "summary": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
-    "summary_short": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
-    "content": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
-    "paragraphs": [
-      "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander."
-    ],
-    "key_points": [
-      "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander."
-    ],
-    "telegram_summary": "Pour sa présentation en tant que coach du Stade Rennais, Walid Regragui pourrait voir d'un bon oeil le retour précoce de Yassir Zabiri, prêté par le SRFC en Espagne et éblouissant avec Santander.",
-    "link": "https://www.onzemondial.com/ligue-1/rennes-yassir-zabiri-de-retour-cet-hiver-grace-a-regragui-le-dossier-deja-tranche-1015446",
-    "source_url": "https://www.onzemondial.com/ligue-1/rennes-yassir-zabiri-de-retour-cet-hiver-grace-a-regragui-le-dossier-deja-tranche-1015446",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9b4abeb6100d93c9",
-    "published": "2026-12-15T14:06:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015446/412655/1200-L-rennes-yassir-zabiri-de-retour-cet-hiver-grce-regragui-le-dossier-dj-tranch.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015446/412655/1200-L-rennes-yassir-zabiri-de-retour-cet-hiver-grce-regragui-le-dossier-dj-tranch.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "e3c87c12c68f248a",
-    "title": "Mauricio Pochettino a imposé 8 nouvelles règles de fer à Manchester United",
-    "summary": "Immédiatement confronté aux graves problèmes de sa nouvelle équipe, l’entraîneur argentin a décidé de serrer la vis. Il a ainsi imposé de nouvelles règles plus strictes pour tenter de sauver les Red (…)",
-    "summary_short": "Immédiatement confronté aux graves problèmes de sa nouvelle équipe, l’entraîneur argentin a décidé de serrer la vis. Il a ainsi imposé de nouvelles règles plus strictes pour tenter de sauver les Red (…)",
-    "content": "Immédiatement confronté aux graves problèmes de sa nouvelle équipe, l’entraîneur argentin a décidé de serrer la vis. Il a ainsi imposé de nouvelles règles plus strictes pour tenter de sauver les Red (…)",
-    "paragraphs": [
-      "Immédiatement confronté aux graves problèmes de sa nouvelle équipe, l’entraîneur argentin a décidé de serrer la vis. Il a ainsi imposé de nouvelles règles plus strictes pour tenter de sauver les Red (…)"
-    ],
-    "key_points": [
-      "Immédiatement confronté aux graves problèmes de sa nouvelle équipe, l’entraîneur argentin a décidé de serrer la vis.",
-      "Il a ainsi imposé de nouvelles règles plus strictes pour tenter de sauver les Red (…)"
-    ],
-    "telegram_summary": "Immédiatement confronté aux graves problèmes de sa nouvelle équipe, l’entraîneur argentin a décidé de serrer la vis. Il a ainsi imposé de nouvelles règles plus strictes pour tenter de sauver les Red (…)",
-    "link": "https://www.footmercato.net/a7491971267081508075-mauricio-pochettino-a-impose-8-nouvelles-regles-de-fer-a-manchester-united",
-    "source_url": "https://www.footmercato.net/a7491971267081508075-mauricio-pochettino-a-impose-8-nouvelles-regles-de-fer-a-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e3c87c12c68f248a",
-    "published": "2026-12-15T14:01:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50779420",
-      "url": "https://www.espn.com/soccer/story/_/id/50779420/mauricio-pochettino-double-training-sessions-manchester-united",
-      "published": "2026-12-14T14:30:59Z",
-      "score": 0.273,
-      "matched_terms": [
-        "mauricio",
-        "pochettino",
-        "united"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-15T18:10:20.839259+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "b33afbce40a30e07",
-    "title": "Miss France 2027 annonce vouloir rencontrer Cristiano Ronaldo",
-    "summary": "Sacrée Miss France 2027, Shana Mendes est une grande passionnée de football. Dans un entretien accordé à Paris Match, la nouvelle reine de beauté a notamment dévoilé son admiration pour Cristiano (…)",
-    "summary_short": "Sacrée Miss France 2027, Shana Mendes est une grande passionnée de football. Dans un entretien accordé à Paris Match, la nouvelle reine de beauté a notamment dévoilé son admiration pour Cristiano (…)",
-    "content": "Sacrée Miss France 2027, Shana Mendes est une grande passionnée de football. Dans un entretien accordé à Paris Match, la nouvelle reine de beauté a notamment dévoilé son admiration pour Cristiano (…)",
-    "paragraphs": [
-      "Sacrée Miss France 2027, Shana Mendes est une grande passionnée de football. Dans un entretien accordé à Paris Match, la nouvelle reine de beauté a notamment dévoilé son admiration pour Cristiano (…)"
-    ],
-    "key_points": [
-      "Sacrée Miss France 2027, Shana Mendes est une grande passionnée de football.",
-      "Dans un entretien accordé à Paris Match, la nouvelle reine de beauté a notamment dévoilé son admiration pour Cristiano (…)"
-    ],
-    "telegram_summary": "Sacrée Miss France 2027, Shana Mendes est une grande passionnée de football. Dans un entretien accordé à Paris Match, la nouvelle reine de beauté a notamment dévoilé son admiration pour Cristiano (…)",
-    "link": "https://www.footmercato.net/a5515741129880438990-miss-france-2027-annonce-vouloir-rencontrer-cristiano-ronaldo",
-    "source_url": "https://www.footmercato.net/a5515741129880438990-miss-france-2027-annonce-vouloir-rencontrer-cristiano-ronaldo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b33afbce40a30e07",
-    "published": "2026-12-15T14:00:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-ronaldo-6ac94a5c5236f.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cristiano-ronaldo-6ac94a5c5236f.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
