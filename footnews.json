@@ -128,7 +128,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:40:00.898552+00:00"
+      "checked_at": "2026-12-16T06:10:26.182023+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -262,7 +262,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:40:00.898552+00:00"
+      "checked_at": "2026-12-16T06:10:26.182023+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -338,74 +338,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "cd7705b6a8c57b56",
-    "title": "Mercato Nice : L'OGC Nice annonce une signature importante pour l'avenir (officiel)",
-    "summary": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
-    "summary_short": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
-    "content": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
-    "paragraphs": [
-      "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres."
-    ],
-    "key_points": [
-      "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres."
-    ],
-    "telegram_summary": "L'OGC Nice a annoncé la signature du premier contrat professionnel de Rossé Torres.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-importante-pour-l-avenir-officiel-549317.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-l-ogc-nice-annonce-une-signature-importante-pour-l-avenir-officiel-549317.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cd7705b6a8c57b56",
-    "published": "2026-12-15T18:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085134-3682.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240814085134-3682.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4da913112acca04f",
-    "title": "Mercato - PSG : recruter Antonio Nusa, une fausse bonne idée à 100 millions d'euros ?",
-    "summary": "Courtisé par plusieurs cadors européens, Antonio Nusa pourrait coûter plus de 100 millions d'euros au PSG, mais son arrivée soulève plusieurs interrogations sportives et financières.",
-    "summary_short": "Courtisé par plusieurs cadors européens, Antonio Nusa pourrait coûter plus de 100 millions d'euros au PSG, mais son arrivée soulève plusieurs interrogations sportives et financières.",
-    "content": "Courtisé par plusieurs cadors européens, Antonio Nusa pourrait coûter plus de 100 millions d'euros au PSG, mais son arrivée soulève plusieurs interrogations sportives et financières.",
-    "paragraphs": [
-      "Courtisé par plusieurs cadors européens, Antonio Nusa pourrait coûter plus de 100 millions d'euros au PSG, mais son arrivée soulève plusieurs interrogations sportives et financières."
-    ],
-    "key_points": [
-      "Courtisé par plusieurs cadors européens, Antonio Nusa pourrait coûter plus de 100 millions d'euros au PSG, mais son arrivée soulève plusieurs interrogations sportives et financières."
-    ],
-    "telegram_summary": "Courtisé par plusieurs cadors européens, Antonio Nusa pourrait coûter plus de 100 millions d'euros au PSG, mais son arrivée soulève plusieurs interrogations sportives et financières.",
-    "link": "https://www.onzemondial.com/mercato-psg-recruter-antonio-nusia-une-fausse-bonne-idee-a-100-millions-d-euros-1015444",
-    "source_url": "https://www.onzemondial.com/mercato-psg-recruter-antonio-nusia-une-fausse-bonne-idee-a-100-millions-d-euros-1015444",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4da913112acca04f",
-    "published": "2026-12-15T16:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015444/412656/1200-L-mercato-psg-recruter-antonio-nusa-une-fausse-bonne-ide-100-millions-d-euros.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015444/412656/1200-L-mercato-psg-recruter-antonio-nusa-une-fausse-bonne-ide-100-millions-d-euros.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "78ba5adf9cbc0f21",
@@ -753,6 +685,105 @@
     "quality_score": 90
   },
   {
+    "slug": "a2895f01ea8ab735",
+    "title": "Real Madrid : Kylian Mbappé vers une prolongation, les deux parties se réuniront en 2027",
+    "summary": "Attaquant star du Real Madrid, Kylian Mbappé devrait bientôt être en discussions avec sa direction pour évoquer une potentielle prolongation de contrat. Le joueur de l’Équipe de France souhaite lier son avenir à long terme avec les Merengue.",
+    "summary_short": "Attaquant star du Real Madrid, Kylian Mbappé devrait bientôt être en discussions avec sa direction pour évoquer une potentielle prolongation de contrat. Le joueur de l’Équipe de France souhaite lier son avenir à long terme avec les Merengue.",
+    "content": "Attaquant star du Real Madrid, Kylian Mbappé devrait bientôt être en discussions avec sa direction pour évoquer une potentielle prolongation de contrat. Le joueur de l’Équipe de France souhaite lier son avenir à long terme avec les Merengue.",
+    "paragraphs": [
+      "Attaquant star du Real Madrid, Kylian Mbappé devrait bientôt être en discussions avec sa direction pour évoquer une potentielle prolongation de contrat. Le joueur de l’Équipe de France souhaite lier son avenir à long terme avec les Merengue."
+    ],
+    "key_points": [
+      "Attaquant star du Real Madrid, Kylian Mbappé devrait bientôt être en discussions avec sa direction pour évoquer une potentielle prolongation de contrat.",
+      "Le joueur de l’Équipe de France souhaite lier son avenir à long terme avec les Merengue."
+    ],
+    "telegram_summary": "Attaquant star du Real Madrid, Kylian Mbappé devrait bientôt être en discussions avec sa direction pour évoquer une potentielle prolongation de contrat. Le joueur de l’Équipe de France souhaite lier son avenir à long terme avec les Merengue.",
+    "link": "https://www.onzemondial.com/real-madrid/real-madrid--kylian-mbappe-vers-une-prolongation--les-deux-parties-se-reuniront-en-2027-1015502",
+    "source_url": "https://www.onzemondial.com/real-madrid/real-madrid--kylian-mbappe-vers-une-prolongation--les-deux-parties-se-reuniront-en-2027-1015502",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2895f01ea8ab735",
+    "published": "2026-12-16T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015502/412676/1200-L-real-madrid-kylian-mbapp-vers-une-prolongation-les-deux-parties-se-runiront-en-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015502/412676/1200-L-real-madrid-kylian-mbapp-vers-une-prolongation-les-deux-parties-se-runiront-en-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50740297",
+      "url": "https://www.espn.com/soccer/story/_/id/50740297/mbappe-goal-arsenal-real-madrid-champions-league",
+      "published": "2026-12-10T18:20:47Z",
+      "score": 0.267,
+      "matched_terms": [
+        "kylian",
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Arsenal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-16T06:10:26.182023+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c86e990cc3afa9e2",
+    "title": "Match ce soir : Le programme TV foot du jour (16/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-16-12-2026-549350.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-16-12-2026-549350.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c86e990cc3afa9e2",
+    "published": "2026-12-16T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "faa819520463a13e",
     "title": "Matchs à risques, interdictions de stade en forte hausse : les chiffres hallucinants de la DNLH sur le football français",
     "summary": "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades.",
@@ -879,7 +910,7 @@
         "South African Premiership"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:40:00.898552+00:00"
+      "checked_at": "2026-12-16T06:10:26.182023+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1146,7 +1177,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:40:00.898552+00:00"
+      "checked_at": "2026-12-16T06:10:26.182023+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1327,16 +1358,16 @@
   {
     "slug": "eb18f150a0da4e78",
     "title": "Swansea City stronger after Matos exit - Gorringe",
-    "summary": "Swansea City stronger after Matos departure says Gorringe",
-    "summary_short": "Swansea City stronger after Matos departure says Gorringe",
-    "content": "Swansea City stronger after Matos departure says Gorringe",
+    "summary": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos",
+    "summary_short": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos",
+    "content": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos",
     "paragraphs": [
-      "Swansea City stronger after Matos departure says Gorringe"
+      "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos"
     ],
     "key_points": [
-      "Swansea City stronger after Matos departure says Gorringe"
+      "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos"
     ],
-    "telegram_summary": "Swansea City stronger after Matos departure says Gorringe",
+    "telegram_summary": "Swansea City chief executive Tom Gorringe believes the Championship club has emerged stronger from the departure of former head coach Vitor Matos",
     "link": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c8qlqnzeddg2o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb18f150a0da4e78",
@@ -2131,7 +2162,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:40:00.898552+00:00"
+      "checked_at": "2026-12-16T06:10:26.182023+00:00"
     },
     "quality_sources": [
       "Maxifoot",
