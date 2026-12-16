@@ -1,5 +1,167 @@
 [
   {
+    "slug": "b01884a7bb044e3e",
+    "title": "Patrice Evra souhaite la relégation de Manchester United",
+    "summary": "La situation de Manchester United est telle que certaines légendes du club en viennent à souhaiter sa descente en deuxième division. Avant-derniers de Premier League après leur défaite face à Crystal (…)",
+    "summary_short": "La situation de Manchester United est telle que certaines légendes du club en viennent à souhaiter sa descente en deuxième division. Avant-derniers de Premier League après leur défaite face à Crystal (…)",
+    "content": "La situation de Manchester United est telle que certaines légendes du club en viennent à souhaiter sa descente en deuxième division. Avant-derniers de Premier League après leur défaite face à Crystal (…)",
+    "paragraphs": [
+      "La situation de Manchester United est telle que certaines légendes du club en viennent à souhaiter sa descente en deuxième division. Avant-derniers de Premier League après leur défaite face à Crystal (…)"
+    ],
+    "key_points": [
+      "La situation de Manchester United est telle que certaines légendes du club en viennent à souhaiter sa descente en deuxième division.",
+      "Avant-derniers de Premier League après leur défaite face à Crystal (…)"
+    ],
+    "telegram_summary": "La situation de Manchester United est telle que certaines légendes du club en viennent à souhaiter sa descente en deuxième division. Avant-derniers de Premier League après leur défaite face à Crystal (…)",
+    "link": "https://www.footmercato.net/a6916887789283572079-patrice-evra-souhaite-la-relegation-de-manchester-united",
+    "source_url": "https://www.footmercato.net/a6916887789283572079-patrice-evra-souhaite-la-relegation-de-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b01884a7bb044e3e",
+    "published": "2026-12-16T11:36:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra-5f917ac664032.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra-5f917ac664032.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50776692",
+      "url": "https://www.espn.com/soccer/story/_/id/50776692/man-united-relegation-premier-league-chelsea-man-city",
+      "published": "2026-12-14T14:20:58Z",
+      "score": 0.273,
+      "matched_terms": [
+        "manchester",
+        "relegation",
+        "united"
+      ],
+      "topics": [
+        "blog - marcotti's musings"
+      ],
+      "teams": [
+        "Chelsea",
+        "Manchester City",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "cb5ce2e08b8c037d",
+    "title": "Mercato - Real Madrid : une opportunité à 60M€ se précise cet été",
+    "summary": "Le Bayern Munich ne fermerait plus la porte à un départ de Lennart Karl, une situation qui pourrait bien faire les affaires du Real Madrid.",
+    "summary_short": "Le Bayern Munich ne fermerait plus la porte à un départ de Lennart Karl, une situation qui pourrait bien faire les affaires du Real Madrid.",
+    "content": "Le Bayern Munich ne fermerait plus la porte à un départ de Lennart Karl, une situation qui pourrait bien faire les affaires du Real Madrid.",
+    "paragraphs": [
+      "Le Bayern Munich ne fermerait plus la porte à un départ de Lennart Karl, une situation qui pourrait bien faire les affaires du Real Madrid."
+    ],
+    "key_points": [
+      "Le Bayern Munich ne fermerait plus la porte à un départ de Lennart Karl, une situation qui pourrait bien faire les affaires du Real Madrid."
+    ],
+    "telegram_summary": "Le Bayern Munich ne fermerait plus la porte à un départ de Lennart Karl, une situation qui pourrait bien faire les affaires du Real Madrid.",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-une-opportunite-a-60me-se-precise-cet-ete-1015551",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-une-opportunite-a-60me-se-precise-cet-ete-1015551",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb5ce2e08b8c037d",
+    "published": "2026-12-16T11:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015551/412689/1200-L-mercato-real-madrid-une-opportunit-60m-se-prcise-cet-t.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015551/412689/1200-L-mercato-real-madrid-une-opportunit-60m-se-prcise-cet-t.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.286,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9f69a01167bf9505",
+    "title": "Jean-Louis Triaud de retour à Bordeaux",
+    "summary": "Les Girondins de Bordeaux entrent officiellement dans une nouvelle ère. Dans un communiqué, le club a annoncé la finalisation de son acquisition par Park Bench, par l’intermédiaire de sa nouvelle (…)",
+    "summary_short": "Les Girondins de Bordeaux entrent officiellement dans une nouvelle ère. Dans un communiqué, le club a annoncé la finalisation de son acquisition par Park Bench, par l’intermédiaire de sa nouvelle (…)",
+    "content": "Les Girondins de Bordeaux entrent officiellement dans une nouvelle ère. Dans un communiqué, le club a annoncé la finalisation de son acquisition par Park Bench, par l’intermédiaire de sa nouvelle (…)",
+    "paragraphs": [
+      "Les Girondins de Bordeaux entrent officiellement dans une nouvelle ère. Dans un communiqué, le club a annoncé la finalisation de son acquisition par Park Bench, par l’intermédiaire de sa nouvelle (…)"
+    ],
+    "key_points": [
+      "Les Girondins de Bordeaux entrent officiellement dans une nouvelle ère.",
+      "Dans un communiqué, le club a annoncé la finalisation de son acquisition par Park Bench, par l’intermédiaire de sa nouvelle (…)"
+    ],
+    "telegram_summary": "Les Girondins de Bordeaux entrent officiellement dans une nouvelle ère. Dans un communiqué, le club a annoncé la finalisation de son acquisition par Park Bench, par l’intermédiaire de sa nouvelle (…)",
+    "link": "https://www.footmercato.net/a5971892507004403341-jean-louis-triaud-de-retour-a-bordeaux",
+    "source_url": "https://www.footmercato.net/a5971892507004403341-jean-louis-triaud-de-retour-a-bordeaux",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f69a01167bf9505",
+    "published": "2026-12-16T11:14:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bordeaux-6a99bdeb505d6.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bordeaux-6a99bdeb505d6.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "462cd2c571b3ad2b",
     "title": "Espanyol, PSG : Gabriel Moscardo opéré avec succès",
     "summary": "Cette saison, les joueurs appartenant au Paris Saint-Germain ont la poisse. Prêté à l’Espanyol depuis le début de l’exercice, le milieu de terrain brésilien Gabriel Moscardo (21 ans) a, lui aussi, été (…)",
@@ -331,7 +493,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -427,7 +589,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -502,41 +664,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "638c9706230850af",
-    "title": "Les patrons de l’Atlético de Madrid veulent se débarrasser de Diego Simeone pour recruter Luis Enrique !",
-    "summary": "Le contrat de Diego Simeone s’achève en juin prochain et il n’est pas encore certain de le voir prolonger à l’Atlético. D’autant que le fonds d’investissement propriétaire des Colchoneros a un rêve : (…)",
-    "summary_short": "Le contrat de Diego Simeone s’achève en juin prochain et il n’est pas encore certain de le voir prolonger à l’Atlético. D’autant que le fonds d’investissement propriétaire des Colchoneros a un rêve : (…)",
-    "content": "Le contrat de Diego Simeone s’achève en juin prochain et il n’est pas encore certain de le voir prolonger à l’Atlético. D’autant que le fonds d’investissement propriétaire des Colchoneros a un rêve : (…)",
-    "paragraphs": [
-      "Le contrat de Diego Simeone s’achève en juin prochain et il n’est pas encore certain de le voir prolonger à l’Atlético. D’autant que le fonds d’investissement propriétaire des Colchoneros a un rêve : (…)"
-    ],
-    "key_points": [
-      "Le contrat de Diego Simeone s’achève en juin prochain et il n’est pas encore certain de le voir prolonger à l’Atlético.",
-      "D’autant que le fonds d’investissement propriétaire des Colchoneros a un rêve : (…)"
-    ],
-    "telegram_summary": "Le contrat de Diego Simeone s’achève en juin prochain et il n’est pas encore certain de le voir prolonger à l’Atlético. D’autant que le fonds d’investissement propriétaire des Colchoneros a un rêve : (…)",
-    "link": "https://www.footmercato.net/a1666491034177903052-les-patrons-de-latletico-de-madrid-veulent-se-debarrasser-de-diego-simeone-pour-recruter-luis-enrique",
-    "source_url": "https://www.footmercato.net/a1666491034177903052-les-patrons-de-latletico-de-madrid-veulent-se-debarrasser-de-diego-simeone-pour-recruter-luis-enrique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=638c9706230850af",
-    "published": "2026-12-16T07:08:04+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine262762-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine262762-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "0a9d4d99740f1b83",
@@ -957,6 +1084,40 @@
     "quality_score": 90
   },
   {
+    "slug": "e565840714b18234",
+    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+    "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "summary_short": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "content": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "paragraphs": [
+      "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
+    ],
+    "key_points": [
+      "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
+    ],
+    "telegram_summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e565840714b18234",
+    "published": "2026-12-16T11:31:58+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "480fdac0b1246be2",
     "title": "Trois clubs de Ligue 1 veulent relancer Eliesse Ben Seghir",
     "summary": "En grande difficulté au Bayer Leverkusen, Eliesse Ben Seghir a de fortes chances d’être prêté cet hiver. Et plusieurs équipes françaises sont déjà sur le coup.Hier, nous vous faisions un point sur la (…)",
@@ -1117,13 +1278,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "30bd08fac657a976",
+    "title": "'It still feels like the beginning' - Timber extends Arsenal deal",
+    "summary": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+    "summary_short": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+    "content": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+    "paragraphs": [
+      "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031."
+    ],
+    "key_points": [
+      "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031."
+    ],
+    "telegram_summary": "Defender Jurrien Timber sign a new long-term contract with Arsenal until 2031.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c3dx1w7djjk2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=30bd08fac657a976",
+    "published": "2026-12-16T10:54:17+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f0d/live/ec5809f0-f93d-11f1-a1cb-233952900ca7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8f0d/live/ec5809f0-f93d-11f1-a1cb-233952900ca7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "03d2a0103311ed97",
@@ -1247,7 +1442,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1585,7 +1780,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1833,40 +2028,6 @@
     "quality_score": 85
   },
   {
-    "slug": "080b4686dfeb83a8",
-    "title": "PSG : les confidences amères de Kurzawa",
-    "summary": "Retraité depuis le mois de novembre, Layvin Kurzawa est revenu sur ses neuf années au Paris Saint-Germain. Entre les contraintes li&eacu...",
-    "summary_short": "Retraité depuis le mois de novembre, Layvin Kurzawa est revenu sur ses neuf années au Paris Saint-Germain. Entre les contraintes li&eacu...",
-    "content": "Retraité depuis le mois de novembre, Layvin Kurzawa est revenu sur ses neuf années au Paris Saint-Germain. Entre les contraintes li&eacu...",
-    "paragraphs": [
-      "Retraité depuis le mois de novembre, Layvin Kurzawa est revenu sur ses neuf années au Paris Saint-Germain. Entre les contraintes li&eacu..."
-    ],
-    "key_points": [
-      "Retraité depuis le mois de novembre, Layvin Kurzawa est revenu sur ses neuf années au Paris Saint-Germain."
-    ],
-    "telegram_summary": "Retraité depuis le mois de novembre, Layvin Kurzawa est revenu sur ses neuf années au Paris Saint-Germain. Entre les contraintes li&eacu...",
-    "link": "https://m.maxifoot.fr/football/article-66879.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66879.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=080b4686dfeb83a8",
-    "published": "2026-12-16T08:17:05+00:00",
-    "image": "https://photo.maxifoot.fr/kurzawa-191.jpg",
-    "source_image": "https://photo.maxifoot.fr/kurzawa-191.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "1cc66c0a6668a1f8",
     "title": "Les révélations de l’adjoint de Pierre Sage sur le retour raté au RC Lens",
     "summary": "Le possible retour de Pierre Sage sur le banc du RC Lens avait fait couler beaucoup d’encre. Mais en coulisses, les discussions entre le technicien français et la direction artésienne étaient restées (…)",
@@ -1956,7 +2117,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
+      "checked_at": "2026-12-16T11:40:30.095750+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2101,68 +2262,6 @@
     "quality_score": 85
   },
   {
-    "slug": "e9133092e27b0d2b",
-    "title": "PSG : Hakimi remercie Luis Enrique pour une chose précise",
-    "summary": "Présent en zone mixte après l’entraînement du PSG à Doha, Achraf Hakimi a évoqué l’état d’esprit parisien à la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns.",
-    "summary_short": "Présent en zone mixte après l’entraînement du PSG à Doha, Achraf Hakimi a évoqué l’état d’esprit parisien à la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns.",
-    "content": "Présent en zone mixte après l’entraînement du PSG à Doha, Achraf Hakimi a évoqué l’état d’esprit parisien à la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns. Le latéral (…)",
-    "paragraphs": [
-      "Présent en zone mixte après l’entraînement du PSG à Doha, Achraf Hakimi a évoqué l’état d’esprit parisien à la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns. Le latéral (…)"
-    ],
-    "key_points": [
-      "Présent en zone mixte après l’entraînement du PSG à Doha, Achraf Hakimi a évoqué l’état d’esprit parisien à la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns."
-    ],
-    "telegram_summary": "Présent en zone mixte après l’entraînement du PSG à Doha, Achraf Hakimi a évoqué l’état d’esprit parisien à la veille de la finale de la Coupe Intercontinentale face à Mamelodi Sundowns.",
-    "link": "https://www.footmercato.net/a6676182408119949491-psg-hakimi-remercie-luis-enrique-pour-une-chose-precise",
-    "source_url": "https://www.footmercato.net/a6676182408119949491-psg-hakimi-remercie-luis-enrique-pour-une-chose-precise",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9133092e27b0d2b",
-    "published": "2026-12-16T07:15:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine487309-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine487309-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50330654",
-      "url": "https://www.espn.com/soccer/story/_/id/50330654/psg-achraf-hakimi-hat-trick-luis-enrique-wins-record-le-havre",
-      "published": "2026-10-30T22:30:15Z",
-      "score": 0.25,
-      "matched_terms": [
-        "enrique",
-        "hakimi",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Le Havre AC",
-        "Morocco",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Achraf Hakimi"
-      ],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-16T11:10:29.616540+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "62399285af27b03b",
     "title": "OM : McCourt a tenté un incroyable coup avec Wenger",
     "summary": "Frank McCourt, le propriétaire de l'Olympique de Marseille, débordait d'ambitions au moment de son arrivée au club. Il a même tenté un très gros coup avec Arsène Wenger.",
@@ -2196,73 +2295,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "3dafe829caf03176",
-    "title": "Coupe Intercontinentale : PSG - Mamelodi Sundowns FC : les prédictions d'Opta",
-    "summary": "Le PSG affronte ce mercredi le Mamelodi Sundowns FC en finale de la Coupe Intercontinentale.",
-    "summary_short": "Le PSG affronte ce mercredi le Mamelodi Sundowns FC en finale de la Coupe Intercontinentale.",
-    "content": "Le PSG affronte ce mercredi le Mamelodi Sundowns FC en finale de la Coupe Intercontinentale.",
-    "paragraphs": [
-      "Le PSG affronte ce mercredi le Mamelodi Sundowns FC en finale de la Coupe Intercontinentale."
-    ],
-    "key_points": [
-      "Le PSG affronte ce mercredi le Mamelodi Sundowns FC en finale de la Coupe Intercontinentale."
-    ],
-    "telegram_summary": "Le PSG affronte ce mercredi le Mamelodi Sundowns FC en finale de la Coupe Intercontinentale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-psg-mamelodi-sundowns-fc-les-predictions-d-opta-549339.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-intercontinentale-psg-mamelodi-sundowns-fc-les-predictions-d-opta-549339.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3dafe829caf03176",
-    "published": "2026-12-16T06:45:00+00:00",
-    "image": "https://s1.dmcdn.net/v/hqbuk1h8RH9ZyxVB_/x1080",
-    "source_image": "https://s1.dmcdn.net/v/hqbuk1h8RH9ZyxVB_/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "7a1855ca287b139d",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cklyej4xvny9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a1855ca287b139d",
-    "published": "2026-12-16T06:44:05+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
