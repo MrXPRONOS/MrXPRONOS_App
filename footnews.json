@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T22:40:31.487564+00:00"
+      "checked_at": "2026-12-16T23:10:26.070727+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -463,7 +463,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T22:40:31.487564+00:00"
+      "checked_at": "2026-12-16T23:10:26.070727+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -499,41 +499,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Déclarations",
     "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f741dbfcf8bdd3c5",
-    "title": "L1 : les sanctions de la commission de discipline",
-    "summary": "Le mercredi a ses habitudes et la commission de discipline de la LFP en est une. La Ligue vient de rendre les sanctions du week-end dernier en Ligue 1 et en Ligue 2. Expulsé lors de la défaite (…)",
-    "summary_short": "Le mercredi a ses habitudes et la commission de discipline de la LFP en est une. La Ligue vient de rendre les sanctions du week-end dernier en Ligue 1 et en Ligue 2. Expulsé lors de la défaite (…)",
-    "content": "Le mercredi a ses habitudes et la commission de discipline de la LFP en est une. La Ligue vient de rendre les sanctions du week-end dernier en Ligue 1 et en Ligue 2. Expulsé lors de la défaite (…)",
-    "paragraphs": [
-      "Le mercredi a ses habitudes et la commission de discipline de la LFP en est une. La Ligue vient de rendre les sanctions du week-end dernier en Ligue 1 et en Ligue 2. Expulsé lors de la défaite (…)"
-    ],
-    "key_points": [
-      "Le mercredi a ses habitudes et la commission de discipline de la LFP en est une.",
-      "La Ligue vient de rendre les sanctions du week-end dernier en Ligue 1 et en Ligue 2."
-    ],
-    "telegram_summary": "Le mercredi a ses habitudes et la commission de discipline de la LFP en est une. La Ligue vient de rendre les sanctions du week-end dernier en Ligue 1 et en Ligue 2. Expulsé lors de la défaite (…)",
-    "link": "https://www.footmercato.net/a5227148638750608131-l1-les-decisions-de-la-commission-de-discipline",
-    "source_url": "https://www.footmercato.net/a5227148638750608131-l1-les-decisions-de-la-commission-de-discipline",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f741dbfcf8bdd3c5",
-    "published": "2026-12-16T20:02:11+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lfp-60e325d44b2f0.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lfp-60e325d44b2f0.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -661,7 +626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T22:40:31.487564+00:00"
+      "checked_at": "2026-12-16T23:10:26.070727+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1050,6 +1015,172 @@
     "quality_score": 83
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-16T23:06:20+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "51856f807c352521",
+    "title": "PSG : João Neves vole au secours d’Ousmane Dembélé",
+    "summary": "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir. Malgré le nouveau sacre de son équipe (…)",
+    "summary_short": "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir. Malgré le nouveau sacre de son équipe (…)",
+    "content": "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir. Malgré le nouveau sacre de son équipe (…)",
+    "paragraphs": [
+      "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir. Malgré le nouveau sacre de son équipe (…)"
+    ],
+    "key_points": [
+      "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir.",
+      "Malgré le nouveau sacre de son équipe (…)"
+    ],
+    "telegram_summary": "En difficulté lors de ses dernières sorties sous le maillot du PSG, Ousmane Dembélé ne s’est pas plus rassuré face aux Sud-Africains de Mamelodi ce mercredi soir. Malgré le nouveau sacre de son équipe (…)",
+    "link": "https://www.footmercato.net/a3129153099076702582-psg-joao-neves-vole-au-secours-dousmane-dembele",
+    "source_url": "https://www.footmercato.net/a3129153099076702582-psg-joao-neves-vole-au-secours-dousmane-dembele",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51856f807c352521",
+    "published": "2026-12-16T22:58:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo768976-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo768976-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "4e7d059b568149a9",
+    "title": "PSG : Vitinha savoure la Coupe Intercontinentale et rend hommage à Luis Enrique",
+    "summary": "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG. Le milieu portugais a savouré cette manière (…)",
+    "summary_short": "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG. Le milieu portugais a savouré cette manière (…)",
+    "content": "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG. Le milieu portugais a savouré cette manière (…)",
+    "paragraphs": [
+      "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG. Le milieu portugais a savouré cette manière (…)"
+    ],
+    "key_points": [
+      "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG.",
+      "Le milieu portugais a savouré cette manière (…)"
+    ],
+    "telegram_summary": "Au coup de sifflet final de cette victoire face à Mamelodi Sundowns (2-0), Vitinha affichait sa satisfaction après ce nouveau trophée remporté par le PSG. Le milieu portugais a savouré cette manière (…)",
+    "link": "https://www.footmercato.net/a6619443622165807951-psg-vitinha-savoure-la-coupe-intercontinentale-et-rend-hommage-a-luis-enrique",
+    "source_url": "https://www.footmercato.net/a6619443622165807951-psg-vitinha-savoure-la-coupe-intercontinentale-et-rend-hommage-a-luis-enrique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e7d059b568149a9",
+    "published": "2026-12-16T22:50:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523648.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523648.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50320065",
+      "url": "https://www.espn.com/soccer/story/_/id/50320065/psg-luis-enrique-vitinha-ballon-dor",
+      "published": "2026-10-29T18:19:07Z",
+      "score": 0.25,
+      "matched_terms": [
+        "enrique",
+        "luis",
+        "vitinha"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain",
+        "Portugal"
+      ],
+      "athletes": [
+        "Vitinha"
+      ],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-16T23:10:26.070727+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "5215e0dd271fd66e",
+    "title": "«Il faut savoir quitter la table quand le respect n’est plus servi» : les adieux énigmatiques d’Abdoulaye Touré au Havre",
+    "summary": "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique. L’ancien capitaine havrais a laissé planer le doute (…)",
+    "summary_short": "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique. L’ancien capitaine havrais a laissé planer le doute (…)",
+    "content": "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique. L’ancien capitaine havrais a laissé planer le doute (…)",
+    "paragraphs": [
+      "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique. L’ancien capitaine havrais a laissé planer le doute (…)"
+    ],
+    "key_points": [
+      "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique.",
+      "L’ancien capitaine havrais a laissé planer le doute (…)"
+    ],
+    "telegram_summary": "Libre depuis la fin de son contrat au Havre cet été, Abdoulaye Touré a pris la parole ce mercredi dans un post Instagram pour le moins énigmatique. L’ancien capitaine havrais a laissé planer le doute (…)",
+    "link": "https://www.footmercato.net/a8052213092837230795-il-faut-savoir-quitter-la-table-quand-le-respect-nest-plus-servi-les-adieux-enigmatiques-dabdoulaye-toure-au-havre",
+    "source_url": "https://www.footmercato.net/a8052213092837230795-il-faut-savoir-quitter-la-table-quand-le-respect-nest-plus-servi-les-adieux-enigmatiques-dabdoulaye-toure-au-havre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5215e0dd271fd66e",
+    "published": "2026-12-16T22:49:55+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abdoulaye-toure-682c378d5398a.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abdoulaye-toure-682c378d5398a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "b7b89339cb4756b7",
     "title": "PSG : Warren Zaïre-Emery bat un record dans l’histoire du foot français",
     "summary": "Warren Zaïre-Emery a encore enrichi son parcours avec le Paris Saint-Germain lors de la finale de la Coupe intercontinentale face aux Mamelodi Sundowns. Le milieu de terrain parisien a disputé sa 13e (…)",
@@ -1083,40 +1214,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-16T22:34:08+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "10435122c90b4d39",
@@ -1327,8 +1424,8 @@
     "quality_score": 80
   },
   {
-    "slug": "9db4eb139b1d1adb",
-    "title": "Real Madrid : Les mots très classes du Real Madrid après le deuxième sacre consécutif en Coupe intercontinentale",
+    "slug": "c0239971395e8072",
+    "title": "Real Madrid : Les mots très classes du Real Madrid après le deuxième sacre consécutif du PSG en Coupe intercontinentale",
     "summary": "Le Real Madrid a félicité le PSG après le nouveau sacre en Coupe intercontinentale.",
     "summary_short": "Le Real Madrid a félicité le PSG après le nouveau sacre en Coupe intercontinentale.",
     "content": "Le Real Madrid a félicité le PSG après le nouveau sacre en Coupe intercontinentale.",
@@ -1339,9 +1436,9 @@
       "Le Real Madrid a félicité le PSG après le nouveau sacre en Coupe intercontinentale."
     ],
     "telegram_summary": "Le Real Madrid a félicité le PSG après le nouveau sacre en Coupe intercontinentale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-les-mots-tres-classes-du-real-madrid-apres-le-deuxieme-sacre-consecutif-en-coupe-intercontinentale-549430.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-les-mots-tres-classes-du-real-madrid-apres-le-deuxieme-sacre-consecutif-en-coupe-intercontinentale-549430.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9db4eb139b1d1adb",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-les-mots-tres-classes-du-real-madrid-apres-le-deuxieme-sacre-consecutif-du-psg-en-coupe-intercontinentale-549430.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-les-mots-tres-classes-du-real-madrid-apres-le-deuxieme-sacre-consecutif-du-psg-en-coupe-intercontinentale-549430.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c0239971395e8072",
     "published": "2026-12-16T21:17:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250425222924-9019.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250425222924-9019.jpg",
@@ -1836,99 +1933,6 @@
     "quality_score": 88
   },
   {
-    "slug": "6aec912d1585a753",
-    "title": "Axel Disasi se remet en forme à Crystal Palace",
-    "summary": "Avant de rebondir à Crystal Palace, Axel Disasi a traversé une longue période compliquée. Arrivé à Chelsea en 2023, le défenseur français n’a jamais réussi à s’y imposer durablement, malgré un prêt (…)",
-    "summary_short": "Avant de rebondir à Crystal Palace, Axel Disasi a traversé une longue période compliquée. Arrivé à Chelsea en 2023, le défenseur français n’a jamais réussi à s’y imposer durablement, malgré un prêt (…)",
-    "content": "Avant de rebondir à Crystal Palace, Axel Disasi a traversé une longue période compliquée. Arrivé à Chelsea en 2023, le défenseur français n’a jamais réussi à s’y imposer durablement, malgré un prêt (…)",
-    "paragraphs": [
-      "Avant de rebondir à Crystal Palace, Axel Disasi a traversé une longue période compliquée. Arrivé à Chelsea en 2023, le défenseur français n’a jamais réussi à s’y imposer durablement, malgré un prêt (…)"
-    ],
-    "key_points": [
-      "Avant de rebondir à Crystal Palace, Axel Disasi a traversé une longue période compliquée.",
-      "Arrivé à Chelsea en 2023, le défenseur français n’a jamais réussi à s’y imposer durablement, malgré un prêt (…)"
-    ],
-    "telegram_summary": "Avant de rebondir à Crystal Palace, Axel Disasi a traversé une longue période compliquée. Arrivé à Chelsea en 2023, le défenseur français n’a jamais réussi à s’y imposer durablement, malgré un prêt (…)",
-    "link": "https://www.footmercato.net/a2229715552978795313-axel-disasi-se-remet-en-forme-a-crystal-palace",
-    "source_url": "https://www.footmercato.net/a2229715552978795313-axel-disasi-se-remet-en-forme-a-crystal-palace",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6aec912d1585a753",
-    "published": "2026-12-16T20:06:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour740230-1920x1080-6b2150b509cba.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour740230-1920x1080-6b2150b509cba.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50774461",
-      "url": "https://www.espn.com/video/clip/_/id/50774461/man-united-crisis-deepens-2-1-loss-crystal-palace",
-      "published": "2026-12-13T23:12:52Z",
-      "score": 0.2,
-      "matched_terms": [
-        "crystal",
-        "palace"
-      ],
-      "topics": [],
-      "teams": [
-        "Crystal Palace",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-16T22:40:31.487564+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "06cdbe4909d698d2",
-    "title": "PSG : l’homme des finales Ferran Torres a enfin eu le déclic attendu",
-    "summary": "Buteur en finale de la Coupe Intercontinentale face à Mamelodi, Ferran Torres a confirmé son statut d’homme des grands rendez-vous en signant un record historique avec le PSG. De quoi lui redonner de (…)",
-    "summary_short": "Buteur en finale de la Coupe Intercontinentale face à Mamelodi, Ferran Torres a confirmé son statut d’homme des grands rendez-vous en signant un record historique avec le PSG. De quoi lui redonner de (…)",
-    "content": "Buteur en finale de la Coupe Intercontinentale face à Mamelodi, Ferran Torres a confirmé son statut d’homme des grands rendez-vous en signant un record historique avec le PSG. De quoi lui redonner de (…)",
-    "paragraphs": [
-      "Buteur en finale de la Coupe Intercontinentale face à Mamelodi, Ferran Torres a confirmé son statut d’homme des grands rendez-vous en signant un record historique avec le PSG. De quoi lui redonner de (…)"
-    ],
-    "key_points": [
-      "Buteur en finale de la Coupe Intercontinentale face à Mamelodi, Ferran Torres a confirmé son statut d’homme des grands rendez-vous en signant un record historique avec le PSG."
-    ],
-    "telegram_summary": "Buteur en finale de la Coupe Intercontinentale face à Mamelodi, Ferran Torres a confirmé son statut d’homme des grands rendez-vous en signant un record historique avec le PSG. De quoi lui redonner de (…)",
-    "link": "https://www.footmercato.net/a272652938064370525-psg-lhomme-des-finales-ferran-torres-a-enfin-eu-le-declic-attendu",
-    "source_url": "https://www.footmercato.net/a272652938064370525-psg-lhomme-des-finales-ferran-torres-a-enfin-eu-le-declic-attendu",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06cdbe4909d698d2",
-    "published": "2026-12-16T20:04:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine531760-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine531760-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "159ba8bfec0399d2",
     "title": "PSG : \"Continuer à marquer l'histoire\", Luis Enrique donne le ton pour l'année 2027",
     "summary": "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…",
@@ -2019,7 +2023,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T22:40:31.487564+00:00"
+      "checked_at": "2026-12-16T23:10:26.070727+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
