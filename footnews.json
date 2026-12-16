@@ -128,7 +128,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:10:01.123120+00:00"
+      "checked_at": "2026-12-16T05:40:00.898552+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -262,7 +262,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:10:01.123120+00:00"
+      "checked_at": "2026-12-16T05:40:00.898552+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -441,41 +441,6 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "2ddbc79ad8266b3c",
-    "title": "« Le football ne répond pas à un modèle unique » : l’UEFA prend des mesures pour améliorer la récupération des joueurs",
-    "summary": "Après les nombreux débats concernant l’allongement du calendrier et les temps de récupération plus faibles des joueurs, l’UEFA a décidé d’agir. L’instance a pris des résolutions pour permettre de changer la situation actuelle.",
-    "summary_short": "Après les nombreux débats concernant l’allongement du calendrier et les temps de récupération plus faibles des joueurs, l’UEFA a décidé d’agir. L’instance a pris des résolutions pour permettre de changer la situation actuelle.",
-    "content": "Après les nombreux débats concernant l’allongement du calendrier et les temps de récupération plus faibles des joueurs, l’UEFA a décidé d’agir. L’instance a pris des résolutions pour permettre de changer la situation actuelle.",
-    "paragraphs": [
-      "Après les nombreux débats concernant l’allongement du calendrier et les temps de récupération plus faibles des joueurs, l’UEFA a décidé d’agir. L’instance a pris des résolutions pour permettre de changer la situation actuelle."
-    ],
-    "key_points": [
-      "Après les nombreux débats concernant l’allongement du calendrier et les temps de récupération plus faibles des joueurs, l’UEFA a décidé d’agir.",
-      "L’instance a pris des résolutions pour permettre de changer la situation actuelle."
-    ],
-    "telegram_summary": "Après les nombreux débats concernant l’allongement du calendrier et les temps de récupération plus faibles des joueurs, l’UEFA a décidé d’agir. L’instance a pris des résolutions pour permettre de changer la situation actuelle.",
-    "link": "https://www.onzemondial.com/psg/-le-football-ne-repond-pas-a-un-modele-unique---l-uefa-prend-des-mesures-pour-ameliorer-la-recuperation-des-joueurs--1015483",
-    "source_url": "https://www.onzemondial.com/psg/-le-football-ne-repond-pas-a-un-modele-unique---l-uefa-prend-des-mesures-pour-ameliorer-la-recuperation-des-joueurs--1015483",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2ddbc79ad8266b3c",
-    "published": "2026-12-15T15:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015483/412666/1200-L--le-football-ne-rpond-pas-un-modle-unique-luefa-prend-des-mesures-pour-amliorer-la-rcupration-des-joueurs.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015483/412666/1200-L--le-football-ne-rpond-pas-un-modle-unique-luefa-prend-des-mesures-pour-amliorer-la-rcupration-des-joueurs.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "cbcc68416f6b6956",
@@ -788,6 +753,75 @@
     "quality_score": 90
   },
   {
+    "slug": "faa819520463a13e",
+    "title": "Matchs à risques, interdictions de stade en forte hausse : les chiffres hallucinants de la DNLH sur le football français",
+    "summary": "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades.",
+    "summary_short": "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades.",
+    "content": "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades. Les chiffres rapportés par la DNLH sont sans équivoque.",
+    "paragraphs": [
+      "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades. Les chiffres rapportés par la DNLH sont sans équivoque."
+    ],
+    "key_points": [
+      "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades.",
+      "Les chiffres rapportés par la DNLH sont sans équivoque."
+    ],
+    "telegram_summary": "Entre arrêtés ministériels ou préfectoraux, mobilisation des forces de l’ordre et interpellations, le football français a été fortement concerné par des mesures ayant gâché le spectacle des tribunes et aux alentours des stades.",
+    "link": "https://www.onzemondial.com/ligue-1/matchs-a-risques--interdictions-de-stade-en-forte-hausse--les-chiffres-hallucinants-de-la-dnlh-sur-le-football-francais-1015505",
+    "source_url": "https://www.onzemondial.com/ligue-1/matchs-a-risques--interdictions-de-stade-en-forte-hausse--les-chiffres-hallucinants-de-la-dnlh-sur-le-football-francais-1015505",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=faa819520463a13e",
+    "published": "2026-12-16T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015505/412677/1200-L-matchs-risques-interdictions-de-stade-en-forte-hausse-les-chiffres-hallucinants-de-la-dnlh-sur-le-football-franais.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015505/412677/1200-L-matchs-risques-interdictions-de-stade-en-forte-hausse-les-chiffres-hallucinants-de-la-dnlh-sur-le-football-franais.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9958b1430f724bb2",
+    "title": "OL Lyonnes déjà qualifiées pour les quarts, le PSG et le PFC ont leur sort en main... Les enjeux de la dernière journée de Ligue des champions féminine",
+    "summary": "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir.",
+    "summary_short": "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir.",
+    "content": "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir.",
+    "paragraphs": [
+      "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir."
+    ],
+    "key_points": [
+      "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir."
+    ],
+    "telegram_summary": "Le multiplex de la 6e et dernière journée de phase de ligue de C1 féminine se déroule dans toute l'Europe, mercredi soir.",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/ol-lyonnes-deja-qualifiees-pour-les-quarts-le-psg-et-le-pfc-ont-leur-sort-en-main-les-enjeux-de-la-derniere-journee-de-ligue-des-champions-feminine_8330139.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/ol-lyonnes-deja-qualifiees-pour-les-quarts-le-psg-et-le-pfc-ont-leur-sort-en-main-les-enjeux-de-la-derniere-journee-de-ligue-des-champions-feminine_8330139.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9958b1430f724bb2",
+    "published": "2026-12-16T05:15:02+00:00",
+    "image": "https://www.franceinfo.fr/pictures/viyb0W7TYFPcV5PoIijkJkjf2RM/0x0:2321x1305/432x243/filters:format(jpg)/2026/12/15/6b21211502d6d695022528.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/viyb0W7TYFPcV5PoIijkJkjf2RM/0x0:2321x1305/432x243/filters:format(jpg)/2026/12/15/6b21211502d6d695022528.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
     "slug": "ad4fadefd3aa84c7",
     "title": "Coupe intercontinentale : Le Paris Saint-Germain peut encore renforcer son statut de super club mondial face aux Mamelodi Sundowns",
     "summary": "Oh, un nouveau trophée à ramasser pour le PSG de Luis Enrique.",
@@ -845,7 +879,7 @@
         "South African Premiership"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:10:01.123120+00:00"
+      "checked_at": "2026-12-16T05:40:00.898552+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1112,7 +1146,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:10:01.123120+00:00"
+      "checked_at": "2026-12-16T05:40:00.898552+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2097,7 +2131,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T05:10:01.123120+00:00"
+      "checked_at": "2026-12-16T05:40:00.898552+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2167,40 +2201,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Officiel",
     "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1ee845a2dd5301ff",
-    "title": "Arbitrage : La FFF prend une décision forte à l'encontre de Benoît Bastien et Philippe Jeanne après l'affaire Clément Turpin",
-    "summary": "La Fédération française de football va mettre à pied Benoît Bastien, directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, instructeur-manager des arbitres assistants.",
-    "summary_short": "La Fédération française de football va mettre à pied Benoît Bastien, directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, instructeur-manager des arbitres assistants.",
-    "content": "La Fédération française de football va mettre à pied Benoît Bastien, directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, instructeur-manager des arbitres assistants.",
-    "paragraphs": [
-      "La Fédération française de football va mettre à pied Benoît Bastien, directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, instructeur-manager des arbitres assistants."
-    ],
-    "key_points": [
-      "La Fédération française de football va mettre à pied Benoît Bastien, directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, instructeur-manager des arbitres assistants."
-    ],
-    "telegram_summary": "La Fédération française de football va mettre à pied Benoît Bastien, directeur technique adjoint de l’arbitrage professionnel, et Philippe Jeanne, instructeur-manager des arbitres assistants.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-arbitrage-la-fff-prend-une-decision-forte-a-l-encontre-de-benoit-bastien-et-philippe-jeanne-apres-l-affaire-clement-turpin-549318.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-arbitrage-la-fff-prend-une-decision-forte-a-l-encontre-de-benoit-bastien-et-philippe-jeanne-apres-l-affaire-clement-turpin-549318.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ee845a2dd5301ff",
-    "published": "2026-12-15T19:35:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260313104555-2104.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260313104555-2104.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
