@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-7aa464001472edd6:UNDER_35",
+    "recorded_at_utc": "2026-12-16T20:26:32+00:00",
+    "kickoff_utc": "2026-12-18T19:00:00+00:00",
+    "fixture": {
+      "home_team": "Espérance Sportive De Tunis",
+      "away_team": "Atlético Petróleos de Luanda",
+      "league": "CAF Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.5,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "19250b5444bc27287479b89ee2faa4db92bf20680af65b77e1f2735aa9eaf1b9"
+}

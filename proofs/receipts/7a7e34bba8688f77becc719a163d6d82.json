@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-73f0436899c7a3dd:UNDER_35",
+    "recorded_at_utc": "2026-12-16T20:26:32+00:00",
+    "kickoff_utc": "2026-12-18T14:30:00+00:00",
+    "fixture": {
+      "home_team": "FC Luanda",
+      "away_team": "FC Bravos do Maquis",
+      "league": "Angolan Girabola League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.1,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "22f225c29258f12e63f309d6aea64074afad5da18ad714b9e96ab5e936d5cbf2"
+}
