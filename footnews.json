@@ -1,5 +1,99 @@
 [
   {
+    "slug": "f6433dd8006dbb53",
+    "title": "Real : Endrick, Mourinho contre-attaque",
+    "summary": "Retourné au Real Madrid l'été dernier après un prêt intéressant à Lyon, l'attaquant Endrick joue très peu en Espagne. Interrogé en conférence de presse sur les critiques concernant le faible temps de jeu de l'international brésilien, José Mourinho s'en est pris à l'agent du joueur....",
+    "summary_short": "Retourné au Real Madrid l'été dernier après un prêt intéressant à Lyon, l'attaquant Endrick joue très peu en Espagne. Interrogé en conférence de presse sur les critiques concernant le faible temps de jeu de l'international brésilien, José Mourinho s'en est pris à l'agent du joueur....",
+    "content": "Retourné au Real Madrid l'été dernier après un prêt intéressant à Lyon, l'attaquant Endrick joue très peu en Espagne. Interrogé en conférence de presse sur les critiques concernant le faible temps de jeu de l'international brésilien, José Mourinho s'en est pris à l'agent du joueur....",
+    "paragraphs": [
+      "Retourné au Real Madrid l'été dernier après un prêt intéressant à Lyon, l'attaquant Endrick joue très peu en Espagne. Interrogé en conférence de presse sur les critiques concernant le faible temps de jeu de l'international brésilien, José Mourinho s'en est pris à l'agent du joueur...."
+    ],
+    "key_points": [
+      "Retourné au Real Madrid l'été dernier après un prêt intéressant à Lyon, l'attaquant Endrick joue très peu en Espagne.",
+      "Interrogé en conférence de presse sur les critiques concernant le faible temps de jeu de l'international brésilien, José Mourinho s'en est pris à l'agent du joueur...."
+    ],
+    "telegram_summary": "Retourné au Real Madrid l'été dernier après un prêt intéressant à Lyon, l'attaquant Endrick joue très peu en Espagne. Interrogé en conférence de presse sur les critiques concernant le faible temps de jeu de l'international brésilien, José Mourinho s'en est pris à l'agent du joueur....",
+    "link": "https://m.maxifoot.fr/football/article-66887.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66887.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f6433dd8006dbb53",
+    "published": "2026-12-16T19:04:07+00:00",
+    "image": "https://photo.maxifoot.fr/mourinho-real-madrid-31.jpg",
+    "source_image": "https://photo.maxifoot.fr/mourinho-real-madrid-31.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.2,
+      "matched_terms": [
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-16T19:10:56.836248+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "13df046d6bb418f7",
+    "title": "Mercato OL : Lyon en concurrence avec l'AS Monaco et plusieurs clubs européens pour recruter un international belge",
+    "summary": "D'après les informations de Foot Mercato, l'OL et l'AS Monaco auraient coché le nom de Norman Bassette, joueur de Coventry qui est prêté à Westerlo.",
+    "summary_short": "D'après les informations de Foot Mercato, l'OL et l'AS Monaco auraient coché le nom de Norman Bassette, joueur de Coventry qui est prêté à Westerlo.",
+    "content": "D'après les informations de Foot Mercato, l'OL et l'AS Monaco auraient coché le nom de Norman Bassette, joueur de Coventry qui est prêté à Westerlo.",
+    "paragraphs": [
+      "D'après les informations de Foot Mercato, l'OL et l'AS Monaco auraient coché le nom de Norman Bassette, joueur de Coventry qui est prêté à Westerlo."
+    ],
+    "key_points": [
+      "D'après les informations de Foot Mercato, l'OL et l'AS Monaco auraient coché le nom de Norman Bassette, joueur de Coventry qui est prêté à Westerlo."
+    ],
+    "telegram_summary": "D'après les informations de Foot Mercato, l'OL et l'AS Monaco auraient coché le nom de Norman Bassette, joueur de Coventry qui est prêté à Westerlo.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-en-concurrence-avec-l-as-monaco-et-plusieurs-clubs-europeens-pour-recruter-un-international-belge-549412.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-en-concurrence-avec-l-as-monaco-et-plusieurs-clubs-europeens-pour-recruter-un-international-belge-549412.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13df046d6bb418f7",
+    "published": "2026-12-16T18:44:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151941-5378.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151941-5378.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "3b26ea0a820ff8a1",
     "title": "PSG : Ousmane Dembélé a terminé la rencontre avec un bandage",
     "summary": "Ousmane Dembélé a terminé la rencontre face au Mamelodi Sundowns avec un bandage à la main. Un détail qui n’a pas manqué d’interpeller, alors que le PSG n’a pour le moment communiqué aucune (…)",
@@ -448,42 +542,6 @@
     "quality_score": 88
   },
   {
-    "slug": "511df3460a6637da",
-    "title": "Bordeaux : Benoît Trémoulinas retrouve officiellement les Girondins treize ans après",
-    "summary": "Les supporters bordelais ont droit à un joli cadeau avant les fêtes ! Ce mercredi 16 décembre, les Girondins de Bordeaux ont officialisé le retour de Benoît Trémoulinas au sein de leur équipe première.",
-    "summary_short": "Les supporters bordelais ont droit à un joli cadeau avant les fêtes ! Ce mercredi 16 décembre, les Girondins de Bordeaux ont officialisé le retour de Benoît Trémoulinas au sein de leur équipe première.",
-    "content": "Les supporters bordelais ont droit à un joli cadeau avant les fêtes ! Ce mercredi 16 décembre, les Girondins de Bordeaux ont officialisé le retour de Benoît Trémoulinas au sein de leur équipe première. Treize ans après son dernier match sous les couleurs marine et blanc, l'ancien latéral gauche va retrouver les terrains avec son club formateur.",
-    "paragraphs": [
-      "Les supporters bordelais ont droit à un joli cadeau avant les fêtes ! Ce mercredi 16 décembre, les Girondins de Bordeaux ont officialisé le retour de Benoît Trémoulinas au sein de leur équipe première. Treize ans après son dernier match sous les couleurs marine et blanc, l'ancien latéral gauche va retrouver les terrains avec son club formateur."
-    ],
-    "key_points": [
-      "Les supporters bordelais ont droit à un joli cadeau avant les fêtes !",
-      "Ce mercredi 16 décembre, les Girondins de Bordeaux ont officialisé le retour de Benoît Trémoulinas au sein de leur équipe première.",
-      "Treize ans après son dernier match sous les couleurs marine et blanc, l'ancien latéral gauche va retrouver les terrains avec son club formateur."
-    ],
-    "telegram_summary": "Les supporters bordelais ont droit à un joli cadeau avant les fêtes ! Ce mercredi 16 décembre, les Girondins de Bordeaux ont officialisé le retour de Benoît Trémoulinas au sein de leur équipe première.",
-    "link": "https://www.onzemondial.com/national-1/bordeaux-benoit-tremoulinas-retrouve-officiellement-les-girondins-treize-ans-apres-1015596",
-    "source_url": "https://www.onzemondial.com/national-1/bordeaux-benoit-tremoulinas-retrouve-officiellement-les-girondins-treize-ans-apres-1015596",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=511df3460a6637da",
-    "published": "2026-12-16T12:54:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015596/412700/1200-L-bordeaux-benot-trmoulinas-retrouve-officiellement-les-girondins-treize-ans-aprs.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015596/412700/1200-L-bordeaux-benot-trmoulinas-retrouve-officiellement-les-girondins-treize-ans-aprs.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "0a9d4d99740f1b83",
     "title": "La Ligue 3 de football change sa programmation pour \"favoriser la fréquentation des stades\"",
     "summary": "La Fédération française de football annonce mardi que le multiplex de la troisième division aura désormais lieu le jeudi soir. Une décision qui répond à la colère des présidents des clubs.",
@@ -794,41 +852,6 @@
     "quality_score": 83
   },
   {
-    "slug": "da5fbe79634f479f",
-    "title": "Mondial U17: l’Italie s’offre le titre face à l’Espagne",
-    "summary": "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition.",
-    "summary_short": "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition.",
-    "content": "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition.",
-    "paragraphs": [
-      "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition."
-    ],
-    "key_points": [
-      "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar.",
-      "C’est le premier titre de la Squadra Azzura dans la compétition."
-    ],
-    "telegram_summary": "Les Italiens ont remporté ce dimanche 13 novembre la Coupe du monde U17 en s’imposant (3-1) contre l’Espagne au Qatar. C’est le premier titre de la Squadra Azzura dans la compétition.",
-    "link": "https://www.rfi.fr/fr/sports/20261213-mondial-u17-l-italie-s-offre-le-titre-face-%C3%A0-l-espagne",
-    "source_url": "https://www.rfi.fr/fr/sports/20261213-mondial-u17-l-italie-s-offre-le-titre-face-%C3%A0-l-espagne",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=da5fbe79634f479f",
-    "published": "2026-12-13T18:53:00+00:00",
-    "image": "https://s.rfi.fr/media/display/063b1bc4-f726-11f1-b246-efe0e62d6892/w:1024/p:16x9/AP26347676230189.jpg",
-    "source_image": "https://s.rfi.fr/media/display/063b1bc4-f726-11f1-b246-efe0e62d6892/w:1024/p:16x9/AP26347676230189.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
     "slug": "053450141bd2011c",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
@@ -844,7 +867,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-16T18:35:28+00:00",
+    "published": "2026-12-16T19:07:40+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -861,6 +884,207 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "e565840714b18234",
+    "title": "'Nonsense' - clubs frustrated by potential Man City January transfers",
+    "summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "summary_short": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "content": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "paragraphs": [
+      "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
+    ],
+    "key_points": [
+      "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window."
+    ],
+    "telegram_summary": "Other Premier League clubs express frustration that Manchester City will be able to do business in this January transfer window.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck792pyq3z9po?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e565840714b18234",
+    "published": "2026-12-16T19:05:54+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0d7d/live/3dce2b10-f944-11f1-91f0-89536d3253f4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "a9b78e0368c4b504",
+    "title": "PSG : Une inquiétude concernant Ousmane Dembélé après le sacre parisien en Coupe intercontinentale",
+    "summary": "Ousmane Dembélé a terminé la rencontre de Coupe intercontinentale avec un bandage.",
+    "summary_short": "Ousmane Dembélé a terminé la rencontre de Coupe intercontinentale avec un bandage.",
+    "content": "Ousmane Dembélé a terminé la rencontre de Coupe intercontinentale avec un bandage.",
+    "paragraphs": [
+      "Ousmane Dembélé a terminé la rencontre de Coupe intercontinentale avec un bandage."
+    ],
+    "key_points": [
+      "Ousmane Dembélé a terminé la rencontre de Coupe intercontinentale avec un bandage."
+    ],
+    "telegram_summary": "Ousmane Dembélé a terminé la rencontre de Coupe intercontinentale avec un bandage.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-une-inquietude-concernant-ousmane-dembele-apres-le-sacre-parisien-en-coupe-intercontinentale-549415.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-une-inquietude-concernant-ousmane-dembele-apres-le-sacre-parisien-en-coupe-intercontinentale-549415.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9b78e0368c4b504",
+    "published": "2026-12-16T19:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020212434-5642.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020212434-5642.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "102f723761a6ac62",
+    "title": "Nouveau revers judiciaire pour le Real Madrid",
+    "summary": "Le Real Madrid a perdu une nouvelle bataille judiciaire face à LaLiga. Selon les informations de la Cadena COPE, la cour provinciale de Madrid a rejeté le recours en appel formulé par le club merengue (…)",
+    "summary_short": "Le Real Madrid a perdu une nouvelle bataille judiciaire face à LaLiga. Selon les informations de la Cadena COPE, la cour provinciale de Madrid a rejeté le recours en appel formulé par le club merengue (…)",
+    "content": "Le Real Madrid a perdu une nouvelle bataille judiciaire face à LaLiga. Selon les informations de la Cadena COPE, la cour provinciale de Madrid a rejeté le recours en appel formulé par le club merengue (…)",
+    "paragraphs": [
+      "Le Real Madrid a perdu une nouvelle bataille judiciaire face à LaLiga. Selon les informations de la Cadena COPE, la cour provinciale de Madrid a rejeté le recours en appel formulé par le club merengue (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid a perdu une nouvelle bataille judiciaire face à LaLiga.",
+      "Selon les informations de la Cadena COPE, la cour provinciale de Madrid a rejeté le recours en appel formulé par le club merengue (…)"
+    ],
+    "telegram_summary": "Le Real Madrid a perdu une nouvelle bataille judiciaire face à LaLiga. Selon les informations de la Cadena COPE, la cour provinciale de Madrid a rejeté le recours en appel formulé par le club merengue (…)",
+    "link": "https://www.footmercato.net/a9072200785022373036-nouveau-revers-judiciaire-pour-le-real-madrid",
+    "source_url": "https://www.footmercato.net/a9072200785022373036-nouveau-revers-judiciaire-pour-le-real-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=102f723761a6ac62",
+    "published": "2026-12-16T18:55:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/logo-real-1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/logo-real-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-16T19:10:56.836248+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "156368fd21b2c16e",
+    "title": "PSG : Le PSG de Luis Enrique égale deux grandes équipes légendaires après sa victoire en Coupe Intercontinentale",
+    "summary": "Vainqueurs de la Coupe Intercontinentale ce mercredi 16 décembre, le PSG est devenu la troisième équipe de l'histoire, après l'AC Milan (1989-1990) et le Real Madrid (2016-2017), à réaliser le…",
+    "summary_short": "Vainqueurs de la Coupe Intercontinentale ce mercredi 16 décembre, le PSG est devenu la troisième équipe de l'histoire, après l'AC Milan (1989-1990) et le Real Madrid (2016-2017), à réaliser le…",
+    "content": "Vainqueurs de la Coupe Intercontinentale ce mercredi 16 décembre, le PSG est devenu la troisième équipe de l'histoire, après l'AC Milan (1989-1990) et le Real Madrid (2016-2017), à réaliser le…",
+    "paragraphs": [
+      "Vainqueurs de la Coupe Intercontinentale ce mercredi 16 décembre, le PSG est devenu la troisième équipe de l'histoire, après l'AC Milan (1989-1990) et le Real Madrid (2016-2017), à réaliser le…"
+    ],
+    "key_points": [
+      "Vainqueurs de la Coupe Intercontinentale ce mercredi 16 décembre, le PSG est devenu la troisième équipe de l'histoire, après l'AC Milan (1989-1990) et le Real Madrid (2016-2017), à réaliser le…"
+    ],
+    "telegram_summary": "Vainqueurs de la Coupe Intercontinentale ce mercredi 16 décembre, le PSG est devenu la troisième équipe de l'histoire, après l'AC Milan (1989-1990) et le Real Madrid (2016-2017), à réaliser le…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-psg-de-luis-enrique-egale-deux-grandes-equipes-legendaires-apres-sa-victoire-en-coupe-intercontinentale-549413.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-psg-de-luis-enrique-egale-deux-grandes-equipes-legendaires-apres-sa-victoire-en-coupe-intercontinentale-549413.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=156368fd21b2c16e",
+    "published": "2026-12-16T18:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261216175115-7305.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261216175115-7305.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "54eaef246fe5f4d5",
+    "title": "PSG : 20 ans et 13 trophées, le début de carrière hallucinant de Mayulu !",
+    "summary": "Titulaire pour la finale de la Coupe Intercontinentale avec le PSG, Senny Mayulu continue son incroyable début de carrière.",
+    "summary_short": "Titulaire pour la finale de la Coupe Intercontinentale avec le PSG, Senny Mayulu continue son incroyable début de carrière.",
+    "content": "Titulaire pour la finale de la Coupe Intercontinentale avec le PSG, Senny Mayulu continue son incroyable début de carrière.",
+    "paragraphs": [
+      "Titulaire pour la finale de la Coupe Intercontinentale avec le PSG, Senny Mayulu continue son incroyable début de carrière."
+    ],
+    "key_points": [
+      "Titulaire pour la finale de la Coupe Intercontinentale avec le PSG, Senny Mayulu continue son incroyable début de carrière."
+    ],
+    "telegram_summary": "Titulaire pour la finale de la Coupe Intercontinentale avec le PSG, Senny Mayulu continue son incroyable début de carrière.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-20-ans-et-13-trophees-le-debut-de-carriere-hallucinant-de-mayulu-1015705",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-20-ans-et-13-trophees-le-debut-de-carriere-hallucinant-de-mayulu-1015705",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54eaef246fe5f4d5",
+    "published": "2026-12-16T18:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015705/412727/1200-L-psg-20-ans-et-13-trophes-le-dbut-de-carrire-hallucinant-de-mayulu.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015705/412727/1200-L-psg-20-ans-et-13-trophes-le-dbut-de-carrire-hallucinant-de-mayulu.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "f32ed7cf36226ad1",
@@ -1054,7 +1278,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T18:41:10.090324+00:00"
+      "checked_at": "2026-12-16T19:10:56.836248+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1427,7 +1651,7 @@
         "South African Premiership"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T18:41:10.090324+00:00"
+      "checked_at": "2026-12-16T19:10:56.836248+00:00"
     },
     "quality_sources": [
       "So Foot",
@@ -1664,7 +1888,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-16T18:41:10.090324+00:00"
+      "checked_at": "2026-12-16T19:10:56.836248+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1968,177 +2192,6 @@
     "published": "2026-12-16T16:06:39+00:00",
     "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
     "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/acf0/live/3418bc20-f967-11f1-aa4a-73337801dd7a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "2aa4f46653391fd8",
-    "title": "O'Neill cited by SFA over criticism of referee in Hearts defeat",
-    "summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-    "summary_short": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-    "content": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-    "paragraphs": [
-      "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month."
-    ],
-    "key_points": [
-      "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month."
-    ],
-    "telegram_summary": "Celtic manager Martin O'Neill faces a potential touchline ban after being cited by the Scottish FA for comments he made following his side's Scottish Premiership defeat at Hearts last month.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq39g887xeedo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2aa4f46653391fd8",
-    "published": "2026-12-16T16:05:17+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/736f/live/24c57a40-f969-11f1-aa4a-73337801dd7a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "056ffe3ecc17e578",
-    "title": "Crise à Strasbourg, le directeur sportif tire la sonnette d’alarme",
-    "summary": "En grande difficulté depuis le début de la saison, Strasbourg est au plus mal. Son directeur sportif, David Weir, est sorti du silence.Qu’il semble loin le début de printemps où Strasbourg jouait (…)",
-    "summary_short": "En grande difficulté depuis le début de la saison, Strasbourg est au plus mal. Son directeur sportif, David Weir, est sorti du silence.Qu’il semble loin le début de printemps où Strasbourg jouait (…)",
-    "content": "En grande difficulté depuis le début de la saison, Strasbourg est au plus mal. Son directeur sportif, David Weir, est sorti du silence.Qu’il semble loin le début de printemps où Strasbourg jouait (…)",
-    "paragraphs": [
-      "En grande difficulté depuis le début de la saison, Strasbourg est au plus mal. Son directeur sportif, David Weir, est sorti du silence.Qu’il semble loin le début de printemps où Strasbourg jouait (…)"
-    ],
-    "key_points": [
-      "En grande difficulté depuis le début de la saison, Strasbourg est au plus mal.",
-      "Son directeur sportif, David Weir, est sorti du silence.Qu’il semble loin le début de printemps où Strasbourg jouait (…)"
-    ],
-    "telegram_summary": "En grande difficulté depuis le début de la saison, Strasbourg est au plus mal. Son directeur sportif, David Weir, est sorti du silence.Qu’il semble loin le début de printemps où Strasbourg jouait (…)",
-    "link": "https://www.footmercato.net/a8010540710629160505-crise-a-strasbourg-le-directeur-sportif-tire-la-sonnette-dalarme",
-    "source_url": "https://www.footmercato.net/a8010540710629160505-crise-a-strasbourg-le-directeur-sportif-tire-la-sonnette-dalarme",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=056ffe3ecc17e578",
-    "published": "2026-12-16T15:59:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/strasbourg-6b22ad85ad3f2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/strasbourg-6b22ad85ad3f2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "24361d70a023e2c9",
-    "title": "AS Monaco : Quatre forfaits confirmés face à Lincoln, une bonne nouvelle se profile pour Aleksandr Golovin",
-    "summary": "Filipe Luís a dévoilé une date de retour pour Aleksandr Golovin.",
-    "summary_short": "Filipe Luís a dévoilé une date de retour pour Aleksandr Golovin.",
-    "content": "Filipe Luís a dévoilé une date de retour pour Aleksandr Golovin.",
-    "paragraphs": [
-      "Filipe Luís a dévoilé une date de retour pour Aleksandr Golovin."
-    ],
-    "key_points": [
-      "Filipe Luís a dévoilé une date de retour pour Aleksandr Golovin."
-    ],
-    "telegram_summary": "Filipe Luís a dévoilé une date de retour pour Aleksandr Golovin.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-quatre-forfaits-confirmes-face-a-lincoln-une-bonne-nouvelle-se-profile-pour-aleksandr-golovin-549398.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-quatre-forfaits-confirmes-face-a-lincoln-une-bonne-nouvelle-se-profile-pour-aleksandr-golovin-549398.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24361d70a023e2c9",
-    "published": "2026-12-16T15:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164057-3818.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164057-3818.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a9028b979ed12625",
-    "title": "PSG : Marquinhos franchit un nouveau cap symbolique avec le PSG !",
-    "summary": "Marquinhos continue d'écrire un peu plus sa légende au Paris Saint-Germain.",
-    "summary_short": "Marquinhos continue d'écrire un peu plus sa légende au Paris Saint-Germain.",
-    "content": "Marquinhos continue d'écrire un peu plus sa légende au Paris Saint-Germain.",
-    "paragraphs": [
-      "Marquinhos continue d'écrire un peu plus sa légende au Paris Saint-Germain."
-    ],
-    "key_points": [
-      "Marquinhos continue d'écrire un peu plus sa légende au Paris Saint-Germain."
-    ],
-    "telegram_summary": "Marquinhos continue d'écrire un peu plus sa légende au Paris Saint-Germain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-franchit-un-nouveau-cap-symbolique-avec-le-psg-549401.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-marquinhos-franchit-un-nouveau-cap-symbolique-avec-le-psg-549401.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9028b979ed12625",
-    "published": "2026-12-16T15:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260904224803-8247.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260904224803-8247.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "8b717e852dce67f3",
-    "title": "Dundee won't rush finding Pressley's successor - Longwell",
-    "summary": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "summary_short": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "content": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "paragraphs": [
-      "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach."
-    ],
-    "key_points": [
-      "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach."
-    ],
-    "telegram_summary": "Dundee interim boss David Longwell says it could take weeks to appoint Steven Pressley's successor and confirms he will be involved in the search for a new head coach.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwy7rll0z725o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8b717e852dce67f3",
-    "published": "2026-12-16T15:54:07+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3e20/live/04c20d50-f967-11f1-aa4a-73337801dd7a.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
