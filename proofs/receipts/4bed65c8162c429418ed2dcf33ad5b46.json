@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-42af3b62acb86377:1X",
+    "recorded_at_utc": "2026-12-16T00:19:06+00:00",
+    "kickoff_utc": "2026-12-17T20:00:00+00:00",
+    "fixture": {
+      "home_team": "Universitatea Craiova",
+      "away_team": "FC København",
+      "league": "UEFA Europa Conference League"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 85.1,
+      "odds": 1.39,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "475538913e0f6ee0b58a5a944a7c8cf606d7aa3e775025f300cbe47fb5f18d5c"
+}

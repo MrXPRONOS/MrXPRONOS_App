@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-adce6843f6767b3a:1X",
+    "recorded_at_utc": "2026-12-16T00:19:06+00:00",
+    "kickoff_utc": "2026-12-17T20:00:00+00:00",
+    "fixture": {
+      "home_team": "Panathinaikos FC",
+      "away_team": "Brighton & Hove Albion",
+      "league": "UEFA Europa Conference League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 80.9,
+      "odds": 1.927,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "f2bd0080880c0c36e813136b18d69dfe112dd890e7bc05bc0ea987c89d7d60ac"
+}
