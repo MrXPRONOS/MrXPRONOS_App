@@ -1,6 +1,6 @@
 {
   "period_days": 30,
-  "generated_at": "2026-12-16T06:18:23.892288+00:00",
+  "generated_at": "2026-12-17T06:18:24.984212+00:00",
   "data_origin": "Supabase analytics events; anonymous attributed page reads",
   "attributed_visits": 0,
   "promo_copy_actions": 0,
@@ -13,6 +13,60 @@
   "ab_tests": [
     {
       "kind": "article",
+      "slug": "bsd-match-209600",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209600",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209607",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209607",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209617",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209617",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
       "slug": "bsd-match-209636",
       "variant": "a",
       "impressions": 0,
@@ -24,15 +78,6 @@
       "kind": "article",
       "slug": "bsd-match-209636",
       "variant": "b",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-209663",
-      "variant": "a",
       "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
@@ -41,82 +86,235 @@
     {
       "kind": "article",
       "slug": "bsd-match-209663",
-      "variant": "b",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-210193",
       "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-210193",
-      "variant": "b",
-      "impressions": 2,
-      "opens": 1,
-      "open_rate": 0.5,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-212701",
-      "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-212701",
-      "variant": "b",
-      "impressions": 2,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-212723",
-      "variant": "a",
-      "impressions": 2,
-      "opens": 1,
-      "open_rate": 0.5,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-212723",
-      "variant": "b",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215311",
-      "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215311",
-      "variant": "b",
       "impressions": 3,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-209663",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-210137",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-210137",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-210193",
+      "variant": "a",
+      "impressions": 2,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-210193",
+      "variant": "b",
+      "impressions": 2,
       "opens": 1,
-      "open_rate": 0.3333,
+      "open_rate": 0.5,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-210500",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-210500",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-212701",
+      "variant": "a",
+      "impressions": 2,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-212701",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-212723",
+      "variant": "a",
+      "impressions": 2,
+      "opens": 1,
+      "open_rate": 0.5,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-212723",
+      "variant": "b",
+      "impressions": 2,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-213611",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-213611",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215282",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215282",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215294",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215294",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215311",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215311",
+      "variant": "b",
+      "impressions": 4,
+      "opens": 1,
+      "open_rate": 0.25,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215329",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215329",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-223816",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-223816",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-223854",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-223854",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
       "status": "insufficient_data"
     },
     {
@@ -139,6 +337,24 @@
     },
     {
       "kind": "article",
+      "slug": "bsd-match-375070",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-375070",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
       "slug": "bsd-match-375413",
       "variant": "a",
       "impressions": 3,
@@ -150,6 +366,114 @@
       "kind": "article",
       "slug": "bsd-match-375413",
       "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-5369",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-5369",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-5379",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-5379",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601027",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601027",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601034",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601034",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601072",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601072",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601087",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601087",
+      "variant": "b",
       "impressions": 0,
       "opens": 0,
       "open_rate": null,
@@ -159,7 +483,7 @@
       "kind": "article",
       "slug": "bsd-match-601088",
       "variant": "a",
-      "impressions": 1,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -167,6 +491,186 @@
     {
       "kind": "article",
       "slug": "bsd-match-601088",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601089",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601089",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601110",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601110",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601137",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601137",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601174",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601174",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601195",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601195",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601207",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601207",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601235",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601235",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601275",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601275",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601284",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601284",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601285",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601285",
       "variant": "b",
       "impressions": 1,
       "opens": 0,
@@ -186,9 +690,9 @@
       "kind": "article",
       "slug": "bsd-match-601295",
       "variant": "b",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
@@ -204,7 +708,7 @@
       "kind": "article",
       "slug": "bsd-match-601340",
       "variant": "b",
-      "impressions": 3,
+      "impressions": 4,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -229,6 +733,24 @@
     },
     {
       "kind": "article",
+      "slug": "bsd-match-601419",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-601419",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
       "slug": "bsd-match-603173",
       "variant": "a",
       "impressions": 4,
@@ -240,9 +762,99 @@
       "kind": "article",
       "slug": "bsd-match-603173",
       "variant": "b",
+      "impressions": 2,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-603663",
+      "variant": "a",
       "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-603663",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-603727",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-603727",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-603737",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-603737",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-604437",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-604437",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-604591",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-604591",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
       "status": "insufficient_data"
     },
     {
@@ -258,7 +870,7 @@
       "kind": "article",
       "slug": "bsd-match-604604",
       "variant": "b",
-      "impressions": 3,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -267,7 +879,7 @@
       "kind": "article",
       "slug": "bsd-match-604610",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -285,7 +897,7 @@
       "kind": "article",
       "slug": "bsd-match-604617",
       "variant": "a",
-      "impressions": 3,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -294,7 +906,7 @@
       "kind": "article",
       "slug": "bsd-match-604617",
       "variant": "b",
-      "impressions": 1,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -303,7 +915,7 @@
       "kind": "article",
       "slug": "bsd-match-604632",
       "variant": "a",
-      "impressions": 1,
+      "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -319,9 +931,90 @@
     },
     {
       "kind": "article",
-      "slug": "bsd-match-642917",
+      "slug": "bsd-match-604654",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-604654",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-605005",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-605005",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-606028",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-606028",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-606225",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-606225",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-606243",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-606243",
+      "variant": "b",
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -329,6 +1022,33 @@
     {
       "kind": "article",
       "slug": "bsd-match-642917",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-642917",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-642977",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-642977",
       "variant": "b",
       "impressions": 0,
       "opens": 0,
@@ -348,6 +1068,33 @@
       "kind": "article",
       "slug": "bsd-match-649330",
       "variant": "b",
+      "impressions": 3,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-649336",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-649336",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-649751",
+      "variant": "a",
       "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
@@ -355,33 +1102,6 @@
     },
     {
       "kind": "article",
-      "slug": "bsd-match-649336",
-      "variant": "a",
-      "impressions": 0,
-      "opens": 0,
-      "open_rate": null,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-649336",
-      "variant": "b",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-649751",
-      "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
       "slug": "bsd-match-649751",
       "variant": "b",
       "impressions": 1,
@@ -393,27 +1113,27 @@
       "kind": "article",
       "slug": "bsd-match-649890",
       "variant": "a",
-      "impressions": 1,
+      "impressions": 0,
       "opens": 0,
-      "open_rate": 0.0,
+      "open_rate": null,
       "status": "insufficient_data"
     },
     {
       "kind": "article",
       "slug": "bsd-match-649890",
       "variant": "b",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
       "kind": "article",
       "slug": "bsd-match-654199",
       "variant": "a",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
@@ -438,9 +1158,9 @@
       "kind": "article",
       "slug": "bsd-match-654311",
       "variant": "b",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
@@ -456,18 +1176,18 @@
       "kind": "article",
       "slug": "bsd-match-655556",
       "variant": "b",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
       "kind": "article",
       "slug": "bsd-match-655574",
       "variant": "a",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
@@ -481,11 +1201,29 @@
     },
     {
       "kind": "article",
-      "slug": "bsd-match-656537",
+      "slug": "bsd-match-655581",
       "variant": "a",
       "impressions": 0,
       "opens": 0,
       "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-655581",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-656537",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
@@ -501,7 +1239,7 @@
       "kind": "article",
       "slug": "bsd-match-656569",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 3,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -509,6 +1247,78 @@
     {
       "kind": "article",
       "slug": "bsd-match-656569",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7307",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7307",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7315",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7315",
+      "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7328",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7328",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7332",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-7332",
       "variant": "b",
       "impressions": 1,
       "opens": 0,
@@ -519,7 +1329,7 @@
       "kind": "article",
       "slug": "bsd-match-7347",
       "variant": "a",
-      "impressions": 2,
+      "impressions": 3,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
@@ -546,9 +1356,9 @@
       "kind": "article",
       "slug": "bsd-match-7369",
       "variant": "b",
-      "impressions": 0,
+      "impressions": 1,
       "opens": 0,
-      "open_rate": null,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     }
   ],
