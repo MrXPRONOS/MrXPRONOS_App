@@ -1,5 +1,68 @@
 [
   {
+    "slug": "fe60ed5cd6522e48",
+    "title": "Surnommé «Mbappé» au Sénégal, Mamadou Sarr défie le Real Madrid avec un club de D4",
+    "summary": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
+    "summary_short": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
+    "content": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division. Dans les rangs de cette équipe de rang amateur du nord-ouest de l’Espagne, l’attaquant sénégalais Mamadou Sarr s’apprête à vivre, à 20 ans, un rêve d’enfant : affronter son idole Kylian Mbappé.",
+    "paragraphs": [
+      "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division. Dans les rangs de cette équipe de rang amateur du nord-ouest de l’Espagne, l’attaquant sénégalais Mamadou Sarr s’apprête à vivre, à 20 ans, un rêve d’enfant : affronter son idole Kylian Mbappé."
+    ],
+    "key_points": [
+      "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
+      "Dans les rangs de cette équipe de rang amateur du nord-ouest de l’Espagne, l’attaquant sénégalais Mamadou Sarr s’apprête à vivre, à 20 ans, un rêve d’enfant : affronter son idole Kylian Mbappé."
+    ],
+    "telegram_summary": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261217-surnomm%C3%A9-mbapp%C3%A9-au-s%C3%A9n%C3%A9gal-mamadou-sarr-d%C3%A9fie-le-real-madrid-avec-un-club-de-d4",
+    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261217-surnomm%C3%A9-mbapp%C3%A9-au-s%C3%A9n%C3%A9gal-mamadou-sarr-d%C3%A9fie-le-real-madrid-avec-un-club-de-d4",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe60ed5cd6522e48",
+    "published": "2026-12-17T11:11:49+00:00",
+    "image": "https://s.rfi.fr/media/display/2a84c138-fa0a-11f1-be67-216aed18483f/w:1024/p:16x9/Real-Avila-Mamadou-Sarr-2.jpeg",
+    "source_image": "https://s.rfi.fr/media/display/2a84c138-fa0a-11f1-be67-216aed18483f/w:1024/p:16x9/Real-Avila-Mamadou-Sarr-2.jpeg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI Afrique Foot",
+    "source_priority": 90,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50796709",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "published": "2026-12-16T22:39:14Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
+    },
+    "quality_sources": [
+      "RFI Afrique Foot",
+      "ESPN"
+    ],
+    "quality_score": 98
+  },
+  {
     "slug": "e82e6aceab4ed03e",
     "title": "OM : comment Genesio a tout changé pour Gouiri par rapport à De Zerbi",
     "summary": "Amine Gouiri brille actuellement de mille feux sous les couleurs de l'Olympique de Marseille. Cela est en grande partie l'œuvre de Bruno Genesio, qui a tranché avec Roberto De Zerbi le management de l'Algérien.",
@@ -223,7 +286,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -233,18 +296,18 @@
   },
   {
     "slug": "6f2e36b145ccb4f2",
-    "title": "Cristiano Ronaldo au coeur d’une improbable polémique de harcèlement",
-    "summary": "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
-    "summary_short": "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
-    "content": "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
+    "title": "Cristiano Ronaldo au cœur d’une improbable polémique de harcèlement",
+    "summary": "Auteur d’un doublé face à Al-Fayha (2-4), Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
+    "summary_short": "Auteur d’un doublé face à Al-Fayha (2-4), Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
+    "content": "Auteur d’un doublé face à Al-Fayha (2-4), Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
     "paragraphs": [
-      "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)"
+      "Auteur d’un doublé face à Al-Fayha (2-4), Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)"
     ],
     "key_points": [
-      "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière.",
+      "Auteur d’un doublé face à Al-Fayha (2-4), Cristiano Ronaldo a porté son compteur à 991 buts en carrière.",
       "Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)"
     ],
-    "telegram_summary": "Auteur d’un doublé face à Al-Fayha, Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
+    "telegram_summary": "Auteur d’un doublé face à Al-Fayha (2-4), Cristiano Ronaldo a porté son compteur à 991 buts en carrière. Mais le Portugais se retrouve au cœur d’une polémique en Arabie saoudite après une plaisanterie (…)",
     "link": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement",
     "source_url": "https://www.footmercato.net/a1722418741756221927-cristiano-ronaldo-au-coeur-dune-improbable-polemique-de-harcelement",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6f2e36b145ccb4f2",
@@ -425,7 +488,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -466,41 +529,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "3e9d5be013f8fbee",
-    "title": "Mercato - Barça : un joueur ouvre la porte à un départ, Laporta lui répond",
-    "summary": "Un joueur du FC Barcelone n'a pas écarté l'idée d'un départ à l'issue de la rencontre facilement remportée contre Saragosse (3-0). Joan Laporta s'est exprimé sur le sujet.",
-    "summary_short": "Un joueur du FC Barcelone n'a pas écarté l'idée d'un départ à l'issue de la rencontre facilement remportée contre Saragosse (3-0). Joan Laporta s'est exprimé sur le sujet.",
-    "content": "Un joueur du FC Barcelone n'a pas écarté l'idée d'un départ à l'issue de la rencontre facilement remportée contre Saragosse (3-0). Joan Laporta s'est exprimé sur le sujet.",
-    "paragraphs": [
-      "Un joueur du FC Barcelone n'a pas écarté l'idée d'un départ à l'issue de la rencontre facilement remportée contre Saragosse (3-0). Joan Laporta s'est exprimé sur le sujet."
-    ],
-    "key_points": [
-      "Un joueur du FC Barcelone n'a pas écarté l'idée d'un départ à l'issue de la rencontre facilement remportée contre Saragosse (3-0).",
-      "Joan Laporta s'est exprimé sur le sujet."
-    ],
-    "telegram_summary": "Un joueur du FC Barcelone n'a pas écarté l'idée d'un départ à l'issue de la rencontre facilement remportée contre Saragosse (3-0). Joan Laporta s'est exprimé sur le sujet.",
-    "link": "https://www.onzemondial.com/transferts/mercato-barca-un-joueur-ouvre-la-porte-a-un-depart-laporta-lui-repond-1015565",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-barca-un-joueur-ouvre-la-porte-a-un-depart-laporta-lui-repond-1015565",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e9d5be013f8fbee",
-    "published": "2026-12-16T22:23:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015565/412693/1200-L-mercato-bara-un-joueur-ouvre-la-porte-un-dpart-laporta-lui-rpond.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015565/412693/1200-L-mercato-bara-un-joueur-ouvre-la-porte-un-dpart-laporta-lui-rpond.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "ba361121cdf4cf3b",
@@ -590,13 +618,48 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "Franceinfo",
       "ESPN"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "1ff318d1ed71406c",
+    "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
+    "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
+    "summary_short": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
+    "content": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027.",
+    "paragraphs": [
+      "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027."
+    ],
+    "key_points": [
+      "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
+      "Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027."
+    ],
+    "telegram_summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
+    "link": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
+    "source_url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ff318d1ed71406c",
+    "published": "2026-12-16T21:44:11+00:00",
+    "image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
+    "source_image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "977e445ef271815e",
@@ -631,6 +694,42 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "3c878f7b66a6bbbf",
+    "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
+    "summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
+    "summary_short": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
+    "content": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position.",
+    "paragraphs": [
+      "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position."
+    ],
+    "key_points": [
+      "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc.",
+      "Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
+      "Il affirme ne rien regretter et assume sa position."
+    ],
+    "telegram_summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
+    "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
+    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c878f7b66a6bbbf",
+    "published": "2026-12-16T17:26:20+00:00",
+    "image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
+    "source_image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "0a9d4d99740f1b83",
@@ -668,6 +767,41 @@
     "quality_score": 82
   },
   {
+    "slug": "78ba5adf9cbc0f21",
+    "title": "CAN 2028 : l'Éthiopie dément le retrait de sa candidature",
+    "summary": "La Fédération éthiopienne de football (EFF) a publié mardi un communiqué officiel pour démentir les rumeurs faisant état d’un abandon de sa candidature à l'organisation de la Coupe d'Afrique des Nations 2028.",
+    "summary_short": "La Fédération éthiopienne de football (EFF) a publié mardi un communiqué officiel pour démentir les rumeurs faisant état d’un abandon de sa candidature à l'organisation de la Coupe d'Afrique des Nations 2028.",
+    "content": "La Fédération éthiopienne de football (EFF) a publié mardi un communiqué officiel pour démentir les rumeurs faisant état d’un abandon de sa candidature à l'organisation de la Coupe d'Afrique des Nations 2028. Le pays, membre fondateur de la CAF, espère toujours accueillir la 37e édition.",
+    "paragraphs": [
+      "La Fédération éthiopienne de football (EFF) a publié mardi un communiqué officiel pour démentir les rumeurs faisant état d’un abandon de sa candidature à l'organisation de la Coupe d'Afrique des Nations 2028. Le pays, membre fondateur de la CAF, espère toujours accueillir la 37e édition."
+    ],
+    "key_points": [
+      "La Fédération éthiopienne de football (EFF) a publié mardi un communiqué officiel pour démentir les rumeurs faisant état d’un abandon de sa candidature à l'organisation de la Coupe d'Afrique des Nations 2028.",
+      "Le pays, membre fondateur de la CAF, espère toujours accueillir la 37e édition."
+    ],
+    "telegram_summary": "La Fédération éthiopienne de football (EFF) a publié mardi un communiqué officiel pour démentir les rumeurs faisant état d’un abandon de sa candidature à l'organisation de la Coupe d'Afrique des Nations 2028.",
+    "link": "https://www.france24.com/fr/sports/20261215-can-2028-ethiopie-candidature-eff-d%C3%A9ment-retrait-football",
+    "source_url": "https://www.france24.com/fr/sports/20261215-can-2028-ethiopie-candidature-eff-d%C3%A9ment-retrait-football",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=78ba5adf9cbc0f21",
+    "published": "2026-12-15T15:42:04+00:00",
+    "image": "https://s.france24.com/media/display/d3384954-f897-11f1-adbb-b345180e84f4/w:1024/p:16x9/AFP-20220117-9WD4YC-v1-HighRes-FblAfrAfcon20212022BfaEth.jpg",
+    "source_image": "https://s.france24.com/media/display/d3384954-f897-11f1-adbb-b345180e84f4/w:1024/p:16x9/AFP-20220117-9WD4YC-v1-HighRes-FblAfrAfcon20212022BfaEth.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
     "slug": "cbcc68416f6b6956",
     "title": "Ligue 1: Walid Regragui a «beaucoup d'énergie à donner» à Rennes",
     "summary": "Le nouvel entraîneur du Stade Rennais, le Marocain Walid Regragui, a déclaré mardi avoir « beaucoup d’énergie à donner », lors de sa présentation à la presse, soulignant son envie d’entraîner en France.",
@@ -700,6 +834,40 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "66ccbcd2a1825653",
+    "title": "\"Quelques dollars à la fraîche\" : tout comprendre au scandale de l'arbitrage qui secoue la Ligue 1",
+    "summary": "Accusations de favoritisme autour de missions dans le Golfe, désignations punitives et critiques visant l'arbitre international Clément Turpin : révélés lundi, des échanges enregistrés à l'insu de deux cadres de la Direction de l'arbitrage plongent la FFF et la Ligue 1 dans la crise.",
+    "summary_short": "Accusations de favoritisme autour de missions dans le Golfe, désignations punitives et critiques visant l'arbitre international Clément Turpin : révélés lundi, des échanges enregistrés à l'insu de deux cadres de la Direction de l'arbitrage plongent la FFF et la Ligue 1 dans la crise.",
+    "content": "Accusations de favoritisme autour de missions dans le Golfe, désignations punitives et critiques visant l'arbitre international Clément Turpin : révélés lundi, des échanges enregistrés à l'insu de deux cadres de la Direction de l'arbitrage plongent la FFF et la Ligue 1 dans la crise.",
+    "paragraphs": [
+      "Accusations de favoritisme autour de missions dans le Golfe, désignations punitives et critiques visant l'arbitre international Clément Turpin : révélés lundi, des échanges enregistrés à l'insu de deux cadres de la Direction de l'arbitrage plongent la FFF et la Ligue 1 dans la crise."
+    ],
+    "key_points": [
+      "Accusations de favoritisme autour de missions dans le Golfe, désignations punitives et critiques visant l'arbitre international Clément Turpin : révélés lundi, des échanges enregistrés à l'insu de deux cadres de la Direction de l'arbitrage plongent la FFF et l"
+    ],
+    "telegram_summary": "Accusations de favoritisme autour de missions dans le Golfe, désignations punitives et critiques visant l'arbitre international Clément Turpin : révélés lundi, des échanges enregistrés à l'insu de deux cadres de la Direction de l'arbitrage plongent la FFF et la Ligue 1 dans la crise.",
+    "link": "https://www.france24.com/fr/sports/20261215-comprendre-scandale-arbitrage-ligue-1-turpin",
+    "source_url": "https://www.france24.com/fr/sports/20261215-comprendre-scandale-arbitrage-ligue-1-turpin",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=66ccbcd2a1825653",
+    "published": "2026-12-15T13:45:36+00:00",
+    "image": "https://s.france24.com/media/display/ecc48bfa-f886-11f1-920a-dda51d11c6f2/w:1024/p:16x9/AFP-20240706-363782K-v4-HighRes-TopshotFblEuro2024Match47NedTur.jpg",
+    "source_image": "https://s.france24.com/media/display/ecc48bfa-f886-11f1-920a-dda51d11c6f2/w:1024/p:16x9/AFP-20240706-363782K-v4-HighRes-TopshotFblEuro2024Match47NedTur.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "57f7d4224a08595f",
@@ -770,6 +938,76 @@
     "quality_score": 82
   },
   {
+    "slug": "ff3da8a016d159ca",
+    "title": "Du Maroc au Stade rennais : Walid Regragui va retrouver un banc",
+    "summary": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
+    "summary_short": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
+    "content": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
+    "paragraphs": [
+      "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025."
+    ],
+    "key_points": [
+      "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur.",
+      "L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025."
+    ],
+    "telegram_summary": "Le Stade rennais a officialisé lundi la nomination de Walid Regragui au poste d'entraîneur. L'ancien sélectionneur du Maroc avait porté les Lions de l'Atlas en demi-finale de la Coupe de monde et en finale de la CAN 2025.",
+    "link": "https://www.france24.com/fr/sports/20261214-maroc-stade-rennais-walid-regragui-va-retrouver-banc-football",
+    "source_url": "https://www.france24.com/fr/sports/20261214-maroc-stade-rennais-walid-regragui-va-retrouver-banc-football",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff3da8a016d159ca",
+    "published": "2026-12-14T12:51:17+00:00",
+    "image": "https://s.france24.com/media/display/93fa7ff4-f137-11f0-93a8-005056bfb2b6/w:1024/p:16x9/AP26009712166397.jpg",
+    "source_image": "https://s.france24.com/media/display/93fa7ff4-f137-11f0-93a8-005056bfb2b6/w:1024/p:16x9/AP26009712166397.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
+  },
+  {
+    "slug": "e85bc9bbac86803d",
+    "title": "L’OM face à la DNCG, Stéphane Richard : « je suis serein »",
+    "summary": "Les dirigeants de l’Olympique de Marseille passaient devant la DNCG ce jeudi matin. Le club phocéen a sorti l’artillerie lourde puisque même Frank McCourt s’est déplacé en France pour tenter de (…)",
+    "summary_short": "Les dirigeants de l’Olympique de Marseille passaient devant la DNCG ce jeudi matin. Le club phocéen a sorti l’artillerie lourde puisque même Frank McCourt s’est déplacé en France pour tenter de (…)",
+    "content": "Les dirigeants de l’Olympique de Marseille passaient devant la DNCG ce jeudi matin. Le club phocéen a sorti l’artillerie lourde puisque même Frank McCourt s’est déplacé en France pour tenter de (…)",
+    "paragraphs": [
+      "Les dirigeants de l’Olympique de Marseille passaient devant la DNCG ce jeudi matin. Le club phocéen a sorti l’artillerie lourde puisque même Frank McCourt s’est déplacé en France pour tenter de (…)"
+    ],
+    "key_points": [
+      "Les dirigeants de l’Olympique de Marseille passaient devant la DNCG ce jeudi matin.",
+      "Le club phocéen a sorti l’artillerie lourde puisque même Frank McCourt s’est déplacé en France pour tenter de (…)"
+    ],
+    "telegram_summary": "Les dirigeants de l’Olympique de Marseille passaient devant la DNCG ce jeudi matin. Le club phocéen a sorti l’artillerie lourde puisque même Frank McCourt s’est déplacé en France pour tenter de (…)",
+    "link": "https://www.footmercato.net/a7726669763866840842-lom-face-a-la-dncg-stephane-richard-je-suis-serein",
+    "source_url": "https://www.footmercato.net/a7726669763866840842-lom-face-a-la-dncg-stephane-richard-je-suis-serein",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e85bc9bbac86803d",
+    "published": "2026-12-17T11:40:55+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stephane-richard-69d8cedef34fa.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stephane-richard-69d8cedef34fa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "053450141bd2011c",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
@@ -785,7 +1023,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T11:06:49+00:00",
+    "published": "2026-12-17T11:38:59+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -802,6 +1040,136 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "c827db6198457b7e",
+    "title": "Le Real Madrid n'a pas le droit de se faire éliminer par une D4, l'immense avertissement de Mourinho à ses joueurs",
+    "summary": "Le Real Madrid défie Avila (D4) en seizième de finale de la Coupe du Roi. José Mourinho a prévenu ses joueurs : ils n'ont pas le droit de vivre une humiliation et demande une concentration maximum.",
+    "summary_short": "Le Real Madrid défie Avila (D4) en seizième de finale de la Coupe du Roi. José Mourinho a prévenu ses joueurs : ils n'ont pas le droit de vivre une humiliation et demande une concentration maximum.",
+    "content": "Le Real Madrid défie Avila (D4) en seizième de finale de la Coupe du Roi. José Mourinho a prévenu ses joueurs : ils n'ont pas le droit de vivre une humiliation et demande une concentration maximum.",
+    "paragraphs": [
+      "Le Real Madrid défie Avila (D4) en seizième de finale de la Coupe du Roi. José Mourinho a prévenu ses joueurs : ils n'ont pas le droit de vivre une humiliation et demande une concentration maximum."
+    ],
+    "key_points": [
+      "Le Real Madrid défie Avila (D4) en seizième de finale de la Coupe du Roi.",
+      "José Mourinho a prévenu ses joueurs : ils n'ont pas le droit de vivre une humiliation et demande une concentration maximum."
+    ],
+    "telegram_summary": "Le Real Madrid défie Avila (D4) en seizième de finale de la Coupe du Roi. José Mourinho a prévenu ses joueurs : ils n'ont pas le droit de vivre une humiliation et demande une concentration maximum.",
+    "link": "https://www.onzemondial.com/liga/le-real-madrid-na-pas-le-droit-de-se-faire-eliminer-par-une-d4-limmense-avertissement-de-mourinho-a-ses-joueurs-1015764",
+    "source_url": "https://www.onzemondial.com/liga/le-real-madrid-na-pas-le-droit-de-se-faire-eliminer-par-une-d4-limmense-avertissement-de-mourinho-a-ses-joueurs-1015764",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c827db6198457b7e",
+    "published": "2026-12-17T11:34:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015764/412740/1200-L-le-real-madrid-n-a-pas-le-droit-de-se-faire-liminer-par-une-d4-l-immense-avertissement-de-mourinho-ses-joueurs.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015764/412740/1200-L-le-real-madrid-n-a-pas-le-droit-de-se-faire-liminer-par-une-d4-l-immense-avertissement-de-mourinho-ses-joueurs.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.231,
+      "matched_terms": [
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "df59b5b7549313f1",
+    "title": "Coupe Gambardella : le tirage complet des 32es de finale",
+    "summary": "Découvrez le tirage au sort complet des 32es de finale de la Coupe Gambardella.",
+    "summary_short": "Découvrez le tirage au sort complet des 32es de finale de la Coupe Gambardella.",
+    "content": "Découvrez le tirage au sort complet des 32es de finale de la Coupe Gambardella.",
+    "paragraphs": [
+      "Découvrez le tirage au sort complet des 32es de finale de la Coupe Gambardella."
+    ],
+    "key_points": [
+      "Découvrez le tirage au sort complet des 32es de finale de la Coupe Gambardella."
+    ],
+    "telegram_summary": "Découvrez le tirage au sort complet des 32es de finale de la Coupe Gambardella.",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-gambardella-le-tirage-complet-des-32es-de-finale-1015828",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-gambardella-le-tirage-complet-des-32es-de-finale-1015828",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=df59b5b7549313f1",
+    "published": "2026-12-17T11:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015828/412751/1200-L-coupe-gambardella-le-tirage-complet-des-32es-de-finale.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015828/412751/1200-L-coupe-gambardella-le-tirage-complet-des-32es-de-finale.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "dd23518aedfe34b6",
+    "title": "Naples : les excuses de Scott McTominay après son pétage de plombs",
+    "summary": "Scott McTominay a tenu à faire son mea culpa. Expulsé lors de l’élimination de Naples face à la Fiorentina en huitièmes de finale de Coupe d’Italie (1-1, 4-5 t.a.b.), le milieu de terrain écossais (…)",
+    "summary_short": "Scott McTominay a tenu à faire son mea culpa. Expulsé lors de l’élimination de Naples face à la Fiorentina en huitièmes de finale de Coupe d’Italie (1-1, 4-5 t.a.b.), le milieu de terrain écossais (…)",
+    "content": "Scott McTominay a tenu à faire son mea culpa. Expulsé lors de l’élimination de Naples face à la Fiorentina en huitièmes de finale de Coupe d’Italie (1-1, 4-5 t.a.b.), le milieu de terrain écossais (…)",
+    "paragraphs": [
+      "Scott McTominay a tenu à faire son mea culpa. Expulsé lors de l’élimination de Naples face à la Fiorentina en huitièmes de finale de Coupe d’Italie (1-1, 4-5 t.a.b.), le milieu de terrain écossais (…)"
+    ],
+    "key_points": [
+      "Scott McTominay a tenu à faire son mea culpa.",
+      "Expulsé lors de l’élimination de Naples face à la Fiorentina en huitièmes de finale de Coupe d’Italie (1-1, 4-5 t.a.b.), le milieu de terrain écossais (…)"
+    ],
+    "telegram_summary": "Scott McTominay a tenu à faire son mea culpa. Expulsé lors de l’élimination de Naples face à la Fiorentina en huitièmes de finale de Coupe d’Italie (1-1, 4-5 t.a.b.), le milieu de terrain écossais (…)",
+    "link": "https://www.footmercato.net/a3494029824158765430-naples-les-excuses-de-scott-mctominay-apres-son-petage-de-plombs",
+    "source_url": "https://www.footmercato.net/a3494029824158765430-naples-les-excuses-de-scott-mctominay-apres-son-petage-de-plombs",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dd23518aedfe34b6",
+    "published": "2026-12-17T11:28:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/scott-mctominay-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/scott-mctominay-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "2bfc815c17b71cee",
@@ -892,7 +1260,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -954,7 +1322,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1019,7 +1387,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1055,6 +1423,40 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "cb99c6db92e78b1a",
+    "title": "Mais que pourrait risquer l’OM, convoqué ce jeudi face à la DNCG ?",
+    "summary": "Le nouvel oral marseillais devant le gendarme financier est passé.",
+    "summary_short": "Le nouvel oral marseillais devant le gendarme financier est passé.",
+    "content": "Le nouvel oral marseillais devant le gendarme financier est passé.",
+    "paragraphs": [
+      "Le nouvel oral marseillais devant le gendarme financier est passé."
+    ],
+    "key_points": [
+      "Le nouvel oral marseillais devant le gendarme financier est passé."
+    ],
+    "telegram_summary": "Le nouvel oral marseillais devant le gendarme financier est passé.",
+    "link": "https://www.sofoot.com/breves/mais-que-pourrait-risquer-lom-convoque-ce-jeudi-face-a-la-dncg",
+    "source_url": "https://www.sofoot.com/breves/mais-que-pourrait-risquer-lom-convoque-ce-jeudi-face-a-la-dncg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb99c6db92e78b1a",
+    "published": "2026-12-17T11:00:17+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17120633/15582568.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17120633/15582568.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "So Foot"
@@ -1115,7 +1517,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1173,13 +1575,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T11:10:06.331592+00:00"
+      "checked_at": "2026-12-17T11:44:17.616556+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
+  },
+  {
+    "slug": "7da11af81ec9d58d",
+    "title": "Hake hopes Hearts and Aberdeen interviews aid Pafos",
+    "summary": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday.",
+    "summary_short": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday.",
+    "content": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday.",
+    "paragraphs": [
+      "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday."
+    ],
+    "key_points": [
+      "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday."
+    ],
+    "telegram_summary": "Rene Hake reveals he was interviewed for the recent vacancies with Heart of Midlothian and Aberdeen - and hopes inside knowledge will help his Pafos side defeat the Edinburgh visitors on Thursday.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq62pp835rr9o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7da11af81ec9d58d",
+    "published": "2026-12-17T10:51:38+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94c7/live/7467f0c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/94c7/live/7467f0c0-fa07-11f1-9bd3-41cc38a77406.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "a119de9306712ea0",
@@ -1391,16 +1827,16 @@
   {
     "slug": "2c106f9b97bd1307",
     "title": "Earps saves five penalties in London City shootout win",
-    "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup.",
-    "summary_short": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup.",
-    "content": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup.",
+    "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+    "summary_short": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
+    "content": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
     "paragraphs": [
-      "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup."
+      "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup."
     ],
     "key_points": [
-      "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup."
+      "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup."
     ],
-    "telegram_summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help the London City Lionesses beat Bristol City in the Women's Players Cup.",
+    "telegram_summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
     "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c106f9b97bd1307",
@@ -1493,17 +1929,17 @@
   {
     "slug": "24fce9ff4ff2d1cd",
     "title": "PSG : l’épineux cas Ousmane Dembélé interroge",
-    "summary": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG, Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile droite et (…)",
-    "summary_short": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG, Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile droite et (…)",
-    "content": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG, Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile droite et (…)",
+    "summary": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG (2-0), Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile (…)",
+    "summary_short": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG (2-0), Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile (…)",
+    "content": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG (2-0), Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile (…)",
     "paragraphs": [
-      "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG, Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile droite et (…)"
+      "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG (2-0), Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile (…)"
     ],
     "key_points": [
-      "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG, Ousmane Dembélé peine à retrouver son meilleur niveau.",
-      "Entre ses pépins physiques, son repositionnement sur l’aile droite et (…)"
+      "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG (2-0), Ousmane Dembélé peine à retrouver son meilleur niveau.",
+      "Entre ses pépins physiques, son repositionnement sur l’aile (…)"
     ],
-    "telegram_summary": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG, Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile droite et (…)",
+    "telegram_summary": "Encore brouillon face au Mamelodi Sundowns malgré le nouveau sacre du PSG (2-0), Ousmane Dembélé peine à retrouver son meilleur niveau. Entre ses pépins physiques, son repositionnement sur l’aile (…)",
     "link": "https://www.footmercato.net/a4744579141336467079-psg-lepineux-cas-ousmane-dembele-interroge",
     "source_url": "https://www.footmercato.net/a4744579141336467079-psg-lepineux-cas-ousmane-dembele-interroge",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=24fce9ff4ff2d1cd",
@@ -1901,382 +2337,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "656d0a2909760603",
-    "title": "Italie : un ancien international condamné à 12 ans de prison",
-    "summary": "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire. Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)",
-    "summary_short": "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire. Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)",
-    "content": "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire. Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)",
-    "paragraphs": [
-      "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire. Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)"
-    ],
-    "key_points": [
-      "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire.",
-      "Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)"
-    ],
-    "telegram_summary": "Ancien international italien et finaliste de la Coupe du monde 1970, Fabrizio Poletti se retrouve au cœur d’une lourde affaire judiciaire. Selon les informations du Sun, l’ancien défenseur de 83 ans a (…)",
-    "link": "https://www.footmercato.net/a5984449185329513753-italie-un-ancien-international-condamne-a-12-ans-de-prison",
-    "source_url": "https://www.footmercato.net/a5984449185329513753-italie-un-ancien-international-condamne-a-12-ans-de-prison",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=656d0a2909760603",
-    "published": "2026-12-17T08:49:08+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo960803.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "31d685e2d4e1c19e",
-    "title": "The evolution of Arsenal - what is the next step for Arteta?",
-    "summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-    "summary_short": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-    "content": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-    "paragraphs": [
-      "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?"
-    ],
-    "key_points": [
-      "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?"
-    ],
-    "telegram_summary": "Arsenal are six points clear in the Premier League, but what is the next phase of Mikel Arteta's tactical evolution?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqvg2jnmw42no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31d685e2d4e1c19e",
-    "published": "2026-12-17T08:43:19+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1c38/live/05f41060-f935-11f1-a6e4-e9bb739c70df.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "8534e69e24e6fdcf",
-    "title": "Equipe de France : les vérités de Deschamps sur sa relation avec Zidane",
-    "summary": "Au cours des derniers mois, la relation entre Didier Deschamps et Zinédine Zidane a beaucoup fait parler. Ce jeudi, l'ancien sélecti...",
-    "summary_short": "Au cours des derniers mois, la relation entre Didier Deschamps et Zinédine Zidane a beaucoup fait parler. Ce jeudi, l'ancien sélecti...",
-    "content": "Au cours des derniers mois, la relation entre Didier Deschamps et Zinédine Zidane a beaucoup fait parler. Ce jeudi, l'ancien sélecti...",
-    "paragraphs": [
-      "Au cours des derniers mois, la relation entre Didier Deschamps et Zinédine Zidane a beaucoup fait parler. Ce jeudi, l'ancien sélecti..."
-    ],
-    "key_points": [
-      "Au cours des derniers mois, la relation entre Didier Deschamps et Zinédine Zidane a beaucoup fait parler."
-    ],
-    "telegram_summary": "Au cours des derniers mois, la relation entre Didier Deschamps et Zinédine Zidane a beaucoup fait parler. Ce jeudi, l'ancien sélecti...",
-    "link": "https://m.maxifoot.fr/football/article-66889.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66889.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8534e69e24e6fdcf",
-    "published": "2026-12-17T08:23:42+00:00",
-    "image": "https://photo.maxifoot.fr/deschamps-france-181.jpg",
-    "source_image": "https://photo.maxifoot.fr/deschamps-france-181.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "0e56b1fbaf8f25a2",
-    "title": "PSG : João Neves prend la défense d'Ousmane Dembélé, en difficulté depuis quatre matches",
-    "summary": "Alors qu'il n'a plus été décisif depuis quatre matches, Ousmane Dembélé, l'attaquant du PSG, connaît un nouveau petit passage à vide.",
-    "summary_short": "Alors qu'il n'a plus été décisif depuis quatre matches, Ousmane Dembélé, l'attaquant du PSG, connaît un nouveau petit passage à vide.",
-    "content": "Alors qu'il n'a plus été décisif depuis quatre matches, Ousmane Dembélé, l'attaquant du PSG, connaît un nouveau petit passage à vide.",
-    "paragraphs": [
-      "Alors qu'il n'a plus été décisif depuis quatre matches, Ousmane Dembélé, l'attaquant du PSG, connaît un nouveau petit passage à vide."
-    ],
-    "key_points": [
-      "Alors qu'il n'a plus été décisif depuis quatre matches, Ousmane Dembélé, l'attaquant du PSG, connaît un nouveau petit passage à vide."
-    ],
-    "telegram_summary": "Alors qu'il n'a plus été décisif depuis quatre matches, Ousmane Dembélé, l'attaquant du PSG, connaît un nouveau petit passage à vide.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-joao-neves-prend-la-defense-d-ousmane-dembele-en-difficulte-depuis-quatre-matches-549458.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-joao-neves-prend-la-defense-d-ousmane-dembele-en-difficulte-depuis-quatre-matches-549458.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e56b1fbaf8f25a2",
-    "published": "2026-12-17T08:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207112256-3234.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261207112256-3234.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ff6664bc75e465a6",
-    "title": "Le Tissier dreaming of World Cup with England",
-    "summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-    "summary_short": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-    "content": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-    "paragraphs": [
-      "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England."
-    ],
-    "key_points": [
-      "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England."
-    ],
-    "telegram_summary": "Manchester United captain Maya Le Tissier says she is dreaming about playing at a Women's World Cup with England.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx5y1nl0439lo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff6664bc75e465a6",
-    "published": "2026-12-17T08:14:46+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/990e/live/60aaf7f0-f960-11f1-9ec6-e95abe20823b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/990e/live/60aaf7f0-f960-11f1-9ec6-e95abe20823b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "3b4e6677032d0823",
-    "title": "The Spurs player who returned four months after brain surgery",
-    "summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-    "summary_short": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-    "content": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-    "paragraphs": [
-      "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham."
-    ],
-    "key_points": [
-      "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham."
-    ],
-    "telegram_summary": "Lenna Gunning-Williams had major surgery to remove part of her skull - but recovered within four months to play for Tottenham.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqrmgy3yn7ymo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b4e6677032d0823",
-    "published": "2026-12-17T07:59:07+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/27bf/live/e1ae38d0-f974-11f1-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "49d0550cd5e8b60d",
-    "title": "WCL : Le Paris FC arrache trois derniers points face au Servette FCCF et verra les 8èmes de finale (résumé)",
-    "summary": "Le résumé du match entre le Servette FCCF et le Paris FC F (0-1, J6 Women's Champions League), disputé ce mercredi 16 décembre.",
-    "summary_short": "Le résumé du match entre le Servette FCCF et le Paris FC F (0-1, J6 Women's Champions League), disputé ce mercredi 16 décembre.",
-    "content": "Le résumé du match entre le Servette FCCF et le Paris FC F (0-1, J6 Women's Champions League), disputé ce mercredi 16 décembre.",
-    "paragraphs": [
-      "Le résumé du match entre le Servette FCCF et le Paris FC F (0-1, J6 Women's Champions League), disputé ce mercredi 16 décembre."
-    ],
-    "key_points": [
-      "Le résumé du match entre le Servette FCCF et le Paris FC F (0-1, J6 Women's Champions League), disputé ce mercredi 16 décembre."
-    ],
-    "telegram_summary": "Le résumé du match entre le Servette FCCF et le Paris FC F (0-1, J6 Women's Champions League), disputé ce mercredi 16 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-wcl-le-paris-fc-arrache-trois-derniers-points-face-au-servette-fccf-et-verra-les-8emes-de-finale-resume-549455.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-wcl-le-paris-fc-arrache-trois-derniers-points-face-au-servette-fccf-et-verra-les-8emes-de-finale-resume-549455.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=49d0550cd5e8b60d",
-    "published": "2026-12-17T07:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261217083724-2222.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261217083724-2222.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "429d61ec4d13f694",
-    "title": "Équipe de France : Didier Deschamps prend la défense de Kylian Mbappé",
-    "summary": "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine. Dans un entretien accordé à [Paris (…)",
-    "summary_short": "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine. Dans un entretien accordé à [Paris (…)",
-    "content": "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine. Dans un entretien accordé à [Paris (…)",
-    "paragraphs": [
-      "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine. Dans un entretien accordé à [Paris (…)"
-    ],
-    "key_points": [
-      "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine.",
-      "Dans un entretien accordé à [Paris (…)"
-    ],
-    "telegram_summary": "S’il n’est plus à la tête de l’équipe de France depuis le mois de juillet, Didier Deschamps continue de défendre son ancien capitaine. Dans un entretien accordé à [Paris (…)",
-    "link": "https://www.footmercato.net/a8102684756450975706-equipe-de-france-didier-deschamps-prend-la-defense-de-kylian-mbappe",
-    "source_url": "https://www.footmercato.net/a8102684756450975706-equipe-de-france-didier-deschamps-prend-la-defense-de-kylian-mbappe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=429d61ec4d13f694",
-    "published": "2026-12-17T07:42:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-637d53463254d.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mbappe-637d53463254d.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d9086b5695d1e436",
-    "title": "Coupe Intercontinentale : le Mamelodi Sundowns s’agenouille devant l’invincible PSG",
-    "summary": "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)",
-    "summary_short": "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)",
-    "content": "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)",
-    "paragraphs": [
-      "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)"
-    ],
-    "key_points": [
-      "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)"
-    ],
-    "telegram_summary": "Dominés par le PSG en finale de la Coupe Intercontinentale, les Mamelodi Sundowns ont pu mesurer le fossé qui les sépare encore des meilleures équipes du football mondial.Le Paris Saint-Germain a (…)",
-    "link": "https://www.footmercato.net/a3435796221843619219-coupe-intercontinentale-le-mamelodi-sundowns-sagenouille-devant-linvincible-psg",
-    "source_url": "https://www.footmercato.net/a3435796221843619219-coupe-intercontinentale-le-mamelodi-sundowns-sagenouille-devant-linvincible-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d9086b5695d1e436",
-    "published": "2026-12-17T07:41:13+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532034-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532034-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "8c25cbf77e1f5f34",
-    "title": "OM : sanctions possibles, ligne de défense ... Tout savoir avant le passage du club devant la DNCG",
-    "summary": "L'OM a rendez-vous ce jeudi matin avec la DNCG. Un oral forcément très attendu alors que le club avait déjà été sanctionné l'été dernier d'un encadrement de sa masse salariale et des indemnités de mutations.",
-    "summary_short": "L'OM a rendez-vous ce jeudi matin avec la DNCG. Un oral forcément très attendu alors que le club avait déjà été sanctionné l'été dernier d'un encadrement de sa masse salariale et des indemnités de mutations.",
-    "content": "L'OM a rendez-vous ce jeudi matin avec la DNCG. Un oral forcément très attendu alors que le club avait déjà été sanctionné l'été dernier d'un encadrement de sa masse salariale et des indemnités de mutations.",
-    "paragraphs": [
-      "L'OM a rendez-vous ce jeudi matin avec la DNCG. Un oral forcément très attendu alors que le club avait déjà été sanctionné l'été dernier d'un encadrement de sa masse salariale et des indemnités de mutations."
-    ],
-    "key_points": [
-      "L'OM a rendez-vous ce jeudi matin avec la DNCG.",
-      "Un oral forcément très attendu alors que le club avait déjà été sanctionné l'été dernier d'un encadrement de sa masse salariale et des indemnités de mutations."
-    ],
-    "telegram_summary": "L'OM a rendez-vous ce jeudi matin avec la DNCG. Un oral forcément très attendu alors que le club avait déjà été sanctionné l'été dernier d'un encadrement de sa masse salariale et des indemnités de mutations.",
-    "link": "https://www.onzemondial.com/ligue-1/om-sanctions-possibles-ligne-de-defense-tout-savoir-avant-le-passage-du-club-devant-la-dncg-1015726",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-sanctions-possibles-ligne-de-defense-tout-savoir-avant-le-passage-du-club-devant-la-dncg-1015726",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c25cbf77e1f5f34",
-    "published": "2026-12-17T07:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015726/412732/1200-L-om-sanctions-possibles-ligne-de-dfense-tout-savoir-avant-le-passage-du-club-devant-la-dncg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015726/412732/1200-L-om-sanctions-possibles-ligne-de-dfense-tout-savoir-avant-le-passage-du-club-devant-la-dncg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d2c2d6d044614d8e",
-    "title": "Can Palmer salvage his season with Chelsea?",
-    "summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-    "summary_short": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-    "content": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-    "paragraphs": [
-      "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?"
-    ],
-    "key_points": [
-      "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?"
-    ],
-    "telegram_summary": "Can Chelsea's Cole Palmer salvage his disappointing season after showing signs of a return to form, asks chief football writer Phil McNulty?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm702pze6r5no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2c2d6d044614d8e",
-    "published": "2026-12-17T07:13:29+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3afe/live/84b50c00-f891-11f1-8c6e-a14b8e065084.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
