@@ -1,5 +1,40 @@
 [
   {
+    "slug": "d354cc37e4f2f01d",
+    "title": "Naples : l'étonnante sortie d'Allegri",
+    "summary": "Après une première partie de saison décevante, Naples compte autant de victoires, de nuls et de défaites (5) en Serie A. Massimiliano Allegri ne croit......",
+    "summary_short": "Après une première partie de saison décevante, Naples compte autant de victoires, de nuls et de défaites (5) en Serie A. Massimiliano Allegri ne croit......",
+    "content": "Après une première partie de saison décevante, Naples compte autant de victoires, de nuls et de défaites (5) en Serie A. Massimiliano Allegri ne croit......",
+    "paragraphs": [
+      "Après une première partie de saison décevante, Naples compte autant de victoires, de nuls et de défaites (5) en Serie A. Massimiliano Allegri ne croit......"
+    ],
+    "key_points": [
+      "Après une première partie de saison décevante, Naples compte autant de victoires, de nuls et de défaites (5) en Serie A.",
+      "Massimiliano Allegri ne croit......"
+    ],
+    "telegram_summary": "Après une première partie de saison décevante, Naples compte autant de victoires, de nuls et de défaites (5) en Serie A. Massimiliano Allegri ne croit......",
+    "link": "https://www.maxifoot.fr/naples/l-etonnante-sortie-d-allegri-foot-469786.htm",
+    "source_url": "https://www.maxifoot.fr/naples/l-etonnante-sortie-d-allegri-foot-469786.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d354cc37e4f2f01d",
+    "published": "2026-12-17T15:43:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/469786.webp",
+    "source_image": "https://news.maxifoot.fr/amp/469786.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "aac9244f72c4ae33",
     "title": "Mercato ASSE : Les Verts voient déjà la vente définitive et importante de Lucas Stassin au Séville FC se compliquer",
     "summary": "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…",
@@ -194,7 +229,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -399,7 +434,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -496,7 +531,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -797,7 +832,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T15:36:10+00:00",
+    "published": "2026-12-17T15:46:24+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -940,7 +975,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -997,7 +1032,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1088,7 +1123,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1384,7 +1419,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1484,7 +1519,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1618,7 +1653,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1749,7 +1784,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T15:40:13.652152+00:00"
+      "checked_at": "2026-12-17T15:46:20.865078+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2307,39 +2342,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "1d689b6bdd7f65b0",
-    "title": "OM : \"Je suis serein\", Stéphane Richard rassure après son double oral devant la DNCG",
-    "summary": "L'OM, par la voix de son président Stéphane Richard, a affiché sa sérénité suite au passage devant la Direction nationale du contrôle de gestion (DNCG)",
-    "summary_short": "L'OM, par la voix de son président Stéphane Richard, a affiché sa sérénité suite au passage devant la Direction nationale du contrôle de gestion (DNCG)",
-    "content": "L'OM, par la voix de son président Stéphane Richard, a affiché sa sérénité suite au passage devant la Direction nationale du contrôle de gestion (DNCG)",
-    "paragraphs": [
-      "L'OM, par la voix de son président Stéphane Richard, a affiché sa sérénité suite au passage devant la Direction nationale du contrôle de gestion (DNCG)"
-    ],
-    "key_points": [
-      "L'OM, par la voix de son président Stéphane Richard, a affiché sa sérénité suite au passage devant la Direction nationale du contrôle de gestion (DNCG)"
-    ],
-    "telegram_summary": "L'OM, par la voix de son président Stéphane Richard, a affiché sa sérénité suite au passage devant la Direction nationale du contrôle de gestion (DNCG)",
-    "link": "https://www.onzemondial.com/ligue-1/om-je-suis-serein-stephane-richard-rassure-apres-son-double-oral-devant-la-dncg-1015834",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-je-suis-serein-stephane-richard-rassure-apres-son-double-oral-devant-la-dncg-1015834",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d689b6bdd7f65b0",
-    "published": "2026-12-17T12:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015834/412753/1200-L-om-je-suis-serein-stphane-richard-rassure-aprs-son-double-oral-devant-la-dncg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015834/412753/1200-L-om-je-suis-serein-stphane-richard-rassure-aprs-son-double-oral-devant-la-dncg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
