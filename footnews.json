@@ -1,5 +1,40 @@
 [
   {
+    "slug": "4cd8780053c648f4",
+    "title": "C4 : les clubs qualifiés pour les 1/8es et les barrages",
+    "summary": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
+    "summary_short": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
+    "content": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
+    "paragraphs": [
+      "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)"
+    ],
+    "key_points": [
+      "La phase de ligue de C4 a rendu son verdict ce jeudi soir.",
+      "On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)"
+    ],
+    "telegram_summary": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
+    "link": "https://www.footmercato.net/a6897997997221659744-c4-les-clubs-qualifies-pour-les-1-8es-et-les-barrages",
+    "source_url": "https://www.footmercato.net/a6897997997221659744-c4-les-clubs-qualifies-pour-les-1-8es-et-les-barrages",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cd8780053c648f4",
+    "published": "2026-12-17T22:03:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abline-6aae4dd01ebd5.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abline-6aae4dd01ebd5.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "f24bae5e9e2d91fa",
     "title": "Accord de principe entre Nice et Olivier Pantaloni pour une prolongation",
     "summary": "L’OGC Nice et Olivier Pantaloni sont proches de poursuivre leur collaboration. Selon les informations de L’Équipe, un accord de principe a été trouvé entre les deux parties pour une prolongation du (…)",
@@ -266,48 +301,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T21:40:46.536783+00:00"
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "d1d35fae9a126be3",
-    "title": "Lyon : la DNCG maintient son encadrement",
-    "summary": "L'Olympique Lyonnais reste sous surveillance. Dans un communiqué publié ce jeudi, la DNCG a annoncé le maintien de l'encadrement de la mas......",
-    "summary_short": "L'Olympique Lyonnais reste sous surveillance. Dans un communiqué publié ce jeudi, la DNCG a annoncé le maintien de l'encadrement de la mas......",
-    "content": "L'Olympique Lyonnais reste sous surveillance. Dans un communiqué publié ce jeudi, la DNCG a annoncé le maintien de l'encadrement de la mas......",
-    "paragraphs": [
-      "L'Olympique Lyonnais reste sous surveillance. Dans un communiqué publié ce jeudi, la DNCG a annoncé le maintien de l'encadrement de la mas......"
-    ],
-    "key_points": [
-      "L'Olympique Lyonnais reste sous surveillance.",
-      "Dans un communiqué publié ce jeudi, la DNCG a annoncé le maintien de l'encadrement de la mas......"
-    ],
-    "telegram_summary": "L'Olympique Lyonnais reste sous surveillance. Dans un communiqué publié ce jeudi, la DNCG a annoncé le maintien de l'encadrement de la mas......",
-    "link": "https://www.maxifoot.fr/lyon/la-dncg-maintient-son-encadrement-foot-469811.htm",
-    "source_url": "https://www.maxifoot.fr/lyon/la-dncg-maintient-son-encadrement-foot-469811.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d1d35fae9a126be3",
-    "published": "2026-12-17T19:09:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/469811.webp",
-    "source_image": "https://news.maxifoot.fr/amp/469811.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "4df88f7e14a7dc41",
@@ -343,41 +343,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "b8303e630f061296",
-    "title": "OM : la DNCG retire un point au club",
-    "summary": "L'Olympique de Marseille perd un point au classement de Ligue 1. Dans un communiqué publié ce jeudi, la DNCG a annoncé cette sanction à effet immédiat......",
-    "summary_short": "L'Olympique de Marseille perd un point au classement de Ligue 1. Dans un communiqué publié ce jeudi, la DNCG a annoncé cette sanction à effet immédiat......",
-    "content": "L'Olympique de Marseille perd un point au classement de Ligue 1. Dans un communiqué publié ce jeudi, la DNCG a annoncé cette sanction à effet immédiat......",
-    "paragraphs": [
-      "L'Olympique de Marseille perd un point au classement de Ligue 1. Dans un communiqué publié ce jeudi, la DNCG a annoncé cette sanction à effet immédiat......"
-    ],
-    "key_points": [
-      "L'Olympique de Marseille perd un point au classement de Ligue 1.",
-      "Dans un communiqué publié ce jeudi, la DNCG a annoncé cette sanction à effet immédiat......"
-    ],
-    "telegram_summary": "L'Olympique de Marseille perd un point au classement de Ligue 1. Dans un communiqué publié ce jeudi, la DNCG a annoncé cette sanction à effet immédiat......",
-    "link": "https://www.maxifoot.fr/om/la-dncg-retire-un-point-au-club-foot-469810.htm",
-    "source_url": "https://www.maxifoot.fr/om/la-dncg-retire-un-point-au-club-foot-469810.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8303e630f061296",
-    "published": "2026-12-17T19:07:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/469810.webp",
-    "source_image": "https://news.maxifoot.fr/amp/469810.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "45a416b359f3231d",
@@ -587,40 +552,6 @@
     "quality_score": 88
   },
   {
-    "slug": "477bbc404acf64be",
-    "title": "OL : Carlos Vicens enregistre (enfin) un premier retour de blessure",
-    "summary": "Julien Duranville, touché musculairement et absent lors des quatre derniers matches de l'OL, a fait son retour à l'entraînement collectif.",
-    "summary_short": "Julien Duranville, touché musculairement et absent lors des quatre derniers matches de l'OL, a fait son retour à l'entraînement collectif.",
-    "content": "Julien Duranville, touché musculairement et absent lors des quatre derniers matches de l'OL, a fait son retour à l'entraînement collectif.",
-    "paragraphs": [
-      "Julien Duranville, touché musculairement et absent lors des quatre derniers matches de l'OL, a fait son retour à l'entraînement collectif."
-    ],
-    "key_points": [
-      "Julien Duranville, touché musculairement et absent lors des quatre derniers matches de l'OL, a fait son retour à l'entraînement collectif."
-    ],
-    "telegram_summary": "Julien Duranville, touché musculairement et absent lors des quatre derniers matches de l'OL, a fait son retour à l'entraînement collectif.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-carlos-vicens-enregistre-enfin-un-premier-retour-de-blessure-549493.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-carlos-vicens-enregistre-enfin-un-premier-retour-de-blessure-549493.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=477bbc404acf64be",
-    "published": "2026-12-17T14:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261209122207-1628.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261209122207-1628.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "17cb6d4e1c4941ed",
     "title": "À Johannesburg, la fierté des supporters des Sundowns malgré la défaite face au PSG",
     "summary": "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe intercontinentale de la Fifa, le PSG conserve son titre pour la deuxième année consécutive. En Afrique du Sud, la déception domine après l’espoir d’un exploit.",
@@ -781,7 +712,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T21:40:46.536783+00:00"
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -843,7 +774,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T21:40:46.536783+00:00"
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1110,7 +1041,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T21:40:16+00:00",
+    "published": "2026-12-17T22:08:46+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1127,6 +1058,403 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "80218961b15da844",
+    "title": "Ligue Conférence : Monaco termine en beauté face à Lincoln et s'offre la première place !",
+    "summary": "Les Monégasques ont étrillé le Lincoln FC (6-0) et décrochent directement leur qualification pour les huitièmes de finale de la Ligue Conférence.",
+    "summary_short": "Les Monégasques ont étrillé le Lincoln FC (6-0) et décrochent directement leur qualification pour les huitièmes de finale de la Ligue Conférence.",
+    "content": "Les Monégasques ont étrillé le Lincoln FC (6-0) et décrochent directement leur qualification pour les huitièmes de finale de la Ligue Conférence.",
+    "paragraphs": [
+      "Les Monégasques ont étrillé le Lincoln FC (6-0) et décrochent directement leur qualification pour les huitièmes de finale de la Ligue Conférence."
+    ],
+    "key_points": [
+      "Les Monégasques ont étrillé le Lincoln FC (6-0) et décrochent directement leur qualification pour les huitièmes de finale de la Ligue Conférence."
+    ],
+    "telegram_summary": "Les Monégasques ont étrillé le Lincoln FC (6-0) et décrochent directement leur qualification pour les huitièmes de finale de la Ligue Conférence.",
+    "link": "https://www.onzemondial.com/europa-league-conference/ligue-conference-monaco-termine-en-beaute-face-a-lincoln-et-soffre-la-premiere-place-1015943",
+    "source_url": "https://www.onzemondial.com/europa-league-conference/ligue-conference-monaco-termine-en-beaute-face-a-lincoln-et-soffre-la-premiere-place-1015943",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80218961b15da844",
+    "published": "2026-12-17T22:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015943/412779/1200-L-ligue-confrence-monaco-termine-en-beaut-face-lincoln-et-s-offre-la-premire-place.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015943/412779/1200-L-ligue-confrence-monaco-termine-en-beaut-face-lincoln-et-s-offre-la-premire-place.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "f931f346d2fb6ceb",
+    "title": "Ligue Conference : Les adversaires potentiels de l'AS Monaco en huitièmes de finale de Ligue Conference",
+    "summary": "Retrouvez la liste des quatre adversaires probables de l'AS Monaco pour les huitièmes de finale de la Ligue Conference.",
+    "summary_short": "Retrouvez la liste des quatre adversaires probables de l'AS Monaco pour les huitièmes de finale de la Ligue Conference.",
+    "content": "Retrouvez la liste des quatre adversaires probables de l'AS Monaco pour les huitièmes de finale de la Ligue Conference.",
+    "paragraphs": [
+      "Retrouvez la liste des quatre adversaires probables de l'AS Monaco pour les huitièmes de finale de la Ligue Conference."
+    ],
+    "key_points": [
+      "Retrouvez la liste des quatre adversaires probables de l'AS Monaco pour les huitièmes de finale de la Ligue Conference."
+    ],
+    "telegram_summary": "Retrouvez la liste des quatre adversaires probables de l'AS Monaco pour les huitièmes de finale de la Ligue Conference.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-conference-les-adversaires-potentiels-de-l-as-monaco-en-huitiemes-de-finale-de-ligue-conference-549535.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-conference-les-adversaires-potentiels-de-l-as-monaco-en-huitiemes-de-finale-de-ligue-conference-549535.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f931f346d2fb6ceb",
+    "published": "2026-12-17T22:02:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/europa-conference-league/2026/une/ecl-20260828133714-4197.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-conference-league/2026/une/ecl-20260828133714-4197.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "bbb24739e564bc63",
+    "title": "Jeu, set et première place - Débrief et NOTES des joueurs (Monaco 6-0 Lincoln)",
+    "summary": "Sans pitié pour Lincoln Red Imps (6-0), ce jeudi, l'AS Monaco a bouclé la phase de ligue de la Ligue Conférence à la p...",
+    "summary_short": "Sans pitié pour Lincoln Red Imps (6-0), ce jeudi, l'AS Monaco a bouclé la phase de ligue de la Ligue Conférence à la p...",
+    "content": "Sans pitié pour Lincoln Red Imps (6-0), ce jeudi, l'AS Monaco a bouclé la phase de ligue de la Ligue Conférence à la p...",
+    "paragraphs": [
+      "Sans pitié pour Lincoln Red Imps (6-0), ce jeudi, l'AS Monaco a bouclé la phase de ligue de la Ligue Conférence à la p..."
+    ],
+    "key_points": [
+      "Sans pitié pour Lincoln Red Imps (6-0), ce jeudi, l'AS Monaco a bouclé la phase de ligue de la Ligue Conférence à la p..."
+    ],
+    "telegram_summary": "Sans pitié pour Lincoln Red Imps (6-0), ce jeudi, l'AS Monaco a bouclé la phase de ligue de la Ligue Conférence à la p...",
+    "link": "https://m.maxifoot.fr/football/article-66898.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66898.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbb24739e564bc63",
+    "published": "2026-12-17T22:00:19+00:00",
+    "image": "https://photo.maxifoot.fr/monaco-joie-431.jpg",
+    "source_image": "https://photo.maxifoot.fr/monaco-joie-431.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "f0436e21838007fe",
+    "title": "Monaco écrase Lincoln et termine en tête de la saison régulière",
+    "summary": "Petit échauffement pour la Coupe de France",
+    "summary_short": "Petit échauffement pour la Coupe de France",
+    "content": "Petit échauffement pour la Coupe de France",
+    "paragraphs": [
+      "Petit échauffement pour la Coupe de France"
+    ],
+    "key_points": [
+      "Petit échauffement pour la Coupe de France"
+    ],
+    "telegram_summary": "Petit échauffement pour la Coupe de France",
+    "link": "https://www.sofoot.com/breves/monaco-ecrase-lincoln-et-termine-en-tete-de-la-saison-reguliere",
+    "source_url": "https://www.sofoot.com/breves/monaco-ecrase-lincoln-et-termine-en-tete-de-la-saison-reguliere",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f0436e21838007fe",
+    "published": "2026-12-17T21:59:32+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17225905/15607752.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17225905/15607752.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "c798f67712ca1fa9",
+    "title": "Coupe du Roi : Le Real Madrid s'impose facilement contre le Real Avila et rejoint les 8es de finale (résumé)",
+    "summary": "Le résumé du match entre le Real Avila et le Real Madrid (1-3), comptant pour les seizièmes de finale de Coupe du Roi.",
+    "summary_short": "Le résumé du match entre le Real Avila et le Real Madrid (1-3), comptant pour les seizièmes de finale de Coupe du Roi.",
+    "content": "Le résumé du match entre le Real Avila et le Real Madrid (1-3), comptant pour les seizièmes de finale de Coupe du Roi.",
+    "paragraphs": [
+      "Le résumé du match entre le Real Avila et le Real Madrid (1-3), comptant pour les seizièmes de finale de Coupe du Roi."
+    ],
+    "key_points": [
+      "Le résumé du match entre le Real Avila et le Real Madrid (1-3), comptant pour les seizièmes de finale de Coupe du Roi."
+    ],
+    "telegram_summary": "Le résumé du match entre le Real Avila et le Real Madrid (1-3), comptant pour les seizièmes de finale de Coupe du Roi.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-du-roi-le-real-madrid-s-impose-facilement-contre-le-real-avila-et-rejoint-les-8es-de-finale-resume-549533.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-du-roi-le-real-madrid-s-impose-facilement-contre-le-real-avila-et-rejoint-les-8es-de-finale-resume-549533.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c798f67712ca1fa9",
+    "published": "2026-12-17T21:57:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217225603-4084.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217225603-4084.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "348188ae5cf07df8",
+    "title": "Coupe du Roi : sans Mbappé et Bellingham, le Real Madrid ne tremble pas face au Real Ávila",
+    "summary": "Avec une équipe remaniée, le Real Madrid a maîtrisé son entrée en lice en Coupe du Roi et validé son billet pour les huitièmes de finale.",
+    "summary_short": "Avec une équipe remaniée, le Real Madrid a maîtrisé son entrée en lice en Coupe du Roi et validé son billet pour les huitièmes de finale.",
+    "content": "Avec une équipe remaniée, le Real Madrid a maîtrisé son entrée en lice en Coupe du Roi et validé son billet pour les huitièmes de finale.",
+    "paragraphs": [
+      "Avec une équipe remaniée, le Real Madrid a maîtrisé son entrée en lice en Coupe du Roi et validé son billet pour les huitièmes de finale."
+    ],
+    "key_points": [
+      "Avec une équipe remaniée, le Real Madrid a maîtrisé son entrée en lice en Coupe du Roi et validé son billet pour les huitièmes de finale."
+    ],
+    "telegram_summary": "Avec une équipe remaniée, le Real Madrid a maîtrisé son entrée en lice en Coupe du Roi et validé son billet pour les huitièmes de finale.",
+    "link": "https://www.onzemondial.com/etranger/espagne/a,1015936,coupe-du-roi-sans-mbapp-et-bellingham-le-real-madrid-ne-tremble-pas-face-au-real-vila.html",
+    "source_url": "https://www.onzemondial.com/etranger/espagne/a,1015936,coupe-du-roi-sans-mbapp-et-bellingham-le-real-madrid-ne-tremble-pas-face-au-real-vila.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=348188ae5cf07df8",
+    "published": "2026-12-17T21:54:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015936/412778/1200-L-coupe-du-roi-sans-mbapp-et-bellingham-le-real-madrid-ne-tremble-pas-face-au-real-vila.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015936/412778/1200-L-coupe-du-roi-sans-mbapp-et-bellingham-le-real-madrid-ne-tremble-pas-face-au-real-vila.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50796709",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "published": "2026-12-16T22:39:14Z",
+      "score": 0.231,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "51551de1c80a4a16",
+    "title": "C4 : Monaco cartonne Lincoln et termine premier de la phase de ligue",
+    "summary": "Carton plein pour Monaco en Ligue Conférence. Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0).",
+    "summary_short": "Carton plein pour Monaco en Ligue Conférence. Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0).",
+    "content": "Carton plein pour Monaco en Ligue Conférence. Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0). Edan Diop a (…)",
+    "paragraphs": [
+      "Carton plein pour Monaco en Ligue Conférence. Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0). Edan Diop a (…)"
+    ],
+    "key_points": [
+      "Carton plein pour Monaco en Ligue Conférence.",
+      "Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0)."
+    ],
+    "telegram_summary": "Carton plein pour Monaco en Ligue Conférence. Les joueurs de Filipe Luis se sont imposés sans bouleverser les prévisions ce jeudi soir face à Lincoln, modeste club de Gibraltar (6-0).",
+    "link": "https://www.footmercato.net/a1519528656418211940-c4-monaco-cartonne-lincoln-et-termine-premier-de-la-phase-de-ligue",
+    "source_url": "https://www.footmercato.net/a1519528656418211940-c4-monaco-cartonne-lincoln-et-termine-premier-de-la-phase-de-ligue",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=51551de1c80a4a16",
+    "published": "2026-12-17T21:52:55+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine534576-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine534576-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "43640e6776eb1ea4",
+    "title": "Coupe du Roi : sans Mbappé, le Real Madrid fait le job face à Avila",
+    "summary": "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol.",
+    "summary_short": "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol.",
+    "content": "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol. Privés (…)",
+    "paragraphs": [
+      "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol. Privés (…)"
+    ],
+    "key_points": [
+      "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol."
+    ],
+    "telegram_summary": "Ce jeudi soir, les 16es de finale de la Coupe du Roi se poursuivaient avec une affiche pour le moins déséquilibrée entre le Real Madrid et le Real Avila, pensionnaire de 4e division espagnol.",
+    "link": "https://www.footmercato.net/a2159350463022528445-coupe-du-roi-sans-mbappe-le-real-madrid-fait-le-job-face-a-avila",
+    "source_url": "https://www.footmercato.net/a2159350463022528445-coupe-du-roi-sans-mbappe-le-real-madrid-fait-le-job-face-a-avila",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=43640e6776eb1ea4",
+    "published": "2026-12-17T21:51:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius2-6aeb937bc5ad1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius2-6aeb937bc5ad1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50796709",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "published": "2026-12-16T22:39:14Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "mbappe",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "86c2077a1f211a70",
+    "title": "Ligue Conference : L'AS Monaco étrille les Lincoln Red Imps et termine à la première place de la phase de ligue (résumé)",
+    "summary": "L'AS Monaco a assuré la première place de la phase de ligue de Ligue Conference en s'imposant avec la manière face aux Lincoln Red Imps (6-0) ce jeudi 17 décembre.",
+    "summary_short": "L'AS Monaco a assuré la première place de la phase de ligue de Ligue Conference en s'imposant avec la manière face aux Lincoln Red Imps (6-0) ce jeudi 17 décembre.",
+    "content": "L'AS Monaco a assuré la première place de la phase de ligue de Ligue Conference en s'imposant avec la manière face aux Lincoln Red Imps (6-0) ce jeudi 17 décembre.",
+    "paragraphs": [
+      "L'AS Monaco a assuré la première place de la phase de ligue de Ligue Conference en s'imposant avec la manière face aux Lincoln Red Imps (6-0) ce jeudi 17 décembre."
+    ],
+    "key_points": [
+      "L'AS Monaco a assuré la première place de la phase de ligue de Ligue Conference en s'imposant avec la manière face aux Lincoln Red Imps (6-0) ce jeudi 17 décembre."
+    ],
+    "telegram_summary": "L'AS Monaco a assuré la première place de la phase de ligue de Ligue Conference en s'imposant avec la manière face aux Lincoln Red Imps (6-0) ce jeudi 17 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-conference-l-as-monaco-etrille-les-lincoln-red-imps-et-termine-a-la-premiere-place-de-la-phase-de-ligue-resume-549532.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-conference-l-as-monaco-etrille-les-lincoln-red-imps-et-termine-a-la-premiere-place-de-la-phase-de-ligue-resume-549532.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=86c2077a1f211a70",
+    "published": "2026-12-17T21:51:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/europa-conference-league/2026/une/ecl-20261217224305-9874.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/europa-conference-league/2026/une/ecl-20261217224305-9874.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a17365bff25de014",
+    "title": "Équipe de France : Didier Deschamps s’explique sur l’absence d’hommage de la FFF",
+    "summary": "Après quatorze années passées à la tête de l’équipe de France, Didier Deschamps a quitté ses fonctions en juillet dernier sans bénéficier d’un hommage officiel de la Fédération française de football. (…)",
+    "summary_short": "Après quatorze années passées à la tête de l’équipe de France, Didier Deschamps a quitté ses fonctions en juillet dernier sans bénéficier d’un hommage officiel de la Fédération française de football. (…)",
+    "content": "Après quatorze années passées à la tête de l’équipe de France, Didier Deschamps a quitté ses fonctions en juillet dernier sans bénéficier d’un hommage officiel de la Fédération française de football. (…)",
+    "paragraphs": [
+      "Après quatorze années passées à la tête de l’équipe de France, Didier Deschamps a quitté ses fonctions en juillet dernier sans bénéficier d’un hommage officiel de la Fédération française de football. (…)"
+    ],
+    "key_points": [
+      "Après quatorze années passées à la tête de l’équipe de France, Didier Deschamps a quitté ses fonctions en juillet dernier sans bénéficier d’un hommage officiel de la Fédération française de football. (…)"
+    ],
+    "telegram_summary": "Après quatorze années passées à la tête de l’équipe de France, Didier Deschamps a quitté ses fonctions en juillet dernier sans bénéficier d’un hommage officiel de la Fédération française de football. (…)",
+    "link": "https://www.footmercato.net/a927663549550869962-equipe-de-france-didier-deschamps-sexplique-sur-labsence-dhommage-de-la-fff",
+    "source_url": "https://www.footmercato.net/a927663549550869962-equipe-de-france-didier-deschamps-sexplique-sur-labsence-dhommage-de-la-fff",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a17365bff25de014",
+    "published": "2026-12-17T21:48:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour659256-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour659256-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "c8a79ede5bfde895",
@@ -1604,7 +1932,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T21:40:46.536783+00:00"
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1739,7 +2067,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T21:40:46.536783+00:00"
+      "checked_at": "2026-12-17T22:10:11.043282+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1849,40 +2177,6 @@
     "quality_score": 80
   },
   {
-    "slug": "8c12811651526fab",
-    "title": "OM : la DNCG rend son verdict",
-    "summary": "Entendu à deux reprises ce jeudi par la Direction nationale du contrôle de gestion, l'Olympique de Marseille a écopé d&...",
-    "summary_short": "Entendu à deux reprises ce jeudi par la Direction nationale du contrôle de gestion, l'Olympique de Marseille a écopé d&...",
-    "content": "Entendu à deux reprises ce jeudi par la Direction nationale du contrôle de gestion, l'Olympique de Marseille a écopé d&...",
-    "paragraphs": [
-      "Entendu à deux reprises ce jeudi par la Direction nationale du contrôle de gestion, l'Olympique de Marseille a écopé d&..."
-    ],
-    "key_points": [
-      "Entendu à deux reprises ce jeudi par la Direction nationale du contrôle de gestion, l'Olympique de Marseille a écopé d&..."
-    ],
-    "telegram_summary": "Entendu à deux reprises ce jeudi par la Direction nationale du contrôle de gestion, l'Olympique de Marseille a écopé d&...",
-    "link": "https://m.maxifoot.fr/football/article-66897.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66897.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c12811651526fab",
-    "published": "2026-12-17T19:12:41+00:00",
-    "image": "https://photo.maxifoot.fr/marseille-logo-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/marseille-logo-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "d3fb886c1e040095",
     "title": "OM : L'Olympique de Marseille réagit à la sanction infligée par la DNCG",
     "summary": "Dans un communiqué publié ce jeudi 17 décembre, l'Olympique de Marseille a réagi à la sanction infligée par la DNCG de retirer un point au classement de la Ligue 1.",
@@ -1979,246 +2273,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "65c68e179433d9e3",
-    "title": "DNCG : La DNCG rend son verdict tant attendu... l'Olympique de Marseille est fixé !",
-    "summary": "Ce jeudi 17 décembre, la DNCG a rendu son verdict après la double audition de l'Olympique de Marseille.",
-    "summary_short": "Ce jeudi 17 décembre, la DNCG a rendu son verdict après la double audition de l'Olympique de Marseille.",
-    "content": "Ce jeudi 17 décembre, la DNCG a rendu son verdict après la double audition de l'Olympique de Marseille.",
-    "paragraphs": [
-      "Ce jeudi 17 décembre, la DNCG a rendu son verdict après la double audition de l'Olympique de Marseille."
-    ],
-    "key_points": [
-      "Ce jeudi 17 décembre, la DNCG a rendu son verdict après la double audition de l'Olympique de Marseille."
-    ],
-    "telegram_summary": "Ce jeudi 17 décembre, la DNCG a rendu son verdict après la double audition de l'Olympique de Marseille.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-dncg-la-dncg-rend-son-verdict-tant-attendu-l-olympique-de-marseille-est-fixe-549515.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-dncg-la-dncg-rend-son-verdict-tant-attendu-l-olympique-de-marseille-est-fixe-549515.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65c68e179433d9e3",
-    "published": "2026-12-17T18:54:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114237-3402.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114237-3402.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2a9f17abd637ef31",
-    "title": "PSG : Nasser Al-Khelaïfi a encore faim de trophées",
-    "summary": "Nasser Al-Khelaïfi est actuellement sur un nuage. Depuis deux saisons, le Paris Saint-Germain ne cesse d’enrichir son palmarès, avec notamment ces deux victoires successives en Ligue des Champions et (…)",
-    "summary_short": "Nasser Al-Khelaïfi est actuellement sur un nuage. Depuis deux saisons, le Paris Saint-Germain ne cesse d’enrichir son palmarès, avec notamment ces deux victoires successives en Ligue des Champions et (…)",
-    "content": "Nasser Al-Khelaïfi est actuellement sur un nuage. Depuis deux saisons, le Paris Saint-Germain ne cesse d’enrichir son palmarès, avec notamment ces deux victoires successives en Ligue des Champions et (…)",
-    "paragraphs": [
-      "Nasser Al-Khelaïfi est actuellement sur un nuage. Depuis deux saisons, le Paris Saint-Germain ne cesse d’enrichir son palmarès, avec notamment ces deux victoires successives en Ligue des Champions et (…)"
-    ],
-    "key_points": [
-      "Nasser Al-Khelaïfi est actuellement sur un nuage.",
-      "Depuis deux saisons, le Paris Saint-Germain ne cesse d’enrichir son palmarès, avec notamment ces deux victoires successives en Ligue des Champions et (…)"
-    ],
-    "telegram_summary": "Nasser Al-Khelaïfi est actuellement sur un nuage. Depuis deux saisons, le Paris Saint-Germain ne cesse d’enrichir son palmarès, avec notamment ces deux victoires successives en Ligue des Champions et (…)",
-    "link": "https://www.footmercato.net/a5907523324842747484-psg-nasser-al-khelaifi-a-encore-faim-de-trophees",
-    "source_url": "https://www.footmercato.net/a5907523324842747484-psg-nasser-al-khelaifi-a-encore-faim-de-trophees",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2a9f17abd637ef31",
-    "published": "2026-12-17T18:45:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532033-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532033-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e6beca261b689a0d",
-    "title": "Sporting CP : Paulo Fonseca est cash sur Endrick",
-    "summary": "Désormais au Sporting CP, Paulo Fonseca pense au prochain mercato et aux potentiels joueurs qui peuvent renforcer son équipe. Une chose semble certaine, il ne fera pas venir Endrick, avec qui il a (…)",
-    "summary_short": "Désormais au Sporting CP, Paulo Fonseca pense au prochain mercato et aux potentiels joueurs qui peuvent renforcer son équipe. Une chose semble certaine, il ne fera pas venir Endrick, avec qui il a (…)",
-    "content": "Désormais au Sporting CP, Paulo Fonseca pense au prochain mercato et aux potentiels joueurs qui peuvent renforcer son équipe. Une chose semble certaine, il ne fera pas venir Endrick, avec qui il a (…)",
-    "paragraphs": [
-      "Désormais au Sporting CP, Paulo Fonseca pense au prochain mercato et aux potentiels joueurs qui peuvent renforcer son équipe. Une chose semble certaine, il ne fera pas venir Endrick, avec qui il a (…)"
-    ],
-    "key_points": [
-      "Désormais au Sporting CP, Paulo Fonseca pense au prochain mercato et aux potentiels joueurs qui peuvent renforcer son équipe.",
-      "Une chose semble certaine, il ne fera pas venir Endrick, avec qui il a (…)"
-    ],
-    "telegram_summary": "Désormais au Sporting CP, Paulo Fonseca pense au prochain mercato et aux potentiels joueurs qui peuvent renforcer son équipe. Une chose semble certaine, il ne fera pas venir Endrick, avec qui il a (…)",
-    "link": "https://www.footmercato.net/a3076648640427328818-sporting-cp-paulo-fonseca-est-cash-sur-endrick",
-    "source_url": "https://www.footmercato.net/a3076648640427328818-sporting-cp-paulo-fonseca-est-cash-sur-endrick",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6beca261b689a0d",
-    "published": "2026-12-17T18:25:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fonsecaendrick.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/fonsecaendrick.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "232110bc0842e955",
-    "title": "Coupe de France : La FFF tient enfin un accord pour la diffusion de la Coupe de France",
-    "summary": "La Coupe de France devrait bientôt connaître un dénouement dans son interminable feuilleton des droits TV.",
-    "summary_short": "La Coupe de France devrait bientôt connaître un dénouement dans son interminable feuilleton des droits TV.",
-    "content": "La Coupe de France devrait bientôt connaître un dénouement dans son interminable feuilleton des droits TV.",
-    "paragraphs": [
-      "La Coupe de France devrait bientôt connaître un dénouement dans son interminable feuilleton des droits TV."
-    ],
-    "key_points": [
-      "La Coupe de France devrait bientôt connaître un dénouement dans son interminable feuilleton des droits TV."
-    ],
-    "telegram_summary": "La Coupe de France devrait bientôt connaître un dénouement dans son interminable feuilleton des droits TV.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-fff-tient-enfin-un-accord-pour-la-diffusion-de-la-coupe-de-france-549511.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-fff-tient-enfin-un-accord-pour-la-diffusion-de-la-coupe-de-france-549511.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=232110bc0842e955",
-    "published": "2026-12-17T18:17:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142019-4037.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142019-4037.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "88bef90403d41063",
-    "title": "Mercato : Nusa dit oui à Arsenal",
-    "summary": "Également courtisé par le Paris Saint-Germain, Antonio Nusa a donné son accord de principe à Arsenal en vue d'un trans...",
-    "summary_short": "Également courtisé par le Paris Saint-Germain, Antonio Nusa a donné son accord de principe à Arsenal en vue d'un trans...",
-    "content": "Également courtisé par le Paris Saint-Germain, Antonio Nusa a donné son accord de principe à Arsenal en vue d'un trans...",
-    "paragraphs": [
-      "Également courtisé par le Paris Saint-Germain, Antonio Nusa a donné son accord de principe à Arsenal en vue d'un trans..."
-    ],
-    "key_points": [
-      "Également courtisé par le Paris Saint-Germain, Antonio Nusa a donné son accord de principe à Arsenal en vue d'un trans..."
-    ],
-    "telegram_summary": "Également courtisé par le Paris Saint-Germain, Antonio Nusa a donné son accord de principe à Arsenal en vue d'un trans...",
-    "link": "https://m.maxifoot.fr/football/article-66896.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66896.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88bef90403d41063",
-    "published": "2026-12-17T18:10:06+00:00",
-    "image": "https://photo.maxifoot.fr/rb-leipzig-nusa-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/rb-leipzig-nusa-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "aa33fa2382fc901e",
-    "title": "OM : trop de Guronsan pour Bakola, les dessous de la bagarre Rowe-Rabiot... révélations dingues !",
-    "summary": "Un excès de Guronsan serait à l'origine du malaise de Darryl Bakola, survenu en plein milieu de la violente altercation entre Adrien Rabiot et Jonathan Rowe.",
-    "summary_short": "Un excès de Guronsan serait à l'origine du malaise de Darryl Bakola, survenu en plein milieu de la violente altercation entre Adrien Rabiot et Jonathan Rowe.",
-    "content": "Un excès de Guronsan serait à l'origine du malaise de Darryl Bakola, survenu en plein milieu de la violente altercation entre Adrien Rabiot et Jonathan Rowe.",
-    "paragraphs": [
-      "Un excès de Guronsan serait à l'origine du malaise de Darryl Bakola, survenu en plein milieu de la violente altercation entre Adrien Rabiot et Jonathan Rowe."
-    ],
-    "key_points": [
-      "Un excès de Guronsan serait à l'origine du malaise de Darryl Bakola, survenu en plein milieu de la violente altercation entre Adrien Rabiot et Jonathan Rowe."
-    ],
-    "telegram_summary": "Un excès de Guronsan serait à l'origine du malaise de Darryl Bakola, survenu en plein milieu de la violente altercation entre Adrien Rabiot et Jonathan Rowe.",
-    "link": "https://www.onzemondial.com/ligue-1/om-trop-de-guronsan-pour-bakola-les-dessous-de-la-bagarre-rowe-rabiot-revelations-dingues-1015907",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-trop-de-guronsan-pour-bakola-les-dessous-de-la-bagarre-rowe-rabiot-revelations-dingues-1015907",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa33fa2382fc901e",
-    "published": "2026-12-17T18:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015907/412771/1200-L-om-trop-de-guronsan-pour-bakola-les-dessous-de-la-bagarre-rowe-rabiot-rvlations-dingues.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015907/412771/1200-L-om-trop-de-guronsan-pour-bakola-les-dessous-de-la-bagarre-rowe-rabiot-rvlations-dingues.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "68701c31ec1eb3ea",
-    "title": "Patrice Evra fracasse les détracteurs de Cristiano Ronaldo et envoie une pique à Messi !",
-    "summary": "Dans un entretien accordé à Sports Uncensored, Patrice Evra a vivement pris la défense de Cristiano Ronaldo en dénonçant le traitement réservé au Portugais par certains entraîneurs, notamment Erik ten (…)",
-    "summary_short": "Dans un entretien accordé à Sports Uncensored, Patrice Evra a vivement pris la défense de Cristiano Ronaldo en dénonçant le traitement réservé au Portugais par certains entraîneurs, notamment Erik ten (…)",
-    "content": "Dans un entretien accordé à Sports Uncensored, Patrice Evra a vivement pris la défense de Cristiano Ronaldo en dénonçant le traitement réservé au Portugais par certains entraîneurs, notamment Erik ten (…)",
-    "paragraphs": [
-      "Dans un entretien accordé à Sports Uncensored, Patrice Evra a vivement pris la défense de Cristiano Ronaldo en dénonçant le traitement réservé au Portugais par certains entraîneurs, notamment Erik ten (…)"
-    ],
-    "key_points": [
-      "Dans un entretien accordé à Sports Uncensored, Patrice Evra a vivement pris la défense de Cristiano Ronaldo en dénonçant le traitement réservé au Portugais par certains entraîneurs, notamment Erik ten (…)"
-    ],
-    "telegram_summary": "Dans un entretien accordé à Sports Uncensored, Patrice Evra a vivement pris la défense de Cristiano Ronaldo en dénonçant le traitement réservé au Portugais par certains entraîneurs, notamment Erik ten (…)",
-    "link": "https://www.footmercato.net/a972077107152818899-patrice-evra-fracasse-les-detracteurs-de-cristiano-ronaldo-et-envoie-une-pique-a-messi",
-    "source_url": "https://www.footmercato.net/a972077107152818899-patrice-evra-fracasse-les-detracteurs-de-cristiano-ronaldo-et-envoie-une-pique-a-messi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68701c31ec1eb3ea",
-    "published": "2026-12-17T17:54:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra-5f917ac664032.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra-5f917ac664032.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
