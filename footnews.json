@@ -1,5 +1,69 @@
 [
   {
+    "slug": "4441f0bb6da0cc4c",
+    "title": "Manchester United passe à l’action pour Mohamed Simakan",
+    "summary": "Élément essentiel d’Al-Nassr depuis son arrivée en Arabie saoudite à l’été 2025, Mohamed Simakan pourrait bien quitter la Saudi Pro League en janvier. Le profil de l’ancien défenseur du RB Leipzig est (…)",
+    "summary_short": "Élément essentiel d’Al-Nassr depuis son arrivée en Arabie saoudite à l’été 2025, Mohamed Simakan pourrait bien quitter la Saudi Pro League en janvier. Le profil de l’ancien défenseur du RB Leipzig est (…)",
+    "content": "Élément essentiel d’Al-Nassr depuis son arrivée en Arabie saoudite à l’été 2025, Mohamed Simakan pourrait bien quitter la Saudi Pro League en janvier. Le profil de l’ancien défenseur du RB Leipzig est (…)",
+    "paragraphs": [
+      "Élément essentiel d’Al-Nassr depuis son arrivée en Arabie saoudite à l’été 2025, Mohamed Simakan pourrait bien quitter la Saudi Pro League en janvier. Le profil de l’ancien défenseur du RB Leipzig est (…)"
+    ],
+    "key_points": [
+      "Élément essentiel d’Al-Nassr depuis son arrivée en Arabie saoudite à l’été 2025, Mohamed Simakan pourrait bien quitter la Saudi Pro League en janvier.",
+      "Le profil de l’ancien défenseur du RB Leipzig est (…)"
+    ],
+    "telegram_summary": "Élément essentiel d’Al-Nassr depuis son arrivée en Arabie saoudite à l’été 2025, Mohamed Simakan pourrait bien quitter la Saudi Pro League en janvier. Le profil de l’ancien défenseur du RB Leipzig est (…)",
+    "link": "https://www.footmercato.net/a1049758896080851374-manchester-united-passe-a-laction-pour-mohamed-simakan",
+    "source_url": "https://www.footmercato.net/a1049758896080851374-manchester-united-passe-a-laction-pour-mohamed-simakan",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4441f0bb6da0cc4c",
+    "published": "2026-12-17T13:35:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mohamed-simakan-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mohamed-simakan-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50651521",
+      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
+      "published": "2026-12-01T23:58:21Z",
+      "score": 0.2,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Manchester United",
+        "Stade Rennais"
+      ],
+      "athletes": [
+        "Mahamadou Nagida"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "b9a9926a6cfe6ef8",
     "title": "CAN 2025 : le Maroc encore recalé par le TAS dans l’affaire de la finale face au Sénégal",
     "summary": "Le Maroc connaît un nouveau revers dans ces recours déposés devant le TAS après la perte de la Coupe d'Afrique des Nations.",
@@ -196,7 +260,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -503,7 +567,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -530,40 +594,6 @@
     "published": "2026-12-17T07:15:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260916114635-5613.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260916114635-5613.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ba361121cdf4cf3b",
-    "title": "WCL : Le PSG décroche une précieuse victoire face à la Juventus et se qualifie pour les barrages (résumé)",
-    "summary": "Le résumé du match de Ligue des champions féminine entre le PSG et la Juventus.",
-    "summary_short": "Le résumé du match de Ligue des champions féminine entre le PSG et la Juventus.",
-    "content": "Le résumé du match de Ligue des champions féminine entre le PSG et la Juventus.",
-    "paragraphs": [
-      "Le résumé du match de Ligue des champions féminine entre le PSG et la Juventus."
-    ],
-    "key_points": [
-      "Le résumé du match de Ligue des champions féminine entre le PSG et la Juventus."
-    ],
-    "telegram_summary": "Le résumé du match de Ligue des champions féminine entre le PSG et la Juventus.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-wcl-le-psg-decroche-une-precieuse-victoire-face-a-la-juventus-et-se-qualifie-pour-les-barrages-resume-549438.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-wcl-le-psg-decroche-une-precieuse-victoire-face-a-la-juventus-et-se-qualifie-pour-les-barrages-resume-549438.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ba361121cdf4cf3b",
-    "published": "2026-12-16T22:12:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261216231006-2585.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261216231006-2585.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -633,7 +663,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -934,7 +964,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T13:06:58+00:00",
+    "published": "2026-12-17T13:40:34+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -951,6 +981,205 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "c3ff250c4aa249d6",
+    "title": "OM : Stéphane Richard affiche sa totale sérénité après la double audition de l'OM devant la DNCG",
+    "summary": "Suite aux deux auditions très importantes de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président du club marseillais, s'est présenté face aux médias présents à Paris.",
+    "summary_short": "Suite aux deux auditions très importantes de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président du club marseillais, s'est présenté face aux médias présents à Paris.",
+    "content": "Suite aux deux auditions très importantes de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président du club marseillais, s'est présenté face aux médias présents à Paris.",
+    "paragraphs": [
+      "Suite aux deux auditions très importantes de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président du club marseillais, s'est présenté face aux médias présents à Paris."
+    ],
+    "key_points": [
+      "Suite aux deux auditions très importantes de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président du club marseillais, s'est présenté face aux médias présents à Paris."
+    ],
+    "telegram_summary": "Suite aux deux auditions très importantes de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président du club marseillais, s'est présenté face aux médias présents à Paris.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-affiche-sa-totale-serenite-apres-la-double-audition-de-l-om-devant-la-dncg-549484.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-affiche-sa-totale-serenite-apres-la-double-audition-de-l-om-devant-la-dncg-549484.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c3ff250c4aa249d6",
+    "published": "2026-12-17T13:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114250-6632.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114250-6632.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "648ca0c2fb8bb95d",
+    "title": "Erling Haaland piège un jeune fan de Manchester United",
+    "summary": "Les fêtes de fin d’année approchent et Erling Haaland s’est amusé en se déguisant en Père Noël au Trafford Centre, le plus grand centre commercial de Manchester. De nombreux enfants ont reçu des (…)",
+    "summary_short": "Les fêtes de fin d’année approchent et Erling Haaland s’est amusé en se déguisant en Père Noël au Trafford Centre, le plus grand centre commercial de Manchester. De nombreux enfants ont reçu des (…)",
+    "content": "Les fêtes de fin d’année approchent et Erling Haaland s’est amusé en se déguisant en Père Noël au Trafford Centre, le plus grand centre commercial de Manchester. De nombreux enfants ont reçu des (…)",
+    "paragraphs": [
+      "Les fêtes de fin d’année approchent et Erling Haaland s’est amusé en se déguisant en Père Noël au Trafford Centre, le plus grand centre commercial de Manchester. De nombreux enfants ont reçu des (…)"
+    ],
+    "key_points": [
+      "Les fêtes de fin d’année approchent et Erling Haaland s’est amusé en se déguisant en Père Noël au Trafford Centre, le plus grand centre commercial de Manchester.",
+      "De nombreux enfants ont reçu des (…)"
+    ],
+    "telegram_summary": "Les fêtes de fin d’année approchent et Erling Haaland s’est amusé en se déguisant en Père Noël au Trafford Centre, le plus grand centre commercial de Manchester. De nombreux enfants ont reçu des (…)",
+    "link": "https://www.footmercato.net/a8256398185015055056-erling-haaland-piege-un-jeune-fan-de-manchester-united",
+    "source_url": "https://www.footmercato.net/a8256398185015055056-erling-haaland-piege-un-jeune-fan-de-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=648ca0c2fb8bb95d",
+    "published": "2026-12-17T13:28:24+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p-1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50807896",
+      "url": "https://www.espn.com/soccer/story/_/id/50807896/erling-haaland-man-united-santa-claus-man-city",
+      "published": "2026-12-17T10:25:34Z",
+      "score": 0.25,
+      "matched_terms": [
+        "erling",
+        "haaland",
+        "united"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [
+        "Erling Haaland"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "d61e25454ea29d91",
+    "title": "ASSE : 3 pistes Made In Ligue 2 pour remplacer Le Cardinal !",
+    "summary": "Ian Cathro a annoncé une sacrée tuile pour Julien Le Cardinal, cela pourrait ainsi pousser les Verts à regarder en Ligue 2 pour recruter cet hiver.",
+    "summary_short": "Ian Cathro a annoncé une sacrée tuile pour Julien Le Cardinal, cela pourrait ainsi pousser les Verts à regarder en Ligue 2 pour recruter cet hiver.",
+    "content": "Ian Cathro a annoncé une sacrée tuile pour Julien Le Cardinal, cela pourrait ainsi pousser les Verts à regarder en Ligue 2 pour recruter cet hiver.",
+    "paragraphs": [
+      "Ian Cathro a annoncé une sacrée tuile pour Julien Le Cardinal, cela pourrait ainsi pousser les Verts à regarder en Ligue 2 pour recruter cet hiver."
+    ],
+    "key_points": [
+      "Ian Cathro a annoncé une sacrée tuile pour Julien Le Cardinal, cela pourrait ainsi pousser les Verts à regarder en Ligue 2 pour recruter cet hiver."
+    ],
+    "telegram_summary": "Ian Cathro a annoncé une sacrée tuile pour Julien Le Cardinal, cela pourrait ainsi pousser les Verts à regarder en Ligue 2 pour recruter cet hiver.",
+    "link": "https://www.onzemondial.com/ligue-2/asse-3-pistes-made-in-ligue-2-pour-remplacer-le-cardinal-1015792",
+    "source_url": "https://www.onzemondial.com/ligue-2/asse-3-pistes-made-in-ligue-2-pour-remplacer-le-cardinal-1015792",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d61e25454ea29d91",
+    "published": "2026-12-17T13:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015792/412745/1200-L-asse-3-pistes-made-in-ligue-2-pour-remplacer-le-cardinal.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015792/412745/1200-L-asse-3-pistes-made-in-ligue-2-pour-remplacer-le-cardinal.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3cad4dc632326887",
+    "title": "Coup Gambardella : Toutes les affiches des 32èmes de finale",
+    "summary": "Ce jeudi 17 décembre, a eu lieu le tirage au sort des 32èmes de finale de la Coupe Gambardella, effectué au siège de la FFF après le premier tour fédéral qui s'est tenu le week-end dernier.",
+    "summary_short": "Ce jeudi 17 décembre, a eu lieu le tirage au sort des 32èmes de finale de la Coupe Gambardella, effectué au siège de la FFF après le premier tour fédéral qui s'est tenu le week-end dernier.",
+    "content": "Ce jeudi 17 décembre, a eu lieu le tirage au sort des 32èmes de finale de la Coupe Gambardella, effectué au siège de la FFF après le premier tour fédéral qui s'est tenu le week-end dernier.",
+    "paragraphs": [
+      "Ce jeudi 17 décembre, a eu lieu le tirage au sort des 32èmes de finale de la Coupe Gambardella, effectué au siège de la FFF après le premier tour fédéral qui s'est tenu le week-end dernier."
+    ],
+    "key_points": [
+      "Ce jeudi 17 décembre, a eu lieu le tirage au sort des 32èmes de finale de la Coupe Gambardella, effectué au siège de la FFF après le premier tour fédéral qui s'est tenu le week-end dernier."
+    ],
+    "telegram_summary": "Ce jeudi 17 décembre, a eu lieu le tirage au sort des 32èmes de finale de la Coupe Gambardella, effectué au siège de la FFF après le premier tour fédéral qui s'est tenu le week-end dernier.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coup-gambardella-toutes-les-affiches-des-32emes-de-finale-549482.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coup-gambardella-toutes-les-affiches-des-32emes-de-finale-549482.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3cad4dc632326887",
+    "published": "2026-12-17T13:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240118140525-6998.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240118140525-6998.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "bf9eb096f5524ba2",
+    "title": "AS Monaco : Cinq absents dans le groupe monégasque pour affronter les Lincoln Red Imps",
+    "summary": "Le groupe de l'AS Monaco pour le match face aux Lincold Red Imps (J6 Ligue Conference), prévu ce jeudi 17 décembre.",
+    "summary_short": "Le groupe de l'AS Monaco pour le match face aux Lincold Red Imps (J6 Ligue Conference), prévu ce jeudi 17 décembre.",
+    "content": "Le groupe de l'AS Monaco pour le match face aux Lincold Red Imps (J6 Ligue Conference), prévu ce jeudi 17 décembre.",
+    "paragraphs": [
+      "Le groupe de l'AS Monaco pour le match face aux Lincold Red Imps (J6 Ligue Conference), prévu ce jeudi 17 décembre."
+    ],
+    "key_points": [
+      "Le groupe de l'AS Monaco pour le match face aux Lincold Red Imps (J6 Ligue Conference), prévu ce jeudi 17 décembre."
+    ],
+    "telegram_summary": "Le groupe de l'AS Monaco pour le match face aux Lincold Red Imps (J6 Ligue Conference), prévu ce jeudi 17 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-cinq-absents-dans-le-groupe-monegasque-pour-affronter-les-lincoln-red-imps-549481.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-cinq-absents-dans-le-groupe-monegasque-pour-affronter-les-lincoln-red-imps-549481.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bf9eb096f5524ba2",
+    "published": "2026-12-17T13:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260726081944-6947.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260726081944-6947.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a16c110be0d37ed1",
@@ -1557,7 +1786,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1724,7 +1953,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1786,7 +2015,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1851,7 +2080,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1861,7 +2090,7 @@
   },
   {
     "slug": "0faedefa27db385e",
-    "title": "Léo Dussollier, réalisateur de la série « Mon pote a racheté un club de foot » : « Si t’as pas le talent pour être Zidane, sois Deschamps. »",
+    "title": "Léo Dussollier, réalisateur de la série « Mon pote a racheté un club de foot » : « Je préfère montrer des gars qui gagnent 2 000 euros »",
     "summary": "Échange avec le réalisateur de la série \"Mon pote a racheté un club de foot\".",
     "summary_short": "Échange avec le réalisateur de la série \"Mon pote a racheté un club de foot\".",
     "content": "Échange avec le réalisateur de la série \"Mon pote a racheté un club de foot\".",
@@ -1981,7 +2210,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2039,7 +2268,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T13:10:31.446813+00:00"
+      "checked_at": "2026-12-17T13:40:31.163011+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2149,177 +2378,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "b1365eed1bbe7b43",
-    "title": "OM : Frank McCourt s'exprime après la première audition de l'OM devant la DNCG ! (vidéo)",
-    "summary": "Alors que l'OM doit être auditionné à deux reprises par la DNCG ce jeudi 17 décembre, et risque plusieurs sanctions de la part du gendarme financier, Frank McCourt, le propriétaire du club phocéen…",
-    "summary_short": "Alors que l'OM doit être auditionné à deux reprises par la DNCG ce jeudi 17 décembre, et risque plusieurs sanctions de la part du gendarme financier, Frank McCourt, le propriétaire du club phocéen…",
-    "content": "Alors que l'OM doit être auditionné à deux reprises par la DNCG ce jeudi 17 décembre, et risque plusieurs sanctions de la part du gendarme financier, Frank McCourt, le propriétaire du club phocéen…",
-    "paragraphs": [
-      "Alors que l'OM doit être auditionné à deux reprises par la DNCG ce jeudi 17 décembre, et risque plusieurs sanctions de la part du gendarme financier, Frank McCourt, le propriétaire du club phocéen…"
-    ],
-    "key_points": [
-      "Alors que l'OM doit être auditionné à deux reprises par la DNCG ce jeudi 17 décembre, et risque plusieurs sanctions de la part du gendarme financier, Frank McCourt, le propriétaire du club phocéen…"
-    ],
-    "telegram_summary": "Alors que l'OM doit être auditionné à deux reprises par la DNCG ce jeudi 17 décembre, et risque plusieurs sanctions de la part du gendarme financier, Frank McCourt, le propriétaire du club phocéen…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-frank-mccourt-s-exprime-apres-la-premiere-audition-de-l-om-devant-la-dncg-video-549468.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-frank-mccourt-s-exprime-apres-la-premiere-audition-de-l-om-devant-la-dncg-video-549468.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b1365eed1bbe7b43",
-    "published": "2026-12-17T10:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114239-8175.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114239-8175.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4fd38ea366e7f3b0",
-    "title": "OM : Frank McCourt à Paris pour rencontrer la DNCG",
-    "summary": "Depuis ce matin, l’Olympique de Marseille tente de se défendre dans les locaux de la DNCG. Pour rappel, le gendarme financier du football français estime que le club phocéen n’a pas totalement (…)",
-    "summary_short": "Depuis ce matin, l’Olympique de Marseille tente de se défendre dans les locaux de la DNCG. Pour rappel, le gendarme financier du football français estime que le club phocéen n’a pas totalement (…)",
-    "content": "Depuis ce matin, l’Olympique de Marseille tente de se défendre dans les locaux de la DNCG. Pour rappel, le gendarme financier du football français estime que le club phocéen n’a pas totalement (…)",
-    "paragraphs": [
-      "Depuis ce matin, l’Olympique de Marseille tente de se défendre dans les locaux de la DNCG. Pour rappel, le gendarme financier du football français estime que le club phocéen n’a pas totalement (…)"
-    ],
-    "key_points": [
-      "Depuis ce matin, l’Olympique de Marseille tente de se défendre dans les locaux de la DNCG.",
-      "Pour rappel, le gendarme financier du football français estime que le club phocéen n’a pas totalement (…)"
-    ],
-    "telegram_summary": "Depuis ce matin, l’Olympique de Marseille tente de se défendre dans les locaux de la DNCG. Pour rappel, le gendarme financier du football français estime que le club phocéen n’a pas totalement (…)",
-    "link": "https://www.footmercato.net/a3619608485367299365-om-frank-mccourt-a-paris-pour-rencontrer-la-dncg",
-    "source_url": "https://www.footmercato.net/a3619608485367299365-om-frank-mccourt-a-paris-pour-rencontrer-la-dncg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4fd38ea366e7f3b0",
-    "published": "2026-12-17T10:28:21+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mccourt.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mccourt.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e5d714f0126f6ed3",
-    "title": "ASSE : un verdict définitif terrible en passe d'être acté pour Le Cardinal ?",
-    "summary": "Julien Le Cardinal est sorti sur blessure lors du dernier match de Ligue 2 entre Pau et l'ASSE. Les nouvelles ne sont pas très rassurantes pour le défenseur central stéphanois de 29 ans.",
-    "summary_short": "Julien Le Cardinal est sorti sur blessure lors du dernier match de Ligue 2 entre Pau et l'ASSE. Les nouvelles ne sont pas très rassurantes pour le défenseur central stéphanois de 29 ans.",
-    "content": "Julien Le Cardinal est sorti sur blessure lors du dernier match de Ligue 2 entre Pau et l'ASSE. Les nouvelles ne sont pas très rassurantes pour le défenseur central stéphanois de 29 ans.",
-    "paragraphs": [
-      "Julien Le Cardinal est sorti sur blessure lors du dernier match de Ligue 2 entre Pau et l'ASSE. Les nouvelles ne sont pas très rassurantes pour le défenseur central stéphanois de 29 ans."
-    ],
-    "key_points": [
-      "Julien Le Cardinal est sorti sur blessure lors du dernier match de Ligue 2 entre Pau et l'ASSE.",
-      "Les nouvelles ne sont pas très rassurantes pour le défenseur central stéphanois de 29 ans."
-    ],
-    "telegram_summary": "Julien Le Cardinal est sorti sur blessure lors du dernier match de Ligue 2 entre Pau et l'ASSE. Les nouvelles ne sont pas très rassurantes pour le défenseur central stéphanois de 29 ans.",
-    "link": "https://www.onzemondial.com/ligue-2/asse-un-verdict-definitif-terrible-en-passe-detre-acte-pour-le-cardinal-1015757",
-    "source_url": "https://www.onzemondial.com/ligue-2/asse-un-verdict-definitif-terrible-en-passe-detre-acte-pour-le-cardinal-1015757",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e5d714f0126f6ed3",
-    "published": "2026-12-17T10:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015757/412738/1200-L-asse-un-verdict-dfinitif-terrible-en-passe-d-tre-act-pour-le-cardinal.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015757/412738/1200-L-asse-un-verdict-dfinitif-terrible-en-passe-d-tre-act-pour-le-cardinal.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "4ad702396993a01c",
-    "title": "PSG : faut-il douter de Dembélé ?",
-    "summary": "Auteur d'une performance mitigée contre les Mamelodi Sundowns (2-0) en finale de la Coupe Intercontinentale, l'attaquant du Paris Saint...",
-    "summary_short": "Auteur d'une performance mitigée contre les Mamelodi Sundowns (2-0) en finale de la Coupe Intercontinentale, l'attaquant du Paris Saint...",
-    "content": "Auteur d'une performance mitigée contre les Mamelodi Sundowns (2-0) en finale de la Coupe Intercontinentale, l'attaquant du Paris Saint...",
-    "paragraphs": [
-      "Auteur d'une performance mitigée contre les Mamelodi Sundowns (2-0) en finale de la Coupe Intercontinentale, l'attaquant du Paris Saint..."
-    ],
-    "key_points": [
-      "Auteur d'une performance mitigée contre les Mamelodi Sundowns (2-0) en finale de la Coupe Intercontinentale, l'attaquant du Paris Saint..."
-    ],
-    "telegram_summary": "Auteur d'une performance mitigée contre les Mamelodi Sundowns (2-0) en finale de la Coupe Intercontinentale, l'attaquant du Paris Saint...",
-    "link": "https://m.maxifoot.fr/football/article-66891.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66891.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ad702396993a01c",
-    "published": "2026-12-17T10:15:55+00:00",
-    "image": "https://photo.maxifoot.fr/dembele-paris-sg-381.jpg",
-    "source_image": "https://photo.maxifoot.fr/dembele-paris-sg-381.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "2c106f9b97bd1307",
-    "title": "Earps saves five penalties in London City shootout win",
-    "summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
-    "summary_short": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
-    "content": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
-    "paragraphs": [
-      "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup."
-    ],
-    "key_points": [
-      "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup."
-    ],
-    "telegram_summary": "Former England goalkeeper Mary Earps saves five penalties in a shootout to help London City Lionesses beat Bristol City in the Women's Players Cup.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c623jjm2lgy8o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c106f9b97bd1307",
-    "published": "2026-12-17T10:06:15+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4f79/live/91c8a050-f9fe-11f1-8fa1-a54610e984de.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
