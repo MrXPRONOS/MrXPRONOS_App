@@ -160,7 +160,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -365,7 +365,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -407,41 +407,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "91e2034669d84a7a",
-    "title": "CAN 2025 : le TAS rejette une nouvelle requête du Maroc",
-    "summary": "La Fédération royale marocaine de football (FRMF) vient de subir un nouveau revers judiciaire dans le dossier de la finale de la Coupe d’Afrique des nations 2025. Dans un communiqué publié ce jeudi, (…)",
-    "summary_short": "La Fédération royale marocaine de football (FRMF) vient de subir un nouveau revers judiciaire dans le dossier de la finale de la Coupe d’Afrique des nations 2025. Dans un communiqué publié ce jeudi, (…)",
-    "content": "La Fédération royale marocaine de football (FRMF) vient de subir un nouveau revers judiciaire dans le dossier de la finale de la Coupe d’Afrique des nations 2025. Dans un communiqué publié ce jeudi, (…)",
-    "paragraphs": [
-      "La Fédération royale marocaine de football (FRMF) vient de subir un nouveau revers judiciaire dans le dossier de la finale de la Coupe d’Afrique des nations 2025. Dans un communiqué publié ce jeudi, (…)"
-    ],
-    "key_points": [
-      "La Fédération royale marocaine de football (FRMF) vient de subir un nouveau revers judiciaire dans le dossier de la finale de la Coupe d’Afrique des nations 2025.",
-      "Dans un communiqué publié ce jeudi, (…)"
-    ],
-    "telegram_summary": "La Fédération royale marocaine de football (FRMF) vient de subir un nouveau revers judiciaire dans le dossier de la finale de la Coupe d’Afrique des nations 2025. Dans un communiqué publié ce jeudi, (…)",
-    "link": "https://www.footmercato.net/a1172571695162566705-can-2025-le-tas-rejette-une-nouvelle-requete-du-maroc",
-    "source_url": "https://www.footmercato.net/a1172571695162566705-can-2025-le-tas-rejette-une-nouvelle-requete-du-maroc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=91e2034669d84a7a",
-    "published": "2026-12-17T10:56:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ashraf-hakimi-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ashraf-hakimi-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "42434b9aec7c0c63",
@@ -532,7 +497,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -818,6 +783,199 @@
     "quality_score": 82
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-17T15:09:01+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "79e346008036757e",
+    "title": "Mercato OM : Stéphane Richard envoie un message rassurant à Bruno Genesio en vue du mercato hivernal",
+    "summary": "Au sortir de l'audition de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président de l'OM, a fait un point sur le mercato hivernal à venir.",
+    "summary_short": "Au sortir de l'audition de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président de l'OM, a fait un point sur le mercato hivernal à venir.",
+    "content": "Au sortir de l'audition de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président de l'OM, a fait un point sur le mercato hivernal à venir.",
+    "paragraphs": [
+      "Au sortir de l'audition de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président de l'OM, a fait un point sur le mercato hivernal à venir."
+    ],
+    "key_points": [
+      "Au sortir de l'audition de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président de l'OM, a fait un point sur le mercato hivernal à venir."
+    ],
+    "telegram_summary": "Au sortir de l'audition de l'OM devant la DNCG ce jeudi 17 décembre, Stéphane Richard, le président de l'OM, a fait un point sur le mercato hivernal à venir.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-stephane-richard-envoie-un-message-rassurant-a-bruno-genesio-en-vue-du-mercato-hivernal-549499.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-stephane-richard-envoie-un-message-rassurant-a-bruno-genesio-en-vue-du-mercato-hivernal-549499.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=79e346008036757e",
+    "published": "2026-12-17T15:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164223-2484.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164223-2484.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "21bcc0cab79736e7",
+    "title": "PSG : Nasser Al-Khelaïfi encense Luis Enrique",
+    "summary": "Insaisissable PSG. Mercredi soir, le club double champion d’Europe en titre a conservé la Coupe Intercontinentale, en s’imposant à Doha (Qatar) face au Mamelodi Sundowns (2-0), vainqueur de la (…)",
+    "summary_short": "Insaisissable PSG. Mercredi soir, le club double champion d’Europe en titre a conservé la Coupe Intercontinentale, en s’imposant à Doha (Qatar) face au Mamelodi Sundowns (2-0), vainqueur de la (…)",
+    "content": "Insaisissable PSG. Mercredi soir, le club double champion d’Europe en titre a conservé la Coupe Intercontinentale, en s’imposant à Doha (Qatar) face au Mamelodi Sundowns (2-0), vainqueur de la (…)",
+    "paragraphs": [
+      "Insaisissable PSG. Mercredi soir, le club double champion d’Europe en titre a conservé la Coupe Intercontinentale, en s’imposant à Doha (Qatar) face au Mamelodi Sundowns (2-0), vainqueur de la (…)"
+    ],
+    "key_points": [
+      "Mercredi soir, le club double champion d’Europe en titre a conservé la Coupe Intercontinentale, en s’imposant à Doha (Qatar) face au Mamelodi Sundowns (2-0), vainqueur de la (…)"
+    ],
+    "telegram_summary": "Insaisissable PSG. Mercredi soir, le club double champion d’Europe en titre a conservé la Coupe Intercontinentale, en s’imposant à Doha (Qatar) face au Mamelodi Sundowns (2-0), vainqueur de la (…)",
+    "link": "https://www.footmercato.net/a8817440461233094638-psg-nasser-al-khelaifi-encense-luis-enrique",
+    "source_url": "https://www.footmercato.net/a8817440461233094638-psg-nasser-al-khelaifi-encense-luis-enrique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21bcc0cab79736e7",
+    "published": "2026-12-17T15:00:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine115760-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine115760-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.25,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "2892c84afb50d0de",
+    "title": "Séville FC : le cas Lucas Stassin a de quoi inquiéter Saint-Étienne",
+    "summary": "Parti cet été de l’AS Saint-Étienne en prêt pour rejoindre le Séville FC, Lucas Stassin (22 ans) voit l’aventure andalouse se compliquer…Révélation de Ligue 1 lors de la saison 2024/2025, Lucas (…)",
+    "summary_short": "Parti cet été de l’AS Saint-Étienne en prêt pour rejoindre le Séville FC, Lucas Stassin (22 ans) voit l’aventure andalouse se compliquer…Révélation de Ligue 1 lors de la saison 2024/2025, Lucas (…)",
+    "content": "Parti cet été de l’AS Saint-Étienne en prêt pour rejoindre le Séville FC, Lucas Stassin (22 ans) voit l’aventure andalouse se compliquer…Révélation de Ligue 1 lors de la saison 2024/2025, Lucas (…)",
+    "paragraphs": [
+      "Parti cet été de l’AS Saint-Étienne en prêt pour rejoindre le Séville FC, Lucas Stassin (22 ans) voit l’aventure andalouse se compliquer…Révélation de Ligue 1 lors de la saison 2024/2025, Lucas (…)"
+    ],
+    "key_points": [
+      "Parti cet été de l’AS Saint-Étienne en prêt pour rejoindre le Séville FC, Lucas Stassin (22 ans) voit l’aventure andalouse se compliquer…Révélation de Ligue 1 lors de la saison 2024/2025, Lucas (…)"
+    ],
+    "telegram_summary": "Parti cet été de l’AS Saint-Étienne en prêt pour rejoindre le Séville FC, Lucas Stassin (22 ans) voit l’aventure andalouse se compliquer…Révélation de Ligue 1 lors de la saison 2024/2025, Lucas (…)",
+    "link": "https://www.footmercato.net/a7796681394483263121-seville-fc-le-cas-lucas-stassin-a-de-quoi-inquieter-saint-etienne",
+    "source_url": "https://www.footmercato.net/a7796681394483263121-seville-fc-le-cas-lucas-stassin-a-de-quoi-inquieter-saint-etienne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2892c84afb50d0de",
+    "published": "2026-12-17T15:00:19+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine478793.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine478793.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "906f4b54eb76c438",
+    "title": "Edwards in Norwich frame as Canaries assess options",
+    "summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+    "summary_short": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+    "content": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+    "paragraphs": [
+      "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis."
+    ],
+    "key_points": [
+      "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis."
+    ],
+    "telegram_summary": "Former Wolves boss Rob Edwards is an option to become interim Norwich City head coach following Philippe Clement's cancer diagnosis.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq2d9ywegdedo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=906f4b54eb76c438",
+    "published": "2026-12-17T14:54:53+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e4db/live/a12ead70-fa29-11f1-89f2-4ff09550d950.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "e0d3e66a66f99a4e",
     "title": "DNCG : La DNCG rend une décision attendue concernant un club de Ligue 1 !",
     "summary": "La DNCG a déjà rendu son verdict concernant un club de Ligue 1 ce jeudi 17 décembre.",
@@ -850,40 +1008,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T14:40:09+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "0cb853062d3f17a7",
@@ -1005,8 +1129,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/c94gnn5jg4x1o?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7ae06b2a108d5a3",
     "published": "2026-12-17T14:20:42+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b59a/live/e57cc790-fa25-11f1-91c1-c7d81c9d339a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b59a/live/e57cc790-fa25-11f1-91c1-c7d81c9d339a.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c22/live/ee6f22e0-fa29-11f1-89f2-4ff09550d950.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2c22/live/ee6f22e0-fa29-11f1-89f2-4ff09550d950.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1071,7 +1195,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1171,7 +1295,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1305,7 +1429,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1436,7 +1560,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2151,7 +2275,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
+      "checked_at": "2026-12-17T15:10:20.636200+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2193,137 +2317,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "96817abeab02e2af",
-    "title": "Milan : Rabiot, un leader qui veut rêver",
-    "summary": "Dans le sillage d'un excellent Adrien Rabiot, l'AC Milan a réalisé une très bonne première partie de saison en Serie A. De quoi faire naître des objectifs ambitieux pour le milieu de terrain français, plus fort que jamais....",
-    "summary_short": "Dans le sillage d'un excellent Adrien Rabiot, l'AC Milan a réalisé une très bonne première partie de saison en Serie A. De quoi faire naître des objectifs ambitieux pour le milieu de terrain français, plus fort que jamais....",
-    "content": "Dans le sillage d'un excellent Adrien Rabiot, l'AC Milan a réalisé une très bonne première partie de saison en Serie A. De quoi faire naître des objectifs ambitieux pour le milieu de terrain français, plus fort que jamais....",
-    "paragraphs": [
-      "Dans le sillage d'un excellent Adrien Rabiot, l'AC Milan a réalisé une très bonne première partie de saison en Serie A. De quoi faire naître des objectifs ambitieux pour le milieu de terrain français, plus fort que jamais...."
-    ],
-    "key_points": [
-      "Dans le sillage d'un excellent Adrien Rabiot, l'AC Milan a réalisé une très bonne première partie de saison en Serie A.",
-      "De quoi faire naître des objectifs ambitieux pour le milieu de terrain français, plus fort que jamais...."
-    ],
-    "telegram_summary": "Dans le sillage d'un excellent Adrien Rabiot, l'AC Milan a réalisé une très bonne première partie de saison en Serie A. De quoi faire naître des objectifs ambitieux pour le milieu de terrain français, plus fort que jamais....",
-    "link": "https://m.maxifoot.fr/football/article-66892.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66892.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=96817abeab02e2af",
-    "published": "2026-12-17T11:28:42+00:00",
-    "image": "https://photo.maxifoot.fr/rabiot-milan-ac-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/rabiot-milan-ac-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "2bfc815c17b71cee",
-    "title": "Belgian FA considers legal action against Fifa over Balogun",
-    "summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-    "summary_short": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-    "content": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-    "paragraphs": [
-      "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup."
-    ],
-    "key_points": [
-      "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup."
-    ],
-    "telegram_summary": "The Belgian FA says it will \"seek external legal expertise\" after failing to receive answers over the suspended ban for US striker Folarin Balogun at the World Cup.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crlyee33l4x1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2bfc815c17b71cee",
-    "published": "2026-12-17T11:05:43+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0bf1/live/3ab6d9e0-7898-11f1-9510-1546718f668b.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "8d0c04528237491e",
-    "title": "Real Madrid : Le groupe du Real Madrid pour le match de Coupe du Roi face au Real Avila, sans Kylian Mbappé !",
-    "summary": "Le groupe du Real Madrid CF pour le match de Coupe du Roi face au Real Avila CF (16ème de finale), programmé ce jeudi 17 décembre.",
-    "summary_short": "Le groupe du Real Madrid CF pour le match de Coupe du Roi face au Real Avila CF (16ème de finale), programmé ce jeudi 17 décembre.",
-    "content": "Le groupe du Real Madrid CF pour le match de Coupe du Roi face au Real Avila CF (16ème de finale), programmé ce jeudi 17 décembre.",
-    "paragraphs": [
-      "Le groupe du Real Madrid CF pour le match de Coupe du Roi face au Real Avila CF (16ème de finale), programmé ce jeudi 17 décembre."
-    ],
-    "key_points": [
-      "Le groupe du Real Madrid CF pour le match de Coupe du Roi face au Real Avila CF (16ème de finale), programmé ce jeudi 17 décembre."
-    ],
-    "telegram_summary": "Le groupe du Real Madrid CF pour le match de Coupe du Roi face au Real Avila CF (16ème de finale), programmé ce jeudi 17 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-le-groupe-du-real-madrid-pour-le-match-de-coupe-du-roi-face-au-real-avila-sans-kylian-mbappe-549473.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-le-groupe-du-real-madrid-pour-le-match-de-coupe-du-roi-face-au-real-avila-sans-kylian-mbappe-549473.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8d0c04528237491e",
-    "published": "2026-12-17T11:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261210082614-7804.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261210082614-7804.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.308,
-      "matched_terms": [
-        "kylian",
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-17T14:46:15.598793+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   }
 ]
