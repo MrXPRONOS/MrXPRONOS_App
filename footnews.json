@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T06:10:01.767147+00:00"
+      "checked_at": "2026-12-17T06:40:42.375440+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -463,7 +463,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T06:10:01.767147+00:00"
+      "checked_at": "2026-12-17T06:40:42.375440+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -626,7 +626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T06:10:01.767147+00:00"
+      "checked_at": "2026-12-17T06:40:42.375440+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1015,6 +1015,41 @@
     "quality_score": 83
   },
   {
+    "slug": "cd6fd1f3b879c3d5",
+    "title": "PSG : Jérôme Rothen tire le signal d’alarme",
+    "summary": "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre. Une belle récompense pour le club francilien qui continue de se (…)",
+    "summary_short": "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre. Une belle récompense pour le club francilien qui continue de se (…)",
+    "content": "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre. Une belle récompense pour le club francilien qui continue de se (…)",
+    "paragraphs": [
+      "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre. Une belle récompense pour le club francilien qui continue de se (…)"
+    ],
+    "key_points": [
+      "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre.",
+      "Une belle récompense pour le club francilien qui continue de se (…)"
+    ],
+    "telegram_summary": "Vainqueur 2-0 des Mamelodi Sundowns en finale de la Coupe Intercontinentale, le Paris Saint-Germain s’est adjugé un nouveau sacre. Une belle récompense pour le club francilien qui continue de se (…)",
+    "link": "https://www.footmercato.net/a5545525449605496814-psg-jerome-rothen-tire-le-signal-dalarme",
+    "source_url": "https://www.footmercato.net/a5545525449605496814-psg-jerome-rothen-tire-le-signal-dalarme",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cd6fd1f3b879c3d5",
+    "published": "2026-12-17T06:38:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rothen-rmcsport.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rothen-rmcsport.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "053450141bd2011c",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
@@ -1030,7 +1065,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T06:07:47+00:00",
+    "published": "2026-12-17T06:37:10+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1047,6 +1082,108 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "9389f4dc570504e3",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9vg2251rgpjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9389f4dc570504e3",
+    "published": "2026-12-17T06:28:04+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "3a17aea8dbf21d87",
+    "title": "'We moved our Christmas do' - now Cod Army aim to spoil Everton's party",
+    "summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+    "summary_short": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+    "content": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+    "paragraphs": [
+      "Fleetwood have never reached the Carabao Cup quarter-finals before."
+    ],
+    "key_points": [
+      "Fleetwood have never reached the Carabao Cup quarter-finals before."
+    ],
+    "telegram_summary": "Fleetwood have never reached the Carabao Cup quarter-finals before.",
+    "link": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/articles/cm93rvwpg4r4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a17aea8dbf21d87",
+    "published": "2026-12-17T06:24:11+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/64b9/live/ded479b0-f868-11f1-9530-a1ac7bb3bb16.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4a907c6fb9c9b9eb",
+    "title": "OM : Laborde, Ajorque… les trois pistes idéales pour remplacer Amine Gouiri en cas de départ",
+    "summary": "Découvrez les trois pistes idéales pour remplacer Amine Gouiri en cas de départ cet hiver.",
+    "summary_short": "Découvrez les trois pistes idéales pour remplacer Amine Gouiri en cas de départ cet hiver.",
+    "content": "Découvrez les trois pistes idéales pour remplacer Amine Gouiri en cas de départ cet hiver.",
+    "paragraphs": [
+      "Découvrez les trois pistes idéales pour remplacer Amine Gouiri en cas de départ cet hiver."
+    ],
+    "key_points": [
+      "Découvrez les trois pistes idéales pour remplacer Amine Gouiri en cas de départ cet hiver."
+    ],
+    "telegram_summary": "Découvrez les trois pistes idéales pour remplacer Amine Gouiri en cas de départ cet hiver.",
+    "link": "https://www.onzemondial.com/transferts/om-laborde-ajorque-les-trois-pistes-ideales-pour-remplacer-amine-gouiri-en-cas-de-depart-1015684",
+    "source_url": "https://www.onzemondial.com/transferts/om-laborde-ajorque-les-trois-pistes-ideales-pour-remplacer-amine-gouiri-en-cas-de-depart-1015684",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4a907c6fb9c9b9eb",
+    "published": "2026-12-17T06:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015684/412721/1200-L-om-laborde-ajorque-les-trois-pistes-idales-pour-remplacer-amine-gouiri-en-cas-de-dpart.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015684/412721/1200-L-om-laborde-ajorque-les-trois-pistes-idales-pour-remplacer-amine-gouiri-en-cas-de-dpart.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "8a39c5898a39ca2a",
@@ -1411,7 +1548,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T06:10:01.767147+00:00"
+      "checked_at": "2026-12-17T06:40:42.375440+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2028,143 +2165,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Polémique",
     "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1d3632013ce4b97c",
-    "title": "PSG : la statistique complètement folle face au Mamelodi",
-    "summary": "Le Paris Saint-Germain a rendu une copie particulièrement solide sur le plan défensif face aux Mamelodi Sundowns. En finale de la Coupe intercontinentale, remportée (2-0) par les hommes de Luis (…)",
-    "summary_short": "Le Paris Saint-Germain a rendu une copie particulièrement solide sur le plan défensif face aux Mamelodi Sundowns. En finale de la Coupe intercontinentale, remportée (2-0) par les hommes de Luis (…)",
-    "content": "Le Paris Saint-Germain a rendu une copie particulièrement solide sur le plan défensif face aux Mamelodi Sundowns. En finale de la Coupe intercontinentale, remportée (2-0) par les hommes de Luis (…)",
-    "paragraphs": [
-      "Le Paris Saint-Germain a rendu une copie particulièrement solide sur le plan défensif face aux Mamelodi Sundowns. En finale de la Coupe intercontinentale, remportée (2-0) par les hommes de Luis (…)"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain a rendu une copie particulièrement solide sur le plan défensif face aux Mamelodi Sundowns.",
-      "En finale de la Coupe intercontinentale, remportée (2-0) par les hommes de Luis (…)"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain a rendu une copie particulièrement solide sur le plan défensif face aux Mamelodi Sundowns. En finale de la Coupe intercontinentale, remportée (2-0) par les hommes de Luis (…)",
-    "link": "https://www.footmercato.net/a3801810378344855213-psg-la-statistique-completement-folle-face-au-mamelodi",
-    "source_url": "https://www.footmercato.net/a3801810378344855213-psg-la-statistique-completement-folle-face-au-mamelodi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1d3632013ce4b97c",
-    "published": "2026-12-16T20:29:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-mamelodi.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-mamelodi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "42a52c10d23346d4",
-    "title": "ASSE : terrible verdict pour Le Cardinal et Ballo, Larsonneur titulaire... les grandes annonces de Cathro",
-    "summary": "Avant d'affronter Pontarlier en Coupe de France, Ian Cathro a fait le point sur l'état de santé de ses troupes avec des bonnes... et des mauvaises nouvelles.",
-    "summary_short": "Avant d'affronter Pontarlier en Coupe de France, Ian Cathro a fait le point sur l'état de santé de ses troupes avec des bonnes... et des mauvaises nouvelles.",
-    "content": "Avant d'affronter Pontarlier en Coupe de France, Ian Cathro a fait le point sur l'état de santé de ses troupes avec des bonnes... et des mauvaises nouvelles.",
-    "paragraphs": [
-      "Avant d'affronter Pontarlier en Coupe de France, Ian Cathro a fait le point sur l'état de santé de ses troupes avec des bonnes... et des mauvaises nouvelles."
-    ],
-    "key_points": [
-      "Avant d'affronter Pontarlier en Coupe de France, Ian Cathro a fait le point sur l'état de santé de ses troupes avec des bonnes... et des mauvaises nouvelles."
-    ],
-    "telegram_summary": "Avant d'affronter Pontarlier en Coupe de France, Ian Cathro a fait le point sur l'état de santé de ses troupes avec des bonnes... et des mauvaises nouvelles.",
-    "link": "https://www.onzemondial.com/ligue-2/asse-terrible-verdict-pour-le-cardinal-et-ballo-larsonneur-titulaire-les-grandes-annonces-de-cathro-1015713",
-    "source_url": "https://www.onzemondial.com/ligue-2/asse-terrible-verdict-pour-le-cardinal-et-ballo-larsonneur-titulaire-les-grandes-annonces-de-cathro-1015713",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=42a52c10d23346d4",
-    "published": "2026-12-16T20:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015713/412729/1200-L-asse-terrible-verdict-pour-le-cardinal-et-ballo-larsonneur-titulaire-les-grandes-annonces-de-cathro.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015713/412729/1200-L-asse-terrible-verdict-pour-le-cardinal-et-ballo-larsonneur-titulaire-les-grandes-annonces-de-cathro.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1cc21e54e6b4b998",
-    "title": "DNCG : quels risques encourt l'OM lors de son audition ?",
-    "summary": "Accompagné de Frank McCourt, le président Stéphane Richard va tenter de convaincre la DNCG que les efforts consentis par l'Ol...",
-    "summary_short": "Accompagné de Frank McCourt, le président Stéphane Richard va tenter de convaincre la DNCG que les efforts consentis par l'Ol...",
-    "content": "Accompagné de Frank McCourt, le président Stéphane Richard va tenter de convaincre la DNCG que les efforts consentis par l'Ol...",
-    "paragraphs": [
-      "Accompagné de Frank McCourt, le président Stéphane Richard va tenter de convaincre la DNCG que les efforts consentis par l'Ol..."
-    ],
-    "key_points": [
-      "Accompagné de Frank McCourt, le président Stéphane Richard va tenter de convaincre la DNCG que les efforts consentis par l'Ol..."
-    ],
-    "telegram_summary": "Accompagné de Frank McCourt, le président Stéphane Richard va tenter de convaincre la DNCG que les efforts consentis par l'Ol...",
-    "link": "https://m.maxifoot.fr/football/article-66888.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66888.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cc21e54e6b4b998",
-    "published": "2026-12-16T20:15:42+00:00",
-    "image": "https://photo.maxifoot.fr/marseille-stephane-richard-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/marseille-stephane-richard-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "54994880e1c85679",
-    "title": "PSG : La magnifique image de Désiré Doué et Khvicha Kvaratskhelia après le sacre en Coupe intercontinentale (photo)",
-    "summary": "Victimes d'une grave blessure aux ligaments croisés du genou, Désiré Doué et Khvicha Kvaratskhelia ont fêté le sacre du PSG en Coupe intercontinentale.",
-    "summary_short": "Victimes d'une grave blessure aux ligaments croisés du genou, Désiré Doué et Khvicha Kvaratskhelia ont fêté le sacre du PSG en Coupe intercontinentale.",
-    "content": "Victimes d'une grave blessure aux ligaments croisés du genou, Désiré Doué et Khvicha Kvaratskhelia ont fêté le sacre du PSG en Coupe intercontinentale.",
-    "paragraphs": [
-      "Victimes d'une grave blessure aux ligaments croisés du genou, Désiré Doué et Khvicha Kvaratskhelia ont fêté le sacre du PSG en Coupe intercontinentale."
-    ],
-    "key_points": [
-      "Victimes d'une grave blessure aux ligaments croisés du genou, Désiré Doué et Khvicha Kvaratskhelia ont fêté le sacre du PSG en Coupe intercontinentale."
-    ],
-    "telegram_summary": "Victimes d'une grave blessure aux ligaments croisés du genou, Désiré Doué et Khvicha Kvaratskhelia ont fêté le sacre du PSG en Coupe intercontinentale.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-magnifique-image-de-desire-doue-et-khvicha-kvaratskhelia-apres-le-sacre-en-coupe-intercontinentale-photo-549423.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-magnifique-image-de-desire-doue-et-khvicha-kvaratskhelia-apres-le-sacre-en-coupe-intercontinentale-photo-549423.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54994880e1c85679",
-    "published": "2026-12-16T20:14:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021073110-4127.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021073110-4127.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
