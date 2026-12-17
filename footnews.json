@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T05:40:25.700702+00:00"
+      "checked_at": "2026-12-17T06:10:01.767147+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -463,7 +463,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T05:40:25.700702+00:00"
+      "checked_at": "2026-12-17T06:10:01.767147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -626,7 +626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T05:40:25.700702+00:00"
+      "checked_at": "2026-12-17T06:10:01.767147+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1030,7 +1030,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T05:35:27+00:00",
+    "published": "2026-12-17T06:07:47+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1047,6 +1047,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "8a39c5898a39ca2a",
+    "title": "Match ce soir : Le programme TV foot du jour (17/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-17-12-2026-549452.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-17-12-2026-549452.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8a39c5898a39ca2a",
+    "published": "2026-12-17T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "6e57f94b92bef678",
@@ -1377,7 +1411,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T05:40:25.700702+00:00"
+      "checked_at": "2026-12-17T06:10:01.767147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2131,40 +2165,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Compétitions",
     "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "159ba8bfec0399d2",
-    "title": "PSG : \"Continuer à marquer l'histoire\", Luis Enrique donne le ton pour l'année 2027",
-    "summary": "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…",
-    "summary_short": "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…",
-    "content": "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…",
-    "paragraphs": [
-      "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…"
-    ],
-    "key_points": [
-      "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…"
-    ],
-    "telegram_summary": "Après un cinquième et dernier titre en cette année 2026 décroché ce mercredi 16 décembre face au Mamelodi Sundowns (2-0), en Coupe Intercontinentale, Luis Enrique, l'entraîneur du PSG, vise déjà de…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-continuer-a-marquer-l-histoire-luis-enrique-donne-le-ton-pour-l-annee-2027-549419.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-continuer-a-marquer-l-histoire-luis-enrique-donne-le-ton-pour-l-annee-2027-549419.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=159ba8bfec0399d2",
-    "published": "2026-12-16T20:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251209181128-5208.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251209181128-5208.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
