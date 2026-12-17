@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-cf1b3c66fccfdd77:1X",
+    "recorded_at_utc": "2026-12-17T17:27:17+00:00",
+    "kickoff_utc": "2026-12-19T14:00:00+00:00",
+    "fixture": {
+      "home_team": "Sagrada Esperança",
+      "away_team": "Académica Petróleos do Lobito",
+      "league": "Angolan Girabola League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.4,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "fc70d3cb6a96661b1f136377051e1ed3cf59b9c5842b12c0159df45f6c161d8a"
+}

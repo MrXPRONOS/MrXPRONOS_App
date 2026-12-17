@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-0d1f911c57b6cc4e:UNDER_35",
+    "recorded_at_utc": "2026-12-17T17:27:17+00:00",
+    "kickoff_utc": "2026-12-19T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Lusitano Ginásio Clube",
+      "away_team": "Louletano DC",
+      "league": "Portuguese Liga 3"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "a02538518287f01e641637ba71b63cceec7fcf0f8e1b77200c84977420d270da"
+}

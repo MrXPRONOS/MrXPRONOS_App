@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-a7c742129786d679:UNDER_35",
+    "recorded_at_utc": "2026-12-17T17:27:17+00:00",
+    "kickoff_utc": "2026-12-19T15:00:00+00:00",
+    "fixture": {
+      "home_team": "AD Marco 09",
+      "away_team": "SC São João Ver",
+      "league": "Portuguese Liga 3"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "9ee6eed92ab2de9015575318e0337d5366c4f09380becaf6ab961639b1241169"
+}

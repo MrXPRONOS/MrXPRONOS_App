@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-83b34cc50abd71c9:1X",
+    "recorded_at_utc": "2026-12-17T17:27:17+00:00",
+    "kickoff_utc": "2026-12-19T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Wigan Athletic",
+      "away_team": "Peterborough United",
+      "league": "English Football League One"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 84.1,
+      "odds": 1.353,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "43cab388e2fe5041f4872792e1c05a3ade20b231e8a9f67abdff95e9cd50fa77"
+}

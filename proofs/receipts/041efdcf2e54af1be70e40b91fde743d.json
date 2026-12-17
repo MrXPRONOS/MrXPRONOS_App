@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-0e30ecdb8327dfc9:1X",
+    "recorded_at_utc": "2026-12-17T17:27:17+00:00",
+    "kickoff_utc": "2026-12-19T04:00:00+00:00",
+    "fixture": {
+      "home_team": "JEF United Chiba",
+      "away_team": "Cerezo Osaka",
+      "league": "Japanese J1 League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 80.6,
+      "odds": 1.428,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "75a5f57079e24573837737b2c3580af1ec20a49b737965b2c9b257a21fa87509"
+}

@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-630519b50f76c03d:UNDER_35",
+    "recorded_at_utc": "2026-12-17T17:27:17+00:00",
+    "kickoff_utc": "2026-12-19T13:00:00+00:00",
+    "fixture": {
+      "home_team": "ES Métlaoui",
+      "away_team": "CA Bizertin",
+      "league": "Tunisian Ligue Professionnelle 1"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "a681261d9ca54d1a53be2d48a955c38d01892bb3dba5ca76c8a1255fca8909b0"
+}
