@@ -126,7 +126,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -502,70 +502,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "62fe5aa00dd2e677",
-    "title": "Le Real Madrid bientôt libéré du boycott chinois après la polémique de Mbappé ?",
-    "summary": "Le conflit entre le Real Madrid et la Chine pourrait bientôt connaître son épilogue. Javier Tebas, président de la Liga, s’est en effet montré optimiste quant à une reprise de la diffusion des (…)",
-    "summary_short": "Le conflit entre le Real Madrid et la Chine pourrait bientôt connaître son épilogue. Javier Tebas, président de la Liga, s’est en effet montré optimiste quant à une reprise de la diffusion des (…)",
-    "content": "Le conflit entre le Real Madrid et la Chine pourrait bientôt connaître son épilogue. Javier Tebas, président de la Liga, s’est en effet montré optimiste quant à une reprise de la diffusion des (…)",
-    "paragraphs": [
-      "Le conflit entre le Real Madrid et la Chine pourrait bientôt connaître son épilogue. Javier Tebas, président de la Liga, s’est en effet montré optimiste quant à une reprise de la diffusion des (…)"
-    ],
-    "key_points": [
-      "Le conflit entre le Real Madrid et la Chine pourrait bientôt connaître son épilogue.",
-      "Javier Tebas, président de la Liga, s’est en effet montré optimiste quant à une reprise de la diffusion des (…)"
-    ],
-    "telegram_summary": "Le conflit entre le Real Madrid et la Chine pourrait bientôt connaître son épilogue. Javier Tebas, président de la Liga, s’est en effet montré optimiste quant à une reprise de la diffusion des (…)",
-    "link": "https://www.footmercato.net/a1977656153656592436-le-real-madrid-bientot-libere-du-boycott-chinois-apres-la-polemique-de-mbappe",
-    "source_url": "https://www.footmercato.net/a1977656153656592436-le-real-madrid-bientot-libere-du-boycott-chinois-apres-la-polemique-de-mbappe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=62fe5aa00dd2e677",
-    "published": "2026-12-17T16:21:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kylian-mbappe-emirates.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -836,7 +773,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -898,7 +835,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1165,7 +1102,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T20:26:15+00:00",
+    "published": "2026-12-17T20:36:05+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1182,6 +1119,109 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "29de6ca09bdab5c9",
+    "title": "Mercato PSG : Le PSG en bonne voie pour sécuriser l'avenir de deux titis !",
+    "summary": "Le Paris Saint-Germain ne compte pas seulement sécuriser l'avenir de ses cadres.",
+    "summary_short": "Le Paris Saint-Germain ne compte pas seulement sécuriser l'avenir de ses cadres.",
+    "content": "Le Paris Saint-Germain ne compte pas seulement sécuriser l'avenir de ses cadres.",
+    "paragraphs": [
+      "Le Paris Saint-Germain ne compte pas seulement sécuriser l'avenir de ses cadres."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain ne compte pas seulement sécuriser l'avenir de ses cadres."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain ne compte pas seulement sécuriser l'avenir de ses cadres.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-en-bonne-voie-pour-securiser-l-avenir-de-deux-titis-549529.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-en-bonne-voie-pour-securiser-l-avenir-de-deux-titis-549529.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29de6ca09bdab5c9",
+    "published": "2026-12-17T20:32:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208224354-5550.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261208224354-5550.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9a9dfa66f6d62b35",
+    "title": "PSG : coup dur pour Alessandro Longoni",
+    "summary": "Le Paris Saint-Germain va devoir patienter avant de retrouver Alessandro Longoni. Le jeune gardien italien de 18 ans, arrivé libre de l’AC Milan l’été dernier pour occuper le rôle de troisième portier (…)",
+    "summary_short": "Le Paris Saint-Germain va devoir patienter avant de retrouver Alessandro Longoni. Le jeune gardien italien de 18 ans, arrivé libre de l’AC Milan l’été dernier pour occuper le rôle de troisième portier (…)",
+    "content": "Le Paris Saint-Germain va devoir patienter avant de retrouver Alessandro Longoni. Le jeune gardien italien de 18 ans, arrivé libre de l’AC Milan l’été dernier pour occuper le rôle de troisième portier (…)",
+    "paragraphs": [
+      "Le Paris Saint-Germain va devoir patienter avant de retrouver Alessandro Longoni. Le jeune gardien italien de 18 ans, arrivé libre de l’AC Milan l’été dernier pour occuper le rôle de troisième portier (…)"
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain va devoir patienter avant de retrouver Alessandro Longoni.",
+      "Le jeune gardien italien de 18 ans, arrivé libre de l’AC Milan l’été dernier pour occuper le rôle de troisième portier (…)"
+    ],
+    "telegram_summary": "Le Paris Saint-Germain va devoir patienter avant de retrouver Alessandro Longoni. Le jeune gardien italien de 18 ans, arrivé libre de l’AC Milan l’été dernier pour occuper le rôle de troisième portier (…)",
+    "link": "https://www.footmercato.net/a4554959922970244321-psg-coup-dur-pour-alessandro-longoni",
+    "source_url": "https://www.footmercato.net/a4554959922970244321-psg-coup-dur-pour-alessandro-longoni",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a9dfa66f6d62b35",
+    "published": "2026-12-17T20:31:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-3-6ade2b304543b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-3-6ade2b304543b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ca54c68d830d6108",
+    "title": "Lewandowski de retour au Bayern pour remplacer Kane, la grosse annonce Polonais",
+    "summary": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
+    "summary_short": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
+    "content": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
+    "paragraphs": [
+      "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane."
+    ],
+    "key_points": [
+      "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane."
+    ],
+    "telegram_summary": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
+    "link": "https://www.onzemondial.com/bundesliga/lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais-1015902",
+    "source_url": "https://www.onzemondial.com/bundesliga/lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais-1015902",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca54c68d830d6108",
+    "published": "2026-12-17T20:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015902/412770/1200-L-lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015902/412770/1200-L-lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "f45d9fbc1a0abc0f",
@@ -1414,7 +1454,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1549,7 +1589,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2189,7 +2229,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T20:30:57.245635+00:00"
+      "checked_at": "2026-12-17T20:40:20.077748+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -2231,75 +2271,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "a6ecdf858e16e362",
-    "title": "Sunderland : c’est de plus en plus catastrophique pour Malick Fofana",
-    "summary": "Titularisé hier lors du quart de finale de League Cup contre Crystal Palace, l’ancien Lyonnais a encore une fois rendu une mauvaise copie. Il n’y arrive toujours pas chez les Black Cats.Le cas de (…)",
-    "summary_short": "Titularisé hier lors du quart de finale de League Cup contre Crystal Palace, l’ancien Lyonnais a encore une fois rendu une mauvaise copie. Il n’y arrive toujours pas chez les Black Cats.Le cas de (…)",
-    "content": "Titularisé hier lors du quart de finale de League Cup contre Crystal Palace, l’ancien Lyonnais a encore une fois rendu une mauvaise copie. Il n’y arrive toujours pas chez les Black Cats.Le cas de (…)",
-    "paragraphs": [
-      "Titularisé hier lors du quart de finale de League Cup contre Crystal Palace, l’ancien Lyonnais a encore une fois rendu une mauvaise copie. Il n’y arrive toujours pas chez les Black Cats.Le cas de (…)"
-    ],
-    "key_points": [
-      "Titularisé hier lors du quart de finale de League Cup contre Crystal Palace, l’ancien Lyonnais a encore une fois rendu une mauvaise copie.",
-      "Il n’y arrive toujours pas chez les Black Cats.Le cas de (…)"
-    ],
-    "telegram_summary": "Titularisé hier lors du quart de finale de League Cup contre Crystal Palace, l’ancien Lyonnais a encore une fois rendu une mauvaise copie. Il n’y arrive toujours pas chez les Black Cats.Le cas de (…)",
-    "link": "https://www.footmercato.net/a8674494537430786853-sunderland-cest-de-plus-en-plus-catastrophique-pour-malick-fofana",
-    "source_url": "https://www.footmercato.net/a8674494537430786853-sunderland-cest-de-plus-en-plus-catastrophique-pour-malick-fofana",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a6ecdf858e16e362",
-    "published": "2026-12-17T17:01:05+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine489361-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine489361-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c16b1cedbc64304e",
-    "title": "44 trophées sur 59 depuis 14 ans ... Le calvaire des clubs français face au PSG",
-    "summary": "Le Paris Saint-Germain marche sur le football français depuis 2012. Le constat est terrible pour les autres clubs de l'Hexagone, qui ne se contente que de miettes.",
-    "summary_short": "Le Paris Saint-Germain marche sur le football français depuis 2012. Le constat est terrible pour les autres clubs de l'Hexagone, qui ne se contente que de miettes.",
-    "content": "Le Paris Saint-Germain marche sur le football français depuis 2012. Le constat est terrible pour les autres clubs de l'Hexagone, qui ne se contente que de miettes.",
-    "paragraphs": [
-      "Le Paris Saint-Germain marche sur le football français depuis 2012. Le constat est terrible pour les autres clubs de l'Hexagone, qui ne se contente que de miettes."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain marche sur le football français depuis 2012.",
-      "Le constat est terrible pour les autres clubs de l'Hexagone, qui ne se contente que de miettes."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain marche sur le football français depuis 2012. Le constat est terrible pour les autres clubs de l'Hexagone, qui ne se contente que de miettes.",
-    "link": "https://www.onzemondial.com/ligue-1/44-trophees-sur-59-depuis-14-ans-le-calvaire-des-clubs-francais-face-au-psg-1015770",
-    "source_url": "https://www.onzemondial.com/ligue-1/44-trophees-sur-59-depuis-14-ans-le-calvaire-des-clubs-francais-face-au-psg-1015770",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c16b1cedbc64304e",
-    "published": "2026-12-17T17:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015770/412741/1200-L-44-trophes-sur-59-depuis-14-ans-le-calvaire-des-clubs-franais-face-au-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015770/412741/1200-L-44-trophes-sur-59-depuis-14-ans-le-calvaire-des-clubs-franais-face-au-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
