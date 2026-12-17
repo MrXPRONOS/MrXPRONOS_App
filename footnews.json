@@ -335,7 +335,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -711,7 +711,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -773,7 +773,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1040,7 +1040,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T23:01:08+00:00",
+    "published": "2026-12-17T23:40:02+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1057,6 +1057,108 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "4cb35fc21eafbc98",
+    "title": "Vrancken's Hearts keep believing to secure landmark win",
+    "summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+    "summary_short": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+    "content": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+    "paragraphs": [
+      "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February."
+    ],
+    "key_points": [
+      "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February."
+    ],
+    "telegram_summary": "Wouter Vrancken lavishes praise on his Hearts players for their belief as they secure a Conference League play-off tie in February.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw1mdd3m1mj8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cb35fc21eafbc98",
+    "published": "2026-12-17T23:14:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3bfa/live/894354b0-fa68-11f1-8b0a-d9efddd337e5.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "34c6df519cfe82b9",
+    "title": "Netflix wins US rights for 2030 & 2034 World Cups",
+    "summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+    "summary_short": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+    "content": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+    "paragraphs": [
+      "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States."
+    ],
+    "key_points": [
+      "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States."
+    ],
+    "telegram_summary": "Netflix wins the rights to show the 2030 and 2034 men's World Cups in the United States.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmy9771elvwjo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=34c6df519cfe82b9",
+    "published": "2026-12-17T23:09:32+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6985/live/ca0f5de0-fa6d-11f1-b251-97881f74b4c7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "3186868d3d4350f8",
+    "title": "Coupe du monde : Netflix réalise un énorme coup et rafle les droits des deux prochains Mondiaux aux États-Unis",
+    "summary": "La plateforme étasunienne a officialisé un accord historique avec la FIFA pour diffuser les Coupes du monde 2030 et 2034 aux États-Unis.",
+    "summary_short": "La plateforme étasunienne a officialisé un accord historique avec la FIFA pour diffuser les Coupes du monde 2030 et 2034 aux États-Unis.",
+    "content": "La plateforme étasunienne a officialisé un accord historique avec la FIFA pour diffuser les Coupes du monde 2030 et 2034 aux États-Unis.",
+    "paragraphs": [
+      "La plateforme étasunienne a officialisé un accord historique avec la FIFA pour diffuser les Coupes du monde 2030 et 2034 aux États-Unis."
+    ],
+    "key_points": [
+      "La plateforme étasunienne a officialisé un accord historique avec la FIFA pour diffuser les Coupes du monde 2030 et 2034 aux États-Unis."
+    ],
+    "telegram_summary": "La plateforme étasunienne a officialisé un accord historique avec la FIFA pour diffuser les Coupes du monde 2030 et 2034 aux États-Unis.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-netflix-realise-un-enorme-coup-et-rafle-les-droits-des-deux-prochains-mondiaux-aux-etats-unis-1015956",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/coupe-du-monde-netflix-realise-un-enorme-coup-et-rafle-les-droits-des-deux-prochains-mondiaux-aux-etats-unis-1015956",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3186868d3d4350f8",
+    "published": "2026-12-17T23:05:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015956/412782/1200-L-coupe-du-monde-netflix-ralise-un-norme-coup-et-rafle-les-droits-des-deux-prochains-mondiaux-aux-tats-unis.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015956/412782/1200-L-coupe-du-monde-netflix-ralise-un-norme-coup-et-rafle-les-droits-des-deux-prochains-mondiaux-aux-tats-unis.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "ece0ea05848266e6",
@@ -1178,7 +1280,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1617,7 +1719,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1714,7 +1816,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1856,11 +1958,34 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50813090",
+      "url": "https://www.espn.com/video/clip/_/id/50813090/are-man-united-right-target-simakan-january",
+      "published": "2026-12-17T23:20:58Z",
+      "score": 0.25,
+      "matched_terms": [
+        "simakan",
+        "target"
+      ],
+      "topics": [],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "b29ce5141ad6265a",
@@ -2160,143 +2285,12 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
+      "checked_at": "2026-12-17T23:40:30.514764+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "b8f982afe41b5ee8",
-    "title": "OM : la sage décision du club après la sanction de la DNCG",
-    "summary": "Pénalisé d'un point ferme par la DNCG, l'Olympique de Marseille a choisi de ne pas faire appel et préfère se tourner vers la suite de la saison.",
-    "summary_short": "Pénalisé d'un point ferme par la DNCG, l'Olympique de Marseille a choisi de ne pas faire appel et préfère se tourner vers la suite de la saison.",
-    "content": "Pénalisé d'un point ferme par la DNCG, l'Olympique de Marseille a choisi de ne pas faire appel et préfère se tourner vers la suite de la saison.",
-    "paragraphs": [
-      "Pénalisé d'un point ferme par la DNCG, l'Olympique de Marseille a choisi de ne pas faire appel et préfère se tourner vers la suite de la saison."
-    ],
-    "key_points": [
-      "Pénalisé d'un point ferme par la DNCG, l'Olympique de Marseille a choisi de ne pas faire appel et préfère se tourner vers la suite de la saison."
-    ],
-    "telegram_summary": "Pénalisé d'un point ferme par la DNCG, l'Olympique de Marseille a choisi de ne pas faire appel et préfère se tourner vers la suite de la saison.",
-    "link": "https://www.onzemondial.com/om-la-sage-decision-du-club-apres-la-sanction-de-la-dncg-1015933",
-    "source_url": "https://www.onzemondial.com/om-la-sage-decision-du-club-apres-la-sanction-de-la-dncg-1015933",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8f982afe41b5ee8",
-    "published": "2026-12-17T19:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015933/412777/1200-L-om-la-sage-dcision-du-club-aprs-la-sanction-de-la-dncg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015933/412777/1200-L-om-la-sage-dcision-du-club-aprs-la-sanction-de-la-dncg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8ac8c77edaad65d0",
-    "title": "Mercato : pourquoi le PSG et le Real Madrid peuvent vraiment y croire pour Michael Olise",
-    "summary": "Auteur de performances éblouissantes avec le Bayern Munich, Michael Olise fait rêver les cadors européens !",
-    "summary_short": "Auteur de performances éblouissantes avec le Bayern Munich, Michael Olise fait rêver les cadors européens !",
-    "content": "Auteur de performances éblouissantes avec le Bayern Munich, Michael Olise fait rêver les cadors européens !",
-    "paragraphs": [
-      "Auteur de performances éblouissantes avec le Bayern Munich, Michael Olise fait rêver les cadors européens !"
-    ],
-    "key_points": [
-      "Auteur de performances éblouissantes avec le Bayern Munich, Michael Olise fait rêver les cadors européens !"
-    ],
-    "telegram_summary": "Auteur de performances éblouissantes avec le Bayern Munich, Michael Olise fait rêver les cadors européens !",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-pourquoi-le-psg-et-le-real-madrid-peuvent-vraiment-y-croire-pour-michael-olise-1015895",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-pourquoi-le-psg-et-le-real-madrid-peuvent-vraiment-y-croire-pour-michael-olise-1015895",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8ac8c77edaad65d0",
-    "published": "2026-12-17T19:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015895/412769/1200-L-mercato-pourquoi-le-psg-et-le-real-madrid-peuvent-vraiment-y-croire-pour-michael-olise.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015895/412769/1200-L-mercato-pourquoi-le-psg-et-le-real-madrid-peuvent-vraiment-y-croire-pour-michael-olise.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50469742",
-      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
-      "published": "2026-11-20T15:52:40Z",
-      "score": 0.308,
-      "matched_terms": [
-        "madrid",
-        "michael",
-        "olise",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Michael Olise"
-      ],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-17T23:10:30.806146+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "354ca91acf1bfba3",
-    "title": "Un point de retrait ferme pour l’OM après son passage devant la DNCG",
-    "summary": "Un point c'est tout",
-    "summary_short": "Un point c'est tout",
-    "content": "Un point c'est tout",
-    "paragraphs": [
-      "Un point c'est tout"
-    ],
-    "key_points": [],
-    "telegram_summary": "Un point c'est tout",
-    "link": "https://www.sofoot.com/breves/un-point-de-retrait-ferme-pour-lom-apres-son-passage-devant-la-dncg",
-    "source_url": "https://www.sofoot.com/breves/un-point-de-retrait-ferme-pour-lom-apres-son-passage-devant-la-dncg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=354ca91acf1bfba3",
-    "published": "2026-12-17T19:25:53+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/06/05173750/13752823.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/06/05173750/13752823.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
