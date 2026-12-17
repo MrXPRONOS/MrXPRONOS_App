@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T04:40:32.599348+00:00"
+      "checked_at": "2026-12-17T05:10:54.578790+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -463,7 +463,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T04:40:32.599348+00:00"
+      "checked_at": "2026-12-17T05:10:54.578790+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -626,7 +626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T04:40:32.599348+00:00"
+      "checked_at": "2026-12-17T05:10:54.578790+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1030,7 +1030,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T04:39:10+00:00",
+    "published": "2026-12-17T05:06:05+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1047,6 +1047,110 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "d68cc41feb46ec02",
+    "title": "« Il y a deux mois, pour moi, j’allais mourir » : Du cancer au PSG en deux mois, le retour incroyable de Romain Toanen avec Milizac",
+    "summary": "L’attaquant de la Saint-Pierre Milizac, diagnostiqué d’un cancer cet automne, est apte à jouer contre le PSG samedi.",
+    "summary_short": "L’attaquant de la Saint-Pierre Milizac, diagnostiqué d’un cancer cet automne, est apte à jouer contre le PSG samedi.",
+    "content": "L’attaquant de la Saint-Pierre Milizac, diagnostiqué d’un cancer cet automne, est apte à jouer contre le PSG samedi.",
+    "paragraphs": [
+      "L’attaquant de la Saint-Pierre Milizac, diagnostiqué d’un cancer cet automne, est apte à jouer contre le PSG samedi."
+    ],
+    "key_points": [
+      "L’attaquant de la Saint-Pierre Milizac, diagnostiqué d’un cancer cet automne, est apte à jouer contre le PSG samedi."
+    ],
+    "telegram_summary": "L’attaquant de la Saint-Pierre Milizac, diagnostiqué d’un cancer cet automne, est apte à jouer contre le PSG samedi.",
+    "link": "https://www.sofoot.com/articles/il-y-a-deux-mois-pour-moi-jallais-mourir-du-cancer-au-psg-en-deux-mois-le-retour-incroyable-de-romain-toanen-avec-milizac",
+    "source_url": "https://www.sofoot.com/articles/il-y-a-deux-mois-pour-moi-jallais-mourir-du-cancer-au-psg-en-deux-mois-le-retour-incroyable-de-romain-toanen-avec-milizac",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d68cc41feb46ec02",
+    "published": "2026-12-17T05:00:05+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/16142154/Capture-decran-2026-12-16-a-14.20.57.png",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/16142154/Capture-decran-2026-12-16-a-14.20.57.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "6c209b6936737810",
+    "title": "Mais au fait, où en est Philippe Diallo (président de la FFF) dans sa campagne pour la présidence de la FIFA ?",
+    "summary": "La candidature du boss de la FFF a-t-elle pris du plomb dans l’aile ?",
+    "summary_short": "La candidature du boss de la FFF a-t-elle pris du plomb dans l’aile ?",
+    "content": "La candidature du boss de la FFF a-t-elle pris du plomb dans l’aile ?",
+    "paragraphs": [
+      "La candidature du boss de la FFF a-t-elle pris du plomb dans l’aile ?"
+    ],
+    "key_points": [
+      "La candidature du boss de la FFF a-t-elle pris du plomb dans l’aile ?"
+    ],
+    "telegram_summary": "La candidature du boss de la FFF a-t-elle pris du plomb dans l’aile ?",
+    "link": "https://www.sofoot.com/articles/mais-au-fait-ou-en-est-philippe-diallo-president-de-la-fff-dans-sa-campagne-pour-la-presidence-de-la-fifa",
+    "source_url": "https://www.sofoot.com/articles/mais-au-fait-ou-en-est-philippe-diallo-president-de-la-fff-dans-sa-campagne-pour-la-presidence-de-la-fifa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c209b6936737810",
+    "published": "2026-12-17T05:00:02+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/16174637/15528200.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/16174637/15528200.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "a320f59f75ac90e6",
+    "title": "Real Ávila-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce 16ème de finale inédit de Coupe du Roi ?",
+    "summary": "La Coupe du Roi offre parfois des confrontations inattendues, et le Real Ávila s’apprête à vivre l’une des soirées les plus marquantes de son histoire. Pensionnaire de Segunda Federación, soit le quatrième échelon du football espagnol, le club castillan accueille le Real Madrid ce jeudi soir, à l’occasion des 16èmes de finale.",
+    "summary_short": "La Coupe du Roi offre parfois des confrontations inattendues, et le Real Ávila s’apprête à vivre l’une des soirées les plus marquantes de son histoire. Pensionnaire de Segunda Federación, soit le quatrième échelon du football espagnol, le club castillan accueille le Real Madrid ce jeudi soir, à l’occasion des 16èmes de finale.",
+    "content": "La Coupe du Roi offre parfois des confrontations inattendues, et le Real Ávila s’apprête à vivre l’une des soirées les plus marquantes de son histoire. Pensionnaire de Segunda Federación, soit le quatrième échelon du football espagnol, le club castillan accueille le Real Madrid ce jeudi soir, à l’occasion des 16èmes de finale. Une affiche déséquilibrée sur le papier, mais qui promet une belle opposition entre un petit poucet et l’un des géants du football européen.",
+    "paragraphs": [
+      "La Coupe du Roi offre parfois des confrontations inattendues, et le Real Ávila s’apprête à vivre l’une des soirées les plus marquantes de son histoire. Pensionnaire de Segunda Federación, soit le quatrième échelon du football espagnol, le club castillan accueille le Real Madrid ce jeudi soir, à l’occasion des 16èmes de finale. Une affiche déséquilibrée sur le papier, mais qui promet une belle opposition entre un petit poucet et l’un des géants du football européen."
+    ],
+    "key_points": [
+      "La Coupe du Roi offre parfois des confrontations inattendues, et le Real Ávila s’apprête à vivre l’une des soirées les plus marquantes de son histoire.",
+      "Pensionnaire de Segunda Federación, soit le quatrième échelon du football espagnol, le club castillan accueille le Real Madrid ce jeudi soir, à l’occasion des 16èmes de finale.",
+      "Une affiche déséquilibrée sur le papier, mais qui promet une belle opposition entre un petit poucet et l’un des géants du football européen."
+    ],
+    "telegram_summary": "La Coupe du Roi offre parfois des confrontations inattendues, et le Real Ávila s’apprête à vivre l’une des soirées les plus marquantes de son histoire. Pensionnaire de Segunda Federación, soit le quatrième échelon du football espagnol, le club castillan accueille le Real Madrid ce jeudi soir, à l’occasion des 16èmes de finale.",
+    "link": "https://www.onzemondial.com/liga/real-avila-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-16eme-de-finale-inedit-de-coupe-du-roi-1015305",
+    "source_url": "https://www.onzemondial.com/liga/real-avila-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-16eme-de-finale-inedit-de-coupe-du-roi-1015305",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a320f59f75ac90e6",
+    "published": "2026-12-17T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015305/412617/1200-L-real-vila-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-16me-de-finale-indit-de-coupe-du-roi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015305/412617/1200-L-real-vila-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-16me-de-finale-indit-de-coupe-du-roi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "7af6ece89020e8de",
@@ -1239,7 +1343,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T04:40:32.599348+00:00"
+      "checked_at": "2026-12-17T05:10:54.578790+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2091,114 +2195,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T04:40:32.599348+00:00"
+      "checked_at": "2026-12-17T05:10:54.578790+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "74be7e78b96184de",
-    "title": "OM : Les arguments des dirigeants marseillais pour convaincre la DNCG et écarter la menace d'une relégation",
-    "summary": "La délégation de l'OM fera de nouveau face à la DNCG ce jeudi 17 décembre et aura pour ambition de prouver que le club est sur la bonne voie malgré le fait qu'il s'expose à des sanctions.",
-    "summary_short": "La délégation de l'OM fera de nouveau face à la DNCG ce jeudi 17 décembre et aura pour ambition de prouver que le club est sur la bonne voie malgré le fait qu'il s'expose à des sanctions.",
-    "content": "La délégation de l'OM fera de nouveau face à la DNCG ce jeudi 17 décembre et aura pour ambition de prouver que le club est sur la bonne voie malgré le fait qu'il s'expose à des sanctions.",
-    "paragraphs": [
-      "La délégation de l'OM fera de nouveau face à la DNCG ce jeudi 17 décembre et aura pour ambition de prouver que le club est sur la bonne voie malgré le fait qu'il s'expose à des sanctions."
-    ],
-    "key_points": [
-      "La délégation de l'OM fera de nouveau face à la DNCG ce jeudi 17 décembre et aura pour ambition de prouver que le club est sur la bonne voie malgré le fait qu'il s'expose à des sanctions."
-    ],
-    "telegram_summary": "La délégation de l'OM fera de nouveau face à la DNCG ce jeudi 17 décembre et aura pour ambition de prouver que le club est sur la bonne voie malgré le fait qu'il s'expose à des sanctions.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-les-arguments-des-dirigeants-marseillais-pour-convaincre-la-dncg-et-ecarter-la-menace-d-une-relegation-549420.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-les-arguments-des-dirigeants-marseillais-pour-convaincre-la-dncg-et-ecarter-la-menace-d-une-relegation-549420.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74be7e78b96184de",
-    "published": "2026-12-16T19:59:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260217120211-4189.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260217120211-4189.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "5e6ccca5f6cd5874",
-    "title": "Al Nassr : Plus que 9 : Cristiano Ronaldo se rapproche des 1 000 buts ! (vidéo)",
-    "summary": "Cristiano Ronaldo, grâce à un doublé sur la pelouse d'Al-Fayha (2-4), a inscrit ce mercredi ses 990ème et 991ème buts en carrière.",
-    "summary_short": "Cristiano Ronaldo, grâce à un doublé sur la pelouse d'Al-Fayha (2-4), a inscrit ce mercredi ses 990ème et 991ème buts en carrière.",
-    "content": "Cristiano Ronaldo, grâce à un doublé sur la pelouse d'Al-Fayha (2-4), a inscrit ce mercredi ses 990ème et 991ème buts en carrière.",
-    "paragraphs": [
-      "Cristiano Ronaldo, grâce à un doublé sur la pelouse d'Al-Fayha (2-4), a inscrit ce mercredi ses 990ème et 991ème buts en carrière."
-    ],
-    "key_points": [
-      "Cristiano Ronaldo, grâce à un doublé sur la pelouse d'Al-Fayha (2-4), a inscrit ce mercredi ses 990ème et 991ème buts en carrière."
-    ],
-    "telegram_summary": "Cristiano Ronaldo, grâce à un doublé sur la pelouse d'Al-Fayha (2-4), a inscrit ce mercredi ses 990ème et 991ème buts en carrière.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-plus-que-9-cristiano-ronaldo-se-rapproche-des-1-000-buts-video-549422.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-plus-que-9-cristiano-ronaldo-se-rapproche-des-1-000-buts-video-549422.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e6ccca5f6cd5874",
-    "published": "2026-12-16T19:45:00+00:00",
-    "image": "https://s2.dmcdn.net/v/hsCq21h8kgae4Jauh/x1080",
-    "source_image": "https://s2.dmcdn.net/v/hsCq21h8kgae4Jauh/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f5e80a2cb8a7160a",
-    "title": "PSG : \"Pas fatigué de gagner des trophées\", Luis Enrique prévient ses prochains adversaires !",
-    "summary": "Après la finale de la Coupe Intercontinentale entre le Paris Saint-Germain et Mamelodi Sundows, Luis Enrique a pris la parole pour évoquer la performance des siens.",
-    "summary_short": "Après la finale de la Coupe Intercontinentale entre le Paris Saint-Germain et Mamelodi Sundows, Luis Enrique a pris la parole pour évoquer la performance des siens.",
-    "content": "Après la finale de la Coupe Intercontinentale entre le Paris Saint-Germain et Mamelodi Sundows, Luis Enrique a pris la parole pour évoquer la performance des siens.",
-    "paragraphs": [
-      "Après la finale de la Coupe Intercontinentale entre le Paris Saint-Germain et Mamelodi Sundows, Luis Enrique a pris la parole pour évoquer la performance des siens."
-    ],
-    "key_points": [
-      "Après la finale de la Coupe Intercontinentale entre le Paris Saint-Germain et Mamelodi Sundows, Luis Enrique a pris la parole pour évoquer la performance des siens."
-    ],
-    "telegram_summary": "Après la finale de la Coupe Intercontinentale entre le Paris Saint-Germain et Mamelodi Sundows, Luis Enrique a pris la parole pour évoquer la performance des siens.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-pas-fatigue-de-gagner-des-trophees-luis-enrique-previent-ses-prochains-adversaires-1015639",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-pas-fatigue-de-gagner-des-trophees-luis-enrique-previent-ses-prochains-adversaires-1015639",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5e80a2cb8a7160a",
-    "published": "2026-12-16T19:44:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015639/412708/1200-L-psg-pas-fatigu-de-gagner-des-trophes-luis-enrique-prvient-ses-prochains-adversaires.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015639/412708/1200-L-psg-pas-fatigu-de-gagner-des-trophes-luis-enrique-prvient-ses-prochains-adversaires.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
