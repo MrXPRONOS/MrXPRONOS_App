@@ -1,13 +1,13 @@
 {
-  "last_run_id": "49986919601",
-  "last_checked": "2026-12-17T06:10:32.295103+00:00",
+  "last_run_id": "50058613792",
+  "last_checked": "2026-12-17T13:03:31.788428+00:00",
   "status": "category_failed",
   "verification": "failed",
   "verified_posts": 0,
   "empty_streak": 0,
   "alert": true,
   "outcomes": {
-    "films": "success",
+    "films": "failure",
     "series": "failure",
     "desir": "skipped",
     "comedie": "skipped",
