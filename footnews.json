@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T00:10:32.057069+00:00"
+      "checked_at": "2026-12-17T00:40:31.960373+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -463,7 +463,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T00:10:32.057069+00:00"
+      "checked_at": "2026-12-17T00:40:31.960373+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -626,7 +626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T00:10:32.057069+00:00"
+      "checked_at": "2026-12-17T00:40:31.960373+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1030,7 +1030,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-17T00:08:57+00:00",
+    "published": "2026-12-17T00:36:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1047,6 +1047,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "7af6ece89020e8de",
+    "title": "Why Arsenal & Man City enter play-offs without fear",
+    "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+    "summary_short": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+    "content": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+    "paragraphs": [
+      "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further."
+    ],
+    "key_points": [
+      "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further."
+    ],
+    "telegram_summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7af6ece89020e8de",
+    "published": "2026-12-17T00:20:59+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/dab5/live/3fdd3680-f9a8-11f1-83aa-1be806eb3ef7.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "3f0cca0e6c2fb774",
@@ -1205,7 +1239,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T00:10:32.057069+00:00"
+      "checked_at": "2026-12-17T00:40:31.960373+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2057,7 +2091,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-17T00:10:32.057069+00:00"
+      "checked_at": "2026-12-17T00:40:31.960373+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2161,40 +2195,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c6472c01abf5111e",
-    "title": "OM : le grand oral de la peur devant la DNCG, McCourt monte au front, sa stratégie dévoilée",
-    "summary": "L'Olympique de Marseille a rendez-vous devant la DNCG mais cette fois, le club ne compte pas se faire reprendre de volée.",
-    "summary_short": "L'Olympique de Marseille a rendez-vous devant la DNCG mais cette fois, le club ne compte pas se faire reprendre de volée.",
-    "content": "L'Olympique de Marseille a rendez-vous devant la DNCG mais cette fois, le club ne compte pas se faire reprendre de volée.",
-    "paragraphs": [
-      "L'Olympique de Marseille a rendez-vous devant la DNCG mais cette fois, le club ne compte pas se faire reprendre de volée."
-    ],
-    "key_points": [
-      "L'Olympique de Marseille a rendez-vous devant la DNCG mais cette fois, le club ne compte pas se faire reprendre de volée."
-    ],
-    "telegram_summary": "L'Olympique de Marseille a rendez-vous devant la DNCG mais cette fois, le club ne compte pas se faire reprendre de volée.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-grand-oral-de-la-peur-devant-la-dncg-mccourt-monte-au-front-sa-strategie-devoilee-1015708",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-grand-oral-de-la-peur-devant-la-dncg-mccourt-monte-au-front-sa-strategie-devoilee-1015708",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6472c01abf5111e",
-    "published": "2026-12-16T19:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015708/412728/1200-L-om-le-grand-oral-de-la-peur-devant-la-dncg-mccourt-monte-au-front-sa-stratgie-dvoile.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015708/412728/1200-L-om-le-grand-oral-de-la-peur-devant-la-dncg-mccourt-monte-au-front-sa-stratgie-dvoile.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
