@@ -1,5 +1,39 @@
 [
   {
+    "slug": "0627b957ff4b8f57",
+    "title": "Mercato Nice : Olivier Pantaloni pourrait déjà prolonger à l'OGC Nice !",
+    "summary": "Six mois après son arrivée à l'OGC Nice, Olivier Pantaloni a convaincu sa direction de lui offrir une prolongation.",
+    "summary_short": "Six mois après son arrivée à l'OGC Nice, Olivier Pantaloni a convaincu sa direction de lui offrir une prolongation.",
+    "content": "Six mois après son arrivée à l'OGC Nice, Olivier Pantaloni a convaincu sa direction de lui offrir une prolongation.",
+    "paragraphs": [
+      "Six mois après son arrivée à l'OGC Nice, Olivier Pantaloni a convaincu sa direction de lui offrir une prolongation."
+    ],
+    "key_points": [
+      "Six mois après son arrivée à l'OGC Nice, Olivier Pantaloni a convaincu sa direction de lui offrir une prolongation."
+    ],
+    "telegram_summary": "Six mois après son arrivée à l'OGC Nice, Olivier Pantaloni a convaincu sa direction de lui offrir une prolongation.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-olivier-pantaloni-pourrait-deja-prolonger-a-l-ogc-nice-549562.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nice-olivier-pantaloni-pourrait-deja-prolonger-a-l-ogc-nice-549562.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0627b957ff4b8f57",
+    "published": "2026-12-18T09:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164148-1835.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164148-1835.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "936fd9fe6c39600b",
     "title": "Ligue Conference : Tous les qualifiés pour les barrages et huitièmes de finale de Ligue Conference",
     "summary": "La phase de ligue de Ligue Conference s'est achevée ce jeudi 17 décembre par un multiplex de 18 matchs.",
@@ -32,41 +66,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "6a6e1a7bb403ee4e",
-    "title": "RB Leipzig : Marcel Schäfer refait sa spéciale à Arsenal et au PSG !",
-    "summary": "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)",
-    "summary_short": "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)",
-    "content": "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)",
-    "paragraphs": [
-      "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)"
-    ],
-    "key_points": [
-      "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise.",
-      "Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)"
-    ],
-    "telegram_summary": "Courtisé par les Gunners et le PSG, l’ailier norvégien se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un départ cet hiver. (…)",
-    "link": "https://www.footmercato.net/a5738162948494911566-rb-leipzig-marcel-schafer-refait-sa-speciale-a-arsenal-et-au-psg",
-    "source_url": "https://www.footmercato.net/a5738162948494911566-rb-leipzig-marcel-schafer-refait-sa-speciale-a-arsenal-et-au-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a6e1a7bb403ee4e",
-    "published": "2026-12-18T08:37:16+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g-1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "20d66e7b6482cb8c",
@@ -644,7 +643,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -706,7 +705,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -958,6 +957,41 @@
     "quality_score": 82
   },
   {
+    "slug": "4c6d0ce424af0983",
+    "title": "Le récit hallucinant de la tentative de suicide au centre d’entraînement du Bayern Munich",
+    "summary": "Le Bayern Munich a vécu une journée mouvementée à son centre d’entraînement, puisqu’un individu a menacé de se suicider sous le regard des joueurs. Avant d’être finalement intercepté par les services (…)",
+    "summary_short": "Le Bayern Munich a vécu une journée mouvementée à son centre d’entraînement, puisqu’un individu a menacé de se suicider sous le regard des joueurs. Avant d’être finalement intercepté par les services (…)",
+    "content": "Le Bayern Munich a vécu une journée mouvementée à son centre d’entraînement, puisqu’un individu a menacé de se suicider sous le regard des joueurs. Avant d’être finalement intercepté par les services (…)",
+    "paragraphs": [
+      "Le Bayern Munich a vécu une journée mouvementée à son centre d’entraînement, puisqu’un individu a menacé de se suicider sous le regard des joueurs. Avant d’être finalement intercepté par les services (…)"
+    ],
+    "key_points": [
+      "Le Bayern Munich a vécu une journée mouvementée à son centre d’entraînement, puisqu’un individu a menacé de se suicider sous le regard des joueurs.",
+      "Avant d’être finalement intercepté par les services (…)"
+    ],
+    "telegram_summary": "Le Bayern Munich a vécu une journée mouvementée à son centre d’entraînement, puisqu’un individu a menacé de se suicider sous le regard des joueurs. Avant d’être finalement intercepté par les services (…)",
+    "link": "https://www.footmercato.net/a1343049489558498954-le-recit-hallucinant-de-la-tentative-de-suicide-au-centre-dentrainement-du-bayern-munich",
+    "source_url": "https://www.footmercato.net/a1343049489558498954-le-recit-hallucinant-de-la-tentative-de-suicide-au-centre-dentrainement-du-bayern-munich",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c6d0ce424af0983",
+    "published": "2026-12-18T10:10:06+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bayern-sabener.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bayern-sabener.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "053450141bd2011c",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
@@ -973,7 +1007,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T09:39:59+00:00",
+    "published": "2026-12-18T10:06:22+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -992,6 +1026,263 @@
     "quality_score": 82
   },
   {
+    "slug": "b30c51e3ad1af3ae",
+    "title": "Manchester City : Enzo Maresca calme encore l’enflammade autour de Rayan Cherki",
+    "summary": "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City.",
+    "summary_short": "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City.",
+    "content": "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City. Mais (…)",
+    "paragraphs": [
+      "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City. Mais (…)"
+    ],
+    "key_points": [
+      "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City."
+    ],
+    "telegram_summary": "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City.",
+    "link": "https://www.footmercato.net/a8782835701120004037-manchester-city-enzo-maresca-calme-encore-lenflammade-autour-de-rayan-cherki",
+    "source_url": "https://www.footmercato.net/a8782835701120004037-manchester-city-enzo-maresca-calme-encore-lenflammade-autour-de-rayan-cherki",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b30c51e3ad1af3ae",
+    "published": "2026-12-18T10:01:16+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour776023-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour776023-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50778722",
+      "url": "https://www.espn.com/soccer/story/_/id/50778722/man-city-appeal-guilty-verdict-premier-league-breaches",
+      "published": "2026-12-14T10:51:42Z",
+      "score": 0.2,
+      "matched_terms": [
+        "city",
+        "enzo",
+        "maresca"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester City"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "9f5d135aec26e1c6",
+    "title": "Mercato PSG : Le directeur sportif du RB Leipzig refroidit le PSG dans le dossier Antonio Nusa",
+    "summary": "Alors que son nom était évoqué du côté du Paris Saint-Germain et d'Arsenal, Antonio Nusa ne devrait pas quitter le RB Leipzig cet hiver.",
+    "summary_short": "Alors que son nom était évoqué du côté du Paris Saint-Germain et d'Arsenal, Antonio Nusa ne devrait pas quitter le RB Leipzig cet hiver.",
+    "content": "Alors que son nom était évoqué du côté du Paris Saint-Germain et d'Arsenal, Antonio Nusa ne devrait pas quitter le RB Leipzig cet hiver.",
+    "paragraphs": [
+      "Alors que son nom était évoqué du côté du Paris Saint-Germain et d'Arsenal, Antonio Nusa ne devrait pas quitter le RB Leipzig cet hiver."
+    ],
+    "key_points": [
+      "Alors que son nom était évoqué du côté du Paris Saint-Germain et d'Arsenal, Antonio Nusa ne devrait pas quitter le RB Leipzig cet hiver."
+    ],
+    "telegram_summary": "Alors que son nom était évoqué du côté du Paris Saint-Germain et d'Arsenal, Antonio Nusa ne devrait pas quitter le RB Leipzig cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-directeur-sportif-du-rb-leipzig-refroidit-le-psg-dans-le-dossier-antonio-nusa-549561.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-directeur-sportif-du-rb-leipzig-refroidit-le-psg-dans-le-dossier-antonio-nusa-549561.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9f5d135aec26e1c6",
+    "published": "2026-12-18T09:55:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224422-5902.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224422-5902.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50740699",
+      "url": "https://www.espn.com/soccer/story/_/id/50740699/antonio-nusa-rb-leipzig-arsenal",
+      "published": "2026-12-10T15:01:33Z",
+      "score": 0.214,
+      "matched_terms": [
+        "antonio",
+        "leipzig",
+        "nusa"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "RB Leipzig"
+      ],
+      "athletes": [
+        "Antonio Nusa"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "efb854e7eb7b495d",
+    "title": "OM : et maintenant ?",
+    "summary": "Sanctionné d'un retrait d'un point par la DNCG malgré la levée de l'encadrement de sa masse salariale et de ses indem...",
+    "summary_short": "Sanctionné d'un retrait d'un point par la DNCG malgré la levée de l'encadrement de sa masse salariale et de ses indem...",
+    "content": "Sanctionné d'un retrait d'un point par la DNCG malgré la levée de l'encadrement de sa masse salariale et de ses indem...",
+    "paragraphs": [
+      "Sanctionné d'un retrait d'un point par la DNCG malgré la levée de l'encadrement de sa masse salariale et de ses indem..."
+    ],
+    "key_points": [
+      "Sanctionné d'un retrait d'un point par la DNCG malgré la levée de l'encadrement de sa masse salariale et de ses indem..."
+    ],
+    "telegram_summary": "Sanctionné d'un retrait d'un point par la DNCG malgré la levée de l'encadrement de sa masse salariale et de ses indem...",
+    "link": "https://m.maxifoot.fr/football/article-66900.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66900.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=efb854e7eb7b495d",
+    "published": "2026-12-18T09:44:51+00:00",
+    "image": "https://photo.maxifoot.fr/marseille-mccourt-richard-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/marseille-mccourt-richard-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "e91cb50a11739b6b",
+    "title": "Récupération après un match de foot : comment relancer ses muscles quand les jambes sont lourdes ?",
+    "summary": "Après quatre-vingt-dix minutes d'accélérations, de freinages brusques et de duels, la récupération après un match de foot conditionne autant votre forme du mardi que votre fraîcheur le week-end suivant.",
+    "summary_short": "Après quatre-vingt-dix minutes d'accélérations, de freinages brusques et de duels, la récupération après un match de foot conditionne autant votre forme du mardi que votre fraîcheur le week-end suivant.",
+    "content": "Après quatre-vingt-dix minutes d'accélérations, de freinages brusques et de duels, la récupération après un match de foot conditionne autant votre forme du mardi que votre fraîcheur le week-end suivant.",
+    "paragraphs": [
+      "Après quatre-vingt-dix minutes d'accélérations, de freinages brusques et de duels, la récupération après un match de foot conditionne autant votre forme du mardi que votre fraîcheur le week-end suivant."
+    ],
+    "key_points": [
+      "Après quatre-vingt-dix minutes d'accélérations, de freinages brusques et de duels, la récupération après un match de foot conditionne autant votre forme du mardi que votre fraîcheur le week-end suivant."
+    ],
+    "telegram_summary": "Après quatre-vingt-dix minutes d'accélérations, de freinages brusques et de duels, la récupération après un match de foot conditionne autant votre forme du mardi que votre fraîcheur le week-end suivant.",
+    "link": "https://www.onzemondial.com/vestiaire/recuperation-apres-un-match-de-foot--comment-relancer-ses-muscles-quand-les-jambes-sont-lourdes--1016012",
+    "source_url": "https://www.onzemondial.com/vestiaire/recuperation-apres-un-match-de-foot--comment-relancer-ses-muscles-quand-les-jambes-sont-lourdes--1016012",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e91cb50a11739b6b",
+    "published": "2026-12-18T09:43:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016012/412794/1200-L-rcupration-aprs-un-match-de-foot-comment-relancer-ses-muscles-quand-les-jambes-sont-lourdes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016012/412794/1200-L-rcupration-aprs-un-match-de-foot-comment-relancer-ses-muscles-quand-les-jambes-sont-lourdes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "fd3e36922efbb075",
+    "title": "Barça : la piste Virgil van Dijk se complique",
+    "summary": "À la recherche d’un défenseur central gaucher pour renforcer son arrière-garde, le FC Barcelone explore plusieurs pistes depuis le début de la saison. Outre Alessandro Bastoni, Nico Schlotterbeck ou (…)",
+    "summary_short": "À la recherche d’un défenseur central gaucher pour renforcer son arrière-garde, le FC Barcelone explore plusieurs pistes depuis le début de la saison. Outre Alessandro Bastoni, Nico Schlotterbeck ou (…)",
+    "content": "À la recherche d’un défenseur central gaucher pour renforcer son arrière-garde, le FC Barcelone explore plusieurs pistes depuis le début de la saison. Outre Alessandro Bastoni, Nico Schlotterbeck ou (…)",
+    "paragraphs": [
+      "À la recherche d’un défenseur central gaucher pour renforcer son arrière-garde, le FC Barcelone explore plusieurs pistes depuis le début de la saison. Outre Alessandro Bastoni, Nico Schlotterbeck ou (…)"
+    ],
+    "key_points": [
+      "À la recherche d’un défenseur central gaucher pour renforcer son arrière-garde, le FC Barcelone explore plusieurs pistes depuis le début de la saison.",
+      "Outre Alessandro Bastoni, Nico Schlotterbeck ou (…)"
+    ],
+    "telegram_summary": "À la recherche d’un défenseur central gaucher pour renforcer son arrière-garde, le FC Barcelone explore plusieurs pistes depuis le début de la saison. Outre Alessandro Bastoni, Nico Schlotterbeck ou (…)",
+    "link": "https://www.footmercato.net/a6446264695366819926-barca-la-piste-virgil-van-dijk-se-complique",
+    "source_url": "https://www.footmercato.net/a6446264695366819926-barca-la-piste-virgil-van-dijk-se-complique",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fd3e36922efbb075",
+    "published": "2026-12-18T09:37:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/virgil-van-dijk-fm.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/virgil-van-dijk-fm.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50673209",
+      "url": "https://www.espn.com/soccer/story/_/id/50673209/transfer-rumors-news-chelsea-liverpool-lamine-camara",
+      "published": "2026-12-03T21:48:10Z",
+      "score": 0.25,
+      "matched_terms": [
+        "dijk",
+        "virgil"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AC Milan",
+        "Liverpool",
+        "Trabzonspor"
+      ],
+      "athletes": [
+        "Virgil van Dijk"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Italian Serie A",
+        "Soccer",
+        "Turkish Super Lig"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "9e4a98876d0bc9b1",
     "title": "Monaco termine invaincu et premier de la phase de ligue de Ligue Conférence en écrasant le Lincoln FC",
     "summary": "Le club du Rocher se projette déjà sur les huitièmes de finale de la compétition qui se dérouleront en mars.",
@@ -1008,8 +1299,8 @@
     "source_url": "https://www.franceinfo.fr/sports/foot/ligue-europa-conference/monaco-termine-invaincu-et-premier-de-la-phase-de-ligue-de-ligue-conference-en-ecrasant-le-lincoln-fc_8334756.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9e4a98876d0bc9b1",
     "published": "2026-12-18T09:36:35+00:00",
-    "image": "https://www.franceinfo.fr/pictures/Pno2XbTO3tmZ7yNsOWWNWTflN6s/0x287:5507x3384/432x243/filters:format(jpg)/2026/12/18/6b24fc6ae52b0450319659.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/Pno2XbTO3tmZ7yNsOWWNWTflN6s/0x287:5507x3384/432x243/filters:format(jpg)/2026/12/18/6b24fc6ae52b0450319659.jpg",
+    "image": "https://www.franceinfo.fr/pictures/JfHSoZUoC2qQQcYiYVg047Vhmr8/0x0:5507x3097/432x243/filters:format(jpg)/2026/12/18/6b24fc6ae52b0450319659.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/JfHSoZUoC2qQQcYiYVg047Vhmr8/0x0:5507x3097/432x243/filters:format(jpg)/2026/12/18/6b24fc6ae52b0450319659.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Franceinfo",
@@ -1024,6 +1315,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "c7be7b2fb582662d",
+    "title": "Rennes : un dossier brûlant à 20 millions sur le bureau de Regragui au mercato",
+    "summary": "À l'approche de l'ouverture du mercato hivernal, le Stade Rennais se prépare à se faire attaquer pour un grand espoir de sa défense.",
+    "summary_short": "À l'approche de l'ouverture du mercato hivernal, le Stade Rennais se prépare à se faire attaquer pour un grand espoir de sa défense.",
+    "content": "À l'approche de l'ouverture du mercato hivernal, le Stade Rennais se prépare à se faire attaquer pour un grand espoir de sa défense.",
+    "paragraphs": [
+      "À l'approche de l'ouverture du mercato hivernal, le Stade Rennais se prépare à se faire attaquer pour un grand espoir de sa défense."
+    ],
+    "key_points": [
+      "À l'approche de l'ouverture du mercato hivernal, le Stade Rennais se prépare à se faire attaquer pour un grand espoir de sa défense."
+    ],
+    "telegram_summary": "À l'approche de l'ouverture du mercato hivernal, le Stade Rennais se prépare à se faire attaquer pour un grand espoir de sa défense.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-un-dossier-brulant-a-20-millions-sur-le-bureau-de-regragui-au-mercato-1015984",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-un-dossier-brulant-a-20-millions-sur-le-bureau-de-regragui-au-mercato-1015984",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c7be7b2fb582662d",
+    "published": "2026-12-18T09:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015984/412788/1200-L-rennes-un-dossier-brlant-20-millions-sur-le-bureau-de-regragui-au-mercato.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015984/412788/1200-L-rennes-un-dossier-brlant-20-millions-sur-le-bureau-de-regragui-au-mercato.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "37b6e59c27a950c9",
@@ -1320,7 +1645,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1395,6 +1720,41 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "6a6e1a7bb403ee4e",
+    "title": "RB Leipzig : Marcel Schäfer refait sa spéciale à Arsenal et au PSG !",
+    "summary": "Courtisé par les Gunners et le PSG, l’ailier norvégien, Antonio Nusa, se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un (…)",
+    "summary_short": "Courtisé par les Gunners et le PSG, l’ailier norvégien, Antonio Nusa, se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un (…)",
+    "content": "Courtisé par les Gunners et le PSG, l’ailier norvégien, Antonio Nusa, se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un (…)",
+    "paragraphs": [
+      "Courtisé par les Gunners et le PSG, l’ailier norvégien, Antonio Nusa, se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un (…)"
+    ],
+    "key_points": [
+      "Courtisé par les Gunners et le PSG, l’ailier norvégien, Antonio Nusa, se serait mis d’accord avec la formation anglaise.",
+      "Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un (…)"
+    ],
+    "telegram_summary": "Courtisé par les Gunners et le PSG, l’ailier norvégien, Antonio Nusa, se serait mis d’accord avec la formation anglaise. Mais son club, le RB Leipzig, a immédiatement réagi en fermant la porte à un (…)",
+    "link": "https://www.footmercato.net/a5738162948494911566-rb-leipzig-marcel-schafer-refait-sa-speciale-a-arsenal-et-au-psg",
+    "source_url": "https://www.footmercato.net/a5738162948494911566-rb-leipzig-marcel-schafer-refait-sa-speciale-a-arsenal-et-au-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a6e1a7bb403ee4e",
+    "published": "2026-12-18T08:37:16+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g-1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antonio-nusa-2627-g-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "3e197917c62bb889",
@@ -1588,7 +1948,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1750,7 +2110,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1949,316 +2309,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
+      "checked_at": "2026-12-18T10:10:17.262256+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "ea1989548859f2ef",
-    "title": "OM : la décision forte de Lorenzi pour le mercato après la sanction de la DNCG",
-    "summary": "L'Olympique de Marseille s'est vu retirer un point par la DNCG mais peut désormais agir sur le mercato, sous certaines conditions.",
-    "summary_short": "L'Olympique de Marseille s'est vu retirer un point par la DNCG mais peut désormais agir sur le mercato, sous certaines conditions.",
-    "content": "L'Olympique de Marseille s'est vu retirer un point par la DNCG mais peut désormais agir sur le mercato, sous certaines conditions.",
-    "paragraphs": [
-      "L'Olympique de Marseille s'est vu retirer un point par la DNCG mais peut désormais agir sur le mercato, sous certaines conditions."
-    ],
-    "key_points": [
-      "L'Olympique de Marseille s'est vu retirer un point par la DNCG mais peut désormais agir sur le mercato, sous certaines conditions."
-    ],
-    "telegram_summary": "L'Olympique de Marseille s'est vu retirer un point par la DNCG mais peut désormais agir sur le mercato, sous certaines conditions.",
-    "link": "https://www.onzemondial.com/ligue-1/om-la-decision-forte-de-lorenzi-pour-le-mercato-apres-la-sanction-de-la-dncg-1015959",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-la-decision-forte-de-lorenzi-pour-le-mercato-apres-la-sanction-de-la-dncg-1015959",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea1989548859f2ef",
-    "published": "2026-12-18T06:55:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015959/412783/1200-L-om-la-dcision-forte-de-lorenzi-pour-le-mercato-aprs-la-sanction-de-la-dncg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015959/412783/1200-L-om-la-dcision-forte-de-lorenzi-pour-le-mercato-aprs-la-sanction-de-la-dncg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7f4c3032ded3df2f",
-    "title": "Real Madrid : la décision inattendue de Rodrygo concernant son avenir !",
-    "summary": "L'ailier brésilien du Real Madrid vient de confier la gestion de sa carrière à Giuliano Bertolucci, l'un des agents les plus influents du football brésilien.",
-    "summary_short": "L'ailier brésilien du Real Madrid vient de confier la gestion de sa carrière à Giuliano Bertolucci, l'un des agents les plus influents du football brésilien.",
-    "content": "L'ailier brésilien du Real Madrid vient de confier la gestion de sa carrière à Giuliano Bertolucci, l'un des agents les plus influents du football brésilien.",
-    "paragraphs": [
-      "L'ailier brésilien du Real Madrid vient de confier la gestion de sa carrière à Giuliano Bertolucci, l'un des agents les plus influents du football brésilien."
-    ],
-    "key_points": [
-      "L'ailier brésilien du Real Madrid vient de confier la gestion de sa carrière à Giuliano Bertolucci, l'un des agents les plus influents du football brésilien."
-    ],
-    "telegram_summary": "L'ailier brésilien du Real Madrid vient de confier la gestion de sa carrière à Giuliano Bertolucci, l'un des agents les plus influents du football brésilien.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-la-decision-inattendue-de-rodrygo-concernant-son-avenir-1015929",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-la-decision-inattendue-de-rodrygo-concernant-son-avenir-1015929",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7f4c3032ded3df2f",
-    "published": "2026-12-18T06:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015929/412776/1200-L-real-madrid-la-dcision-inattendue-de-rodrygo-concernant-son-avenir.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015929/412776/1200-L-real-madrid-la-dcision-inattendue-de-rodrygo-concernant-son-avenir.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773596",
-      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
-      "published": "2026-12-13T22:06:48Z",
-      "score": 0.2,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Arda Güler",
-        "Bernardo Silva",
-        "Carlos Espí",
-        "Kylian Mbappé",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-18T09:40:31.217824+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "16ca058ac3bb7a91",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cklyww39400zo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16ca058ac3bb7a91",
-    "published": "2026-12-18T06:31:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "45dd996c714049a4",
-    "title": "Le nouveau projet scandaleux d’Infantino évité de justesse",
-    "summary": "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)",
-    "summary_short": "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)",
-    "content": "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)",
-    "paragraphs": [
-      "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)"
-    ],
-    "key_points": [
-      "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)"
-    ],
-    "telegram_summary": "Cloué au pilori après la Coupe du Monde 2026, mais finalement soutenu par de nombreuses confédérations (Afrique et Amérique du Sud notamment), Gianni Infantino a de fortes chances de se voir confier (…)",
-    "link": "https://www.footmercato.net/a2295114506152681830-le-nouveau-projet-scandaleux-dinfantino-evite-de-justesse",
-    "source_url": "https://www.footmercato.net/a2295114506152681830-le-nouveau-projet-scandaleux-dinfantino-evite-de-justesse",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=45dd996c714049a4",
-    "published": "2026-12-18T06:28:48+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gianni-infantino-wm26.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gianni-infantino-wm26.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "05980cdf4836ab76",
-    "title": "Programme TV Foot : Les matchs du jour à la télévision (18/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-18-12-2026-549545.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-18-12-2026-549545.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=05980cdf4836ab76",
-    "published": "2026-12-18T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "76e0600f729ea4a5",
-    "title": "PSG : 43 trophées au compteur, Marquinhos à la chasse d'un record historique de Messi !",
-    "summary": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
-    "summary_short": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
-    "content": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
-    "paragraphs": [
-      "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie."
-    ],
-    "key_points": [
-      "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie."
-    ],
-    "telegram_summary": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-43-trophees-au-compteur-marquinhos-a-la-chasse-dun-record-historique-de-messi-1015923",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-43-trophees-au-compteur-marquinhos-a-la-chasse-dun-record-historique-de-messi-1015923",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76e0600f729ea4a5",
-    "published": "2026-12-18T06:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015923/412774/1200-L-psg-43-trophes-au-compteur-marquinhos-la-chasse-d-un-record-historique-de-messi.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015923/412774/1200-L-psg-43-trophes-au-compteur-marquinhos-la-chasse-d-un-record-historique-de-messi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "40c3423b0b1cd4f7",
-    "title": "Barça : grosse annonce pour le retour de Pedri",
-    "summary": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
-    "summary_short": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
-    "content": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
-    "paragraphs": [
-      "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez."
-    ],
-    "key_points": [
-      "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez."
-    ],
-    "telegram_summary": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
-    "link": "https://www.onzemondial.com/liga/barca-grosse-annonce-pour-le-retour-de-pedri-1015916",
-    "source_url": "https://www.onzemondial.com/liga/barca-grosse-annonce-pour-le-retour-de-pedri-1015916",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40c3423b0b1cd4f7",
-    "published": "2026-12-18T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015916/412772/1200-L-bara-grosse-annonce-pour-le-retour-de-pedri.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015916/412772/1200-L-bara-grosse-annonce-pour-le-retour-de-pedri.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "6ab1b38490f9c9b8",
-    "title": "CA Pontarlier-ASSE : chaîne TV, streaming… À quelle heure et où suivre ce 32ème de finale de Coupe de France ?",
-    "summary": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
-    "summary_short": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
-    "content": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition. Face au leader de Ligue 2, la formation franc-comtoise tentera de créer la surprise et de prolonger son aventure au-delà de ce rendez-vous.",
-    "paragraphs": [
-      "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition. Face au leader de Ligue 2, la formation franc-comtoise tentera de créer la surprise et de prolonger son aventure au-delà de ce rendez-vous."
-    ],
-    "key_points": [
-      "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale.",
-      "Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
-      "Face au leader de Ligue 2, la formation franc-comtoise tentera de créer la surprise et de prolonger son aventure au-delà de ce rendez-vous."
-    ],
-    "telegram_summary": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
-    "link": "https://www.onzemondial.com/coupe-de-france/ca-pontarlier-asse-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-32eme-de-finale-de-coupe-de-france-1015859",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/ca-pontarlier-asse-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-32eme-de-finale-de-coupe-de-france-1015859",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ab1b38490f9c9b8",
-    "published": "2026-12-18T05:20:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015859/412761/1200-L-ca-pontarlier-asse-chane-tv-streaming-quelle-heure-et-o-suivre-ce-32me-de-finale-de-coupe-de-france.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015859/412761/1200-L-ca-pontarlier-asse-chane-tv-streaming-quelle-heure-et-o-suivre-ce-32me-de-finale-de-coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
