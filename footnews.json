@@ -1,5 +1,70 @@
 [
   {
+    "slug": "dfba958eaad5ceab",
+    "title": "Mercato : pourquoi le Real Madrid veut absolument garder Endrick",
+    "summary": "Endrick a officiellement demandé son départ mais le Real Madrid lui a fermé la porte. Pourquoi les Merengue souhaitent absolument conserver un joueur qui joue peu ?",
+    "summary_short": "Endrick a officiellement demandé son départ mais le Real Madrid lui a fermé la porte. Pourquoi les Merengue souhaitent absolument conserver un joueur qui joue peu ?",
+    "content": "Endrick a officiellement demandé son départ mais le Real Madrid lui a fermé la porte. Pourquoi les Merengue souhaitent absolument conserver un joueur qui joue peu ?",
+    "paragraphs": [
+      "Endrick a officiellement demandé son départ mais le Real Madrid lui a fermé la porte. Pourquoi les Merengue souhaitent absolument conserver un joueur qui joue peu ?"
+    ],
+    "key_points": [
+      "Endrick a officiellement demandé son départ mais le Real Madrid lui a fermé la porte.",
+      "Pourquoi les Merengue souhaitent absolument conserver un joueur qui joue peu ?"
+    ],
+    "telegram_summary": "Endrick a officiellement demandé son départ mais le Real Madrid lui a fermé la porte. Pourquoi les Merengue souhaitent absolument conserver un joueur qui joue peu ?",
+    "link": "https://www.onzemondial.com/transferts/mercato-pourquoi-le-real-madrid-veut-absolument-garder-endrick-1016015",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-pourquoi-le-real-madrid-veut-absolument-garder-endrick-1016015",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dfba958eaad5ceab",
+    "published": "2026-12-18T11:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016015/412795/1200-L-mercato-pourquoi-le-real-madrid-veut-absolument-garder-endrick.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016015/412795/1200-L-mercato-pourquoi-le-real-madrid-veut-absolument-garder-endrick.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "52415511078ba1ee",
     "title": "Man Utd : Pochettino cash sur le mercato hivernal",
     "summary": "Manchester United va bouger sur le marché des transferts en janvier, c’est une certitude. Il s’agit là de sauver une situation quasi-désespérée, alors que le club stagne à la 19e place du classement (…)",
@@ -92,7 +157,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -574,7 +639,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -636,7 +701,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -903,7 +968,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T11:14:16+00:00",
+    "published": "2026-12-18T11:39:03+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -920,6 +985,129 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "051dd5328260486d",
+    "title": "Man Utd boss Pochettino happy with Rashford talks",
+    "summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+    "summary_short": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+    "content": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+    "paragraphs": [
+      "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford."
+    ],
+    "key_points": [
+      "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford."
+    ],
+    "telegram_summary": "Manchester United head coach Mauricio Pochettino says he has had a good conversation with striker Marcus Rashford.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm4gnnn93nzgo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=051dd5328260486d",
+    "published": "2026-12-18T11:37:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9850/live/16ee5720-fad6-11f1-9a3b-5d1eca5dc5f4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50817132",
+      "url": "https://www.espn.com/soccer/story/_/id/50817132/man-united-marcus-rashford-premier-league",
+      "published": "2026-12-18T11:31:04Z",
+      "score": 0.3,
+      "matched_terms": [
+        "pochettino",
+        "rashford",
+        "talks"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [
+        "Marcus Rashford"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "52a8098ad29cc1a6",
+    "title": "Real Madrid : l’étonnante réaction de José Mourinho après la sortie d’Endrick",
+    "summary": "«Je veux quitter le Real Madrid, je veux jouer, j’ai foi en le fait qu’on me laissera partir.» Endrick a lancé une petite bombe hier soir après la victoire du Real Madrid en Copa del Rey sur la (…)",
+    "summary_short": "«Je veux quitter le Real Madrid, je veux jouer, j’ai foi en le fait qu’on me laissera partir.» Endrick a lancé une petite bombe hier soir après la victoire du Real Madrid en Copa del Rey sur la (…)",
+    "content": "«Je veux quitter le Real Madrid, je veux jouer, j’ai foi en le fait qu’on me laissera partir.» Endrick a lancé une petite bombe hier soir après la victoire du Real Madrid en Copa del Rey sur la (…)",
+    "paragraphs": [
+      "«Je veux quitter le Real Madrid, je veux jouer, j’ai foi en le fait qu’on me laissera partir.» Endrick a lancé une petite bombe hier soir après la victoire du Real Madrid en Copa del Rey sur la (…)"
+    ],
+    "key_points": [
+      "«Je veux quitter le Real Madrid, je veux jouer, j’ai foi en le fait qu’on me laissera partir.» Endrick a lancé une petite bombe hier soir après la victoire du Real Madrid en Copa del Rey sur la (…)"
+    ],
+    "telegram_summary": "«Je veux quitter le Real Madrid, je veux jouer, j’ai foi en le fait qu’on me laissera partir.» Endrick a lancé une petite bombe hier soir après la victoire du Real Madrid en Copa del Rey sur la (…)",
+    "link": "https://www.footmercato.net/a628663386643291322-real-madrid-letonnante-reaction-de-jose-mourinho-apres-la-sortie-dendrick",
+    "source_url": "https://www.footmercato.net/a628663386643291322-real-madrid-letonnante-reaction-de-jose-mourinho-apres-la-sortie-dendrick",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52a8098ad29cc1a6",
+    "published": "2026-12-18T11:27:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-6aa66f33a4668.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-6aa66f33a4668.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.333,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "62f11c5d0d50fa75",
@@ -1012,7 +1200,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1431,6 +1619,40 @@
     "quality_score": 80
   },
   {
+    "slug": "c94fb04fe7dddceb",
+    "title": "Why the Scottish Premiership is Europe's most entertaining league",
+    "summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+    "summary_short": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+    "content": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+    "paragraphs": [
+      "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign."
+    ],
+    "key_points": [
+      "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign."
+    ],
+    "telegram_summary": "BBC Scotland crunches the numbers and looks across the Scottish Premiership to underline just how wild things have been so far this campaign.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/crvg26n3p871o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c94fb04fe7dddceb",
+    "published": "2026-12-18T10:04:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8038/live/733ae7c0-f86d-11f1-8195-9b194497d3ab.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "b30c51e3ad1af3ae",
     "title": "Manchester City : Enzo Maresca calme encore l’enflammade autour de Rayan Cherki",
     "summary": "Écarté du groupe face à Arsenal fin novembre en raison de son manque d’implication à l’entraînement, Rayan Cherki peine depuis à retrouver une place de titulaire indiscutable à Manchester City.",
@@ -1482,7 +1704,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1545,7 +1767,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1679,7 +1901,7 @@
         "Turkish Super Lig"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2050,7 +2272,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T11:14:12.357625+00:00"
+      "checked_at": "2026-12-18T11:41:21.056505+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2155,143 +2377,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3e197917c62bb889",
-    "title": "OL : le plan de Louis-Jean après l'annonce de la DNCG !",
-    "summary": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
-    "summary_short": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
-    "content": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
-    "paragraphs": [
-      "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato."
-    ],
-    "key_points": [
-      "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato."
-    ],
-    "telegram_summary": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-le-plan-de-louis-jean-apres-lannonce-de-la-dncg-1015974",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-le-plan-de-louis-jean-apres-lannonce-de-la-dncg-1015974",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e197917c62bb889",
-    "published": "2026-12-18T08:34:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015974/412786/1200-L-ol-le-plan-de-louis-jean-aprs-l-annonce-de-la-dncg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015974/412786/1200-L-ol-le-plan-de-louis-jean-aprs-l-annonce-de-la-dncg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c96486184efeff59",
-    "title": "TFC : Trois absents dans le groupe toulousain pour le match de Coupe de France face à l'OGC Nice",
-    "summary": "Le groupe du Toulouse FC pour le 32ème de finale de Coupe de France contre l'OGC Nice, prévu ce vendredi 18 décembre.",
-    "summary_short": "Le groupe du Toulouse FC pour le 32ème de finale de Coupe de France contre l'OGC Nice, prévu ce vendredi 18 décembre.",
-    "content": "Le groupe du Toulouse FC pour le 32ème de finale de Coupe de France contre l'OGC Nice, prévu ce vendredi 18 décembre.",
-    "paragraphs": [
-      "Le groupe du Toulouse FC pour le 32ème de finale de Coupe de France contre l'OGC Nice, prévu ce vendredi 18 décembre."
-    ],
-    "key_points": [
-      "Le groupe du Toulouse FC pour le 32ème de finale de Coupe de France contre l'OGC Nice, prévu ce vendredi 18 décembre."
-    ],
-    "telegram_summary": "Le groupe du Toulouse FC pour le 32ème de finale de Coupe de France contre l'OGC Nice, prévu ce vendredi 18 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-tfc-trois-absents-dans-le-groupe-toulousain-pour-le-match-de-coupe-de-france-face-a-l-ogc-nice-549551.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-tfc-trois-absents-dans-le-groupe-toulousain-pour-le-match-de-coupe-de-france-face-a-l-ogc-nice-549551.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c96486184efeff59",
-    "published": "2026-12-18T08:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230517092608-3782.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230517092608-3782.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4945de8ee541b941",
-    "title": "'Bring on relegation' - why some Man Utd fans want the drop",
-    "summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-    "summary_short": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-    "content": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-    "paragraphs": [
-      "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?"
-    ],
-    "key_points": [
-      "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?"
-    ],
-    "telegram_summary": "Some Manchester United fans want the club to get relegated because they believe it will lead to a change of ownership - but is that certain to happen?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm79p57xg881o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4945de8ee541b941",
-    "published": "2026-12-18T08:13:49+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5dcc/live/9f284dc0-fa37-11f1-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "349ff9cbd661a843",
-    "title": "Coupe de France : France Télévisions conserve ses droits jusqu’en 2032",
-    "summary": "Bonne nouvelle pour les amateurs de la Coupe de France. France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032. Après plusieurs semaines (…)",
-    "summary_short": "Bonne nouvelle pour les amateurs de la Coupe de France. France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032. Après plusieurs semaines (…)",
-    "content": "Bonne nouvelle pour les amateurs de la Coupe de France. France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032. Après plusieurs semaines (…)",
-    "paragraphs": [
-      "Bonne nouvelle pour les amateurs de la Coupe de France. France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032. Après plusieurs semaines (…)"
-    ],
-    "key_points": [
-      "Bonne nouvelle pour les amateurs de la Coupe de France.",
-      "France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032."
-    ],
-    "telegram_summary": "Bonne nouvelle pour les amateurs de la Coupe de France. France Télévisions va continuer de diffuser gratuitement la compétition jusqu’à l’issue de la saison 2031-2032. Après plusieurs semaines (…)",
-    "link": "https://www.footmercato.net/a6561739761011478922-coupe-de-france-france-televisions-conserve-ses-droits-jusquen-2032",
-    "source_url": "https://www.footmercato.net/a6561739761011478922-coupe-de-france-france-televisions-conserve-ses-droits-jusquen-2032",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=349ff9cbd661a843",
-    "published": "2026-12-18T08:13:31+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
