@@ -257,11 +257,11 @@
       "revalidated_at": "2026-12-05T00:06:56.036949+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-18T04:21:44.384762+00:00",
+      "settlement_checked_at": "2026-12-18T08:21:45.277283+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-18T08:21:44.384762+00:00"
+        "next_retry_after": "2026-12-18T12:21:45.277283+00:00"
       }
     },
     {
@@ -5173,11 +5173,11 @@
       "revalidated_at": "2026-12-09T00:06:50.148266+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-18T04:21:44.384762+00:00",
+      "settlement_checked_at": "2026-12-18T08:21:45.277283+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-18T08:21:44.384762+00:00"
+        "next_retry_after": "2026-12-18T12:21:45.277283+00:00"
       }
     },
     {
@@ -9016,11 +9016,11 @@
       "revalidated_at": "2026-12-13T02:52:59.999194+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-18T04:21:44.384762+00:00",
+      "settlement_checked_at": "2026-12-18T08:21:45.277283+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-18T08:21:44.384762+00:00"
+        "next_retry_after": "2026-12-18T12:21:45.277283+00:00"
       }
     },
     {
@@ -14120,7 +14120,7 @@
       }
     },
     "last_added": 0,
-    "updated_at": "2026-12-18T04:21:44.384762+00:00",
+    "updated_at": "2026-12-18T08:21:45.277283+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -60600,7 +60600,7 @@
     }
   },
   "settlement_watchdog": {
-    "updated_at": "2026-12-18T04:21:44.384762+00:00",
+    "updated_at": "2026-12-18T08:21:45.277283+00:00",
     "checked": 3,
     "settled": 0,
     "pending": 3,
