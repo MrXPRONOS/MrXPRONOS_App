@@ -1,5 +1,73 @@
 [
   {
+    "slug": "e64351e827831074",
+    "title": "OM : \"Des néonazis ont sali notre stade\" : la colère du maire de Marseille, Benoît Payan, après les sanctions de l'UEFA",
+    "summary": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
+    "summary_short": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
+    "content": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
+    "paragraphs": [
+      "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…"
+    ],
+    "key_points": [
+      "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…"
+    ],
+    "telegram_summary": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-des-neonazis-ont-sali-notre-stade-la-colere-du-maire-de-marseille-benoit-payan-apres-les-sanctions-de-l-uefa-549630.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-des-neonazis-ont-sali-notre-stade-la-colere-du-maire-de-marseille-benoit-payan-apres-les-sanctions-de-l-uefa-549630.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e64351e827831074",
+    "published": "2026-12-18T18:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240709202501-8407.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240709202501-8407.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2dd0e08c2a2b27b7",
+    "title": "OM : tollé général après les lourdes sanctions de l’UEFA !",
+    "summary": "Les sanctions prononcées par l’UEFA contre l’Olympique de Marseille après les incidents survenus en tribunes face au Levski Sofia provoquent une vague d’indignation. Ces dernières heures, les (…)",
+    "summary_short": "Les sanctions prononcées par l’UEFA contre l’Olympique de Marseille après les incidents survenus en tribunes face au Levski Sofia provoquent une vague d’indignation. Ces dernières heures, les (…)",
+    "content": "Les sanctions prononcées par l’UEFA contre l’Olympique de Marseille après les incidents survenus en tribunes face au Levski Sofia provoquent une vague d’indignation. Ces dernières heures, les (…)",
+    "paragraphs": [
+      "Les sanctions prononcées par l’UEFA contre l’Olympique de Marseille après les incidents survenus en tribunes face au Levski Sofia provoquent une vague d’indignation. Ces dernières heures, les (…)"
+    ],
+    "key_points": [
+      "Les sanctions prononcées par l’UEFA contre l’Olympique de Marseille après les incidents survenus en tribunes face au Levski Sofia provoquent une vague d’indignation."
+    ],
+    "telegram_summary": "Les sanctions prononcées par l’UEFA contre l’Olympique de Marseille après les incidents survenus en tribunes face au Levski Sofia provoquent une vague d’indignation. Ces dernières heures, les (…)",
+    "link": "https://www.footmercato.net/a4663780953945368143-om-tolle-general-apres-les-lourdes-sanctions-de-luefa",
+    "source_url": "https://www.footmercato.net/a4663780953945368143-om-tolle-general-apres-les-lourdes-sanctions-de-luefa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2dd0e08c2a2b27b7",
+    "published": "2026-12-18T18:14:42+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813394-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "ba5cd8761369ded6",
     "title": "OM : l'UEFA, Payan crie au scandale",
     "summary": "Suite aux incidents survenus au Vélodrome lors du match de Ligue Europa contre le Levski Sofia (1-0), l'OM a été sanctionné par l'UEFA d'un huis clos ......",
@@ -189,7 +257,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -231,42 +299,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "f7b3235d03212512",
-    "title": "L'UEFA impose à l'OM de jouer les matches de Ligue Europa à huis clos, le club conteste",
-    "summary": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-    "summary_short": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-    "content": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde. Le club marseillais a annoncé contester cette décision devant le Tribunal arbitral du sport (TAS).",
-    "paragraphs": [
-      "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde. Le club marseillais a annoncé contester cette décision devant le Tribunal arbitral du sport (TAS)."
-    ],
-    "key_points": [
-      "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison.",
-      "La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-      "Le club marseillais a annoncé contester cette décision devant le Tribunal arbitral du sport (TAS)."
-    ],
-    "telegram_summary": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-    "link": "https://www.france24.com/fr/sports/20261218-l-om-condamn%C3%A9-%C3%A0-jouer-les-matches-de-ligue-europa-en-huis-clos-par-l-uefa",
-    "source_url": "https://www.france24.com/fr/sports/20261218-l-om-condamn%C3%A9-%C3%A0-jouer-les-matches-de-ligue-europa-en-huis-clos-par-l-uefa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f7b3235d03212512",
-    "published": "2026-12-18T15:19:50+00:00",
-    "image": "https://s.france24.com/media/display/7763b2d8-faf6-11f1-a19f-216aed18483f/w:1024/p:16x9/d1693a2ab3b585685087a9aec3581b47112073b8.jpg",
-    "source_image": "https://s.france24.com/media/display/7763b2d8-faf6-11f1-a19f-216aed18483f/w:1024/p:16x9/d1693a2ab3b585685087a9aec3581b47112073b8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "c7d97cdf89d19e05",
@@ -455,7 +487,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -496,42 +528,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "2f1ebe84dc81a76a",
-    "title": "Ligue 1 : les sanctions du gendarme financier contre l'OM et l'OL sont tombées",
-    "summary": "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement.",
-    "summary_short": "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement.",
-    "content": "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement. L'OM perd quant à lui un point ferme, mais sera autorisé à recruter lors du mercato d'hiver.",
-    "paragraphs": [
-      "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement. L'OM perd quant à lui un point ferme, mais sera autorisé à recruter lors du mercato d'hiver."
-    ],
-    "key_points": [
-      "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés.",
-      "Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement.",
-      "L'OM perd quant à lui un point ferme, mais sera autorisé à recruter lors du mercato d'hiver."
-    ],
-    "telegram_summary": "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement.",
-    "link": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
-    "source_url": "https://www.france24.com/fr/sports/20261217-ligue-1-sanctions-gendarme-financier-dncg-contre-om-ol-sont-tomb%C3%A9es",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f1ebe84dc81a76a",
-    "published": "2026-12-17T20:25:26+00:00",
-    "image": "https://s.france24.com/media/display/609b36aa-fa53-11f1-b22d-216aed18483f/w:1024/p:16x9/AFP-20261213-E2EH6T2-v1-HighRes-FblFraLigue1LyonMarseille.jpg",
-    "source_image": "https://s.france24.com/media/display/609b36aa-fa53-11f1-b22d-216aed18483f/w:1024/p:16x9/AFP-20261213-E2EH6T2-v1-HighRes-FblFraLigue1LyonMarseille.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "4ced7707c631d2c9",
@@ -604,41 +600,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "6eb24c017e2dcdd4",
-    "title": "CAN 2025 : le Maroc débouté de son recours contre l'un des arbitres du TAS",
-    "summary": "Le Tribunal arbitral du sport (TAS) a débouté le Maroc de son recours contre l'un de ses arbitres après l'attribution de la victoire de la finale de la CAN 2025 au Sénégal en novembre 2025.",
-    "summary_short": "Le Tribunal arbitral du sport (TAS) a débouté le Maroc de son recours contre l'un de ses arbitres après l'attribution de la victoire de la finale de la CAN 2025 au Sénégal en novembre 2025.",
-    "content": "Le Tribunal arbitral du sport (TAS) a débouté le Maroc de son recours contre l'un de ses arbitres après l'attribution de la victoire de la finale de la CAN 2025 au Sénégal en novembre 2025. Le match avait pris une tournure surprenante avec le retour au vestiaire d'une partie de l'effectif des Lions de la Teranga, qui avaient finalement remporté la rencontre.",
-    "paragraphs": [
-      "Le Tribunal arbitral du sport (TAS) a débouté le Maroc de son recours contre l'un de ses arbitres après l'attribution de la victoire de la finale de la CAN 2025 au Sénégal en novembre 2025. Le match avait pris une tournure surprenante avec le retour au vestiaire d'une partie de l'effectif des Lions de la Teranga, qui avaient finalement remporté la rencontre."
-    ],
-    "key_points": [
-      "Le Tribunal arbitral du sport (TAS) a débouté le Maroc de son recours contre l'un de ses arbitres après l'attribution de la victoire de la finale de la CAN 2025 au Sénégal en novembre 2025.",
-      "Le match avait pris une tournure surprenante avec le retour au vestiaire d'une partie de l'effectif des Lions de la Teranga, qui avaient finalement remporté la rencontre."
-    ],
-    "telegram_summary": "Le Tribunal arbitral du sport (TAS) a débouté le Maroc de son recours contre l'un de ses arbitres après l'attribution de la victoire de la finale de la CAN 2025 au Sénégal en novembre 2025.",
-    "link": "https://www.france24.com/fr/sports/20261217-can-2025-maroc-d%C3%A9bout%C3%A9-de-son-recours-contre-un-des-arbitres-du-tas",
-    "source_url": "https://www.france24.com/fr/sports/20261217-can-2025-maroc-d%C3%A9bout%C3%A9-de-son-recours-contre-un-des-arbitres-du-tas",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6eb24c017e2dcdd4",
-    "published": "2026-12-17T14:01:06+00:00",
-    "image": "https://s.france24.com/media/display/8cc563fa-f86e-11f0-9901-005056a97e36/w:1024/p:16x9/AP26019250387051.jpg",
-    "source_image": "https://s.france24.com/media/display/8cc563fa-f86e-11f0-9901-005056a97e36/w:1024/p:16x9/AP26019250387051.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "ad85e193fe867fd5",
@@ -730,7 +691,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -792,84 +753,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "Franceinfo",
       "ESPN"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "1ff318d1ed71406c",
-    "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
-    "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-    "summary_short": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-    "content": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027.",
-    "paragraphs": [
-      "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027."
-    ],
-    "key_points": [
-      "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-      "Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027."
-    ],
-    "telegram_summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-    "link": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
-    "source_url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ff318d1ed71406c",
-    "published": "2026-12-16T21:44:11+00:00",
-    "image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
-    "source_image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
-  },
-  {
-    "slug": "3c878f7b66a6bbbf",
-    "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
-    "summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-    "summary_short": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-    "content": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position.",
-    "paragraphs": [
-      "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position."
-    ],
-    "key_points": [
-      "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc.",
-      "Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-      "Il affirme ne rien regretter et assume sa position."
-    ],
-    "telegram_summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-    "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
-    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c878f7b66a6bbbf",
-    "published": "2026-12-16T17:26:20+00:00",
-    "image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
-    "source_image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "0a9d4d99740f1b83",
@@ -907,6 +797,41 @@
     "quality_score": 82
   },
   {
+    "slug": "f04f2b6d238866a8",
+    "title": "FC Barcelone : la sanction de Joao Cancelo est tombée",
+    "summary": "Mauvaise nouvelle pour João Cancelo et le FC Barcelone. L’international portugais (78 sélections) vient d’écoper officiellement d’une suspension de deux matchs après le carton rouge reçu en Coupe du (…)",
+    "summary_short": "Mauvaise nouvelle pour João Cancelo et le FC Barcelone. L’international portugais (78 sélections) vient d’écoper officiellement d’une suspension de deux matchs après le carton rouge reçu en Coupe du (…)",
+    "content": "Mauvaise nouvelle pour João Cancelo et le FC Barcelone. L’international portugais (78 sélections) vient d’écoper officiellement d’une suspension de deux matchs après le carton rouge reçu en Coupe du (…)",
+    "paragraphs": [
+      "Mauvaise nouvelle pour João Cancelo et le FC Barcelone. L’international portugais (78 sélections) vient d’écoper officiellement d’une suspension de deux matchs après le carton rouge reçu en Coupe du (…)"
+    ],
+    "key_points": [
+      "Mauvaise nouvelle pour João Cancelo et le FC Barcelone.",
+      "L’international portugais (78 sélections) vient d’écoper officiellement d’une suspension de deux matchs après le carton rouge reçu en Coupe du (…)"
+    ],
+    "telegram_summary": "Mauvaise nouvelle pour João Cancelo et le FC Barcelone. L’international portugais (78 sélections) vient d’écoper officiellement d’une suspension de deux matchs après le carton rouge reçu en Coupe du (…)",
+    "link": "https://www.footmercato.net/a2429305485849203039-fc-barcelone-la-sanction-de-joao-cancelo-est-tombee",
+    "source_url": "https://www.footmercato.net/a2429305485849203039-fc-barcelone-la-sanction-de-joao-cancelo-est-tombee",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f04f2b6d238866a8",
+    "published": "2026-12-18T18:40:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joao-cancelo-2526-1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joao-cancelo-2526-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "053450141bd2011c",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
@@ -922,7 +847,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T18:09:22+00:00",
+    "published": "2026-12-18T18:36:50+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -939,6 +864,178 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "4c15db659ffb157a",
+    "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
+    "summary": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+    "summary_short": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+    "content": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+    "paragraphs": [
+      "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
+    ],
+    "key_points": [
+      "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
+    ],
+    "telegram_summary": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c15db659ffb157a",
+    "published": "2026-12-18T18:24:59+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f3d7f007a610b4fc",
+    "title": "PSG : le futur stade, un report qui veut dire beaucoup...",
+    "summary": "Ce vendredi, le Paris Saint-Germain a officiellement décidé de repousser le choix du site pour son futur stade. Une décision r&ea...",
+    "summary_short": "Ce vendredi, le Paris Saint-Germain a officiellement décidé de repousser le choix du site pour son futur stade. Une décision r&ea...",
+    "content": "Ce vendredi, le Paris Saint-Germain a officiellement décidé de repousser le choix du site pour son futur stade. Une décision r&ea...",
+    "paragraphs": [
+      "Ce vendredi, le Paris Saint-Germain a officiellement décidé de repousser le choix du site pour son futur stade. Une décision r&ea..."
+    ],
+    "key_points": [
+      "Ce vendredi, le Paris Saint-Germain a officiellement décidé de repousser le choix du site pour son futur stade."
+    ],
+    "telegram_summary": "Ce vendredi, le Paris Saint-Germain a officiellement décidé de repousser le choix du site pour son futur stade. Une décision r&ea...",
+    "link": "https://m.maxifoot.fr/football/article-66907.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66907.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3d7f007a610b4fc",
+    "published": "2026-12-18T18:23:49+00:00",
+    "image": "https://photo.maxifoot.fr/psg-logo-21.jpg",
+    "source_image": "https://photo.maxifoot.fr/psg-logo-21.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "eab3820ad361d2a5",
+    "title": "Andorre : Jesús Owono souhaite reprendre sa carrière",
+    "summary": "Plus d’un mois et demi après le tragique décès de Jesús de Miguel, Jesús Owono souhaite retrouver les terrains. Selon les informations de Mundo Deportivo, le gardien international équato-guinéen de 25 (…)",
+    "summary_short": "Plus d’un mois et demi après le tragique décès de Jesús de Miguel, Jesús Owono souhaite retrouver les terrains. Selon les informations de Mundo Deportivo, le gardien international équato-guinéen de 25 (…)",
+    "content": "Plus d’un mois et demi après le tragique décès de Jesús de Miguel, Jesús Owono souhaite retrouver les terrains. Selon les informations de Mundo Deportivo, le gardien international équato-guinéen de 25 (…)",
+    "paragraphs": [
+      "Plus d’un mois et demi après le tragique décès de Jesús de Miguel, Jesús Owono souhaite retrouver les terrains. Selon les informations de Mundo Deportivo, le gardien international équato-guinéen de 25 (…)"
+    ],
+    "key_points": [
+      "Plus d’un mois et demi après le tragique décès de Jesús de Miguel, Jesús Owono souhaite retrouver les terrains.",
+      "Selon les informations de Mundo Deportivo, le gardien international équato-guinéen de 25 (…)"
+    ],
+    "telegram_summary": "Plus d’un mois et demi après le tragique décès de Jesús de Miguel, Jesús Owono souhaite retrouver les terrains. Selon les informations de Mundo Deportivo, le gardien international équato-guinéen de 25 (…)",
+    "link": "https://www.footmercato.net/a4677146900747519713-andorre-jesus-owono-souhaite-reprendre-sa-carriere",
+    "source_url": "https://www.footmercato.net/a4677146900747519713-andorre-jesus-owono-souhaite-reprendre-sa-carriere",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eab3820ad361d2a5",
+    "published": "2026-12-18T18:20:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/owono.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/owono.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "50e07507bf2c42fd",
+    "title": "Le Mans FC : Cascade de forfaits dans le groupe manceau pour affronter le Lannion FC en Coupe de France",
+    "summary": "Le groupe du Mans FC pour le 32ème de finale de Coupe de France contre le Lannion FC (N2), programmé ce samedi 19 décembre.",
+    "summary_short": "Le groupe du Mans FC pour le 32ème de finale de Coupe de France contre le Lannion FC (N2), programmé ce samedi 19 décembre.",
+    "content": "Le groupe du Mans FC pour le 32ème de finale de Coupe de France contre le Lannion FC (N2), programmé ce samedi 19 décembre.",
+    "paragraphs": [
+      "Le groupe du Mans FC pour le 32ème de finale de Coupe de France contre le Lannion FC (N2), programmé ce samedi 19 décembre."
+    ],
+    "key_points": [
+      "Le groupe du Mans FC pour le 32ème de finale de Coupe de France contre le Lannion FC (N2), programmé ce samedi 19 décembre."
+    ],
+    "telegram_summary": "Le groupe du Mans FC pour le 32ème de finale de Coupe de France contre le Lannion FC (N2), programmé ce samedi 19 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-cascade-de-forfaits-dans-le-groupe-manceau-pour-affronter-le-lannion-fc-en-coupe-de-france-549626.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-le-mans-fc-cascade-de-forfaits-dans-le-groupe-manceau-pour-affronter-le-lannion-fc-en-coupe-de-france-549626.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=50e07507bf2c42fd",
+    "published": "2026-12-18T18:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261011103814-2947.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261011103814-2947.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "028866810aafe450",
+    "title": "Algérie : une grosse piste pour le poste de sélectionneur sur le point de s'envoler ?",
+    "summary": "L'Algérie recherche déjà un nouveau sélectionneur alors que Brahim Hemdani n'apporte pas entière satisfaction. Mais une grosse piste est sur le point de s'envoler.",
+    "summary_short": "L'Algérie recherche déjà un nouveau sélectionneur alors que Brahim Hemdani n'apporte pas entière satisfaction. Mais une grosse piste est sur le point de s'envoler.",
+    "content": "L'Algérie recherche déjà un nouveau sélectionneur alors que Brahim Hemdani n'apporte pas entière satisfaction. Mais une grosse piste est sur le point de s'envoler.",
+    "paragraphs": [
+      "L'Algérie recherche déjà un nouveau sélectionneur alors que Brahim Hemdani n'apporte pas entière satisfaction. Mais une grosse piste est sur le point de s'envoler."
+    ],
+    "key_points": [
+      "L'Algérie recherche déjà un nouveau sélectionneur alors que Brahim Hemdani n'apporte pas entière satisfaction.",
+      "Mais une grosse piste est sur le point de s'envoler."
+    ],
+    "telegram_summary": "L'Algérie recherche déjà un nouveau sélectionneur alors que Brahim Hemdani n'apporte pas entière satisfaction. Mais une grosse piste est sur le point de s'envoler.",
+    "link": "https://www.onzemondial.com/can/algerie-une-grosse-piste-pour-le-poste-de-selectionneur-sur-le-point-de-senvoler-1016108",
+    "source_url": "https://www.onzemondial.com/can/algerie-une-grosse-piste-pour-le-poste-de-selectionneur-sur-le-point-de-senvoler-1016108",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=028866810aafe450",
+    "published": "2026-12-18T18:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016108/412818/1200-L-algrie-une-grosse-piste-pour-le-poste-de-slectionneur-sur-le-point-de-s-envoler.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016108/412818/1200-L-algrie-une-grosse-piste-pour-le-poste-de-slectionneur-sur-le-point-de-s-envoler.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "f018aba16d4081b5",
@@ -1266,7 +1363,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1879,7 +1976,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2113,117 +2210,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T18:10:38.664061+00:00"
+      "checked_at": "2026-12-18T18:40:55.082755+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "9d660ede7cce9063",
-    "title": "La statistique dingue de Yassir Zabiri en Liga",
-    "summary": "Avec 13 buts inscrits en 16 rencontres de Liga, Yassir Zabiri est incontestablement l’une des grandes révélations de la saison en Espagne. Prêté sans option d’achat par le Stade Rennais au Racing (…)",
-    "summary_short": "Avec 13 buts inscrits en 16 rencontres de Liga, Yassir Zabiri est incontestablement l’une des grandes révélations de la saison en Espagne. Prêté sans option d’achat par le Stade Rennais au Racing (…)",
-    "content": "Avec 13 buts inscrits en 16 rencontres de Liga, Yassir Zabiri est incontestablement l’une des grandes révélations de la saison en Espagne. Prêté sans option d’achat par le Stade Rennais au Racing (…)",
-    "paragraphs": [
-      "Avec 13 buts inscrits en 16 rencontres de Liga, Yassir Zabiri est incontestablement l’une des grandes révélations de la saison en Espagne. Prêté sans option d’achat par le Stade Rennais au Racing (…)"
-    ],
-    "key_points": [
-      "Avec 13 buts inscrits en 16 rencontres de Liga, Yassir Zabiri est incontestablement l’une des grandes révélations de la saison en Espagne.",
-      "Prêté sans option d’achat par le Stade Rennais au Racing (…)"
-    ],
-    "telegram_summary": "Avec 13 buts inscrits en 16 rencontres de Liga, Yassir Zabiri est incontestablement l’une des grandes révélations de la saison en Espagne. Prêté sans option d’achat par le Stade Rennais au Racing (…)",
-    "link": "https://www.footmercato.net/a7709092629330241942-la-statistique-dingue-de-yassir-zabiri-en-liga",
-    "source_url": "https://www.footmercato.net/a7709092629330241942-la-statistique-dingue-de-yassir-zabiri-en-liga",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d660ede7cce9063",
-    "published": "2026-12-18T14:57:36+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine328563-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "35e380711546eca2",
-    "title": "Reda Belahyane, l’inattendue révélation marocaine de la Lazio",
-    "summary": "Relégué au second plan la saison dernière avec la Lazio, Reda Belahyane s’est métamorphosé sous les ordres de Gennaro Gattuso. L’ancien milieu de terrain de l’OGC Nice s’est imposé comme un élément (…)",
-    "summary_short": "Relégué au second plan la saison dernière avec la Lazio, Reda Belahyane s’est métamorphosé sous les ordres de Gennaro Gattuso. L’ancien milieu de terrain de l’OGC Nice s’est imposé comme un élément (…)",
-    "content": "Relégué au second plan la saison dernière avec la Lazio, Reda Belahyane s’est métamorphosé sous les ordres de Gennaro Gattuso. L’ancien milieu de terrain de l’OGC Nice s’est imposé comme un élément (…)",
-    "paragraphs": [
-      "Relégué au second plan la saison dernière avec la Lazio, Reda Belahyane s’est métamorphosé sous les ordres de Gennaro Gattuso. L’ancien milieu de terrain de l’OGC Nice s’est imposé comme un élément (…)"
-    ],
-    "key_points": [
-      "Relégué au second plan la saison dernière avec la Lazio, Reda Belahyane s’est métamorphosé sous les ordres de Gennaro Gattuso.",
-      "L’ancien milieu de terrain de l’OGC Nice s’est imposé comme un élément (…)"
-    ],
-    "telegram_summary": "Relégué au second plan la saison dernière avec la Lazio, Reda Belahyane s’est métamorphosé sous les ordres de Gennaro Gattuso. L’ancien milieu de terrain de l’OGC Nice s’est imposé comme un élément (…)",
-    "link": "https://www.footmercato.net/a3458434738396366782-reda-belahyane-linattendue-revelation-marocaine-de-la-lazio",
-    "source_url": "https://www.footmercato.net/a3458434738396366782-reda-belahyane-linattendue-revelation-marocaine-de-la-lazio",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35e380711546eca2",
-    "published": "2026-12-18T14:56:54+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree253763-1-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree253763-1-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6cdb13fc370ceef0",
-    "title": "OM : Bruno Genesio va rencontrer sa direction pour le mercato",
-    "summary": "Ca sent la fin de l’année à l’OM. Le club phocéen jouera son dernier match de 2026 à l’occasion du 32e de finale de Coupe de France contre Castanet (dimanche, 14h45). Après cela, il sera tant de (…)",
-    "summary_short": "Ca sent la fin de l’année à l’OM. Le club phocéen jouera son dernier match de 2026 à l’occasion du 32e de finale de Coupe de France contre Castanet (dimanche, 14h45). Après cela, il sera tant de (…)",
-    "content": "Ca sent la fin de l’année à l’OM. Le club phocéen jouera son dernier match de 2026 à l’occasion du 32e de finale de Coupe de France contre Castanet (dimanche, 14h45). Après cela, il sera tant de (…)",
-    "paragraphs": [
-      "Ca sent la fin de l’année à l’OM. Le club phocéen jouera son dernier match de 2026 à l’occasion du 32e de finale de Coupe de France contre Castanet (dimanche, 14h45). Après cela, il sera tant de (…)"
-    ],
-    "key_points": [
-      "Le club phocéen jouera son dernier match de 2026 à l’occasion du 32e de finale de Coupe de France contre Castanet (dimanche, 14h45)."
-    ],
-    "telegram_summary": "Ca sent la fin de l’année à l’OM. Le club phocéen jouera son dernier match de 2026 à l’occasion du 32e de finale de Coupe de France contre Castanet (dimanche, 14h45). Après cela, il sera tant de (…)",
-    "link": "https://www.footmercato.net/a3876047663438616049-om-bruno-genesio-va-rencontrer-sa-direction-pour-le-mercato",
-    "source_url": "https://www.footmercato.net/a3876047663438616049-om-bruno-genesio-va-rencontrer-sa-direction-pour-le-mercato",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6cdb13fc370ceef0",
-    "published": "2026-12-18T14:45:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667916-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo667916-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "861327fd67bbbf92",
