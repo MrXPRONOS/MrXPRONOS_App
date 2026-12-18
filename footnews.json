@@ -371,48 +371,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "45a416b359f3231d",
-    "title": "OM : sanctionné au classement par la DNCG, le verdict est tombé !",
-    "summary": "L'Olympique de Marseille était auditionné ce jeudi par la DNCG. Un passage très attendu. Le gendarme financier du football français a annoncé sa décision concernant le club phocéen.",
-    "summary_short": "L'Olympique de Marseille était auditionné ce jeudi par la DNCG. Un passage très attendu. Le gendarme financier du football français a annoncé sa décision concernant le club phocéen.",
-    "content": "L'Olympique de Marseille était auditionné ce jeudi par la DNCG. Un passage très attendu. Le gendarme financier du football français a annoncé sa décision concernant le club phocéen.",
-    "paragraphs": [
-      "L'Olympique de Marseille était auditionné ce jeudi par la DNCG. Un passage très attendu. Le gendarme financier du football français a annoncé sa décision concernant le club phocéen."
-    ],
-    "key_points": [
-      "L'Olympique de Marseille était auditionné ce jeudi par la DNCG.",
-      "Le gendarme financier du football français a annoncé sa décision concernant le club phocéen."
-    ],
-    "telegram_summary": "L'Olympique de Marseille était auditionné ce jeudi par la DNCG. Un passage très attendu. Le gendarme financier du football français a annoncé sa décision concernant le club phocéen.",
-    "link": "https://www.onzemondial.com/ligue-1/om-condamné-au-classement-par-la-dncg-le-verdict-est-tombe-1015873",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-condamné-au-classement-par-la-dncg-le-verdict-est-tombe-1015873",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=45a416b359f3231d",
-    "published": "2026-12-17T19:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015873/412764/1200-L-om-le-verdict-de-la-dncg-est-tomb.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015873/412764/1200-L-om-le-verdict-de-la-dncg-est-tomb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "fe08d6dc7426bc40",
@@ -447,40 +412,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "cfab418cc5e150ad",
-    "title": "Mercato - PSG : Arsenal prêt à griller la priorité parisienne pour ce crack à 100 millions d'euros !",
-    "summary": "Alors que le PSG en avait fait une priorité pour cet hiver, Arsenal aurait déjà trouvé un accord avec Antonio Nusa.",
-    "summary_short": "Alors que le PSG en avait fait une priorité pour cet hiver, Arsenal aurait déjà trouvé un accord avec Antonio Nusa.",
-    "content": "Alors que le PSG en avait fait une priorité pour cet hiver, Arsenal aurait déjà trouvé un accord avec Antonio Nusa.",
-    "paragraphs": [
-      "Alors que le PSG en avait fait une priorité pour cet hiver, Arsenal aurait déjà trouvé un accord avec Antonio Nusa."
-    ],
-    "key_points": [
-      "Alors que le PSG en avait fait une priorité pour cet hiver, Arsenal aurait déjà trouvé un accord avec Antonio Nusa."
-    ],
-    "telegram_summary": "Alors que le PSG en avait fait une priorité pour cet hiver, Arsenal aurait déjà trouvé un accord avec Antonio Nusa.",
-    "link": "https://www.onzemondial.com/mercato-psg-arsenal-pret-a-griller-la-priorite-parisienne-pour-ce-crack-a-100-millions-d-euros-1015927",
-    "source_url": "https://www.onzemondial.com/mercato-psg-arsenal-pret-a-griller-la-priorite-parisienne-pour-ce-crack-a-100-millions-d-euros-1015927",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cfab418cc5e150ad",
-    "published": "2026-12-17T18:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015927/412775/1200-L-mercato-psg-arsenal-prt-griller-la-priorit-parisienne-pour-ce-crack-100-millions-d-euros.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015927/412775/1200-L-mercato-psg-arsenal-prt-griller-la-priorit-parisienne-pour-ce-crack-100-millions-d-euros.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "4ced7707c631d2c9",
@@ -747,7 +678,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -809,7 +740,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1076,7 +1007,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T05:10:21+00:00",
+    "published": "2026-12-18T05:40:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1093,6 +1024,76 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "40c3423b0b1cd4f7",
+    "title": "Barça : grosse annonce pour le retour de Pedri",
+    "summary": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
+    "summary_short": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
+    "content": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
+    "paragraphs": [
+      "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez."
+    ],
+    "key_points": [
+      "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez."
+    ],
+    "telegram_summary": "Hansi Flick peut avoir le sourire avant le dernier match de l'année car Pedri pointe le bout de son nez.",
+    "link": "https://www.onzemondial.com/liga/barca-grosse-annonce-pour-le-retour-de-pedri-1015916",
+    "source_url": "https://www.onzemondial.com/liga/barca-grosse-annonce-pour-le-retour-de-pedri-1015916",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40c3423b0b1cd4f7",
+    "published": "2026-12-18T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015916/412772/1200-L-bara-grosse-annonce-pour-le-retour-de-pedri.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015916/412772/1200-L-bara-grosse-annonce-pour-le-retour-de-pedri.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "6ab1b38490f9c9b8",
+    "title": "CA Pontarlier-ASSE : chaîne TV, streaming… À quelle heure et où suivre ce 32ème de finale de Coupe de France ?",
+    "summary": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
+    "summary_short": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
+    "content": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition. Face au leader de Ligue 2, la formation franc-comtoise tentera de créer la surprise et de prolonger son aventure au-delà de ce rendez-vous.",
+    "paragraphs": [
+      "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition. Face au leader de Ligue 2, la formation franc-comtoise tentera de créer la surprise et de prolonger son aventure au-delà de ce rendez-vous."
+    ],
+    "key_points": [
+      "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale.",
+      "Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
+      "Face au leader de Ligue 2, la formation franc-comtoise tentera de créer la surprise et de prolonger son aventure au-delà de ce rendez-vous."
+    ],
+    "telegram_summary": "La Coupe de France entre dans une nouvelle phase avec les 32èmes de finale. Ce vendredi soir, l’AS Saint-Étienne se déplace sur la pelouse du CA Pontarlier, pensionnaire de National 2, avec de belles ambitions dans cette compétition.",
+    "link": "https://www.onzemondial.com/coupe-de-france/ca-pontarlier-asse-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-32eme-de-finale-de-coupe-de-france-1015859",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/ca-pontarlier-asse-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-32eme-de-finale-de-coupe-de-france-1015859",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ab1b38490f9c9b8",
+    "published": "2026-12-18T05:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015859/412761/1200-L-ca-pontarlier-asse-chane-tv-streaming-quelle-heure-et-o-suivre-ce-32me-de-finale-de-coupe-de-france.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015859/412761/1200-L-ca-pontarlier-asse-chane-tv-streaming-quelle-heure-et-o-suivre-ce-32me-de-finale-de-coupe-de-france.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "915960c1838d465c",
@@ -1384,7 +1385,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1823,7 +1824,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1920,7 +1921,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2083,7 +2084,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:10:16.151404+00:00"
+      "checked_at": "2026-12-18T05:40:32.631480+00:00"
     },
     "quality_sources": [
       "BBC Sport",
