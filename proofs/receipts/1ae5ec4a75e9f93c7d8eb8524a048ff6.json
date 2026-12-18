@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-32c3b8f9d911db06:UNDER_35",
+    "recorded_at_utc": "2026-12-18T00:17:20+00:00",
+    "kickoff_utc": "2026-12-19T19:00:00+00:00",
+    "fixture": {
+      "home_team": "Maghreb Fes",
+      "away_team": "Horoya",
+      "league": "CAF Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "3e3f24e9f5cb6978c1cc72a98404734ccec2e15c43c441707ee83f076400d28d"
+}

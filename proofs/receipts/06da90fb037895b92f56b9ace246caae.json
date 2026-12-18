@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-15181f3313225659:UNDER_35",
+    "recorded_at_utc": "2026-12-18T00:17:20+00:00",
+    "kickoff_utc": "2026-12-19T23:00:00+00:00",
+    "fixture": {
+      "home_team": "Once Caldas",
+      "away_team": "América de Cali",
+      "league": "Colombian Copa BetPlay DIMAYOR"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "2f007a64cbd3a7e316d044aebfc728968a8e7c75dc17d4d104d0c98df5593ac1"
+}

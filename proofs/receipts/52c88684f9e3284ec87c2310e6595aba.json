@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-052f6d763669110d:1X",
+    "recorded_at_utc": "2026-12-18T00:17:20+00:00",
+    "kickoff_utc": "2026-12-19T17:30:00+00:00",
+    "fixture": {
+      "home_team": "Forest Green Rovers",
+      "away_team": "Scunthorpe United",
+      "league": "English National League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.0,
+      "odds": 1.512,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "f094b74b908c2224b2949f81c9576eda9adab3bfeba6ef47794d333627ff7888"
+}
