@@ -121,7 +121,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -385,7 +385,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -443,7 +443,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -577,7 +577,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -781,7 +781,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -843,7 +843,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -887,6 +887,212 @@
     "quality_score": 82
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-18T17:05:43+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "88ed0e42053fa6ee",
+    "title": "Le PSG reporte sa décision concernant la désignation d'un site préférentiel pour son futur stade",
+    "summary": "Le club de la capitale s'était donné jusqu'à décembre pour trancher entre Massy, Poissy et le Parc des Princes, mais préfère continuer \"son travail d'analyse\"",
+    "summary_short": "Le club de la capitale s'était donné jusqu'à décembre pour trancher entre Massy, Poissy et le Parc des Princes, mais préfère continuer \"son travail d'analyse\"",
+    "content": "Le club de la capitale s'était donné jusqu'à décembre pour trancher entre Massy, Poissy et le Parc des Princes, mais préfère continuer \"son travail d'analyse\"",
+    "paragraphs": [
+      "Le club de la capitale s'était donné jusqu'à décembre pour trancher entre Massy, Poissy et le Parc des Princes, mais préfère continuer \"son travail d'analyse\""
+    ],
+    "key_points": [
+      "Le club de la capitale s'était donné jusqu'à décembre pour trancher entre Massy, Poissy et le Parc des Princes, mais préfère continuer \"son travail d'analyse\""
+    ],
+    "telegram_summary": "Le club de la capitale s'était donné jusqu'à décembre pour trancher entre Massy, Poissy et le Parc des Princes, mais préfère continuer \"son travail d'analyse\"",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/le-psg-reporte-sa-decision-concernant-la-designation-d-un-site-preferentiel-pour-son-futur-stade_8335533.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/le-psg-reporte-sa-decision-concernant-la-designation-d-un-site-preferentiel-pour-son-futur-stade_8335533.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88ed0e42053fa6ee",
+    "published": "2026-12-18T17:04:09+00:00",
+    "image": "https://www.franceinfo.fr/pictures/xH03GdiV9wK5wLYxPOP4awtrbbo/0x0:3840x2160/432x243/filters:format(jpg)/2025/01/23/parc-67921a16618e7488284529.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/xH03GdiV9wK5wLYxPOP4awtrbbo/0x0:3840x2160/432x243/filters:format(jpg)/2025/01/23/parc-67921a16618e7488284529.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "ab1e040b93a66f01",
+    "title": "Ipswich boss O'Neil feels supported despite uncertainty over future",
+    "summary": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+    "summary_short": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+    "content": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+    "paragraphs": [
+      "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club."
+    ],
+    "key_points": [
+      "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club."
+    ],
+    "telegram_summary": "Ipswich Town head coach Gary O'Neil says he feels \"supported\" despite growing speculation over his future at the club.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cjwy55pln6yko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ab1e040b93a66f01",
+    "published": "2026-12-18T17:02:26+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fae0/live/32d78ed0-fb02-11f1-a65e-c357c97eeb8b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fae0/live/32d78ed0-fb02-11f1-a65e-c357c97eeb8b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "e10ad8a8735b76cf",
+    "title": "Why Arsenal spent £850k to make Cushing manager",
+    "summary": "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for Â£850,000.",
+    "summary_short": "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for Â£850,000.",
+    "content": "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for Â£850,000.",
+    "paragraphs": [
+      "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for Â£850,000."
+    ],
+    "key_points": [
+      "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for Â£850,000."
+    ],
+    "telegram_summary": "Arsenal Women appoint Nick Cushing as their new manager after buying out his contract at Denver Summit for Â£850,000.",
+    "link": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/articles/crpdwgxw92d2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e10ad8a8735b76cf",
+    "published": "2026-12-18T17:00:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a8e3/live/0d2d7020-f880-11f1-9aef-8f395e25563d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "970815a97bc16e0b",
+    "title": "Tottenham s’inquiète pour Omar Marmoush, son flop à 60 M€",
+    "summary": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Il vient même de perdre sa place dans le onze de Roberto De Zerbi, alors que son option d’achat sera très (…)",
+    "summary_short": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Il vient même de perdre sa place dans le onze de Roberto De Zerbi, alors que son option d’achat sera très (…)",
+    "content": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Il vient même de perdre sa place dans le onze de Roberto De Zerbi, alors que son option d’achat sera très (…)",
+    "paragraphs": [
+      "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Il vient même de perdre sa place dans le onze de Roberto De Zerbi, alors que son option d’achat sera très (…)"
+    ],
+    "key_points": [
+      "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham.",
+      "Il vient même de perdre sa place dans le onze de Roberto De Zerbi, alors que son option d’achat sera très (…)"
+    ],
+    "telegram_summary": "Arrivé en prêt de Manchester City, Omar Marmoush ne parvient pas à s’imposer à Tottenham. Il vient même de perdre sa place dans le onze de Roberto De Zerbi, alors que son option d’achat sera très (…)",
+    "link": "https://www.footmercato.net/a2396458767553882883-tottenham-sinquiete-pour-omar-marmoush-son-flop-a-60-meur",
+    "source_url": "https://www.footmercato.net/a2396458767553882883-tottenham-sinquiete-pour-omar-marmoush-son-flop-a-60-meur",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=970815a97bc16e0b",
+    "published": "2026-12-18T17:00:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marmoush-6b240807b7fb8.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marmoush-6b240807b7fb8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "901aec086ff52ea5",
+    "title": "beIN SPORTS va créer 15 nouvelles chaînes !",
+    "summary": "En s’offrant les droits de la Ligue 1 pour la période 2027-2032, beIN SPORTS a frappé un grand coup dans le paysage audiovisuel français. Une offensive majeure qui enrichit considérablement le (…)",
+    "summary_short": "En s’offrant les droits de la Ligue 1 pour la période 2027-2032, beIN SPORTS a frappé un grand coup dans le paysage audiovisuel français. Une offensive majeure qui enrichit considérablement le (…)",
+    "content": "En s’offrant les droits de la Ligue 1 pour la période 2027-2032, beIN SPORTS a frappé un grand coup dans le paysage audiovisuel français. Une offensive majeure qui enrichit considérablement le (…)",
+    "paragraphs": [
+      "En s’offrant les droits de la Ligue 1 pour la période 2027-2032, beIN SPORTS a frappé un grand coup dans le paysage audiovisuel français. Une offensive majeure qui enrichit considérablement le (…)"
+    ],
+    "key_points": [
+      "En s’offrant les droits de la Ligue 1 pour la période 2027-2032, beIN SPORTS a frappé un grand coup dans le paysage audiovisuel français.",
+      "Une offensive majeure qui enrichit considérablement le (…)"
+    ],
+    "telegram_summary": "En s’offrant les droits de la Ligue 1 pour la période 2027-2032, beIN SPORTS a frappé un grand coup dans le paysage audiovisuel français. Une offensive majeure qui enrichit considérablement le (…)",
+    "link": "https://www.footmercato.net/a1981148383239265772-bein-sports-va-creer-15-nouvelles-chaines",
+    "source_url": "https://www.footmercato.net/a1981148383239265772-bein-sports-va-creer-15-nouvelles-chaines",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=901aec086ff52ea5",
+    "published": "2026-12-18T16:57:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/beinsport.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "d19dc4726f5c5302",
     "title": "Le PSG a pris une décision forte pour son futur stade",
     "summary": "Ce n’est pas de suite que le Paris Saint-Germain décidera de rester ou non au Parc des Princes. Selon les informations de L’Équipe, le club de la capitale a choisi de repousser sa décision quant au (…)",
@@ -920,40 +1126,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T16:48:01+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "a352ec92483722c8",
@@ -1387,7 +1559,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1532,6 +1704,40 @@
     "quality_score": 88
   },
   {
+    "slug": "1a442d677dd3ed1c",
+    "title": "Ligue Europa: L'UEFA a la main lourde, l'OM conteste",
+    "summary": "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va contester cette décision devant le TAS.",
+    "summary_short": "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va contester cette décision devant le TAS.",
+    "content": "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va contester cette décision devant le TAS.",
+    "paragraphs": [
+      "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va contester cette décision devant le TAS."
+    ],
+    "key_points": [
+      "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va contester cette décision"
+    ],
+    "telegram_summary": "L'UEFA a eu la main extrêmement lourde vendredi 18 décembre avec l'OM après les graves incidents du match face au Levski Sofia, imposant notamment un huis clos total en Ligue Europa jusqu'à la fin de saison au club marseillais, qui va contester cette décision devant le TAS.",
+    "link": "https://www.rfi.fr/fr/sports/20261218-ligue-europa-l-uefa-a-la-main-lourde-l-om-conteste",
+    "source_url": "https://www.rfi.fr/fr/sports/20261218-ligue-europa-l-uefa-a-la-main-lourde-l-om-conteste",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a442d677dd3ed1c",
+    "published": "2026-12-18T15:20:07+00:00",
+    "image": "https://s.rfi.fr/media/display/8136fa90-faf6-11f1-a2ea-216aed18483f/w:1024/p:16x9/d1693a2ab3b585685087a9aec3581b47112073b8.jpg",
+    "source_image": "https://s.rfi.fr/media/display/8136fa90-faf6-11f1-a2ea-216aed18483f/w:1024/p:16x9/d1693a2ab3b585685087a9aec3581b47112073b8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "e6e64817806bf0fa",
     "title": "PSG : Luis Enrique voit bien Vitinha et Achraf Hakimi devenir entraîneurs",
     "summary": "Vitinha, 26 ans, et Achraf Hakimi, 28 ans, prendront-il un jour la suite de Luis Enrique sur le banc du PSG ? Luis Enrique voit bien certains de ses joueurs embrasser une carrière d'entraîneur une…",
@@ -1587,7 +1793,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1870,38 +2076,6 @@
     "quality_score": 80
   },
   {
-    "slug": "714f336ec1f4823e",
-    "title": "Ligue Europa – Après le retrait de points, l’OM dit au revoir à ses supporters jusqu’à la fin de saison en Coupe d’Europe",
-    "summary": "Spoiler : ça pique.",
-    "summary_short": "Spoiler : ça pique.",
-    "content": "Spoiler : ça pique.",
-    "paragraphs": [
-      "Spoiler : ça pique."
-    ],
-    "key_points": [],
-    "telegram_summary": "Spoiler : ça pique.",
-    "link": "https://www.sofoot.com/breves/ligue-europa-apres-le-retrait-de-points-lom-dit-au-revoir-a-ses-supporters-jusqua-la-fin-de-saison-en-coupe-deurope",
-    "source_url": "https://www.sofoot.com/breves/ligue-europa-apres-le-retrait-de-points-lom-dit-au-revoir-a-ses-supporters-jusqua-la-fin-de-saison-en-coupe-deurope",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=714f336ec1f4823e",
-    "published": "2026-12-18T14:06:47+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18152227/15421827.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18152227/15421827.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
     "slug": "df0429b18a99ef09",
     "title": "Monaco : les quatre adversaires possibles en huitième de finale de C4",
     "summary": "Qualifiée directement pour les huitièmes de finale après une phase de ligue maîtrisée, l'AS Monaco attend désormais de connaître son futur adversaire parmi quatre prétendants.",
@@ -1934,40 +2108,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "a0393d161bab717c",
-    "title": "Les belles histoires avant ces 32es de finale de la Coupe de France",
-    "summary": "Le meilleur week-end foot de l'année.",
-    "summary_short": "Le meilleur week-end foot de l'année.",
-    "content": "Le meilleur week-end foot de l'année.",
-    "paragraphs": [
-      "Le meilleur week-end foot de l'année."
-    ],
-    "key_points": [
-      "Le meilleur week-end foot de l'année."
-    ],
-    "telegram_summary": "Le meilleur week-end foot de l'année.",
-    "link": "https://www.sofoot.com/articles/les-belles-histoires-avant-ces-32es-de-finale-de-la-coupe-de-france",
-    "source_url": "https://www.sofoot.com/articles/les-belles-histoires-avant-ces-32es-de-finale-de-la-coupe-de-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0393d161bab717c",
-    "published": "2026-12-18T14:00:24+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18131248/5174239.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18131248/5174239.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   },
   {
     "slug": "509d13679bbfccde",
@@ -2121,48 +2261,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T16:55:27.058017+00:00"
+      "checked_at": "2026-12-18T17:10:21.260597+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "57314afe3998dc08",
-    "title": "Coupe du Roi : le tirage complet des huitièmes de finale",
-    "summary": "Les seize équipes encore en lice en Coupe du Roi connaissent désormais leur prochain adversaire. Effectué ce vendredi à la Cité du football de Las Rozas, le tirage au sort des huitièmes de finale a (…)",
-    "summary_short": "Les seize équipes encore en lice en Coupe du Roi connaissent désormais leur prochain adversaire. Effectué ce vendredi à la Cité du football de Las Rozas, le tirage au sort des huitièmes de finale a (…)",
-    "content": "Les seize équipes encore en lice en Coupe du Roi connaissent désormais leur prochain adversaire. Effectué ce vendredi à la Cité du football de Las Rozas, le tirage au sort des huitièmes de finale a (…)",
-    "paragraphs": [
-      "Les seize équipes encore en lice en Coupe du Roi connaissent désormais leur prochain adversaire. Effectué ce vendredi à la Cité du football de Las Rozas, le tirage au sort des huitièmes de finale a (…)"
-    ],
-    "key_points": [
-      "Les seize équipes encore en lice en Coupe du Roi connaissent désormais leur prochain adversaire.",
-      "Effectué ce vendredi à la Cité du football de Las Rozas, le tirage au sort des huitièmes de finale a (…)"
-    ],
-    "telegram_summary": "Les seize équipes encore en lice en Coupe du Roi connaissent désormais leur prochain adversaire. Effectué ce vendredi à la Cité du football de Las Rozas, le tirage au sort des huitièmes de finale a (…)",
-    "link": "https://www.footmercato.net/a7851686513813764034-coupe-du-roi-le-tirage-complet-des-huitiemes-de-finale",
-    "source_url": "https://www.footmercato.net/a7851686513813764034-coupe-du-roi-le-tirage-complet-des-huitiemes-de-finale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=57314afe3998dc08",
-    "published": "2026-12-18T13:49:03+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/copa-rey.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/copa-rey.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "f54f467ddd05e6b5",
@@ -2197,108 +2302,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "440be7a39c713dc7",
-    "title": "OL : \"Le niveau de frustration a augmenté\" : Carlos Vicens a revu l'Olympico face à l'OM et est encore plus frustré !",
-    "summary": "Carlos Vicens, l'entraîneur de l'OL, est revenu avec du recul sur la défaite concédée face à l'OM (1-2, J14 L1).",
-    "summary_short": "Carlos Vicens, l'entraîneur de l'OL, est revenu avec du recul sur la défaite concédée face à l'OM (1-2, J14 L1).",
-    "content": "Carlos Vicens, l'entraîneur de l'OL, est revenu avec du recul sur la défaite concédée face à l'OM (1-2, J14 L1).",
-    "paragraphs": [
-      "Carlos Vicens, l'entraîneur de l'OL, est revenu avec du recul sur la défaite concédée face à l'OM (1-2, J14 L1)."
-    ],
-    "key_points": [
-      "Carlos Vicens, l'entraîneur de l'OL, est revenu avec du recul sur la défaite concédée face à l'OM (1-2, J14 L1)."
-    ],
-    "telegram_summary": "Carlos Vicens, l'entraîneur de l'OL, est revenu avec du recul sur la défaite concédée face à l'OM (1-2, J14 L1).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-niveau-de-frustration-a-augmente-carlos-vicens-a-revu-l-olympico-face-a-l-om-et-est-encore-plus-frustre-549584.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-le-niveau-de-frustration-a-augmente-carlos-vicens-a-revu-l-olympico-face-a-l-om-et-est-encore-plus-frustre-549584.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=440be7a39c713dc7",
-    "published": "2026-12-18T13:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ec4d54752a8b8317",
-    "title": "L’UEFA inflige une terrible sanction à l’OM !",
-    "summary": "Après une première mesure conservatoire, l’UEFA a rendu son verdict suite aux débordements violents survenus lors d’OM-Levski Sofia, le 26 novembre dernier. Si Bruno Genesio a réussi à apporter de la (…)",
-    "summary_short": "Après une première mesure conservatoire, l’UEFA a rendu son verdict suite aux débordements violents survenus lors d’OM-Levski Sofia, le 26 novembre dernier. Si Bruno Genesio a réussi à apporter de la (…)",
-    "content": "Après une première mesure conservatoire, l’UEFA a rendu son verdict suite aux débordements violents survenus lors d’OM-Levski Sofia, le 26 novembre dernier. Si Bruno Genesio a réussi à apporter de la (…)",
-    "paragraphs": [
-      "Après une première mesure conservatoire, l’UEFA a rendu son verdict suite aux débordements violents survenus lors d’OM-Levski Sofia, le 26 novembre dernier. Si Bruno Genesio a réussi à apporter de la (…)"
-    ],
-    "key_points": [
-      "Après une première mesure conservatoire, l’UEFA a rendu son verdict suite aux débordements violents survenus lors d’OM-Levski Sofia, le 26 novembre dernier.",
-      "Si Bruno Genesio a réussi à apporter de la (…)"
-    ],
-    "telegram_summary": "Après une première mesure conservatoire, l’UEFA a rendu son verdict suite aux débordements violents survenus lors d’OM-Levski Sofia, le 26 novembre dernier. Si Bruno Genesio a réussi à apporter de la (…)",
-    "link": "https://www.footmercato.net/a3024275670642337274-luefa-inflige-une-terrible-sanction-a-lom",
-    "source_url": "https://www.footmercato.net/a3024275670642337274-luefa-inflige-une-terrible-sanction-a-lom",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec4d54752a8b8317",
-    "published": "2026-12-18T13:39:31+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/velodrome-6b09602139204.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/velodrome-6b09602139204.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "d7bb7e75050038c5",
-    "title": "OM : \"Déçus et touchés\", Bruno Genesio réagit à la sanction de la DNCG",
-    "summary": "En conférence de presse ce vendredi 18 décembre, Bruno Genesio a réagi à la sanction infligée par la DNCG.",
-    "summary_short": "En conférence de presse ce vendredi 18 décembre, Bruno Genesio a réagi à la sanction infligée par la DNCG.",
-    "content": "En conférence de presse ce vendredi 18 décembre, Bruno Genesio a réagi à la sanction infligée par la DNCG.",
-    "paragraphs": [
-      "En conférence de presse ce vendredi 18 décembre, Bruno Genesio a réagi à la sanction infligée par la DNCG."
-    ],
-    "key_points": [
-      "En conférence de presse ce vendredi 18 décembre, Bruno Genesio a réagi à la sanction infligée par la DNCG."
-    ],
-    "telegram_summary": "En conférence de presse ce vendredi 18 décembre, Bruno Genesio a réagi à la sanction infligée par la DNCG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-decus-et-touches-bruno-genesio-reagit-a-la-sanction-de-la-dncg-549583.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-decus-et-touches-bruno-genesio-reagit-a-la-sanction-de-la-dncg-549583.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7bb7e75050038c5",
-    "published": "2026-12-18T13:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164236-9800.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164236-9800.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
