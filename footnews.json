@@ -413,41 +413,6 @@
     "quality_score": 92
   },
   {
-    "slug": "4cd8780053c648f4",
-    "title": "C4 : les clubs qualifiés pour les 1/8es et les barrages",
-    "summary": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
-    "summary_short": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
-    "content": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
-    "paragraphs": [
-      "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)"
-    ],
-    "key_points": [
-      "La phase de ligue de C4 a rendu son verdict ce jeudi soir.",
-      "On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)"
-    ],
-    "telegram_summary": "La phase de ligue de C4 a rendu son verdict ce jeudi soir. On connait désormais l’identité des 8 clubs directement qualifiés pour les 1/8es de finale : Monaco, qui termine premier, suivi de Fribourg (…)",
-    "link": "https://www.footmercato.net/a6897997997221659744-c4-les-clubs-qualifies-pour-les-1-8es-et-les-barrages",
-    "source_url": "https://www.footmercato.net/a6897997997221659744-c4-les-clubs-qualifies-pour-les-1-8es-et-les-barrages",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cd8780053c648f4",
-    "published": "2026-12-17T22:03:07+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abline-6aae4dd01ebd5.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/abline-6aae4dd01ebd5.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "2f1ebe84dc81a76a",
     "title": "Ligue 1 : les sanctions du gendarme financier contre l'OM et l'OL sont tombées",
     "summary": "La DNCG, gendarme financier du football français, a statué sur le sort des deux Olympiques, tous les deux fortement endettés. Lyon écope d'un encadrement de sa masse salariale et d'une interdiction de recrutement.",
@@ -482,70 +447,6 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "a5fa543b939cce8a",
-    "title": "Coupe du Roi : Real Avila - Real Madrid : les compos officielles",
-    "summary": "Découvrez les compositions officielles du match entre le Real Avila CF (quatrième division) et le Real Madrid (16ème de finale de Coupe du Roi), prévu ce jeudi 17 décembre.",
-    "summary_short": "Découvrez les compositions officielles du match entre le Real Avila CF (quatrième division) et le Real Madrid (16ème de finale de Coupe du Roi), prévu ce jeudi 17 décembre.",
-    "content": "Découvrez les compositions officielles du match entre le Real Avila CF (quatrième division) et le Real Madrid (16ème de finale de Coupe du Roi), prévu ce jeudi 17 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du match entre le Real Avila CF (quatrième division) et le Real Madrid (16ème de finale de Coupe du Roi), prévu ce jeudi 17 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du match entre le Real Avila CF (quatrième division) et le Real Madrid (16ème de finale de Coupe du Roi), prévu ce jeudi 17 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du match entre le Real Avila CF (quatrième division) et le Real Madrid (16ème de finale de Coupe du Roi), prévu ce jeudi 17 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-du-roi-real-avila-real-madrid-les-compos-officielles-549523.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-du-roi-real-avila-real-madrid-les-compos-officielles-549523.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5fa543b939cce8a",
-    "published": "2026-12-17T19:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773596",
-      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
-      "published": "2026-12-13T22:06:48Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Arda Güler",
-        "Bernardo Silva",
-        "Carlos Espí",
-        "Kylian Mbappé",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "4ced7707c631d2c9",
@@ -744,7 +645,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -806,7 +707,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1073,7 +974,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T08:41:01+00:00",
+    "published": "2026-12-18T09:07:59+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1090,6 +991,207 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "eb999cb83e7e8bd7",
+    "title": "Diffusion de la Coupe de France : énorme nouvelle pour les matchs en clair jusqu'en 2031",
+    "summary": "À quelques heures du coup d'envoi des 32es de finale de la Coupe de France, grosse nouvelle pour la diffusion des affiches en clair.",
+    "summary_short": "À quelques heures du coup d'envoi des 32es de finale de la Coupe de France, grosse nouvelle pour la diffusion des affiches en clair.",
+    "content": "À quelques heures du coup d'envoi des 32es de finale de la Coupe de France, grosse nouvelle pour la diffusion des affiches en clair.",
+    "paragraphs": [
+      "À quelques heures du coup d'envoi des 32es de finale de la Coupe de France, grosse nouvelle pour la diffusion des affiches en clair."
+    ],
+    "key_points": [
+      "À quelques heures du coup d'envoi des 32es de finale de la Coupe de France, grosse nouvelle pour la diffusion des affiches en clair."
+    ],
+    "telegram_summary": "À quelques heures du coup d'envoi des 32es de finale de la Coupe de France, grosse nouvelle pour la diffusion des affiches en clair.",
+    "link": "https://www.onzemondial.com/coupe-de-france/diffusion-de-la-coupe-de-france-enorme-nouvelle-pour-les-matchs-en-clair-jusquen-2031-1015993",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/diffusion-de-la-coupe-de-france-enorme-nouvelle-pour-les-matchs-en-clair-jusquen-2031-1015993",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb999cb83e7e8bd7",
+    "published": "2026-12-18T08:56:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015993/412790/1200-L-diffusion-de-la-coupe-de-france-norme-nouvelle-pour-les-matchs-en-clair-jusqu-en-2031.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015993/412790/1200-L-diffusion-de-la-coupe-de-france-norme-nouvelle-pour-les-matchs-en-clair-jusqu-en-2031.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5394e82199e2ef5a",
+    "title": "Real Madrid : un journaliste clashe Endrick",
+    "summary": "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid. Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi.",
+    "summary_short": "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid. Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi.",
+    "content": "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid. Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi. « Je (…)",
+    "paragraphs": [
+      "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid. Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi. « Je (…)"
+    ],
+    "key_points": [
+      "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid.",
+      "Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi."
+    ],
+    "telegram_summary": "Le cas Endrick va sérieusement pimenter le mercato hivernal du Real Madrid. Le jeune Brésilien a affiché clairement ses envies hier soir à la suite de la victoire du Real Madrid en Coupe du Roi.",
+    "link": "https://www.footmercato.net/a490005589028243337-real-madrid-un-journaliste-clashe-endrick",
+    "source_url": "https://www.footmercato.net/a490005589028243337-real-madrid-un-journaliste-clashe-endrick",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5394e82199e2ef5a",
+    "published": "2026-12-18T08:52:06+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-brahim-diaz-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-brahim-diaz-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "35f8bc40800cff3b",
+    "title": "Droits TV : France Télévisions reste co-diffuseur de la Coupe de France pour de nombreuses années (officiel)",
+    "summary": "Ce vendredi 18 décembre, France Télévisions et la Fédération française de football ont annoncé avoir trouvé un accord pour la co-diffusion gratuite de la Coupe de France par le groupe audiovisuel…",
+    "summary_short": "Ce vendredi 18 décembre, France Télévisions et la Fédération française de football ont annoncé avoir trouvé un accord pour la co-diffusion gratuite de la Coupe de France par le groupe audiovisuel…",
+    "content": "Ce vendredi 18 décembre, France Télévisions et la Fédération française de football ont annoncé avoir trouvé un accord pour la co-diffusion gratuite de la Coupe de France par le groupe audiovisuel…",
+    "paragraphs": [
+      "Ce vendredi 18 décembre, France Télévisions et la Fédération française de football ont annoncé avoir trouvé un accord pour la co-diffusion gratuite de la Coupe de France par le groupe audiovisuel…"
+    ],
+    "key_points": [
+      "Ce vendredi 18 décembre, France Télévisions et la Fédération française de football ont annoncé avoir trouvé un accord pour la co-diffusion gratuite de la Coupe de France par le groupe audiovisuel…"
+    ],
+    "telegram_summary": "Ce vendredi 18 décembre, France Télévisions et la Fédération française de football ont annoncé avoir trouvé un accord pour la co-diffusion gratuite de la Coupe de France par le groupe audiovisuel…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-france-televisions-reste-co-diffuseur-de-la-coupe-de-france-pour-de-nombreuses-annees-officiel-549555.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-droits-tv-france-televisions-reste-co-diffuseur-de-la-coupe-de-france-pour-de-nombreuses-annees-officiel-549555.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35f8bc40800cff3b",
+    "published": "2026-12-18T08:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4b67603c2eb78d48",
+    "title": "AS Monaco : Filipe Luis dresse le bilan de la phase de ligue et se réjouit de la première place de l'ASM",
+    "summary": "La réaction de Filipe Luis, coach de l'AS Monaco, après la large victoire des Monégasques face aux Lincold Red Imps (6-0), ce jeudi 17 décembre.",
+    "summary_short": "La réaction de Filipe Luis, coach de l'AS Monaco, après la large victoire des Monégasques face aux Lincold Red Imps (6-0), ce jeudi 17 décembre.",
+    "content": "La réaction de Filipe Luis, coach de l'AS Monaco, après la large victoire des Monégasques face aux Lincold Red Imps (6-0), ce jeudi 17 décembre.",
+    "paragraphs": [
+      "La réaction de Filipe Luis, coach de l'AS Monaco, après la large victoire des Monégasques face aux Lincold Red Imps (6-0), ce jeudi 17 décembre."
+    ],
+    "key_points": [
+      "La réaction de Filipe Luis, coach de l'AS Monaco, après la large victoire des Monégasques face aux Lincold Red Imps (6-0), ce jeudi 17 décembre."
+    ],
+    "telegram_summary": "La réaction de Filipe Luis, coach de l'AS Monaco, après la large victoire des Monégasques face aux Lincold Red Imps (6-0), ce jeudi 17 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-dresse-le-bilan-de-la-phase-de-ligue-et-se-rejouit-de-la-premiere-place-de-l-asm-549554.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-dresse-le-bilan-de-la-phase-de-ligue-et-se-rejouit-de-la-premiere-place-de-l-asm-549554.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b67603c2eb78d48",
+    "published": "2026-12-18T08:48:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164102-4171.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164102-4171.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "3e197917c62bb889",
+    "title": "OL : le plan de Louis-Jean après l'annonce de la DNCG !",
+    "summary": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
+    "summary_short": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
+    "content": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
+    "paragraphs": [
+      "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato."
+    ],
+    "key_points": [
+      "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato."
+    ],
+    "telegram_summary": "Après avoir évité le pire suite à son passage devant la DNCG, l'OL compte bien agir sur le mercato.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-le-plan-de-louis-jean-apres-lannonce-de-la-dncg-1015974",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-le-plan-de-louis-jean-apres-lannonce-de-la-dncg-1015974",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e197917c62bb889",
+    "published": "2026-12-18T08:34:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015974/412786/1200-L-ol-le-plan-de-louis-jean-aprs-l-annonce-de-la-dncg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015974/412786/1200-L-ol-le-plan-de-louis-jean-aprs-l-annonce-de-la-dncg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c96486184efeff59",
@@ -1249,7 +1351,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1411,7 +1513,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1610,7 +1712,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1708,7 +1810,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
+      "checked_at": "2026-12-18T09:10:33.543749+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2153,134 +2255,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "f2fecb69dbd742eb",
-    "title": "Real Madrid : « Je veux partir », Endrick envoie un message cash à Mourinho !",
-    "summary": "Malgré la volonté de José Mourinho de le conserver, Endrick a clairement affiché ses envies de départ et réclame davantage de temps de jeu au Real Madrid.",
-    "summary_short": "Malgré la volonté de José Mourinho de le conserver, Endrick a clairement affiché ses envies de départ et réclame davantage de temps de jeu au Real Madrid.",
-    "content": "Malgré la volonté de José Mourinho de le conserver, Endrick a clairement affiché ses envies de départ et réclame davantage de temps de jeu au Real Madrid.",
-    "paragraphs": [
-      "Malgré la volonté de José Mourinho de le conserver, Endrick a clairement affiché ses envies de départ et réclame davantage de temps de jeu au Real Madrid."
-    ],
-    "key_points": [
-      "Malgré la volonté de José Mourinho de le conserver, Endrick a clairement affiché ses envies de départ et réclame davantage de temps de jeu au Real Madrid."
-    ],
-    "telegram_summary": "Malgré la volonté de José Mourinho de le conserver, Endrick a clairement affiché ses envies de départ et réclame davantage de temps de jeu au Real Madrid.",
-    "link": "https://www.onzemondial.com/transferts/real-madrid-je-veux-partir-endrick-envoie-un-message-cash-a-mourinho-1015952",
-    "source_url": "https://www.onzemondial.com/transferts/real-madrid-je-veux-partir-endrick-envoie-un-message-cash-a-mourinho-1015952",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f2fecb69dbd742eb",
-    "published": "2026-12-17T22:36:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015952/412781/1200-L-real-madrid-je-veux-partir-endrick-envoie-un-message-cash-mourinho.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015952/412781/1200-L-real-madrid-je-veux-partir-endrick-envoie-un-message-cash-mourinho.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-18T08:41:01.873976+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ee65eaf2ca119a79",
-    "title": "Le moment sublime entre Haaland déguisé en Père Noël et un jeune fan de Manchester United",
-    "summary": "Erling Haaland nous a offert un moment fabuleux alors qu'il s'est déguisé en Père Noël pour rendre visite à plusieurs enfants au sein du plus grand centre commercial de Manchester.",
-    "summary_short": "Erling Haaland nous a offert un moment fabuleux alors qu'il s'est déguisé en Père Noël pour rendre visite à plusieurs enfants au sein du plus grand centre commercial de Manchester.",
-    "content": "Erling Haaland nous a offert un moment fabuleux alors qu'il s'est déguisé en Père Noël pour rendre visite à plusieurs enfants au sein du plus grand centre commercial de Manchester.",
-    "paragraphs": [
-      "Erling Haaland nous a offert un moment fabuleux alors qu'il s'est déguisé en Père Noël pour rendre visite à plusieurs enfants au sein du plus grand centre commercial de Manchester."
-    ],
-    "key_points": [
-      "Erling Haaland nous a offert un moment fabuleux alors qu'il s'est déguisé en Père Noël pour rendre visite à plusieurs enfants au sein du plus grand centre commercial de Manchester."
-    ],
-    "telegram_summary": "Erling Haaland nous a offert un moment fabuleux alors qu'il s'est déguisé en Père Noël pour rendre visite à plusieurs enfants au sein du plus grand centre commercial de Manchester.",
-    "link": "https://www.onzemondial.com/premier-league/le-moment-sublime-entre-haaland-deguise-en-pere-noel-et-un-jeune-fan-de-manchester-united-1015884",
-    "source_url": "https://www.onzemondial.com/premier-league/le-moment-sublime-entre-haaland-deguise-en-pere-noel-et-un-jeune-fan-de-manchester-united-1015884",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee65eaf2ca119a79",
-    "published": "2026-12-17T22:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015884/412767/1200-L-le-moment-sublime-entre-haaland-dguis-en-pre-nol-et-un-jeune-fan-de-manchester-united.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015884/412767/1200-L-le-moment-sublime-entre-haaland-dguis-en-pre-nol-et-un-jeune-fan-de-manchester-united.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "b9b54f7575c27b19",
-    "title": "« Je veux quitter le Real Madrid » : Endrick lâche une bombe sur son avenir",
-    "summary": "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)",
-    "summary_short": "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)",
-    "content": "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)",
-    "paragraphs": [
-      "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)"
-    ],
-    "key_points": [
-      "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)"
-    ],
-    "telegram_summary": "Après la victoire du Real Madrid face à Avila ce jeudi en Coupe (1-3), Endrick a exprimé publiquement son souhait de quitter les Merengues cet hiver.Depuis plusieurs semaines, l’avenir d’Endrick (…)",
-    "link": "https://www.footmercato.net/a208220396480298873-je-veux-quitter-le-real-madrid-endrick-lache-une-bombe-sur-son-avenir",
-    "source_url": "https://www.footmercato.net/a208220396480298873-je-veux-quitter-le-real-madrid-endrick-lache-une-bombe-sur-son-avenir",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9b54f7575c27b19",
-    "published": "2026-12-17T22:30:54+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627xx.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627xx.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
