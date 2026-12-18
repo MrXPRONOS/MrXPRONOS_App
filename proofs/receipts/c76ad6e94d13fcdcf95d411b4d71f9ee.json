@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-21b114edbf2e5f74:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "CD Cinfães",
+      "away_team": "AD Castro Daire",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.1,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "04a6e07874361d70818197ffa82251604d48b10f7215f6f7fc471321b724f250"
+}

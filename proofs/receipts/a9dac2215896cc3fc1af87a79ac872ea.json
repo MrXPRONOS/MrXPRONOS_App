@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-79c43609fc1423ff:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T16:00:00+00:00",
+    "fixture": {
+      "home_team": "Wiliete SC",
+      "away_team": "FC Nouadhibou",
+      "league": "CAF Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 82.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "742723e76ea29df024e07038c1dd418363c12d9e6fd9a18e7408490a187c05e4"
+}

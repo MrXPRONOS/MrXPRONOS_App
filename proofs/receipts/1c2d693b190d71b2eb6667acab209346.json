@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-72f7d7c78b5b5f90:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Niger Tornadoes",
+      "away_team": "Doma United FC",
+      "league": "Nigeria Premier Football League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "de2911500224766ff6f9a36d30e47fff007665dce93c7ac0a2840932ff5a1ba2"
+}

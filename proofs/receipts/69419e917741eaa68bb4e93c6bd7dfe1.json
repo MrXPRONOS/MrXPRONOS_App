@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-63a5d68fd5c5cf28:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T14:00:00+00:00",
+    "fixture": {
+      "home_team": "CD Lunda Sul",
+      "away_team": "Recreativo do Libolo",
+      "league": "Angolan Girabola League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.9,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "cc2f67082cc3378ed7881081e09c5001994141be18f6b6cbc9b796b0a5e9b87f"
+}

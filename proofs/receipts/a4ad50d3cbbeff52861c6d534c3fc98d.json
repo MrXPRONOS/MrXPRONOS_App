@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-7908f5e8512963b9:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T16:00:00+00:00",
+    "fixture": {
+      "home_team": "Colombe FC",
+      "away_team": "Orlando Pirates",
+      "league": "CAF Champions League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.4,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "fed62a197493b21e31382e016cc30d9cba2f40b8b7a4a43ee9d696b8115a6044"
+}

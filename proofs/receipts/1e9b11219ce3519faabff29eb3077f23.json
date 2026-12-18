@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-33557adf651c8b9a:1X",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "AD Sanjoanense",
+      "away_team": "UD Sousense",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 81.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "44656f0fe62fa77a3aff20fad44b467f6694b95c2b82516caa035fb946657848"
+}

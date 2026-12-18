@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-c26b172b9fa4d6e4:1X",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T12:30:00+00:00",
+    "fixture": {
+      "home_team": "Darmstadt 98",
+      "away_team": "SpVgg Greuther Fürth",
+      "league": "bl2"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.0,
+      "odds": 1.368,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "1ae2699972a9064ab283e92ec717ca5a59ff85b83d4282cecf3ea4b5150436c6"
+}

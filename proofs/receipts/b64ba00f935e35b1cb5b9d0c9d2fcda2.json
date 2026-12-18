@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-4ae38255da8b7d04:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Florgrade FC",
+      "away_team": "Sport Comércio e Salgueiros",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.7,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "cad8594086876d7a0a282a9de5105c8f05467ec001e14247afe18cf57690955b"
+}

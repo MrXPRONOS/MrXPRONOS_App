@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-62018e5f26fa06cc:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "Associação Naval 1893",
+      "away_team": "Sertanense",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.0,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "c4e1351f6774b495ae3c58d1d52aaad4547515b2eadb7d2428c54a5f14b2eb2f"
+}

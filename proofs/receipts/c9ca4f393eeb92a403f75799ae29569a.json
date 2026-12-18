@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-beef27ba3c09c144:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T14:30:00+00:00",
+    "fixture": {
+      "home_team": "1º de Maio de Benguela",
+      "away_team": "Desportivo da Huíla",
+      "league": "Angolan Girabola League"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 81.6,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "fbe60b564a6df75b9cb8d2c7ff6c8b6f9c71483b3073e9506576dd81cd64492a"
+}

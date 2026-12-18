@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-a63ae291af7208b5:1X",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "AD Os Limianos",
+      "away_team": "SC Maria da Fonte",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 82.8,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "d816c6c550e5ad4701771e421ac745f376c4b630ddcb27e173c1320470f466c0"
+}

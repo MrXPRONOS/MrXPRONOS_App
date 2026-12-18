@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-1d457640d568c16f:UNDER_35",
+    "recorded_at_utc": "2026-12-18T16:55:11+00:00",
+    "kickoff_utc": "2026-12-20T15:00:00+00:00",
+    "fixture": {
+      "home_team": "AD Machico",
+      "away_team": "AD Ovarense",
+      "league": "Campeonato de Portugal"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 79.4,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "1c0df2a3f95d32fd6597a98ac9823ca5d6a11c41350297a204f4848bb473f688"
+}
