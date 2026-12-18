@@ -371,7 +371,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -468,40 +468,6 @@
     "published": "2026-12-17T15:52:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261115221210-4019.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261115221210-4019.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "aac9244f72c4ae33",
-    "title": "Mercato ASSE : Les Verts voient déjà la vente définitive et importante de Lucas Stassin au Séville FC se compliquer",
-    "summary": "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…",
-    "summary_short": "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…",
-    "content": "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…",
-    "paragraphs": [
-      "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…"
-    ],
-    "key_points": [
-      "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…"
-    ],
-    "telegram_summary": "Prêté pour 2,5 millions d'euros avec une option d'achat à 25 millions d'euros au Séville FC, l'été dernier, Lucas Stassin, qui appartient encore à l'AS Saint-Etienne, est en difficulté sportive en…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-verts-voient-deja-la-vente-definitive-et-importante-de-lucas-stassin-au-seville-fc-se-compliquer-549502.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-asse-les-verts-voient-deja-la-vente-definitive-et-importante-de-lucas-stassin-au-seville-fc-se-compliquer-549502.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aac9244f72c4ae33",
-    "published": "2026-12-17T15:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217161522-2241.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261217161522-2241.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
@@ -678,7 +644,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -740,7 +706,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1007,7 +973,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-18T05:40:08+00:00",
+    "published": "2026-12-18T06:08:05+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1024,6 +990,74 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "05980cdf4836ab76",
+    "title": "Programme TV Foot : Les matchs du jour à la télévision (18/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-18-12-2026-549545.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-18-12-2026-549545.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=05980cdf4836ab76",
+    "published": "2026-12-18T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240117120956-3498.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "76e0600f729ea4a5",
+    "title": "PSG : 43 trophées au compteur, Marquinhos à la chasse d'un record historique de Messi !",
+    "summary": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
+    "summary_short": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
+    "content": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
+    "paragraphs": [
+      "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie."
+    ],
+    "key_points": [
+      "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie."
+    ],
+    "telegram_summary": "Déjà deuxième joueur le plus titré de l'histoire du football, Marquinhos peut encore espérer détrôner Lionel Messi et s'installer seul au sommet de cette hiérarchie.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-43-trophees-au-compteur-marquinhos-a-la-chasse-dun-record-historique-de-messi-1015923",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-43-trophees-au-compteur-marquinhos-a-la-chasse-dun-record-historique-de-messi-1015923",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76e0600f729ea4a5",
+    "published": "2026-12-18T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015923/412774/1200-L-psg-43-trophes-au-compteur-marquinhos-la-chasse-d-un-record-historique-de-messi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015923/412774/1200-L-psg-43-trophes-au-compteur-marquinhos-la-chasse-d-un-record-historique-de-messi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "40c3423b0b1cd4f7",
@@ -1385,7 +1419,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1824,7 +1858,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1921,7 +1955,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2084,7 +2118,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-18T05:40:32.631480+00:00"
+      "checked_at": "2026-12-18T06:10:47.813281+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2198,7 +2232,7 @@
   },
   {
     "slug": "ca54c68d830d6108",
-    "title": "Lewandowski de retour au Bayern pour remplacer Kane, la grosse annonce Polonais",
+    "title": "Lewandowski de retour au Bayern pour remplacer Kane, la grosse annonce du Polonais",
     "summary": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
     "summary_short": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
     "content": "Et si Robert Lewandowski venait effectuer une pige à la Thierry Henry au Bayern Munich pour aider le club suite à la grave blessure d'Harry Kane.",
@@ -2213,8 +2247,8 @@
     "source_url": "https://www.onzemondial.com/bundesliga/lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais-1015902",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca54c68d830d6108",
     "published": "2026-12-17T20:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015902/412770/1200-L-lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015902/412770/1200-L-lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-polonais.jpg",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015902/412770/1200-L-lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-du-polonais.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015902/412770/1200-L-lewandowski-de-retour-au-bayern-pour-remplacer-kane-la-grosse-annonce-du-polonais.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "Onze Mondial",
@@ -2229,39 +2263,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "f45d9fbc1a0abc0f",
-    "title": "La DNCG retire un point à l'OM mais lève l'encadrement de sa masse salariale",
-    "summary": "Avec 26 points, l'OM, qui a décidé de ne pas faire appel, conserve sa deuxième place mais compte désormais neuf unités de retard sur le PSG, leader à la trêve.",
-    "summary_short": "Avec 26 points, l'OM, qui a décidé de ne pas faire appel, conserve sa deuxième place mais compte désormais neuf unités de retard sur le PSG, leader à la trêve.",
-    "content": "Avec 26 points, l'OM, qui a décidé de ne pas faire appel, conserve sa deuxième place mais compte désormais neuf unités de retard sur le PSG, leader à la trêve.",
-    "paragraphs": [
-      "Avec 26 points, l'OM, qui a décidé de ne pas faire appel, conserve sa deuxième place mais compte désormais neuf unités de retard sur le PSG, leader à la trêve."
-    ],
-    "key_points": [
-      "Avec 26 points, l'OM, qui a décidé de ne pas faire appel, conserve sa deuxième place mais compte désormais neuf unités de retard sur le PSG, leader à la trêve."
-    ],
-    "telegram_summary": "Avec 26 points, l'OM, qui a décidé de ne pas faire appel, conserve sa deuxième place mais compte désormais neuf unités de retard sur le PSG, leader à la trêve.",
-    "link": "https://www.franceinfo.fr/sports/foot/om/la-dncg-retire-un-point-a-l-om-mais-leve-l-encadrement-de-sa-masse-salariale_8334132.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/om/la-dncg-retire-un-point-a-l-om-mais-leve-l-encadrement-de-sa-masse-salariale_8334132.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f45d9fbc1a0abc0f",
-    "published": "2026-12-17T20:06:48+00:00",
-    "image": "https://www.franceinfo.fr/pictures/voOEyQWzxntdXik2NAP605a-6qk/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/17/6b244048595b3750946976.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/voOEyQWzxntdXik2NAP605a-6qk/0x0:6000x3375/432x243/filters:format(jpg)/2026/12/17/6b244048595b3750946976.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
