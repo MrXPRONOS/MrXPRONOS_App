@@ -1,5 +1,40 @@
 [
   {
+    "slug": "21e200fd452316a7",
+    "title": "Ligue des champions CAF: le MC Alger se relance, Zamalek enchaîne",
+    "summary": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
+    "summary_short": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
+    "content": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
+    "paragraphs": [
+      "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF."
+    ],
+    "key_points": [
+      "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B.",
+      "De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF."
+    ],
+    "telegram_summary": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
+    "link": "https://www.rfi.fr/fr/afrique-foot/20261219-ligue-des-champions-caf-le-mc-alger-se-relance-zamalek-encha%C3%AEne",
+    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261219-ligue-des-champions-caf-le-mc-alger-se-relance-zamalek-encha%C3%AEne",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21e200fd452316a7",
+    "published": "2026-12-19T21:58:13+00:00",
+    "image": "https://s.rfi.fr/media/display/3e9afa7c-fbf7-11f1-b0e8-93f4f5b28d02/w:1024/p:16x9/AFP-20261205-app-notitle261204-npteM-v1-HighRes-McAlgerVZamalekSc202627CafChamp.jpg",
+    "source_image": "https://s.rfi.fr/media/display/3e9afa7c-fbf7-11f1-b0e8-93f4f5b28d02/w:1024/p:16x9/AFP-20261205-app-notitle261204-npteM-v1-HighRes-McAlgerVZamalekSc202627CafChamp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI Afrique Foot",
+    "source_priority": 90,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI Afrique Foot"
+    ],
+    "quality_score": 90
+  },
+  {
     "slug": "f5c5ad23176063ab",
     "title": "OM : Ce cadre marseillais va faire son retour dans le groupe pour le match de CDF face à l'US Castanet",
     "summary": "Blessé au genou gauche le 1er novembre dernier et opéré dans la foulée, Emerson Palmieri, le latéral gauche et vice-capitaine de l'OM, va faire son retour dans le groupe qui affrontera l'US Castanet…",
@@ -86,7 +121,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -195,9 +230,9 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50771410",
-      "url": "https://www.espn.com/video/clip/_/id/50771410/real-sociedad-vs-getafe-game-highlights",
-      "published": "2026-12-13T19:37:23Z",
+      "article_id": "50830863",
+      "url": "https://www.espn.com/video/clip/_/id/50830863/barcelona-vs-real-sociedad-game-highlights",
+      "published": "2026-12-19T22:09:39Z",
       "score": 0.2,
       "matched_terms": [
         "real",
@@ -205,20 +240,21 @@
       ],
       "topics": [],
       "teams": [
-        "Getafe",
+        "Barcelona",
         "Real Sociedad"
       ],
       "athletes": [
-        "Carlos Soler",
-        "Davinchi",
-        "Mikel Oyarzabal"
+        "Fermín López",
+        "Gerard Martín",
+        "João Cancelo",
+        "Raphinha"
       ],
       "leagues": [
         "Soccer",
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -283,7 +319,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -396,41 +432,6 @@
     "quality_score": 92
   },
   {
-    "slug": "2712472506e40168",
-    "title": "Coupe de France : Auxerre se qualifie aux tirs au but contre une R1, Brest et Le Havre s’imposent dans la douleur",
-    "summary": "Trois clubs de Ligue 1 ont frôlé la sortie de route en Coupe de France face à des amateurs ce samedi, mais ils verront finalement bien les 16es de finale. À la 89e minute de jeu, Le Havre, Brest et (…)",
-    "summary_short": "Trois clubs de Ligue 1 ont frôlé la sortie de route en Coupe de France face à des amateurs ce samedi, mais ils verront finalement bien les 16es de finale. À la 89e minute de jeu, Le Havre, Brest et (…)",
-    "content": "Trois clubs de Ligue 1 ont frôlé la sortie de route en Coupe de France face à des amateurs ce samedi, mais ils verront finalement bien les 16es de finale. À la 89e minute de jeu, Le Havre, Brest et (…)",
-    "paragraphs": [
-      "Trois clubs de Ligue 1 ont frôlé la sortie de route en Coupe de France face à des amateurs ce samedi, mais ils verront finalement bien les 16es de finale. À la 89e minute de jeu, Le Havre, Brest et (…)"
-    ],
-    "key_points": [
-      "Trois clubs de Ligue 1 ont frôlé la sortie de route en Coupe de France face à des amateurs ce samedi, mais ils verront finalement bien les 16es de finale.",
-      "À la 89e minute de jeu, Le Havre, Brest et (…)"
-    ],
-    "telegram_summary": "Trois clubs de Ligue 1 ont frôlé la sortie de route en Coupe de France face à des amateurs ce samedi, mais ils verront finalement bien les 16es de finale. À la 89e minute de jeu, Le Havre, Brest et (…)",
-    "link": "https://www.footmercato.net/a4135928021961275073-coupe-de-france-auxerre-se-qualifie-aux-tirs-au-but-contre-une-r1-brest-et-le-havre-passent-dans-la-douleur",
-    "source_url": "https://www.footmercato.net/a4135928021961275073-coupe-de-france-auxerre-se-qualifie-aux-tirs-au-but-contre-une-r1-brest-et-le-havre-passent-dans-la-douleur",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2712472506e40168",
-    "published": "2026-12-19T19:06:23+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/will-still-68f8eb16106fd.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/will-still-68f8eb16106fd.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "2b19a7fb0358f8dd",
     "title": "Coupe de France : Le Stade Brestois, l'AJ Auxerre et Le Havre AC se qualifient dans la douleur en 16ème de finale, l'ESTAC Troyes et Le Mans FC passent sans encombre",
     "summary": "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…",
@@ -463,103 +464,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "ddc18f5bedbbabac",
-    "title": "FC Barcelone-Real Sociedad : les compositions officielles",
-    "summary": "C’est un Barcelone serein, cinq victoires lors des cinq derniers matchs, qui accueille la Real Sociedad (une rencontre à suivre en direct commenté à partir de 21h sur Foot Mercato).",
-    "summary_short": "C’est un Barcelone serein, cinq victoires lors des cinq derniers matchs, qui accueille la Real Sociedad (une rencontre à suivre en direct commenté à partir de 21h sur Foot Mercato).",
-    "content": "C’est un Barcelone serein, cinq victoires lors des cinq derniers matchs, qui accueille la Real Sociedad (une rencontre à suivre en direct commenté à partir de 21h sur Foot Mercato). Cependant, les (…)",
-    "paragraphs": [
-      "C’est un Barcelone serein, cinq victoires lors des cinq derniers matchs, qui accueille la Real Sociedad (une rencontre à suivre en direct commenté à partir de 21h sur Foot Mercato). Cependant, les (…)"
-    ],
-    "key_points": [
-      "C’est un Barcelone serein, cinq victoires lors des cinq derniers matchs, qui accueille la Real Sociedad (une rencontre à suivre en direct commenté à partir de 21h sur Foot Mercato)."
-    ],
-    "telegram_summary": "C’est un Barcelone serein, cinq victoires lors des cinq derniers matchs, qui accueille la Real Sociedad (une rencontre à suivre en direct commenté à partir de 21h sur Foot Mercato).",
-    "link": "https://www.footmercato.net/a838408396841431131-fc-barcelone-real-sociedad-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a838408396841431131-fc-barcelone-real-sociedad-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ddc18f5bedbbabac",
-    "published": "2026-12-19T18:59:23+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-6ae4a70ad2dc7.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-6ae4a70ad2dc7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50771410",
-      "url": "https://www.espn.com/video/clip/_/id/50771410/real-sociedad-vs-getafe-game-highlights",
-      "published": "2026-12-13T19:37:23Z",
-      "score": 0.25,
-      "matched_terms": [
-        "real",
-        "sociedad"
-      ],
-      "topics": [],
-      "teams": [
-        "Getafe",
-        "Real Sociedad"
-      ],
-      "athletes": [
-        "Carlos Soler",
-        "Davinchi",
-        "Mikel Oyarzabal"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "6ff12acc61df48eb",
-    "title": "Serie A : Milan et Côme se quittent sur un match nul",
-    "summary": "L’AC Milan a enchaîné un deuxième match nul en Serie A, cette fois-ci contre Côme (1-1), ce samedi à San Siro. Les Milanais ont connu une première déconvenue après 27 minutes de jeu, lorsque Mario (…)",
-    "summary_short": "L’AC Milan a enchaîné un deuxième match nul en Serie A, cette fois-ci contre Côme (1-1), ce samedi à San Siro. Les Milanais ont connu une première déconvenue après 27 minutes de jeu, lorsque Mario (…)",
-    "content": "L’AC Milan a enchaîné un deuxième match nul en Serie A, cette fois-ci contre Côme (1-1), ce samedi à San Siro. Les Milanais ont connu une première déconvenue après 27 minutes de jeu, lorsque Mario (…)",
-    "paragraphs": [
-      "L’AC Milan a enchaîné un deuxième match nul en Serie A, cette fois-ci contre Côme (1-1), ce samedi à San Siro. Les Milanais ont connu une première déconvenue après 27 minutes de jeu, lorsque Mario (…)"
-    ],
-    "key_points": [
-      "L’AC Milan a enchaîné un deuxième match nul en Serie A, cette fois-ci contre Côme (1-1), ce samedi à San Siro.",
-      "Les Milanais ont connu une première déconvenue après 27 minutes de jeu, lorsque Mario (…)"
-    ],
-    "telegram_summary": "L’AC Milan a enchaîné un deuxième match nul en Serie A, cette fois-ci contre Côme (1-1), ce samedi à San Siro. Les Milanais ont connu une première déconvenue après 27 minutes de jeu, lorsque Mario (…)",
-    "link": "https://www.footmercato.net/a739089045112594692-serie-a-milan-et-come-se-quittent-sur-un-match-nul",
-    "source_url": "https://www.footmercato.net/a739089045112594692-serie-a-milan-et-come-se-quittent-sur-un-match-nul",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ff12acc61df48eb",
-    "published": "2026-12-19T18:58:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten185242-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten185242-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "8e318935b968d68f",
@@ -1102,110 +1006,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
       "ESPN"
     ],
     "quality_score": 98
-  },
-  {
-    "slug": "46836755f525ee90",
-    "title": "Le Paris Saint-Germain et le Paris FC, respectivement vainqueurs de la Juventus et du Servette, se qualifient pour les barrages de la Ligue des champions féminine",
-    "summary": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre.",
-    "summary_short": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre.",
-    "content": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre. L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0).",
-    "paragraphs": [
-      "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre. L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0)."
-    ],
-    "key_points": [
-      "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre.",
-      "L'OL Lyonnes, déjà qualifié, a battu Häcken (2-0)."
-    ],
-    "telegram_summary": "Les deux clubs parisiens ont dû attendre la dernière journée de la phase de ligue de Ligue des champions, et des succès face à la Juventus Turin (1-0) et au Servette Genève (0-1) pour se hisser en barrages, mercredi 16 décembre.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-paris-saint-germain-et-le-paris-fc-respectivement-vainqueurs-de-la-juventus-et-du-servette-se-qualifient-pour-les-barrages-de-la-ligue-des-champions-feminine_8332617.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-des-champions/le-paris-saint-germain-et-le-paris-fc-respectivement-vainqueurs-de-la-juventus-et-du-servette-se-qualifient-pour-les-barrages-de-la-ligue-des-champions-feminine_8332617.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=46836755f525ee90",
-    "published": "2026-12-16T21:57:57+00:00",
-    "image": "https://www.franceinfo.fr/pictures/4j0KeS0Q1X_bKs58uuxIh3p8V2U/0x0:4812x2706/432x243/filters:format(jpg)/2026/12/16/6b22fce3c0951884576432.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/4j0KeS0Q1X_bKs58uuxIh3p8V2U/0x0:4812x2706/432x243/filters:format(jpg)/2026/12/16/6b22fce3c0951884576432.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50740875",
-      "url": "https://www.espn.com/soccer/story/_/id/50740875/david-beckham-psg-luis-enrique-champions-league",
-      "published": "2026-12-10T12:51:56Z",
-      "score": 0.235,
-      "matched_terms": [
-        "champions",
-        "germain",
-        "paris",
-        "saint"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
-    },
-    "quality_sources": [
-      "Franceinfo",
-      "ESPN"
-    ],
-    "quality_score": 90
-  },
-  {
-    "slug": "1ff318d1ed71406c",
-    "title": "CAN 2028, CAN féminine : Abdelmadjid Tebboune annonce que l'Algérie ne se portera pas candidate",
-    "summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-    "summary_short": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-    "content": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027.",
-    "paragraphs": [
-      "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine. Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027."
-    ],
-    "key_points": [
-      "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-      "Alger avait déjà retiré sa candidature pour la CAN 2025 et renoncé à se porter candidat pour 2027."
-    ],
-    "telegram_summary": "Dans une conférence de presse, le président algérien, Abdelmadjid Tebboune, a assuré, mercredi, que son pays ne se porterait pas candidat à l'édition 2028 de la CAN et de la prochaine CAN féminine.",
-    "link": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
-    "source_url": "https://www.france24.com/fr/sports/20261216-can-2028-can-f%C3%A9minine-abdelmadjid-tebboune-annonce-que-l-alg%C3%A9rie-ne-se-portera-pas-candidate",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ff318d1ed71406c",
-    "published": "2026-12-16T21:44:11+00:00",
-    "image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
-    "source_image": "https://s.france24.com/media/display/347be7a2-f997-11f1-9371-93f4f5b28d02/w:1024/p:16x9/AP24193605585431.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
   },
   {
     "slug": "053450141bd2011c",
@@ -1223,7 +1030,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T21:39:11+00:00",
+    "published": "2026-12-19T22:05:08+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1240,6 +1047,410 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "4479af62895a0c39",
+    "title": "Liga : le FC Barcelone déroule en infériorité numérique face à la Real Sociedad",
+    "summary": "Auteur d’un match sérieux et malgré une infériorité numérique pendant plus de 50 minutes, le FC Barcelone s’est facilement imposé à domicile face à la Real Sociedad ce samedi (3-0).",
+    "summary_short": "Auteur d’un match sérieux et malgré une infériorité numérique pendant plus de 50 minutes, le FC Barcelone s’est facilement imposé à domicile face à la Real Sociedad ce samedi (3-0).",
+    "content": "Auteur d’un match sérieux et malgré une infériorité numérique pendant plus de 50 minutes, le FC Barcelone s’est facilement imposé à domicile face à la Real Sociedad ce samedi (3-0). Un succès qui (…)",
+    "paragraphs": [
+      "Auteur d’un match sérieux et malgré une infériorité numérique pendant plus de 50 minutes, le FC Barcelone s’est facilement imposé à domicile face à la Real Sociedad ce samedi (3-0). Un succès qui (…)"
+    ],
+    "key_points": [
+      "Auteur d’un match sérieux et malgré une infériorité numérique pendant plus de 50 minutes, le FC Barcelone s’est facilement imposé à domicile face à la Real Sociedad ce samedi (3-0)."
+    ],
+    "telegram_summary": "Auteur d’un match sérieux et malgré une infériorité numérique pendant plus de 50 minutes, le FC Barcelone s’est facilement imposé à domicile face à la Real Sociedad ce samedi (3-0).",
+    "link": "https://www.footmercato.net/a48905993652395955-liga-le-fc-barcelone-deroule-en-inferiorite-numerique-face-a-la-real-sociedad",
+    "source_url": "https://www.footmercato.net/a48905993652395955-liga-le-fc-barcelone-deroule-en-inferiorite-numerique-face-a-la-real-sociedad",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4479af62895a0c39",
+    "published": "2026-12-19T22:04:25+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/barca-6b1876158a917.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f7549704432ac455",
+    "title": "Liga : avec un Raphinha encore stratosphérique, le Barça continue sa razzia et balaye la Real Sociedad",
+    "summary": "Le Barça recevait la Real Sociedad en Liga ce samedi soir.",
+    "summary_short": "Le Barça recevait la Real Sociedad en Liga ce samedi soir.",
+    "content": "Le Barça recevait la Real Sociedad en Liga ce samedi soir.",
+    "paragraphs": [
+      "Le Barça recevait la Real Sociedad en Liga ce samedi soir."
+    ],
+    "key_points": [
+      "Le Barça recevait la Real Sociedad en Liga ce samedi soir."
+    ],
+    "telegram_summary": "Le Barça recevait la Real Sociedad en Liga ce samedi soir.",
+    "link": "https://www.onzemondial.com/liga/liga-avec-un-raphinha-encore-stratospherique-le-barca-continue-sa-razzia-et-balaye-la-real-sociedad-1016368",
+    "source_url": "https://www.onzemondial.com/liga/liga-avec-un-raphinha-encore-stratospherique-le-barca-continue-sa-razzia-et-balaye-la-real-sociedad-1016368",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f7549704432ac455",
+    "published": "2026-12-19T22:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016368/412882/1200-L-liga-avec-un-raphinha-encore-stratosphrique-le-bara-continue-sa-razzia-et-balaye-la-real-sociedad.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016368/412882/1200-L-liga-avec-un-raphinha-encore-stratosphrique-le-bara-continue-sa-razzia-et-balaye-la-real-sociedad.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "1b258dccfc6688f9",
+    "title": "PSG : La réaction de Quentin Ndjantou après la qualification pour les 16èmes de finale de la Coupe de France",
+    "summary": "Après la qualification du PSG pour les 16èmes de finale de la Coupe de France, obtenue ce samedi 19 décembre face à Saint-Pierre Milizac (6-0), l'un des buteurs, Quentin Ndjantou, s'est exprimé au…",
+    "summary_short": "Après la qualification du PSG pour les 16èmes de finale de la Coupe de France, obtenue ce samedi 19 décembre face à Saint-Pierre Milizac (6-0), l'un des buteurs, Quentin Ndjantou, s'est exprimé au…",
+    "content": "Après la qualification du PSG pour les 16èmes de finale de la Coupe de France, obtenue ce samedi 19 décembre face à Saint-Pierre Milizac (6-0), l'un des buteurs, Quentin Ndjantou, s'est exprimé au…",
+    "paragraphs": [
+      "Après la qualification du PSG pour les 16èmes de finale de la Coupe de France, obtenue ce samedi 19 décembre face à Saint-Pierre Milizac (6-0), l'un des buteurs, Quentin Ndjantou, s'est exprimé au…"
+    ],
+    "key_points": [
+      "Après la qualification du PSG pour les 16èmes de finale de la Coupe de France, obtenue ce samedi 19 décembre face à Saint-Pierre Milizac (6-0), l'un des buteurs, Quentin Ndjantou, s'est exprimé au…"
+    ],
+    "telegram_summary": "Après la qualification du PSG pour les 16èmes de finale de la Coupe de France, obtenue ce samedi 19 décembre face à Saint-Pierre Milizac (6-0), l'un des buteurs, Quentin Ndjantou, s'est exprimé au…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-de-quentin-ndjantou-apres-la-qualification-pour-les-16emes-de-finale-de-la-coupe-de-france-549755.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-de-quentin-ndjantou-apres-la-qualification-pour-les-16emes-de-finale-de-la-coupe-de-france-549755.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b258dccfc6688f9",
+    "published": "2026-12-19T22:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214714-9051.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214714-9051.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "cbf3392797a28a68",
+    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+    "summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "summary_short": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "content": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "paragraphs": [
+      "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side."
+    ],
+    "key_points": [
+      "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side."
+    ],
+    "telegram_summary": "Liverpool's win over Tottenham showed that Cody Gakpo is still a valuable asset for Andoni Iraola's side.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cbf3392797a28a68",
+    "published": "2026-12-19T21:58:13+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0112/live/24de22a0-fbeb-11f1-a108-ebdb8a0af33b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "479548e362de9d23",
+    "title": "Sérieux, le PSG termine très bien l'année 2026 - Débrief et NOTES des joueurs (Milizac 0-6 PSG)",
+    "summary": "Pour son dernier match de l'année, le PSG a décroché logiquement son ticket pour les 16es de finale de la Coupe de France en ...",
+    "summary_short": "Pour son dernier match de l'année, le PSG a décroché logiquement son ticket pour les 16es de finale de la Coupe de France en ...",
+    "content": "Pour son dernier match de l'année, le PSG a décroché logiquement son ticket pour les 16es de finale de la Coupe de France en ...",
+    "paragraphs": [
+      "Pour son dernier match de l'année, le PSG a décroché logiquement son ticket pour les 16es de finale de la Coupe de France en ..."
+    ],
+    "key_points": [
+      "Pour son dernier match de l'année, le PSG a décroché logiquement son ticket pour les 16es de finale de la Coupe de France en ..."
+    ],
+    "telegram_summary": "Pour son dernier match de l'année, le PSG a décroché logiquement son ticket pour les 16es de finale de la Coupe de France en ...",
+    "link": "https://m.maxifoot.fr/football/article-66919.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66919.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=479548e362de9d23",
+    "published": "2026-12-19T21:53:55+00:00",
+    "image": "https://photo.maxifoot.fr/paris-sg-akliouche-zaire-emery-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/paris-sg-akliouche-zaire-emery-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "496311e95c3f6378",
+    "title": "Le PSG fait le métier face aux amateurs de Milizac et se qualifie sans ciller pour les 16e de finale de la Coupe de France",
+    "summary": "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6).",
+    "summary_short": "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6).",
+    "content": "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6).",
+    "paragraphs": [
+      "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6)."
+    ],
+    "key_points": [
+      "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6)."
+    ],
+    "telegram_summary": "Il n'y a pas eu de suspense entre le leader de la Ligue 1 et le club breton, qui évolue en National 2, samedi à Brest (0-6).",
+    "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/le-psg-fait-le-metier-face-aux-amateurs-de-milizac-et-se-qualifie-sans-ciller-pour-les-16e-de-finale-de-la-coupe-de-france_8336913.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/le-psg-fait-le-metier-face-aux-amateurs-de-milizac-et-se-qualifie-sans-ciller-pour-les-16e-de-finale-de-la-coupe-de-france_8336913.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=496311e95c3f6378",
+    "published": "2026-12-19T21:51:18+00:00",
+    "image": "https://www.franceinfo.fr/pictures/ZCq9hStkVKkiaUHTRytBOhy2wwg/0x0:3685x2072/432x243/filters:format(jpg)/2026/12/19/6b26f69b3f056422442749.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/ZCq9hStkVKkiaUHTRytBOhy2wwg/0x0:3685x2072/432x243/filters:format(jpg)/2026/12/19/6b26f69b3f056422442749.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "c6e5279a191e8cc5",
+    "title": "Coupe de France, 32es de finale : le PSG termine 2026 en beauté avec un carton contre Milizac",
+    "summary": "Pour sa dernière sortie en 2026, un Paris Saint-Germain remanié a fait le boulot face aux amateurs de Saint-Pierre Milizac (National 2) (0-6), au stade Francis-Le-Blé, ce samedi soir.",
+    "summary_short": "Pour sa dernière sortie en 2026, un Paris Saint-Germain remanié a fait le boulot face aux amateurs de Saint-Pierre Milizac (National 2) (0-6), au stade Francis-Le-Blé, ce samedi soir.",
+    "content": "Pour sa dernière sortie en 2026, un Paris Saint-Germain remanié a fait le boulot face aux amateurs de Saint-Pierre Milizac (National 2) (0-6), au stade Francis-Le-Blé, ce samedi soir. Les joueurs de (…)",
+    "paragraphs": [
+      "Pour sa dernière sortie en 2026, un Paris Saint-Germain remanié a fait le boulot face aux amateurs de Saint-Pierre Milizac (National 2) (0-6), au stade Francis-Le-Blé, ce samedi soir. Les joueurs de (…)"
+    ],
+    "key_points": [
+      "Pour sa dernière sortie en 2026, un Paris Saint-Germain remanié a fait le boulot face aux amateurs de Saint-Pierre Milizac (National 2) (0-6), au stade Francis-Le-Blé, ce samedi soir."
+    ],
+    "telegram_summary": "Pour sa dernière sortie en 2026, un Paris Saint-Germain remanié a fait le boulot face aux amateurs de Saint-Pierre Milizac (National 2) (0-6), au stade Francis-Le-Blé, ce samedi soir.",
+    "link": "https://www.footmercato.net/a5589587822449028108-coupe-de-france-32es-de-finale-le-psg-termine-2026-en-beaute-avec-un-carton-contre-milizac",
+    "source_url": "https://www.footmercato.net/a5589587822449028108-coupe-de-france-32es-de-finale-le-psg-termine-2026-en-beaute-avec-un-carton-contre-milizac",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6e5279a191e8cc5",
+    "published": "2026-12-19T21:50:39+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine386432-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine386432-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c31a96b7ebb4d3eb",
+    "title": "Coupe de France : Les notes de Saint-Pierre Milizac - PSG : sérieux, Paris valide tranquillement sa qualification pour les 16èmes",
+    "summary": "Ce samedi 19 décembre, au Stade Francis-Le Blé de Brest, le PSG a été très appliqué et a aisément disposé de Saint-Pierre Milizac (0-6), à l'occasion des 32èmes de finale de la Coupe de France.",
+    "summary_short": "Ce samedi 19 décembre, au Stade Francis-Le Blé de Brest, le PSG a été très appliqué et a aisément disposé de Saint-Pierre Milizac (0-6), à l'occasion des 32èmes de finale de la Coupe de France.",
+    "content": "Ce samedi 19 décembre, au Stade Francis-Le Blé de Brest, le PSG a été très appliqué et a aisément disposé de Saint-Pierre Milizac (0-6), à l'occasion des 32èmes de finale de la Coupe de France.",
+    "paragraphs": [
+      "Ce samedi 19 décembre, au Stade Francis-Le Blé de Brest, le PSG a été très appliqué et a aisément disposé de Saint-Pierre Milizac (0-6), à l'occasion des 32èmes de finale de la Coupe de France."
+    ],
+    "key_points": [
+      "Ce samedi 19 décembre, au Stade Francis-Le Blé de Brest, le PSG a été très appliqué et a aisément disposé de Saint-Pierre Milizac (0-6), à l'occasion des 32èmes de finale de la Coupe de France."
+    ],
+    "telegram_summary": "Ce samedi 19 décembre, au Stade Francis-Le Blé de Brest, le PSG a été très appliqué et a aisément disposé de Saint-Pierre Milizac (0-6), à l'occasion des 32èmes de finale de la Coupe de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-saint-pierre-milizac-psg-serieux-paris-valide-tranquillement-sa-qualification-pour-les-16emes-549753.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-saint-pierre-milizac-psg-serieux-paris-valide-tranquillement-sa-qualification-pour-les-16emes-549753.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c31a96b7ebb4d3eb",
+    "published": "2026-12-19T21:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214716-8540.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214716-8540.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "66a506cf55f6bc08",
+    "title": "Saint-Pierre Milizac - PSG : sans forcer, les Parisiens s'imposent et filent en 16es de finale de Coupe de France !",
+    "summary": "Le PSG défiait Saint-Pierre Milizac en Coupe de France ce samedi soir.",
+    "summary_short": "Le PSG défiait Saint-Pierre Milizac en Coupe de France ce samedi soir.",
+    "content": "Le PSG défiait Saint-Pierre Milizac en Coupe de France ce samedi soir.",
+    "paragraphs": [
+      "Le PSG défiait Saint-Pierre Milizac en Coupe de France ce samedi soir."
+    ],
+    "key_points": [
+      "Le PSG défiait Saint-Pierre Milizac en Coupe de France ce samedi soir."
+    ],
+    "telegram_summary": "Le PSG défiait Saint-Pierre Milizac en Coupe de France ce samedi soir.",
+    "link": "https://www.onzemondial.com/coupe-de-france/saint-pierre-milizac-psg-sans-forcer-les-parisiens-simposent-et-filent-en-16es-de-finale-de-coupe-de-france-1016363",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/saint-pierre-milizac-psg-sans-forcer-les-parisiens-simposent-et-filent-en-16es-de-finale-de-coupe-de-france-1016363",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=66a506cf55f6bc08",
+    "published": "2026-12-19T21:50:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016363/412881/1200-L-saint-pierre-milizac-psg-sans-forcer-les-parisiens-s-imposent-et-filent-en-16es-de-finale-de-coupe-de-france.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016363/412881/1200-L-saint-pierre-milizac-psg-sans-forcer-les-parisiens-s-imposent-et-filent-en-16es-de-finale-de-coupe-de-france.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "891ec5626c1085a7",
+    "title": "Barça : le bijou de João Cancelo contre la Real Sociedad",
+    "summary": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
+    "summary_short": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
+    "content": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
+    "paragraphs": [
+      "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)"
+    ],
+    "key_points": [
+      "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad.",
+      "Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)"
+    ],
+    "telegram_summary": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
+    "link": "https://www.footmercato.net/a1393889446158562097-barca-le-bijou-de-joao-cancelo-contre-la-real-sociedad",
+    "source_url": "https://www.footmercato.net/a1393889446158562097-barca-le-bijou-de-joao-cancelo-contre-la-real-sociedad",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=891ec5626c1085a7",
+    "published": "2026-12-19T21:41:46+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/canceloraphinha.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/canceloraphinha.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50830863",
+      "url": "https://www.espn.com/video/clip/_/id/50830863/barcelona-vs-real-sociedad-game-highlights",
+      "published": "2026-12-19T22:09:39Z",
+      "score": 0.2,
+      "matched_terms": [
+        "real",
+        "sociedad"
+      ],
+      "topics": [],
+      "teams": [
+        "Barcelona",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Fermín López",
+        "Gerard Martín",
+        "João Cancelo",
+        "Raphinha"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "33ce1c272576126e",
+    "title": "Girondins : 13 ans après, Benoît Trémoulinas a rejoué avec les Girondins de Bordeaux (vidéo)",
+    "summary": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
+    "summary_short": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
+    "content": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
+    "paragraphs": [
+      "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…"
+    ],
+    "key_points": [
+      "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…"
+    ],
+    "telegram_summary": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-girondins-13-ans-apres-benoit-tremoulinas-a-rejoue-avec-les-girondins-de-bordeaux-video-549754.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-girondins-13-ans-apres-benoit-tremoulinas-a-rejoue-avec-les-girondins-de-bordeaux-video-549754.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33ce1c272576126e",
+    "published": "2026-12-19T21:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119150723-1605.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119150723-1605.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "13a62cc86d0b13b8",
@@ -1621,40 +1832,6 @@
     "quality_score": 92
   },
   {
-    "slug": "60d13c771257144c",
-    "title": "Spurs denied 'clear penalty' in Liverpool defeat - De Zerbi",
-    "summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-    "summary_short": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-    "content": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-    "paragraphs": [
-      "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool."
-    ],
-    "key_points": [
-      "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool."
-    ],
-    "telegram_summary": "Tottenham manager Roberto De Zerbi questions VAR's decision not to award his side a penalty for Bradley Barcola's challenge on Destiny Udogie following their 2-1 Premier League defeat at Liverpool.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cvn0d07gz05jo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60d13c771257144c",
-    "published": "2026-12-19T20:41:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cbe4/live/404f4820-fbeb-11f1-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "52af9ecdd9c50ec2",
     "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
     "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
@@ -1753,17 +1930,18 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50829150",
-      "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
-      "published": "2026-12-19T19:49:23Z",
-      "score": 0.214,
+      "article_id": "50828949",
+      "url": "https://www.espn.com/soccer/story/_/id/50828949/liverpool-tottenham-premier-league-cody-gakpo",
+      "published": "2026-12-19T22:07:20Z",
+      "score": 0.333,
       "matched_terms": [
+        "beat",
         "gakpo",
         "liverpool",
-        "twice"
+        "spurs"
       ],
       "topics": [
-        "news"
+        "blog - the match"
       ],
       "teams": [
         "Liverpool",
@@ -1777,7 +1955,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1942,7 +2120,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2008,7 +2186,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2138,7 +2316,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
+      "checked_at": "2026-12-19T22:10:37.217896+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2179,242 +2357,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "fc1cba8e1c7d76ca",
-    "title": "Coupe de France : douze ans après, Strasbourg s'offre à nouveau un carton",
-    "summary": "Le RC Strasbourg s'est offert un récital en 32e de finale de Coupe de France (8-0). Douze ans après, le Racing s'offre un nouveau festival dans la compétition.",
-    "summary_short": "Le RC Strasbourg s'est offert un récital en 32e de finale de Coupe de France (8-0). Douze ans après, le Racing s'offre un nouveau festival dans la compétition.",
-    "content": "Le RC Strasbourg s'est offert un récital en 32e de finale de Coupe de France (8-0). Douze ans après, le Racing s'offre un nouveau festival dans la compétition.",
-    "paragraphs": [
-      "Le RC Strasbourg s'est offert un récital en 32e de finale de Coupe de France (8-0). Douze ans après, le Racing s'offre un nouveau festival dans la compétition."
-    ],
-    "key_points": [
-      "Le RC Strasbourg s'est offert un récital en 32e de finale de Coupe de France (8-0).",
-      "Douze ans après, le Racing s'offre un nouveau festival dans la compétition."
-    ],
-    "telegram_summary": "Le RC Strasbourg s'est offert un récital en 32e de finale de Coupe de France (8-0). Douze ans après, le Racing s'offre un nouveau festival dans la compétition.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-douze-ans-apres-strasbourg-soffre-a-nouveau-un-carton-1016254",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-douze-ans-apres-strasbourg-soffre-a-nouveau-un-carton-1016254",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fc1cba8e1c7d76ca",
-    "published": "2026-12-19T19:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016254/412852/1200-L-coupe-de-france-douze-ans-aprs-strasbourg-s-offre-nouveau-un-carton.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016254/412852/1200-L-coupe-de-france-douze-ans-aprs-strasbourg-s-offre-nouveau-un-carton.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "8dcda3598fc1d462",
-    "title": "RC Lens : Sept absents et trois retours dans le groupe lensois pour la réception de l'US Reipertswiller en CDF",
-    "summary": "Le groupe du RC Lens pour son 32ème de finale de Coupe de France face à l'US Reipertswiller (R1), programmé ce dimanche 20 décembre.",
-    "summary_short": "Le groupe du RC Lens pour son 32ème de finale de Coupe de France face à l'US Reipertswiller (R1), programmé ce dimanche 20 décembre.",
-    "content": "Le groupe du RC Lens pour son 32ème de finale de Coupe de France face à l'US Reipertswiller (R1), programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Le groupe du RC Lens pour son 32ème de finale de Coupe de France face à l'US Reipertswiller (R1), programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Le groupe du RC Lens pour son 32ème de finale de Coupe de France face à l'US Reipertswiller (R1), programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Le groupe du RC Lens pour son 32ème de finale de Coupe de France face à l'US Reipertswiller (R1), programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-sept-absents-et-trois-retours-dans-le-groupe-lensois-pour-la-reception-de-l-us-reipertswiller-en-cdf-549736.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-sept-absents-et-trois-retours-dans-le-groupe-lensois-pour-la-reception-de-l-us-reipertswiller-en-cdf-549736.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8dcda3598fc1d462",
-    "published": "2026-12-19T19:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260824120543-3401.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b07ba10f2455a8a5",
-    "title": "Gakpo stars while Solanke flops - player ratings for Liverpool v Spurs",
-    "summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-    "summary_short": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-    "content": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-    "paragraphs": [
-      "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
-    ],
-    "key_points": [
-      "How Liverpool and Tottenham's players rated in their Premier League match at Anfield."
-    ],
-    "telegram_summary": "How Liverpool and Tottenham's players rated in their Premier League match at Anfield.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/crkgvg1k3qdyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b07ba10f2455a8a5",
-    "published": "2026-12-19T19:24:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3047/live/74ef73b0-fbdd-11f1-b5f9-8b264c658e18.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "c69a3566b7cb9c61",
-    "title": "Premier League : grâce à un doublé de Cody Gakpo, Liverpool s’offre Tottenham et grimpe sur le podium",
-    "summary": "Au terme d’une rencontre disputée, Liverpool est venu à bout de Tottenham (2-1) grâce à un doublé de Cody Gakpo. Un précieux succès pour les hommes d’Andoni Iraola, qui grimpent provisoirement sur le (…)",
-    "summary_short": "Au terme d’une rencontre disputée, Liverpool est venu à bout de Tottenham (2-1) grâce à un doublé de Cody Gakpo. Un précieux succès pour les hommes d’Andoni Iraola, qui grimpent provisoirement sur le (…)",
-    "content": "Au terme d’une rencontre disputée, Liverpool est venu à bout de Tottenham (2-1) grâce à un doublé de Cody Gakpo. Un précieux succès pour les hommes d’Andoni Iraola, qui grimpent provisoirement sur le (…)",
-    "paragraphs": [
-      "Au terme d’une rencontre disputée, Liverpool est venu à bout de Tottenham (2-1) grâce à un doublé de Cody Gakpo. Un précieux succès pour les hommes d’Andoni Iraola, qui grimpent provisoirement sur le (…)"
-    ],
-    "key_points": [
-      "Au terme d’une rencontre disputée, Liverpool est venu à bout de Tottenham (2-1) grâce à un doublé de Cody Gakpo.",
-      "Un précieux succès pour les hommes d’Andoni Iraola, qui grimpent provisoirement sur le (…)"
-    ],
-    "telegram_summary": "Au terme d’une rencontre disputée, Liverpool est venu à bout de Tottenham (2-1) grâce à un doublé de Cody Gakpo. Un précieux succès pour les hommes d’Andoni Iraola, qui grimpent provisoirement sur le (…)",
-    "link": "https://www.footmercato.net/a7103970821041453435-premier-league-grace-a-un-double-de-cody-gakpo-liverpool-soffre-tottenham-et-grimpe-sur-le-podium",
-    "source_url": "https://www.footmercato.net/a7103970821041453435-premier-league-grace-a-un-double-de-cody-gakpo-liverpool-soffre-tottenham-et-grimpe-sur-le-podium",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c69a3566b7cb9c61",
-    "published": "2026-12-19T19:24:37+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cody-gakpo-2627-6a9532cf7fe6a.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/cody-gakpo-2627-6a9532cf7fe6a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50829150",
-      "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
-      "published": "2026-12-19T19:49:23Z",
-      "score": 0.25,
-      "matched_terms": [
-        "cody",
-        "gakpo",
-        "liverpool",
-        "tottenham"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Liverpool",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [
-        "Cody Gakpo"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T21:40:44.866143+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "3e9f83a8d997d58e",
-    "title": "Clement celebrates Norwich win on call with team",
-    "summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-    "summary_short": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-    "content": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-    "paragraphs": [
-      "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home."
-    ],
-    "key_points": [
-      "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home."
-    ],
-    "telegram_summary": "Norwich City players celebrate win against Wolves with video call with manager Phillippe Clement, who was watching from home.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm9d7d30304no?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e9f83a8d997d58e",
-    "published": "2026-12-19T19:24:12+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ca2/live/3a226be0-fbdb-11f1-b5f9-8b264c658e18.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ca2/live/3a226be0-fbdb-11f1-b5f9-8b264c658e18.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "edc0c8d1f465cb08",
-    "title": "Saint-Pierre Milizac - PSG : Chevalier bien présent, Boly... les compositions officielles !",
-    "summary": "Le PSG se déplace à Brest pour y défier Saint-Pierre Milizac en 32e de finale de la Coupe de France. Découvrez les compositions officielles des deux équipes !",
-    "summary_short": "Le PSG se déplace à Brest pour y défier Saint-Pierre Milizac en 32e de finale de la Coupe de France. Découvrez les compositions officielles des deux équipes !",
-    "content": "Le PSG se déplace à Brest pour y défier Saint-Pierre Milizac en 32e de finale de la Coupe de France. Découvrez les compositions officielles des deux équipes !",
-    "paragraphs": [
-      "Le PSG se déplace à Brest pour y défier Saint-Pierre Milizac en 32e de finale de la Coupe de France. Découvrez les compositions officielles des deux équipes !"
-    ],
-    "key_points": [
-      "Le PSG se déplace à Brest pour y défier Saint-Pierre Milizac en 32e de finale de la Coupe de France.",
-      "Découvrez les compositions officielles des deux équipes !"
-    ],
-    "telegram_summary": "Le PSG se déplace à Brest pour y défier Saint-Pierre Milizac en 32e de finale de la Coupe de France. Découvrez les compositions officielles des deux équipes !",
-    "link": "https://www.onzemondial.com/coupe-de-france/saint-pierre-milizac-psg-les-compositions-officielles-1016246",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/saint-pierre-milizac-psg-les-compositions-officielles-1016246",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edc0c8d1f465cb08",
-    "published": "2026-12-19T19:14:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016246/412850/1200-L-saint-pierre-milizac-psg-les-compositions-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016246/412850/1200-L-saint-pierre-milizac-psg-les-compositions-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
