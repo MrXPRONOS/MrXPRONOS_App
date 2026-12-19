@@ -1,5 +1,102 @@
 [
   {
+    "slug": "13791fc0c5a32d0b",
+    "title": "MHSC : Zoumana Camara dresse le bilan de la première partie de saison du MHSC",
+    "summary": "En conférence de presse, après la qualification du MHSC pour les 16èmes de finale de la Coupe de France, acquise ce samedi 19 décembre grâce à une victoire face à La Tamponnaise (4-2), Zoumana…",
+    "summary_short": "En conférence de presse, après la qualification du MHSC pour les 16èmes de finale de la Coupe de France, acquise ce samedi 19 décembre grâce à une victoire face à La Tamponnaise (4-2), Zoumana…",
+    "content": "En conférence de presse, après la qualification du MHSC pour les 16èmes de finale de la Coupe de France, acquise ce samedi 19 décembre grâce à une victoire face à La Tamponnaise (4-2), Zoumana…",
+    "paragraphs": [
+      "En conférence de presse, après la qualification du MHSC pour les 16èmes de finale de la Coupe de France, acquise ce samedi 19 décembre grâce à une victoire face à La Tamponnaise (4-2), Zoumana…"
+    ],
+    "key_points": [
+      "En conférence de presse, après la qualification du MHSC pour les 16èmes de finale de la Coupe de France, acquise ce samedi 19 décembre grâce à une victoire face à La Tamponnaise (4-2), Zoumana…"
+    ],
+    "telegram_summary": "En conférence de presse, après la qualification du MHSC pour les 16èmes de finale de la Coupe de France, acquise ce samedi 19 décembre grâce à une victoire face à La Tamponnaise (4-2), Zoumana…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mhsc-zoumana-camara-dresse-le-bilan-de-la-premiere-partie-de-saison-du-mhsc-549744.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mhsc-zoumana-camara-dresse-le-bilan-de-la-premiere-partie-de-saison-du-mhsc-549744.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13791fc0c5a32d0b",
+    "published": "2026-12-19T20:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250408171343-6615.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250408171343-6615.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "687e060cd51557af",
+    "title": "Barça : le but de Raphinha contre la Real Sociedad… après 34 secondes de jeu",
+    "summary": "Mais où compte s’arrêter Raphinha cette saison ? Pour le dernier match du FC Barcelone dans cette année 2026, l’international brésilien (44 sélections) n’a mis que 34 secondes pour ouvrir le score (…)",
+    "summary_short": "Mais où compte s’arrêter Raphinha cette saison ? Pour le dernier match du FC Barcelone dans cette année 2026, l’international brésilien (44 sélections) n’a mis que 34 secondes pour ouvrir le score (…)",
+    "content": "Mais où compte s’arrêter Raphinha cette saison ? Pour le dernier match du FC Barcelone dans cette année 2026, l’international brésilien (44 sélections) n’a mis que 34 secondes pour ouvrir le score (…)",
+    "paragraphs": [
+      "Mais où compte s’arrêter Raphinha cette saison ? Pour le dernier match du FC Barcelone dans cette année 2026, l’international brésilien (44 sélections) n’a mis que 34 secondes pour ouvrir le score (…)"
+    ],
+    "key_points": [
+      "Mais où compte s’arrêter Raphinha cette saison ?",
+      "Pour le dernier match du FC Barcelone dans cette année 2026, l’international brésilien (44 sélections) n’a mis que 34 secondes pour ouvrir le score (…)"
+    ],
+    "telegram_summary": "Mais où compte s’arrêter Raphinha cette saison ? Pour le dernier match du FC Barcelone dans cette année 2026, l’international brésilien (44 sélections) n’a mis que 34 secondes pour ouvrir le score (…)",
+    "link": "https://www.footmercato.net/a3232177237297622190-barca-le-but-de-raphinha-contre-la-real-sociedad-apres-34-secondes-de-jeu",
+    "source_url": "https://www.footmercato.net/a3232177237297622190-barca-le-but-de-raphinha-contre-la-real-sociedad-apres-34-secondes-de-jeu",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=687e060cd51557af",
+    "published": "2026-12-19T20:17:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raphinha-2627-6ac0ed2e95dcb.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raphinha-2627-6ac0ed2e95dcb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50771410",
+      "url": "https://www.espn.com/video/clip/_/id/50771410/real-sociedad-vs-getafe-game-highlights",
+      "published": "2026-12-13T19:37:23Z",
+      "score": 0.2,
+      "matched_terms": [
+        "real",
+        "sociedad"
+      ],
+      "topics": [],
+      "teams": [
+        "Getafe",
+        "Real Sociedad"
+      ],
+      "athletes": [
+        "Carlos Soler",
+        "Davinchi",
+        "Mikel Oyarzabal"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "7e6c2433ec4c5240",
     "title": "Le Real Madrid répond fermement à l’AC Milan pour Endrick",
     "summary": "Malgré un accord verbal avec l’AC Milan, Endrick ne devrait pas quitter le Real Madrid cet hiver. José Mourinho et la direction madrilène restent inflexibles concernant l’avenir de l’attaquant (…)",
@@ -56,7 +153,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -291,7 +388,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -495,70 +592,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "8d639e1dac43838a",
-    "title": "Premier League : Man City se rassure contre Hull City, Leeds se rapproche du podium",
-    "summary": "Après son match nul spectaculaire contre Chelsea (3-3), Manchester City devait se relancer face à Hull City à l’Etihad Stadium. Après une entame largement dominée, les hommes de Pep Guardiola ont (…)",
-    "summary_short": "Après son match nul spectaculaire contre Chelsea (3-3), Manchester City devait se relancer face à Hull City à l’Etihad Stadium. Après une entame largement dominée, les hommes de Pep Guardiola ont (…)",
-    "content": "Après son match nul spectaculaire contre Chelsea (3-3), Manchester City devait se relancer face à Hull City à l’Etihad Stadium. Après une entame largement dominée, les hommes de Pep Guardiola ont (…)",
-    "paragraphs": [
-      "Après son match nul spectaculaire contre Chelsea (3-3), Manchester City devait se relancer face à Hull City à l’Etihad Stadium. Après une entame largement dominée, les hommes de Pep Guardiola ont (…)"
-    ],
-    "key_points": [
-      "Après son match nul spectaculaire contre Chelsea (3-3), Manchester City devait se relancer face à Hull City à l’Etihad Stadium.",
-      "Après une entame largement dominée, les hommes de Pep Guardiola ont (…)"
-    ],
-    "telegram_summary": "Après son match nul spectaculaire contre Chelsea (3-3), Manchester City devait se relancer face à Hull City à l’Etihad Stadium. Après une entame largement dominée, les hommes de Pep Guardiola ont (…)",
-    "link": "https://www.footmercato.net/a2744548042428856147-premier-league-man-city-se-rassure-contre-hull-city-leeds-se-rapproche-du-podium",
-    "source_url": "https://www.footmercato.net/a2744548042428856147-premier-league-man-city-se-rassure-contre-hull-city-leeds-se-rapproche-du-podium",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8d639e1dac43838a",
-    "published": "2026-12-19T17:00:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50799948",
-      "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-      "published": "2026-12-19T18:35:32Z",
-      "score": 0.267,
-      "matched_terms": [
-        "city",
-        "hull",
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "live blog"
-      ],
-      "teams": [
-        "Liverpool",
-        "Manchester City",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T18:41:04.007696+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 97
   },
   {
     "slug": "c80993829d5a0fbb",
@@ -1043,7 +1076,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1105,7 +1138,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1164,7 +1197,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T20:07:17+00:00",
+    "published": "2026-12-19T20:35:28+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1181,6 +1214,161 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "52af9ecdd9c50ec2",
+    "title": "Steve McClaren takes interim charge of Rotherham after Bruce sacking",
+    "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+    "summary_short": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+    "content": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+    "paragraphs": [
+      "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge."
+    ],
+    "key_points": [
+      "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge."
+    ],
+    "telegram_summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52af9ecdd9c50ec2",
+    "published": "2026-12-19T20:35:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "834f839763fdb2ce",
+    "title": "Liverpool deserved win in 'high-level' game - Iraola",
+    "summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+    "summary_short": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+    "content": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+    "paragraphs": [
+      "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield."
+    ],
+    "key_points": [
+      "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield."
+    ],
+    "telegram_summary": "Andoni Iraola reacts to his Liverpool side's 2-1 win over Tottenham in an \"open and entertaining\" contest at Anfield.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/c60mdmy8lv92o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=834f839763fdb2ce",
+    "published": "2026-12-19T20:29:47+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7ad/live/d65a9b50-fbe9-11f1-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b7ad/live/d65a9b50-fbe9-11f1-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50739643",
+      "url": "https://www.espn.com/video/clip/_/id/50739643/difficult-accept-liverpool-loss-porto",
+      "published": "2026-12-10T09:04:39Z",
+      "score": 0.2,
+      "matched_terms": [
+        "iraola",
+        "liverpool"
+      ],
+      "topics": [],
+      "teams": [
+        "FC Porto",
+        "Liverpool"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "be63adc6d9c889ef",
+    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+    "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+    "summary_short": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+    "content": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+    "paragraphs": [
+      "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League."
+    ],
+    "key_points": [
+      "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League."
+    ],
+    "telegram_summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be63adc6d9c889ef",
+    "published": "2026-12-19T20:17:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2ca6/live/64d88f80-fbe6-11f1-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50829150",
+      "url": "https://www.espn.com/soccer/story/_/id/50829150/cody-gakpo-liverpool-tottenham",
+      "published": "2026-12-19T19:49:23Z",
+      "score": 0.214,
+      "matched_terms": [
+        "gakpo",
+        "liverpool",
+        "twice"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [
+        "Cody Gakpo"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "38f77e3c5dbf1a1b",
@@ -1339,7 +1527,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1405,7 +1593,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1535,7 +1723,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1737,7 +1925,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2141,7 +2329,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
+      "checked_at": "2026-12-19T20:40:06.758942+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2251,168 +2439,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "5c09b587ff9e8662",
-    "title": "FC Barcelone : la grosse sortie de l’agent de Livakovic sur son avenir",
-    "summary": "L’agent de Dominik Livakovic sort du silence. Dans la journée, la presse croate révélait que le portier de 31 ans envisageait de quitter le FC Barcelone cet hiver en raison de son manque de temps de (…)",
-    "summary_short": "L’agent de Dominik Livakovic sort du silence. Dans la journée, la presse croate révélait que le portier de 31 ans envisageait de quitter le FC Barcelone cet hiver en raison de son manque de temps de (…)",
-    "content": "L’agent de Dominik Livakovic sort du silence. Dans la journée, la presse croate révélait que le portier de 31 ans envisageait de quitter le FC Barcelone cet hiver en raison de son manque de temps de (…)",
-    "paragraphs": [
-      "L’agent de Dominik Livakovic sort du silence. Dans la journée, la presse croate révélait que le portier de 31 ans envisageait de quitter le FC Barcelone cet hiver en raison de son manque de temps de (…)"
-    ],
-    "key_points": [
-      "L’agent de Dominik Livakovic sort du silence.",
-      "Dans la journée, la presse croate révélait que le portier de 31 ans envisageait de quitter le FC Barcelone cet hiver en raison de son manque de temps de (…)"
-    ],
-    "telegram_summary": "L’agent de Dominik Livakovic sort du silence. Dans la journée, la presse croate révélait que le portier de 31 ans envisageait de quitter le FC Barcelone cet hiver en raison de son manque de temps de (…)",
-    "link": "https://www.footmercato.net/a8443206492353184731-fc-barcelone-la-grosse-sortie-de-lagent-de-livakovic-sur-son-avenir",
-    "source_url": "https://www.footmercato.net/a8443206492353184731-fc-barcelone-la-grosse-sortie-de-lagent-de-livakovic-sur-son-avenir",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5c09b587ff9e8662",
-    "published": "2026-12-19T18:21:35+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine505964-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine505964-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "023f155ccb5f4bc2",
-    "title": "OL : Dix absents et un retour dans le groupe lyonnais pour la réception de l'AS Nancy-Lorraine en CDF",
-    "summary": "Le groupe de l'OL pour la réception de l'AS Nancy-Lorraine (32ème de finale de Coupe de France), programmé ce dimanche 20 décembre.",
-    "summary_short": "Le groupe de l'OL pour la réception de l'AS Nancy-Lorraine (32ème de finale de Coupe de France), programmé ce dimanche 20 décembre.",
-    "content": "Le groupe de l'OL pour la réception de l'AS Nancy-Lorraine (32ème de finale de Coupe de France), programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Le groupe de l'OL pour la réception de l'AS Nancy-Lorraine (32ème de finale de Coupe de France), programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Le groupe de l'OL pour la réception de l'AS Nancy-Lorraine (32ème de finale de Coupe de France), programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Le groupe de l'OL pour la réception de l'AS Nancy-Lorraine (32ème de finale de Coupe de France), programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-dix-absents-et-un-retour-dans-le-groupe-lyonnais-pour-la-reception-de-l-as-nancy-lorraine-en-cdf-549729.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-dix-absents-et-un-retour-dans-le-groupe-lyonnais-pour-la-reception-de-l-as-nancy-lorraine-en-cdf-549729.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=023f155ccb5f4bc2",
-    "published": "2026-12-19T18:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250407113858-9998.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250407113858-9998.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f0f6798faf15032a",
-    "title": "Man City 'deserved' to win against 'complicated' Hull - Maresca",
-    "summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-    "summary_short": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-    "content": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-    "paragraphs": [
-      "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium."
-    ],
-    "key_points": [
-      "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium."
-    ],
-    "telegram_summary": "Manchester City manager Enzo Maresca believes his side \"deserved\" their 2-1 Premier League win against Hull City, but admits the visitors caused his team problems at the Etihad Stadium.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cqvg2gekk9v7o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f0f6798faf15032a",
-    "published": "2026-12-19T18:09:03+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a2d/live/a2fcd340-fbd5-11f1-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5a2d/live/a2fcd340-fbd5-11f1-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50829128",
-      "url": "https://www.espn.com/video/clip/_/id/50829128/maresca-backs-donnarumma-howler-hull",
-      "published": "2026-12-19T19:19:23Z",
-      "score": 0.333,
-      "matched_terms": [
-        "against",
-        "hull",
-        "maresca"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [
-        "Gianluigi Donnarumma"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T20:13:17.944539+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "4ef6865e3edb1986",
-    "title": "OGC Nice : La réaction d'Olivier Pantaloni après la victoire face au TFC et la qualification pour les 16èmes (vidéo)",
-    "summary": "La réaction d'Olivier Pantaloni, entraîneur de l'OGC Nice, après la victoire face au TFC (3-1, 32ème de finale CDF).",
-    "summary_short": "La réaction d'Olivier Pantaloni, entraîneur de l'OGC Nice, après la victoire face au TFC (3-1, 32ème de finale CDF).",
-    "content": "La réaction d'Olivier Pantaloni, entraîneur de l'OGC Nice, après la victoire face au TFC (3-1, 32ème de finale CDF).",
-    "paragraphs": [
-      "La réaction d'Olivier Pantaloni, entraîneur de l'OGC Nice, après la victoire face au TFC (3-1, 32ème de finale CDF)."
-    ],
-    "key_points": [
-      "La réaction d'Olivier Pantaloni, entraîneur de l'OGC Nice, après la victoire face au TFC (3-1, 32ème de finale CDF)."
-    ],
-    "telegram_summary": "La réaction d'Olivier Pantaloni, entraîneur de l'OGC Nice, après la victoire face au TFC (3-1, 32ème de finale CDF).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-la-reaction-d-olivier-pantaloni-apres-la-victoire-face-au-tfc-et-la-qualification-pour-les-16emes-video-549728.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ogc-nice-la-reaction-d-olivier-pantaloni-apres-la-victoire-face-au-tfc-et-la-qualification-pour-les-16emes-video-549728.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4ef6865e3edb1986",
-    "published": "2026-12-19T18:08:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164148-1835.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164148-1835.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
