@@ -8,9 +8,9 @@
   "rejections": {
     "non_bsd_or_combo_or_finished": 74,
     "match_started": 3,
-    "weak_conservative_probability": 4,
+    "wrong_day_or_too_late": 15,
     "unverified_or_low_odds": 6,
-    "wrong_day_or_too_late": 14
+    "weak_conservative_probability": 3
   },
   "eligible_count": 0,
   "nim": {
