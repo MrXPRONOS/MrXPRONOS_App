@@ -1,5 +1,40 @@
 [
   {
+    "slug": "cfa8e4c1e304b2a2",
+    "title": "Mercato - OM : cinq joueurs libres de renom qui pourraient faire du bien à Genesio",
+    "summary": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
+    "summary_short": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
+    "content": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
+    "paragraphs": [
+      "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens."
+    ],
+    "key_points": [
+      "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille.",
+      "Voici cinq joueurs qui pourraient faire du bien aux Olympiens."
+    ],
+    "telegram_summary": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
+    "link": "https://www.onzemondial.com/transferts/mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-a-genesio-1016022",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-a-genesio-1016022",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cfa8e4c1e304b2a2",
+    "published": "2026-12-19T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016022/412796/1200-L-mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-genesio.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016022/412796/1200-L-mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-genesio.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "95d91d88c0af7ab1",
     "title": "AS Rome-Juventus Turin : chaîne TV, streaming… À quelle heure et où suivre ce classique de la 16ème journée de Serie A ?",
     "summary": "La 16ème journée de Serie A propose un choc entre deux monuments du football italien ce samedi soir. L'AS Rome accueille la Juventus Turin à 20h45, au Stadio Olimpico, pour une confrontation importante dans la course aux places européennes.",
@@ -442,7 +477,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T05:40:42.140009+00:00"
+      "checked_at": "2026-12-19T06:10:05.518044+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -961,7 +996,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T05:40:42.140009+00:00"
+      "checked_at": "2026-12-19T06:10:05.518044+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1023,7 +1058,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T05:40:42.140009+00:00"
+      "checked_at": "2026-12-19T06:10:05.518044+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1153,7 +1188,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T05:39:23+00:00",
+    "published": "2026-12-19T06:09:02+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1170,6 +1205,78 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "28938eac6bcab365",
+    "title": "Match ce soir : Le programme TV foot du jour (19/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-19-12-2026-549659.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-le-programme-tv-foot-du-jour-19-12-2026-549659.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28938eac6bcab365",
+    "published": "2026-12-19T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "6756c9af3ed424b1",
+    "title": "Milan AC-Côme : chaîne TV, streaming… À quelle heure et où suivre cette affiche de la 16ème journée de Serie A ?",
+    "summary": "La Serie A nous propose une confrontation particulièrement séduisante ce samedi avec le duel entre le Milan AC et Côme, lors de la 16ème journée. Les deux formations se retrouvent à 18h00, au stade San Siro, pour une opposition entre deux équipes toujours en course pour le titre.",
+    "summary_short": "La Serie A nous propose une confrontation particulièrement séduisante ce samedi avec le duel entre le Milan AC et Côme, lors de la 16ème journée. Les deux formations se retrouvent à 18h00, au stade San Siro, pour une opposition entre deux équipes toujours en course pour le titre.",
+    "content": "La Serie A nous propose une confrontation particulièrement séduisante ce samedi avec le duel entre le Milan AC et Côme, lors de la 16ème journée. Les deux formations se retrouvent à 18h00, au stade San Siro, pour une opposition entre deux équipes toujours en course pour le titre. 3èmes, les Rossoneri réalisent un solide exercice et restent invaincus depuis six rencontres en championnat. En face, Côme confirme son statut de belle surprise de la saison et occupe une très intéressante cinquième place.",
+    "paragraphs": [
+      "La Serie A nous propose une confrontation particulièrement séduisante ce samedi avec le duel entre le Milan AC et Côme, lors de la 16ème journée. Les deux formations se retrouvent à 18h00, au stade San Siro, pour une opposition entre deux équipes toujours en course pour le titre. 3èmes, les Rossoneri réalisent un solide exercice et restent invaincus depuis six rencontres en championnat.",
+      "En face, Côme confirme son statut de belle surprise de la saison et occupe une très intéressante cinquième place."
+    ],
+    "key_points": [
+      "La Serie A nous propose une confrontation particulièrement séduisante ce samedi avec le duel entre le Milan AC et Côme, lors de la 16ème journée.",
+      "Les deux formations se retrouvent à 18h00, au stade San Siro, pour une opposition entre deux équipes toujours en course pour le titre.",
+      "3èmes, les Rossoneri réalisent un solide exercice et restent invaincus depuis six rencontres en championnat.",
+      "En face, Côme confirme son statut de belle surprise de la saison et occupe une très intéressante cinquième place."
+    ],
+    "telegram_summary": "La Serie A nous propose une confrontation particulièrement séduisante ce samedi avec le duel entre le Milan AC et Côme, lors de la 16ème journée. Les deux formations se retrouvent à 18h00, au stade San Siro, pour une opposition entre deux équipes toujours en course pour le titre.",
+    "link": "https://www.onzemondial.com/serie-a/milan-ac-come-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-16eme-journee-de-serie-a-1015621",
+    "source_url": "https://www.onzemondial.com/serie-a/milan-ac-come-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-16eme-journee-de-serie-a-1015621",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6756c9af3ed424b1",
+    "published": "2026-12-19T05:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015621/412705/1200-L-milan-ac-cme-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-16me-journe-de-serie-a.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015621/412705/1200-L-milan-ac-cme-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-16me-journe-de-serie-a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "97fa4ee5640caa45",
@@ -1650,7 +1757,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T05:40:42.140009+00:00"
+      "checked_at": "2026-12-19T06:10:05.518044+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2037,40 +2144,6 @@
     "quality_score": 85
   },
   {
-    "slug": "ace723101ef9663e",
-    "title": "Le nouveau coup de folie d'Infantino, que la FIFA a évité de justesse",
-    "summary": "Un projet de compte bancaire secret, destiné à financer plusieurs dépenses personnelles de Gianni Infantino, aurait été stoppé in extremis par plusieurs responsables de la FIFA.",
-    "summary_short": "Un projet de compte bancaire secret, destiné à financer plusieurs dépenses personnelles de Gianni Infantino, aurait été stoppé in extremis par plusieurs responsables de la FIFA.",
-    "content": "Un projet de compte bancaire secret, destiné à financer plusieurs dépenses personnelles de Gianni Infantino, aurait été stoppé in extremis par plusieurs responsables de la FIFA.",
-    "paragraphs": [
-      "Un projet de compte bancaire secret, destiné à financer plusieurs dépenses personnelles de Gianni Infantino, aurait été stoppé in extremis par plusieurs responsables de la FIFA."
-    ],
-    "key_points": [
-      "Un projet de compte bancaire secret, destiné à financer plusieurs dépenses personnelles de Gianni Infantino, aurait été stoppé in extremis par plusieurs responsables de la FIFA."
-    ],
-    "telegram_summary": "Un projet de compte bancaire secret, destiné à financer plusieurs dépenses personnelles de Gianni Infantino, aurait été stoppé in extremis par plusieurs responsables de la FIFA.",
-    "link": "https://www.onzemondial.com/coupe-du-monde/le-nouveau-coup-de-folie-dinfantino-que-la-fifa-a-evite-de-justesse-1016060",
-    "source_url": "https://www.onzemondial.com/coupe-du-monde/le-nouveau-coup-de-folie-dinfantino-que-la-fifa-a-evite-de-justesse-1016060",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ace723101ef9663e",
-    "published": "2026-12-18T20:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016060/412806/1200-L-le-nouveau-coup-de-folie-d-infantino-que-la-fifa-a-vit-de-justesse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016060/412806/1200-L-le-nouveau-coup-de-folie-d-infantino-que-la-fifa-a-vit-de-justesse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "298e4fd390fa64f7",
     "title": "Côme : Maxence Caqueret attend le PSG de pied ferme !",
     "summary": "Pour sa première participation à la Ligue des Champions, Côme s’apprête à vivre deux rendez-vous de prestige. Le 20 janvier, le club italien recevra le Paris Saint-Germain, double détenteur du titre, (…)",
@@ -2138,104 +2211,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "4c15db659ffb157a",
-    "title": "The future is now? Breaking down Netflix's £3.1bn World Cup swoop",
-    "summary": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-    "summary_short": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-    "content": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-    "paragraphs": [
-      "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
-    ],
-    "key_points": [
-      "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States."
-    ],
-    "telegram_summary": "BBC Sport looks at Netflix's Â£3.1bn deal to show the 2030 and 2034 men's World Cups in the United States.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqx2e20mdg6ko?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c15db659ffb157a",
-    "published": "2026-12-18T20:14:31+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/850c/live/0ad2b970-fb00-11f1-ab45-c5c33df3b5a5.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "48d0e77132e13fac",
-    "title": "Real Madrid : du nouveau concernant l’avenir de Rodrygo",
-    "summary": "Éloigné des terrains depuis plusieurs mois en raison d’une blessure, Rodrygo pourrait prochainement voir sa situation contractuelle évoluer au Real Madrid. Selon les informations du journaliste (…)",
-    "summary_short": "Éloigné des terrains depuis plusieurs mois en raison d’une blessure, Rodrygo pourrait prochainement voir sa situation contractuelle évoluer au Real Madrid. Selon les informations du journaliste (…)",
-    "content": "Éloigné des terrains depuis plusieurs mois en raison d’une blessure, Rodrygo pourrait prochainement voir sa situation contractuelle évoluer au Real Madrid. Selon les informations du journaliste (…)",
-    "paragraphs": [
-      "Éloigné des terrains depuis plusieurs mois en raison d’une blessure, Rodrygo pourrait prochainement voir sa situation contractuelle évoluer au Real Madrid. Selon les informations du journaliste (…)"
-    ],
-    "key_points": [
-      "Éloigné des terrains depuis plusieurs mois en raison d’une blessure, Rodrygo pourrait prochainement voir sa situation contractuelle évoluer au Real Madrid.",
-      "Selon les informations du journaliste (…)"
-    ],
-    "telegram_summary": "Éloigné des terrains depuis plusieurs mois en raison d’une blessure, Rodrygo pourrait prochainement voir sa situation contractuelle évoluer au Real Madrid. Selon les informations du journaliste (…)",
-    "link": "https://www.footmercato.net/a6285575212978650214-real-madrid-du-nouveau-concernant-lavenir-de-rodrygo",
-    "source_url": "https://www.footmercato.net/a6285575212978650214-real-madrid-du-nouveau-concernant-lavenir-de-rodrygo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48d0e77132e13fac",
-    "published": "2026-12-18T20:10:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodrygo-endrick-2425.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rodrygo-endrick-2425.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773596",
-      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
-      "published": "2026-12-13T22:06:48Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Arda Güler",
-        "Bernardo Silva",
-        "Carlos Espí",
-        "Kylian Mbappé",
-        "Vinícius Júnior"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T05:40:42.140009+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
