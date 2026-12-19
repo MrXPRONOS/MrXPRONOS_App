@@ -9,31 +9,13 @@ import argparse
 import json
 import os
 import sys
-from pathlib import Path
-from urllib.parse import urlsplit
 
 import requests
 
 from telegram_test_guard import TestChannelGuardError, validate_test_channel
+from telegram_ebook_offer import BUTTONS, CAPTION, POSTER, check_guide_button
 
 EXPECTED_CHANNEL = "@predict_mrxp"
-POSTER = Path("assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg")
-URL_EXTRACT = "https://mr-xpronos.myficsell.com/njtp54yjw"
-URL_GUIDE = "https://mr-xpronos.myficsell.com/favxph7ge"
-
-# HTML Telegram: les balises <b>, <i>, <blockquote> restent de la mise en forme.
-CAPTION = (
-    "💰 <b>Et si Telegram devenait une nouvelle source de revenus ?</b>\n"
-    "<blockquote>📘 <i>Découvre 10 méthodes concrètes pour le monétiser.</i></blockquote>\n"
-    "📈 Apprends à <b>attirer des abonnés</b> et à développer ton activité.\n"
-    "🎁 <i>Inclus : plan de 30 jours + bonus Canal Manager X.</i>\n"
-    "👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>900 FCFA</b> !"
-)
-
-BUTTONS = {"inline_keyboard": [
-    [{"text": "Voir l’extrait du PDF", "url": URL_EXTRACT, "style": "primary"}],
-    [{"text": "Télécharger mon guide", "url": URL_GUIDE, "style": "primary"}],
-]}
 
 
 def check_payload():
@@ -41,14 +23,7 @@ def check_payload():
         raise ValueError("Affiche JPEG introuvable ou vide")
     if len(CAPTION) > 1024:
         raise ValueError("Légende Telegram trop longue")
-    for row in BUTTONS["inline_keyboard"]:
-        assert len(row) == 1
-        btn = row[0]
-        parsed = urlsplit(btn["url"])
-        if parsed.scheme != "https" or parsed.netloc != "mr-xpronos.myficsell.com":
-            raise ValueError("URL de vente/extrait inattendue")
-        if btn["style"] != "primary":
-            raise ValueError("Le bouton n'est pas bleu")
+    check_guide_button(BUTTONS)
 
 
 def post_test_photo(token: str, chat_id: int) -> int:
@@ -85,9 +60,9 @@ def main():
     args = parser.parse_args()
     check_payload()
     if args.dry_run:
-        print("DRY_RUN_OK: photo=", POSTER, "buttons=2", "caption_chars=", len(CAPTION))
-        print("Bouton 1:", BUTTONS["inline_keyboard"][0][0]["text"], URL_EXTRACT)
-        print("Bouton 2:", BUTTONS["inline_keyboard"][1][0]["text"], URL_GUIDE)
+        print("DRY_RUN_OK: photo=", POSTER, "buttons=1", "caption_chars=", len(CAPTION))
+        button = BUTTONS["inline_keyboard"][0][0]
+        print("Bouton unique :", button["text"], button["url"])
         return 0
 
     if os.getenv("GITHUB_EVENT_NAME") != "push" or os.getenv("GITHUB_RUN_ATTEMPT") != "1":
@@ -107,7 +82,7 @@ def main():
     chat_id = verified["chat_id"]
     if int(chat_id) != -1004366833281:
         raise RuntimeError("L'identifiant retourné par Telegram ne correspond pas au canal de test")
-    print("DESTINATION_VERIFIED @predict_mrxp; image et 2 boutons bleus")
+    print("DESTINATION_VERIFIED @predict_mrxp; image et 1 bouton bleu")
     message_id = post_test_photo(token, chat_id)
     link = f"https://t.me/predict_mrxp/{message_id}"
     print("TELEGRAM_TEST_SENT", link)
@@ -116,7 +91,7 @@ def main():
         with open(summary, "a", encoding="utf-8") as s:
             s.write("## Publication e-book dans le canal de test\n\n")
             s.write(f"✅ Publication envoyée : {link}\n\n")
-            s.write("Boutons bleus : Voir l’extrait du PDF / Télécharger mon guide\n")
+            s.write("Bouton bleu : Télécharger mon guide\n")
     return 0
 
 
