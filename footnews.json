@@ -442,7 +442,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
+      "checked_at": "2026-12-19T05:40:42.140009+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -483,40 +483,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "47ac888c430e98eb",
-    "title": "Lorient, Strasbourg, Angers, Nantes… les compos du soir en Coupe de France",
-    "summary": "Découvrez les compositions des cinq matchs du soir de 20h45 en Coupe de France avec plusieurs clubs de Ligue 1 en lice mais aussi le FC Nantes !",
-    "summary_short": "Découvrez les compositions des cinq matchs du soir de 20h45 en Coupe de France avec plusieurs clubs de Ligue 1 en lice mais aussi le FC Nantes !",
-    "content": "Découvrez les compositions des cinq matchs du soir de 20h45 en Coupe de France avec plusieurs clubs de Ligue 1 en lice mais aussi le FC Nantes !",
-    "paragraphs": [
-      "Découvrez les compositions des cinq matchs du soir de 20h45 en Coupe de France avec plusieurs clubs de Ligue 1 en lice mais aussi le FC Nantes !"
-    ],
-    "key_points": [
-      "Découvrez les compositions des cinq matchs du soir de 20h45 en Coupe de France avec plusieurs clubs de Ligue 1 en lice mais aussi le FC Nantes !"
-    ],
-    "telegram_summary": "Découvrez les compositions des cinq matchs du soir de 20h45 en Coupe de France avec plusieurs clubs de Ligue 1 en lice mais aussi le FC Nantes !",
-    "link": "https://www.onzemondial.com/coupe-de-france/lorient-strasbourg-angers-nantes-les-compos-du-soir-en-coupe-de-france-1016139",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/lorient-strasbourg-angers-nantes-les-compos-du-soir-en-coupe-de-france-1016139",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=47ac888c430e98eb",
-    "published": "2026-12-18T19:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016139/412825/1200-L-lorient-strasbourg-angers-nantes-les-compos-du-soir-en-coupe-de-france.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016139/412825/1200-L-lorient-strasbourg-angers-nantes-les-compos-du-soir-en-coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "a282b7fba8b82a31",
@@ -995,7 +961,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
+      "checked_at": "2026-12-19T05:40:42.140009+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1057,7 +1023,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
+      "checked_at": "2026-12-19T05:40:42.140009+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1187,7 +1153,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T05:06:50+00:00",
+    "published": "2026-12-19T05:39:23+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1204,6 +1170,79 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "97fa4ee5640caa45",
+    "title": "Mercato - Barça : un défenseur très prometteur confirme des contacts",
+    "summary": "Selon certaines rumeurs, le FC Barcelone suit attentivement la situation d’un prometteur défenseur central néerlandais. Le principal intéressé a bien confirmé l'intérêt de la formation catalane, mais estime vouloir se concentrer sur sa situation personnelle avec Twente.",
+    "summary_short": "Selon certaines rumeurs, le FC Barcelone suit attentivement la situation d’un prometteur défenseur central néerlandais. Le principal intéressé a bien confirmé l'intérêt de la formation catalane, mais estime vouloir se concentrer sur sa situation personnelle avec Twente.",
+    "content": "Selon certaines rumeurs, le FC Barcelone suit attentivement la situation d’un prometteur défenseur central néerlandais. Le principal intéressé a bien confirmé l'intérêt de la formation catalane, mais estime vouloir se concentrer sur sa situation personnelle avec Twente.",
+    "paragraphs": [
+      "Selon certaines rumeurs, le FC Barcelone suit attentivement la situation d’un prometteur défenseur central néerlandais. Le principal intéressé a bien confirmé l'intérêt de la formation catalane, mais estime vouloir se concentrer sur sa situation personnelle avec Twente."
+    ],
+    "key_points": [
+      "Selon certaines rumeurs, le FC Barcelone suit attentivement la situation d’un prometteur défenseur central néerlandais.",
+      "Le principal intéressé a bien confirmé l'intérêt de la formation catalane, mais estime vouloir se concentrer sur sa situation personnelle avec Twente."
+    ],
+    "telegram_summary": "Selon certaines rumeurs, le FC Barcelone suit attentivement la situation d’un prometteur défenseur central néerlandais. Le principal intéressé a bien confirmé l'intérêt de la formation catalane, mais estime vouloir se concentrer sur sa situation personnelle avec Twente.",
+    "link": "https://www.onzemondial.com/fc-barcelone/mercato---barca--un-defenseur-tres-prometteur-confirme-des-contacts-1016148",
+    "source_url": "https://www.onzemondial.com/fc-barcelone/mercato---barca--un-defenseur-tres-prometteur-confirme-des-contacts-1016148",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97fa4ee5640caa45",
+    "published": "2026-12-19T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016148/412828/1200-L-mercato-bara-un-dfenseur-trs-prometteur-confirme-des-contacts.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016148/412828/1200-L-mercato-bara-un-dfenseur-trs-prometteur-confirme-des-contacts.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "4575af48ca8fb060",
+    "title": "Liverpool-Tottenham : chaîne TV, streaming… À quelle heure et où suivre cette affiche de la 16ème journée de Premier League ?",
+    "summary": "La Premier League nous réserve une belle affiche ce samedi soir avec un duel entre Liverpool et Tottenham, lors de la 16ème journée. Les deux formations se retrouvent à 18h30, à Anfield, pour une confrontation importante dans la course aux places européennes.",
+    "summary_short": "La Premier League nous réserve une belle affiche ce samedi soir avec un duel entre Liverpool et Tottenham, lors de la 16ème journée. Les deux formations se retrouvent à 18h30, à Anfield, pour une confrontation importante dans la course aux places européennes.",
+    "content": "La Premier League nous réserve une belle affiche ce samedi soir avec un duel entre Liverpool et Tottenham, lors de la 16ème journée. Les deux formations se retrouvent à 18h30, à Anfield, pour une confrontation importante dans la course aux places européennes. 4èmes, les Reds ont connu un coup d'arrêt lors de leurs dernières sorties et cherchent à retrouver leur efficacité. De leur côté, les Spurs restent également sur un résultat décevant et espèrent profiter de ce déplacement pour relancer leur dynamique.",
+    "paragraphs": [
+      "La Premier League nous réserve une belle affiche ce samedi soir avec un duel entre Liverpool et Tottenham, lors de la 16ème journée. Les deux formations se retrouvent à 18h30, à Anfield, pour une confrontation importante dans la course aux places européennes. 4èmes, les Reds ont connu un coup d'arrêt lors de leurs dernières sorties et cherchent à retrouver leur efficacité.",
+      "De leur côté, les Spurs restent également sur un résultat décevant et espèrent profiter de ce déplacement pour relancer leur dynamique."
+    ],
+    "key_points": [
+      "La Premier League nous réserve une belle affiche ce samedi soir avec un duel entre Liverpool et Tottenham, lors de la 16ème journée.",
+      "Les deux formations se retrouvent à 18h30, à Anfield, pour une confrontation importante dans la course aux places européennes.",
+      "4èmes, les Reds ont connu un coup d'arrêt lors de leurs dernières sorties et cherchent à retrouver leur efficacité.",
+      "De leur côté, les Spurs restent également sur un résultat décevant et espèrent profiter de ce déplacement pour relancer leur dynamique."
+    ],
+    "telegram_summary": "La Premier League nous réserve une belle affiche ce samedi soir avec un duel entre Liverpool et Tottenham, lors de la 16ème journée. Les deux formations se retrouvent à 18h30, à Anfield, pour une confrontation importante dans la course aux places européennes.",
+    "link": "https://www.onzemondial.com/premier-league/liverpool-tottenham-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-16eme-journee-de-premier-league-1015456",
+    "source_url": "https://www.onzemondial.com/premier-league/liverpool-tottenham-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-cette-affiche-de-la-16eme-journee-de-premier-league-1015456",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4575af48ca8fb060",
+    "published": "2026-12-19T05:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015456/412658/1200-L-liverpool-tottenham-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-16me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015456/412658/1200-L-liverpool-tottenham-chane-tv-streaming-quelle-heure-et-o-suivre-cette-affiche-de-la-16me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "3de2bebc762d3c11",
@@ -1611,7 +1650,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
+      "checked_at": "2026-12-19T05:40:42.140009+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1756,6 +1795,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "c1a05bf60951af6d",
+    "title": "Coupe de France : le FC Versailles et l’Aviron bayonnais créent l’exploit, vainqueurs de Nantes et d’Angers",
+    "summary": "Deux grosses surprises en Coupe de France !",
+    "summary_short": "Deux grosses surprises en Coupe de France !",
+    "content": "Deux grosses surprises en Coupe de France !",
+    "paragraphs": [
+      "Deux grosses surprises en Coupe de France !"
+    ],
+    "key_points": [
+      "Deux grosses surprises en Coupe de France !"
+    ],
+    "telegram_summary": "Deux grosses surprises en Coupe de France !",
+    "link": "https://www.sofoot.com/breves/coupe-de-france-le-fc-versailles-et-laviron-bayonnais-creent-lexploit-vainqueurs-de-nantes-et-angers",
+    "source_url": "https://www.sofoot.com/breves/coupe-de-france-le-fc-versailles-et-laviron-bayonnais-creent-lexploit-vainqueurs-de-nantes-et-angers",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1a05bf60951af6d",
+    "published": "2026-12-18T21:43:40+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18224311/15613822.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18224311/15613822.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "4e7bd51a731174d5",
@@ -2157,130 +2230,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "b26580c1df4abd26",
-    "title": "Manchester United : 7 cadors en 25 jours en janvier, pourquoi Pochettino est déjà terminé",
-    "summary": "Alors que Manchester United continue de creuser sa tombe, les Red Devils vont faire face à un calendrier démentiel au mois de janvier.",
-    "summary_short": "Alors que Manchester United continue de creuser sa tombe, les Red Devils vont faire face à un calendrier démentiel au mois de janvier.",
-    "content": "Alors que Manchester United continue de creuser sa tombe, les Red Devils vont faire face à un calendrier démentiel au mois de janvier.",
-    "paragraphs": [
-      "Alors que Manchester United continue de creuser sa tombe, les Red Devils vont faire face à un calendrier démentiel au mois de janvier."
-    ],
-    "key_points": [
-      "Alors que Manchester United continue de creuser sa tombe, les Red Devils vont faire face à un calendrier démentiel au mois de janvier."
-    ],
-    "telegram_summary": "Alors que Manchester United continue de creuser sa tombe, les Red Devils vont faire face à un calendrier démentiel au mois de janvier.",
-    "link": "https://www.onzemondial.com/premier-league/manchester-united-7-cadors-en-25-jours-en-janvier-pourquoi-pochettino-est-deja-termine-1016076",
-    "source_url": "https://www.onzemondial.com/premier-league/manchester-united-7-cadors-en-25-jours-en-janvier-pourquoi-pochettino-est-deja-termine-1016076",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b26580c1df4abd26",
-    "published": "2026-12-18T20:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016076/412809/1200-L-manchester-united-7-cadors-en-25-jours-en-janvier-pourquoi-pochettino-est-dj-termin.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016076/412809/1200-L-manchester-united-7-cadors-en-25-jours-en-janvier-pourquoi-pochettino-est-dj-termin.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50731019",
-      "url": "https://www.espn.com/video/clip/_/id/50731019/every-game-step-closer-pochettino-manchester-united",
-      "published": "2026-12-09T12:24:55Z",
-      "score": 0.214,
-      "matched_terms": [
-        "manchester",
-        "pochettino",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Manchester United",
-        "RB Leipzig"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "545e2718e6a1ff9a",
-    "title": "Liverpool : Trey Nyoni, la nouvelle star des Reds qui choque l’Angleterre",
-    "summary": "En mutation sous les ordres d’Andoni Iraola, Liverpool est en train de progresser. Parmi les symboles de cette évolution, Trey Nyoni tire son épingle du jeu. Cette saison, Liverpool est en pleine (…)",
-    "summary_short": "En mutation sous les ordres d’Andoni Iraola, Liverpool est en train de progresser. Parmi les symboles de cette évolution, Trey Nyoni tire son épingle du jeu. Cette saison, Liverpool est en pleine (…)",
-    "content": "En mutation sous les ordres d’Andoni Iraola, Liverpool est en train de progresser. Parmi les symboles de cette évolution, Trey Nyoni tire son épingle du jeu. Cette saison, Liverpool est en pleine (…)",
-    "paragraphs": [
-      "En mutation sous les ordres d’Andoni Iraola, Liverpool est en train de progresser. Parmi les symboles de cette évolution, Trey Nyoni tire son épingle du jeu. Cette saison, Liverpool est en pleine (…)"
-    ],
-    "key_points": [
-      "En mutation sous les ordres d’Andoni Iraola, Liverpool est en train de progresser.",
-      "Parmi les symboles de cette évolution, Trey Nyoni tire son épingle du jeu.",
-      "Cette saison, Liverpool est en pleine (…)"
-    ],
-    "telegram_summary": "En mutation sous les ordres d’Andoni Iraola, Liverpool est en train de progresser. Parmi les symboles de cette évolution, Trey Nyoni tire son épingle du jeu. Cette saison, Liverpool est en pleine (…)",
-    "link": "https://www.footmercato.net/a7908040217807787671-liverpool-trey-nyoni-la-nouvelle-star-des-reds-qui-choque-langleterre",
-    "source_url": "https://www.footmercato.net/a7908040217807787671-liverpool-trey-nyoni-la-nouvelle-star-des-reds-qui-choque-langleterre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=545e2718e6a1ff9a",
-    "published": "2026-12-18T20:00:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/trey-nyoni-2627-vom-fc-liverpool.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/trey-nyoni-2627-vom-fc-liverpool.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50817840",
-      "url": "https://www.espn.com/soccer/story/_/id/50817840/trey-nyoni-liverpool-breakout-season",
-      "published": "2026-12-18T17:05:49Z",
-      "score": 0.25,
-      "matched_terms": [
-        "liverpool",
-        "nyoni",
-        "trey"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Liverpool"
-      ],
-      "athletes": [
-        "Trey Nyoni"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T05:10:20.227437+00:00"
+      "checked_at": "2026-12-19T05:40:42.140009+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
