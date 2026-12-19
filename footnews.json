@@ -1,5 +1,63 @@
 [
   {
+    "slug": "8780da7e1af42bc6",
+    "title": "Improving Newcastle are Premier League's best away team",
+    "summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+    "summary_short": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+    "content": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+    "paragraphs": [
+      "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate."
+    ],
+    "key_points": [
+      "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate."
+    ],
+    "telegram_summary": "Newcastle supporters suffered a painful experience in their last match at St James' Park with a derby loss to Sunderland, but the Magpies' travelling fans are having plenty to celebrate.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8780da7e1af42bc6",
+    "published": "2026-12-19T17:35:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
     "slug": "264a6a25f0c811bc",
     "title": "Coupe de France : Saint-Pryvé crée la surprise, Chambly et Montpellier qualifiés",
     "summary": "Ce samedi, les 32es de finale de la Coupe de France ont réservé leur lot d'émotions. Réduit à dix, Saint-Pryvé Saint-Hilaire a sorti Orléans aux tirs au but. Chambly a déroulé face à Épinal, tandis que Montpellier a dû batailler contre les Réunionnais de La Tamponnaise.",
@@ -69,7 +127,7 @@
       "source": "ESPN News API",
       "article_id": "50799948",
       "url": "https://www.espn.com/soccer/story/_/id/50799948/premier-league-live-update-liverpool-tottenham-man-city",
-      "published": "2026-12-19T17:00:32Z",
+      "published": "2026-12-19T17:27:10Z",
       "score": 0.267,
       "matched_terms": [
         "city",
@@ -91,7 +149,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -226,7 +284,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -425,7 +483,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -947,7 +1005,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1009,7 +1067,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1053,42 +1111,6 @@
     "quality_score": 83
   },
   {
-    "slug": "3c878f7b66a6bbbf",
-    "title": "Sénégal : l'ex sélectionneur Pape Thiaw revient sur la finale de la CAN 2025",
-    "summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-    "summary_short": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-    "content": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position.",
-    "paragraphs": [
-      "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits. Il affirme ne rien regretter et assume sa position."
-    ],
-    "key_points": [
-      "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc.",
-      "Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-      "Il affirme ne rien regretter et assume sa position."
-    ],
-    "telegram_summary": "🇸🇳 Pape Thiaw brise le silence après les polémiques entourant la finale de la CAN face au Maroc. Dans une interview, l'ancien sélectionneur des Lions de la Teranga livre sa version des faits.",
-    "link": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
-    "source_url": "https://www.france24.com/fr/vid%C3%A9o/20261216-s%C3%A9n%C3%A9gal-l-ex-s%C3%A9lectionneur-pape-thiaw-revient-sur-la-finale-de-la-can-2025",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c878f7b66a6bbbf",
-    "published": "2026-12-16T17:26:20+00:00",
-    "image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
-    "source_image": "https://s.france24.com/media/display/dda76e6c-f8a4-11f1-94b6-216aed18483f/w:1024/p:16x9/Couv-SENEGAL-Pape-Thiaw.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
-    "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "France 24"
-    ],
-    "quality_score": 83
-  },
-  {
     "slug": "053450141bd2011c",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
@@ -1104,7 +1126,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T17:03:28+00:00",
+    "published": "2026-12-19T17:39:39+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1121,6 +1143,74 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "9d45ad05461abaa8",
+    "title": "PSG : Lucas Chevalier va rencontrer Luis Campos",
+    "summary": "330 jours après son dernier match sous les couleurs du Paris Saint-Germain, Lucas Chevalier va retrouver les cages parisiennes, ce samedi soir en Coupe de France. L’occasion pour le portier (…)",
+    "summary_short": "330 jours après son dernier match sous les couleurs du Paris Saint-Germain, Lucas Chevalier va retrouver les cages parisiennes, ce samedi soir en Coupe de France. L’occasion pour le portier (…)",
+    "content": "330 jours après son dernier match sous les couleurs du Paris Saint-Germain, Lucas Chevalier va retrouver les cages parisiennes, ce samedi soir en Coupe de France. L’occasion pour le portier (…)",
+    "paragraphs": [
+      "330 jours après son dernier match sous les couleurs du Paris Saint-Germain, Lucas Chevalier va retrouver les cages parisiennes, ce samedi soir en Coupe de France. L’occasion pour le portier (…)"
+    ],
+    "key_points": [
+      "330 jours après son dernier match sous les couleurs du Paris Saint-Germain, Lucas Chevalier va retrouver les cages parisiennes, ce samedi soir en Coupe de France."
+    ],
+    "telegram_summary": "330 jours après son dernier match sous les couleurs du Paris Saint-Germain, Lucas Chevalier va retrouver les cages parisiennes, ce samedi soir en Coupe de France. L’occasion pour le portier (…)",
+    "link": "https://www.footmercato.net/a937744036653946745-psg-lucas-chevalier-va-rencontrer-luis-campos",
+    "source_url": "https://www.footmercato.net/a937744036653946745-psg-lucas-chevalier-va-rencontrer-luis-campos",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9d45ad05461abaa8",
+    "published": "2026-12-19T17:28:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/chevalier.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/chevalier.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "8c1863ed17f99d28",
+    "title": "Manchester City : Gianluigi Donnarumma se troue complètement sur une relance face à Hull City (vidéo)",
+    "summary": "Gianluigi Donnarumma a réalisé une énorme erreur lors du match face à Hull City.",
+    "summary_short": "Gianluigi Donnarumma a réalisé une énorme erreur lors du match face à Hull City.",
+    "content": "Gianluigi Donnarumma a réalisé une énorme erreur lors du match face à Hull City.",
+    "paragraphs": [
+      "Gianluigi Donnarumma a réalisé une énorme erreur lors du match face à Hull City."
+    ],
+    "key_points": [
+      "Gianluigi Donnarumma a réalisé une énorme erreur lors du match face à Hull City."
+    ],
+    "telegram_summary": "Gianluigi Donnarumma a réalisé une énorme erreur lors du match face à Hull City.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-gianluigi-donnarumma-se-troue-completement-sur-une-relance-face-a-hull-city-video-549719.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-manchester-city-gianluigi-donnarumma-se-troue-completement-sur-une-relance-face-a-hull-city-video-549719.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c1863ed17f99d28",
+    "published": "2026-12-19T17:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261219180946-3742.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261219180946-3742.jpg",
+    "image_origin": "source",
+    "image_layout": "blur-contain",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "e9b8f5abf560ef2f",
@@ -1176,7 +1266,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
+      "checked_at": "2026-12-19T17:40:35.142233+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2147,40 +2237,6 @@
     "quality_score": 88
   },
   {
-    "slug": "a5be56ca9a1aad25",
-    "title": "Real Madrid : Six retours et trois absents dans le groupe madrilène pour le match face au Deportivo La Corogne",
-    "summary": "Le groupe du Real Madrid pour le match face au Deportivo La Corogne (J17 Liga), prévu ce dimanche 20 décembre.",
-    "summary_short": "Le groupe du Real Madrid pour le match face au Deportivo La Corogne (J17 Liga), prévu ce dimanche 20 décembre.",
-    "content": "Le groupe du Real Madrid pour le match face au Deportivo La Corogne (J17 Liga), prévu ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Le groupe du Real Madrid pour le match face au Deportivo La Corogne (J17 Liga), prévu ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Le groupe du Real Madrid pour le match face au Deportivo La Corogne (J17 Liga), prévu ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Le groupe du Real Madrid pour le match face au Deportivo La Corogne (J17 Liga), prévu ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-six-retours-et-trois-absents-dans-le-groupe-madrilene-pour-le-match-face-au-deportivo-la-corogne-549695.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-real-madrid-six-retours-et-trois-absents-dans-le-groupe-madrilene-pour-le-match-face-au-deportivo-la-corogne-549695.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5be56ca9a1aad25",
-    "published": "2026-12-19T14:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261107224924-5354.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261107224924-5354.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "e3fde3ce901dc39c",
     "title": "Coupe de France : première surprise ce samedi, une R1 sort une N2 !",
     "summary": "La journée de samedi commence par une surprise alors que le CO Les Ulis, pensionnaire de Régional 1, s'est offert le scalp de Saint-Ouen-l'Aumône, qui évolue en National 2.",
@@ -2213,64 +2269,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "36d88c736b7d6254",
-    "title": "AC Milan : Ruben Amorim réclame des renforts",
-    "summary": "Auteur d’un début de saison encourageant à la tête de l’AC Milan, actuellement troisième de Serie A à égalité de points avec l’Inter et à cinq longueurs de la Lazio, Ruben Amorim souhaite poursuivre (…)",
-    "summary_short": "Auteur d’un début de saison encourageant à la tête de l’AC Milan, actuellement troisième de Serie A à égalité de points avec l’Inter et à cinq longueurs de la Lazio, Ruben Amorim souhaite poursuivre (…)",
-    "content": "Auteur d’un début de saison encourageant à la tête de l’AC Milan, actuellement troisième de Serie A à égalité de points avec l’Inter et à cinq longueurs de la Lazio, Ruben Amorim souhaite poursuivre (…)",
-    "paragraphs": [
-      "Auteur d’un début de saison encourageant à la tête de l’AC Milan, actuellement troisième de Serie A à égalité de points avec l’Inter et à cinq longueurs de la Lazio, Ruben Amorim souhaite poursuivre (…)"
-    ],
-    "key_points": [
-      "Auteur d’un début de saison encourageant à la tête de l’AC Milan, actuellement troisième de Serie A à égalité de points avec l’Inter et à cinq longueurs de la Lazio, Ruben Amorim souhaite poursuivre (…)"
-    ],
-    "telegram_summary": "Auteur d’un début de saison encourageant à la tête de l’AC Milan, actuellement troisième de Serie A à égalité de points avec l’Inter et à cinq longueurs de la Lazio, Ruben Amorim souhaite poursuivre (…)",
-    "link": "https://www.footmercato.net/a949717648001697148-ac-milan-ruben-amorim-reclame-des-renforts",
-    "source_url": "https://www.footmercato.net/a949717648001697148-ac-milan-ruben-amorim-reclame-des-renforts",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36d88c736b7d6254",
-    "published": "2026-12-19T13:46:53+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ruben-amorim-2324.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ruben-amorim-2324.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50380347",
-      "url": "https://www.espn.com/soccer/story/_/id/50380347/ruben-amorim-ac-milan-season-start-europa-league-ferencvaros",
-      "published": "2026-11-04T18:23:15Z",
-      "score": 0.375,
-      "matched_terms": [
-        "amorim",
-        "milan",
-        "ruben"
-      ],
-      "topics": [],
-      "teams": [
-        "AC Milan"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Italian Serie A",
-        "Soccer",
-        "UEFA Europa League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T17:10:37.251309+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   }
 ]
