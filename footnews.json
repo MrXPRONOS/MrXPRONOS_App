@@ -56,7 +56,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -291,7 +291,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -419,8 +419,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8780da7e1af42bc6",
     "published": "2026-12-19T17:35:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2909/live/8bd0dd10-fbcb-11f1-9370-d5018922a27d.jpg",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938c/live/6ed45670-fbe8-11f1-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/938c/live/6ed45670-fbe8-11f1-b462-6bbda1ac84cb.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -665,66 +665,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "ad0a36ee6755d16b",
-    "title": "Premier League : après Manchester City, un autre club bientôt condamné ?",
-    "summary": "Promu en Premier League l'été dernier, Hull City fait l'objet d'une enquête du régulateur indépendant du football anglais. Le club est soupçonné d'avoir mis en garantie le bail de son stade pour un prêt de 55 millions de livres, sans demander l'accord que le règlement exige.",
-    "summary_short": "Promu en Premier League l'été dernier, Hull City fait l'objet d'une enquête du régulateur indépendant du football anglais. Le club est soupçonné d'avoir mis en garantie le bail de son stade pour un prêt de 55 millions de livres, sans demander l'accord que le règlement exige.",
-    "content": "Promu en Premier League l'été dernier, Hull City fait l'objet d'une enquête du régulateur indépendant du football anglais. Le club est soupçonné d'avoir mis en garantie le bail de son stade pour un prêt de 55 millions de livres, sans demander l'accord que le règlement exige.",
-    "paragraphs": [
-      "Promu en Premier League l'été dernier, Hull City fait l'objet d'une enquête du régulateur indépendant du football anglais. Le club est soupçonné d'avoir mis en garantie le bail de son stade pour un prêt de 55 millions de livres, sans demander l'accord que le règlement exige."
-    ],
-    "key_points": [
-      "Promu en Premier League l'été dernier, Hull City fait l'objet d'une enquête du régulateur indépendant du football anglais.",
-      "Le club est soupçonné d'avoir mis en garantie le bail de son stade pour un prêt de 55 millions de livres, sans demander l'accord que le règlement exige."
-    ],
-    "telegram_summary": "Promu en Premier League l'été dernier, Hull City fait l'objet d'une enquête du régulateur indépendant du football anglais. Le club est soupçonné d'avoir mis en garantie le bail de son stade pour un prêt de 55 millions de livres, sans demander l'accord que le règlement exige.",
-    "link": "https://www.onzemondial.com/premier-league/premier-league-apres-manchester-city-un-autre-club-bientot-condamne-1016269",
-    "source_url": "https://www.onzemondial.com/premier-league/premier-league-apres-manchester-city-un-autre-club-bientot-condamne-1016269",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ad0a36ee6755d16b",
-    "published": "2026-12-19T15:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016269/412856/1200-L-premier-league-aprs-manchester-city-un-autre-club-bientt-condamn.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016269/412856/1200-L-premier-league-aprs-manchester-city-un-autre-club-bientt-condamn.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50818665",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "published": "2026-12-18T15:32:27Z",
-      "score": 0.273,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "8b5e2c5691c93c18",
@@ -1103,7 +1043,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1165,7 +1105,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1241,6 +1181,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "38f77e3c5dbf1a1b",
+    "title": "PSG : Chevalier bientôt fixé sur son avenir, vers un énorme retournement de situation ?",
+    "summary": "Titulaire ce samedi soir en Coupe de France avec le PSG, Lucas Chevalier devrait bientôt rencontrer Luis Campos.",
+    "summary_short": "Titulaire ce samedi soir en Coupe de France avec le PSG, Lucas Chevalier devrait bientôt rencontrer Luis Campos.",
+    "content": "Titulaire ce samedi soir en Coupe de France avec le PSG, Lucas Chevalier devrait bientôt rencontrer Luis Campos.",
+    "paragraphs": [
+      "Titulaire ce samedi soir en Coupe de France avec le PSG, Lucas Chevalier devrait bientôt rencontrer Luis Campos."
+    ],
+    "key_points": [
+      "Titulaire ce samedi soir en Coupe de France avec le PSG, Lucas Chevalier devrait bientôt rencontrer Luis Campos."
+    ],
+    "telegram_summary": "Titulaire ce samedi soir en Coupe de France avec le PSG, Lucas Chevalier devrait bientôt rencontrer Luis Campos.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-chevalier-bientot-fixe-sur-son-avenir-vers-un-enorme-retournement-de-situation-1016336",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-chevalier-bientot-fixe-sur-son-avenir-vers-un-enorme-retournement-de-situation-1016336",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38f77e3c5dbf1a1b",
+    "published": "2026-12-19T20:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016336/412874/1200-L-psg-chevalier-bientt-fix-sur-son-avenir-vers-un-norme-retournement-de-situation.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016336/412874/1200-L-psg-chevalier-bientt-fix-sur-son-avenir-vers-un-norme-retournement-de-situation.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "9c60a662d4053581",
@@ -1365,7 +1339,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1431,7 +1405,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1561,7 +1535,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1763,7 +1737,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2167,7 +2141,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2399,7 +2373,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T20:10:10.081189+00:00"
+      "checked_at": "2026-12-19T20:13:17.944539+00:00"
     },
     "quality_sources": [
       "BBC Sport",
