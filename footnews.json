@@ -157,7 +157,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -286,7 +286,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -922,7 +922,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -984,7 +984,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1079,7 +1079,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T12:06:43+00:00",
+    "published": "2026-12-19T12:38:49+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1096,6 +1096,110 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "cb88e67e4d9d9048",
+    "title": "Real Betis : Antony fait face à de nouvelles accusations accablantes !",
+    "summary": "L’affaire Antony prend une nouvelle dimension judiciaire. Comme indiqué par le Daily Mail, le parquet de São Paulo a officiellement engagé des poursuites contre l’ancien joueur de Manchester United, (…)",
+    "summary_short": "L’affaire Antony prend une nouvelle dimension judiciaire. Comme indiqué par le Daily Mail, le parquet de São Paulo a officiellement engagé des poursuites contre l’ancien joueur de Manchester United, (…)",
+    "content": "L’affaire Antony prend une nouvelle dimension judiciaire. Comme indiqué par le Daily Mail, le parquet de São Paulo a officiellement engagé des poursuites contre l’ancien joueur de Manchester United, (…)",
+    "paragraphs": [
+      "L’affaire Antony prend une nouvelle dimension judiciaire. Comme indiqué par le Daily Mail, le parquet de São Paulo a officiellement engagé des poursuites contre l’ancien joueur de Manchester United, (…)"
+    ],
+    "key_points": [
+      "L’affaire Antony prend une nouvelle dimension judiciaire.",
+      "Comme indiqué par le Daily Mail, le parquet de São Paulo a officiellement engagé des poursuites contre l’ancien joueur de Manchester United, (…)"
+    ],
+    "telegram_summary": "L’affaire Antony prend une nouvelle dimension judiciaire. Comme indiqué par le Daily Mail, le parquet de São Paulo a officiellement engagé des poursuites contre l’ancien joueur de Manchester United, (…)",
+    "link": "https://www.footmercato.net/a3695261982521826095-real-betis-antony-fait-face-a-de-nouvelles-accusations-accablantes",
+    "source_url": "https://www.footmercato.net/a3695261982521826095-real-betis-antony-fait-face-a-de-nouvelles-accusations-accablantes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb88e67e4d9d9048",
+    "published": "2026-12-19T12:35:44+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antony-2526.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/antony-2526.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "28149409783e3dae",
+    "title": "Real Madrid : \"48 conférences en 6 mois\", \"Vous avez déjà une date pour moi\" ... Le nouveau show Mourinho en conférence de presse",
+    "summary": "José Mourinho a encore fait le show en conférence de presse ce samedi à la veille du déplacement du Real Madrid sur la pelouse du Deportivo La Corogne.",
+    "summary_short": "José Mourinho a encore fait le show en conférence de presse ce samedi à la veille du déplacement du Real Madrid sur la pelouse du Deportivo La Corogne.",
+    "content": "José Mourinho a encore fait le show en conférence de presse ce samedi à la veille du déplacement du Real Madrid sur la pelouse du Deportivo La Corogne.",
+    "paragraphs": [
+      "José Mourinho a encore fait le show en conférence de presse ce samedi à la veille du déplacement du Real Madrid sur la pelouse du Deportivo La Corogne."
+    ],
+    "key_points": [
+      "José Mourinho a encore fait le show en conférence de presse ce samedi à la veille du déplacement du Real Madrid sur la pelouse du Deportivo La Corogne."
+    ],
+    "telegram_summary": "José Mourinho a encore fait le show en conférence de presse ce samedi à la veille du déplacement du Real Madrid sur la pelouse du Deportivo La Corogne.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-48-conferences-en-6-mois-vous-avez-deja-une-date-pour-moi-le-nouveau-show-mourinho-en-conference-de-presse-1016229",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-48-conferences-en-6-mois-vous-avez-deja-une-date-pour-moi-le-nouveau-show-mourinho-en-conference-de-presse-1016229",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28149409783e3dae",
+    "published": "2026-12-19T12:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016229/412846/1200-L-real-madrid-48-confrences-en-6-mois-vous-avez-dj-une-date-pour-moi-le-nouveau-show-mourinho-en-confrence-de-presse.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016229/412846/1200-L-real-madrid-48-confrences-en-6-mois-vous-avez-dj-une-date-pour-moi-le-nouveau-show-mourinho-en-confrence-de-presse.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "572c78ad8fbcd8c0",
+    "title": "Équipe de France : le paradoxe des binationaux",
+    "summary": "Longtemps convaincue de la richesse de son vivier national, la Fédération française de football a décidé d'intensifier la détection des jeunes talents français évoluant à l'étranger.",
+    "summary_short": "Longtemps convaincue de la richesse de son vivier national, la Fédération française de football a décidé d'intensifier la détection des jeunes talents français évoluant à l'étranger.",
+    "content": "Longtemps convaincue de la richesse de son vivier national, la Fédération française de football a décidé d'intensifier la détection des jeunes talents français évoluant à l'étranger. Une nouvelle stratégie pour les Bleus, déjà confrontés à une concurrence grandissante autour de leurs propres espoirs....",
+    "paragraphs": [
+      "Longtemps convaincue de la richesse de son vivier national, la Fédération française de football a décidé d'intensifier la détection des jeunes talents français évoluant à l'étranger. Une nouvelle stratégie pour les Bleus, déjà confrontés à une concurrence grandissante autour de leurs propres espoirs...."
+    ],
+    "key_points": [
+      "Longtemps convaincue de la richesse de son vivier national, la Fédération française de football a décidé d'intensifier la détection des jeunes talents français évoluant à l'étranger.",
+      "Une nouvelle stratégie pour les Bleus, déjà confrontés à une concurrence grandissante autour de leurs propres espoirs...."
+    ],
+    "telegram_summary": "Longtemps convaincue de la richesse de son vivier national, la Fédération française de football a décidé d'intensifier la détection des jeunes talents français évoluant à l'étranger.",
+    "link": "https://m.maxifoot.fr/football/article-66914.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66914.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=572c78ad8fbcd8c0",
+    "published": "2026-12-19T12:23:02+00:00",
+    "image": "https://photo.maxifoot.fr/olise-france-141.jpg",
+    "source_image": "https://photo.maxifoot.fr/olise-france-141.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "771e4e1890b8f691",
@@ -1132,6 +1236,40 @@
     "quality_score": 92
   },
   {
+    "slug": "65641f9dbfd4729e",
+    "title": "OM : le gros tacle en interne de Richard à Longoria et Benatia au moment de s'adresser aux joueurs",
+    "summary": "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA et la DNCG en 24 heures, ce qui est perçu comme une injustice par les dirigeants olympiens.",
+    "summary_short": "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA et la DNCG en 24 heures, ce qui est perçu comme une injustice par les dirigeants olympiens.",
+    "content": "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA et la DNCG en 24 heures, ce qui est perçu comme une injustice par les dirigeants olympiens.",
+    "paragraphs": [
+      "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA et la DNCG en 24 heures, ce qui est perçu comme une injustice par les dirigeants olympiens."
+    ],
+    "key_points": [
+      "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA et la DNCG en 24 heures, ce qui est perçu comme une injustice par les dirigeants olympiens."
+    ],
+    "telegram_summary": "L'Olympique de Marseille a été lourdement sanctionné par l'UEFA et la DNCG en 24 heures, ce qui est perçu comme une injustice par les dirigeants olympiens.",
+    "link": "https://www.onzemondial.com/ligue-1/om-le-gros-tacle-en-interne-de-richard-a-longoria-et-benatia-au-moment-de-sadresser-aux-joueurs-1016239",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-le-gros-tacle-en-interne-de-richard-a-longoria-et-benatia-au-moment-de-sadresser-aux-joueurs-1016239",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65641f9dbfd4729e",
+    "published": "2026-12-19T12:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016239/412848/1200-L-om-le-gros-tacle-en-interne-de-richard-longoria-et-benatia-au-moment-de-s-adresser-aux-joueurs.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016239/412848/1200-L-om-le-gros-tacle-en-interne-de-richard-longoria-et-benatia-au-moment-de-s-adresser-aux-joueurs.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "0bafb11bebec4185",
     "title": "Door 'even more closed' on Endrick exit - Mourinho",
     "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
@@ -1159,11 +1297,41 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50826369",
+      "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
+      "published": "2026-12-19T12:35:40Z",
+      "score": 0.385,
+      "matched_terms": [
+        "door",
+        "endrick",
+        "even",
+        "more",
+        "mourinho"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Endrick"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "062817ed2cffa3b3",
@@ -1250,7 +1418,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1907,11 +2075,12 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.2,
+      "article_id": "50826369",
+      "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
+      "published": "2026-12-19T12:35:40Z",
+      "score": 0.222,
       "matched_terms": [
+        "endrick",
         "madrid",
         "mourinho",
         "real"
@@ -1922,13 +2091,15 @@
       "teams": [
         "Real Madrid"
       ],
-      "athletes": [],
+      "athletes": [
+        "Endrick"
+      ],
       "leagues": [
         "Soccer",
-        "UEFA Champions League"
+        "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
+      "checked_at": "2026-12-19T12:40:33.450544+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2107,169 +2278,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "b8c8f766d28bddfe",
-    "title": "Premier League : Les cotes et pronostics de Arsenal - Manchester United : notre analyse complète",
-    "summary": "Découvrez les cotes Unibet pour le match de la seizième journée de Premier League entre Arsenal et Manchester United.",
-    "summary_short": "Découvrez les cotes Unibet pour le match de la seizième journée de Premier League entre Arsenal et Manchester United.",
-    "content": "Découvrez les cotes Unibet pour le match de la seizième journée de Premier League entre Arsenal et Manchester United.",
-    "paragraphs": [
-      "Découvrez les cotes Unibet pour le match de la seizième journée de Premier League entre Arsenal et Manchester United."
-    ],
-    "key_points": [
-      "Découvrez les cotes Unibet pour le match de la seizième journée de Premier League entre Arsenal et Manchester United."
-    ],
-    "telegram_summary": "Découvrez les cotes Unibet pour le match de la seizième journée de Premier League entre Arsenal et Manchester United.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-les-cotes-et-pronostics-de-arsenal-manchester-united-notre-analyse-complete-549608.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-les-cotes-et-pronostics-de-arsenal-manchester-united-notre-analyse-complete-549608.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b8c8f766d28bddfe",
-    "published": "2026-12-19T08:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261218171332-8186.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20261218171332-8186.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50818665",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "published": "2026-12-18T15:32:27Z",
-      "score": 0.333,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T12:11:26.310135+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "599346fdb5ed9123",
-    "title": "PSG : Ousmane Dembélé va retrouver un ancien coéquipier de l'équipe de France face à Milizac",
-    "summary": "Corentin Jacob, joueur de Milizac, a révélé sur les antennes de RMC qu'il avait partagé le vestiaire en sélection avec Ousmane Dembélé.",
-    "summary_short": "Corentin Jacob, joueur de Milizac, a révélé sur les antennes de RMC qu'il avait partagé le vestiaire en sélection avec Ousmane Dembélé.",
-    "content": "Corentin Jacob, joueur de Milizac, a révélé sur les antennes de RMC qu'il avait partagé le vestiaire en sélection avec Ousmane Dembélé.",
-    "paragraphs": [
-      "Corentin Jacob, joueur de Milizac, a révélé sur les antennes de RMC qu'il avait partagé le vestiaire en sélection avec Ousmane Dembélé."
-    ],
-    "key_points": [
-      "Corentin Jacob, joueur de Milizac, a révélé sur les antennes de RMC qu'il avait partagé le vestiaire en sélection avec Ousmane Dembélé."
-    ],
-    "telegram_summary": "Corentin Jacob, joueur de Milizac, a révélé sur les antennes de RMC qu'il avait partagé le vestiaire en sélection avec Ousmane Dembélé.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-va-retrouver-un-ancien-coequipier-de-l-equipe-de-france-face-a-milizac-549669.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-va-retrouver-un-ancien-coequipier-de-l-equipe-de-france-face-a-milizac-549669.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=599346fdb5ed9123",
-    "published": "2026-12-19T08:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021103506-5293.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261021103506-5293.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a0cfcc97a91e0df2",
-    "title": "Coupe de France : grande première depuis cinq ans pour l'ASSE",
-    "summary": "L'AS Saint-Étienne a réussi une grande première depuis cinq ans en Coupe de France. Les Verts se sont qualifiés dans la douleur ce vendredi soir contre le CA Pontarlier (2-1).",
-    "summary_short": "L'AS Saint-Étienne a réussi une grande première depuis cinq ans en Coupe de France. Les Verts se sont qualifiés dans la douleur ce vendredi soir contre le CA Pontarlier (2-1).",
-    "content": "L'AS Saint-Étienne a réussi une grande première depuis cinq ans en Coupe de France. Les Verts se sont qualifiés dans la douleur ce vendredi soir contre le CA Pontarlier (2-1).",
-    "paragraphs": [
-      "L'AS Saint-Étienne a réussi une grande première depuis cinq ans en Coupe de France. Les Verts se sont qualifiés dans la douleur ce vendredi soir contre le CA Pontarlier (2-1)."
-    ],
-    "key_points": [
-      "L'AS Saint-Étienne a réussi une grande première depuis cinq ans en Coupe de France.",
-      "Les Verts se sont qualifiés dans la douleur ce vendredi soir contre le CA Pontarlier (2-1)."
-    ],
-    "telegram_summary": "L'AS Saint-Étienne a réussi une grande première depuis cinq ans en Coupe de France. Les Verts se sont qualifiés dans la douleur ce vendredi soir contre le CA Pontarlier (2-1).",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-grande-premiere-depuis-cinq-ans-pour-lasse-1016182",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-grande-premiere-depuis-cinq-ans-pour-lasse-1016182",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0cfcc97a91e0df2",
-    "published": "2026-12-19T08:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016182/412838/1200-L-coupe-de-france-grande-premire-depuis-cinq-ans-pour-l-asse.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016182/412838/1200-L-coupe-de-france-grande-premire-depuis-cinq-ans-pour-l-asse.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7162eed55c1c48ea",
-    "title": "MLS : Thomas Müller décroche son 36e trophée et offre une première MLS Cup à Vancouver",
-    "summary": "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller. À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)",
-    "summary_short": "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller. À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)",
-    "content": "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller. À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)",
-    "paragraphs": [
-      "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller. À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)"
-    ],
-    "key_points": [
-      "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller.",
-      "À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)"
-    ],
-    "telegram_summary": "Un nouveau sacre historique et une ligne de plus au palmarès vertigineux de Thomas Müller. À 37 ans, l’ancien attaquant du Bayern Munich a décroché ce vendredi le 36e trophée de sa carrière en menant (…)",
-    "link": "https://www.footmercato.net/a5476640916284217445-mls-thomas-muller-decroche-son-36e-trophee-et-offre-une-premiere-mls-cup-a-vancouver",
-    "source_url": "https://www.footmercato.net/a5476640916284217445-mls-thomas-muller-decroche-son-36e-trophee-et-offre-une-premiere-mls-cup-a-vancouver",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7162eed55c1c48ea",
-    "published": "2026-12-19T08:24:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thimas-muller.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thimas-muller.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
