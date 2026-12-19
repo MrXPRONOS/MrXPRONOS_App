@@ -13,8 +13,6 @@ import json
 import os
 import sys
 import time
-from pathlib import Path
-from urllib.parse import urlparse
 
 import requests
 
@@ -23,22 +21,8 @@ from send_folder_promo_daily import (
     REGISTRY, Storage, Telegram,
 )
 from telegram_admin_cinema_catalog import classify_channel
+from telegram_ebook_offer import BUTTONS, CAPTION, POSTER as PHOTO, check_guide_button
 
-ROOT = Path(__file__).resolve().parents[1]
-PHOTO = ROOT / "assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg"
-PREVIEW_URL = "https://mr-xpronos.myficsell.com/njtp54yjw"
-GUIDE_URL = "https://mr-xpronos.myficsell.com/favxph7ge"
-CAPTION = (
-    "💰 <b>Et si Telegram devenait une nouvelle source de revenus ?</b>\n"
-    "<blockquote>📘 <i>Découvre 10 méthodes concrètes pour le monétiser.</i></blockquote>\n"
-    "📈 Apprends à <b>attirer des abonnés</b> et à développer ton activité.\n"
-    "🎁 <i>Inclus : plan de 30 jours + bonus Canal Manager X.</i>\n"
-    "👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>900 FCFA</b> !"
-)
-BUTTONS = {"inline_keyboard": [
-    [{"text": "Voir l’extrait du PDF", "url": PREVIEW_URL, "style": "primary"}],
-    [{"text": "Télécharger mon guide", "url": GUIDE_URL, "style": "primary"}],
-]}
 CAMPAIGN = "mrxp_ebook_cinema_v1_"
 MAX_AGE_DAYS = 14
 EXCLUDED_OTHER_HANDLES = {"predict_mrxp"}
@@ -59,13 +43,11 @@ def validate_static() -> None:
         raise RuntimeError("Affiche JPEG e-book introuvable ou incorrecte.")
     if len(CAPTION) > 1024:
         raise RuntimeError("Legende trop longue pour une photo Telegram")
-    for row in BUTTONS["inline_keyboard"]:
-        if len(row) != 1 or row[0]["style"] != "primary":
-            raise RuntimeError("Bouton non bleu ou structure incorrecte")
-        parsed = urlparse(row[0]["url"])
-        if parsed.scheme != "https" or parsed.hostname != "mr-xpronos.myficsell.com":
-            raise RuntimeError("Destination commerciale inattendue")
-    print("EBOOK_CINEMA_STATIC_OK", "image_kb", PHOTO.stat().st_size // 1024, "buttons", 2)
+    try:
+        check_guide_button(BUTTONS)
+    except ValueError as exc:
+        raise RuntimeError(str(exc)) from exc
+    print("EBOOK_CINEMA_STATIC_OK", "image_kb", PHOTO.stat().st_size // 1024, "buttons", 1)
 
 
 def get_targets(storage: Storage) -> list[dict]:
