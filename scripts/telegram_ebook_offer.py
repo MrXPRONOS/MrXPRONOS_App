@@ -11,25 +11,29 @@ BUTTONS = {"inline_keyboard": [[{
     "text": "Télécharger mon guide", "url": GUIDE_URL, "style": "primary",
 }]]}
 
-INTRO = (
+REGULAR_CAPTION = (
     "🎬 <b>Tu suis déjà des chaînes Telegram. Et si tu créais la tienne ?</b>\n\n"
     "Apprends à attirer tes premiers abonnés et découvre <b>10 façons de monétiser "
     "ta chaîne</b>, de l’affiliation à la vente de produits numériques.\n\n"
     "📘 69 pages, des exemples en F CFA et un <b>plan d’action sur 30 jours</b>.\n"
     "🎁 En bonus, apprends à programmer tes publications avec Canal Manager X.\n\n"
+    "👇 <b>Télécharge ton guide ci-dessous.</b>"
 )
-SALE = (
-    "🔥 <b>444 F CFA jusqu’au 31 décembre</b>\n"
-    "Au Togo, le total est de 453 F CFA, protection acheteur comprise.\n\n"
+SALE_CAPTION = (
+    "🎄 <b>PROMO NOËL &amp; FIN D’ANNÉE !</b> 🎁\n\n"
+    "Et si Telegram devenait une source de revenus pour toi ? 💰\n\n"
+    "📘 Découvre <b>10 méthodes pour gagner de l’argent sur Telegram</b>, "
+    "même en partant de zéro.\n\n"
+    "🔥 <b>Seulement 444 F CFA jusqu’au 31 décembre !</b>\n\n"
+    "👇 Télécharge ton guide dès maintenant !"
 )
-CTA = "👇 <b>Télécharge ton guide ci-dessous.</b>"
 
 
 def offer_for(day: date) -> tuple[Path, str]:
     """Choisir ensemble l’affiche et son texte pour éviter un prix périmé."""
     if SALE_START <= day <= SALE_END:
-        return ASSETS / "affiche-promo-444-fcfa.jpg", INTRO + SALE + CTA
-    return ASSETS / "affiche-guide.jpg", INTRO + CTA
+        return ASSETS / "affiche-promo-444-fcfa.jpg", SALE_CAPTION
+    return ASSETS / "affiche-guide.jpg", REGULAR_CAPTION
 
 
 POSTER, CAPTION = offer_for(datetime.now(timezone.utc).date())

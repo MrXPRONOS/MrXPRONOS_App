@@ -5,6 +5,7 @@ import unittest
 from datetime import date
 from pathlib import Path
 from unittest.mock import Mock
+from xml.etree import ElementTree
 
 from PIL import Image
 
@@ -26,8 +27,20 @@ class EbookOfferTest(unittest.TestCase):
                     self.assertEqual(image.format, "JPEG")
                     image.verify()
                 self.assertLessEqual(len(caption), 1024)
-                for term in ("444 F CFA", "453 F CFA", "31 décembre"):
+                for term in ("444 F CFA", "NOËL", "31 décembre"):
                     self.assertEqual(term in caption, active)
+                self.assertNotIn("453 F CFA", caption)
+
+    def test_christmas_telegram_formatting(self):
+        _, caption = offer.offer_for(date(2026, 12, 25))
+        html = ElementTree.fromstring(f"<caption>{caption}</caption>")
+        self.assertEqual([tag.text for tag in html.findall("b")], [
+            "PROMO NOËL & FIN D’ANNÉE !",
+            "10 méthodes pour gagner de l’argent sur Telegram",
+            "Seulement 444 F CFA jusqu’au 31 décembre !",
+        ])
+        self.assertEqual(len(caption.split("\n\n")), 5)
+        self.assertTrue(caption.endswith("👇 Télécharge ton guide dès maintenant !"))
 
     def test_single_paid_guide_button(self):
         expected = {"inline_keyboard": [[{
