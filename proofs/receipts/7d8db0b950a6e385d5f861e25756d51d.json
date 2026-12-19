@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-7933427efdd33187:UNDER_35",
+    "recorded_at_utc": "2026-12-19T16:05:34+00:00",
+    "kickoff_utc": "2026-12-20T18:00:00+00:00",
+    "fixture": {
+      "home_team": "Renaissance Zemamra",
+      "away_team": "Kawkab Athletic Club Marrakech",
+      "league": "Botola Pro"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 80.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "da617f0c7de07132f2368f0c3369f681449aa604751329ed44e30a5f295107a0"
+}

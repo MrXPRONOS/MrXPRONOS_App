@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-0561f10e09cfcf7d:1X",
+    "recorded_at_utc": "2026-12-19T16:05:34+00:00",
+    "kickoff_utc": "2026-12-20T14:30:00+00:00",
+    "fixture": {
+      "home_team": "SC Freiburg",
+      "away_team": "VfB Stuttgart",
+      "league": "bl1"
+    },
+    "category": "pro",
+    "selection": {
+      "selection_key": "1X",
+      "type": "1X",
+      "confidence": 83.2,
+      "odds": 1.287,
+      "estimated_odds": false
+    }
+  },
+  "sha256": "cef32ad21bb739902cd24be98e0fae4092b13ebd37d9b29a899038fb92607ad4"
+}
