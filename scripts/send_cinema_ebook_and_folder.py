@@ -22,8 +22,12 @@ from pathlib import Path
 
 import requests
 
+from telegram_ebook_offer import (
+    BUTTONS as EBOOK_BUTTONS, CAPTION as EBOOK_CAPTION, POSTER as EBOOK_IMAGE,
+    check_guide_button,
+)
+
 ROOT = Path(__file__).resolve().parents[1]
-EBOOK_IMAGE = ROOT / 'assets/marketing/telegram-ebook-2026-11/affiche-promo-900-fcfa.jpg'
 FOLDER_IMAGE = ROOT / 'assets/telegram/mrxpronos_f_folder_promo.jpg'
 FOLDER_VIDEO = ROOT / 'assets/telegram/mrxpronos_f_folder_promo.mp4'
 BOT_ID = 8586885516
@@ -36,8 +40,6 @@ EBOOK_CAMPAIGN_PREFIX = 'mrxp_telegram_ebook_ficsell_v1_'
 EXCLUDED_IDS = {-1003919448551, -1003902962214, -1001733080826, -1003741349066}
 EXCLUDED_NAMES = {'actufoot_mrxp','actucrypto_mrxp','mrxpronosfr','mr_xpronos_vip'}
 FOLDER_LINK = 'https://t.me/addlist/ZmW4vfwcrMAwNzJk'
-EXTRACT_LINK = 'https://mr-xpronos.myficsell.com/njtp54yjw'
-GUIDE_LINK = 'https://mr-xpronos.myficsell.com/favxph7ge'
 
 FOLDER_CAPTION = (
     '🎬 <b>FILMS • SÉRIES • ANIMÉS 🍿</b>\n'
@@ -45,18 +47,7 @@ FOLDER_CAPTION = (
     '📂 <i>Tes chaînes de divertissement réunies au même endroit.</i>\n'
     '👇 <b>AJOUTE MR XPRONOS F GRATUITEMENT !</b>'
 )
-EBOOK_CAPTION = (
-    '💰 <b>Et si Telegram devenait une nouvelle source de revenus ?</b>\n'
-    '<blockquote>📘 <i>Découvre 10 méthodes concrètes pour le monétiser.</i></blockquote>\n'
-    '📈 Apprends à <b>attirer des abonnés</b> et à développer ton activité.\n'
-    '🎁 <i>Inclus : plan de 30 jours + bonus Canal Manager X.</i>\n'
-    '👇 Clique sur le bouton ci-dessous pour obtenir ton guide à <b>900 FCFA</b> !'
-)
 FOLDER_BUTTONS = {'inline_keyboard': [[{'text': '📥 AJOUTER LE DOSSIER', 'url': FOLDER_LINK, 'style': 'primary'}]]}
-EBOOK_BUTTONS = {'inline_keyboard': [
-    [{'text': 'Voir l’extrait du PDF', 'url': EXTRACT_LINK, 'style': 'primary'}],
-    [{'text': 'Télécharger mon guide', 'url': GUIDE_LINK, 'style': 'primary'}],
-]}
 
 
 class SafeFailure(RuntimeError):
@@ -88,13 +79,15 @@ def validate_files():
     for caption in (EBOOK_CAPTION, FOLDER_CAPTION):
         if len(caption) > 1024:
             raise SafeFailure('Telegram caption exceeds 1024 chars')
-    if len(EBOOK_BUTTONS['inline_keyboard']) != 2:
-        raise SafeFailure('Ebook buttons missing')
+    try:
+        check_guide_button(EBOOK_BUTTONS)
+    except ValueError as exc:
+        raise SafeFailure(str(exc)) from exc
     for markup in (EBOOK_BUTTONS, FOLDER_BUTTONS):
         for row in markup['inline_keyboard']:
             if len(row) != 1 or row[0].get('style') != 'primary' or not row[0]['url'].startswith('https://'):
                 raise SafeFailure('Button styles/urls invalid')
-    print('CAMPAIGN_ASSETS_OK: ebook, folder, 3 blue buttons, HTML captions')
+    print('CAMPAIGN_ASSETS_OK: ebook, folder, 1 blue button per campaign, HTML captions')
 
 
 class Storage:
