@@ -156,7 +156,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T23:27:47.034236+00:00"
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -289,7 +289,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T23:27:47.034236+00:00"
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -354,7 +354,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T23:27:47.034236+00:00"
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -937,48 +937,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T23:27:47.034236+00:00"
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
       "ESPN"
     ],
     "quality_score": 98
-  },
-  {
-    "slug": "25ff8a136f0d1b55",
-    "title": "Match of the Day",
-    "summary": "Five games from the Premier League including high-flying Hull’s trip to Manchester City and Liverpool against Tottenham. At Elland Road, Leeds look to continue their strong home form against Fulham.",
-    "summary_short": "Five games from the Premier League including high-flying Hull’s trip to Manchester City and Liverpool against Tottenham. At Elland Road, Leeds look to continue their strong home form against Fulham.",
-    "content": "Five games from the Premier League including high-flying Hull’s trip to Manchester City and Liverpool against Tottenham. At Elland Road, Leeds look to continue their strong home form against Fulham.",
-    "paragraphs": [
-      "Five games from the Premier League including high-flying Hull’s trip to Manchester City and Liverpool against Tottenham. At Elland Road, Leeds look to continue their strong home form against Fulham."
-    ],
-    "key_points": [
-      "Five games from the Premier League including high-flying Hull’s trip to Manchester City and Liverpool against Tottenham.",
-      "At Elland Road, Leeds look to continue their strong home form against Fulham."
-    ],
-    "telegram_summary": "Five games from the Premier League including high-flying Hull’s trip to Manchester City and Liverpool against Tottenham. At Elland Road, Leeds look to continue their strong home form against Fulham.",
-    "link": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/iplayer/episode/m0035znn?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=25ff8a136f0d1b55",
-    "published": "2026-12-19T23:37:55+00:00",
-    "image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg",
-    "source_image": "https://ichef.bbci.co.uk/images/ic/240x135/p0ptyp8n.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "053450141bd2011c",
@@ -996,7 +961,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T23:26:51+00:00",
+    "published": "2026-12-19T23:32:09+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1043,11 +1008,39 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50831566",
+      "url": "https://www.espn.com/soccer/story/_/id/50831566/barcelona-goalkeeper-joan-garcia-broken-nose-cubarsi",
+      "published": "2026-12-19T23:28:22Z",
+      "score": 0.273,
+      "matched_terms": [
+        "cubarsi",
+        "garcia",
+        "joan"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Barcelona"
+      ],
+      "athletes": [
+        "Joan García"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "846f250a90dd880f",
@@ -1445,7 +1438,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T23:27:47.034236+00:00"
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1848,7 +1841,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T23:27:47.034236+00:00"
+      "checked_at": "2026-12-19T23:40:33.843786+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2268,5 +2261,39 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "f2492823918fd4c6",
+    "title": "Barça : une recrue arrivé l'été dernier est déjà sur le point de quitter le club",
+    "summary": "L'aventure catalane tourne au cauchemar pour un nouveau joueur du Barça, arrivé il y a seulement six mois.",
+    "summary_short": "L'aventure catalane tourne au cauchemar pour un nouveau joueur du Barça, arrivé il y a seulement six mois.",
+    "content": "L'aventure catalane tourne au cauchemar pour un nouveau joueur du Barça, arrivé il y a seulement six mois.",
+    "paragraphs": [
+      "L'aventure catalane tourne au cauchemar pour un nouveau joueur du Barça, arrivé il y a seulement six mois."
+    ],
+    "key_points": [
+      "L'aventure catalane tourne au cauchemar pour un nouveau joueur du Barça, arrivé il y a seulement six mois."
+    ],
+    "telegram_summary": "L'aventure catalane tourne au cauchemar pour un nouveau joueur du Barça, arrivé il y a seulement six mois.",
+    "link": "https://www.onzemondial.com/liga/barca-une-recrue-arrive-lete-dernier-est-deja-sur-le-point-de-quitter-le-club-1016334",
+    "source_url": "https://www.onzemondial.com/liga/barca-une-recrue-arrive-lete-dernier-est-deja-sur-le-point-de-quitter-le-club-1016334",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f2492823918fd4c6",
+    "published": "2026-12-19T20:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016334/412873/1200-L-bara-une-recrue-arriv-l-t-dernier-est-dj-sur-le-point-de-quitter-le-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016334/412873/1200-L-bara-une-recrue-arriv-l-t-dernier-est-dj-sur-le-point-de-quitter-le-club.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
