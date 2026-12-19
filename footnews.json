@@ -293,7 +293,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -354,7 +354,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -520,7 +520,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -597,67 +597,6 @@
     "quality_score": 92
   },
   {
-    "slug": "09f935ac529fb418",
-    "title": "Real Madrid : la réponse sans pitié de José Mourinho aux envies de départ d’Endrick !",
-    "summary": "Alors qu’Endrick ne cache plus ses envies de départ pour retrouver du temps de jeu, José Mourinho a répondu avec une fermeté désarmante ce samedi matin en conférence de presse. Le feuilleton Endrick (…)",
-    "summary_short": "Alors qu’Endrick ne cache plus ses envies de départ pour retrouver du temps de jeu, José Mourinho a répondu avec une fermeté désarmante ce samedi matin en conférence de presse. Le feuilleton Endrick (…)",
-    "content": "Alors qu’Endrick ne cache plus ses envies de départ pour retrouver du temps de jeu, José Mourinho a répondu avec une fermeté désarmante ce samedi matin en conférence de presse. Le feuilleton Endrick (…)",
-    "paragraphs": [
-      "Alors qu’Endrick ne cache plus ses envies de départ pour retrouver du temps de jeu, José Mourinho a répondu avec une fermeté désarmante ce samedi matin en conférence de presse. Le feuilleton Endrick (…)"
-    ],
-    "key_points": [
-      "Alors qu’Endrick ne cache plus ses envies de départ pour retrouver du temps de jeu, José Mourinho a répondu avec une fermeté désarmante ce samedi matin en conférence de presse."
-    ],
-    "telegram_summary": "Alors qu’Endrick ne cache plus ses envies de départ pour retrouver du temps de jeu, José Mourinho a répondu avec une fermeté désarmante ce samedi matin en conférence de presse. Le feuilleton Endrick (…)",
-    "link": "https://www.footmercato.net/a4932966846904900087-real-madrid-la-reponse-sans-pitie-de-jose-mourinho-aux-envies-de-depart-dendrick",
-    "source_url": "https://www.footmercato.net/a4932966846904900087-real-madrid-la-reponse-sans-pitie-de-jose-mourinho-aux-envies-de-depart-dendrick",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09f935ac529fb418",
-    "published": "2026-12-19T09:58:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.308,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "2a73062a0e048679",
     "title": "Milan AC-Côme : les compositions probables de cette affiche de Serie A entre deux prétendants aux places européennes",
     "summary": "À l'occasion de la 16ème journée de Serie A, le Milan AC et Côme se retrouvent pour un alléchant duel avant la trêve hivernale. Les Rossoneri, 3èmes, espèrent reprendre leur marche en avant après avoir été accrochés à Naples, tandis que Côme entend poursuivre sa belle saison et se rapprocher encore davantage du podium.",
@@ -692,40 +631,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "6350dca99e2a110e",
-    "title": "Coupe de France : Châteaubriant - Stade Brestois : les compos probables",
-    "summary": "Les compos probables du match entre Châteaubriant et le Stade Brestois (32es de finale en Coupe de France) (FT) Le Stade Brestois affrontera Châteaubriant, une équipe de National 1, samedi 19…",
-    "summary_short": "Les compos probables du match entre Châteaubriant et le Stade Brestois (32es de finale en Coupe de France) (FT) Le Stade Brestois affrontera Châteaubriant, une équipe de National 1, samedi 19…",
-    "content": "Les compos probables du match entre Châteaubriant et le Stade Brestois (32es de finale en Coupe de France) (FT) Le Stade Brestois affrontera Châteaubriant, une équipe de National 1, samedi 19…",
-    "paragraphs": [
-      "Les compos probables du match entre Châteaubriant et le Stade Brestois (32es de finale en Coupe de France) (FT) Le Stade Brestois affrontera Châteaubriant, une équipe de National 1, samedi 19…"
-    ],
-    "key_points": [
-      "Les compos probables du match entre Châteaubriant et le Stade Brestois (32es de finale en Coupe de France) (FT) Le Stade Brestois affrontera Châteaubriant, une équipe de National 1, samedi 19…"
-    ],
-    "telegram_summary": "Les compos probables du match entre Châteaubriant et le Stade Brestois (32es de finale en Coupe de France) (FT) Le Stade Brestois affrontera Châteaubriant, une équipe de National 1, samedi 19…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-chateaubriant-stade-brestois-les-compos-probables-549672.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-chateaubriant-stade-brestois-les-compos-probables-549672.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6350dca99e2a110e",
-    "published": "2026-12-19T09:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261017233404-3682.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261017233404-3682.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "a483e1c9ec23f8d6",
@@ -1180,7 +1085,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1242,7 +1147,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1337,7 +1242,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T14:07:08+00:00",
+    "published": "2026-12-19T14:35:14+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1354,6 +1259,75 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "74eabfd88b582646",
+    "title": "Tottenham : Roberto De Zerbi allume lourdement Richarlison",
+    "summary": "Porté disparu des terrains de Premier League depuis le 22 août dernier, Richarlison traverse un véritable cauchemar du côté de Tottenham. Meilleur buteur des Spurs la saison passée avec 12 (…)",
+    "summary_short": "Porté disparu des terrains de Premier League depuis le 22 août dernier, Richarlison traverse un véritable cauchemar du côté de Tottenham. Meilleur buteur des Spurs la saison passée avec 12 (…)",
+    "content": "Porté disparu des terrains de Premier League depuis le 22 août dernier, Richarlison traverse un véritable cauchemar du côté de Tottenham. Meilleur buteur des Spurs la saison passée avec 12 (…)",
+    "paragraphs": [
+      "Porté disparu des terrains de Premier League depuis le 22 août dernier, Richarlison traverse un véritable cauchemar du côté de Tottenham. Meilleur buteur des Spurs la saison passée avec 12 (…)"
+    ],
+    "key_points": [
+      "Porté disparu des terrains de Premier League depuis le 22 août dernier, Richarlison traverse un véritable cauchemar du côté de Tottenham.",
+      "Meilleur buteur des Spurs la saison passée avec 12 (…)"
+    ],
+    "telegram_summary": "Porté disparu des terrains de Premier League depuis le 22 août dernier, Richarlison traverse un véritable cauchemar du côté de Tottenham. Meilleur buteur des Spurs la saison passée avec 12 (…)",
+    "link": "https://www.footmercato.net/a6302924585016358941-tottenham-roberto-de-zerbi-allume-lourdement-richarlison",
+    "source_url": "https://www.footmercato.net/a6302924585016358941-tottenham-roberto-de-zerbi-allume-lourdement-richarlison",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74eabfd88b582646",
+    "published": "2026-12-19T14:22:27+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-6a0cccaf72a1b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-6a0cccaf72a1b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1df63e3a7bd92f14",
+    "title": "Mercato OL : Nicolas Tagliafico aurait trouvé un accord de principe avec un club argentin",
+    "summary": "Selon la presse argentine, le latéral gauche de l'OL, Nicolas Tagliafico, en fin de contrat en juin prochain, aurait trouvé un accord de principe avec River Plate.",
+    "summary_short": "Selon la presse argentine, le latéral gauche de l'OL, Nicolas Tagliafico, en fin de contrat en juin prochain, aurait trouvé un accord de principe avec River Plate.",
+    "content": "Selon la presse argentine, le latéral gauche de l'OL, Nicolas Tagliafico, en fin de contrat en juin prochain, aurait trouvé un accord de principe avec River Plate.",
+    "paragraphs": [
+      "Selon la presse argentine, le latéral gauche de l'OL, Nicolas Tagliafico, en fin de contrat en juin prochain, aurait trouvé un accord de principe avec River Plate."
+    ],
+    "key_points": [
+      "Selon la presse argentine, le latéral gauche de l'OL, Nicolas Tagliafico, en fin de contrat en juin prochain, aurait trouvé un accord de principe avec River Plate."
+    ],
+    "telegram_summary": "Selon la presse argentine, le latéral gauche de l'OL, Nicolas Tagliafico, en fin de contrat en juin prochain, aurait trouvé un accord de principe avec River Plate.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-nicolas-tagliafico-aurait-trouve-un-accord-de-principe-avec-un-club-argentin-549697.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-nicolas-tagliafico-aurait-trouve-un-accord-de-principe-avec-un-club-argentin-549697.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1df63e3a7bd92f14",
+    "published": "2026-12-19T14:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251117131436-5163.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251117131436-5163.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a5be56ca9a1aad25",
@@ -1542,13 +1516,71 @@
         "UEFA Europa League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "c8101a0c67b7a277",
+    "title": "Manchester United : Rashford, retour à la case départ",
+    "summary": "Relancé par une saison réussie au FC Barcelone, Marcus Rashford est retombé dans le marasme de Manchester United. Entre les r&eac...",
+    "summary_short": "Relancé par une saison réussie au FC Barcelone, Marcus Rashford est retombé dans le marasme de Manchester United. Entre les r&eac...",
+    "content": "Relancé par une saison réussie au FC Barcelone, Marcus Rashford est retombé dans le marasme de Manchester United. Entre les r&eac...",
+    "paragraphs": [
+      "Relancé par une saison réussie au FC Barcelone, Marcus Rashford est retombé dans le marasme de Manchester United. Entre les r&eac..."
+    ],
+    "key_points": [
+      "Relancé par une saison réussie au FC Barcelone, Marcus Rashford est retombé dans le marasme de Manchester United."
+    ],
+    "telegram_summary": "Relancé par une saison réussie au FC Barcelone, Marcus Rashford est retombé dans le marasme de Manchester United. Entre les r&eac...",
+    "link": "https://m.maxifoot.fr/football/article-66915.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66915.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8101a0c67b7a277",
+    "published": "2026-12-19T13:44:01+00:00",
+    "image": "https://photo.maxifoot.fr/manchest-utd-rashford-41.jpg",
+    "source_image": "https://photo.maxifoot.fr/manchest-utd-rashford-41.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.2,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "269404e08db8e0e6",
@@ -1916,7 +1948,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2009,7 +2041,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T14:10:24.440629+00:00"
+      "checked_at": "2026-12-19T14:40:36.737343+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2291,39 +2323,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "012c3a85aef52146",
-    "title": "L’AC Milan refuse d’entrer en guerre avec le Real, l’attitude étrange du Barça dans le dossier Haaland",
-    "summary": "Le Real Madrid ne bouge pas pour Endrick, la stratégie du Barça avec Erling Haaland, le rêve saoudien de Watkins vire an cauchemar, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "summary_short": "Le Real Madrid ne bouge pas pour Endrick, la stratégie du Barça avec Erling Haaland, le rêve saoudien de Watkins vire an cauchemar, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "content": "Le Real Madrid ne bouge pas pour Endrick, la stratégie du Barça avec Erling Haaland, le rêve saoudien de Watkins vire an cauchemar, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "paragraphs": [
-      "Le Real Madrid ne bouge pas pour Endrick, la stratégie du Barça avec Erling Haaland, le rêve saoudien de Watkins vire an cauchemar, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
-    ],
-    "key_points": [
-      "Le Real Madrid ne bouge pas pour Endrick, la stratégie du Barça avec Erling Haaland, le rêve saoudien de Watkins vire an cauchemar, retrouvez dans votre revue de presse Foot Mercato les dernières (…)"
-    ],
-    "telegram_summary": "Le Real Madrid ne bouge pas pour Endrick, la stratégie du Barça avec Erling Haaland, le rêve saoudien de Watkins vire an cauchemar, retrouvez dans votre revue de presse Foot Mercato les dernières (…)",
-    "link": "https://www.footmercato.net/a7013948660690515957-lac-milan-refuse-dentrer-en-guerre-avec-le-real-lattitude-etrange-du-barca-dans-le-dossier-haaland",
-    "source_url": "https://www.footmercato.net/a7013948660690515957-lac-milan-refuse-dentrer-en-guerre-avec-le-real-lattitude-etrange-du-barca-dans-le-dossier-haaland",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=012c3a85aef52146",
-    "published": "2026-12-19T10:31:23+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b26571bb76ab.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rvp-6b26571bb76ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
