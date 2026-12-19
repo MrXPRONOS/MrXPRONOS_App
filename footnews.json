@@ -123,7 +123,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T11:40:13.941307+00:00"
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -252,7 +252,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T11:40:13.941307+00:00"
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -510,41 +510,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "cfa8e4c1e304b2a2",
-    "title": "Mercato - OM : cinq joueurs libres de renom qui pourraient faire du bien à Genesio",
-    "summary": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
-    "summary_short": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
-    "content": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
-    "paragraphs": [
-      "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens."
-    ],
-    "key_points": [
-      "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille.",
-      "Voici cinq joueurs qui pourraient faire du bien aux Olympiens."
-    ],
-    "telegram_summary": "Le Mercato hivernal et l'arrivée de joueurs libres n'est pas encore totalement écartée du côté de l'Olympique de Marseille. Voici cinq joueurs qui pourraient faire du bien aux Olympiens.",
-    "link": "https://www.onzemondial.com/transferts/mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-a-genesio-1016022",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-a-genesio-1016022",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cfa8e4c1e304b2a2",
-    "published": "2026-12-19T06:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016022/412796/1200-L-mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-genesio.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016022/412796/1200-L-mercato-om-cinq-joueurs-libres-de-renom-qui-pourraient-faire-du-bien-genesio.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "8b5e2c5691c93c18",
@@ -923,7 +888,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T11:40:13.941307+00:00"
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -985,7 +950,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T11:40:13.941307+00:00"
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1065,6 +1030,108 @@
     "quality_score": 83
   },
   {
+    "slug": "a4c2e98d0cab29e1",
+    "title": "Plymouth give Cleverley permission for Rosenborg talks",
+    "summary": "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg.",
+    "summary_short": "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg.",
+    "content": "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg.",
+    "paragraphs": [
+      "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg."
+    ],
+    "key_points": [
+      "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg."
+    ],
+    "telegram_summary": "Plymouth Argyle confirm boss Tom Cleverley is in talks with Norwegian club Rosenborg.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c98r7r5pdrejo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a4c2e98d0cab29e1",
+    "published": "2026-12-19T11:51:31+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d789/live/12522b60-fb26-11f1-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-19T11:46:05+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "0bafb11bebec4185",
+    "title": "Door 'even more closed' on Endrick exit - Mourinho",
+    "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+    "summary_short": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+    "content": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+    "paragraphs": [
+      "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart."
+    ],
+    "key_points": [
+      "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart."
+    ],
+    "telegram_summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0bafb11bebec4185",
+    "published": "2026-12-19T11:42:40+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7f69/live/1e3fde30-fb9f-11f1-884f-fddda5f6509e.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "062817ed2cffa3b3",
     "title": "OL : la sortie cash de Rémi Himbert sur ses premières difficultés",
     "summary": "La saison passée, Rémi Himbert avait été l’un des rayons de soleil de la saison de l’OL. Sorti de nulle part, le talent de la génération 2008 avait été lancé par Paulo Fonseca par une titularisation (…)",
@@ -1100,38 +1167,62 @@
     "quality_score": 92
   },
   {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "slug": "72833557d0ebbcfb",
+    "title": "PSG : Luis Enrique n'écarte pas une très grosse décision pour Ndjantou",
+    "summary": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est une nouvelle fois exprimé sur Quentin Ndjantou avant le match de Coupe de France contre Saint-Pierre Milizac. Il n'écarte pas un changement pour sa pépite.",
+    "summary_short": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est une nouvelle fois exprimé sur Quentin Ndjantou avant le match de Coupe de France contre Saint-Pierre Milizac. Il n'écarte pas un changement pour sa pépite.",
+    "content": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est une nouvelle fois exprimé sur Quentin Ndjantou avant le match de Coupe de France contre Saint-Pierre Milizac. Il n'écarte pas un changement pour sa pépite.",
     "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+      "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est une nouvelle fois exprimé sur Quentin Ndjantou avant le match de Coupe de France contre Saint-Pierre Milizac. Il n'écarte pas un changement pour sa pépite."
     ],
     "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+      "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est une nouvelle fois exprimé sur Quentin Ndjantou avant le match de Coupe de France contre Saint-Pierre Milizac.",
+      "Il n'écarte pas un changement pour sa pépite."
     ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T11:35:43+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "telegram_summary": "Luis Enrique, l'entraîneur du Paris Saint-Germain, s'est une nouvelle fois exprimé sur Quentin Ndjantou avant le match de Coupe de France contre Saint-Pierre Milizac. Il n'écarte pas un changement pour sa pépite.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-luis-enrique-necarte-pas-une-tres-grosse-decision-pour-ndjantou-1016208",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-luis-enrique-necarte-pas-une-tres-grosse-decision-pour-ndjantou-1016208",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=72833557d0ebbcfb",
+    "published": "2026-12-19T11:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016208/412843/1200-L-psg-luis-enrique-n-carte-pas-une-trs-grosse-dcision-pour-ndjantou.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016208/412843/1200-L-psg-luis-enrique-n-carte-pas-une-trs-grosse-dcision-pour-ndjantou.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
+    },
     "quality_sources": [
-      "Franceinfo"
+      "Onze Mondial",
+      "ESPN"
     ],
-    "quality_score": 82
+    "quality_score": 88
   },
   {
     "slug": "c6453b4992cee7a9",
@@ -1803,7 +1894,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T11:40:13.941307+00:00"
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2035,7 +2126,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T11:40:13.941307+00:00"
+      "checked_at": "2026-12-19T11:54:15.187185+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2180,74 +2271,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "0d42a23581991d6e",
-    "title": "OM : Jorge Sampaoli dément fermement les révélations de L'Équipe sur Pablo Longoria et décide de saisir la justice",
-    "summary": "Jorge Sampaoli engage des poursuites judiciaires contre L'Équipe à cause d'un article stipulant qu'il fumait \"un petit pétou\" de temps en temps avec Pablo Longoria.",
-    "summary_short": "Jorge Sampaoli engage des poursuites judiciaires contre L'Équipe à cause d'un article stipulant qu'il fumait \"un petit pétou\" de temps en temps avec Pablo Longoria.",
-    "content": "Jorge Sampaoli engage des poursuites judiciaires contre L'Équipe à cause d'un article stipulant qu'il fumait \"un petit pétou\" de temps en temps avec Pablo Longoria.",
-    "paragraphs": [
-      "Jorge Sampaoli engage des poursuites judiciaires contre L'Équipe à cause d'un article stipulant qu'il fumait \"un petit pétou\" de temps en temps avec Pablo Longoria."
-    ],
-    "key_points": [
-      "Jorge Sampaoli engage des poursuites judiciaires contre L'Équipe à cause d'un article stipulant qu'il fumait \"un petit pétou\" de temps en temps avec Pablo Longoria."
-    ],
-    "telegram_summary": "Jorge Sampaoli engage des poursuites judiciaires contre L'Équipe à cause d'un article stipulant qu'il fumait \"un petit pétou\" de temps en temps avec Pablo Longoria.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-jorge-sampaoli-dement-fermement-les-revelations-de-l-equipe-sur-pablo-longoria-et-decide-de-saisir-la-justice-549666.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-jorge-sampaoli-dement-fermement-les-revelations-de-l-equipe-sur-pablo-longoria-et-decide-de-saisir-la-justice-549666.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d42a23581991d6e",
-    "published": "2026-12-19T08:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220214170612-3392.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220214170612-3392.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b0a4576da5233d41",
-    "title": "Mercato - PSG : une solution déjà trouvée pour Chevalier cet hiver ?",
-    "summary": "Lucas Chevalier, le gardien du Paris Saint-Germain, va jouer son premier match depuis près d'un an ce samedi soir (21h) contre Saint-Pierre Milizac. De quoi rebattre les cartes cet hiver ?",
-    "summary_short": "Lucas Chevalier, le gardien du Paris Saint-Germain, va jouer son premier match depuis près d'un an ce samedi soir (21h) contre Saint-Pierre Milizac. De quoi rebattre les cartes cet hiver ?",
-    "content": "Lucas Chevalier, le gardien du Paris Saint-Germain, va jouer son premier match depuis près d'un an ce samedi soir (21h) contre Saint-Pierre Milizac. De quoi rebattre les cartes cet hiver ?",
-    "paragraphs": [
-      "Lucas Chevalier, le gardien du Paris Saint-Germain, va jouer son premier match depuis près d'un an ce samedi soir (21h) contre Saint-Pierre Milizac. De quoi rebattre les cartes cet hiver ?"
-    ],
-    "key_points": [
-      "Lucas Chevalier, le gardien du Paris Saint-Germain, va jouer son premier match depuis près d'un an ce samedi soir (21h) contre Saint-Pierre Milizac.",
-      "De quoi rebattre les cartes cet hiver ?"
-    ],
-    "telegram_summary": "Lucas Chevalier, le gardien du Paris Saint-Germain, va jouer son premier match depuis près d'un an ce samedi soir (21h) contre Saint-Pierre Milizac. De quoi rebattre les cartes cet hiver ?",
-    "link": "https://www.onzemondial.com/transferts/mercato-psg-une-solution-deja-trouvee-pour-chevalier-cet-hiver-1016176",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-psg-une-solution-deja-trouvee-pour-chevalier-cet-hiver-1016176",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b0a4576da5233d41",
-    "published": "2026-12-19T08:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016176/412837/1200-L-mercato-psg-une-solution-dj-trouve-pour-chevalier-cet-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016176/412837/1200-L-mercato-psg-une-solution-dj-trouve-pour-chevalier-cet-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
