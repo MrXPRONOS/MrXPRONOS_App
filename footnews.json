@@ -441,7 +441,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T07:40:40.606383+00:00"
+      "checked_at": "2026-12-19T08:10:42.071225+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -580,40 +580,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e64351e827831074",
-    "title": "OM : \"Des néonazis ont sali notre stade\" : la colère du maire de Marseille, Benoît Payan, après les sanctions de l'UEFA",
-    "summary": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
-    "summary_short": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
-    "content": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
-    "paragraphs": [
-      "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…"
-    ],
-    "key_points": [
-      "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…"
-    ],
-    "telegram_summary": "Sur son compte X, le maire de Marseille, Benoît Payan, a réagi aux sanctions infligées par l'UEFA à l'OM suite aux lourds incidents en marge du match de Ligue Europa face au Levski Sofia, le 26…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-des-neonazis-ont-sali-notre-stade-la-colere-du-maire-de-marseille-benoit-payan-apres-les-sanctions-de-l-uefa-549630.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-des-neonazis-ont-sali-notre-stade-la-colere-du-maire-de-marseille-benoit-payan-apres-les-sanctions-de-l-uefa-549630.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e64351e827831074",
-    "published": "2026-12-18T18:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240709202501-8407.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240709202501-8407.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 5,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
@@ -960,7 +926,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T07:40:40.606383+00:00"
+      "checked_at": "2026-12-19T08:10:42.071225+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1022,7 +988,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T07:40:40.606383+00:00"
+      "checked_at": "2026-12-19T08:10:42.071225+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1102,6 +1068,177 @@
     "quality_score": 83
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-19T08:07:49+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "fefad8f503728d7f",
+    "title": "Top Déclarations : Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United...",
+    "summary": "Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United, Mendes crie à l'injusti...",
+    "summary_short": "Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United, Mendes crie à l'injusti...",
+    "content": "Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United, Mendes crie à l'injusti...",
+    "paragraphs": [
+      "Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United, Mendes crie à l'injusti..."
+    ],
+    "key_points": [
+      "Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United, Mendes crie à l'injusti..."
+    ],
+    "telegram_summary": "Bastien accable Turpin, Benatia dézingue Greenwood, Evra souhaite la relégation de Manchester United, Mendes crie à l'injusti...",
+    "link": "https://m.maxifoot.fr/football/article-66910.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66910.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fefad8f503728d7f",
+    "published": "2026-12-19T07:57:43+00:00",
+    "image": "https://photo.maxifoot.fr/benoit-bastien-clement-turpin-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/benoit-bastien-clement-turpin-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "485e5cee0a0b346d",
+    "title": "OM : privé de ses fans, le Vélodrome va pourtant accueillir les supporters d’Anderlecht",
+    "summary": "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière. Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)",
+    "summary_short": "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière. Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)",
+    "content": "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière. Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)",
+    "paragraphs": [
+      "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière. Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)"
+    ],
+    "key_points": [
+      "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière.",
+      "Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)"
+    ],
+    "telegram_summary": "C’est une décision qui risque d’ajouter de l’huile sur le feu du côté de la Canebière. Alors que l’Olympique de Marseille, actuellement 24e de la phase de ligue en Ligue Europa, traverse une période (…)",
+    "link": "https://www.footmercato.net/a6807063334872703080-om-prive-de-ses-fans-le-velodrome-va-pourtant-accueillir-les-supporters-danderlecht",
+    "source_url": "https://www.footmercato.net/a6807063334872703080-om-prive-de-ses-fans-le-velodrome-va-pourtant-accueillir-les-supporters-danderlecht",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=485e5cee0a0b346d",
+    "published": "2026-12-19T07:57:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/orange-velodrome.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/orange-velodrome.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "aaef6012f51345aa",
+    "title": "Levski Sofia : Le club bulgare contre-attaque après les sanctions de l'UEFA et conteste le résultat du match face à l'OM",
+    "summary": "Après avoir été sanctionné par l'UEFA, le Levski Sofia n'a pas l'intention d'en rester là.",
+    "summary_short": "Après avoir été sanctionné par l'UEFA, le Levski Sofia n'a pas l'intention d'en rester là.",
+    "content": "Après avoir été sanctionné par l'UEFA, le Levski Sofia n'a pas l'intention d'en rester là.",
+    "paragraphs": [
+      "Après avoir été sanctionné par l'UEFA, le Levski Sofia n'a pas l'intention d'en rester là."
+    ],
+    "key_points": [
+      "Après avoir été sanctionné par l'UEFA, le Levski Sofia n'a pas l'intention d'en rester là."
+    ],
+    "telegram_summary": "Après avoir été sanctionné par l'UEFA, le Levski Sofia n'a pas l'intention d'en rester là.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-levski-sofia-le-club-bulgare-contre-attaque-apres-les-sanctions-de-l-uefa-et-conteste-le-resultat-du-match-face-a-l-om-549665.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-levski-sofia-le-club-bulgare-contre-attaque-apres-les-sanctions-de-l-uefa-et-conteste-le-resultat-du-match-face-a-l-om-549665.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aaef6012f51345aa",
+    "published": "2026-12-19T07:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-8082.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "58ccd617fb6573b0",
+    "title": "Fernandez v Cherki - Man City's revolving door at number 10",
+    "summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+    "summary_short": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+    "content": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+    "paragraphs": [
+      "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki."
+    ],
+    "key_points": [
+      "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki."
+    ],
+    "telegram_summary": "BBC Sport analyses the evolution of Manchester City’s midfield, focusing on the differing profiles of Enzo Fernandez and Rayan Cherki.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmgrevlzevzwo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58ccd617fb6573b0",
+    "published": "2026-12-19T07:39:44+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3ebe/live/1be53bb0-faf7-11f1-80c4-a99833a66197.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "5448c201ce0471bc",
     "title": "Muller helps Vancouver Whitecaps win first MLS Cup",
     "summary": "Former Germany forward Thomas Muller helps Vancouver Whitecaps claim their first MLS Cup with a 1-0 win against New England Revolution.",
@@ -1134,40 +1271,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T07:31:43+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "5114d788d56fa2e0",
@@ -1390,7 +1493,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T07:40:40.606383+00:00"
+      "checked_at": "2026-12-19T08:10:42.071225+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1983,7 +2086,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T07:40:40.606383+00:00"
+      "checked_at": "2026-12-19T08:10:42.071225+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2128,108 +2231,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "c1a05bf60951af6d",
-    "title": "Coupe de France : le FC Versailles et l’Aviron bayonnais créent l’exploit, vainqueurs de Nantes et d’Angers",
-    "summary": "Deux grosses surprises en Coupe de France !",
-    "summary_short": "Deux grosses surprises en Coupe de France !",
-    "content": "Deux grosses surprises en Coupe de France !",
-    "paragraphs": [
-      "Deux grosses surprises en Coupe de France !"
-    ],
-    "key_points": [
-      "Deux grosses surprises en Coupe de France !"
-    ],
-    "telegram_summary": "Deux grosses surprises en Coupe de France !",
-    "link": "https://www.sofoot.com/breves/coupe-de-france-le-fc-versailles-et-laviron-bayonnais-creent-lexploit-vainqueurs-de-nantes-et-angers",
-    "source_url": "https://www.sofoot.com/breves/coupe-de-france-le-fc-versailles-et-laviron-bayonnais-creent-lexploit-vainqueurs-de-nantes-et-angers",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1a05bf60951af6d",
-    "published": "2026-12-18T21:43:40+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18224311/15613822.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/18224311/15613822.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "4e7bd51a731174d5",
-    "title": "Coupe de France : Une équipe de Ligue 1 giflée et éliminée dès les 32èmes de finale, le FC Nantes prend la porte, le FC Lorient et le RC Strasbourg assurent",
-    "summary": "Le résumé des matches Aviron Bayonnais - Angers SCO, Clermont Foot 63 - Red Star FC 93, US Oberlauterbach - RC Strasbourg, Stade Bordelais - FC Lorient et FC Versailles - FC Nantes (32ème de finale…",
-    "summary_short": "Le résumé des matches Aviron Bayonnais - Angers SCO, Clermont Foot 63 - Red Star FC 93, US Oberlauterbach - RC Strasbourg, Stade Bordelais - FC Lorient et FC Versailles - FC Nantes (32ème de finale…",
-    "content": "Le résumé des matches Aviron Bayonnais - Angers SCO, Clermont Foot 63 - Red Star FC 93, US Oberlauterbach - RC Strasbourg, Stade Bordelais - FC Lorient et FC Versailles - FC Nantes (32ème de finale…",
-    "paragraphs": [
-      "Le résumé des matches Aviron Bayonnais - Angers SCO, Clermont Foot 63 - Red Star FC 93, US Oberlauterbach - RC Strasbourg, Stade Bordelais - FC Lorient et FC Versailles - FC Nantes (32ème de finale…"
-    ],
-    "key_points": [
-      "Le résumé des matches Aviron Bayonnais - Angers SCO, Clermont Foot 63 - Red Star FC 93, US Oberlauterbach - RC Strasbourg, Stade Bordelais - FC Lorient et FC Versailles - FC Nantes (32ème de finale…"
-    ],
-    "telegram_summary": "Le résumé des matches Aviron Bayonnais - Angers SCO, Clermont Foot 63 - Red Star FC 93, US Oberlauterbach - RC Strasbourg, Stade Bordelais - FC Lorient et FC Versailles - FC Nantes (32ème de finale…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-une-equipe-de-ligue-1-giflee-et-eliminee-des-les-32emes-de-finale-le-fc-nantes-prend-la-porte-le-fc-lorient-et-le-rc-strasbourg-assurent-549644.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-une-equipe-de-ligue-1-giflee-et-eliminee-des-les-32emes-de-finale-le-fc-nantes-prend-la-porte-le-fc-lorient-et-le-rc-strasbourg-assurent-549644.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4e7bd51a731174d5",
-    "published": "2026-12-18T21:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261218223033-9229.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261218223033-9229.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ecc3e837e9264fff",
-    "title": "Coupe de France : Strasbourg et Lorient sans trembler, Nantes s’effondre à Versailles, Angers éliminé… les résultats du multiplex",
-    "summary": "Après les résultats de 18h, une nouvelle vague de résultats est connue à l’issue du multiplex de la soirée. Le RC Strasbourg et le FC Lorient ont fait respecter la hiérarchie, tandis que le FC Nantes et Angers sont passés à la trappe.",
-    "summary_short": "Après les résultats de 18h, une nouvelle vague de résultats est connue à l’issue du multiplex de la soirée. Le RC Strasbourg et le FC Lorient ont fait respecter la hiérarchie, tandis que le FC Nantes et Angers sont passés à la trappe.",
-    "content": "Après les résultats de 18h, une nouvelle vague de résultats est connue à l’issue du multiplex de la soirée. Le RC Strasbourg et le FC Lorient ont fait respecter la hiérarchie, tandis que le FC Nantes et Angers sont passés à la trappe.",
-    "paragraphs": [
-      "Après les résultats de 18h, une nouvelle vague de résultats est connue à l’issue du multiplex de la soirée. Le RC Strasbourg et le FC Lorient ont fait respecter la hiérarchie, tandis que le FC Nantes et Angers sont passés à la trappe."
-    ],
-    "key_points": [
-      "Après les résultats de 18h, une nouvelle vague de résultats est connue à l’issue du multiplex de la soirée.",
-      "Le RC Strasbourg et le FC Lorient ont fait respecter la hiérarchie, tandis que le FC Nantes et Angers sont passés à la trappe."
-    ],
-    "telegram_summary": "Après les résultats de 18h, une nouvelle vague de résultats est connue à l’issue du multiplex de la soirée. Le RC Strasbourg et le FC Lorient ont fait respecter la hiérarchie, tandis que le FC Nantes et Angers sont passés à la trappe.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france--strasbourg-et-lorient-sans-trembler--nantes-s-effondre-a-versailles--angers-elimine-les-resultats-du-multiplex-1016160",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france--strasbourg-et-lorient-sans-trembler--nantes-s-effondre-a-versailles--angers-elimine-les-resultats-du-multiplex-1016160",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ecc3e837e9264fff",
-    "published": "2026-12-18T21:39:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016160/412833/1200-L-coupe-de-france-strasbourg-et-lorient-sans-trembler-nantes-seffondre-versailles-angers-limin-les-rsultats-du-multiplex.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016160/412833/1200-L-coupe-de-france-strasbourg-et-lorient-sans-trembler-nantes-seffondre-versailles-angers-limin-les-rsultats-du-multiplex.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
