@@ -1,5 +1,103 @@
 [
   {
+    "slug": "04348acaf58fc306",
+    "title": "Cinq départs et un mercato XXL en préparation… Manchester United prépare une énorme révolution !",
+    "summary": "Menacé par une relégation historique, Manchester United n’a plus le droit à l’erreur. À l’approche du mercato hivernal, les Red Devils préparent plusieurs ajustements pour tenter de sauver une saison (…)",
+    "summary_short": "Menacé par une relégation historique, Manchester United n’a plus le droit à l’erreur. À l’approche du mercato hivernal, les Red Devils préparent plusieurs ajustements pour tenter de sauver une saison (…)",
+    "content": "Menacé par une relégation historique, Manchester United n’a plus le droit à l’erreur. À l’approche du mercato hivernal, les Red Devils préparent plusieurs ajustements pour tenter de sauver une saison (…)",
+    "paragraphs": [
+      "Menacé par une relégation historique, Manchester United n’a plus le droit à l’erreur. À l’approche du mercato hivernal, les Red Devils préparent plusieurs ajustements pour tenter de sauver une saison (…)"
+    ],
+    "key_points": [
+      "Menacé par une relégation historique, Manchester United n’a plus le droit à l’erreur.",
+      "À l’approche du mercato hivernal, les Red Devils préparent plusieurs ajustements pour tenter de sauver une saison (…)"
+    ],
+    "telegram_summary": "Menacé par une relégation historique, Manchester United n’a plus le droit à l’erreur. À l’approche du mercato hivernal, les Red Devils préparent plusieurs ajustements pour tenter de sauver une saison (…)",
+    "link": "https://www.footmercato.net/a7914413743242122609-cinq-departs-et-un-mercato-xxl-en-preparation-manchester-united-prepare-une-enorme-revolution",
+    "source_url": "https://www.footmercato.net/a7914413743242122609-cinq-departs-et-un-mercato-xxl-en-preparation-manchester-united-prepare-une-enorme-revolution",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=04348acaf58fc306",
+    "published": "2026-12-19T12:59:35+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834279-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "408b16a519d9bd48",
+    "title": "Real Madrid : le groupe convoqué pour le déplacement à La Corogne avec Endrick",
+    "summary": "Le Real Madrid a communiqué la liste des joueurs retenus pour affronter le Deportivo La Corogne ce dimanche. José Mourinho pourra notamment s’appuyer sur un groupe fourni dans toutes les lignes, avec (…)",
+    "summary_short": "Le Real Madrid a communiqué la liste des joueurs retenus pour affronter le Deportivo La Corogne ce dimanche. José Mourinho pourra notamment s’appuyer sur un groupe fourni dans toutes les lignes, avec (…)",
+    "content": "Le Real Madrid a communiqué la liste des joueurs retenus pour affronter le Deportivo La Corogne ce dimanche. José Mourinho pourra notamment s’appuyer sur un groupe fourni dans toutes les lignes, avec (…)",
+    "paragraphs": [
+      "Le Real Madrid a communiqué la liste des joueurs retenus pour affronter le Deportivo La Corogne ce dimanche. José Mourinho pourra notamment s’appuyer sur un groupe fourni dans toutes les lignes, avec (…)"
+    ],
+    "key_points": [
+      "Le Real Madrid a communiqué la liste des joueurs retenus pour affronter le Deportivo La Corogne ce dimanche.",
+      "José Mourinho pourra notamment s’appuyer sur un groupe fourni dans toutes les lignes, avec (…)"
+    ],
+    "telegram_summary": "Le Real Madrid a communiqué la liste des joueurs retenus pour affronter le Deportivo La Corogne ce dimanche. José Mourinho pourra notamment s’appuyer sur un groupe fourni dans toutes les lignes, avec (…)",
+    "link": "https://www.footmercato.net/a8454560422337637310-real-madrid-le-groupe-convoque-pour-le-deplacement-a-la-corogne-avec-endrick",
+    "source_url": "https://www.footmercato.net/a8454560422337637310-real-madrid-le-groupe-convoque-pour-le-deplacement-a-la-corogne-avec-endrick",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=408b16a519d9bd48",
+    "published": "2026-12-19T12:52:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50826369",
+      "url": "https://www.espn.com/soccer/story/_/id/50826369/jose-mourinho-endrick-exiting-real-madrid",
+      "published": "2026-12-19T12:35:40Z",
+      "score": 0.2,
+      "matched_terms": [
+        "endrick",
+        "madrid",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Endrick"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "6d54419bc671f478",
     "title": "PSG : qui est Younes Idder, le jeune Titi qui gagne du terrain dans les plans de Luis Enrique ?",
     "summary": "Convoqué pour la deuxième fois dans le groupe professionnel, à l’occasion du déplacement face à la Saint-Pierre de Milizac en Coupe de France, Younes Idder poursuit son ascension au Paris (…)",
@@ -157,7 +255,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -286,7 +384,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -403,41 +501,6 @@
     "quality_score": 80
   },
   {
-    "slug": "f3cd5fcdfc6add7e",
-    "title": "Le LOSC réintègre Ethan Mbappé dans son groupe pour la Coupe de France",
-    "summary": "Fin de la mise à l’écart pour Ethan Mbappé au LOSC. Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)",
-    "summary_short": "Fin de la mise à l’écart pour Ethan Mbappé au LOSC. Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)",
-    "content": "Fin de la mise à l’écart pour Ethan Mbappé au LOSC. Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)",
-    "paragraphs": [
-      "Fin de la mise à l’écart pour Ethan Mbappé au LOSC. Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)"
-    ],
-    "key_points": [
-      "Fin de la mise à l’écart pour Ethan Mbappé au LOSC.",
-      "Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)"
-    ],
-    "telegram_summary": "Fin de la mise à l’écart pour Ethan Mbappé au LOSC. Sanctionné et privé du déplacement à Lorient le week-end dernier (défaite 0-2) en raison d’un manque d’implication à l’entraînement, le jeune milieu (…)",
-    "link": "https://www.footmercato.net/a5626915593064019528-le-losc-reintegre-ethan-mbappe-dans-son-groupe-pour-la-coupe-de-france",
-    "source_url": "https://www.footmercato.net/a5626915593064019528-le-losc-reintegre-ethan-mbappe-dans-son-groupe-pour-la-coupe-de-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3cd5fcdfc6add7e",
-    "published": "2026-12-19T08:52:43+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ethan-mbappe-losc.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ethan-mbappe-losc.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "f28d05991dd3ca1e",
     "title": "Liverpool-Tottenham : les compositions probables d'un choc anglais aux enjeux européens",
     "summary": "Anfield s'apprête à accueillir une affiche entre deux formations historiques du football britannique. Ce samedi, Liverpool et Tottenham se retrouvent pour le compte de la 16ème journée de Premier League.",
@@ -514,16 +577,16 @@
   {
     "slug": "c51ed7eaf0e67bb5",
     "title": "Coupe de France : Milizac - PSG : les compos probables",
-    "summary": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, samedi 19 décembre pour le compte des 32es de…",
-    "summary_short": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, samedi 19 décembre pour le compte des 32es de…",
-    "content": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, samedi 19 décembre pour le compte des 32es de…",
+    "summary": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, ce samedi 19 décembre pour le compte des 32es de…",
+    "summary_short": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, ce samedi 19 décembre pour le compte des 32es de…",
+    "content": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, ce samedi 19 décembre pour le compte des 32es de…",
     "paragraphs": [
-      "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, samedi 19 décembre pour le compte des 32es de…"
+      "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, ce samedi 19 décembre pour le compte des 32es de…"
     ],
     "key_points": [
-      "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, samedi 19 décembre pour le compte des 32es de…"
+      "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, ce samedi 19 décembre pour le compte des 32es de…"
     ],
-    "telegram_summary": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, samedi 19 décembre pour le compte des 32es de…",
+    "telegram_summary": "Les compos probables du match entre Milizac et le PSG (32es de finale en Coupe de France) (FT) Le PSG affrontera Milizac, une équipe de National 2, ce samedi 19 décembre pour le compte des 32es de…",
     "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-milizac-psg-les-compos-probables-549660.html",
     "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-milizac-psg-les-compos-probables-549660.html",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c51ed7eaf0e67bb5",
@@ -922,7 +985,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -984,7 +1047,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "Franceinfo",
@@ -1079,7 +1142,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-19T12:38:49+00:00",
+    "published": "2026-12-19T13:10:45+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1325,7 +1388,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1418,7 +1481,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2099,7 +2162,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-19T12:40:33.450544+00:00"
+      "checked_at": "2026-12-19T13:10:40.255378+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2210,40 +2273,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "0480b428db12daf1",
-    "title": "Humiliation à Versailles, but gag contre son camp… Nantes a vécu une soirée cauchemardesque en Coupe de France",
-    "summary": "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)",
-    "summary_short": "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)",
-    "content": "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)",
-    "paragraphs": [
-      "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)"
-    ],
-    "key_points": [
-      "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)"
-    ],
-    "telegram_summary": "Giflé par Versailles hier lors des 32es de finale de la Coupe de France (3-0), le FC Nantes a connu une terrible soirée, illustrée par l’erreur de son gardien Maxime Dupé.Sur le papier, Nantes faisait (…)",
-    "link": "https://www.footmercato.net/a6694833962187942144-humiliation-a-versailles-but-gag-contre-son-camp-nantes-a-vecu-une-soiree-cauchemardesque-en-coupe-de-france",
-    "source_url": "https://www.footmercato.net/a6694833962187942144-humiliation-a-versailles-but-gag-contre-son-camp-nantes-a-vecu-une-soiree-cauchemardesque-en-coupe-de-france",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0480b428db12daf1",
-    "published": "2026-12-19T08:54:02+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nantes-6b2645be87539.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nantes-6b2645be87539.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "52ff376c7eb1101c",
