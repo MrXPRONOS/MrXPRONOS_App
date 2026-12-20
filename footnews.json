@@ -1,5 +1,74 @@
 [
   {
+    "slug": "640eaa598d5028d3",
+    "title": "Mercato Lecce : Di Francesco s'en va (officiel)",
+    "summary": "Eusebio Di Francesco n'a pas résisté à la lourde défaite de son équipe contre l'Inter Milan (1-5), vendredi. Dans un communiqué publié ce dimanche, Le......",
+    "summary_short": "Eusebio Di Francesco n'a pas résisté à la lourde défaite de son équipe contre l'Inter Milan (1-5), vendredi. Dans un communiqué publié ce dimanche, Le......",
+    "content": "Eusebio Di Francesco n'a pas résisté à la lourde défaite de son équipe contre l'Inter Milan (1-5), vendredi. Dans un communiqué publié ce dimanche, Le......",
+    "paragraphs": [
+      "Eusebio Di Francesco n'a pas résisté à la lourde défaite de son équipe contre l'Inter Milan (1-5), vendredi. Dans un communiqué publié ce dimanche, Le......"
+    ],
+    "key_points": [
+      "Eusebio Di Francesco n'a pas résisté à la lourde défaite de son équipe contre l'Inter Milan (1-5), vendredi.",
+      "Dans un communiqué publié ce dimanche, Le......"
+    ],
+    "telegram_summary": "Eusebio Di Francesco n'a pas résisté à la lourde défaite de son équipe contre l'Inter Milan (1-5), vendredi. Dans un communiqué publié ce dimanche, Le......",
+    "link": "https://www.maxifoot.fr/lecce/di-francesco-s-en-va-officiel-foot-469999.htm",
+    "source_url": "https://www.maxifoot.fr/lecce/di-francesco-s-en-va-officiel-foot-469999.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=640eaa598d5028d3",
+    "published": "2026-12-20T13:41:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/469999.webp",
+    "source_image": "https://news.maxifoot.fr/amp/469999.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "81365dbee2f672cb",
+    "title": "Castanet - OM : les compositions officielles",
+    "summary": "Les 32es de finale de la Coupe de France se poursuivent à partir de 14h45, avec notamment l’entrée en lice de l’Olympique de Marseille, 2e de Ligue 1, en déplacement chez le club de Castanet-Tolosan, (…)",
+    "summary_short": "Les 32es de finale de la Coupe de France se poursuivent à partir de 14h45, avec notamment l’entrée en lice de l’Olympique de Marseille, 2e de Ligue 1, en déplacement chez le club de Castanet-Tolosan, (…)",
+    "content": "Les 32es de finale de la Coupe de France se poursuivent à partir de 14h45, avec notamment l’entrée en lice de l’Olympique de Marseille, 2e de Ligue 1, en déplacement chez le club de Castanet-Tolosan, (…)",
+    "paragraphs": [
+      "Les 32es de finale de la Coupe de France se poursuivent à partir de 14h45, avec notamment l’entrée en lice de l’Olympique de Marseille, 2e de Ligue 1, en déplacement chez le club de Castanet-Tolosan, (…)"
+    ],
+    "key_points": [
+      "Les 32es de finale de la Coupe de France se poursuivent à partir de 14h45, avec notamment l’entrée en lice de l’Olympique de Marseille, 2e de Ligue 1, en déplacement chez le club de Castanet-Tolosan, (…)"
+    ],
+    "telegram_summary": "Les 32es de finale de la Coupe de France se poursuivent à partir de 14h45, avec notamment l’entrée en lice de l’Olympique de Marseille, 2e de Ligue 1, en déplacement chez le club de Castanet-Tolosan, (…)",
+    "link": "https://www.footmercato.net/a7154435017500801876-castanet-om-les-compositions-officielles",
+    "source_url": "https://www.footmercato.net/a7154435017500801876-castanet-om-les-compositions-officielles",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=81365dbee2f672cb",
+    "published": "2026-12-20T13:18:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine297898-1920x1080-6aa46f3307644.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine297898-1920x1080-6aa46f3307644.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "d697196c59508045",
     "title": "Real Madrid : Endrick s’est fait une raison…",
     "summary": "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable. Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)",
@@ -55,7 +124,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -221,7 +290,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -496,7 +565,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -556,7 +625,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -888,6 +957,143 @@
     "quality_score": 83
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-20T13:40:39+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "35aeafd8853cb0bb",
+    "title": "Ex-OL : Afonso Moreira, après la période d'adaptation à Leverkusen, le déclic",
+    "summary": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
+    "summary_short": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
+    "content": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
+    "paragraphs": [
+      "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais."
+    ],
+    "key_points": [
+      "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais."
+    ],
+    "telegram_summary": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
+    "link": "https://www.onzemondial.com/bundesliga/ex-ol-afonso-moreira-apres-la-periode-dadaptation-a-leverkusen-le-declic-1016411",
+    "source_url": "https://www.onzemondial.com/bundesliga/ex-ol-afonso-moreira-apres-la-periode-dadaptation-a-leverkusen-le-declic-1016411",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35aeafd8853cb0bb",
+    "published": "2026-12-20T13:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016411/412892/1200-L-ex-ol-afonso-moreira-aprs-la-priode-d-adaptation-leverkusen-le-dclic.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016411/412892/1200-L-ex-ol-afonso-moreira-aprs-la-priode-d-adaptation-leverkusen-le-dclic.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "605740efc9db19b3",
+    "title": "OM : Bixente Lizarazu donne son avis sur les conséquences des sanctions de la DNCG et de l'UEFA sur la saison marseillaise",
+    "summary": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
+    "summary_short": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
+    "content": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
+    "paragraphs": [
+      "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM."
+    ],
+    "key_points": [
+      "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM."
+    ],
+    "telegram_summary": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bixente-lizarazu-donne-son-avis-sur-les-consequences-des-sanctions-de-la-dncg-et-de-l-uefa-sur-la-saison-marseillaise-549806.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bixente-lizarazu-donne-son-avis-sur-les-consequences-des-sanctions-de-la-dncg-et-de-l-uefa-sur-la-saison-marseillaise-549806.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=605740efc9db19b3",
+    "published": "2026-12-20T13:22:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240724115452-7484.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240724115452-7484.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "5315f08b95e698b0",
+    "title": "Liga : l’irrésistible retour aux sommets du Séville FC",
+    "summary": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
+    "summary_short": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
+    "content": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
+    "paragraphs": [
+      "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)"
+    ],
+    "key_points": [
+      "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison.",
+      "Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)"
+    ],
+    "telegram_summary": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
+    "link": "https://www.footmercato.net/a8063802792140930048-liga-lirresistible-retour-aux-sommets-du-seville-fc",
+    "source_url": "https://www.footmercato.net/a8063802792140930048-liga-lirresistible-retour-aux-sommets-du-seville-fc",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5315f08b95e698b0",
+    "published": "2026-12-20T13:15:17+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/villarreal-cf-v-deportivo-alaves-la-liga-ea-sports-2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/villarreal-cf-v-deportivo-alaves-la-liga-ea-sports-2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "880836d2b18a5193",
     "title": "OL - Nancy, Paris FC - Sochaux, Sablé FC - Rennes, Valenciennes - Lille : les compositions officielles !",
     "summary": "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !",
@@ -971,47 +1177,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T13:00:58+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "d7cfbd2feda1ea97",
@@ -1268,7 +1440,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1325,7 +1497,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1458,7 +1630,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1723,7 +1895,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1818,7 +1990,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2012,7 +2184,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T13:10:18.597072+00:00"
+      "checked_at": "2026-12-20T13:44:54.864924+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2053,40 +2225,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "eb1bee4a7baefd34",
-    "title": "Leverkusen : le réveil d'Afonso Moreira !",
-    "summary": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
-    "summary_short": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
-    "content": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
-    "paragraphs": [
-      "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ..."
-    ],
-    "key_points": [
-      "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ..."
-    ],
-    "telegram_summary": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
-    "link": "https://m.maxifoot.fr/football/article-66921.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66921.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb1bee4a7baefd34",
-    "published": "2026-12-20T09:51:57+00:00",
-    "image": "https://photo.maxifoot.fr/b-leverkusen-afonso-moreira-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/b-leverkusen-afonso-moreira-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "1506cd69971f4a95",
@@ -2191,75 +2329,6 @@
     "quality_score": 92
   },
   {
-    "slug": "512ea085f9bc6fbc",
-    "title": "Bayer Leverkusen : Afonso Moreira fait enfin taire les critiques",
-    "summary": "Après des débuts un peu compliqués avec le Bayer Leverkusen, Afonso Moreira est en train de se réveiller. Son doublé, ses 3e et 4e buts en 10 jours, face à Francfort ce samedi, permet à son club de (…)",
-    "summary_short": "Après des débuts un peu compliqués avec le Bayer Leverkusen, Afonso Moreira est en train de se réveiller. Son doublé, ses 3e et 4e buts en 10 jours, face à Francfort ce samedi, permet à son club de (…)",
-    "content": "Après des débuts un peu compliqués avec le Bayer Leverkusen, Afonso Moreira est en train de se réveiller. Son doublé, ses 3e et 4e buts en 10 jours, face à Francfort ce samedi, permet à son club de (…)",
-    "paragraphs": [
-      "Après des débuts un peu compliqués avec le Bayer Leverkusen, Afonso Moreira est en train de se réveiller. Son doublé, ses 3e et 4e buts en 10 jours, face à Francfort ce samedi, permet à son club de (…)"
-    ],
-    "key_points": [
-      "Après des débuts un peu compliqués avec le Bayer Leverkusen, Afonso Moreira est en train de se réveiller.",
-      "Son doublé, ses 3e et 4e buts en 10 jours, face à Francfort ce samedi, permet à son club de (…)"
-    ],
-    "telegram_summary": "Après des débuts un peu compliqués avec le Bayer Leverkusen, Afonso Moreira est en train de se réveiller. Son doublé, ses 3e et 4e buts en 10 jours, face à Francfort ce samedi, permet à son club de (…)",
-    "link": "https://www.footmercato.net/a821789959691660576-bayer-leverkusen-afonso-moreira-fait-enfin-taire-les-critiques",
-    "source_url": "https://www.footmercato.net/a821789959691660576-bayer-leverkusen-afonso-moreira-fait-enfin-taire-les-critiques",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=512ea085f9bc6fbc",
-    "published": "2026-12-20T09:15:45+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/afonso.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/afonso.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e2c6a299a0a53495",
-    "title": "« Perdre 6-0, je ne pensais pas dire un jour que c’est magnifique » : le gardien de Milizac savoure",
-    "summary": "Malgré la lourde élimination de Saint-Pierre Milizac (N2) face au PSG (6-0) ce samedi soir à Brest en 32es de finale de la Coupe de France, le gardien Titouan Gueguen a gardé des étoiles plein les (…)",
-    "summary_short": "Malgré la lourde élimination de Saint-Pierre Milizac (N2) face au PSG (6-0) ce samedi soir à Brest en 32es de finale de la Coupe de France, le gardien Titouan Gueguen a gardé des étoiles plein les (…)",
-    "content": "Malgré la lourde élimination de Saint-Pierre Milizac (N2) face au PSG (6-0) ce samedi soir à Brest en 32es de finale de la Coupe de France, le gardien Titouan Gueguen a gardé des étoiles plein les (…)",
-    "paragraphs": [
-      "Malgré la lourde élimination de Saint-Pierre Milizac (N2) face au PSG (6-0) ce samedi soir à Brest en 32es de finale de la Coupe de France, le gardien Titouan Gueguen a gardé des étoiles plein les (…)"
-    ],
-    "key_points": [
-      "Malgré la lourde élimination de Saint-Pierre Milizac (N2) face au PSG (6-0) ce samedi soir à Brest en 32es de finale de la Coupe de France, le gardien Titouan Gueguen a gardé des étoiles plein les (…)"
-    ],
-    "telegram_summary": "Malgré la lourde élimination de Saint-Pierre Milizac (N2) face au PSG (6-0) ce samedi soir à Brest en 32es de finale de la Coupe de France, le gardien Titouan Gueguen a gardé des étoiles plein les (…)",
-    "link": "https://www.footmercato.net/a7461822511224625294-perdre-6-0-je-ne-pensais-pas-dire-un-jour-que-cest-magnifique-le-gardien-de-milizac-savoure",
-    "source_url": "https://www.footmercato.net/a7461822511224625294-perdre-6-0-je-ne-pensais-pas-dire-un-jour-que-cest-magnifique-le-gardien-de-milizac-savoure",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e2c6a299a0a53495",
-    "published": "2026-12-20T09:05:57+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523738-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine523738-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "971c07c172fb1522",
     "title": "Amour l'arbitre : dans la tête des femmes et des hommes en noir",
     "summary": "Mondial Sports rend hommage à de grands incompris. Beaucoup les critiquent, certains les agressent. Ils ont parfois le mauvais rôle mais ce sont des acteurs indispensables.",
@@ -2296,73 +2365,5 @@
       "RFI"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "48fa0d40f14388ba",
-    "title": "PSG : L'hommage magnifique de Lucas Hernandez au PSG",
-    "summary": "Au micro de beIN Sports, le défenseur central ou latéral gauche du PSG, Lucas Hernandez, a rendu un bel hommage au club de la capitale, lui qui assure vivre les plus belles années de sa carrière chez…",
-    "summary_short": "Au micro de beIN Sports, le défenseur central ou latéral gauche du PSG, Lucas Hernandez, a rendu un bel hommage au club de la capitale, lui qui assure vivre les plus belles années de sa carrière chez…",
-    "content": "Au micro de beIN Sports, le défenseur central ou latéral gauche du PSG, Lucas Hernandez, a rendu un bel hommage au club de la capitale, lui qui assure vivre les plus belles années de sa carrière chez…",
-    "paragraphs": [
-      "Au micro de beIN Sports, le défenseur central ou latéral gauche du PSG, Lucas Hernandez, a rendu un bel hommage au club de la capitale, lui qui assure vivre les plus belles années de sa carrière chez…"
-    ],
-    "key_points": [
-      "Au micro de beIN Sports, le défenseur central ou latéral gauche du PSG, Lucas Hernandez, a rendu un bel hommage au club de la capitale, lui qui assure vivre les plus belles années de sa carrière chez…"
-    ],
-    "telegram_summary": "Au micro de beIN Sports, le défenseur central ou latéral gauche du PSG, Lucas Hernandez, a rendu un bel hommage au club de la capitale, lui qui assure vivre les plus belles années de sa carrière chez…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-l-hommage-magnifique-de-lucas-hernandez-au-psg-549780.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-l-hommage-magnifique-de-lucas-hernandez-au-psg-549780.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48fa0d40f14388ba",
-    "published": "2026-12-20T08:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620084544-8817.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250620084544-8817.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "7a08abad02b1d6c4",
-    "title": "OM : Trois absents un retour de poids dans le groupe de l'OM pour le 32ème de finale de CDF face à l'US Castanet",
-    "summary": "Le groupe de l'OM pour le 32ème de finale de Coupe de France face à l'US Castanet (N2), programmé ce dimanche 20 décembre.",
-    "summary_short": "Le groupe de l'OM pour le 32ème de finale de Coupe de France face à l'US Castanet (N2), programmé ce dimanche 20 décembre.",
-    "content": "Le groupe de l'OM pour le 32ème de finale de Coupe de France face à l'US Castanet (N2), programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Le groupe de l'OM pour le 32ème de finale de Coupe de France face à l'US Castanet (N2), programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Le groupe de l'OM pour le 32ème de finale de Coupe de France face à l'US Castanet (N2), programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Le groupe de l'OM pour le 32ème de finale de Coupe de France face à l'US Castanet (N2), programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-trois-absents-un-retour-de-poids-dans-le-groupe-de-l-om-pour-le-32eme-de-finale-de-cdf-face-a-l-us-castanet-549779.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-trois-absents-un-retour-de-poids-dans-le-groupe-de-l-om-pour-le-32eme-de-finale-de-cdf-face-a-l-us-castanet-549779.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a08abad02b1d6c4",
-    "published": "2026-12-20T08:47:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217114001-1869.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217114001-1869.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
