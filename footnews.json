@@ -53,7 +53,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -186,7 +186,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -348,7 +348,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -412,7 +412,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -508,7 +508,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -568,7 +568,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -935,67 +935,39 @@
     "quality_score": 90
   },
   {
-    "slug": "fe60ed5cd6522e48",
-    "title": "Surnommé «Mbappé» au Sénégal, Mamadou Sarr défie le Real Madrid avec un club de D4",
-    "summary": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
-    "summary_short": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
-    "content": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division. Dans les rangs de cette équipe de rang amateur du nord-ouest de l’Espagne, l’attaquant sénégalais Mamadou Sarr s’apprête à vivre, à 20 ans, un rêve d’enfant : affronter son idole Kylian Mbappé.",
+    "slug": "8ea842c48bf4e076",
+    "title": "Barça : Raphinha a marqué plus de buts à lui seul que… Manchester United",
+    "summary": "Auteur d’un nouveau doublé face à la Real Sociedad, Raphinha poursuit sa folle épopée sous le maillot du FC Barcelone. En état de grâce depuis le début de la saison, l’attaquant brésilien empile les (…)",
+    "summary_short": "Auteur d’un nouveau doublé face à la Real Sociedad, Raphinha poursuit sa folle épopée sous le maillot du FC Barcelone. En état de grâce depuis le début de la saison, l’attaquant brésilien empile les (…)",
+    "content": "Auteur d’un nouveau doublé face à la Real Sociedad, Raphinha poursuit sa folle épopée sous le maillot du FC Barcelone. En état de grâce depuis le début de la saison, l’attaquant brésilien empile les (…)",
     "paragraphs": [
-      "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division. Dans les rangs de cette équipe de rang amateur du nord-ouest de l’Espagne, l’attaquant sénégalais Mamadou Sarr s’apprête à vivre, à 20 ans, un rêve d’enfant : affronter son idole Kylian Mbappé."
+      "Auteur d’un nouveau doublé face à la Real Sociedad, Raphinha poursuit sa folle épopée sous le maillot du FC Barcelone. En état de grâce depuis le début de la saison, l’attaquant brésilien empile les (…)"
     ],
     "key_points": [
-      "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
-      "Dans les rangs de cette équipe de rang amateur du nord-ouest de l’Espagne, l’attaquant sénégalais Mamadou Sarr s’apprête à vivre, à 20 ans, un rêve d’enfant : affronter son idole Kylian Mbappé."
+      "Auteur d’un nouveau doublé face à la Real Sociedad, Raphinha poursuit sa folle épopée sous le maillot du FC Barcelone.",
+      "En état de grâce depuis le début de la saison, l’attaquant brésilien empile les (…)"
     ],
-    "telegram_summary": "Pour son entrée en lice en 16es de finale de la Coupe d’Espagne, le Real Madrid se déplace ce jeudi sur la pelouse du Real Ávila, club de Segunda Federación, équivalent de la 4e division.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261217-surnomm%C3%A9-mbapp%C3%A9-au-s%C3%A9n%C3%A9gal-mamadou-sarr-d%C3%A9fie-le-real-madrid-avec-un-club-de-d4",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261217-surnomm%C3%A9-mbapp%C3%A9-au-s%C3%A9n%C3%A9gal-mamadou-sarr-d%C3%A9fie-le-real-madrid-avec-un-club-de-d4",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fe60ed5cd6522e48",
-    "published": "2026-12-17T11:11:49+00:00",
-    "image": "https://s.rfi.fr/media/display/2a84c138-fa0a-11f1-be67-216aed18483f/w:1024/p:16x9/Real-Avila-Mamadou-Sarr-2.jpeg",
-    "source_image": "https://s.rfi.fr/media/display/2a84c138-fa0a-11f1-be67-216aed18483f/w:1024/p:16x9/Real-Avila-Mamadou-Sarr-2.jpeg",
+    "telegram_summary": "Auteur d’un nouveau doublé face à la Real Sociedad, Raphinha poursuit sa folle épopée sous le maillot du FC Barcelone. En état de grâce depuis le début de la saison, l’attaquant brésilien empile les (…)",
+    "link": "https://www.footmercato.net/a3818715772684612131-barca-raphinha-a-marque-plus-de-buts-a-lui-seul-que-manchester-united",
+    "source_url": "https://www.footmercato.net/a3818715772684612131-barca-raphinha-a-marque-plus-de-buts-a-lui-seul-que-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8ea842c48bf4e076",
+    "published": "2026-12-20T11:38:50+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raphinha-2627-6ac0ed2e95dcb.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/raphinha-2627-6ac0ed2e95dcb.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.25,
-      "matched_terms": [
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
-    },
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot",
-      "ESPN"
+      "Foot Mercato"
     ],
-    "quality_score": 98
+    "quality_score": 92
   },
   {
     "slug": "053450141bd2011c",
@@ -1013,7 +985,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T11:02:05+00:00",
+    "published": "2026-12-20T11:38:02+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1030,6 +1002,75 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "b2631f0cc9f2654c",
+    "title": "Coupe de France : l'agent immobilier de Castanet qui rêve de faire tomber l'OM",
+    "summary": "Agent immobilier la semaine, footballeur le week-end, Benoît Commère va vivre le match de sa vie ce dimanche. Avec Castanet (N2), il défie l'OM en 32èmes de finale de la Coupe de France.",
+    "summary_short": "Agent immobilier la semaine, footballeur le week-end, Benoît Commère va vivre le match de sa vie ce dimanche. Avec Castanet (N2), il défie l'OM en 32èmes de finale de la Coupe de France.",
+    "content": "Agent immobilier la semaine, footballeur le week-end, Benoît Commère va vivre le match de sa vie ce dimanche. Avec Castanet (N2), il défie l'OM en 32èmes de finale de la Coupe de France.",
+    "paragraphs": [
+      "Agent immobilier la semaine, footballeur le week-end, Benoît Commère va vivre le match de sa vie ce dimanche. Avec Castanet (N2), il défie l'OM en 32èmes de finale de la Coupe de France."
+    ],
+    "key_points": [
+      "Agent immobilier la semaine, footballeur le week-end, Benoît Commère va vivre le match de sa vie ce dimanche.",
+      "Avec Castanet (N2), il défie l'OM en 32èmes de finale de la Coupe de France."
+    ],
+    "telegram_summary": "Agent immobilier la semaine, footballeur le week-end, Benoît Commère va vivre le match de sa vie ce dimanche. Avec Castanet (N2), il défie l'OM en 32èmes de finale de la Coupe de France.",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-lagent-immobilier-de-castanet-qui-reve-de-faire-tomber-lom-1016420",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-lagent-immobilier-de-castanet-qui-reve-de-faire-tomber-lom-1016420",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b2631f0cc9f2654c",
+    "published": "2026-12-20T11:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016420/412893/1200-L-coupe-de-france-l-agent-immobilier-de-castanet-qui-rve-de-faire-tomber-l-om.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016420/412893/1200-L-coupe-de-france-l-agent-immobilier-de-castanet-qui-rve-de-faire-tomber-l-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "6010d52d285b3dfd",
+    "title": "PSG : la très belle surprise de Vitinha à deux jeunes supporters",
+    "summary": "Considéré comme l’un des tout meilleurs milieux de terrain de la planète, un statut encore renforcé par le récent sacre du PSG en Coupe intercontinentale, Vitinha a dévoilé une autre facette de sa (…)",
+    "summary_short": "Considéré comme l’un des tout meilleurs milieux de terrain de la planète, un statut encore renforcé par le récent sacre du PSG en Coupe intercontinentale, Vitinha a dévoilé une autre facette de sa (…)",
+    "content": "Considéré comme l’un des tout meilleurs milieux de terrain de la planète, un statut encore renforcé par le récent sacre du PSG en Coupe intercontinentale, Vitinha a dévoilé une autre facette de sa (…)",
+    "paragraphs": [
+      "Considéré comme l’un des tout meilleurs milieux de terrain de la planète, un statut encore renforcé par le récent sacre du PSG en Coupe intercontinentale, Vitinha a dévoilé une autre facette de sa (…)"
+    ],
+    "key_points": [
+      "Considéré comme l’un des tout meilleurs milieux de terrain de la planète, un statut encore renforcé par le récent sacre du PSG en Coupe intercontinentale, Vitinha a dévoilé une autre facette de sa (…)"
+    ],
+    "telegram_summary": "Considéré comme l’un des tout meilleurs milieux de terrain de la planète, un statut encore renforcé par le récent sacre du PSG en Coupe intercontinentale, Vitinha a dévoilé une autre facette de sa (…)",
+    "link": "https://www.footmercato.net/a6260580066211286810-psg-la-tres-belle-surprise-de-vitinha-a-deux-jeunes-supporters",
+    "source_url": "https://www.footmercato.net/a6260580066211286810-psg-la-tres-belle-surprise-de-vitinha-a-deux-jeunes-supporters",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6010d52d285b3dfd",
+    "published": "2026-12-20T11:13:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neves-vitinha-but.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/neves-vitinha-but.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "1cf02e8ff1ef9718",
@@ -1184,7 +1225,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1279,7 +1320,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1473,7 +1514,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1912,7 +1953,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2177,7 +2218,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2347,81 +2388,12 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+      "checked_at": "2026-12-20T11:43:25.234642+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "f065cfe559c3e691",
-    "title": "Coupe de France : Valenciennes FC - LOSC : les compos probables",
-    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-valenciennes-fc-losc-les-compos-probables-549772.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-valenciennes-fc-losc-les-compos-probables-549772.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f065cfe559c3e691",
-    "published": "2026-12-20T07:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128222721-4183.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128222721-4183.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "68da186d131af2a9",
-    "title": "Le Barça risque de perdre l’un des attaquants les plus prometteurs de La Masia",
-    "summary": "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia. Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)",
-    "summary_short": "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia. Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)",
-    "content": "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia. Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)",
-    "paragraphs": [
-      "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia. Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)"
-    ],
-    "key_points": [
-      "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia.",
-      "Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)"
-    ],
-    "telegram_summary": "Le Valence CF s’intéresse de près à l’un des attaquants les plus prometteurs de La Masia. Selon les informations de la presse espagnole, le club ché souhaiterait recruter le jeune buteur de 18 ans, (…)",
-    "link": "https://www.footmercato.net/a4542086975875406543-le-barca-risque-de-perdre-lun-des-attaquants-les-plus-prometteurs-de-la-masia",
-    "source_url": "https://www.footmercato.net/a4542086975875406543-le-barca-risque-de-perdre-lun-des-attaquants-les-plus-prometteurs-de-la-masia",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=68da186d131af2a9",
-    "published": "2026-12-20T07:30:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/flick-6ad7de7e2b869.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/flick-6ad7de7e2b869.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
