@@ -21,11 +21,11 @@ REGULAR_CAPTION = (
 )
 SALE_CAPTION = (
     "🎄 <b>PROMO NOËL &amp; FIN D’ANNÉE !</b> 🎁\n\n"
-    "Et si Telegram devenait une source de revenus pour toi ? 💰\n\n"
+    "<i>Et si Telegram devenait une source de revenus pour toi ?</i> 💰\n\n"
     "📘 Découvre <b>10 méthodes pour gagner de l’argent sur Telegram</b>, "
-    "même en partant de zéro.\n\n"
-    "🔥 <b>Seulement 444 F CFA jusqu’au 31 décembre !</b>\n\n"
-    "👇 Télécharge ton guide dès maintenant !"
+    "<i>même en partant de zéro.</i>\n\n"
+    "<blockquote>🔥 Seulement <b>444 F CFA</b> jusqu’au <b>31 décembre</b> !</blockquote>\n\n"
+    "👇 <b>Télécharge ton guide</b> dès maintenant !"
 )
 
 

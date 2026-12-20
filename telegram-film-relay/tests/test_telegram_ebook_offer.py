@@ -37,10 +37,21 @@ class EbookOfferTest(unittest.TestCase):
         self.assertEqual([tag.text for tag in html.findall("b")], [
             "PROMO NOËL & FIN D’ANNÉE !",
             "10 méthodes pour gagner de l’argent sur Telegram",
-            "Seulement 444 F CFA jusqu’au 31 décembre !",
+            "Télécharge ton guide",
         ])
-        self.assertEqual(len(caption.split("\n\n")), 5)
-        self.assertTrue(caption.endswith("👇 Télécharge ton guide dès maintenant !"))
+        self.assertEqual([tag.text for tag in html.findall("i")], [
+            "Et si Telegram devenait une source de revenus pour toi ?",
+            "même en partant de zéro.",
+        ])
+        self.assertEqual([tag.text for tag in html.findall("blockquote/b")],
+                         ["444 F CFA", "31 décembre"])
+        self.assertEqual("".join(html.itertext()).split("\n\n"), [
+            "🎄 PROMO NOËL & FIN D’ANNÉE ! 🎁",
+            "Et si Telegram devenait une source de revenus pour toi ? 💰",
+            "📘 Découvre 10 méthodes pour gagner de l’argent sur Telegram, même en partant de zéro.",
+            "🔥 Seulement 444 F CFA jusqu’au 31 décembre !",
+            "👇 Télécharge ton guide dès maintenant !",
+        ])
 
     def test_single_paid_guide_button(self):
         expected = {"inline_keyboard": [[{
