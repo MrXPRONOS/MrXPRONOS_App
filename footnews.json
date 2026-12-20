@@ -1,5 +1,67 @@
 [
   {
+    "slug": "4285d48bd7e29910",
+    "title": "Arsenal-Manchester United : les compositions probables de cette affiche de Premier League entre deux géants aux destins opposés",
+    "summary": "L'Emirates Stadium accueille un rendez-vous incontournable lors de la 16ème journée de Premier League. Ce dimanche, Arsenal retrouve Manchester United dans un duel qui met aux prises deux formations aux ambitions diamétralement opposées, actuellement.",
+    "summary_short": "L'Emirates Stadium accueille un rendez-vous incontournable lors de la 16ème journée de Premier League. Ce dimanche, Arsenal retrouve Manchester United dans un duel qui met aux prises deux formations aux ambitions diamétralement opposées, actuellement.",
+    "content": "L'Emirates Stadium accueille un rendez-vous incontournable lors de la 16ème journée de Premier League. Ce dimanche, Arsenal retrouve Manchester United dans un duel qui met aux prises deux formations aux ambitions diamétralement opposées, actuellement. Alors que les Londoniens occupent la première place et cherchent à maintenir leur cadence, les Mancuniens traversent une période sombre et doivent impérativement réagir pour ne pas passer les fêtes de fin d’année à la dernière place.",
+    "paragraphs": [
+      "L'Emirates Stadium accueille un rendez-vous incontournable lors de la 16ème journée de Premier League. Ce dimanche, Arsenal retrouve Manchester United dans un duel qui met aux prises deux formations aux ambitions diamétralement opposées, actuellement. Alors que les Londoniens occupent la première place et cherchent à maintenir leur cadence, les Mancuniens traversent une période sombre et doivent impérativement réagir pour ne pas passer les fêtes de fin d’année à la dernière place."
+    ],
+    "key_points": [
+      "L'Emirates Stadium accueille un rendez-vous incontournable lors de la 16ème journée de Premier League.",
+      "Ce dimanche, Arsenal retrouve Manchester United dans un duel qui met aux prises deux formations aux ambitions diamétralement opposées, actuellement.",
+      "Alors que les Londoniens occupent la première place et cherchent à maintenir leur cadence, les Mancuniens traversent une période sombre et doivent impérativement réagir pour ne pas passer les fêtes de fin d’année à la dernière place."
+    ],
+    "telegram_summary": "L'Emirates Stadium accueille un rendez-vous incontournable lors de la 16ème journée de Premier League. Ce dimanche, Arsenal retrouve Manchester United dans un duel qui met aux prises deux formations aux ambitions diamétralement opposées, actuellement.",
+    "link": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-les-compositions-probables-de-cette-affiche-de-premier-league-entre-deux-geants-aux-destins-opposes-1015682",
+    "source_url": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-les-compositions-probables-de-cette-affiche-de-premier-league-entre-deux-geants-aux-destins-opposes-1015682",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4285d48bd7e29910",
+    "published": "2026-12-20T09:45:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015682/412720/1200-L-arsenal-manchester-united-les-compositions-probables-de-cette-affiche-de-premier-league-entre-deux-gants-aux-destins-opposs.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015682/412720/1200-L-arsenal-manchester-united-les-compositions-probables-de-cette-affiche-de-premier-league-entre-deux-gants-aux-destins-opposs.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.25,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "73e335de9b29982e",
     "title": "Deportivo La Corogne-Real Madrid : les compositions probables de ce rendez-vous de la 17ème journée de Liga",
     "summary": "Le stade de Riazor s'apprête à retrouver l'effervescence des grands rendez-vous avec la venue du Real Madrid, ce dimanche soir. Pour cette 17ème journée de Liga, le Deportivo La Corogne espère prolonger sa bonne séquence.",
@@ -124,7 +186,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -286,7 +348,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -350,7 +412,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -446,7 +508,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -506,7 +568,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -927,7 +989,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -951,7 +1013,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T09:38:53+00:00",
+    "published": "2026-12-20T10:04:10+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -968,6 +1030,199 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "e9ce281216f48050",
+    "title": "Barça : les chiffres absolument fous de Raphinha cette saison, il rentre dans la légende",
+    "summary": "Raphinha cumule déjà un total de buts délirant cette saison. Du presque jamais vu.",
+    "summary_short": "Raphinha cumule déjà un total de buts délirant cette saison. Du presque jamais vu.",
+    "content": "Raphinha cumule déjà un total de buts délirant cette saison. Du presque jamais vu.",
+    "paragraphs": [
+      "Raphinha cumule déjà un total de buts délirant cette saison. Du presque jamais vu."
+    ],
+    "key_points": [
+      "Raphinha cumule déjà un total de buts délirant cette saison."
+    ],
+    "telegram_summary": "Raphinha cumule déjà un total de buts délirant cette saison. Du presque jamais vu.",
+    "link": "https://www.onzemondial.com/liga/barca-les-chiffres-absolument-fous-de-raphinha-cette-saison-il-rentre-dans-la-legende-1016383",
+    "source_url": "https://www.onzemondial.com/liga/barca-les-chiffres-absolument-fous-de-raphinha-cette-saison-il-rentre-dans-la-legende-1016383",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e9ce281216f48050",
+    "published": "2026-12-20T10:03:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016383/412886/1200-L-bara-les-chiffres-absolument-fous-de-raphinha-cette-saison-il-rentre-dans-la-lgende.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016383/412886/1200-L-bara-les-chiffres-absolument-fous-de-raphinha-cette-saison-il-rentre-dans-la-lgende.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5667e44590cc01ed",
+    "title": "PSG : Luis Enrique fait un beau cadeau à ses joueurs !",
+    "summary": "Après la qualification du PSG pour les 16èmes de finale de Coupe de France, les joueurs parisiens sont partis en vacances et ne reviendront au Campus de Poissy que le mercredi 30 décembre, soit deux…",
+    "summary_short": "Après la qualification du PSG pour les 16èmes de finale de Coupe de France, les joueurs parisiens sont partis en vacances et ne reviendront au Campus de Poissy que le mercredi 30 décembre, soit deux…",
+    "content": "Après la qualification du PSG pour les 16èmes de finale de Coupe de France, les joueurs parisiens sont partis en vacances et ne reviendront au Campus de Poissy que le mercredi 30 décembre, soit deux…",
+    "paragraphs": [
+      "Après la qualification du PSG pour les 16èmes de finale de Coupe de France, les joueurs parisiens sont partis en vacances et ne reviendront au Campus de Poissy que le mercredi 30 décembre, soit deux…"
+    ],
+    "key_points": [
+      "Après la qualification du PSG pour les 16èmes de finale de Coupe de France, les joueurs parisiens sont partis en vacances et ne reviendront au Campus de Poissy que le mercredi 30 décembre, soit deux…"
+    ],
+    "telegram_summary": "Après la qualification du PSG pour les 16èmes de finale de Coupe de France, les joueurs parisiens sont partis en vacances et ne reviendront au Campus de Poissy que le mercredi 30 décembre, soit deux…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-fait-un-beau-cadeau-a-ses-joueurs-549787.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-fait-un-beau-cadeau-a-ses-joueurs-549787.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5667e44590cc01ed",
+    "published": "2026-12-20T10:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251031143839-6669.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251031143839-6669.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "f5031a150e9cdcc5",
+    "title": "AC Milan : luxation de la rotule et saison terminée pour Mario Gila",
+    "summary": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
+    "summary_short": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
+    "content": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
+    "paragraphs": [
+      "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)"
+    ],
+    "key_points": [
+      "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)"
+    ],
+    "telegram_summary": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
+    "link": "https://www.footmercato.net/a6311635444811514946-ac-milan-luxation-de-la-rotule-et-saison-terminee-pour-mario-gila",
+    "source_url": "https://www.footmercato.net/a6311635444811514946-ac-milan-luxation-de-la-rotule-et-saison-terminee-pour-mario-gila",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f5031a150e9cdcc5",
+    "published": "2026-12-20T09:55:20+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mario-gila-2627-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mario-gila-2627-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "eb1bee4a7baefd34",
+    "title": "Leverkusen : le réveil d'Afonso Moreira !",
+    "summary": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
+    "summary_short": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
+    "content": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
+    "paragraphs": [
+      "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ..."
+    ],
+    "key_points": [
+      "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ..."
+    ],
+    "telegram_summary": "Auteur d'un doublé lors de la victoire du Bayer Leverkusen contre l'Eintracht Francfort (4-1) samedi, Afonso Moreira a confirmé ...",
+    "link": "https://m.maxifoot.fr/football/article-66921.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66921.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb1bee4a7baefd34",
+    "published": "2026-12-20T09:51:57+00:00",
+    "image": "https://photo.maxifoot.fr/b-leverkusen-afonso-moreira-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/b-leverkusen-afonso-moreira-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "1506cd69971f4a95",
+    "title": "AS Monaco : Deux retours importants et cinq absents dans le groupe de l'ASM pour le 32ème de finale de CDF face au Riviera FC",
+    "summary": "Le groupe de l'AS Monaco pour le 32ème de finale de Coupe de France face au Riviera FC (N2), prévu ce dimanche 20 décembre.",
+    "summary_short": "Le groupe de l'AS Monaco pour le 32ème de finale de Coupe de France face au Riviera FC (N2), prévu ce dimanche 20 décembre.",
+    "content": "Le groupe de l'AS Monaco pour le 32ème de finale de Coupe de France face au Riviera FC (N2), prévu ce dimanche 20 décembre.",
+    "paragraphs": [
+      "Le groupe de l'AS Monaco pour le 32ème de finale de Coupe de France face au Riviera FC (N2), prévu ce dimanche 20 décembre."
+    ],
+    "key_points": [
+      "Le groupe de l'AS Monaco pour le 32ème de finale de Coupe de France face au Riviera FC (N2), prévu ce dimanche 20 décembre."
+    ],
+    "telegram_summary": "Le groupe de l'AS Monaco pour le 32ème de finale de Coupe de France face au Riviera FC (N2), prévu ce dimanche 20 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-deux-retours-importants-et-cinq-absents-dans-le-groupe-de-l-asm-pour-le-32eme-de-finale-de-cdf-face-au-riviera-fc-549786.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-deux-retours-importants-et-cinq-absents-dans-le-groupe-de-l-asm-pour-le-32eme-de-finale-de-cdf-face-au-riviera-fc-549786.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1506cd69971f4a95",
+    "published": "2026-12-20T09:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251209215214-4733.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20251209215214-4733.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "5cbea968b65d883b",
@@ -1298,7 +1553,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1563,7 +1818,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1709,32 +1964,31 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50773596",
-      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
-      "published": "2026-12-13T22:06:48Z",
+      "article_id": "50836323",
+      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+      "published": "2026-12-20T10:06:35Z",
       "score": 0.222,
       "matched_terms": [
         "madrid",
         "real"
       ],
-      "topics": [],
+      "topics": [
+        "soccer transfers"
+      ],
       "teams": [
-        "Osasuna",
+        "Bayern Munich",
+        "Liverpool",
         "Real Madrid"
       ],
       "athletes": [
-        "Arda Güler",
-        "Bernardo Silva",
-        "Carlos Espí",
-        "Kylian Mbappé",
-        "Vinícius Júnior"
+        "Dominik Szoboszlai"
       ],
       "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
+        "English Premier League",
+        "Soccer"
       ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "is_transfer": true,
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2046,32 +2300,31 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50773596",
-      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
-      "published": "2026-12-13T22:06:48Z",
+      "article_id": "50836323",
+      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
+      "published": "2026-12-20T10:06:35Z",
       "score": 0.2,
       "matched_terms": [
         "madrid",
         "real"
       ],
-      "topics": [],
+      "topics": [
+        "soccer transfers"
+      ],
       "teams": [
-        "Osasuna",
+        "Bayern Munich",
+        "Liverpool",
         "Real Madrid"
       ],
       "athletes": [
-        "Arda Güler",
-        "Bernardo Silva",
-        "Carlos Espí",
-        "Kylian Mbappé",
-        "Vinícius Júnior"
+        "Dominik Szoboszlai"
       ],
       "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
+        "English Premier League",
+        "Soccer"
       ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "is_transfer": true,
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2172,226 +2425,12 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T09:40:38.098056+00:00"
+      "checked_at": "2026-12-20T10:10:36.514479+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1222b982ce7e0a6a",
-    "title": "OM : le conseil fou donné à Genesio à Ligue Europa après la sanction de l'UEFA",
-    "summary": "Privé de supporters au Vélodrome en Coupe d'Europe jusqu'à la fin de la saison, l'OM est encore engagé en C3. Une compétition que certains observateurs jugent désormais inutile de disputer au vu de la décision prise par l'instance.",
-    "summary_short": "Privé de supporters au Vélodrome en Coupe d'Europe jusqu'à la fin de la saison, l'OM est encore engagé en C3. Une compétition que certains observateurs jugent désormais inutile de disputer au vu de la décision prise par l'instance.",
-    "content": "Privé de supporters au Vélodrome en Coupe d'Europe jusqu'à la fin de la saison, l'OM est encore engagé en C3. Une compétition que certains observateurs jugent désormais inutile de disputer au vu de la décision prise par l'instance.",
-    "paragraphs": [
-      "Privé de supporters au Vélodrome en Coupe d'Europe jusqu'à la fin de la saison, l'OM est encore engagé en C3. Une compétition que certains observateurs jugent désormais inutile de disputer au vu de la décision prise par l'instance."
-    ],
-    "key_points": [
-      "Privé de supporters au Vélodrome en Coupe d'Europe jusqu'à la fin de la saison, l'OM est encore engagé en C3.",
-      "Une compétition que certains observateurs jugent désormais inutile de disputer au vu de la décision prise par l'instance."
-    ],
-    "telegram_summary": "Privé de supporters au Vélodrome en Coupe d'Europe jusqu'à la fin de la saison, l'OM est encore engagé en C3. Une compétition que certains observateurs jugent désormais inutile de disputer au vu de la décision prise par l'instance.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-conseil-fou-donne-a-genesio-a-ligue-europa-apres-la-sanction-de-luefa-1016278",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-conseil-fou-donne-a-genesio-a-ligue-europa-apres-la-sanction-de-luefa-1016278",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1222b982ce7e0a6a",
-    "published": "2026-12-20T06:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016278/412859/1200-L-om-le-conseil-fou-donn-genesio-ligue-europa-aprs-la-sanction-de-l-uefa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016278/412859/1200-L-om-le-conseil-fou-donn-genesio-ligue-europa-aprs-la-sanction-de-l-uefa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3780e29d81fb0819",
-    "title": "Foot ce soir : Le programme TV complet des matchs du jour (20/12/2026)",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-20-12-2026-549768.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-20-12-2026-549768.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3780e29d81fb0819",
-    "published": "2026-12-20T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e0b1c094d7b7a793",
-    "title": "OL-AS Nancy Lorraine : chaîne TV, streaming… À quelle heure et où suivre ce prometteur 32ème de finale de Coupe de France ?",
-    "summary": "La Coupe de France nous propose une confrontation entre deux clubs historiques du football français ce dimanche après-midi. L'Olympique Lyonnais reçoit l'AS Nancy Lorraine au Groupama Stadium, à l'occasion des 32èmes de finale.",
-    "summary_short": "La Coupe de France nous propose une confrontation entre deux clubs historiques du football français ce dimanche après-midi. L'Olympique Lyonnais reçoit l'AS Nancy Lorraine au Groupama Stadium, à l'occasion des 32èmes de finale.",
-    "content": "La Coupe de France nous propose une confrontation entre deux clubs historiques du football français ce dimanche après-midi. L'Olympique Lyonnais reçoit l'AS Nancy Lorraine au Groupama Stadium, à l'occasion des 32èmes de finale. Les Rhodaniens retrouvent la compétition avec l'ambition de lancer idéalement leur parcours. Mais attention aux Lorrains, qui réalisent une très belle saison en Ligue 2 et occupent actuellement la deuxième marche du podium.",
-    "paragraphs": [
-      "La Coupe de France nous propose une confrontation entre deux clubs historiques du football français ce dimanche après-midi. L'Olympique Lyonnais reçoit l'AS Nancy Lorraine au Groupama Stadium, à l'occasion des 32èmes de finale. Les Rhodaniens retrouvent la compétition avec l'ambition de lancer idéalement leur parcours.",
-      "Mais attention aux Lorrains, qui réalisent une très belle saison en Ligue 2 et occupent actuellement la deuxième marche du podium."
-    ],
-    "key_points": [
-      "La Coupe de France nous propose une confrontation entre deux clubs historiques du football français ce dimanche après-midi.",
-      "L'Olympique Lyonnais reçoit l'AS Nancy Lorraine au Groupama Stadium, à l'occasion des 32èmes de finale.",
-      "Les Rhodaniens retrouvent la compétition avec l'ambition de lancer idéalement leur parcours.",
-      "Mais attention aux Lorrains, qui réalisent une très belle saison en Ligue 2 et occupent actuellement la deuxième marche du podium."
-    ],
-    "telegram_summary": "La Coupe de France nous propose une confrontation entre deux clubs historiques du football français ce dimanche après-midi. L'Olympique Lyonnais reçoit l'AS Nancy Lorraine au Groupama Stadium, à l'occasion des 32èmes de finale.",
-    "link": "https://www.onzemondial.com/coupe-de-france/ol-as-nancy-lorraine-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-prometteur-32eme-de-finale-de-coupe-de-france-1015839",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/ol-as-nancy-lorraine-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-prometteur-32eme-de-finale-de-coupe-de-france-1015839",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e0b1c094d7b7a793",
-    "published": "2026-12-20T05:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015839/412755/1200-L-ol-as-nancy-lorraine-chane-tv-streaming-quelle-heure-et-o-suivre-ce-prometteur-32me-de-finale-de-coupe-de-france.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015839/412755/1200-L-ol-as-nancy-lorraine-chane-tv-streaming-quelle-heure-et-o-suivre-ce-prometteur-32me-de-finale-de-coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "fb41b06f8f0b8c61",
-    "title": "Coupe de France : où et quand voir le tirage au sort des 16es de finale ?",
-    "summary": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
-    "summary_short": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
-    "content": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
-    "paragraphs": [
-      "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir."
-    ],
-    "key_points": [
-      "Les clubs de Ligue 1 ont fait leur entrée ce week-end.",
-      "Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir."
-    ],
-    "telegram_summary": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-ou-et-quand-voir-le-tirage-au-sort-des-16es-de-finale-1016358",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-ou-et-quand-voir-le-tirage-au-sort-des-16es-de-finale-1016358",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb41b06f8f0b8c61",
-    "published": "2026-12-20T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016358/412880/1200-L-coupe-de-france-o-et-quand-voir-le-tirage-au-sort-des-16es-de-finale.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016358/412880/1200-L-coupe-de-france-o-et-quand-voir-le-tirage-au-sort-des-16es-de-finale.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "9cb5d01b0d7199e7",
-    "title": "Coupe de France : le Riviera FC, nouvelle attraction de la Côte d’Azur qui se frotte à l’AS Monaco",
-    "summary": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
-    "summary_short": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
-    "content": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
-    "paragraphs": [
-      "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?"
-    ],
-    "key_points": [
-      "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?"
-    ],
-    "telegram_summary": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
-    "link": "https://www.sofoot.com/articles/coupe-de-france-le-riviera-fc-nouvelle-attraction-de-la-cote-dazur-qui-se-frotte-a-las-monaco",
-    "source_url": "https://www.sofoot.com/articles/coupe-de-france-le-riviera-fc-nouvelle-attraction-de-la-cote-dazur-qui-se-frotte-a-las-monaco",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9cb5d01b0d7199e7",
-    "published": "2026-12-20T05:00:25+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17165113/ICONSPORTxALAMY_GD86JK-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17165113/ICONSPORTxALAMY_GD86JK-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "d5f1f7e3b5c0527e",
-    "title": "Deportivo La Corogne-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce match de la 17ème journée de Liga ?",
-    "summary": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
-    "summary_short": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
-    "content": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor. 2èmes du championnat, les Merengue doivent absolument rester au contact du FC Barcelone. En face, le Deportivo occupe le 11ème rang et reste sur deux résultats encourageants.",
-    "paragraphs": [
-      "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor. 2èmes du championnat, les Merengue doivent absolument rester au contact du FC Barcelone.",
-      "En face, le Deportivo occupe le 11ème rang et reste sur deux résultats encourageants."
-    ],
-    "key_points": [
-      "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne.",
-      "Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
-      "2èmes du championnat, les Merengue doivent absolument rester au contact du FC Barcelone.",
-      "En face, le Deportivo occupe le 11ème rang et reste sur deux résultats encourageants."
-    ],
-    "telegram_summary": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
-    "link": "https://www.onzemondial.com/liga/deportivo-la-corogne-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-17eme-journee-de-liga-1015356",
-    "source_url": "https://www.onzemondial.com/liga/deportivo-la-corogne-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-17eme-journee-de-liga-1015356",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5f1f7e3b5c0527e",
-    "published": "2026-12-20T05:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015356/412633/1200-L-deportivo-la-corogne-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-17me-journe-de-liga.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015356/412633/1200-L-deportivo-la-corogne-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-17me-journe-de-liga.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
