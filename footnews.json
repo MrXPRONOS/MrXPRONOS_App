@@ -1,5 +1,69 @@
 [
   {
+    "slug": "2e68ef801f9f1a83",
+    "title": "Arsenal-Manchester United : chaîne TV, streaming… À quelle heure et où suivre le surprenant match des extrêmes de la 16ème journée de Premier League ?",
+    "summary": "La 16ème journée de Premier League nous offre un classique du football anglais ce dimanche après-midi. Arsenal accueille Manchester United à 17h30, à l'Emirates Stadium, pour une confrontation entre deux équipes aux trajectoires radicalement opposées.",
+    "summary_short": "La 16ème journée de Premier League nous offre un classique du football anglais ce dimanche après-midi. Arsenal accueille Manchester United à 17h30, à l'Emirates Stadium, pour une confrontation entre deux équipes aux trajectoires radicalement opposées.",
+    "content": "La 16ème journée de Premier League nous offre un classique du football anglais ce dimanche après-midi. Arsenal accueille Manchester United à 17h30, à l'Emirates Stadium, pour une confrontation entre deux équipes aux trajectoires radicalement opposées. Leaders du championnat, les Gunners ont retrouvé le chemin de la victoire le week-end dernier. À l'inverse, les Red Devils vivent une saison cauchemardesque et pointent à une très inquiétante 19ème place, avant cette journée.",
+    "paragraphs": [
+      "La 16ème journée de Premier League nous offre un classique du football anglais ce dimanche après-midi. Arsenal accueille Manchester United à 17h30, à l'Emirates Stadium, pour une confrontation entre deux équipes aux trajectoires radicalement opposées. Leaders du championnat, les Gunners ont retrouvé le chemin de la victoire le week-end dernier.",
+      "À l'inverse, les Red Devils vivent une saison cauchemardesque et pointent à une très inquiétante 19ème place, avant cette journée."
+    ],
+    "key_points": [
+      "La 16ème journée de Premier League nous offre un classique du football anglais ce dimanche après-midi.",
+      "Arsenal accueille Manchester United à 17h30, à l'Emirates Stadium, pour une confrontation entre deux équipes aux trajectoires radicalement opposées.",
+      "Leaders du championnat, les Gunners ont retrouvé le chemin de la victoire le week-end dernier.",
+      "À l'inverse, les Red Devils vivent une saison cauchemardesque et pointent à une très inquiétante 19ème place, avant cette journée."
+    ],
+    "telegram_summary": "La 16ème journée de Premier League nous offre un classique du football anglais ce dimanche après-midi. Arsenal accueille Manchester United à 17h30, à l'Emirates Stadium, pour une confrontation entre deux équipes aux trajectoires radicalement opposées.",
+    "link": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-surprenant-match-des-extremes-de-la-16eme-journee-de-premier-league-1015463",
+    "source_url": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-surprenant-match-des-extremes-de-la-16eme-journee-de-premier-league-1015463",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2e68ef801f9f1a83",
+    "published": "2026-12-20T05:20:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015463/412660/1200-L-arsenal-manchester-united-chane-tv-streaming-quelle-heure-et-o-suivre-le-surprenant-match-des-extrmes-de-la-16me-journe-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015463/412660/1200-L-arsenal-manchester-united-chane-tv-streaming-quelle-heure-et-o-suivre-le-surprenant-match-des-extrmes-de-la-16me-journe-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.235,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "571071252d89d2a3",
     "title": "CdF : les qualifiés pour les 16es",
     "summary": "A l'issue des matchs de ce samedi en Coupe de France, on connaît douze nouveaux qualifiés pour les 16es de finale. Le PSG, Le Mans, Troyes, Auxerre, B......",
@@ -156,7 +220,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -289,7 +353,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -354,7 +418,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -901,7 +965,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -925,7 +989,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T05:10:28+00:00",
+    "published": "2026-12-20T05:34:42+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -942,6 +1006,41 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "fb41b06f8f0b8c61",
+    "title": "Coupe de France : où et quand voir le tirage au sort des 16es de finale ?",
+    "summary": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
+    "summary_short": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
+    "content": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
+    "paragraphs": [
+      "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir."
+    ],
+    "key_points": [
+      "Les clubs de Ligue 1 ont fait leur entrée ce week-end.",
+      "Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir."
+    ],
+    "telegram_summary": "Les clubs de Ligue 1 ont fait leur entrée ce week-end. Place maintenant au tirage intégral, avec un rendez-vous à ne pas manquer dimanche soir.",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-ou-et-quand-voir-le-tirage-au-sort-des-16es-de-finale-1016358",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-ou-et-quand-voir-le-tirage-au-sort-des-16es-de-finale-1016358",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb41b06f8f0b8c61",
+    "published": "2026-12-20T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016358/412880/1200-L-coupe-de-france-o-et-quand-voir-le-tirage-au-sort-des-16es-de-finale.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016358/412880/1200-L-coupe-de-france-o-et-quand-voir-le-tirage-au-sort-des-16es-de-finale.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "9cb5d01b0d7199e7",
@@ -1209,7 +1308,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1579,7 +1678,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1982,7 +2081,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T05:10:26.278326+00:00"
+      "checked_at": "2026-12-20T05:40:41.561560+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2229,74 +2328,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "8ad55f4ec1f7c8ae",
-    "title": "Coupe de France : la demande symbolique des Ulis à Thierry Henry",
-    "summary": "Le conte de fées continue pour Les Ulis. Tombeur de Saint-Ouen-l’Aumône (1-0), pensionnaire de National 2, le club de Régional 1 verra les 16es de finale de Coupe de France cette année.",
-    "summary_short": "Le conte de fées continue pour Les Ulis. Tombeur de Saint-Ouen-l’Aumône (1-0), pensionnaire de National 2, le club de Régional 1 verra les 16es de finale de Coupe de France cette année.",
-    "content": "Le conte de fées continue pour Les Ulis. Tombeur de Saint-Ouen-l’Aumône (1-0), pensionnaire de National 2, le club de Régional 1 verra les 16es de finale de Coupe de France cette année. Il s’agit là (…)",
-    "paragraphs": [
-      "Le conte de fées continue pour Les Ulis. Tombeur de Saint-Ouen-l’Aumône (1-0), pensionnaire de National 2, le club de Régional 1 verra les 16es de finale de Coupe de France cette année. Il s’agit là (…)"
-    ],
-    "key_points": [
-      "Le conte de fées continue pour Les Ulis.",
-      "Tombeur de Saint-Ouen-l’Aumône (1-0), pensionnaire de National 2, le club de Régional 1 verra les 16es de finale de Coupe de France cette année."
-    ],
-    "telegram_summary": "Le conte de fées continue pour Les Ulis. Tombeur de Saint-Ouen-l’Aumône (1-0), pensionnaire de National 2, le club de Régional 1 verra les 16es de finale de Coupe de France cette année.",
-    "link": "https://www.footmercato.net/a5616673297701002495-coupe-de-france-la-demande-symbolique-des-ulis-a-thierry-henry",
-    "source_url": "https://www.footmercato.net/a5616673297701002495-coupe-de-france-la-demande-symbolique-des-ulis-a-thierry-henry",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8ad55f4ec1f7c8ae",
-    "published": "2026-12-19T20:58:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kate-scott-und-thierry-henry-2026-beim-ballon-dor.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kate-scott-und-thierry-henry-2026-beim-ballon-dor.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "fea2a2e3e92ae17c",
-    "title": "Régional 1 : Devant 30 000 personnes à Chaban-Delmas, les Girondins de Bordeaux enchaînent face aux Croisés de Bayonne (résumé)",
-    "summary": "Le résumé du match entre les Girondins de Bordeaux et Les Croisés de Bayonne (3-0, J13 Régional 1), disputé ce samedi 19 décembre.",
-    "summary_short": "Le résumé du match entre les Girondins de Bordeaux et Les Croisés de Bayonne (3-0, J13 Régional 1), disputé ce samedi 19 décembre.",
-    "content": "Le résumé du match entre les Girondins de Bordeaux et Les Croisés de Bayonne (3-0, J13 Régional 1), disputé ce samedi 19 décembre.",
-    "paragraphs": [
-      "Le résumé du match entre les Girondins de Bordeaux et Les Croisés de Bayonne (3-0, J13 Régional 1), disputé ce samedi 19 décembre."
-    ],
-    "key_points": [
-      "Le résumé du match entre les Girondins de Bordeaux et Les Croisés de Bayonne (3-0, J13 Régional 1), disputé ce samedi 19 décembre."
-    ],
-    "telegram_summary": "Le résumé du match entre les Girondins de Bordeaux et Les Croisés de Bayonne (3-0, J13 Régional 1), disputé ce samedi 19 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-regional-1-devant-30-000-personnes-a-chaban-delmas-les-girondins-de-bordeaux-enchainent-face-aux-croises-de-bayonne-resume-549746.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-regional-1-devant-30-000-personnes-a-chaban-delmas-les-girondins-de-bordeaux-enchainent-face-aux-croises-de-bayonne-resume-549746.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fea2a2e3e92ae17c",
-    "published": "2026-12-19T20:57:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261115152852-3736.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261115152852-3736.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
