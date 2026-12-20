@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -220,7 +220,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -353,7 +353,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -418,7 +418,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -897,7 +897,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -921,7 +921,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T07:08:15+00:00",
+    "published": "2026-12-20T07:35:10+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -938,6 +938,142 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "652334e3c75b8157",
+    "title": "Coupe de France : Sablé FC - Stade Rennais : les compos probables",
+    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
+    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
+    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-sable-fc-stade-rennais-les-compos-probables-549771.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-sable-fc-stade-rennais-les-compos-probables-549771.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=652334e3c75b8157",
+    "published": "2026-12-20T07:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260827163531-3256.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260827163531-3256.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a7868018922bd8c8",
+    "title": "OM : la réponse sans appel d'un joueur aux sanctions de la DNCG et de l'UEFA",
+    "summary": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
+    "summary_short": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
+    "content": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
+    "paragraphs": [
+      "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière."
+    ],
+    "key_points": [
+      "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière."
+    ],
+    "telegram_summary": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
+    "link": "https://www.onzemondial.com/ligue-1/om-la-reponse-sans-appel-dun-joueur-aux-sanctions-de-la-dncg-et-de-luefa-1016316",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-la-reponse-sans-appel-dun-joueur-aux-sanctions-de-la-dncg-et-de-luefa-1016316",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a7868018922bd8c8",
+    "published": "2026-12-20T07:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016316/412868/1200-L-om-la-rponse-sans-appel-d-un-joueur-aux-sanctions-de-la-dncg-et-de-l-uefa.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016316/412868/1200-L-om-la-rponse-sans-appel-d-un-joueur-aux-sanctions-de-la-dncg-et-de-l-uefa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "011a2a1221d2509a",
+    "title": "Coupe de France : US Castanet - OM : les compos probables",
+    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
+    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
+    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-les-compos-probables-549770.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-les-compos-probables-549770.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=011a2a1221d2509a",
+    "published": "2026-12-20T07:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820155435-9343.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820155435-9343.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c17dfb812f9ce073",
+    "title": "Coupe de France : OL - AS Nancy-Lorraine : les compos probables",
+    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
+    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
+    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
+    "paragraphs": [
+      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre."
+    ],
+    "key_points": [
+      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre."
+    ],
+    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-ol-as-nancy-lorraine-les-compos-probables-549769.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-ol-as-nancy-lorraine-les-compos-probables-549769.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c17dfb812f9ce073",
+    "published": "2026-12-20T07:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261125144519-7808.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261125144519-7808.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "094f5aa89545bdef",
@@ -1063,7 +1199,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1164,7 +1300,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1580,7 +1716,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1916,7 +2052,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+      "checked_at": "2026-12-20T07:40:34.783853+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2227,173 +2363,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "460c14d3163821bc",
-    "title": "Serie A : la Juventus s’impose avec la manière contre l’AS Rome",
-    "summary": "La Juvrntus a frappé un grand coup en s’imposant largement sur la pelouse de l’AS Roma (0-3), ce samedi soir, en Serie A. De retour de suspension, Randal Kolo Muani a parfaitement lancé les Bianconeri (…)",
-    "summary_short": "La Juvrntus a frappé un grand coup en s’imposant largement sur la pelouse de l’AS Roma (0-3), ce samedi soir, en Serie A. De retour de suspension, Randal Kolo Muani a parfaitement lancé les Bianconeri (…)",
-    "content": "La Juvrntus a frappé un grand coup en s’imposant largement sur la pelouse de l’AS Roma (0-3), ce samedi soir, en Serie A. De retour de suspension, Randal Kolo Muani a parfaitement lancé les Bianconeri (…)",
-    "paragraphs": [
-      "La Juvrntus a frappé un grand coup en s’imposant largement sur la pelouse de l’AS Roma (0-3), ce samedi soir, en Serie A. De retour de suspension, Randal Kolo Muani a parfaitement lancé les Bianconeri (…)"
-    ],
-    "key_points": [
-      "La Juvrntus a frappé un grand coup en s’imposant largement sur la pelouse de l’AS Roma (0-3), ce samedi soir, en Serie A.",
-      "De retour de suspension, Randal Kolo Muani a parfaitement lancé les Bianconeri (…)"
-    ],
-    "telegram_summary": "La Juvrntus a frappé un grand coup en s’imposant largement sur la pelouse de l’AS Roma (0-3), ce samedi soir, en Serie A. De retour de suspension, Randal Kolo Muani a parfaitement lancé les Bianconeri (…)",
-    "link": "https://www.footmercato.net/a1562469943257527490-serie-a-la-juventus-simpose-avec-la-maniere-contre-las-rome",
-    "source_url": "https://www.footmercato.net/a1562469943257527490-serie-a-la-juventus-simpose-avec-la-maniere-contre-las-rome",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=460c14d3163821bc",
-    "published": "2026-12-19T21:45:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine538049.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine538049.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "891ec5626c1085a7",
-    "title": "Barça : le bijou de João Cancelo contre la Real Sociedad",
-    "summary": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
-    "summary_short": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
-    "content": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
-    "paragraphs": [
-      "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)"
-    ],
-    "key_points": [
-      "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad.",
-      "Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)"
-    ],
-    "telegram_summary": "Même en infériorité numérique, le FC Barcelone continue de dérouler face à la Real Sociedad. Réduits à dix après l’expulsion de Gerard Martín, les Blaugranas ont alourdi le score grâce à une (…)",
-    "link": "https://www.footmercato.net/a1393889446158562097-barca-le-bijou-de-joao-cancelo-contre-la-real-sociedad",
-    "source_url": "https://www.footmercato.net/a1393889446158562097-barca-le-bijou-de-joao-cancelo-contre-la-real-sociedad",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=891ec5626c1085a7",
-    "published": "2026-12-19T21:41:46+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/canceloraphinha.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/canceloraphinha.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50830863",
-      "url": "https://www.espn.com/video/clip/_/id/50830863/barcelona-cruises-3-0-real-sociedad",
-      "published": "2026-12-19T22:11:26Z",
-      "score": 0.222,
-      "matched_terms": [
-        "real",
-        "sociedad"
-      ],
-      "topics": [],
-      "teams": [
-        "Barcelona",
-        "Real Sociedad"
-      ],
-      "athletes": [
-        "Fermín López",
-        "Gerard Martín",
-        "João Cancelo",
-        "Raphinha"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T07:10:16.003852+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "33ce1c272576126e",
-    "title": "Girondins : 13 ans après, Benoît Trémoulinas a rejoué avec les Girondins de Bordeaux (vidéo)",
-    "summary": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
-    "summary_short": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
-    "content": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
-    "paragraphs": [
-      "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…"
-    ],
-    "key_points": [
-      "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…"
-    ],
-    "telegram_summary": "Après avoir accepté de sortir de sa retraite pour rejoindre la mission du FC Girondins de Bordeaux en Régional 1 cette saison, Benoît Trémoulinas, latéral gauche de 40 ans, a retrouvé les pelouses ce…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-girondins-13-ans-apres-benoit-tremoulinas-a-rejoue-avec-les-girondins-de-bordeaux-video-549754.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-girondins-13-ans-apres-benoit-tremoulinas-a-rejoue-avec-les-girondins-de-bordeaux-video-549754.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33ce1c272576126e",
-    "published": "2026-12-19T21:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119150723-1605.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119150723-1605.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "13a62cc86d0b13b8",
-    "title": "Bordeaux entre dans l’histoire du foot amateur avec son retour à Chaban-Delmas",
-    "summary": "Onze ans après avoir quitté son enceinte historique, les Girondins de Bordeaux ont signé un retour retentissant au stade Chaban-Delmas ce samedi face à Bayonne. Devant 30 310 spectateurs, le club a (…)",
-    "summary_short": "Onze ans après avoir quitté son enceinte historique, les Girondins de Bordeaux ont signé un retour retentissant au stade Chaban-Delmas ce samedi face à Bayonne. Devant 30 310 spectateurs, le club a (…)",
-    "content": "Onze ans après avoir quitté son enceinte historique, les Girondins de Bordeaux ont signé un retour retentissant au stade Chaban-Delmas ce samedi face à Bayonne. Devant 30 310 spectateurs, le club a (…)",
-    "paragraphs": [
-      "Onze ans après avoir quitté son enceinte historique, les Girondins de Bordeaux ont signé un retour retentissant au stade Chaban-Delmas ce samedi face à Bayonne. Devant 30 310 spectateurs, le club a (…)"
-    ],
-    "key_points": [
-      "Onze ans après avoir quitté son enceinte historique, les Girondins de Bordeaux ont signé un retour retentissant au stade Chaban-Delmas ce samedi face à Bayonne.",
-      "Devant 30 310 spectateurs, le club a (…)"
-    ],
-    "telegram_summary": "Onze ans après avoir quitté son enceinte historique, les Girondins de Bordeaux ont signé un retour retentissant au stade Chaban-Delmas ce samedi face à Bayonne. Devant 30 310 spectateurs, le club a (…)",
-    "link": "https://www.footmercato.net/a7425311933348265130-bordeaux-entre-dans-lhistoire-du-foot-amateur-avec-son-retour-a-chaban-delmas",
-    "source_url": "https://www.footmercato.net/a7425311933348265130-bordeaux-entre-dans-lhistoire-du-foot-amateur-avec-son-retour-a-chaban-delmas",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=13a62cc86d0b13b8",
-    "published": "2026-12-19T21:35:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bordeaux-6a99bdeb505d6.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/bordeaux-6a99bdeb505d6.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
