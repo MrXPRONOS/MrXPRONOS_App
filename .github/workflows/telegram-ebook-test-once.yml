@@ -1,5 +1,5 @@
 name: Mr XPRONOS - Test visuel e-book Telegram (unique)
-run-name: "Test e-book : Noël à 444 F CFA et bouton unique"
+run-name: "Test e-book : Mise en forme de la légende du test de Noël"
 
 on:
   push:
@@ -16,14 +16,14 @@ concurrency:
 
 jobs:
   publish-to-test-only:
-    name: Envoyer uniquement vers @predict_mrxp
+    name: Actualiser la légende de la publication de test
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
       - name: Charger le visuel et le code de la campagne de Noël validée
         uses: actions/checkout@v4
         with:
-          ref: ac574dc33dff90c499aedba6f6128f6de73e8ba1
+          ref: b729d88dd5fad5290c96ccb7a2574d0bf02aa41f
           persist-credentials: false
           fetch-depth: 1
           sparse-checkout-cone-mode: false
@@ -43,9 +43,58 @@ jobs:
           python -m py_compile scripts/publish_ebook_campaign_test.py scripts/telegram_test_guard.py
           python scripts/publish_ebook_campaign_test.py --dry-run
           PYTHONPATH=scripts python -c 'import telegram_ebook_offer as e; assert e.CAPTION == e.SALE_CAPTION and e.POSTER.name == "affiche-promo-444-fcfa.jpg"'
-      - name: Envoyer une seule publication avec le bouton Télécharger mon guide
-        if: github.run_attempt == '1' && github.event.before == '715eae14d0cda41098559f7dc7263742d35f14e8'
+      - name: Mettre à jour uniquement la légende de la photo de test 1821
+        if: github.run_attempt == '1' && github.event.before == 'b94d4ba7140f7d2aae05c8335c5c505fbfc394fe'
         env:
           TELEGRAM_TEST_CHAT_ID: ${{ secrets.TELEGRAM_TEST_CHAT_ID || '@predict_mrxp' }}
           TELEGRAM_TEST_GUARD_BOT_TOKEN: ${{ secrets.EDITORIAL_TELEGRAM_BOT_TOKEN || secrets.FOOTBALL_NEWS_BOT_TOKEN }}
-        run: python scripts/publish_ebook_campaign_test.py
+        run: |
+          PYTHONPATH=scripts python - <<'PY'
+          import os
+          from xml.etree import ElementTree
+          import requests
+          from telegram_test_guard import validate_test_channel
+          from publish_ebook_campaign_test import EXPECTED_CHANNEL, check_payload
+          from telegram_ebook_offer import CAPTION, BUTTONS, SALE_CAPTION
+
+          check_payload()
+          token = os.environ["TELEGRAM_TEST_GUARD_BOT_TOKEN"]
+          channel = os.environ["TELEGRAM_TEST_CHAT_ID"]
+          if channel not in ("@predict_mrxp", "-1004366833281") or CAPTION != SALE_CAPTION:
+              raise SystemExit("Unexpected test channel or campaign")
+          verified = validate_test_channel(channel, token)
+          chat = verified["chat_id"]
+          if chat != -1004366833281 or verified["username"] != "predict_mrxp":
+              raise SystemExit("Telegram test channel mismatch")
+          msg_id = 1821
+          print("DESTINATION_VERIFIED test post 1821")
+          try:
+              response = requests.post(
+                  "https://api.telegram.org/bot" + token + "/editMessageCaption",
+                  json={"chat_id": chat, "message_id": msg_id, "parse_mode": "HTML",
+                        "caption": CAPTION, "reply_markup": BUTTONS},
+                  timeout=(10, 45), allow_redirects=False,
+              )
+              result = response.json()
+          except (requests.RequestException, ValueError):
+              raise SystemExit("EDIT_UNCONFIRMED: check test post before any other action") from None
+          if not response.ok or result.get("ok") is not True:
+              reason = str(result.get("description", "")).replace(token, "***")[:140]
+              raise SystemExit("EDIT_REJECTED " + str(response.status_code) + " " + reason)
+          msg = result.get("result") or {}
+          if msg.get("chat", {}).get("id") != chat or msg.get("message_id") != msg_id:
+              raise SystemExit("EDIT_UNCONFIRMED: unexpected Telegram receipt")
+          print("TELEGRAM_TEST_EDITED https://t.me/predict_mrxp/1821")
+          plain = "".join(ElementTree.fromstring("<root>" + CAPTION + "</root>").itertext())
+          rows = msg.get("reply_markup", {}).get("inline_keyboard", [])
+          expected = BUTTONS["inline_keyboard"][0][0]
+          entities = [e["type"] for e in msg.get("caption_entities", [])]
+          print("ENTITIES_RECEIVED", entities)
+          if not msg.get("photo") or msg.get("caption", "").split() != plain.split():
+              raise SystemExit("EDIT_MISMATCH: photo or caption")
+          if len(rows) != 1 or len(rows[0]) != 1 or any(rows[0][0].get(k) != expected[k] for k in ("text", "url")):
+              raise SystemExit("EDIT_MISMATCH: guide button")
+          if not {"italic", "bold", "blockquote"}.issubset(entities):
+              raise SystemExit("EDIT_MISMATCH: markup")
+          print("EDIT_CONFIRMED photo caption bold italic blockquote single guide button")
+          PY
