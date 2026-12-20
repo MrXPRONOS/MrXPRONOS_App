@@ -32,7 +32,7 @@
       "source": "ESPN News API",
       "article_id": "50839275",
       "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
-      "published": "2026-12-20T20:06:56Z",
+      "published": "2026-12-20T21:27:04Z",
       "score": 0.4,
       "matched_terms": [
         "bruno",
@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -252,7 +252,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -349,7 +349,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -391,40 +391,6 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "a66edcfec660f400",
-    "title": "OL : La terrible statistique de Carlos Vicens pour ses débuts avec l'OL au Groupama Stadium",
-    "summary": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
-    "summary_short": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
-    "content": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
-    "paragraphs": [
-      "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…"
-    ],
-    "key_points": [
-      "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…"
-    ],
-    "telegram_summary": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-terrible-statistique-de-carlos-vicens-pour-ses-debuts-avec-l-ol-au-groupama-stadium-549825.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-terrible-statistique-de-carlos-vicens-pour-ses-debuts-avec-l-ol-au-groupama-stadium-549825.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a66edcfec660f400",
-    "published": "2026-12-20T16:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "21e200fd452316a7",
@@ -514,7 +480,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -737,6 +703,170 @@
     "quality_score": 82
   },
   {
+    "slug": "a04eab564a84508b",
+    "title": "RC Lens : Une inquiétude pour Didier Digard après la blessure de Mezian Mesloub face à l'US Reipertswiller",
+    "summary": "Mezian Mesloub est sorti sur blessure lors du match de Coupe de France contre l'US Reipertswiller.",
+    "summary_short": "Mezian Mesloub est sorti sur blessure lors du match de Coupe de France contre l'US Reipertswiller.",
+    "content": "Mezian Mesloub est sorti sur blessure lors du match de Coupe de France contre l'US Reipertswiller.",
+    "paragraphs": [
+      "Mezian Mesloub est sorti sur blessure lors du match de Coupe de France contre l'US Reipertswiller."
+    ],
+    "key_points": [
+      "Mezian Mesloub est sorti sur blessure lors du match de Coupe de France contre l'US Reipertswiller."
+    ],
+    "telegram_summary": "Mezian Mesloub est sorti sur blessure lors du match de Coupe de France contre l'US Reipertswiller.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-une-inquietude-pour-didier-digard-apres-la-blessure-de-mezian-mesloub-face-a-l-us-reipertswiller-549863.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-une-inquietude-pour-didier-digard-apres-la-blessure-de-mezian-mesloub-face-a-l-us-reipertswiller-549863.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a04eab564a84508b",
+    "published": "2026-12-20T21:32:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012171453-9813.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012171453-9813.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "67358e0093166746",
+    "title": "Arsenal eye winger Nusa as Arteta bids to boost attack",
+    "summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+    "summary_short": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+    "content": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+    "paragraphs": [
+      "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement."
+    ],
+    "key_points": [
+      "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement."
+    ],
+    "telegram_summary": "Norway winger Antonio Nusa is on Arsenal's January wishlist as the Premier League leaders keep pushing for improvement.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yylgk5jn7o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67358e0093166746",
+    "published": "2026-12-20T21:30:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4044/live/a25796e0-fcb7-11f1-95bb-413e7878ef9a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50821440",
+      "url": "https://www.espn.com/video/clip/_/id/50821440/will-nusa-end-arsenal-psg",
+      "published": "2026-12-18T23:03:32Z",
+      "score": 0.25,
+      "matched_terms": [
+        "arsenal",
+        "nusa"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Paris Saint-Germain",
+        "RB Leipzig"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "062d25ba2f77e637",
+    "title": "\"L'une des périodes les plus chargées de ma vie\", Erling Haaland avoue être à bout de souffle !",
+    "summary": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
+    "summary_short": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
+    "content": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
+    "paragraphs": [
+      "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année."
+    ],
+    "key_points": [
+      "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année."
+    ],
+    "telegram_summary": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
+    "link": "https://www.onzemondial.com/premier-league/lune-des-periodes-les-plus-chargees-de-ma-vie-erling-haaland-avoue-etre-a-bout-de-souffle-1016500",
+    "source_url": "https://www.onzemondial.com/premier-league/lune-des-periodes-les-plus-chargees-de-ma-vie-erling-haaland-avoue-etre-a-bout-de-souffle-1016500",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=062d25ba2f77e637",
+    "published": "2026-12-20T21:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016500/412914/1200-L-l-une-des-priodes-les-plus-charges-de-ma-vie-erling-haaland-avoue-tre-bout-de-souffle.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016500/412914/1200-L-l-une-des-priodes-les-plus-charges-de-ma-vie-erling-haaland-avoue-tre-bout-de-souffle.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3e42fd3a8036848b",
+    "title": "Mamelodi Sundonws : l’attaquant Arthur Sales hospitalisé en soins intensifs",
+    "summary": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
+    "summary_short": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
+    "content": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
+    "paragraphs": [
+      "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)"
+    ],
+    "key_points": [
+      "L’inquiétude est immense autour d’Arthur Sales.",
+      "L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)"
+    ],
+    "telegram_summary": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
+    "link": "https://www.footmercato.net/a7068865372274908861-mamelodi-sundonws-lattaquant-arthur-sales-hospitalise-en-soins-intensifs-apres-une-grave-blessure",
+    "source_url": "https://www.footmercato.net/a7068865372274908861-mamelodi-sundonws-lattaquant-arthur-sales-hospitalise-en-soins-intensifs-apres-une-grave-blessure",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e42fd3a8036848b",
+    "published": "2026-12-20T21:17:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532034-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532034-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "64afc7e8cbbd1228",
     "title": "OM : Un collectif d'avocats prépare une action en justice pour contester les sanctions de l'UEFA",
     "summary": "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA.",
@@ -798,11 +928,36 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50840730",
+      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+      "published": "2026-12-20T21:22:24Z",
+      "score": 0.333,
+      "matched_terms": [
+        "bottom",
+        "disaster",
+        "pochettino"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "9bbfc0f8deeddf23",
@@ -874,6 +1029,40 @@
     "quality_score": 92
   },
   {
+    "slug": "a0f7001a3841deaa",
+    "title": "Sunderland : Fofana n'y arrive vraiment pas",
+    "summary": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
+    "summary_short": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
+    "content": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
+    "paragraphs": [
+      "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#..."
+    ],
+    "key_points": [
+      "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland."
+    ],
+    "telegram_summary": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
+    "link": "https://m.maxifoot.fr/football/article-66927.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66927.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0f7001a3841deaa",
+    "published": "2026-12-20T20:55:43+00:00",
+    "image": "https://photo.maxifoot.fr/fofana-sunderland-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/fofana-sunderland-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "aa0da559d39c5fb8",
     "title": "Bayern confident of Ngumoha deal - Monday's gossip",
     "summary": "Bayern Munich believe they can convince Rio Ngumoha to leave Liverpool, Juventus want a permanent Nick Woltemade deal, Atletico Madrid are eyeing Amad Diallo, plus more.",
@@ -928,7 +1117,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1160,7 +1349,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1202,6 +1391,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "1cdfbc41b751fb05",
+    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
+    "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+    "summary_short": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+    "content": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+    "paragraphs": [
+      "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
+    ],
+    "key_points": [
+      "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
+    ],
+    "telegram_summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cdfbc41b751fb05",
+    "published": "2026-12-20T20:03:21+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "eb5a94fe127d62d2",
@@ -1843,7 +2066,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1913,11 +2136,35 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50840730",
+      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
+      "published": "2026-12-20T21:22:24Z",
+      "score": 0.2,
+      "matched_terms": [
+        "bottom",
+        "christmas"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "5c3206205f6f3dfc",
@@ -2007,7 +2254,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
+      "checked_at": "2026-12-20T21:40:35.400909+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2117,228 +2364,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "a94080975983fbb8",
-    "title": "Coupe de France : Tous les résultats des 32èmes de finale",
-    "summary": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "summary_short": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "content": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "paragraphs": [
-      "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre."
-    ],
-    "telegram_summary": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a94080975983fbb8",
-    "published": "2026-12-20T18:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "0da6916175625a86",
-    "title": "Football: Arsenal l'emporte contre Manchester United, qui passera Noël dernier de Premier League",
-    "summary": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
-    "summary_short": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
-    "content": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
-    "paragraphs": [
-      "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier."
-    ],
-    "key_points": [
-      "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre.",
-      "De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier."
-    ],
-    "telegram_summary": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
-    "link": "https://www.rfi.fr/fr/sports/20261220-arsenal-l-emporte-contre-manchester-united-qui-passera-no%C3%ABl-dernier-de-premier-league",
-    "source_url": "https://www.rfi.fr/fr/sports/20261220-arsenal-l-emporte-contre-manchester-united-qui-passera-no%C3%ABl-dernier-de-premier-league",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0da6916175625a86",
-    "published": "2026-12-20T18:29:36+00:00",
-    "image": "https://s.rfi.fr/media/display/784f0c9a-fca1-11f1-9063-c96e65c7c051/w:1024/p:16x9/AP26354633885101.jpg",
-    "source_image": "https://s.rfi.fr/media/display/784f0c9a-fca1-11f1-9063-c96e65c7c051/w:1024/p:16x9/AP26354633885101.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50818665",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "published": "2026-12-18T15:32:27Z",
-      "score": 0.333,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
-    },
-    "quality_sources": [
-      "RFI",
-      "ESPN"
-    ],
-    "quality_score": 94
-  },
-  {
-    "slug": "d3d2d9965441f89f",
-    "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
-    "summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-    "summary_short": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-    "content": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-    "paragraphs": [
-      "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
-    ],
-    "key_points": [
-      "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
-    ],
-    "telegram_summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3d2d9965441f89f",
-    "published": "2026-12-20T18:28:51+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4cf03c90ccf61c54",
-    "title": "Premier League : Malgré un doublé de Bruno Fernandes, Manchester United s’incline contre Arsenal et reste dernier du championnat d’Angleterre",
-    "summary": "Le doublé de Bruno Fernandes n’aura servi à rien.",
-    "summary_short": "Le doublé de Bruno Fernandes n’aura servi à rien.",
-    "content": "Le doublé de Bruno Fernandes n’aura servi à rien.",
-    "paragraphs": [
-      "Le doublé de Bruno Fernandes n’aura servi à rien."
-    ],
-    "key_points": [
-      "Le doublé de Bruno Fernandes n’aura servi à rien."
-    ],
-    "telegram_summary": "Le doublé de Bruno Fernandes n’aura servi à rien.",
-    "link": "https://www.sofoot.com/breves/premier-league-malgre-un-double-de-bruno-fernandes-manchester-united-sincline-contre-arsenal-et-reste-dernier-du-championnat-dangleterre",
-    "source_url": "https://www.sofoot.com/breves/premier-league-malgre-un-double-de-bruno-fernandes-manchester-united-sincline-contre-arsenal-et-reste-dernier-du-championnat-dangleterre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cf03c90ccf61c54",
-    "published": "2026-12-20T18:27:50+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20192140/15633424.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20192140/15633424.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50818665",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "published": "2026-12-18T15:32:27Z",
-      "score": 0.235,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T21:10:29.228702+00:00"
-    },
-    "quality_sources": [
-      "So Foot",
-      "ESPN"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "c12f822e62c00685",
-    "title": "OM : le seul club sanctionné depuis la DNCG existe, l'énorme tacle de Genesio !",
-    "summary": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "summary_short": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "content": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "paragraphs": [
-      "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France."
-    ],
-    "key_points": [
-      "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France."
-    ],
-    "telegram_summary": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-seul-club-sanctionne-depuis-la-dncg-existe-lenorme-tacle-de-genesio-1016510",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-seul-club-sanctionne-depuis-la-dncg-existe-lenorme-tacle-de-genesio-1016510",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c12f822e62c00685",
-    "published": "2026-12-20T18:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016510/412917/1200-L-om-le-seul-club-sanctionn-depuis-la-dncg-existe-l-norme-tacle-de-genesio.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016510/412917/1200-L-om-le-seul-club-sanctionn-depuis-la-dncg-existe-l-norme-tacle-de-genesio.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
