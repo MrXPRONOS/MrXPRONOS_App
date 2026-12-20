@@ -3797,11 +3797,11 @@
       "revalidated_at": "2026-12-09T00:06:50.148266+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-19T20:24:40.599102+00:00",
+      "settlement_checked_at": "2026-12-20T04:22:11.412491+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-20T00:24:40.599102+00:00"
+        "next_retry_after": "2026-12-20T08:22:11.412491+00:00"
       }
     },
     {
@@ -7640,11 +7640,11 @@
       "revalidated_at": "2026-12-13T02:52:59.999194+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
       "settlement_pending": true,
-      "settlement_checked_at": "2026-12-19T20:24:40.599102+00:00",
+      "settlement_checked_at": "2026-12-20T04:22:11.412491+00:00",
       "settlement_watchdog": {
         "stage": "fallback",
         "pending": true,
-        "next_retry_after": "2026-12-20T00:24:40.599102+00:00"
+        "next_retry_after": "2026-12-20T08:22:11.412491+00:00"
       }
     },
     {
@@ -9944,12 +9944,12 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
-      "verified_prediction": false,
-      "verified_double": false,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 1,
+      "away_score": 0,
+      "verified_prediction": true,
+      "verified_double": true,
       "prediction": {
         "type": "Total buts : Under 3,5",
         "label": "Total buts : Under 3,5",
@@ -10055,7 +10055,12 @@
       "generated_at": "2026-12-18T00:07:02.092239+00:00",
       "combo_only": false,
       "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
-      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
+      "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
+      "settlement_watchdog": {
+        "stage": "h4",
+        "settled_at": "2026-12-20T04:22:11.412491+00:00",
+        "pending": false
+      }
     },
     {
       "id": "bsd:602760",
@@ -14264,7 +14269,8 @@
       "bsd:220944:UNDER_35:2026-12-19T15:00:00+00:00",
       "bsd:224284:1X:2026-12-19T15:00:00+00:00",
       "bsd:588370:1X:2026-12-19T17:30:00+00:00",
-      "bsd:649344:UNDER_35:2026-12-19T19:00:00+00:00"
+      "bsd:649344:UNDER_35:2026-12-19T19:00:00+00:00",
+      "bsd:657149:UNDER_35:2026-12-19T23:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
@@ -14284,12 +14290,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 227,
-        "wins": 184,
-        "sum_pred": 180.95800000000008,
+        "n": 228,
+        "wins": 185,
+        "sum_pred": 181.76600000000008,
         "penalty": 0.0,
-        "hit_rate": 0.810573,
-        "average_predicted": 0.797172
+        "hit_rate": 0.811404,
+        "average_predicted": 0.797219
       },
       "OVER_15": {
         "n": 109,
@@ -14342,16 +14348,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 337,
-        "wins": 270,
-        "sum_pred": 266.5110000000001,
+        "n": 338,
+        "wins": 271,
+        "sum_pred": 267.3190000000001,
         "penalty": 0.0,
-        "hit_rate": 0.801187,
-        "average_predicted": 0.790834
+        "hit_rate": 0.801775,
+        "average_predicted": 0.790885
       }
     },
     "last_added": 1,
-    "updated_at": "2026-12-20T00:06:51.399925+00:00",
+    "updated_at": "2026-12-20T04:22:11.412491+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -15531,6 +15537,14 @@
         "penalty": 0.0,
         "hit_rate": 1.0,
         "average_predicted": 0.81
+      },
+      "Colombian Copa BetPlay DIMAYOR|UNDER_35": {
+        "n": 1,
+        "wins": 1,
+        "sum_pred": 0.8079999999999999,
+        "penalty": 0.0,
+        "hit_rate": 1.0,
+        "average_predicted": 0.808
       }
     }
   },
@@ -51551,5 +51565,16 @@
       "league_names_from_authenticated_bsd_directory": true,
       "unverified_external_matches_never_published": true
     }
+  },
+  "settlement_watchdog": {
+    "updated_at": "2026-12-20T04:22:11.412491+00:00",
+    "checked": 3,
+    "settled": 1,
+    "pending": 2,
+    "h4": 1,
+    "h8": 0,
+    "fallback": 2,
+    "detail_hits": 1,
+    "reconciled_finished": 0
   }
 }
