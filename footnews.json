@@ -258,7 +258,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T18:10:22.530989+00:00"
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -299,110 +299,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "0d5ebd64c917ad75",
-    "title": "Fiorentina : ça vire déjà au cauchemar pour Franco Mastantuono !",
-    "summary": "Après des débuts prometteurs avec la Fiorentina, le prêt de Franco Mastantuono tourne au vinaigre en Toscane. A mi-saison, l’Argentin, prêté par le Real Madrid, est pris pour cible par la presse (…)",
-    "summary_short": "Après des débuts prometteurs avec la Fiorentina, le prêt de Franco Mastantuono tourne au vinaigre en Toscane. A mi-saison, l’Argentin, prêté par le Real Madrid, est pris pour cible par la presse (…)",
-    "content": "Après des débuts prometteurs avec la Fiorentina, le prêt de Franco Mastantuono tourne au vinaigre en Toscane. A mi-saison, l’Argentin, prêté par le Real Madrid, est pris pour cible par la presse (…)",
-    "paragraphs": [
-      "Après des débuts prometteurs avec la Fiorentina, le prêt de Franco Mastantuono tourne au vinaigre en Toscane. A mi-saison, l’Argentin, prêté par le Real Madrid, est pris pour cible par la presse (…)"
-    ],
-    "key_points": [
-      "Après des débuts prometteurs avec la Fiorentina, le prêt de Franco Mastantuono tourne au vinaigre en Toscane.",
-      "A mi-saison, l’Argentin, prêté par le Real Madrid, est pris pour cible par la presse (…)"
-    ],
-    "telegram_summary": "Après des débuts prometteurs avec la Fiorentina, le prêt de Franco Mastantuono tourne au vinaigre en Toscane. A mi-saison, l’Argentin, prêté par le Real Madrid, est pris pour cible par la presse (…)",
-    "link": "https://www.footmercato.net/a5171929950003220968-fiorentina-ca-vire-deja-au-cauchemar-pour-franco-mastantuono",
-    "source_url": "https://www.footmercato.net/a5171929950003220968-fiorentina-ca-vire-deja-au-cauchemar-pour-franco-mastantuono",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d5ebd64c917ad75",
-    "published": "2026-12-20T15:01:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine512999-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine512999-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e6a096a4a4827895",
-    "title": "Barça : Lamine Yamal en vacances à Dubaï pendant 10 jours mais…",
-    "summary": "Touché aux ischio-jambiers de la cuisse droite, Lamine Yamal profite de la trêve hivernale pour recharger les batteries sans pour autant mettre sa récupération entre parenthèses. Selon Mundo (…)",
-    "summary_short": "Touché aux ischio-jambiers de la cuisse droite, Lamine Yamal profite de la trêve hivernale pour recharger les batteries sans pour autant mettre sa récupération entre parenthèses. Selon Mundo (…)",
-    "content": "Touché aux ischio-jambiers de la cuisse droite, Lamine Yamal profite de la trêve hivernale pour recharger les batteries sans pour autant mettre sa récupération entre parenthèses. Selon Mundo (…)",
-    "paragraphs": [
-      "Touché aux ischio-jambiers de la cuisse droite, Lamine Yamal profite de la trêve hivernale pour recharger les batteries sans pour autant mettre sa récupération entre parenthèses. Selon Mundo (…)"
-    ],
-    "key_points": [
-      "Touché aux ischio-jambiers de la cuisse droite, Lamine Yamal profite de la trêve hivernale pour recharger les batteries sans pour autant mettre sa récupération entre parenthèses."
-    ],
-    "telegram_summary": "Touché aux ischio-jambiers de la cuisse droite, Lamine Yamal profite de la trêve hivernale pour recharger les batteries sans pour autant mettre sa récupération entre parenthèses. Selon Mundo (…)",
-    "link": "https://www.footmercato.net/a7183396664604645403-barca-lamine-yamal-en-vacances-a-dubai-pendant-10-jours-mais",
-    "source_url": "https://www.footmercato.net/a7183396664604645403-barca-lamine-yamal-en-vacances-a-dubai-pendant-10-jours-mais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e6a096a4a4827895",
-    "published": "2026-12-20T14:44:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamal2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "137bdc8fba87fe7f",
-    "title": "Le PSG a pris sa décision pour Eli Junior Kroupi",
-    "summary": "Étincelant depuis son arrivée en Angleterre, Eli Junior Kroupi fait le bonheur de Bournemouth. Auteur de 14 réalisations et sept passes décisives en 47 matchs avec les Cherries depuis sa venue à l’été (…)",
-    "summary_short": "Étincelant depuis son arrivée en Angleterre, Eli Junior Kroupi fait le bonheur de Bournemouth. Auteur de 14 réalisations et sept passes décisives en 47 matchs avec les Cherries depuis sa venue à l’été (…)",
-    "content": "Étincelant depuis son arrivée en Angleterre, Eli Junior Kroupi fait le bonheur de Bournemouth. Auteur de 14 réalisations et sept passes décisives en 47 matchs avec les Cherries depuis sa venue à l’été (…)",
-    "paragraphs": [
-      "Étincelant depuis son arrivée en Angleterre, Eli Junior Kroupi fait le bonheur de Bournemouth. Auteur de 14 réalisations et sept passes décisives en 47 matchs avec les Cherries depuis sa venue à l’été (…)"
-    ],
-    "key_points": [
-      "Étincelant depuis son arrivée en Angleterre, Eli Junior Kroupi fait le bonheur de Bournemouth.",
-      "Auteur de 14 réalisations et sept passes décisives en 47 matchs avec les Cherries depuis sa venue à l’été (…)"
-    ],
-    "telegram_summary": "Étincelant depuis son arrivée en Angleterre, Eli Junior Kroupi fait le bonheur de Bournemouth. Auteur de 14 réalisations et sept passes décisives en 47 matchs avec les Cherries depuis sa venue à l’été (…)",
-    "link": "https://www.footmercato.net/a6402297613140520750-le-psg-a-pris-sa-decision-pour-eli-junior-kroupi",
-    "source_url": "https://www.footmercato.net/a6402297613140520750-le-psg-a-pris-sa-decision-pour-eli-junior-kroupi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=137bdc8fba87fe7f",
-    "published": "2026-12-20T14:11:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/junior-kroupi-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/junior-kroupi-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "feffd1abd79f986f",
@@ -527,7 +423,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T18:10:22.530989+00:00"
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -786,6 +682,591 @@
     "quality_score": 83
   },
   {
+    "slug": "6a473496b5d57719",
+    "title": "Coupe de France : l’AS Monaco sans pitié contre Riviera",
+    "summary": "Tout comme 14 des 16 équipes de Ligue 1 ayant déjà disputé leur 32e de finale de Coupe de France, l’AS Monaco sera au rendez-vous du tour suivant. En déplacement au stade Charles Ehrmann (Nice), le (…)",
+    "summary_short": "Tout comme 14 des 16 équipes de Ligue 1 ayant déjà disputé leur 32e de finale de Coupe de France, l’AS Monaco sera au rendez-vous du tour suivant. En déplacement au stade Charles Ehrmann (Nice), le (…)",
+    "content": "Tout comme 14 des 16 équipes de Ligue 1 ayant déjà disputé leur 32e de finale de Coupe de France, l’AS Monaco sera au rendez-vous du tour suivant. En déplacement au stade Charles Ehrmann (Nice), le (…)",
+    "paragraphs": [
+      "Tout comme 14 des 16 équipes de Ligue 1 ayant déjà disputé leur 32e de finale de Coupe de France, l’AS Monaco sera au rendez-vous du tour suivant. En déplacement au stade Charles Ehrmann (Nice), le (…)"
+    ],
+    "key_points": [
+      "Tout comme 14 des 16 équipes de Ligue 1 ayant déjà disputé leur 32e de finale de Coupe de France, l’AS Monaco sera au rendez-vous du tour suivant.",
+      "En déplacement au stade Charles Ehrmann (Nice), le (…)"
+    ],
+    "telegram_summary": "Tout comme 14 des 16 équipes de Ligue 1 ayant déjà disputé leur 32e de finale de Coupe de France, l’AS Monaco sera au rendez-vous du tour suivant. En déplacement au stade Charles Ehrmann (Nice), le (…)",
+    "link": "https://www.footmercato.net/a8030852459940830685-coupe-de-france-las-monaco-sans-pitie-contre-riviera",
+    "source_url": "https://www.footmercato.net/a8030852459940830685-coupe-de-france-las-monaco-sans-pitie-contre-riviera",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a473496b5d57719",
+    "published": "2026-12-20T18:31:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo837430-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo837430-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "26fa2ca9d6527645",
+    "title": "Coupe de France : suivez en direct le tirage au sort des 16es de finale",
+    "summary": "En attendant l’ultime affiche des 32es de finale de la Coupe de France opposant Lens à Reipertswiller, le tirage au sort des 16es de finale avaient lieu ce dimanche soir. Les principaux favoris sont (…)",
+    "summary_short": "En attendant l’ultime affiche des 32es de finale de la Coupe de France opposant Lens à Reipertswiller, le tirage au sort des 16es de finale avaient lieu ce dimanche soir. Les principaux favoris sont (…)",
+    "content": "En attendant l’ultime affiche des 32es de finale de la Coupe de France opposant Lens à Reipertswiller, le tirage au sort des 16es de finale avaient lieu ce dimanche soir. Les principaux favoris sont (…)",
+    "paragraphs": [
+      "En attendant l’ultime affiche des 32es de finale de la Coupe de France opposant Lens à Reipertswiller, le tirage au sort des 16es de finale avaient lieu ce dimanche soir. Les principaux favoris sont (…)"
+    ],
+    "key_points": [
+      "En attendant l’ultime affiche des 32es de finale de la Coupe de France opposant Lens à Reipertswiller, le tirage au sort des 16es de finale avaient lieu ce dimanche soir."
+    ],
+    "telegram_summary": "En attendant l’ultime affiche des 32es de finale de la Coupe de France opposant Lens à Reipertswiller, le tirage au sort des 16es de finale avaient lieu ce dimanche soir. Les principaux favoris sont (…)",
+    "link": "https://www.footmercato.net/a7416887731359648650-coupe-de-france-suivez-en-direct-le-tirage-au-sort-des-16es-de-finale",
+    "source_url": "https://www.footmercato.net/a7416887731359648650-coupe-de-france-suivez-en-direct-le-tirage-au-sort-des-16es-de-finale",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=26fa2ca9d6527645",
+    "published": "2026-12-20T18:30:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "a94080975983fbb8",
+    "title": "Coupe de France : Tous les résultats des 32èmes de finale",
+    "summary": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
+    "summary_short": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
+    "content": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
+    "paragraphs": [
+      "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre."
+    ],
+    "key_points": [
+      "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre."
+    ],
+    "telegram_summary": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a94080975983fbb8",
+    "published": "2026-12-20T18:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0da6916175625a86",
+    "title": "Arsenal l'emporte contre Manchester United, qui passera Noël dernier de Premier League",
+    "summary": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
+    "summary_short": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
+    "content": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
+    "paragraphs": [
+      "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier."
+    ],
+    "key_points": [
+      "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre.",
+      "De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier."
+    ],
+    "telegram_summary": "Arsenal a souffert mais a fini par l'emporter 3-2 à domicile contre Manchester United, ce dimanche 20 décembre. De quoi donner 6 points d'avance aux Gunners en tête de la Premier League, mais surtout condamner les Red Devils à passer Noël à la place de bon dernier.",
+    "link": "https://www.rfi.fr/fr/sports/20261220-arsenal-l-emporte-contre-manchester-united-qui-passera-no%C3%ABl-dernier-de-premier-league",
+    "source_url": "https://www.rfi.fr/fr/sports/20261220-arsenal-l-emporte-contre-manchester-united-qui-passera-no%C3%ABl-dernier-de-premier-league",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0da6916175625a86",
+    "published": "2026-12-20T18:29:36+00:00",
+    "image": "https://s.rfi.fr/media/display/784f0c9a-fca1-11f1-9063-c96e65c7c051/w:1024/p:16x9/AP26354633885101.jpg",
+    "source_image": "https://s.rfi.fr/media/display/784f0c9a-fca1-11f1-9063-c96e65c7c051/w:1024/p:16x9/AP26354633885101.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.333,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
+    },
+    "quality_sources": [
+      "RFI",
+      "ESPN"
+    ],
+    "quality_score": 94
+  },
+  {
+    "slug": "d3d2d9965441f89f",
+    "title": "Guimaraes shines but off day for Mount - Arsenal v Man Utd player ratings",
+    "summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+    "summary_short": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+    "content": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+    "paragraphs": [
+      "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
+    ],
+    "key_points": [
+      "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them."
+    ],
+    "telegram_summary": "How Arsenal and Manchester United's players rated in their Premier League match - and how you rated them.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c65yylxwvyl5o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3d2d9965441f89f",
+    "published": "2026-12-20T18:28:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f40e/live/a8cd6a30-fc9f-11f1-b58d-1b7a227a3a13.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4cf03c90ccf61c54",
+    "title": "Premier League : Malgré un doublé de Bruno Fernandes, Manchester United s’incline contre Arsenal et reste dernier du championnat d’Angleterre",
+    "summary": "Le doublé de Bruno Fernandes n'aura servi à rien.",
+    "summary_short": "Le doublé de Bruno Fernandes n'aura servi à rien.",
+    "content": "Le doublé de Bruno Fernandes n'aura servi à rien.",
+    "paragraphs": [
+      "Le doublé de Bruno Fernandes n'aura servi à rien."
+    ],
+    "key_points": [
+      "Le doublé de Bruno Fernandes n'aura servi à rien."
+    ],
+    "telegram_summary": "Le doublé de Bruno Fernandes n'aura servi à rien.",
+    "link": "https://www.sofoot.com/breves/premier-league-malgre-un-double-de-bruno-fernandes-manchester-united-sincline-contre-arsenal-et-reste-dernier-du-championnat-dangleterre",
+    "source_url": "https://www.sofoot.com/breves/premier-league-malgre-un-double-de-bruno-fernandes-manchester-united-sincline-contre-arsenal-et-reste-dernier-du-championnat-dangleterre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4cf03c90ccf61c54",
+    "published": "2026-12-20T18:27:50+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20192140/15633424.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20192140/15633424.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.235,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
+    },
+    "quality_sources": [
+      "So Foot",
+      "ESPN"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "c12f822e62c00685",
+    "title": "OM : le seul club sanctionné depuis la DNCG existe, l'énorme tacle de Genesio !",
+    "summary": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
+    "summary_short": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
+    "content": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
+    "paragraphs": [
+      "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France."
+    ],
+    "key_points": [
+      "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France."
+    ],
+    "telegram_summary": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
+    "link": "https://www.onzemondial.com/ligue-1/om-le-seul-club-sanctionne-depuis-la-dncg-existe-lenorme-tacle-de-genesio-1016510",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-le-seul-club-sanctionne-depuis-la-dncg-existe-lenorme-tacle-de-genesio-1016510",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c12f822e62c00685",
+    "published": "2026-12-20T18:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016510/412917/1200-L-om-le-seul-club-sanctionn-depuis-la-dncg-existe-l-norme-tacle-de-genesio.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016510/412917/1200-L-om-le-seul-club-sanctionn-depuis-la-dncg-existe-l-norme-tacle-de-genesio.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "a556532b908e0194",
+    "title": "Premier League : Arsenal se fait peur mais enfonce la lanterne rouge Manchester United",
+    "summary": "Dans un choc des extrêmes qui a tenu toutes ses promesses, Arsenal a enfoncé Manchester United un peu plus dans le bas du classement (3-2).Ce dimanche, la Premier League nous livrait une dernière (…)",
+    "summary_short": "Dans un choc des extrêmes qui a tenu toutes ses promesses, Arsenal a enfoncé Manchester United un peu plus dans le bas du classement (3-2).Ce dimanche, la Premier League nous livrait une dernière (…)",
+    "content": "Dans un choc des extrêmes qui a tenu toutes ses promesses, Arsenal a enfoncé Manchester United un peu plus dans le bas du classement (3-2).Ce dimanche, la Premier League nous livrait une dernière (…)",
+    "paragraphs": [
+      "Dans un choc des extrêmes qui a tenu toutes ses promesses, Arsenal a enfoncé Manchester United un peu plus dans le bas du classement (3-2).Ce dimanche, la Premier League nous livrait une dernière (…)"
+    ],
+    "key_points": [
+      "Dans un choc des extrêmes qui a tenu toutes ses promesses, Arsenal a enfoncé Manchester United un peu plus dans le bas du classement (3-2).Ce dimanche, la Premier League nous livrait une dernière (…)"
+    ],
+    "telegram_summary": "Dans un choc des extrêmes qui a tenu toutes ses promesses, Arsenal a enfoncé Manchester United un peu plus dans le bas du classement (3-2).Ce dimanche, la Premier League nous livrait une dernière (…)",
+    "link": "https://www.footmercato.net/a1193907329737973261-premier-league-arsenal-se-fait-peur-mais-enfonce-la-lanterne-rouge-manchester-united",
+    "source_url": "https://www.footmercato.net/a1193907329737973261-premier-league-arsenal-se-fait-peur-mais-enfonce-la-lanterne-rouge-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a556532b908e0194",
+    "published": "2026-12-20T18:24:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine539268.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine539268.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.308,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "af814abf1a143f68",
+    "title": "Arsenal souffre mais s'impose face à Manchester United, dernier de Premier League",
+    "summary": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
+    "summary_short": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
+    "content": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
+    "paragraphs": [
+      "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat."
+    ],
+    "key_points": [
+      "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat."
+    ],
+    "telegram_summary": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
+    "link": "https://www.onzemondial.com/premier-league/arsenal-souffre-mais-simpose-face-a-manchester-united-dernier-de-premier-league-1016513",
+    "source_url": "https://www.onzemondial.com/premier-league/arsenal-souffre-mais-simpose-face-a-manchester-united-dernier-de-premier-league-1016513",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=af814abf1a143f68",
+    "published": "2026-12-20T18:24:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016513/412918/1200-L-arsenal-souffre-mais-s-impose-face-manchester-united-dernier-de-premier-league.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016513/412918/1200-L-arsenal-souffre-mais-s-impose-face-manchester-united-dernier-de-premier-league.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.333,
+      "matched_terms": [
+        "league",
+        "manchester",
+        "premier",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9c6f666c0105166d",
+    "title": "Coupe de France : L'AS Monaco cartonne le Riviera FC et rejoint les 16èmes de finale (résumé)",
+    "summary": "Ce dimanche 20 décembre, au Stade Charles-Ehrmann de Nice, l'AS Monaco a facilement disposé du Riviera FC (0-6), lors des 32èmes de finale de la Coupe de France.",
+    "summary_short": "Ce dimanche 20 décembre, au Stade Charles-Ehrmann de Nice, l'AS Monaco a facilement disposé du Riviera FC (0-6), lors des 32èmes de finale de la Coupe de France.",
+    "content": "Ce dimanche 20 décembre, au Stade Charles-Ehrmann de Nice, l'AS Monaco a facilement disposé du Riviera FC (0-6), lors des 32èmes de finale de la Coupe de France.",
+    "paragraphs": [
+      "Ce dimanche 20 décembre, au Stade Charles-Ehrmann de Nice, l'AS Monaco a facilement disposé du Riviera FC (0-6), lors des 32èmes de finale de la Coupe de France."
+    ],
+    "key_points": [
+      "Ce dimanche 20 décembre, au Stade Charles-Ehrmann de Nice, l'AS Monaco a facilement disposé du Riviera FC (0-6), lors des 32èmes de finale de la Coupe de France."
+    ],
+    "telegram_summary": "Ce dimanche 20 décembre, au Stade Charles-Ehrmann de Nice, l'AS Monaco a facilement disposé du Riviera FC (0-6), lors des 32èmes de finale de la Coupe de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-as-monaco-cartonne-le-riviera-fc-et-rejoint-les-16emes-de-finale-resume-549837.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-as-monaco-cartonne-le-riviera-fc-et-rejoint-les-16emes-de-finale-resume-549837.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9c6f666c0105166d",
+    "published": "2026-12-20T18:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220192605-2256.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220192605-2256.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2510c7a6c10807d8",
+    "title": "OM : Bruno Genesio annonce deux bonnes nouvelles pour le mercato",
+    "summary": "Concernant le mercato hivernal de l’OM, Bruno Genesio a livré quelques informations. L’entraîneur marseillais souhaite avant tout préserver la cohésion de son groupe, qu’il estime avoir réussi à (…)",
+    "summary_short": "Concernant le mercato hivernal de l’OM, Bruno Genesio a livré quelques informations. L’entraîneur marseillais souhaite avant tout préserver la cohésion de son groupe, qu’il estime avoir réussi à (…)",
+    "content": "Concernant le mercato hivernal de l’OM, Bruno Genesio a livré quelques informations. L’entraîneur marseillais souhaite avant tout préserver la cohésion de son groupe, qu’il estime avoir réussi à (…)",
+    "paragraphs": [
+      "Concernant le mercato hivernal de l’OM, Bruno Genesio a livré quelques informations. L’entraîneur marseillais souhaite avant tout préserver la cohésion de son groupe, qu’il estime avoir réussi à (…)"
+    ],
+    "key_points": [
+      "Concernant le mercato hivernal de l’OM, Bruno Genesio a livré quelques informations.",
+      "L’entraîneur marseillais souhaite avant tout préserver la cohésion de son groupe, qu’il estime avoir réussi à (…)"
+    ],
+    "telegram_summary": "Concernant le mercato hivernal de l’OM, Bruno Genesio a livré quelques informations. L’entraîneur marseillais souhaite avant tout préserver la cohésion de son groupe, qu’il estime avoir réussi à (…)",
+    "link": "https://www.footmercato.net/a3055331259522663034-om-bruno-genesio-annonce-deux-bonnes-nouvelles-pour-le-mercato",
+    "source_url": "https://www.footmercato.net/a3055331259522663034-om-bruno-genesio-annonce-deux-bonnes-nouvelles-pour-le-mercato",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2510c7a6c10807d8",
+    "published": "2026-12-20T18:20:13+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/genesio-6a737d28385aa.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/genesio-6a737d28385aa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "f084833feb0ebbcb",
+    "title": "Ambiance de feu pour le retour des Girondins de Bordeaux à Chaban-Delmas",
+    "summary": "Relégué en Régional 1, soit la 6e division, le club des Girondins de Bordeaux a retrouvé le stade d'antan ainsi que l'ambiance du passé. Pour affronter les Croisés de Bayonne, ils ont en effet joué dans leur enceinte historique, le stade Chaban-Delmas, devant 30 000 personnes, soit un record en France pour un match amateur.",
+    "summary_short": "Relégué en Régional 1, soit la 6e division, le club des Girondins de Bordeaux a retrouvé le stade d'antan ainsi que l'ambiance du passé. Pour affronter les Croisés de Bayonne, ils ont en effet joué dans leur enceinte historique, le stade Chaban-Delmas, devant 30 000 personnes, soit un record en France pour un match amateur.",
+    "content": "Relégué en Régional 1, soit la 6e division, le club des Girondins de Bordeaux a retrouvé le stade d'antan ainsi que l'ambiance du passé. Pour affronter les Croisés de Bayonne, ils ont en effet joué dans leur enceinte historique, le stade Chaban-Delmas, devant 30 000 personnes, soit un record en France pour un match amateur. Cerise sur le gâteau, les Bordelais se sont imposés (3-0), lors du premier match de Benoit Trémoulinas, sacré champion de France dans ce club en 2009 de retour sur un terrain à 40 ans.",
+    "paragraphs": [
+      "Relégué en Régional 1, soit la 6e division, le club des Girondins de Bordeaux a retrouvé le stade d'antan ainsi que l'ambiance du passé. Pour affronter les Croisés de Bayonne, ils ont en effet joué dans leur enceinte historique, le stade Chaban-Delmas, devant 30 000 personnes, soit un record en France pour un match amateur. Cerise sur le gâteau, les Bordelais se sont imposés (3-0), lors du premier match de Benoit Trémoulinas, sacré champion de France dans ce club en 2009 de retour sur un terrain à 40 ans."
+    ],
+    "key_points": [
+      "Relégué en Régional 1, soit la 6e division, le club des Girondins de Bordeaux a retrouvé le stade d'antan ainsi que l'ambiance du passé.",
+      "Pour affronter les Croisés de Bayonne, ils ont en effet joué dans leur enceinte historique, le stade Chaban-Delmas, devant 30 000 personnes, soit un record en France pour un match amateur.",
+      "Cerise sur le gâteau, les Bordelais se sont imposés (3-0), lors du premier match de Benoit Trémoulinas, sacré champion de France dans ce club en 2009 de retour sur un terrain à 40 ans."
+    ],
+    "telegram_summary": "Relégué en Régional 1, soit la 6e division, le club des Girondins de Bordeaux a retrouvé le stade d'antan ainsi que l'ambiance du passé. Pour affronter les Croisés de Bayonne, ils ont en effet joué dans leur enceinte historique, le stade Chaban-Delmas, devant 30 000 personnes, soit un record en France pour un match amateur.",
+    "link": "https://www.franceinfo.fr/sports/foot/girondins-de-bordeaux/ambiance-de-feu-pour-le-retour-des-girondins-de-bordeaux-a-chaban-delmas_8337828.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/girondins-de-bordeaux/ambiance-de-feu-pour-le-retour-des-girondins-de-bordeaux-a-chaban-delmas_8337828.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f084833feb0ebbcb",
+    "published": "2026-12-20T18:19:56+00:00",
+    "image": "https://www.franceinfo.fr/pictures/TQbdA14i9a8L1NzfOrszlrZQSzk/8x0:426x742/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b281c12347d9268123125.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/TQbdA14i9a8L1NzfOrszlrZQSzk/8x0:426x742/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b281c12347d9268123125.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "b9c790bc05385b2d",
+    "title": "Spurs make WSL strides as Man Utd seek forward power",
+    "summary": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+    "summary_short": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+    "content": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+    "paragraphs": [
+      "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday."
+    ],
+    "key_points": [
+      "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday."
+    ],
+    "telegram_summary": "Tottenham have taken big strides as they close in the Women's Super League's top three - and Manchester United are determined to match them, despite defeat when they met on Sunday.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7003e48ed6o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9c790bc05385b2d",
+    "published": "2026-12-20T18:12:52+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d417/live/9a938ef0-fc9e-11f1-83aa-1be806eb3ef7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "967bf2ffd27e879a",
+    "title": "Teenager Van den Berg gives Celtic glimpse of life without McGregor",
+    "summary": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
+    "summary_short": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
+    "content": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
+    "paragraphs": [
+      "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable."
+    ],
+    "key_points": [
+      "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable."
+    ],
+    "telegram_summary": "Celtic were without captain Callum McGregor on Sunday, but teenager Joel van der Berg made sure his absent was not noticeable.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60rrwznr0wzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=967bf2ffd27e879a",
+    "published": "2026-12-20T18:08:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6b04/live/0eb13f20-fca0-11f1-b58d-1b7a227a3a13.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "1029c69551ae1953",
     "title": "Man City put five past Everton to keep pressure on leaders Chelsea",
     "summary": "Manchester City produce a statement 5-1 win over Everton in the WSL, to close the gap on league leaders Chelsea to four points.",
@@ -840,7 +1321,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T18:10:22.530989+00:00"
+      "checked_at": "2026-12-20T18:40:33.368335+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -849,8 +1330,8 @@
     "quality_score": 93
   },
   {
-    "slug": "0da0ebea4f3e9f02",
-    "title": "LOSC : Davide Ancelotti annonce un nouvel objectif pour Oliver Giroud et le Lille OSC !",
+    "slug": "c1ff49bb4ff0d94a",
+    "title": "LOSC : Davide Ancelotti annonce un nouvel objectif pour Olivier Giroud et le Lille OSC !",
     "summary": "Davide Ancelotti, l'entraîneur du LOSC, s'est exprimé sur Olivier Giroud, son attaquant, après le match face au Valenciennes FC (1-3, 32ème de finale CDF).",
     "summary_short": "Davide Ancelotti, l'entraîneur du LOSC, s'est exprimé sur Olivier Giroud, son attaquant, après le match face au Valenciennes FC (1-3, 32ème de finale CDF).",
     "content": "Davide Ancelotti, l'entraîneur du LOSC, s'est exprimé sur Olivier Giroud, son attaquant, après le match face au Valenciennes FC (1-3, 32ème de finale CDF).",
@@ -861,9 +1342,9 @@
       "Davide Ancelotti, l'entraîneur du LOSC, s'est exprimé sur Olivier Giroud, son attaquant, après le match face au Valenciennes FC (1-3, 32ème de finale CDF)."
     ],
     "telegram_summary": "Davide Ancelotti, l'entraîneur du LOSC, s'est exprimé sur Olivier Giroud, son attaquant, après le match face au Valenciennes FC (1-3, 32ème de finale CDF).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-annonce-un-nouvel-objectif-pour-oliver-giroud-et-le-lille-osc-549835.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-annonce-un-nouvel-objectif-pour-oliver-giroud-et-le-lille-osc-549835.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0da0ebea4f3e9f02",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-annonce-un-nouvel-objectif-pour-olivier-giroud-et-le-lille-osc-549835.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-losc-davide-ancelotti-annonce-un-nouvel-objectif-pour-olivier-giroud-et-le-lille-osc-549835.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1ff49bb4ff0d94a",
     "published": "2026-12-20T18:05:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153614-2902.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153614-2902.jpg",
@@ -881,75 +1362,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T18:02:05+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "dfe3dde8447b9fa8",
-    "title": "OM : Bruno Genesio ne comprend pas la décision de la DNCG",
-    "summary": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
-    "summary_short": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
-    "content": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
-    "paragraphs": [
-      "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)"
-    ],
-    "key_points": [
-      "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio.",
-      "Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)"
-    ],
-    "telegram_summary": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
-    "link": "https://www.footmercato.net/a1912575461463763899-om-bruno-genesio-ne-comprend-pas-la-decision-de-la-dncg",
-    "source_url": "https://www.footmercato.net/a1912575461463763899-om-bruno-genesio-ne-comprend-pas-la-decision-de-la-dncg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dfe3dde8447b9fa8",
-    "published": "2026-12-20T17:59:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo687280-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo687280-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "ac62824482362e5e",
@@ -1021,6 +1433,41 @@
     "quality_score": 83
   },
   {
+    "slug": "dfe3dde8447b9fa8",
+    "title": "OM : Bruno Genesio ne comprend pas la décision de la DNCG",
+    "summary": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
+    "summary_short": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
+    "content": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
+    "paragraphs": [
+      "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)"
+    ],
+    "key_points": [
+      "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio.",
+      "Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)"
+    ],
+    "telegram_summary": "La décision de la DNCG concernant l’Olympique de Marseille ne passe logiquement pas auprès de Bruno Genesio. Après la victoire face à l’US Castanet en Coupe de France, l’entraîneur marseillais est (…)",
+    "link": "https://www.footmercato.net/a1912575461463763899-om-bruno-genesio-ne-comprend-pas-la-decision-de-la-dncg",
+    "source_url": "https://www.footmercato.net/a1912575461463763899-om-bruno-genesio-ne-comprend-pas-la-decision-de-la-dncg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dfe3dde8447b9fa8",
+    "published": "2026-12-20T17:55:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo687280-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo687280-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "9ccc4815a8f2d455",
     "title": "OM : \"6 matchs à gagner pour lever ce trophée\", Genesio veut gagner la Coupe de France",
     "summary": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition.",
@@ -1089,40 +1536,6 @@
     "quality_score": 85
   },
   {
-    "slug": "6599802064a12ad4",
-    "title": "'Proud that we kept believing' - Le Bris on late Palace draw",
-    "summary": "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser.",
-    "summary_short": "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser.",
-    "content": "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser.",
-    "paragraphs": [
-      "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser."
-    ],
-    "key_points": [
-      "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser."
-    ],
-    "telegram_summary": "Sunderland manager Regis Le Bris praises his side's ability to \"keep believing\" as they come from two goals down to earn a late point against fellow Premier League relegation rivals Crystal Palace, thanks to Kevin Danso's 95th-minute equaliser.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c8lyyw562kn1o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6599802064a12ad4",
-    "published": "2026-12-20T17:50:12+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0214/live/70ac61d0-fc98-11f1-83aa-1be806eb3ef7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0214/live/70ac61d0-fc98-11f1-83aa-1be806eb3ef7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "3206e0a7eded99b9",
     "title": "LOSC : La réaction de Davide Ancelotti après la qualification du Lille OSC pour les 16èmes de finale de la Coupe de France",
     "summary": "La réaction de Davide Ancelotti, entraîneur du LOSC, après la victoire face au Valenciennes FC (1-3, 32ème de finale CDF).",
@@ -1155,40 +1568,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "013321c732e336d3",
-    "title": "Spurs end Man Utd's unbeaten run to boost European hopes",
-    "summary": "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end.",
-    "summary_short": "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end.",
-    "content": "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end.",
-    "paragraphs": [
-      "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end."
-    ],
-    "key_points": [
-      "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end."
-    ],
-    "telegram_summary": "Julie Blakstad scores the only goal of the game to give Tottenham a win which moves the club level on points with third-placed London City Lionesses in the WSL, as Manchester United's 16-game unbeaten run under Eva Olid comes to an end.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/c5kgg2nlpw38o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=013321c732e336d3",
-    "published": "2026-12-20T17:38:33+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f78/live/37831ef0-fc96-11f1-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2f78/live/37831ef0-fc96-11f1-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "a2f62d7073e1e546",
@@ -1673,40 +2052,6 @@
     "quality_score": 92
   },
   {
-    "slug": "a94080975983fbb8",
-    "title": "Coupe de France : Tous les résultats des 32èmes de finale",
-    "summary": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "summary_short": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "content": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "paragraphs": [
-      "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre."
-    ],
-    "telegram_summary": "Retrouvez ci-dessous tous les résultats des 32èmes de finale de la Coupe de France, qui se déroulent vendredi 18, samedi 19 et dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a94080975983fbb8",
-    "published": "2026-12-20T16:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "5db51b8380a63286",
     "title": "OM : Bruno Genesio dévoile ses ambitions en Coupe de France après le festival offensif face à l'US Castanet",
     "summary": "Bruno Genesio s'est exprimé au micro de France TV.",
@@ -1906,244 +2251,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a082218ebd4f6c58",
-    "title": "OM : La réaction à chaud d'Amine Gouiri après la qualification marseillaise en Coupe de France",
-    "summary": "Amine Gouiri a réagi au micro de France TV.",
-    "summary_short": "Amine Gouiri a réagi au micro de France TV.",
-    "content": "Amine Gouiri a réagi au micro de France TV.",
-    "paragraphs": [
-      "Amine Gouiri a réagi au micro de France TV."
-    ],
-    "key_points": [
-      "Amine Gouiri a réagi au micro de France TV."
-    ],
-    "telegram_summary": "Amine Gouiri a réagi au micro de France TV.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-la-reaction-a-chaud-d-amine-gouiri-apres-la-qualification-marseillaise-en-coupe-de-france-549821.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-la-reaction-a-chaud-d-amine-gouiri-apres-la-qualification-marseillaise-en-coupe-de-france-549821.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a082218ebd4f6c58",
-    "published": "2026-12-20T15:53:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261214090814-5397.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261214090814-5397.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2d7b230c81b2400a",
-    "title": "Coupe de France : l’OM surclasse Castanet, l’OL évite le pire contre Nancy, Sochaux élimine le Paris FC",
-    "summary": "Ce dimanche, les 32es de finale de Coupe de France ont été particulièrement divertissants. En déplacement à Toulouse, l’OM a facilement dompté l’US Castanet (0-5). Dans le même temps, Sochaux a (…)",
-    "summary_short": "Ce dimanche, les 32es de finale de Coupe de France ont été particulièrement divertissants. En déplacement à Toulouse, l’OM a facilement dompté l’US Castanet (0-5). Dans le même temps, Sochaux a (…)",
-    "content": "Ce dimanche, les 32es de finale de Coupe de France ont été particulièrement divertissants. En déplacement à Toulouse, l’OM a facilement dompté l’US Castanet (0-5). Dans le même temps, Sochaux a (…)",
-    "paragraphs": [
-      "Ce dimanche, les 32es de finale de Coupe de France ont été particulièrement divertissants. En déplacement à Toulouse, l’OM a facilement dompté l’US Castanet (0-5). Dans le même temps, Sochaux a (…)"
-    ],
-    "key_points": [
-      "Ce dimanche, les 32es de finale de Coupe de France ont été particulièrement divertissants.",
-      "En déplacement à Toulouse, l’OM a facilement dompté l’US Castanet (0-5)."
-    ],
-    "telegram_summary": "Ce dimanche, les 32es de finale de Coupe de France ont été particulièrement divertissants. En déplacement à Toulouse, l’OM a facilement dompté l’US Castanet (0-5). Dans le même temps, Sochaux a (…)",
-    "link": "https://www.footmercato.net/a2412710790299993889-coupe-de-france-lom-surclasse-castanet-lol-va-aux-tirs-aux-but-contre-nancy-sochaux-elimine-le-paris-fc",
-    "source_url": "https://www.footmercato.net/a2412710790299993889-coupe-de-france-lom-surclasse-castanet-lol-va-aux-tirs-aux-but-contre-nancy-sochaux-elimine-le-paris-fc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2d7b230c81b2400a",
-    "published": "2026-12-20T15:51:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten105639.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten105639.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "7746ec66ffb1fdee",
-    "title": "Coupe de France : Secoué par Nancy, l’Olympique lyonnais passe aux tirs au but",
-    "summary": "C'était chaud !",
-    "summary_short": "C'était chaud !",
-    "content": "C'était chaud !",
-    "paragraphs": [
-      "C'était chaud !"
-    ],
-    "key_points": [],
-    "telegram_summary": "C'était chaud !",
-    "link": "https://www.sofoot.com/breves/coupe-de-france-secoue-par-nancy-lolympique-lyonnais-passe-aux-tirs-au-but",
-    "source_url": "https://www.sofoot.com/breves/coupe-de-france-secoue-par-nancy-lolympique-lyonnais-passe-aux-tirs-au-but",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7746ec66ffb1fdee",
-    "published": "2026-12-20T15:51:16+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20165036/15630598-e1797781923743.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/20165036/15630598-e1797781923743.jpg",
-    "image_origin": "source",
-    "image_layout": "blur-contain",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "efbb63e101f7691f",
-    "title": "L'OL arrache sa qualification aux tirs au but face à Nancy !",
-    "summary": "Au bout de la séance de tirs au but, l'OL s'imposer face à Nancy dans la douleur !",
-    "summary_short": "Au bout de la séance de tirs au but, l'OL s'imposer face à Nancy dans la douleur !",
-    "content": "Au bout de la séance de tirs au but, l'OL s'imposer face à Nancy dans la douleur !",
-    "paragraphs": [
-      "Au bout de la séance de tirs au but, l'OL s'imposer face à Nancy dans la douleur !"
-    ],
-    "key_points": [
-      "Au bout de la séance de tirs au but, l'OL s'imposer face à Nancy dans la douleur !"
-    ],
-    "telegram_summary": "Au bout de la séance de tirs au but, l'OL s'imposer face à Nancy dans la douleur !",
-    "link": "https://www.onzemondial.com/coupe-de-france/lol-arrache-sa-qualification-aux-tirs-au-but-face-a-nancy-1016485",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/lol-arrache-sa-qualification-aux-tirs-au-but-face-a-nancy-1016485",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=efbb63e101f7691f",
-    "published": "2026-12-20T15:51:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016485/412910/1200-L-l-ol-arrache-sa-qualification-aux-tirs-au-but-face-nancy.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016485/412910/1200-L-l-ol-arrache-sa-qualification-aux-tirs-au-but-face-nancy.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "f17a1d2ffff9bf8f",
-    "title": "Coupe de France : Le Paris FC se fait renverser et éliminer par le FC Sochaux-Montbéliard ! (résumé)",
-    "summary": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
-    "summary_short": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
-    "content": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
-    "paragraphs": [
-      "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France."
-    ],
-    "key_points": [
-      "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France."
-    ],
-    "telegram_summary": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-paris-fc-se-fait-renverser-et-eliminer-par-le-fc-sochaux-montbeliard-resume-549820.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-paris-fc-se-fait-renverser-et-eliminer-par-le-fc-sochaux-montbeliard-resume-549820.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f17a1d2ffff9bf8f",
-    "published": "2026-12-20T15:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220161741-9694.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220161741-9694.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "41a65888244c3d2c",
-    "title": "L'OM assume son statut avec autorité - Débrief et NOTES des joueurs (Castanet 0-5 OM)",
-    "summary": "L'Olympique de Marseille jouera les 16es de finale de la Coupe de France. Le 2e de Ligue 1 n'a laissé aucune chance à Castanet (...",
-    "summary_short": "L'Olympique de Marseille jouera les 16es de finale de la Coupe de France. Le 2e de Ligue 1 n'a laissé aucune chance à Castanet (...",
-    "content": "L'Olympique de Marseille jouera les 16es de finale de la Coupe de France. Le 2e de Ligue 1 n'a laissé aucune chance à Castanet (...",
-    "paragraphs": [
-      "L'Olympique de Marseille jouera les 16es de finale de la Coupe de France. Le 2e de Ligue 1 n'a laissé aucune chance à Castanet (..."
-    ],
-    "key_points": [
-      "L'Olympique de Marseille jouera les 16es de finale de la Coupe de France.",
-      "Le 2e de Ligue 1 n'a laissé aucune chance à Castanet (..."
-    ],
-    "telegram_summary": "L'Olympique de Marseille jouera les 16es de finale de la Coupe de France. Le 2e de Ligue 1 n'a laissé aucune chance à Castanet (...",
-    "link": "https://m.maxifoot.fr/football/article-66923.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66923.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=41a65888244c3d2c",
-    "published": "2026-12-20T15:41:25+00:00",
-    "image": "https://photo.maxifoot.fr/marseille-gouiri-harit-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/marseille-gouiri-harit-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "aa592004581fad47",
-    "title": "Coupe de France : Les notes de Valenciennes FC - LOSC : Lille écarte le VAFC grâce à Olivier Giroud et Ayase Ueda !",
-    "summary": "Ce dimanche 20 décembre, le LOSC est allé logiquement s'imposer sur la pelouse du Valenciennes FC (1-3), lors des 32èmes de finale de la Coupe de France.",
-    "summary_short": "Ce dimanche 20 décembre, le LOSC est allé logiquement s'imposer sur la pelouse du Valenciennes FC (1-3), lors des 32èmes de finale de la Coupe de France.",
-    "content": "Ce dimanche 20 décembre, le LOSC est allé logiquement s'imposer sur la pelouse du Valenciennes FC (1-3), lors des 32èmes de finale de la Coupe de France.",
-    "paragraphs": [
-      "Ce dimanche 20 décembre, le LOSC est allé logiquement s'imposer sur la pelouse du Valenciennes FC (1-3), lors des 32èmes de finale de la Coupe de France."
-    ],
-    "key_points": [
-      "Ce dimanche 20 décembre, le LOSC est allé logiquement s'imposer sur la pelouse du Valenciennes FC (1-3), lors des 32èmes de finale de la Coupe de France."
-    ],
-    "telegram_summary": "Ce dimanche 20 décembre, le LOSC est allé logiquement s'imposer sur la pelouse du Valenciennes FC (1-3), lors des 32èmes de finale de la Coupe de France.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-valenciennes-fc-losc-lille-ecarte-le-vafc-grace-a-olivier-giroud-et-ayase-ueda-549819.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-valenciennes-fc-losc-lille-ecarte-le-vafc-grace-a-olivier-giroud-et-ayase-ueda-549819.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa592004581fad47",
-    "published": "2026-12-20T15:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153616-6071.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153616-6071.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
