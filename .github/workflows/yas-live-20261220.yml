@@ -1,0 +1,39 @@
+name: Yas App - Actualisation unique des trois messages du 7 décembre
+on:
+  push:
+    branches: ['campaign/yas-live-20261220']
+    paths: ['.github/workflows/yas-live-20261220.yml']
+permissions:
+  contents: read
+concurrency:
+  group: yas-publication-mrxpronosfr
+  cancel-in-progress: false
+jobs:
+  update:
+    if: github.event.before == '21144729f38b617d82ec351a6df5af502418c82f' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            campaigns/yas/publish.py
+            campaigns/yas/assets/
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Vérifier les trois médias et les adresses de publication
+        run: |
+          set -eu
+          test "$(git hash-object campaigns/yas/assets/affiche.png)" = "1f954a7ceb2bf0eb77725dd173f8968a9ff01cdf"
+          test "$(git hash-object campaigns/yas/assets/tutoriel.png)" = "7e854a20f09784a21cc67a068f56a7d3fad2b19d"
+          test "$(git hash-object campaigns/yas/assets/Guide_Yas_App_AAXASCHR_V2.pdf)" = "b0b8e62ac256b37a151296e11862ffe8ad55405a"
+          python campaigns/yas/publish.py --update-existing --from-step 1 --dry-run
+      - name: Modifier uniquement les messages Yas existants de @mrxpronosfr
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+        run: python campaigns/yas/publish.py --update-existing --from-step 1
