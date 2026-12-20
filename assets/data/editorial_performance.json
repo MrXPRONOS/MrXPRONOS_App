@@ -1,6 +1,6 @@
 {
   "period_days": 30,
-  "generated_at": "2026-12-17T06:18:24.984212+00:00",
+  "generated_at": "2026-12-20T06:18:59.347102+00:00",
   "data_origin": "Supabase analytics events; anonymous attributed page reads",
   "attributed_visits": 0,
   "promo_copy_actions": 0,
@@ -177,90 +177,90 @@
       "kind": "article",
       "slug": "bsd-match-212723",
       "variant": "a",
-      "impressions": 2,
-      "opens": 1,
-      "open_rate": 0.5,
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
       "status": "insufficient_data"
     },
     {
       "kind": "article",
       "slug": "bsd-match-212723",
       "variant": "b",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-213611",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-213611",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215282",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215282",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215294",
+      "variant": "a",
+      "impressions": 1,
+      "opens": 0,
+      "open_rate": 0.0,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215294",
+      "variant": "b",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215311",
+      "variant": "a",
+      "impressions": 0,
+      "opens": 0,
+      "open_rate": null,
+      "status": "insufficient_data"
+    },
+    {
+      "kind": "article",
+      "slug": "bsd-match-215311",
+      "variant": "b",
       "impressions": 2,
       "opens": 0,
       "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-213611",
-      "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-213611",
-      "variant": "b",
-      "impressions": 0,
-      "opens": 0,
-      "open_rate": null,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215282",
-      "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215282",
-      "variant": "b",
-      "impressions": 0,
-      "opens": 0,
-      "open_rate": null,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215294",
-      "variant": "a",
-      "impressions": 1,
-      "opens": 0,
-      "open_rate": 0.0,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215294",
-      "variant": "b",
-      "impressions": 0,
-      "opens": 0,
-      "open_rate": null,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215311",
-      "variant": "a",
-      "impressions": 0,
-      "opens": 0,
-      "open_rate": null,
-      "status": "insufficient_data"
-    },
-    {
-      "kind": "article",
-      "slug": "bsd-match-215311",
-      "variant": "b",
-      "impressions": 4,
-      "opens": 1,
-      "open_rate": 0.25,
       "status": "insufficient_data"
     },
     {
@@ -906,7 +906,7 @@
       "kind": "article",
       "slug": "bsd-match-604617",
       "variant": "b",
-      "impressions": 2,
+      "impressions": 1,
       "opens": 0,
       "open_rate": 0.0,
       "status": "insufficient_data"
