@@ -1,5 +1,1057 @@
 [
   {
+    "id": "160eb48f4e1b40bd3114b361",
+    "kind": "article",
+    "title": "Wiliete SC vs FC Nouadhibou : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-649342/",
+    "source_date": "2026-12-19T20:00:46.622624+00:00",
+    "visual_variant": "v2",
+    "image": "assets/images/editorial/match-bsd-match-649342-7db533dd-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-649342-7db533dd-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-649342-7db533dd-social.jpg"
+  },
+  {
+    "id": "3a38e4ebac005db0d03d0fa2",
+    "kind": "article",
+    "title": "Colombe FC vs Orlando Pirates : analyse du match",
+    "url": "https://mrxpronos.github.io/MrXPRONOS_App/articles/bsd-match-649343/",
+    "source_date": "2026-12-19T20:00:46.622624+00:00",
+    "visual_variant": "v1",
+    "image": "assets/images/editorial/match-bsd-match-649343-81800f37-social.webp",
+    "story_image": "assets/images/editorial/match-bsd-match-649343-81800f37-story.webp",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false,
+    "instagram_image": "assets/images/editorial/match-bsd-match-649343-81800f37-social.jpg"
+  },
+  {
+    "id": "3f8748ad0abbb96081264d79",
+    "kind": "news",
+    "title": "Arsenal-Manchester United : chaîne TV, streaming… À quelle heure et où suivre le surprenant match des extrêmes de la 16ème journée de Premier League ?",
+    "url": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-surprenant-match-des-extremes-de-la-16eme-journee-de-premier-league-1015463",
+    "source_date": "2026-12-20T05:20:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "342c02f955c94613be70ee6f",
+    "kind": "news",
+    "title": "CdF : les qualifiés pour les 16es",
+    "url": "https://www.maxifoot.fr/coupe-france/les-qualifies-pour-les-16es-foot-469950.htm",
+    "source_date": "2026-12-19T22:22:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0edd5fc5db1b7d562213b5cb",
+    "kind": "news",
+    "title": "Ligue des champions CAF: le MC Alger se relance, Zamalek enchaîne",
+    "url": "https://www.rfi.fr/fr/afrique-foot/20261219-ligue-des-champions-caf-le-mc-alger-se-relance-zamalek-encha%C3%AEne",
+    "source_date": "2026-12-19T21:58:13+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "500a0f72964df97270dfd06c",
+    "kind": "news",
+    "title": "OM : Ce cadre marseillais va faire son retour dans le groupe pour le match de CDF face à l'US Castanet",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-om-ce-cadre-marseillais-va-faire-son-retour-dans-le-groupe-pour-le-match-de-cdf-face-a-l-us-castanet-549749.html",
+    "source_date": "2026-12-19T21:05:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "1696803f4bb090b080379b0b",
+    "kind": "news",
+    "title": "Bundesliga: le Bayer Leverkusen prend les commandes devant Dortmund et le Bayern",
+    "url": "https://www.rfi.fr/fr/sports/20261219-bundesliga-le-bayer-leverkusen-prend-les-commandes-devant-dortmund-et-le-bayern",
+    "source_date": "2026-12-19T21:00:18+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e9d7d3caad2eb339152352d2",
+    "kind": "news",
+    "title": "« Un Bambi sur la glace » : que devient Bamba Dieng depuis son surprenant départ en Serbie ?",
+    "url": "https://www.footmercato.net/a7878825958990587287-un-bambi-sur-la-glace-que-devient-bamba-dieng-depuis-son-surprenant-depart-en-serbie",
+    "source_date": "2026-12-19T21:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a84ad34c7d9871eeda11aaf6",
+    "kind": "news",
+    "title": "MHSC : Zoumana Camara dresse le bilan de la première partie de saison du MHSC",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-mhsc-zoumana-camara-dresse-le-bilan-de-la-premiere-partie-de-saison-du-mhsc-549744.html",
+    "source_date": "2026-12-19T20:20:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "094317dec384edc756c2b3d3",
+    "kind": "news",
+    "title": "Barça : le but de Raphinha contre la Real Sociedad… après 34 secondes de jeu",
+    "url": "https://www.footmercato.net/a3232177237297622190-barca-le-but-de-raphinha-contre-la-real-sociedad-apres-34-secondes-de-jeu",
+    "source_date": "2026-12-19T20:17:28+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "eaefc36d3d73f796afdf600d",
+    "kind": "news",
+    "title": "Le Real Madrid répond fermement à l’AC Milan pour Endrick",
+    "url": "https://www.footmercato.net/a8994645341287618171-le-real-madrid-repond-fermement-a-lac-milan-pour-endrick",
+    "source_date": "2026-12-19T20:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "271bb5a06ce3c6780cdeef1c",
+    "kind": "news",
+    "title": "Coupe de France : Le Stade Brestois, l'AJ Auxerre et Le Havre AC se qualifient dans la douleur en 16ème de finale, l'ESTAC Troyes et Le Mans FC passent sans encombre",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-brestois-l-aj-auxerre-et-le-havre-ac-se-qualifient-dans-la-douleur-en-16eme-de-finale-l-estac-troyes-et-le-mans-fc-passent-sans-encombre-549733.html",
+    "source_date": "2026-12-19T19:03:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "726f2e9996572c50ebb581df",
+    "kind": "news",
+    "title": "Le match du Mouloudia d’Alger en Ligue des champions d'Afrique marqué par un envahissement des supporters algériens",
+    "url": "https://www.onzemondial.com/autres-championnats/le-match-du-mouloudia-dalger-en-ligue-des-champions-dafrique-marque-par-un-envahissement-des-supporters-algeriens-1016342",
+    "source_date": "2026-12-19T18:57:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9713220d9e2b63b419fd2c02",
+    "kind": "news",
+    "title": "Jaissle's improving Newcastle are Premier League's best away team",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cwx2e23g8zvxo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-19T17:35:14+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "52b338d95c41735a9b8e6ca5",
+    "kind": "news",
+    "title": "Football: en plein match, le gardien algérien Farid Chaâl porte secours à un joueur congolais victime d’un malaise",
+    "url": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
+    "source_date": "2026-12-19T16:58:08+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4c90f27786c78ae8a3b30388",
+    "kind": "news",
+    "title": "Coupe de France : où et quand voir le tirage au sort des 16es de finale ?",
+    "url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-ou-et-quand-voir-le-tirage-au-sort-des-16es-de-finale-1016358",
+    "source_date": "2026-12-20T05:30:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a95d98c4b67b351d251f84bf",
+    "kind": "news",
+    "title": "Coupe de France : le Riviera FC, nouvelle attraction de la Côte d’Azur qui se frotte à l’AS Monaco",
+    "url": "https://www.sofoot.com/articles/coupe-de-france-le-riviera-fc-nouvelle-attraction-de-la-cote-dazur-qui-se-frotte-a-las-monaco",
+    "source_date": "2026-12-20T05:00:25+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "24e6339b773f385beb11debd",
+    "kind": "news",
+    "title": "Deportivo La Corogne-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce match de la 17ème journée de Liga ?",
+    "url": "https://www.onzemondial.com/liga/deportivo-la-corogne-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-17eme-journee-de-liga-1015356",
+    "source_date": "2026-12-20T05:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d5deafaf0d5add6da0a56b42",
+    "kind": "news",
+    "title": "Castanet-OM : chaîne TV, streaming… À quelle heure et où suivre le 32ème de finale de Coupe de France des Phocéens ?",
+    "url": "https://www.onzemondial.com/coupe-de-france/castanet-om-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-32eme-de-finale-de-coupe-de-france-des-phoceens-1015869",
+    "source_date": "2026-12-20T04:40:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5632e7b3abe833fda1f4a41c",
+    "kind": "news",
+    "title": "RC Lens-US Reipertswiller : chaîne TV, streaming… À quelle heure et où suivre l’entrée en lice du tenant du titre en Coupe de France ?",
+    "url": "https://www.onzemondial.com/coupe-de-france/rc-lens-us-reipertswiller-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-lentree-en-lice-du-tenant-du-titre-en-coupe-de-france-1016047",
+    "source_date": "2026-12-20T04:20:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "dd85273d18382e6c53061dee",
+    "kind": "news",
+    "title": "Donnarumma slips up again to leave questions over Man City keeper",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ckq6e6jmd102o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-20T00:01:36+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "3e3738d1cc744e19ace640f8",
+    "kind": "news",
+    "title": "Spurs crying out for a goalscorer - and a penalty",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c98r7r2m84n4o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-19T23:57:30+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "96c62c1c48c29fcfc010645f",
+    "kind": "news",
+    "title": "FC Barcelone : Pau Cubarsi a cassé le nez de Joan Garcia",
+    "url": "https://www.footmercato.net/a7567887631430210907-fc-barcelone-pau-cubarsi-a-casse-le-nez-de-joan-garcia",
+    "source_date": "2026-12-19T23:05:46+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "65fdcf78694f37c89ad718b1",
+    "kind": "news",
+    "title": "Lucas Hernandez : \"le PSG ? C’est le meilleur club de ma carrière\"",
+    "url": "https://www.footmercato.net/a6496004075682103806-lucas-hernandez-le-psg-cest-le-meilleur-club-de-ma-carriere",
+    "source_date": "2026-12-19T22:51:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "714ba4ecd16353b64c63c2aa",
+    "kind": "news",
+    "title": "Watkins attracting Premier League interest - Sunday's gossip",
+    "url": "https://www.bbc.co.uk/sport/football/articles/ck3wgw7pg9p0o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-19T22:50:08+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "a100b2763cba427898790b28",
+    "kind": "news",
+    "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
+    "url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-19T22:44:58+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "7eb9784755d92a9b96ea7c35",
+    "kind": "news",
+    "title": "Pochettino was once his 'protection', now Arteta is the benchmark",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr15e59v5ggdo?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-19T22:30:48+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f65b79bd9fbb5fc995a17029",
+    "kind": "news",
+    "title": "Mercato - OM : le gros coup Mercato réalisé en interne par Lorenzi",
+    "url": "https://www.onzemondial.com/ligue-1/mercato-om-le-gros-coup-mercato-realise-en-interne-par-lorenzi-1016352",
+    "source_date": "2026-12-19T22:28:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e802653cc7631360407bc292",
+    "kind": "news",
+    "title": "Bordeaux : l’immense ovation pour le retour de Benoît Trémoulinas",
+    "url": "https://www.footmercato.net/a477977717564783729-bordeaux-limmense-ovation-pour-le-retour-de-benoit-tremoulinas",
+    "source_date": "2026-12-19T22:26:03+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "11edb4615bac840be4c35958",
+    "kind": "news",
+    "title": "PSG : La réaction du double buteur Maghnes Akliouche après le carton parisien en Coupe de France",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-du-double-buteur-maghnes-akliouche-apres-le-carton-parisien-en-coupe-de-france-549756.html",
+    "source_date": "2026-12-19T22:15:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "d15d05281de17b7e51ab2b1a",
+    "kind": "news",
+    "title": "PSG : Luis Enrique souligne la mentalité de son équipe et félicite son adversaire après le succès face à Saint-Pierre Milizac",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-souligne-la-mentalite-de-son-equipe-et-felicite-son-adversaire-apres-le-succes-face-a-saint-pierre-milizac-549757.html",
+    "source_date": "2026-12-19T22:10:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "fe489dd4fb327a2df1d6086e",
+    "kind": "news",
+    "title": "Liga : le FC Barcelone déroule en infériorité numérique face à la Real Sociedad",
+    "url": "https://www.footmercato.net/a48905993652395955-liga-le-fc-barcelone-deroule-en-inferiorite-numerique-face-a-la-real-sociedad",
+    "source_date": "2026-12-19T22:04:25+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "82ccdfd00dcb14c1e1d7be79",
+    "kind": "news",
+    "title": "Liga : avec un Raphinha encore stratosphérique, le Barça continue sa razzia et balaye la Real Sociedad",
+    "url": "https://www.onzemondial.com/liga/liga-avec-un-raphinha-encore-stratospherique-le-barca-continue-sa-razzia-et-balaye-la-real-sociedad-1016368",
+    "source_date": "2026-12-19T22:02:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "5bcfec98b85814880eae5f7c",
+    "kind": "news",
+    "title": "PSG : La réaction de Quentin Ndjantou après la qualification pour les 16èmes de finale de la Coupe de France",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-de-quentin-ndjantou-apres-la-qualification-pour-les-16emes-de-finale-de-la-coupe-de-france-549755.html",
+    "source_date": "2026-12-19T22:00:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "c485406eff267f1c6e9a51e2",
+    "kind": "news",
+    "title": "Two-goal Gakpo offers Liverpool timely reminder of quality",
+    "url": "https://www.bbc.co.uk/sport/football/articles/cr5y1yz7g0k3o?at_medium=RSS&at_campaign=rss",
+    "source_date": "2026-12-19T21:58:13+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "4f59fbb21f287ae2ce8f46f4",
+    "kind": "news",
+    "title": "Sérieux, le PSG termine très bien l'année 2026 - Débrief et NOTES des joueurs (Milizac 0-6 PSG)",
+    "url": "https://m.maxifoot.fr/football/article-66919.htm",
+    "source_date": "2026-12-19T21:53:55+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2c2de74691c5b38611e21b9c",
+    "kind": "news",
+    "title": "Coupe de France : Le PSG en maîtrise contre Milizac, Maghnes Akliouche brille avec un doublé",
+    "url": "https://www.sofoot.com/breves/coupe-de-france-le-psg-en-maitrise-contre-milizac-maghnes-akliouche-brille-avec-un-double",
+    "source_date": "2026-12-19T21:52:56+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2cebc2bc5d9175a6c55ce9f5",
+    "kind": "news",
+    "title": "Le PSG fait le métier face aux amateurs de Milizac et se qualifie sans ciller pour les 16e de finale de la Coupe de France",
+    "url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/le-psg-fait-le-metier-face-aux-amateurs-de-milizac-et-se-qualifie-sans-ciller-pour-les-16e-de-finale-de-la-coupe-de-france_8336913.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_date": "2026-12-19T21:51:18+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "623a8c23ad278432a5144649",
+    "kind": "news",
+    "title": "Coupe de France, 32es de finale : le PSG termine 2026 en beauté avec un carton contre Milizac",
+    "url": "https://www.footmercato.net/a5589587822449028108-coupe-de-france-32es-de-finale-le-psg-termine-2026-en-beaute-avec-un-carton-contre-milizac",
+    "source_date": "2026-12-19T21:50:39+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "9036ba00db02a07ed7d78762",
+    "kind": "news",
+    "title": "Coupe de France : Les notes de Saint-Pierre Milizac - PSG : sérieux, Paris valide tranquillement sa qualification pour les 16èmes",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-saint-pierre-milizac-psg-serieux-paris-valide-tranquillement-sa-qualification-pour-les-16emes-549753.html",
+    "source_date": "2026-12-19T21:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "119f8b54055bb934206c8bfa",
+    "kind": "news",
+    "title": "Saint-Pierre Milizac - PSG : sans forcer, les Parisiens s'imposent et filent en 16es de finale de Coupe de France !",
+    "url": "https://www.onzemondial.com/coupe-de-france/saint-pierre-milizac-psg-sans-forcer-les-parisiens-simposent-et-filent-en-16es-de-finale-de-coupe-de-france-1016363",
+    "source_date": "2026-12-19T21:50:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "abe96d427160e2ede1977b48",
+    "kind": "news",
+    "title": "Serie A : la Juventus s’impose avec la manière contre l’AS Rome",
+    "url": "https://www.footmercato.net/a1562469943257527490-serie-a-la-juventus-simpose-avec-la-maniere-contre-las-rome",
+    "source_date": "2026-12-19T21:45:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "e7fc4378db69cf94fa72a066",
+    "kind": "news",
+    "title": "Barça : le bijou de João Cancelo contre la Real Sociedad",
+    "url": "https://www.footmercato.net/a1393889446158562097-barca-le-bijou-de-joao-cancelo-contre-la-real-sociedad",
+    "source_date": "2026-12-19T21:41:46+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "73d9f1167874fd8689bb2c43",
+    "kind": "news",
+    "title": "Girondins : 13 ans après, Benoît Trémoulinas a rejoué avec les Girondins de Bordeaux (vidéo)",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-girondins-13-ans-apres-benoit-tremoulinas-a-rejoue-avec-les-girondins-de-bordeaux-video-549754.html",
+    "source_date": "2026-12-19T21:40:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "2e73de6446fa5e04928a24ca",
+    "kind": "news",
+    "title": "Bordeaux entre dans l’histoire du foot amateur avec son retour à Chaban-Delmas",
+    "url": "https://www.footmercato.net/a7425311933348265130-bordeaux-entre-dans-lhistoire-du-foot-amateur-avec-son-retour-a-chaban-delmas",
+    "source_date": "2026-12-19T21:35:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "97bffa220952872de4f11499",
+    "kind": "news",
+    "title": "Real Madrid : Endrick d'accord avec l'AC Milan, le transfert proche d'être bouclé ?",
+    "url": "https://www.onzemondial.com/liga/real-madrid-endrick-daccord-avec-lac-milan-le-transfert-proche-detre-boucle-1016338",
+    "source_date": "2026-12-19T21:29:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "585e43808e41f6925ed9e9e4",
+    "kind": "news",
+    "title": "PSG : Les supporters parisiens font passer un message à la direction concernant le choix du futur stade",
+    "url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-supporters-parisiens-font-passer-un-message-a-la-direction-concernant-le-choix-du-futur-stade-549750.html",
+    "source_date": "2026-12-19T21:25:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "f3f1fba5ac8074c392fae232",
+    "kind": "news",
+    "title": "Balerdi au sol et finition clinique… le super but de Kolo Muani contre la Roma",
+    "url": "https://www.footmercato.net/a1296899974251886673-balerdi-au-sol-et-finition-clinique-le-super-but-de-kolo-muani-contre-la-roma",
+    "source_date": "2026-12-19T21:22:19+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "0e750363df6f3f80bb58e853",
+    "kind": "news",
+    "title": "Barça : Gerard Martin prend un carton rouge pour un coup de pied violent",
+    "url": "https://www.footmercato.net/a1998279019230517698-barca-gerard-martin-prend-un-carton-rouge-pour-un-coup-de-pied-violent",
+    "source_date": "2026-12-19T21:10:33+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
+    "id": "b9a1f25930e96b3bf62bd086",
+    "kind": "news",
+    "title": "Guardiola, Deschamps, Conte… Qui pour remplacer Ancelotti au Brésil en cas de départ ?",
+    "url": "https://www.onzemondial.com/copa-america/guardiola-deschamps-conte-qui-pour-remplacer-ancelotti-au-bresil-en-cas-de-depart-1016326",
+    "source_date": "2026-12-19T21:01:00+00:00",
+    "visual_variant": "legacy",
+    "image": "",
+    "story_image": "",
+    "status": "pending_review",
+    "created_at": "2026-12-20T05:42:51.162356+00:00",
+    "platform_status": {
+      "facebook": "not_requested",
+      "instagram": "not_requested",
+      "threads": "not_requested",
+      "telegram": "not_requested",
+      "tiktok": "not_requested",
+      "youtube": "not_requested"
+    },
+    "retired": false
+  },
+  {
     "id": "50ed912a2ed030ca48e24734",
     "kind": "news",
     "title": "AS Rome-Juventus Turin : chaîne TV, streaming… À quelle heure et où suivre ce classique de la 16ème journée de Serie A ?",
@@ -18,7 +1070,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9b13a1b31222ca50ff037475",
@@ -39,7 +1091,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5bddb20978e2fe9f89071e3e",
@@ -60,7 +1112,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f0746520149ac80bfad99832",
@@ -81,7 +1133,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "2e77f17262e61f85cc590ad9",
@@ -102,7 +1154,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a31bd8e273f03a588bb9f0ad",
@@ -123,7 +1175,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "e208d8b3cdf4992090a7d998",
@@ -144,7 +1196,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "842ea6aedc739e34a5e70619",
@@ -186,7 +1238,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "157f1e5291c7639bd91e923d",
@@ -207,7 +1259,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f143aff717b5492ba1609303",
@@ -228,7 +1280,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9c706ecc03ba1c284b7a895f",
@@ -249,7 +1301,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "af3c0039b461b4eb8432bc3c",
@@ -270,7 +1322,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "7df6940f029196e2dc857bf4",
@@ -291,7 +1343,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ba50fc3f1603e9e28f7fcdfe",
@@ -312,7 +1364,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "ad406803bdf7e93999be419d",
@@ -333,7 +1385,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9374f7ed50f8cbbb8642d29d",
@@ -354,7 +1406,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "3520e6332c08b64645f54d70",
@@ -438,7 +1490,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9b282908ff1c40b5f5cd712d",
@@ -459,7 +1511,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "56860afc40e8bc1fb8b8b8be",
@@ -480,7 +1532,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "db181cfcc5847afa56e8ed23",
@@ -501,7 +1553,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "000e85c391f87817417fc686",
@@ -522,7 +1574,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a14b4638ac64d72940d51812",
@@ -543,7 +1595,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "503002dfc5477d77dd02ac7c",
@@ -564,7 +1616,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "299c89f2f946b480e8f3c052",
@@ -585,7 +1637,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5029c73be0ccfb9151ace3aa",
@@ -606,7 +1658,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "69aad7996a5a63565573de4a",
@@ -627,14 +1679,14 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "75fb9ef61ca0176e80ba5bda",
     "kind": "news",
     "title": "Coupe de France : Tous les résultats des 32èmes de finale",
     "url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-tous-les-resultats-des-32emes-de-finale-549634.html",
-    "source_date": "2026-12-18T22:20:00+00:00",
+    "source_date": "2026-12-19T22:20:00+00:00",
     "visual_variant": "legacy",
     "image": "",
     "story_image": "",
@@ -669,7 +1721,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "7266dce640bccbffbc58949f",
@@ -690,7 +1742,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "f69c162e3b537c3c06c03221",
@@ -711,7 +1763,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "432df6df86c8f94ef73d6cb4",
@@ -732,7 +1784,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "1b3fbdd584ac3c77b3878f2c",
@@ -753,7 +1805,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "07fe0f872822824b4c3ebb5c",
@@ -774,7 +1826,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c9455fdabf88ad7b4b777550",
@@ -795,7 +1847,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "c61b14ce0907241e586ac6ac",
@@ -816,7 +1868,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "962a610f10ec8fc5cc4b0555",
@@ -837,7 +1889,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5d16f4ef19903174a15364f2",
@@ -858,7 +1910,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "9a6b1e15a4ef2b079cafebdd",
@@ -879,7 +1931,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5f10da5a842e428a73ae917e",
@@ -900,7 +1952,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "205dc0e17aed368434d67248",
@@ -921,7 +1973,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "85e44a1333b9b812f07f0392",
@@ -942,7 +1994,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "192a1add75578ec2fd1a58a8",
@@ -963,7 +2015,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "d125af268c8f32abef75208a",
@@ -984,7 +2036,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b45347d035c5e3732bd83c94",
@@ -1005,7 +2057,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "4496e3c7634dfea236c3f465",
@@ -1026,7 +2078,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "582c8e481b2cecb59626af23",
@@ -2268,7 +3320,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "b6067c6cea2c1aef5a3d09e7",
@@ -2331,7 +3383,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "5dc59bf1bc376297899e05b3",
@@ -2541,7 +3593,7 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "a97618322e3e711778a4dfdb",
@@ -2562,14 +3614,14 @@
       "tiktok": "not_requested",
       "youtube": "not_requested"
     },
-    "retired": false
+    "retired": true
   },
   {
     "id": "39cb3c2903e32c5c473f08e7",
     "kind": "news",
     "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
     "url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_date": "2026-12-19T05:39:23+00:00",
+    "source_date": "2026-12-20T05:34:42+00:00",
     "visual_variant": "legacy",
     "image": "",
     "story_image": "",
