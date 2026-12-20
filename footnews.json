@@ -263,7 +263,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -429,7 +429,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -634,7 +634,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -929,6 +929,40 @@
     "quality_score": 82
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-20T15:13:24+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
     "slug": "7e2bdc7fdcb97283",
     "title": "OM : le premier but en professionnel d’Alexi Koum contre l’US Castanet",
     "summary": "L’OM fait le spectacle en Coupe de France. Les Phocéens ont creusé l’écart face à l’US Castanet en inscrivant un troisième but grâce à Alexi Koum. Le jeune latéral marseillais a profité d’un mauvais (…)",
@@ -997,40 +1031,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T14:45:51+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "9c11ddc39aad0f0f",
@@ -1391,7 +1391,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1654,7 +1654,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1711,7 +1711,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1844,7 +1844,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2111,7 +2111,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2236,7 +2236,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T15:10:13.765915+00:00"
+      "checked_at": "2026-12-20T15:13:21.510359+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
