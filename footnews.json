@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -166,40 +166,6 @@
     "quality_score": 78
   },
   {
-    "slug": "c028f932d5a4ae1c",
-    "title": "OM : Genesio et les ambitions en CdF",
-    "summary": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
-    "summary_short": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
-    "content": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
-    "paragraphs": [
-      "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......"
-    ],
-    "key_points": [
-      "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France."
-    ],
-    "telegram_summary": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
-    "link": "https://www.maxifoot.fr/om/genesio-et-les-ambitions-en-cdf-foot-470004.htm",
-    "source_url": "https://www.maxifoot.fr/om/genesio-et-les-ambitions-en-cdf-foot-470004.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c028f932d5a4ae1c",
-    "published": "2026-12-20T16:22:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470004.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470004.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "a66edcfec660f400",
     "title": "OL : La terrible statistique de Carlos Vicens pour ses débuts avec l'OL au Groupama Stadium",
     "summary": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
@@ -267,40 +233,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "aef48f736f9f57a9",
-    "title": "Arsenal-Manchester United : les compos officielles du match de la peur !",
-    "summary": "Découvrez les compositions officielles du choc de la journée en Premier League entre Arsenal et Manchester United.",
-    "summary_short": "Découvrez les compositions officielles du choc de la journée en Premier League entre Arsenal et Manchester United.",
-    "content": "Découvrez les compositions officielles du choc de la journée en Premier League entre Arsenal et Manchester United.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du choc de la journée en Premier League entre Arsenal et Manchester United."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du choc de la journée en Premier League entre Arsenal et Manchester United."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du choc de la journée en Premier League entre Arsenal et Manchester United.",
-    "link": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-les-compos-officielles-du-match-de-la-peur-1016467",
-    "source_url": "https://www.onzemondial.com/premier-league/arsenal-manchester-united-les-compos-officielles-du-match-de-la-peur-1016467",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aef48f736f9f57a9",
-    "published": "2026-12-20T15:16:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016467/412905/1200-L-arsenal-manchester-united-les-compos-officielles-du-match-de-la-peur.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016467/412905/1200-L-arsenal-manchester-united-les-compos-officielles-du-match-de-la-peur.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "21e200fd452316a7",
@@ -390,7 +322,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -685,20 +617,20 @@
   {
     "slug": "5e507e5fe1ab88ed",
     "title": "Coupe de France : l'OM et l'OL contre des amateurs, le PSG face à une L3, un derby pour Rennes... Le tirage complet !",
-    "summary": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des clubs amateurs.",
-    "summary_short": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des clubs amateurs.",
-    "content": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des clubs amateurs. Le PSG a aussi eu la main heureuse. En revanche, ce sera plus compliqué pour au moins six clubs de l'élite....",
+    "summary": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des amateurs.",
+    "summary_short": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des amateurs.",
+    "content": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des amateurs. Le PSG a aussi eu la main heureuse. En revanche, ce sera plus compliqué pour au moins six formations de l'élite....",
     "paragraphs": [
-      "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des clubs amateurs. Le PSG a aussi eu la main heureuse.",
-      "En revanche, ce sera plus compliqué pour au moins six clubs de l'élite...."
+      "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des amateurs. Le PSG a aussi eu la main heureuse.",
+      "En revanche, ce sera plus compliqué pour au moins six formations de l'élite...."
     ],
     "key_points": [
       "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1.",
-      "Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des clubs amateurs.",
+      "Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des amateurs.",
       "Le PSG a aussi eu la main heureuse.",
-      "En revanche, ce sera plus compliqué pour au moins six clubs de l'élite...."
+      "En revanche, ce sera plus compliqué pour au moins six formations de l'élite...."
     ],
-    "telegram_summary": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des clubs amateurs.",
+    "telegram_summary": "Effectué ce dimanche, le tirage au sort des 16es de finale de la Coupe de France a été plutôt clément pour plusieurs clubs de Ligue 1. Et notamment pour Marseille, Lyon, Monaco, Lorient et Nice, qui affronteront des amateurs.",
     "link": "https://m.maxifoot.fr/football/article-66926.htm",
     "source_url": "https://m.maxifoot.fr/football/article-66926.htm",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5e507e5fe1ab88ed",
@@ -857,40 +789,6 @@
     "quality_score": 88
   },
   {
-    "slug": "1143b06c266de86f",
-    "title": "OM : l'incroyable record vieux de 30 ans battu par Gouiri !",
-    "summary": "Auteur d'un doublé pour terminer son année avec l'Olympique de Marseille, Amine Gouiri entre plus que jamais dans l'histoire de son club.",
-    "summary_short": "Auteur d'un doublé pour terminer son année avec l'Olympique de Marseille, Amine Gouiri entre plus que jamais dans l'histoire de son club.",
-    "content": "Auteur d'un doublé pour terminer son année avec l'Olympique de Marseille, Amine Gouiri entre plus que jamais dans l'histoire de son club.",
-    "paragraphs": [
-      "Auteur d'un doublé pour terminer son année avec l'Olympique de Marseille, Amine Gouiri entre plus que jamais dans l'histoire de son club."
-    ],
-    "key_points": [
-      "Auteur d'un doublé pour terminer son année avec l'Olympique de Marseille, Amine Gouiri entre plus que jamais dans l'histoire de son club."
-    ],
-    "telegram_summary": "Auteur d'un doublé pour terminer son année avec l'Olympique de Marseille, Amine Gouiri entre plus que jamais dans l'histoire de son club.",
-    "link": "https://www.onzemondial.com/ligue-1/om-lincroyable-record-vieux-de-30-ans-battu-par-gouiri-1016475",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-lincroyable-record-vieux-de-30-ans-battu-par-gouiri-1016475",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1143b06c266de86f",
-    "published": "2026-12-20T19:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016475/412907/1200-L-om-l-incroyable-record-vieux-de-30-ans-battu-par-gouiri.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016475/412907/1200-L-om-l-incroyable-record-vieux-de-30-ans-battu-par-gouiri.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "c714f280b5c9d048",
     "title": "Erling Haaland s’indigne d’un penalty accordé à Manchester United",
     "summary": "Erling Haaland suit attentivement les performances du rival mancunien. Alors qu’Arsenal et Manchester United s’affrontent ce dimanche en Premier League, l’attaquant de Manchester City n’a pas hésité à (…)",
@@ -980,47 +878,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "1aafb8dea7863d1f",
-    "title": "Coupe de France : PSG, OM, OL, ASSE, Rennes... le tirage complet des 16es de finale !",
-    "summary": "Découvrez le tirage au sort complet des 16es de finale de la Coupe de France !",
-    "summary_short": "Découvrez le tirage au sort complet des 16es de finale de la Coupe de France !",
-    "content": "Découvrez le tirage au sort complet des 16es de finale de la Coupe de France !",
-    "paragraphs": [
-      "Découvrez le tirage au sort complet des 16es de finale de la Coupe de France !"
-    ],
-    "key_points": [
-      "Découvrez le tirage au sort complet des 16es de finale de la Coupe de France !"
-    ],
-    "telegram_summary": "Découvrez le tirage au sort complet des 16es de finale de la Coupe de France !",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-psg-om-ol-asse-rennes-le-tirage-complet-des-16es-de-finale-1016488",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-psg-om-ol-asse-rennes-le-tirage-complet-des-16es-de-finale-1016488",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1aafb8dea7863d1f",
-    "published": "2026-12-20T18:55:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016488/412911/1200-L-coupe-de-france-psg-om-ol-asse-rennes-le-tirage-complet-des-16es-de-finale.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016488/412911/1200-L-coupe-de-france-psg-om-ol-asse-rennes-le-tirage-complet-des-16es-de-finale.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "f9445ad24e419a43",
@@ -1087,68 +951,6 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1144a484409a9bf0",
-    "title": "La Corogne - Real Madrid : Mbappé est bien là, les compositions officielles !",
-    "summary": "Découvrez les compositions officielles du choc en Liga entre La Corogne et le Real Madrid.",
-    "summary_short": "Découvrez les compositions officielles du choc en Liga entre La Corogne et le Real Madrid.",
-    "content": "Découvrez les compositions officielles du choc en Liga entre La Corogne et le Real Madrid.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du choc en Liga entre La Corogne et le Real Madrid."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du choc en Liga entre La Corogne et le Real Madrid."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du choc en Liga entre La Corogne et le Real Madrid.",
-    "link": "https://www.onzemondial.com/liga/la-corogne-real-madrid-les-compositions-officielles-1016455",
-    "source_url": "https://www.onzemondial.com/liga/la-corogne-real-madrid-les-compositions-officielles-1016455",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1144a484409a9bf0",
-    "published": "2026-12-20T18:44:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016455/412902/1200-L-la-corogne-real-madrid-les-compositions-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016455/412902/1200-L-la-corogne-real-madrid-les-compositions-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.273,
-      "matched_terms": [
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
     ],
     "quality_score": 88
   },
@@ -1342,7 +1144,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -1436,47 +1238,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "So Foot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "c12f822e62c00685",
-    "title": "OM : le seul club sanctionné depuis la DNCG existe, l'énorme tacle de Genesio !",
-    "summary": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "summary_short": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "content": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "paragraphs": [
-      "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France."
-    ],
-    "key_points": [
-      "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France."
-    ],
-    "telegram_summary": "Bruno Genesio n'a pas hésité à égratigner la DNCG après la victoire de l'OM en Coupe de France.",
-    "link": "https://www.onzemondial.com/ligue-1/om-le-seul-club-sanctionne-depuis-la-dncg-existe-lenorme-tacle-de-genesio-1016510",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-le-seul-club-sanctionne-depuis-la-dncg-existe-lenorme-tacle-de-genesio-1016510",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c12f822e62c00685",
-    "published": "2026-12-20T18:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016510/412917/1200-L-om-le-seul-club-sanctionn-depuis-la-dncg-existe-l-norme-tacle-de-genesio.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016510/412917/1200-L-om-le-seul-club-sanctionn-depuis-la-dncg-existe-l-norme-tacle-de-genesio.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "a556532b908e0194",
@@ -1530,73 +1298,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "af814abf1a143f68",
-    "title": "Arsenal souffre mais s'impose face à Manchester United, dernier de Premier League",
-    "summary": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
-    "summary_short": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
-    "content": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
-    "paragraphs": [
-      "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat."
-    ],
-    "key_points": [
-      "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat."
-    ],
-    "telegram_summary": "Au terme d'un match compliqué, Arsenal fait le boulot pour s'imposer face à une équipe de Manchester United désormais dernière du championnat.",
-    "link": "https://www.onzemondial.com/premier-league/arsenal-souffre-mais-simpose-face-a-manchester-united-dernier-de-premier-league-1016513",
-    "source_url": "https://www.onzemondial.com/premier-league/arsenal-souffre-mais-simpose-face-a-manchester-united-dernier-de-premier-league-1016513",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=af814abf1a143f68",
-    "published": "2026-12-20T18:24:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016513/412918/1200-L-arsenal-souffre-mais-s-impose-face-manchester-united-dernier-de-premier-league.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016513/412918/1200-L-arsenal-souffre-mais-s-impose-face-manchester-united-dernier-de-premier-league.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50818665",
-      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
-      "published": "2026-12-18T15:32:27Z",
-      "score": 0.333,
-      "matched_terms": [
-        "league",
-        "manchester",
-        "premier",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "9c6f666c0105166d",
@@ -1826,7 +1534,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T19:34:33.185729+00:00"
+      "checked_at": "2026-12-20T19:40:22.071469+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1972,40 +1680,6 @@
     "quality_score": 92
   },
   {
-    "slug": "9ccc4815a8f2d455",
-    "title": "OM : \"6 matchs à gagner pour lever ce trophée\", Genesio veut gagner la Coupe de France",
-    "summary": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition.",
-    "summary_short": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition.",
-    "content": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition.",
-    "paragraphs": [
-      "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition."
-    ],
-    "key_points": [
-      "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition."
-    ],
-    "telegram_summary": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio ne cache plus son ambition.",
-    "link": "https://www.onzemondial.com/coupe-de-france/om-6-matchs-a-gagner-pour-lever-ce-trophee-genesio-veut-gagner-la-coupe-de-france-1016506",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/om-6-matchs-a-gagner-pour-lever-ce-trophee-genesio-veut-gagner-la-coupe-de-france-1016506",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ccc4815a8f2d455",
-    "published": "2026-12-20T17:53:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016506/412916/1200-L-om-6-matchs-gagner-pour-lever-ce-trophe-genesio-veut-gagner-la-coupe-de-france.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016506/412916/1200-L-om-6-matchs-gagner-pour-lever-ce-trophe-genesio-veut-gagner-la-coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "4456a3a1c1192873",
     "title": "Moyes questions desire as Everton's season continues to drift",
     "summary": "David Moyes questions desire of Everton as they slip to defeat at Nottingham Forest to extend their winless run.",
@@ -2072,40 +1746,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "a2f62d7073e1e546",
-    "title": "OL : au niveau de Sylvinho et de Grosso, pourquoi le pari Vicens semble déjà raté",
-    "summary": "Lyon s'est qualifié dans la douleur (2-2, 4-1 aux t.a.b.) face à Nancy et continue d'afficher une fébrilité notamment défensive.",
-    "summary_short": "Lyon s'est qualifié dans la douleur (2-2, 4-1 aux t.a.b.) face à Nancy et continue d'afficher une fébrilité notamment défensive.",
-    "content": "Lyon s'est qualifié dans la douleur (2-2, 4-1 aux t.a.b.) face à Nancy et continue d'afficher une fébrilité notamment défensive.",
-    "paragraphs": [
-      "Lyon s'est qualifié dans la douleur (2-2, 4-1 aux t.a.b.) face à Nancy et continue d'afficher une fébrilité notamment défensive."
-    ],
-    "key_points": [
-      "Lyon s'est qualifié dans la douleur (2-2, 4-1 aux t.a.b.) face à Nancy et continue d'afficher une fébrilité notamment défensive."
-    ],
-    "telegram_summary": "Lyon s'est qualifié dans la douleur (2-2, 4-1 aux t.a.b.) face à Nancy et continue d'afficher une fébrilité notamment défensive.",
-    "link": "https://www.onzemondial.com/ligue-1/ol-au-niveau-de-sylvinho-et-de-grosso-pourquoi-le-pari-vicens-semble-deja-rate-1016491",
-    "source_url": "https://www.onzemondial.com/ligue-1/ol-au-niveau-de-sylvinho-et-de-grosso-pourquoi-le-pari-vicens-semble-deja-rate-1016491",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a2f62d7073e1e546",
-    "published": "2026-12-20T17:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016491/412912/1200-L-ol-au-niveau-de-sylvinho-et-de-grosso-pourquoi-le-pari-vicens-semble-dj-rat.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016491/412912/1200-L-ol-au-niveau-de-sylvinho-et-de-grosso-pourquoi-le-pari-vicens-semble-dj-rat.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "95cdde9e785b48cd",
@@ -2212,41 +1852,6 @@
     "quality_score": 78
   },
   {
-    "slug": "2025173e750f0291",
-    "title": "Gouiri vs Lepaul : lequel serait le meilleur coup pour un grand club ?",
-    "summary": "Avec 16 buts pour Esteban Lepaul et 15 pour Amine Gouiri, les deux attaquants de 26 ans dominent le début de saison en France. Mais si un grand club européen devait n'en choisir qu'un, lequel serait le meilleur coup ?",
-    "summary_short": "Avec 16 buts pour Esteban Lepaul et 15 pour Amine Gouiri, les deux attaquants de 26 ans dominent le début de saison en France. Mais si un grand club européen devait n'en choisir qu'un, lequel serait le meilleur coup ?",
-    "content": "Avec 16 buts pour Esteban Lepaul et 15 pour Amine Gouiri, les deux attaquants de 26 ans dominent le début de saison en France. Mais si un grand club européen devait n'en choisir qu'un, lequel serait le meilleur coup ?",
-    "paragraphs": [
-      "Avec 16 buts pour Esteban Lepaul et 15 pour Amine Gouiri, les deux attaquants de 26 ans dominent le début de saison en France. Mais si un grand club européen devait n'en choisir qu'un, lequel serait le meilleur coup ?"
-    ],
-    "key_points": [
-      "Avec 16 buts pour Esteban Lepaul et 15 pour Amine Gouiri, les deux attaquants de 26 ans dominent le début de saison en France.",
-      "Mais si un grand club européen devait n'en choisir qu'un, lequel serait le meilleur coup ?"
-    ],
-    "telegram_summary": "Avec 16 buts pour Esteban Lepaul et 15 pour Amine Gouiri, les deux attaquants de 26 ans dominent le début de saison en France. Mais si un grand club européen devait n'en choisir qu'un, lequel serait le meilleur coup ?",
-    "link": "https://www.onzemondial.com/ligue-1/gouiri-vs-lepaul-lequel-serait-le-meilleur-coup-pour-un-grand-club-1016483",
-    "source_url": "https://www.onzemondial.com/ligue-1/gouiri-vs-lepaul-lequel-serait-le-meilleur-coup-pour-un-grand-club-1016483",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2025173e750f0291",
-    "published": "2026-12-20T17:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016483/412909/1200-L-gouiri-vs-lepaul-lequel-serait-le-meilleur-coup-pour-un-grand-club.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016483/412909/1200-L-gouiri-vs-lepaul-lequel-serait-le-meilleur-coup-pour-un-grand-club.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "7c0793ac6f460448",
     "title": "OL : Dominik Greif n'a pas aimé son match, ni celui de l'OL, face à l'AS Nancy-Lorraine !",
     "summary": "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
@@ -2313,5 +1918,347 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "c1f5326fd3b1a2b1",
+    "title": "OL : \"Une soirée surprenante\" : la première réaction de Carlos Vicens après la qualification arrachée face à l'AS Nancy-Lorraine",
+    "summary": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "summary_short": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "content": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "paragraphs": [
+      "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF)."
+    ],
+    "key_points": [
+      "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF)."
+    ],
+    "telegram_summary": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-soiree-surprenante-la-premiere-reaction-de-carlos-vicens-apres-la-qualification-arrachee-face-a-l-as-nancy-lorraine-549828.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-soiree-surprenante-la-premiere-reaction-de-carlos-vicens-apres-la-qualification-arrachee-face-a-l-as-nancy-lorraine-549828.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1f5326fd3b1a2b1",
+    "published": "2026-12-20T16:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7eddc8c37a9ee682",
+    "title": "Arsenal : l’incroyable pétard de Tzolis contre Manchester United",
+    "summary": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "summary_short": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "content": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "paragraphs": [
+      "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)"
+    ],
+    "key_points": [
+      "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer.",
+      "Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)"
+    ],
+    "telegram_summary": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "link": "https://www.footmercato.net/a8352318194575410497-arsenal-lincroyable-petard-de-tzolis-contre-manchester-united",
+    "source_url": "https://www.footmercato.net/a8352318194575410497-arsenal-lincroyable-petard-de-tzolis-contre-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eddc8c37a9ee682",
+    "published": "2026-12-20T16:44:37+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine281124-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine281124-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "586650b08aa96edd",
+    "title": "OL : la statistique très inquiétante de Carlos Vicens",
+    "summary": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "summary_short": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "content": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "paragraphs": [
+      "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)"
+    ],
+    "key_points": [
+      "Petite frayeur ce dimanche pour l’Olympique Lyonnais.",
+      "Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)"
+    ],
+    "telegram_summary": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "link": "https://www.footmercato.net/a6997770327868381416-ol-la-statistique-tres-inquietante-de-carlos-vicens",
+    "source_url": "https://www.footmercato.net/a6997770327868381416-ol-la-statistique-tres-inquietante-de-carlos-vicens",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=586650b08aa96edd",
+    "published": "2026-12-20T16:35:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e4e02aad40b72080",
+    "title": "Gonzalo García, le flop à 40 millions que Fulham n’avait pas vu venir",
+    "summary": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham.",
+    "summary_short": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham.",
+    "content": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham. Recruté pour (…)",
+    "paragraphs": [
+      "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham. Recruté pour (…)"
+    ],
+    "key_points": [
+      "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham."
+    ],
+    "telegram_summary": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham.",
+    "link": "https://www.footmercato.net/a38643482362080329-gonzalo-garcia-le-flop-a-40-millions-que-fulham-navait-pas-vu-venir",
+    "source_url": "https://www.footmercato.net/a38643482362080329-gonzalo-garcia-le-flop-a-40-millions-que-fulham-navait-pas-vu-venir",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4e02aad40b72080",
+    "published": "2026-12-20T16:30:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gonzalo-garcia.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gonzalo-garcia.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5eba1b1f9d6959b0",
+    "title": "Coupe de France : US Castanet - OM : le résumé vidéo",
+    "summary": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "summary_short": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "content": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "paragraphs": [
+      "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…"
+    ],
+    "key_points": [
+      "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…"
+    ],
+    "telegram_summary": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-le-resume-video-549824.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-le-resume-video-549824.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5eba1b1f9d6959b0",
+    "published": "2026-12-20T16:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220162158-9548.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220162158-9548.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1fae93168c94c766",
+    "title": "OM : la banderole explosive des ultras du Standard de Liège contre l’UEFA !",
+    "summary": "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)",
+    "summary_short": "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)",
+    "content": "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)",
+    "paragraphs": [
+      "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)"
+    ],
+    "key_points": [
+      "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)"
+    ],
+    "telegram_summary": "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)",
+    "link": "https://www.footmercato.net/a7762472296452391031-om-la-banderole-explosive-des-ultras-du-standard-de-liege-contre-luefa",
+    "source_url": "https://www.footmercato.net/a7762472296452391031-om-la-banderole-explosive-des-ultras-du-standard-de-liege-contre-luefa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1fae93168c94c766",
+    "published": "2026-12-20T16:07:55+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxbestof353571-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5db51b8380a63286",
+    "title": "OM : Bruno Genesio dévoile ses ambitions en Coupe de France après le festival offensif face à l'US Castanet",
+    "summary": "Bruno Genesio s'est exprimé au micro de France TV.",
+    "summary_short": "Bruno Genesio s'est exprimé au micro de France TV.",
+    "content": "Bruno Genesio s'est exprimé au micro de France TV.",
+    "paragraphs": [
+      "Bruno Genesio s'est exprimé au micro de France TV."
+    ],
+    "key_points": [
+      "Bruno Genesio s'est exprimé au micro de France TV."
+    ],
+    "telegram_summary": "Bruno Genesio s'est exprimé au micro de France TV.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-devoile-ses-ambitions-en-coupe-de-france-apres-le-festival-offensif-face-a-l-us-castanet-549823.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bruno-genesio-devoile-ses-ambitions-en-coupe-de-france-apres-le-festival-offensif-face-a-l-us-castanet-549823.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5db51b8380a63286",
+    "published": "2026-12-20T16:02:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164227-4830.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164227-4830.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "25ccdc7f0a5eee7f",
+    "title": "Coupe de France : La compo officielle de l'AS Monaco pour son 32ème de finale face au Riviera FC",
+    "summary": "La compo officielle de l'AS Monaco pour son match face au Riviera FC (32ème de finale CDF).",
+    "summary_short": "La compo officielle de l'AS Monaco pour son match face au Riviera FC (32ème de finale CDF).",
+    "content": "La compo officielle de l'AS Monaco pour son match face au Riviera FC (32ème de finale CDF).",
+    "paragraphs": [
+      "La compo officielle de l'AS Monaco pour son match face au Riviera FC (32ème de finale CDF)."
+    ],
+    "key_points": [
+      "La compo officielle de l'AS Monaco pour son match face au Riviera FC (32ème de finale CDF)."
+    ],
+    "telegram_summary": "La compo officielle de l'AS Monaco pour son match face au Riviera FC (32ème de finale CDF).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-compo-officielle-de-l-as-monaco-pour-son-32eme-de-finale-face-au-riviera-fc-549814.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-compo-officielle-de-l-as-monaco-pour-son-32eme-de-finale-face-au-riviera-fc-549814.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=25ccdc7f0a5eee7f",
+    "published": "2026-12-20T16:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261205224228-8774.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261205224228-8774.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "87fbe8c427946ed1",
+    "title": "Coupe de France : Sochaux crée la surprise en éliminant le Paris FC, l'OL s'en sort aux tirs au but contre Nancy, l'OM et Rennes en promenade",
+    "summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
+    "summary_short": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
+    "content": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
+    "paragraphs": [
+      "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche."
+    ],
+    "key_points": [
+      "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche."
+    ],
+    "telegram_summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
+    "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/coupe-de-france-sochaux-cree-la-surprise-en-eliminant-le-paris-fc-l-ol-s-en-sort-aux-tirs-au-but-contre-nancy-l-om-et-rennes-en-promenade_8337600.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=87fbe8c427946ed1",
+    "published": "2026-12-20T15:54:52+00:00",
+    "image": "https://www.franceinfo.fr/pictures/Qzn81lssecjWL93FBraC8qRbp0s/0x0:2316x1302/432x243/filters:format(jpg)/2026/12/20/6b27f2f412b5c432681817.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/Qzn81lssecjWL93FBraC8qRbp0s/0x0:2316x1302/432x243/filters:format(jpg)/2026/12/20/6b27f2f412b5c432681817.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "447943c0eb910f13",
+    "title": "Coupe de France : Les notes de OL - AS Nancy-Lorraine : poussé aux tirs au but, Lyon a eu très peur mais rejoint les 16èmes de finale",
+    "summary": "Ce dimanche 20 décembre, l'Olympique lyonnais a validé au forceps son billet pour les 16èmes de finale de la Coupe de France, en s'imposant à domicile face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1).",
+    "summary_short": "Ce dimanche 20 décembre, l'Olympique lyonnais a validé au forceps son billet pour les 16èmes de finale de la Coupe de France, en s'imposant à domicile face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1).",
+    "content": "Ce dimanche 20 décembre, l'Olympique lyonnais a validé au forceps son billet pour les 16èmes de finale de la Coupe de France, en s'imposant à domicile face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1).",
+    "paragraphs": [
+      "Ce dimanche 20 décembre, l'Olympique lyonnais a validé au forceps son billet pour les 16èmes de finale de la Coupe de France, en s'imposant à domicile face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1)."
+    ],
+    "key_points": [
+      "Ce dimanche 20 décembre, l'Olympique lyonnais a validé au forceps son billet pour les 16èmes de finale de la Coupe de France, en s'imposant à domicile face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1)."
+    ],
+    "telegram_summary": "Ce dimanche 20 décembre, l'Olympique lyonnais a validé au forceps son billet pour les 16èmes de finale de la Coupe de France, en s'imposant à domicile face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-ol-as-nancy-lorraine-pousse-aux-tirs-au-but-lyon-a-eu-tres-peur-mais-rejoint-les-16emes-de-finale-549813.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-notes-de-ol-as-nancy-lorraine-pousse-aux-tirs-au-but-lyon-a-eu-tres-peur-mais-rejoint-les-16emes-de-finale-549813.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=447943c0eb910f13",
+    "published": "2026-12-20T15:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153752-4960.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153752-4960.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   }
 ]
