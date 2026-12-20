@@ -1,7 +1,7 @@
 {
   "source": "bsd",
   "model_version": "bsd-v2-isolated",
-  "generated_at": "2026-12-19T19:51:01.344372+00:00",
+  "generated_at": "2026-12-20T00:06:51.399925+00:00",
   "policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
   "matches": [
     {
@@ -9820,10 +9820,10 @@
       "badge": "BSD V2",
       "signal_tier": "INDICATIF",
       "recommendation_eligible": true,
-      "status": "notstarted",
-      "is_finished": false,
-      "home_score": null,
-      "away_score": null,
+      "status": "finished",
+      "is_finished": true,
+      "home_score": 4,
+      "away_score": 0,
       "verified_prediction": false,
       "verified_double": false,
       "prediction": {
@@ -10197,7 +10197,7 @@
         "odds_source": "bsd_consensus",
         "odds_updated_at": "2026-12-18T16:50:11+00:00"
       },
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -10321,7 +10321,7 @@
       "xpronos_score": 79.9,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -10472,7 +10472,7 @@
         "odds_source": "bsd_consensus",
         "odds_updated_at": "2026-12-19T15:51:25+00:00"
       },
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -10596,7 +10596,7 @@
       "xpronos_score": 81.6,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -10720,7 +10720,7 @@
       "xpronos_score": 82.8,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -10844,7 +10844,7 @@
       "xpronos_score": 81.0,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -10968,7 +10968,7 @@
       "xpronos_score": 83.1,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11092,7 +11092,7 @@
       "xpronos_score": 81.7,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11216,7 +11216,7 @@
       "xpronos_score": 79.0,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11340,7 +11340,7 @@
       "xpronos_score": 80.8,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11464,7 +11464,7 @@
       "xpronos_score": 82.2,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11588,7 +11588,7 @@
       "xpronos_score": 81.8,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11712,7 +11712,7 @@
       "xpronos_score": 82.0,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11836,7 +11836,7 @@
       "xpronos_score": 80.4,
       "generated_at": "2026-12-18T16:47:14.007498+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     },
     {
@@ -11968,37 +11968,11 @@
       "xpronos_score": 80.2,
       "generated_at": "2026-12-19T15:55:38.480631+00:00",
       "combo_only": false,
-      "revalidated_at": "2026-12-19T19:51:01.344372+00:00",
+      "revalidated_at": "2026-12-20T00:06:51.399925+00:00",
       "revalidated_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76"
     }
   ],
   "model_odds_observations": [
-    {
-      "id": "bsd:215603",
-      "home_team": "FC Arouca",
-      "away_team": "Casa Pia",
-      "event_date": "2026-12-19T20:30:00+00:00",
-      "rejected_reason": "category_or_confidence_below_79",
-      "market": {
-        "selection_key": "UNDER_35",
-        "market_code": "OU_3.5_UNDER_FT",
-        "model_probability": 0.774048,
-        "conservative_probability": 0.760048,
-        "fair_odds": 1.2919,
-        "odds": 1.219,
-        "odds_source": "mrxpronos_model",
-        "estimated_odds": true,
-        "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
-        "status": "observation_only",
-        "recommendation_eligible": false,
-        "telegram_eligible": false,
-        "not_an_executable_bookmaker_quote": true
-      },
-      "publication_status": "not_published",
-      "prediction_eligible": false,
-      "do_not_send_to_telegram": true
-    },
     {
       "id": "bsd:215606",
       "home_team": "Santa Clara",
@@ -12015,7 +11989,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12041,7 +12015,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12067,7 +12041,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12093,7 +12067,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12119,7 +12093,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12145,7 +12119,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12171,7 +12145,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12197,7 +12171,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12223,7 +12197,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12249,7 +12223,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12275,7 +12249,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12301,7 +12275,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12327,7 +12301,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12353,7 +12327,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12379,7 +12353,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12405,7 +12379,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12431,7 +12405,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12457,7 +12431,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12483,7 +12457,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12509,7 +12483,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12535,7 +12509,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12561,7 +12535,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12587,7 +12561,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12613,7 +12587,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12639,7 +12613,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12665,7 +12639,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12691,7 +12665,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12717,7 +12691,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12743,7 +12717,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12769,7 +12743,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12795,7 +12769,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12821,7 +12795,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12847,7 +12821,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12873,7 +12847,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12899,7 +12873,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12925,7 +12899,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12951,7 +12925,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -12977,7 +12951,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13003,7 +12977,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13029,7 +13003,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13055,7 +13029,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13081,7 +13055,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13107,7 +13081,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13133,7 +13107,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13159,7 +13133,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13185,7 +13159,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13211,7 +13185,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13237,7 +13211,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13263,33 +13237,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
-        "status": "observation_only",
-        "recommendation_eligible": false,
-        "telegram_eligible": false,
-        "not_an_executable_bookmaker_quote": true
-      },
-      "publication_status": "not_published",
-      "prediction_eligible": false,
-      "do_not_send_to_telegram": true
-    },
-    {
-      "id": "bsd:657156",
-      "home_team": "PS Sakiet Eddaïer",
-      "away_team": "US Ben Guerdane",
-      "event_date": "2026-12-20T13:00:00+00:00",
-      "rejected_reason": "chosen_market_unpriceable",
-      "market": {
-        "selection_key": "UNDER_35",
-        "market_code": "OU_3.5_UNDER_FT",
-        "model_probability": 0.861177,
-        "conservative_probability": 0.847177,
-        "fair_odds": 1.1612,
-        "odds": 1.095,
-        "odds_source": "mrxpronos_model",
-        "estimated_odds": true,
-        "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13315,7 +13263,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13341,7 +13289,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13367,7 +13315,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13393,7 +13341,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13419,7 +13367,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13445,7 +13393,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13471,7 +13419,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13497,7 +13445,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13523,7 +13471,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13549,7 +13497,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13575,7 +13523,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13601,7 +13549,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13627,7 +13575,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13653,7 +13601,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13679,7 +13627,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13705,7 +13653,7 @@
         "odds_source": "mrxpronos_model",
         "estimated_odds": true,
         "hypothetical_margin": 0.06,
-        "odds_updated_at": "2026-12-19T19:51:01.344372+00:00",
+        "odds_updated_at": "2026-12-20T00:06:51.399925+00:00",
         "status": "observation_only",
         "recommendation_eligible": false,
         "telegram_eligible": false,
@@ -13716,20 +13664,7 @@
       "do_not_send_to_telegram": true
     }
   ],
-  "retired_predictions": [
-    {
-      "id": "bsd:603250",
-      "source_event_id": 603250,
-      "event_date": "2026-12-20T15:00:00+00:00",
-      "selection_key": "UNDER_35",
-      "original_model_version": "bsd-v2-isolated",
-      "original_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
-      "retired_by_policy": true,
-      "retired_at": "2026-12-19T19:51:01.344372+00:00",
-      "retired_policy_version": "bsd-v2-policy-2026-10-11-v21-vip81-model775-verified76",
-      "reason": "not_upcoming"
-    }
-  ],
+  "retired_predictions": [],
   "performance_tracker": {
     "format": "bsd-v2-performance-v1",
     "settled_ids": [
@@ -14328,7 +14263,8 @@
       "bsd:220938:UNDER_35:2026-12-19T15:00:00+00:00",
       "bsd:220944:UNDER_35:2026-12-19T15:00:00+00:00",
       "bsd:224284:1X:2026-12-19T15:00:00+00:00",
-      "bsd:588370:1X:2026-12-19T17:30:00+00:00"
+      "bsd:588370:1X:2026-12-19T17:30:00+00:00",
+      "bsd:649344:UNDER_35:2026-12-19T19:00:00+00:00"
     ],
     "by_selection": {
       "1X": {
@@ -14348,12 +14284,12 @@
         "average_predicted": 0.561
       },
       "UNDER_35": {
-        "n": 226,
+        "n": 227,
         "wins": 184,
-        "sum_pred": 180.12800000000007,
+        "sum_pred": 180.95800000000008,
         "penalty": 0.0,
-        "hit_rate": 0.814159,
-        "average_predicted": 0.797027
+        "hit_rate": 0.810573,
+        "average_predicted": 0.797172
       },
       "OVER_15": {
         "n": 109,
@@ -14406,16 +14342,16 @@
         "average_predicted": 0.561
       },
       "goals": {
-        "n": 336,
+        "n": 337,
         "wins": 270,
-        "sum_pred": 265.6810000000001,
+        "sum_pred": 266.5110000000001,
         "penalty": 0.0,
-        "hit_rate": 0.803571,
-        "average_predicted": 0.790717
+        "hit_rate": 0.801187,
+        "average_predicted": 0.790834
       }
     },
-    "last_added": 0,
-    "updated_at": "2026-12-19T20:24:40.599102+00:00",
+    "last_added": 1,
+    "updated_at": "2026-12-20T00:06:51.399925+00:00",
     "min_samples_for_penalty": 100,
     "drift_prior": 200,
     "max_penalty": 0.08,
@@ -14773,12 +14709,12 @@
         "average_predicted": 0.8375
       },
       "CAF Champions League|UNDER_35": {
-        "n": 11,
+        "n": 12,
         "wins": 10,
-        "sum_pred": 8.964999999999998,
+        "sum_pred": 9.794999999999998,
         "penalty": 0.0,
-        "hit_rate": 0.909091,
-        "average_predicted": 0.815
+        "hit_rate": 0.833333,
+        "average_predicted": 0.81625
       },
       "Czech First League|1X": {
         "n": 4,
@@ -15601,1894 +15537,22 @@
   "bookmakers": [],
   "diagnostics": {
     "total": 89,
-    "model_odds_observations_count": 67,
+    "model_odds_observations_count": 65,
     "rejections": {
       "duplicate_exact_records_suppressed": 0,
       "conflicting_native_ids_quarantined": 0,
       "cross_native_fixture_ids_quarantined": 0,
-      "saved_future_revalidated": 16,
-      "saved_future_retired_by_policy": 1,
-      "stale_team_form": 1,
-      "category_or_confidence_below_79": 58,
-      "insufficient_form": 17,
-      "odds_attempts": 28,
+      "saved_future_revalidated": 15,
+      "category_or_confidence_below_79": 57,
+      "insufficient_form": 15,
+      "odds_attempts": 27,
       "v21_insufficient_real_price_edge": 19,
       "no_qualified_market": 47,
-      "chosen_market_unpriceable": 7,
+      "chosen_market_unpriceable": 6,
       "v21_model_confidence_or_price_below_floor": 2,
       "quality_short_form": 1
     },
     "fixture_details": [
-      {
-        "event_id": "657028",
-        "home_team": "Jamaica",
-        "away_team": "Canada",
-        "event_date": "2026-12-05T23:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654822",
-        "home_team": "LDU",
-        "away_team": "Independiente del Valle",
-        "event_date": "2026-12-05T21:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654820",
-        "home_team": "Aucas",
-        "away_team": "Universidad Católica del Ecuador",
-        "event_date": "2026-12-05T21:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654683",
-        "home_team": "Palestino",
-        "away_team": "Everton de Viña del Mar",
-        "event_date": "2026-12-05T21:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654681",
-        "home_team": "Huachipato",
-        "away_team": "Ñublense",
-        "event_date": "2026-12-05T21:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654680",
-        "home_team": "Deportes Limache",
-        "away_team": "Deportes Concepción",
-        "event_date": "2026-12-05T21:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654679",
-        "home_team": "Deportes La Serena",
-        "away_team": "Audax Italiano",
-        "event_date": "2026-12-05T21:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215589",
-        "home_team": "Sporting Braga",
-        "away_team": "FC Arouca",
-        "event_date": "2026-12-05T20:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656909",
-        "home_team": "Italy",
-        "away_team": "Finland",
-        "event_date": "2026-12-05T20:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "657027",
-        "home_team": "USA",
-        "away_team": "Mexico",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654275",
-        "home_team": "Barrow AFC",
-        "away_team": "Kidderminster Harriers",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "220921",
-        "home_team": "USC Paredes",
-        "away_team": "Paços de Ferreira",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215663",
-        "home_team": "FC Barcelona",
-        "away_team": "Celta Vigo",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214945",
-        "home_team": "CD Tenerife",
-        "away_team": "CD Eldense",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210928",
-        "home_team": "Fortuna Sittard",
-        "away_team": "PEC Zwolle",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209667",
-        "home_team": "Brentford",
-        "away_team": "Manchester City",
-        "event_date": "2026-12-05T20:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "580593",
-        "home_team": "Saint-Étienne",
-        "away_team": "Nancy",
-        "event_date": "2026-12-05T19:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210550",
-        "home_team": "RC Strasbourg",
-        "away_team": "Lorient",
-        "event_date": "2026-12-05T19:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210549",
-        "home_team": "RC Lens",
-        "away_team": "Le Havre",
-        "event_date": "2026-12-05T19:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210548",
-        "home_team": "Paris FC",
-        "away_team": "Le Mans",
-        "event_date": "2026-12-05T19:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210545",
-        "home_team": "AS Monaco",
-        "away_team": "Angers",
-        "event_date": "2026-12-05T19:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210195",
-        "home_team": "SSC Napoli",
-        "away_team": "Lecce",
-        "event_date": "2026-12-05T19:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602746",
-        "home_team": "Hannover 96",
-        "away_team": "Hertha BSC",
-        "event_date": "2026-12-05T19:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602369",
-        "home_team": "FC Zürich",
-        "away_team": "FC Lugano",
-        "event_date": "2026-12-05T19:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211978",
-        "home_team": "GKS Katowice",
-        "away_team": "Legia Warszawa",
-        "event_date": "2026-12-05T19:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654824",
-        "home_team": "Manta FC",
-        "away_team": "Mushuc Runa SC",
-        "event_date": "2026-12-05T19:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "649340",
-        "home_team": "Maghreb Fes",
-        "away_team": "Al-Hilal Omdurman",
-        "event_date": "2026-12-05T19:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "603963",
-        "home_team": "K. Beerschot V.A.",
-        "away_team": "Club NXT U23",
-        "event_date": "2026-12-05T19:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210927",
-        "home_team": "AZ Alkmaar",
-        "away_team": "PSV Eindhoven",
-        "event_date": "2026-12-05T19:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605743",
-        "home_team": "Juve Stabia",
-        "away_team": "Benevento",
-        "event_date": "2026-12-05T18:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "219826",
-        "home_team": "Olympiacos FC",
-        "away_team": "AEK Athens",
-        "event_date": "2026-12-05T18:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215588",
-        "home_team": "Santa Clara",
-        "away_team": "FC Porto",
-        "event_date": "2026-12-05T18:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214662",
-        "home_team": "CFR 1907 Cluj",
-        "away_team": "FC Rapid București",
-        "event_date": "2026-12-05T18:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210932",
-        "home_team": "Sparta Rotterdam",
-        "away_team": "NEC Nijmegen",
-        "event_date": "2026-12-05T17:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656908",
-        "home_team": "England",
-        "away_team": "Ukraine",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588351",
-        "home_team": "FC Halifax Town",
-        "away_team": "Carlisle United",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215669",
-        "home_team": "Villarreal",
-        "away_team": "Real Sociedad",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214949",
-        "home_team": "FC Andorra",
-        "away_team": "Real Oviedo",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "213769",
-        "home_team": "Eintracht Frankfurt",
-        "away_team": "SV Werder Bremen",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211206",
-        "home_team": "St. Mirren",
-        "away_team": "Heart of Midlothian",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209673",
-        "home_team": "Nottingham Forest",
-        "away_team": "Brighton & Hove Albion",
-        "event_date": "2026-12-05T17:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654268",
-        "home_team": "Dover Athletic",
-        "away_team": "Leicester City",
-        "event_date": "2026-12-05T17:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656936",
-        "home_team": "South Africa",
-        "away_team": "Uzbekistan",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656935",
-        "home_team": "Papua New Guinea",
-        "away_team": "Ghana",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656934",
-        "home_team": "Chinese Taipei",
-        "away_team": "Ecuador",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656907",
-        "home_team": "Netherlands",
-        "away_team": "Slovenia",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656906",
-        "home_team": "Ireland",
-        "away_team": "Poland",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "650055",
-        "home_team": "MŠK Žilina",
-        "away_team": "FC Spartak Trnava",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605327",
-        "home_team": "AC Sparta Praha",
-        "away_team": "Mladá Boleslav",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602368",
-        "home_team": "FC Thun",
-        "away_team": "FC Luzern",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602367",
-        "home_team": "FC Vaduz",
-        "away_team": "BSC Young Boys",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210190",
-        "home_team": "Frosinone",
-        "away_team": "Inter",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "207139",
-        "home_team": "Vålerenga IF",
-        "away_team": "Rosenborg BK",
-        "event_date": "2026-12-05T17:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209671",
-        "home_team": "Manchester United",
-        "away_team": "Coventry City",
-        "event_date": "2026-12-05T16:35:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607190",
-        "home_team": "AC Perugia Calcio",
-        "away_team": "Latina Calcio 1932",
-        "event_date": "2026-12-05T16:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607189",
-        "home_team": "Forlì FC",
-        "away_team": "Spezia Calcio",
-        "event_date": "2026-12-05T16:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "606808",
-        "home_team": "Altamura S.S.",
-        "away_team": "FC Crotone",
-        "event_date": "2026-12-05T16:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "606807",
-        "home_team": "US Savoia 1908",
-        "away_team": "Barletta 1922",
-        "event_date": "2026-12-05T16:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "606806",
-        "home_team": "Casertana FC",
-        "away_team": "Potenza Calcio",
-        "event_date": "2026-12-05T16:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211979",
-        "home_team": "Motor Lublin",
-        "away_team": "Lech Poznań",
-        "event_date": "2026-12-05T16:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605746",
-        "home_team": "Padova",
-        "away_team": "L.R. Vicenza",
-        "event_date": "2026-12-05T16:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210546",
-        "home_team": "LOSC Lille",
-        "away_team": "AJ Auxerre",
-        "event_date": "2026-12-05T16:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656905",
-        "home_team": "Norway",
-        "away_team": "Wales",
-        "event_date": "2026-12-05T16:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "655573",
-        "home_team": "Hassania d'Agadir",
-        "away_team": "Wydad Sportive Témara",
-        "event_date": "2026-12-05T16:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "643278",
-        "home_team": "İstanbulspor",
-        "away_team": "Ümraniyespor",
-        "event_date": "2026-12-05T16:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "603828",
-        "home_team": "TSV Hartberg",
-        "away_team": "Grazer AK 1902",
-        "event_date": "2026-12-05T16:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "221571",
-        "home_team": "AGF",
-        "away_team": "Randers FC",
-        "event_date": "2026-12-05T16:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "216065",
-        "home_team": "Başakşehir FK",
-        "away_team": "Fenerbahçe",
-        "event_date": "2026-12-05T16:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215582",
-        "home_team": "CD Nacional",
-        "away_team": "Benfica",
-        "event_date": "2026-12-05T15:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210933",
-        "home_team": "Willem II Tilburg",
-        "away_team": "Feyenoord",
-        "event_date": "2026-12-05T15:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215666",
-        "home_team": "Rayo Vallecano",
-        "away_team": "Levante UD",
-        "event_date": "2026-12-05T15:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214946",
-        "home_team": "CE Sabadell",
-        "away_team": "Eibar",
-        "event_date": "2026-12-05T15:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656904",
-        "home_team": "Austria",
-        "away_team": "Switzerland",
-        "event_date": "2026-12-05T15:10:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656903",
-        "home_team": "Sweden",
-        "away_team": "Scotland",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654417",
-        "home_team": "Tranmere Rovers",
-        "away_team": "Salford City",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654370",
-        "home_team": "Peterborough United",
-        "away_team": "Oxford United",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654274",
-        "home_team": "Colchester United",
-        "away_team": "Mansfield Town",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654273",
-        "home_team": "Rochdale",
-        "away_team": "Newport County",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654272",
-        "home_team": "Shrewsbury Town",
-        "away_team": "Burton Albion",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654271",
-        "home_team": "Rotherham United",
-        "away_team": "Bristol Rovers",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654270",
-        "home_team": "Reading",
-        "away_team": "Stockport County",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654267",
-        "home_team": "Grimsby Town",
-        "away_team": "Oldham Athletic",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654265",
-        "home_team": "Port Vale",
-        "away_team": "Leyton Orient",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654201",
-        "home_team": "York City",
-        "away_team": "Carlisle United",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654198",
-        "home_team": "Chesterfield",
-        "away_team": "Cheltenham Town",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "643089",
-        "home_team": "Walsall",
-        "away_team": "Crawley Town",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "604649",
-        "home_team": "Enugu Rangers International",
-        "away_team": "Inter Lagos FC",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "604643",
-        "home_team": "Sporting Lagos FC",
-        "away_team": "Niger Tornadoes",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "603962",
-        "home_team": "Koninklijke Lierse Sportkring",
-        "away_team": "Koninklijke Sporting Hasselt",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "603961",
-        "home_team": "Jong KRC Genk U23",
-        "away_team": "Royal Francs Borains",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588350",
-        "home_team": "Yeovil Town",
-        "away_team": "Hartlepool United",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588349",
-        "home_team": "Worthing FC",
-        "away_team": "Boston United",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588348",
-        "home_team": "Tamworth",
-        "away_team": "Altrincham FC",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588347",
-        "home_team": "Sutton United",
-        "away_team": "AFC Fylde",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588346",
-        "home_team": "Southend United",
-        "away_team": "Harrogate Town",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588345",
-        "home_team": "Solihull Moors",
-        "away_team": "Eastleigh",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588344",
-        "home_team": "Kidderminster Harriers",
-        "away_team": "Scunthorpe United",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588343",
-        "home_team": "Aldershot Town",
-        "away_team": "Forest Green Rovers",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "220924",
-        "home_team": "Lusitano Ginásio Clube",
-        "away_team": "Caldas SC",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "220919",
-        "home_team": "CD Trofense",
-        "away_team": "SC Vianense",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "220917",
-        "home_team": "AD Fafe",
-        "away_team": "SC São João Ver",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214667",
-        "home_team": "FK Csíkszereda Miercurea Ciuc",
-        "away_team": "FC Argeș Pitești",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214201",
-        "home_team": "Wolverhampton",
-        "away_team": "Southampton",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214199",
-        "home_team": "Stoke City",
-        "away_team": "Queens Park Rangers",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214197",
-        "home_team": "Portsmouth",
-        "away_team": "West Bromwich Albion",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214196",
-        "home_team": "Norwich City",
-        "away_team": "Wrexham",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214194",
-        "home_team": "Charlton Athletic",
-        "away_team": "Birmingham City",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214193",
-        "home_team": "Cardiff City",
-        "away_team": "Lincoln City",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211205",
-        "home_team": "Motherwell",
-        "away_team": "Kilmarnock",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211204",
-        "home_team": "Hibernian",
-        "away_team": "Rangers",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211203",
-        "home_team": "Dundee FC",
-        "away_team": "Falkirk FC",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211202",
-        "home_team": "Celtic",
-        "away_team": "St. Johnstone",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211201",
-        "home_team": "Aberdeen",
-        "away_team": "Dundee United",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209670",
-        "home_team": "Leeds United",
-        "away_team": "Ipswich Town",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209666",
-        "home_team": "Bournemouth",
-        "away_team": "Hull City",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209665",
-        "home_team": "Aston Villa",
-        "away_team": "Crystal Palace",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "207132",
-        "home_team": "Aalesunds FK",
-        "away_team": "Bodø/Glimt",
-        "event_date": "2026-12-05T15:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654219",
-        "home_team": "Al-Riyadh",
-        "away_team": "Al-Hazem",
-        "event_date": "2026-12-05T14:40:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656667",
-        "home_team": "FC Haka",
-        "away_team": "VJS",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "650054",
-        "home_team": "MFK Zemplín Michalovce",
-        "away_team": "ŠK Slovan Bratislava",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "650053",
-        "home_team": "MFK Ružomberok",
-        "away_team": "AS Trenčín",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "650052",
-        "home_team": "KFC Komárno",
-        "away_team": "Dukla Banská Bystrica",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "604265",
-        "home_team": "Kabuscorp SCP",
-        "away_team": "Académica Petróleos do Lobito",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "604262",
-        "home_team": "Desportivo da Huíla",
-        "away_team": "FC Bravos do Maquis",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "213774",
-        "home_team": "SC Freiburg",
-        "away_team": "TSG Hoffenheim",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "213773",
-        "home_team": "RB Leipzig",
-        "away_team": "1. FSV Mainz 05",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "213770",
-        "home_team": "FC Augsburg",
-        "away_team": "1. FC Köln",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "213768",
-        "home_team": "Bayer 04 Leverkusen",
-        "away_team": "Borussia M'gladbach",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "213767",
-        "home_team": "1. FC Union Berlin",
-        "away_team": "Hamburger SV",
-        "event_date": "2026-12-05T14:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656902",
-        "home_team": "Iceland",
-        "away_team": "Portugal",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605745",
-        "home_team": "Modena",
-        "away_team": "Arezzo",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605744",
-        "home_team": "Mantova",
-        "away_team": "Ascoli",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605740",
-        "home_team": "Cesena",
-        "away_team": "Carrarese",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605333",
-        "home_team": "SK Sigma Olomouc",
-        "away_team": "SK Artis Brno",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605330",
-        "home_team": "FC Slovan Liberec",
-        "away_team": "FC Zbrojovka Brno",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "605326",
-        "home_team": "1. FC Slovácko",
-        "away_team": "FK Jablonec",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "604263",
-        "home_team": "FC Cabinda",
-        "away_team": "1º de Maio de Benguela",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "210194",
-        "home_team": "Monza",
-        "away_team": "Como",
-        "event_date": "2026-12-05T14:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607684",
-        "home_team": "Valenciennes",
-        "away_team": "FC Villefranche Beaujolais",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607683",
-        "home_team": "US Concarneau",
-        "away_team": "Le Puy-en-Velay",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607682",
-        "home_team": "Thionville Lusitanos",
-        "away_team": "Quevilly - Rouen Métropole",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607680",
-        "home_team": "FC Rouen",
-        "away_team": "VFC La Roche-sur-Yon",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607679",
-        "home_team": "FC Fleury",
-        "away_team": "SC Bastia",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607678",
-        "home_team": "Paris 13 Atletico",
-        "away_team": "FC Versailles 78",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607677",
-        "home_team": "Bourg-en-Bresse",
-        "away_team": "Amiens SC",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607676",
-        "home_team": "Aubagne FC",
-        "away_team": "US Orléans",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211977",
-        "home_team": "KS Cracovia",
-        "away_team": "Widzew Łódź",
-        "event_date": "2026-12-05T13:45:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607188",
-        "home_team": "SEF Torres 1903",
-        "away_team": "AS Gubbio 1910",
-        "event_date": "2026-12-05T13:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607187",
-        "home_team": "US Sambenedettese",
-        "away_team": "Ravenna FC",
-        "event_date": "2026-12-05T13:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607186",
-        "home_team": "Campobasso FC",
-        "away_team": "Delfino Pescara 1936",
-        "event_date": "2026-12-05T13:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "606805",
-        "home_team": "Inter U23",
-        "away_team": "SSC Bari",
-        "event_date": "2026-12-05T13:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "606424",
-        "home_team": "Dolomiti Bellunesi",
-        "away_team": "AS Cittadella",
-        "event_date": "2026-12-05T13:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "606423",
-        "home_team": "Calcio Desenzano",
-        "away_team": "AC Carpi",
-        "event_date": "2026-12-05T13:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656551",
-        "home_team": "ES Zarzis",
-        "away_team": "PS Sakiet Eddaïer",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "649338",
-        "home_team": "Orlando Pirates",
-        "away_team": "RS Berkane",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "643275",
-        "home_team": "Manisa FK",
-        "away_team": "Bandırmaspor",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "580595",
-        "home_team": "USL Dunkerque",
-        "away_team": "Red Star FC",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "216064",
-        "home_team": "Amedspor",
-        "away_team": "Alanyaspor",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "215667",
-        "home_team": "Real Racing Club",
-        "away_team": "Deportivo de A Coruña",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214951",
-        "home_team": "Real Sociedad B",
-        "away_team": "Leganés",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "211765",
-        "home_team": "FC CSKA 1948 Sofia",
-        "away_team": "Lokomotiv Sofia",
-        "event_date": "2026-12-05T13:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656660",
-        "home_team": "Cianorte",
-        "away_team": "Cianorte Futebol Amador",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588342",
-        "home_team": "Gateshead",
-        "away_team": "Hornchurch",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "588341",
-        "home_team": "Barrow AFC",
-        "away_team": "Boreham Wood",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214200",
-        "home_team": "Watford",
-        "away_team": "Millwall",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214195",
-        "home_team": "Middlesbrough",
-        "away_team": "Derby County",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214191",
-        "home_team": "Bristol City",
-        "away_team": "Swansea City",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "214190",
-        "home_team": "Bolton Wanderers",
-        "away_team": "Blackburn Rovers",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "209668",
-        "home_team": "Chelsea",
-        "away_team": "Liverpool FC",
-        "event_date": "2026-12-05T12:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "654218",
-        "home_team": "Al-Fayha",
-        "away_team": "Al-Fateh",
-        "event_date": "2026-12-05T12:15:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602747",
-        "home_team": "Karlsruher SC",
-        "away_team": "Holstein Kiel",
-        "event_date": "2026-12-05T12:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602741",
-        "home_team": "1. FC Nürnberg",
-        "away_team": "VfL Bochum 1848",
-        "event_date": "2026-12-05T12:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "602740",
-        "home_team": "1. FC Kaiserslautern",
-        "away_team": "SpVgg Greuther Fürth",
-        "event_date": "2026-12-05T12:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "375419",
-        "home_team": "Tondela",
-        "away_team": "Penafiel",
-        "event_date": "2026-12-05T11:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "375415",
-        "home_team": "FC Porto B",
-        "away_team": "Académica Coimbra",
-        "event_date": "2026-12-05T11:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "216071",
-        "home_team": "Konyaspor",
-        "away_team": "Gaziantep FK",
-        "event_date": "2026-12-05T10:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "607437",
-        "home_team": "Western Sydney Wanderers",
-        "away_team": "Perth Glory",
-        "event_date": "2026-12-05T08:40:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656630",
-        "home_team": "Seoul E-Land FC",
-        "away_team": "Daegu FC",
-        "event_date": "2026-12-05T07:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "212363",
-        "home_team": "V-Varen Nagasaki",
-        "away_team": "Shimizu S-Pulse",
-        "event_date": "2026-12-05T06:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "212355",
-        "home_team": "Cerezo Osaka",
-        "away_team": "Mito Hollyhock",
-        "event_date": "2026-12-05T06:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "643060",
-        "home_team": "Jeju SK",
-        "away_team": "Bucheon FC 1995",
-        "event_date": "2026-12-05T05:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "643059",
-        "home_team": "FC Anyang",
-        "away_team": "Gwangju FC",
-        "event_date": "2026-12-05T05:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "643058",
-        "home_team": "Gimcheon Sangmu FC",
-        "away_team": "Pohang Steelers",
-        "event_date": "2026-12-05T05:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "212362",
-        "home_team": "Urawa Red Diamonds",
-        "away_team": "Nagoya Grampus",
-        "event_date": "2026-12-05T05:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "212361",
-        "home_team": "Tokyo Verdy",
-        "away_team": "Kyoto Sanga FC",
-        "event_date": "2026-12-05T05:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "212357",
-        "home_team": "JEF United Chiba",
-        "away_team": "Kashima Antlers",
-        "event_date": "2026-12-05T04:00:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
-      {
-        "event_id": "656534",
-        "home_team": "Universitario de Deportes",
-        "away_team": "Sport Huancayo",
-        "event_date": "2026-12-05T01:30:00+00:00",
-        "quotes": [],
-        "considered": [],
-        "status": "rejected",
-        "reason": "outside_upcoming_window"
-      },
       {
         "event_id": "656572",
         "home_team": "Independiente Medellín",
@@ -26287,7 +24351,7 @@
         "quotes": [],
         "considered": [],
         "status": "rejected",
-        "reason": "stale_team_form"
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "215603",
@@ -26295,171 +24359,9 @@
         "away_team": "Casa Pia",
         "event_date": "2026-12-19T20:30:00+00:00",
         "quotes": [],
-        "considered": [
-          {
-            "key": "BTTS_NO",
-            "family": "btts",
-            "result": "btts_last_h2h_lost",
-            "last_h2h": {
-              "event_id": 574,
-              "event_date": "2026-02-14T15:30:00+00:00",
-              "home_team_id": 21,
-              "away_team_id": 25,
-              "home_score": 3,
-              "away_score": 2,
-              "btts_yes": true
-            }
-          },
-          {
-            "key": "1",
-            "family": "result",
-            "market_code": "1X2_HOME_FT",
-            "probability": 0.4760797144823775,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "X",
-            "family": "result",
-            "market_code": "1X2_DRAW_FT",
-            "probability": 0.27994289455021126,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "2",
-            "family": "result",
-            "market_code": "1X2_AWAY_FT",
-            "probability": 0.24397739096741122,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "1X",
-            "family": "double_chance",
-            "market_code": "DC_1X_FT",
-            "probability": 0.7560226090325888,
-            "odds": null,
-            "conservative_probability": 0.7252156090325887,
-            "result": "below_family_conservative_floor"
-          },
-          {
-            "key": "12",
-            "family": "double_chance",
-            "market_code": "DC_12_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          },
-          {
-            "key": "X2",
-            "family": "double_chance",
-            "market_code": "DC_X2_FT",
-            "probability": 0.5239202855176225,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "BTTS_YES",
-            "family": "btts",
-            "market_code": "BTTS_YES_FT",
-            "probability": 0.48736287121859595,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_OVER_FT",
-            "probability": 0.6618672038338519,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_UNDER_FT",
-            "probability": 0.3381327961661478,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_OVER_FT",
-            "probability": 0.429056204956876,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_UNDER_FT",
-            "probability": 0.570943795043124,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_OVER_FT",
-            "probability": 0.2259515990565423,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_UNDER_FT",
-            "probability": 0.7740484009434585,
-            "odds": null,
-            "conservative_probability": 0.7600484009434585,
-            "result": "qualified"
-          },
-          {
-            "key": "OVER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_OVER_FT",
-            "probability": 0.11138958000340918,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_UNDER_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          }
-        ],
+        "considered": [],
         "status": "rejected",
-        "reason": "category_or_confidence_below_79",
-        "preprice": {
-          "category": "simple",
-          "selection_key": "UNDER_35",
-          "conservative_probability": 0.760048,
-          "probability": 0.774048,
-          "market_code": "OU_3.5_UNDER_FT",
-          "league_samples": 600,
-          "home_recent_matches": 12,
-          "away_recent_matches": 12,
-          "home_venue_matches": 8,
-          "away_venue_matches": 8
-        }
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "656596",
@@ -26469,7 +24371,7 @@
         "quotes": [],
         "considered": [],
         "status": "rejected",
-        "reason": "insufficient_form"
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "656094",
@@ -26479,289 +24381,17 @@
         "quotes": [],
         "considered": [],
         "status": "rejected",
-        "reason": "insufficient_form"
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "215684",
         "home_team": "FC Barcelona",
         "away_team": "Real Sociedad",
         "event_date": "2026-12-19T20:00:00+00:00",
-        "quotes": [
-          {
-            "market": "1X2_AWAY_FT",
-            "odds": 14.658,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "1X2_DRAW_FT",
-            "odds": 9.511,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "1X2_HOME_FT",
-            "odds": 1.133,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "BTTS_NO_FT",
-            "odds": 2.323,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "BTTS_YES_FT",
-            "odds": 1.567,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "DC_12_FT",
-            "odds": 1.061,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "DC_1X_FT",
-            "odds": 1.029,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "DC_X2_FT",
-            "odds": 5.875,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "OU_1.5_OVER_FT",
-            "odds": 1.028,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "OU_1.5_UNDER_FT",
-            "odds": 12.704,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "OU_2.5_OVER_FT",
-            "odds": 1.142,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "OU_2.5_UNDER_FT",
-            "odds": 5.323,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "OU_3.5_OVER_FT",
-            "odds": 1.405,
-            "source": "bsd_consensus"
-          },
-          {
-            "market": "OU_3.5_UNDER_FT",
-            "odds": 2.811,
-            "source": "bsd_consensus"
-          }
-        ],
-        "considered": [
-          {
-            "key": "BTTS_NO",
-            "family": "btts",
-            "result": "btts_last_h2h_lost",
-            "last_h2h": {
-              "event_id": 890,
-              "event_date": "2026-01-18T20:00:00+00:00",
-              "home_team_id": 48,
-              "away_team_id": 44,
-              "home_score": 2,
-              "away_score": 1,
-              "btts_yes": true
-            }
-          },
-          {
-            "key": "1",
-            "family": "result",
-            "market_code": "1X2_HOME_FT",
-            "probability": 0.7339317833319682,
-            "odds": null,
-            "conservative_probability": 0.7219317833319682,
-            "result": "qualified"
-          },
-          {
-            "key": "X",
-            "family": "result",
-            "market_code": "1X2_DRAW_FT",
-            "probability": 0.17715504047970004,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "2",
-            "family": "result",
-            "market_code": "1X2_AWAY_FT",
-            "probability": 0.08891317618833175,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "1X",
-            "family": "double_chance",
-            "market_code": "DC_1X_FT",
-            "probability": 0.9110868238116683,
-            "odds": null,
-            "conservative_probability": 0.8802798238116682,
-            "result": "qualified"
-          },
-          {
-            "key": "12",
-            "family": "double_chance",
-            "market_code": "DC_12_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          },
-          {
-            "key": "X2",
-            "family": "double_chance",
-            "market_code": "DC_X2_FT",
-            "probability": 0.2660682166680318,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "BTTS_YES",
-            "family": "btts",
-            "market_code": "BTTS_YES_FT",
-            "probability": 0.6144932306154615,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_OVER_FT",
-            "probability": 0.8606150383253286,
-            "odds": null,
-            "conservative_probability": 0.8466150383253286,
-            "result": "below_publication_conservative_floor"
-          },
-          {
-            "key": "UNDER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_UNDER_FT",
-            "probability": 0.13938496167467085,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_OVER_FT",
-            "probability": 0.7149361582265868,
-            "odds": null,
-            "conservative_probability": 0.7009361582265868,
-            "result": "qualified"
-          },
-          {
-            "key": "UNDER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_UNDER_FT",
-            "probability": 0.2850638417734131,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_OVER_FT",
-            "probability": 0.5079571166883828,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_UNDER_FT",
-            "probability": 0.49204288331161733,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_OVER_FT",
-            "probability": 0.30664125850032015,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_UNDER_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          }
-        ],
+        "quotes": [],
+        "considered": [],
         "status": "rejected",
-        "reason": "v21_insufficient_real_price_edge",
-        "preprice": {
-          "category": "vip",
-          "selection_key": "1X",
-          "conservative_probability": 0.88028,
-          "probability": 0.911087,
-          "market_code": "DC_1X_FT",
-          "league_samples": 600,
-          "home_recent_matches": 12,
-          "away_recent_matches": 12,
-          "home_venue_matches": 8,
-          "away_venue_matches": 8
-        },
-        "odds_comparison": {
-          "verified_provider_count": 1,
-          "chosen_provider": "goaldir",
-          "provider_priority_rank": 5,
-          "provider_selection_policy": "fresh_exact_market_then_provider_priority",
-          "compared_only_exact_selected_market": true
-        },
-        "quote_audit": {
-          "requested_market_code": "DC_1X_FT",
-          "exact_market_quote_present": true,
-          "exact_market_quote_verified_source": true,
-          "exact_market_quote_source": "bsd_consensus",
-          "quote_timestamp_type": null,
-          "other_market_quote_count": 13,
-          "no_cross_market_substitution": true
-        },
-        "pricing": {
-          "odds_source": "bsd_consensus",
-          "odds": 1.029
-        },
-        "post_price_value_guard": {
-          "checked": true,
-          "passed": false,
-          "reason": "conservative_probability_below_real_price_edge",
-          "source": "bsd_consensus",
-          "family": "double_chance",
-          "odds": 1.029,
-          "implied_probability": 0.971817,
-          "safety_edge": 0.018,
-          "required_probability": 0.989817,
-          "conservative_probability": 0.88028
-        },
-        "priced_selection_key": "1X",
-        "priced_market_code": "DC_1X_FT",
-        "v21_policy": {
-          "passed": false,
-          "reason": "v21_insufficient_real_price_edge",
-          "tier": "OBSERVATION"
-        }
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "214966",
@@ -26769,159 +24399,9 @@
         "away_team": "Real Valladolid",
         "event_date": "2026-12-19T20:00:00+00:00",
         "quotes": [],
-        "considered": [
-          {
-            "key": "BTTS_YES",
-            "family": "btts",
-            "result": "btts_last_h2h_lost",
-            "last_h2h": {
-              "event_id": 204284,
-              "event_date": "2026-05-31T16:30:00+00:00",
-              "home_team_id": 1264,
-              "away_team_id": 1263,
-              "home_score": 1,
-              "away_score": 0,
-              "btts_yes": false
-            }
-          },
-          {
-            "key": "1",
-            "family": "result",
-            "market_code": "1X2_HOME_FT",
-            "probability": 0.49604585498729337,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "X",
-            "family": "result",
-            "market_code": "1X2_DRAW_FT",
-            "probability": 0.25744016820968857,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "2",
-            "family": "result",
-            "market_code": "1X2_AWAY_FT",
-            "probability": 0.246513976803018,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "1X",
-            "family": "double_chance",
-            "market_code": "DC_1X_FT",
-            "probability": 0.753486023196982,
-            "odds": null,
-            "conservative_probability": 0.722679023196982,
-            "result": "below_family_conservative_floor"
-          },
-          {
-            "key": "12",
-            "family": "double_chance",
-            "market_code": "DC_12_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          },
-          {
-            "key": "X2",
-            "family": "double_chance",
-            "market_code": "DC_X2_FT",
-            "probability": 0.5039541450127065,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "BTTS_NO",
-            "family": "btts",
-            "market_code": "BTTS_NO_FT",
-            "probability": 0.4429802952187306,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_OVER_FT",
-            "probability": 0.7696341420399758,
-            "odds": null,
-            "conservative_probability": 0.7556341420399758,
-            "result": "below_publication_conservative_floor"
-          },
-          {
-            "key": "UNDER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_UNDER_FT",
-            "probability": 0.2303658579600256,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_OVER_FT",
-            "probability": 0.5178746909347864,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_UNDER_FT",
-            "probability": 0.4821253090652129,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_OVER_FT",
-            "probability": 0.32933320361688934,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_UNDER_FT",
-            "probability": 0.6706667963831108,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_OVER_FT",
-            "probability": 0.16340892377860833,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_UNDER_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          }
-        ],
+        "considered": [],
         "status": "rejected",
-        "reason": "no_qualified_market"
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "210944",
@@ -26929,159 +24409,9 @@
         "away_team": "SC Heerenveen",
         "event_date": "2026-12-19T20:00:00+00:00",
         "quotes": [],
-        "considered": [
-          {
-            "key": "BTTS_NO",
-            "family": "btts",
-            "result": "btts_last_h2h_lost",
-            "last_h2h": {
-              "event_id": 207464,
-              "event_date": "2026-05-21T19:00:00+00:00",
-              "home_team_id": 142,
-              "away_team_id": 174,
-              "home_score": 3,
-              "away_score": 2,
-              "btts_yes": true
-            }
-          },
-          {
-            "key": "1",
-            "family": "result",
-            "market_code": "1X2_HOME_FT",
-            "probability": 0.2834712531977994,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "X",
-            "family": "result",
-            "market_code": "1X2_DRAW_FT",
-            "probability": 0.22914429031490763,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "2",
-            "family": "result",
-            "market_code": "1X2_AWAY_FT",
-            "probability": 0.48738445648729284,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "1X",
-            "family": "double_chance",
-            "market_code": "DC_1X_FT",
-            "probability": 0.5126155435127071,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "12",
-            "family": "double_chance",
-            "market_code": "DC_12_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          },
-          {
-            "key": "X2",
-            "family": "double_chance",
-            "market_code": "DC_X2_FT",
-            "probability": 0.7165287468022005,
-            "odds": null,
-            "conservative_probability": 0.6943047468022004,
-            "result": "below_family_conservative_floor"
-          },
-          {
-            "key": "BTTS_YES",
-            "family": "btts",
-            "market_code": "BTTS_YES_FT",
-            "probability": 0.6187774670119334,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_OVER_FT",
-            "probability": 0.8493433489709455,
-            "odds": null,
-            "conservative_probability": 0.8353433489709455,
-            "result": "below_publication_conservative_floor"
-          },
-          {
-            "key": "UNDER_15",
-            "family": "goals",
-            "market_code": "OU_1.5_UNDER_FT",
-            "probability": 0.1506566510290539,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_OVER_FT",
-            "probability": 0.6706040538754638,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_25",
-            "family": "goals",
-            "market_code": "OU_2.5_UNDER_FT",
-            "probability": 0.3293959461245364,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_OVER_FT",
-            "probability": 0.5062571703155729,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_35",
-            "family": "goals",
-            "market_code": "OU_3.5_UNDER_FT",
-            "probability": 0.4937428296844271,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "OVER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_OVER_FT",
-            "probability": 0.3087703046473091,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "below_min_probability"
-          },
-          {
-            "key": "UNDER_45",
-            "family": "goals",
-            "market_code": "OU_4.5_UNDER_FT",
-            "probability": null,
-            "odds": null,
-            "conservative_probability": null,
-            "result": "excluded_market"
-          }
-        ],
+        "considered": [],
         "status": "rejected",
-        "reason": "no_qualified_market"
+        "reason": "outside_upcoming_window"
       },
       {
         "event_id": "588372",
@@ -29045,32 +26375,32 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 6.639,
+            "odds": 6.699,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 4.5,
+            "odds": 4.525,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.392,
+            "odds": 1.397,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.847,
+            "odds": 1.849,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.824,
+            "odds": 1.837,
             "source": "bsd_consensus"
           },
           {
             "market": "DC_12_FT",
-            "odds": 1.156,
+            "odds": 1.157,
             "source": "bsd_consensus"
           },
           {
@@ -29080,37 +26410,37 @@
           },
           {
             "market": "DC_X2_FT",
-            "odds": 2.762,
+            "odds": 2.766,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.177,
+            "odds": 1.184,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 3.807,
+            "odds": 4.003,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.607,
+            "odds": 1.613,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.117,
+            "odds": 2.121,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.468,
+            "odds": 2.527,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.412,
+            "odds": 1.423,
             "source": "bsd_consensus"
           }
         ],
@@ -29499,32 +26829,32 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 15.53,
+            "odds": 16.016,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 9.891,
+            "odds": 9.869,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.109,
+            "odds": 1.107,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 2.02,
+            "odds": 2.003,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.666,
+            "odds": 1.693,
             "source": "bsd_consensus"
           },
           {
             "market": "DC_12_FT",
-            "odds": 1.049,
+            "odds": 1.048,
             "source": "bsd_consensus"
           },
           {
@@ -29534,37 +26864,37 @@
           },
           {
             "market": "DC_X2_FT",
-            "odds": 5.963,
+            "odds": 6.05,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.03,
+            "odds": 1.036,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 8.7,
+            "odds": 10.076,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.163,
+            "odds": 1.165,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 4.292,
+            "odds": 4.464,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.464,
+            "odds": 1.463,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 2.388,
+            "odds": 2.495,
             "source": "bsd_consensus"
           }
         ],
@@ -33175,27 +30505,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 7.026,
+            "odds": 6.977,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 5.32,
+            "odds": 5.294,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.371,
+            "odds": 1.374,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 2.119,
+            "odds": 2.125,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.673,
+            "odds": 1.666,
             "source": "bsd_consensus"
           },
           {
@@ -33205,42 +30535,42 @@
           },
           {
             "market": "DC_1X_FT",
-            "odds": 1.091,
+            "odds": 1.092,
             "source": "bsd_consensus"
           },
           {
             "market": "DC_X2_FT",
-            "odds": 3.061,
+            "odds": 3.028,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.119,
+            "odds": 1.122,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 5.494,
+            "odds": 5.546,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.449,
+            "odds": 1.455,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.607,
+            "odds": 2.597,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.103,
+            "odds": 2.117,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.682,
+            "odds": 1.678,
             "source": "bsd_consensus"
           }
         ],
@@ -33427,7 +30757,7 @@
         },
         "pricing": {
           "odds_source": "bsd_consensus",
-          "odds": 1.091
+          "odds": 1.092
         },
         "post_price_value_guard": {
           "checked": true,
@@ -33435,10 +30765,10 @@
           "reason": "conservative_probability_below_real_price_edge",
           "source": "bsd_consensus",
           "family": "double_chance",
-          "odds": 1.091,
-          "implied_probability": 0.91659,
+          "odds": 1.092,
+          "implied_probability": 0.915751,
           "safety_edge": 0.018,
-          "required_probability": 0.93459,
+          "required_probability": 0.933751,
           "conservative_probability": 0.84277
         },
         "priced_selection_key": "1X",
@@ -33457,27 +30787,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 6.381,
+            "odds": 6.42,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 4.316,
+            "odds": 4.321,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.432,
+            "odds": 1.427,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.829,
+            "odds": 1.81,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.867,
+            "odds": 1.863,
             "source": "bsd_consensus"
           },
           {
@@ -33492,37 +30822,37 @@
           },
           {
             "market": "DC_X2_FT",
-            "odds": 2.601,
+            "odds": 2.606,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.189,
+            "odds": 1.205,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 3.603,
+            "odds": 3.866,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.687,
+            "odds": 1.689,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 1.995,
+            "odds": 2.017,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.578,
+            "odds": 2.701,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.36,
+            "odds": 1.384,
             "source": "bsd_consensus"
           }
         ],
@@ -34046,27 +31376,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 8.092,
+            "odds": 8.093,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 5.428,
+            "odds": 5.457,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.262,
+            "odds": 1.264,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 2.001,
+            "odds": 2.003,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.706,
+            "odds": 1.711,
             "source": "bsd_consensus"
           },
           {
@@ -34086,32 +31416,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.104,
+            "odds": 1.107,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 5.662,
+            "odds": 5.682,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.396,
+            "odds": 1.391,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.707,
+            "odds": 2.744,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.992,
+            "odds": 2.005,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.713,
+            "odds": 1.724,
             "source": "bsd_consensus"
           }
         ],
@@ -34968,27 +32298,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 13.812,
+            "odds": 13.888,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 7.221,
+            "odds": 7.248,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.141,
+            "odds": 1.14,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.59,
+            "odds": 1.593,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 2.164,
+            "odds": 2.161,
             "source": "bsd_consensus"
           },
           {
@@ -34998,7 +32328,7 @@
           },
           {
             "market": "DC_1X_FT",
-            "odds": 1.02,
+            "odds": 1.027,
             "source": "bsd_consensus"
           },
           {
@@ -35008,32 +32338,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.1,
+            "odds": 1.106,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 4.856,
+            "odds": 5.208,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.403,
+            "odds": 1.408,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.513,
+            "odds": 2.58,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.047,
+            "odds": 2.057,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.626,
+            "odds": 1.637,
             "source": "bsd_consensus"
           }
         ],
@@ -35220,7 +32550,7 @@
         },
         "pricing": {
           "odds_source": "bsd_consensus",
-          "odds": 1.02
+          "odds": 1.027
         },
         "post_price_value_guard": {
           "checked": true,
@@ -35228,10 +32558,10 @@
           "reason": "conservative_probability_below_real_price_edge",
           "source": "bsd_consensus",
           "family": "double_chance",
-          "odds": 1.02,
-          "implied_probability": 0.980392,
+          "odds": 1.027,
+          "implied_probability": 0.97371,
           "safety_edge": 0.018,
-          "required_probability": 0.995,
+          "required_probability": 0.99171,
           "conservative_probability": 0.850088
         },
         "priced_selection_key": "1X",
@@ -40821,12 +38151,12 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 23.441,
+            "odds": 23.747,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 10.009,
+            "odds": 10.076,
             "source": "bsd_consensus"
           },
           {
@@ -40836,17 +38166,17 @@
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.369,
+            "odds": 1.368,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 2.801,
+            "odds": 2.781,
             "source": "bsd_consensus"
           },
           {
             "market": "DC_12_FT",
-            "odds": 1.035,
+            "odds": 1.038,
             "source": "bsd_consensus"
           },
           {
@@ -40856,37 +38186,37 @@
           },
           {
             "market": "DC_X2_FT",
-            "odds": 7.725,
+            "odds": 7.6,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.087,
+            "odds": 1.092,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 5.544,
+            "odds": 5.704,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.353,
+            "odds": 1.361,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.755,
+            "odds": 2.785,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.93,
+            "odds": 1.938,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.726,
+            "odds": 1.728,
             "source": "bsd_consensus"
           }
         ],
@@ -41260,7 +38590,7 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 6.26,
+            "odds": 6.254,
             "source": "bsd_consensus"
           },
           {
@@ -41275,7 +38605,7 @@
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 2.193,
+            "odds": 2.203,
             "source": "bsd_consensus"
           },
           {
@@ -41285,7 +38615,7 @@
           },
           {
             "market": "DC_12_FT",
-            "odds": 1.146,
+            "odds": 1.147,
             "source": "bsd_consensus"
           },
           {
@@ -41295,37 +38625,37 @@
           },
           {
             "market": "DC_X2_FT",
-            "odds": 2.804,
+            "odds": 2.805,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.102,
+            "odds": 1.106,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 5.258,
+            "odds": 5.665,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.391,
+            "odds": 1.389,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.63,
+            "odds": 2.731,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.03,
+            "odds": 2.021,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.679,
+            "odds": 1.703,
             "source": "bsd_consensus"
           }
         ],
@@ -43087,27 +40417,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 9.006,
+            "odds": 8.883,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 5.575,
+            "odds": 5.538,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.3,
+            "odds": 1.303,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.865,
+            "odds": 1.862,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.864,
+            "odds": 1.87,
             "source": "bsd_consensus"
           },
           {
@@ -43117,42 +40447,42 @@
           },
           {
             "market": "DC_1X_FT",
-            "odds": 1.063,
+            "odds": 1.064,
             "source": "bsd_consensus"
           },
           {
             "market": "DC_X2_FT",
-            "odds": 3.423,
+            "odds": 3.384,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.146,
+            "odds": 1.148,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 4.888,
+            "odds": 4.943,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.506,
+            "odds": 1.514,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.434,
+            "odds": 2.432,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.277,
+            "odds": 2.293,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.578,
+            "odds": 1.57,
             "source": "bsd_consensus"
           }
         ],
@@ -43339,7 +40669,7 @@
         },
         "pricing": {
           "odds_source": "bsd_consensus",
-          "odds": 1.063
+          "odds": 1.064
         },
         "post_price_value_guard": {
           "checked": true,
@@ -43347,10 +40677,10 @@
           "reason": "conservative_probability_below_real_price_edge",
           "source": "bsd_consensus",
           "family": "double_chance",
-          "odds": 1.063,
-          "implied_probability": 0.940734,
+          "odds": 1.064,
+          "implied_probability": 0.93985,
           "safety_edge": 0.018,
-          "required_probability": 0.958734,
+          "required_probability": 0.95785,
           "conservative_probability": 0.832211
         },
         "priced_selection_key": "1X",
@@ -43535,22 +40865,22 @@
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 6.399,
+            "odds": 6.394,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.185,
+            "odds": 1.186,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.762,
+            "odds": 1.748,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.93,
+            "odds": 1.921,
             "source": "bsd_consensus"
           },
           {
@@ -43570,32 +40900,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.104,
+            "odds": 1.105,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 5.248,
+            "odds": 5.33,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.395,
+            "odds": 1.397,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.569,
+            "odds": 2.604,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.99,
+            "odds": 1.997,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.66,
+            "odds": 1.662,
             "source": "bsd_consensus"
           }
         ],
@@ -45300,57 +42630,57 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 3.737,
+            "odds": 3.715,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 2.721,
+            "odds": 2.692,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 2.106,
+            "odds": 2.083,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.498,
+            "odds": 1.49,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 2.341,
+            "odds": 2.306,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.578,
+            "odds": 1.593,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 2.025,
+            "odds": 2.062,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 2.747,
+            "odds": 2.762,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 1.318,
+            "odds": 1.333,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 5.167,
+            "odds": 5.408,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.08,
+            "odds": 1.088,
             "source": "bsd_consensus"
           }
         ],
@@ -45523,7 +42853,7 @@
         },
         "pricing": {
           "odds_source": "bsd_consensus",
-          "odds": 1.08
+          "odds": 1.088
         },
         "post_price_value_guard": {
           "checked": true,
@@ -45531,10 +42861,10 @@
           "reason": "conservative_probability_below_real_price_edge",
           "source": "bsd_consensus",
           "family": "goals",
-          "odds": 1.08,
-          "implied_probability": 0.925926,
+          "odds": 1.088,
+          "implied_probability": 0.919118,
           "safety_edge": 0.022,
-          "required_probability": 0.947926,
+          "required_probability": 0.941118,
           "conservative_probability": 0.843588
         },
         "priced_selection_key": "UNDER_35",
@@ -45550,7 +42880,63 @@
         "home_team": "PS Sakiet Eddaïer",
         "away_team": "US Ben Guerdane",
         "event_date": "2026-12-20T13:00:00+00:00",
-        "quotes": [],
+        "quotes": [
+          {
+            "market": "1X2_AWAY_FT",
+            "odds": 3.375,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "1X2_DRAW_FT",
+            "odds": 2.556,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "1X2_HOME_FT",
+            "odds": 2.308,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "BTTS_NO_FT",
+            "odds": 1.503,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "BTTS_YES_FT",
+            "odds": 2.296,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "OU_1.5_OVER_FT",
+            "odds": 1.637,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "OU_1.5_UNDER_FT",
+            "odds": 2.006,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "OU_2.5_OVER_FT",
+            "odds": 2.98,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "OU_2.5_UNDER_FT",
+            "odds": 1.293,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "OU_3.5_OVER_FT",
+            "odds": 5.594,
+            "source": "bsd_consensus"
+          },
+          {
+            "market": "OU_3.5_UNDER_FT",
+            "odds": 1.072,
+            "source": "bsd_consensus"
+          }
+        ],
         "considered": [
           {
             "key": "BTTS_YES",
@@ -45692,7 +43078,7 @@
           }
         ],
         "status": "rejected",
-        "reason": "chosen_market_unpriceable",
+        "reason": "v21_insufficient_real_price_edge",
         "preprice": {
           "category": "vip",
           "selection_key": "UNDER_35",
@@ -45706,20 +43092,43 @@
           "away_venue_matches": 8
         },
         "odds_comparison": {
-          "verified_provider_count": 0,
-          "chosen_provider": null,
-          "provider_priority_rank": null,
-          "provider_selection_policy": null,
-          "compared_only_exact_selected_market": false
+          "verified_provider_count": 1,
+          "chosen_provider": "goaldir",
+          "provider_priority_rank": 5,
+          "provider_selection_policy": "fresh_exact_market_then_provider_priority",
+          "compared_only_exact_selected_market": true
         },
         "quote_audit": {
           "requested_market_code": "OU_3.5_UNDER_FT",
-          "exact_market_quote_present": false,
-          "exact_market_quote_verified_source": false,
-          "exact_market_quote_source": null,
+          "exact_market_quote_present": true,
+          "exact_market_quote_verified_source": true,
+          "exact_market_quote_source": "bsd_consensus",
           "quote_timestamp_type": null,
-          "other_market_quote_count": 0,
+          "other_market_quote_count": 10,
           "no_cross_market_substitution": true
+        },
+        "pricing": {
+          "odds_source": "bsd_consensus",
+          "odds": 1.072
+        },
+        "post_price_value_guard": {
+          "checked": true,
+          "passed": false,
+          "reason": "conservative_probability_below_real_price_edge",
+          "source": "bsd_consensus",
+          "family": "goals",
+          "odds": 1.072,
+          "implied_probability": 0.932836,
+          "safety_edge": 0.022,
+          "required_probability": 0.954836,
+          "conservative_probability": 0.847177
+        },
+        "priced_selection_key": "UNDER_35",
+        "priced_market_code": "OU_3.5_UNDER_FT",
+        "v21_policy": {
+          "passed": false,
+          "reason": "v21_insufficient_real_price_edge",
+          "tier": "OBSERVATION"
         }
       },
       {
@@ -45745,42 +43154,42 @@
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.471,
+            "odds": 1.475,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 2.371,
+            "odds": 2.368,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.622,
+            "odds": 1.624,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 2.023,
+            "odds": 2.025,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 2.893,
+            "odds": 2.896,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 1.305,
+            "odds": 1.306,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 5.508,
+            "odds": 5.321,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.078,
+            "odds": 1.081,
             "source": "bsd_consensus"
           }
         ],
@@ -45956,7 +43365,7 @@
         },
         "pricing": {
           "odds_source": "bsd_consensus",
-          "odds": 1.078
+          "odds": 1.081
         },
         "post_price_value_guard": {
           "checked": true,
@@ -45964,10 +43373,10 @@
           "reason": "conservative_probability_below_real_price_edge",
           "source": "bsd_consensus",
           "family": "goals",
-          "odds": 1.078,
-          "implied_probability": 0.927644,
+          "odds": 1.081,
+          "implied_probability": 0.925069,
           "safety_edge": 0.022,
-          "required_probability": 0.949644,
+          "required_probability": 0.947069,
           "conservative_probability": 0.826167
         },
         "priced_selection_key": "UNDER_35",
@@ -45986,42 +43395,42 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 2.956,
+            "odds": 2.962,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 2.71,
+            "odds": 2.721,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 2.389,
+            "odds": 2.392,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.582,
+            "odds": 1.583,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 2.16,
+            "odds": 2.147,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.532,
+            "odds": 1.531,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 2.247,
+            "odds": 2.25,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 2.638,
+            "odds": 2.636,
             "source": "bsd_consensus"
           },
           {
@@ -46031,7 +43440,7 @@
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 4.932,
+            "odds": 4.936,
             "source": "bsd_consensus"
           },
           {
@@ -48673,27 +46082,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 5.717,
+            "odds": 5.738,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 4.8,
+            "odds": 4.821,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.438,
+            "odds": 1.437,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 2.421,
+            "odds": 2.423,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.486,
+            "odds": 1.485,
             "source": "bsd_consensus"
           },
           {
@@ -48713,32 +46122,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.091,
+            "odds": 1.088,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 6.246,
+            "odds": 6.061,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.347,
+            "odds": 1.345,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 2.936,
+            "odds": 2.886,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.887,
+            "odds": 1.882,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.82,
+            "odds": 1.816,
             "source": "bsd_consensus"
           }
         ],
@@ -49556,9 +46965,159 @@
         "away_team": "FC Porto",
         "event_date": "2026-12-21T20:45:00+00:00",
         "quotes": [],
-        "considered": [],
+        "considered": [
+          {
+            "key": "BTTS_NO",
+            "family": "btts",
+            "result": "btts_last_h2h_lost",
+            "last_h2h": {
+              "event_id": 630,
+              "event_date": "2026-04-04T19:30:00+00:00",
+              "home_team_id": 35,
+              "away_team_id": 27,
+              "home_score": 2,
+              "away_score": 2,
+              "btts_yes": true
+            }
+          },
+          {
+            "key": "1",
+            "family": "result",
+            "market_code": "1X2_HOME_FT",
+            "probability": 0.261631071423478,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "X",
+            "family": "result",
+            "market_code": "1X2_DRAW_FT",
+            "probability": 0.2490131104628234,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "2",
+            "family": "result",
+            "market_code": "1X2_AWAY_FT",
+            "probability": 0.4893558181136986,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "1X",
+            "family": "double_chance",
+            "market_code": "DC_1X_FT",
+            "probability": 0.5106441818863015,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "12",
+            "family": "double_chance",
+            "market_code": "DC_12_FT",
+            "probability": null,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "excluded_market"
+          },
+          {
+            "key": "X2",
+            "family": "double_chance",
+            "market_code": "DC_X2_FT",
+            "probability": 0.738368928576522,
+            "odds": null,
+            "conservative_probability": 0.716144928576522,
+            "result": "below_family_conservative_floor"
+          },
+          {
+            "key": "BTTS_YES",
+            "family": "btts",
+            "market_code": "BTTS_YES_FT",
+            "probability": 0.5642009682650169,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_15",
+            "family": "goals",
+            "market_code": "OU_1.5_OVER_FT",
+            "probability": 0.7859645995961516,
+            "odds": null,
+            "conservative_probability": 0.7719645995961516,
+            "result": "below_publication_conservative_floor"
+          },
+          {
+            "key": "UNDER_15",
+            "family": "goals",
+            "market_code": "OU_1.5_UNDER_FT",
+            "probability": 0.2140354004038498,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_25",
+            "family": "goals",
+            "market_code": "OU_2.5_OVER_FT",
+            "probability": 0.5519577526473516,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_25",
+            "family": "goals",
+            "market_code": "OU_2.5_UNDER_FT",
+            "probability": 0.44804224735264775,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_35",
+            "family": "goals",
+            "market_code": "OU_3.5_OVER_FT",
+            "probability": 0.35588259321454957,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_35",
+            "family": "goals",
+            "market_code": "OU_3.5_UNDER_FT",
+            "probability": 0.6441174067854506,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_45",
+            "family": "goals",
+            "market_code": "OU_4.5_OVER_FT",
+            "probability": 0.156143375949668,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_45",
+            "family": "goals",
+            "market_code": "OU_4.5_UNDER_FT",
+            "probability": null,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "excluded_market"
+          }
+        ],
         "status": "rejected",
-        "reason": "outside_upcoming_window"
+        "reason": "no_qualified_market"
       },
       {
         "event_id": "215680",
@@ -49566,9 +47125,156 @@
         "away_team": "Real Betis",
         "event_date": "2026-12-21T20:00:00+00:00",
         "quotes": [],
-        "considered": [],
+        "considered": [
+          {
+            "key": "OVER_15",
+            "family": "goals",
+            "result": "over15_models_disagree",
+            "probability_gap": 0.113629
+          },
+          {
+            "key": "BTTS_NO",
+            "family": "btts",
+            "result": "btts_last_h2h_lost",
+            "last_h2h": {
+              "event_id": 971,
+              "event_date": "2026-03-22T17:30:00+00:00",
+              "home_team_id": 51,
+              "away_team_id": 56,
+              "home_score": 2,
+              "away_score": 1,
+              "btts_yes": true
+            }
+          },
+          {
+            "key": "1",
+            "family": "result",
+            "market_code": "1X2_HOME_FT",
+            "probability": 0.4789991348749033,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "X",
+            "family": "result",
+            "market_code": "1X2_DRAW_FT",
+            "probability": 0.2548001705962149,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "2",
+            "family": "result",
+            "market_code": "1X2_AWAY_FT",
+            "probability": 0.26620069452888173,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "1X",
+            "family": "double_chance",
+            "market_code": "DC_1X_FT",
+            "probability": 0.7337993054711183,
+            "odds": null,
+            "conservative_probability": 0.7029923054711182,
+            "result": "below_family_conservative_floor"
+          },
+          {
+            "key": "12",
+            "family": "double_chance",
+            "market_code": "DC_12_FT",
+            "probability": null,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "excluded_market"
+          },
+          {
+            "key": "X2",
+            "family": "double_chance",
+            "market_code": "DC_X2_FT",
+            "probability": 0.5210008651250966,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "BTTS_YES",
+            "family": "btts",
+            "market_code": "BTTS_YES_FT",
+            "probability": 0.6026845107726957,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_15",
+            "family": "goals",
+            "market_code": "OU_1.5_UNDER_FT",
+            "probability": 0.2501481951987163,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_25",
+            "family": "goals",
+            "market_code": "OU_2.5_OVER_FT",
+            "probability": 0.518813604753557,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_25",
+            "family": "goals",
+            "market_code": "OU_2.5_UNDER_FT",
+            "probability": 0.48118639524644236,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_35",
+            "family": "goals",
+            "market_code": "OU_3.5_OVER_FT",
+            "probability": 0.3671366277351166,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_35",
+            "family": "goals",
+            "market_code": "OU_3.5_UNDER_FT",
+            "probability": 0.6328633722648835,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "OVER_45",
+            "family": "goals",
+            "market_code": "OU_4.5_OVER_FT",
+            "probability": 0.24278557205447024,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "below_min_probability"
+          },
+          {
+            "key": "UNDER_45",
+            "family": "goals",
+            "market_code": "OU_4.5_UNDER_FT",
+            "probability": null,
+            "odds": null,
+            "conservative_probability": null,
+            "result": "excluded_market"
+          }
+        ],
         "status": "rejected",
-        "reason": "outside_upcoming_window"
+        "reason": "no_qualified_market"
       },
       {
         "event_id": "209689",
@@ -49578,7 +47284,7 @@
         "quotes": [],
         "considered": [],
         "status": "rejected",
-        "reason": "outside_upcoming_window"
+        "reason": "not_upcoming"
       },
       {
         "event_id": "603261",
@@ -49910,27 +47616,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 1.113,
+            "odds": 1.111,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 8.866,
+            "odds": 9.06,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 15.994,
+            "odds": 16.374,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.734,
+            "odds": 1.739,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.913,
+            "odds": 1.933,
             "source": "bsd_consensus"
           },
           {
@@ -49950,32 +47656,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.049,
+            "odds": 1.052,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 6.586,
+            "odds": 6.491,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.236,
+            "odds": 1.239,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 3.43,
+            "odds": 3.375,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.702,
+            "odds": 1.677,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 2.002,
+            "odds": 2.016,
             "source": "bsd_consensus"
           }
         ],
@@ -50192,27 +47898,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 7.03,
+            "odds": 7.218,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 4.369,
+            "odds": 4.406,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 1.361,
+            "odds": 1.341,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.695,
+            "odds": 1.673,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 1.974,
+            "odds": 1.972,
             "source": "bsd_consensus"
           },
           {
@@ -50232,32 +47938,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.201,
+            "odds": 1.198,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 3.396,
+            "odds": 3.349,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.715,
+            "odds": 1.698,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 1.882,
+            "odds": 1.877,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 2.739,
+            "odds": 2.682,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.311,
+            "odds": 1.313,
             "source": "bsd_consensus"
           }
         ],
@@ -51298,27 +49004,27 @@
         "quotes": [
           {
             "market": "1X2_AWAY_FT",
-            "odds": 1.103,
+            "odds": 1.104,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_DRAW_FT",
-            "odds": 8.449,
+            "odds": 8.473,
             "source": "bsd_consensus"
           },
           {
             "market": "1X2_HOME_FT",
-            "odds": 15.324,
+            "odds": 15.461,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_NO_FT",
-            "odds": 1.676,
+            "odds": 1.661,
             "source": "bsd_consensus"
           },
           {
             "market": "BTTS_YES_FT",
-            "odds": 2.006,
+            "odds": 1.985,
             "source": "bsd_consensus"
           },
           {
@@ -51338,32 +49044,32 @@
           },
           {
             "market": "OU_1.5_OVER_FT",
-            "odds": 1.052,
+            "odds": 1.04,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_1.5_UNDER_FT",
-            "odds": 5.55,
+            "odds": 6.65,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_OVER_FT",
-            "odds": 1.282,
+            "odds": 1.315,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_2.5_UNDER_FT",
-            "odds": 3.061,
+            "odds": 3.277,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_OVER_FT",
-            "odds": 1.742,
+            "odds": 1.761,
             "source": "bsd_consensus"
           },
           {
             "market": "OU_3.5_UNDER_FT",
-            "odds": 1.913,
+            "odds": 1.954,
             "source": "bsd_consensus"
           }
         ],
@@ -51891,17 +49597,147 @@
           "home_venue_matches": 4,
           "away_venue_matches": 3
         }
+      },
+      {
+        "event_id": "215608",
+        "home_team": "Sporting CP",
+        "away_team": "Estoril Praia",
+        "event_date": "2026-12-22T20:45:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "657125",
+        "home_team": "Mansfield Town",
+        "away_team": "Leyton Orient",
+        "event_date": "2026-12-22T19:45:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "215607",
+        "home_team": "Sporting Braga",
+        "away_team": "Académico Viseu FC",
+        "event_date": "2026-12-22T18:45:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "375439",
+        "home_team": "União de Leiria",
+        "away_team": "Felgueiras",
+        "event_date": "2026-12-22T18:00:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "375434",
+        "home_team": "FC Porto B",
+        "away_team": "Sporting CP B U21",
+        "event_date": "2026-12-22T18:00:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "656674",
+        "home_team": "Fenerbahçe",
+        "away_team": "Erzincan Spor Kulübü",
+        "event_date": "2026-12-22T17:30:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "656677",
+        "home_team": "Başakşehir FK",
+        "away_team": "Bursaspor",
+        "event_date": "2026-12-22T15:30:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "656681",
+        "home_team": "Adana 01 FK",
+        "away_team": "Amedspor",
+        "event_date": "2026-12-22T15:00:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "657448",
+        "home_team": "Tigres UANL",
+        "away_team": "FC Juárez",
+        "event_date": "2026-12-22T14:00:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "656684",
+        "home_team": "Kasımpaşa",
+        "away_team": "Malatya Yeşilyurt Belediyespor",
+        "event_date": "2026-12-22T13:30:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "657158",
+        "home_team": "Espérance Sportive De Tunis",
+        "away_team": "ES Zarzis",
+        "event_date": "2026-12-22T13:00:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "656679",
+        "home_team": "Göztepe",
+        "away_team": "Çorum FK",
+        "event_date": "2026-12-22T12:00:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
+      },
+      {
+        "event_id": "656683",
+        "home_team": "Konyaspor",
+        "away_team": "Ümraniyespor",
+        "event_date": "2026-12-22T11:30:00+00:00",
+        "quotes": [],
+        "considered": [],
+        "status": "rejected",
+        "reason": "outside_upcoming_window"
       }
     ],
     "vip_funnel": {
       "scope": "fixtures_not_previously_published_in_this_generation",
-      "examined_fixture_count": 1381,
-      "without_football_qualified_market_or_out_of_scope": 1295,
-      "preprice_classified_total": 86,
+      "examined_fixture_count": 1207,
+      "without_football_qualified_market_or_out_of_scope": 1123,
+      "preprice_classified_total": 84,
       "preprice_category_counts": {
-        "simple": 57,
+        "simple": 56,
         "pro": 9,
-        "vip": 20
+        "vip": 19
       },
       "vip_thresholds": {
         "minimum_conservative_probability": 0.83,
@@ -51910,16 +49746,16 @@
         "minimum_home_away_matches_per_team": 5
       },
       "progressive_vip_threshold_counts": {
-        "football_market_qualified": 86,
-        "conservative_probability_at_least_83pct": 13,
-        "plus_league_history_at_least_80": 13,
-        "plus_recent_history_at_least_12_each": 13,
-        "plus_home_away_history_at_least_5_each": 13
+        "football_market_qualified": 84,
+        "conservative_probability_at_least_83pct": 12,
+        "plus_league_history_at_least_80": 12,
+        "plus_recent_history_at_least_12_each": 12,
+        "plus_home_away_history_at_least_5_each": 12
       },
-      "vip_before_price_and_v21": 20,
-      "vip_rejected_after_football_selection": 20,
+      "vip_before_price_and_v21": 19,
+      "vip_rejected_after_football_selection": 19,
       "vip_rejection_reasons": {
-        "chosen_market_unpriceable": 5,
+        "chosen_market_unpriceable": 4,
         "v21_insufficient_real_price_edge": 15
       },
       "newly_published_by_category": {
@@ -51933,25 +49769,13 @@
         "vip": 12
       },
       "not_classified_reason_counts": {
-        "insufficient_form": 17,
+        "insufficient_form": 15,
         "no_qualified_market": 47,
-        "not_upcoming": 1,
-        "outside_upcoming_window": 1228,
-        "quality_short_form": 1,
-        "stale_team_form": 1
+        "not_upcoming": 2,
+        "outside_upcoming_window": 1058,
+        "quality_short_form": 1
       },
       "vip_candidates": [
-        {
-          "event_id": "215684",
-          "event_date": "2026-12-19T20:00:00+00:00",
-          "home_team": "FC Barcelona",
-          "away_team": "Real Sociedad",
-          "selection_key": "1X",
-          "conservative_probability": 0.88028,
-          "odds_source": "bsd_consensus",
-          "status": "rejected",
-          "reason": "v21_insufficient_real_price_edge"
-        },
         {
           "event_id": "214968",
           "event_date": "2026-12-20T20:00:00+00:00",
@@ -52124,9 +49948,9 @@
           "away_team": "US Ben Guerdane",
           "selection_key": "UNDER_35",
           "conservative_probability": 0.847177,
-          "odds_source": null,
+          "odds_source": "bsd_consensus",
           "status": "rejected",
-          "reason": "chosen_market_unpriceable"
+          "reason": "v21_insufficient_real_price_edge"
         },
         {
           "event_id": "657155",
@@ -52177,7 +50001,7 @@
       "btts": 0.0,
       "goals": 0.0
     },
-    "retired_predictions_count": 1,
+    "retired_predictions_count": 0,
     "v21_league_market_monitor": {
       "Liga Profesional de Fútbol|UNDER_35": {
         "n": 9,
@@ -52532,12 +50356,12 @@
         "average_predicted": 0.8375
       },
       "CAF Champions League|UNDER_35": {
-        "n": 11,
+        "n": 12,
         "wins": 10,
-        "sum_pred": 8.964999999999998,
+        "sum_pred": 9.794999999999998,
         "penalty": 0.0,
-        "hit_rate": 0.909091,
-        "average_predicted": 0.815
+        "hit_rate": 0.833333,
+        "average_predicted": 0.81625
       },
       "Czech First League|1X": {
         "n": 4,
@@ -53374,9 +51198,9 @@
       "bookmaker_prices_supplied_by_cc0": false,
       "enabled": true,
       "mode": "corroborate_existing_bsd_picks",
-      "future_bsd_rows": 16,
+      "future_bsd_rows": 15,
       "calendar_confirmed": 0,
-      "not_confirmed": 16,
+      "not_confirmed": 15,
       "never_adds_external_picks": true,
       "changes_prediction_or_quoted_prices": false,
       "changes_pub_policy_or_event_identity": false,
@@ -53556,7 +51380,7 @@
         ]
       ]
     },
-    "api_calls": 45,
+    "api_calls": 44,
     "quality_validation": {
       "train_period": "2025-01-01 to 2025-08-31",
       "validation_period": "2025-09-01 to 2025-12-31",
@@ -53701,10 +51525,10 @@
       "telegram_sent_by_this_step": false,
       "superseded_model_observations": 0,
       "coverage": {
-        "official_league_ids_present": 45,
-        "official_league_ids_resolved": 45,
+        "official_league_ids_present": 39,
+        "official_league_ids_resolved": 39,
         "official_league_directory_pages": 1,
-        "public_fixtures_found": 755,
+        "public_fixtures_found": 501,
         "independent_calendar_confirmed": 4,
         "cc0_confirmed": 0,
         "two_provider_confirmed": 4,
@@ -53727,16 +51551,5 @@
       "league_names_from_authenticated_bsd_directory": true,
       "unverified_external_matches_never_published": true
     }
-  },
-  "settlement_watchdog": {
-    "updated_at": "2026-12-19T20:24:40.599102+00:00",
-    "checked": 2,
-    "settled": 0,
-    "pending": 2,
-    "h4": 0,
-    "h8": 0,
-    "fallback": 2,
-    "detail_hits": 1,
-    "reconciled_finished": 0
   }
 }
