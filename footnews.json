@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -220,7 +220,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -353,7 +353,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -418,47 +418,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "2b19a7fb0358f8dd",
-    "title": "Coupe de France : Le Stade Brestois, l'AJ Auxerre et Le Havre AC se qualifient dans la douleur en 16ème de finale, l'ESTAC Troyes et Le Mans FC passent sans encombre",
-    "summary": "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…",
-    "summary_short": "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…",
-    "content": "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…",
-    "paragraphs": [
-      "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…"
-    ],
-    "key_points": [
-      "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…"
-    ],
-    "telegram_summary": "Le résumé des matches Lannion FC (N2) - Le Mans FC (L1), UCS Cosne (R1) - AJ Auxerre (L1), FC St-Paul-en-Jarez (R3) - ESTAC Troyes (L1), Voltigeurs de Châteaubriant (N1) - Stade Brestois 29 (L1) et…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-brestois-l-aj-auxerre-et-le-havre-ac-se-qualifient-dans-la-douleur-en-16eme-de-finale-l-estac-troyes-et-le-mans-fc-passent-sans-encombre-549733.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-brestois-l-aj-auxerre-et-le-havre-ac-se-qualifient-dans-la-douleur-en-16eme-de-finale-l-estac-troyes-et-le-mans-fc-passent-sans-encombre-549733.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2b19a7fb0358f8dd",
-    "published": "2026-12-19T19:03:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219195854-7590.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219195854-7590.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "8780da7e1af42bc6",
@@ -931,7 +897,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -955,7 +921,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T06:35:10+00:00",
+    "published": "2026-12-20T07:08:15+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -972,6 +938,239 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "094f5aa89545bdef",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=094f5aa89545bdef",
+    "published": "2026-12-20T07:02:56+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "cdc9d727072f27bf",
+    "title": "PSG : Ferran Torres déjà au niveau de Neymar, les débuts tonitruants de l'Espagnol",
+    "summary": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
+    "summary_short": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
+    "content": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
+    "paragraphs": [
+      "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records."
+    ],
+    "key_points": [
+      "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records."
+    ],
+    "telegram_summary": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-ferran-torres-deja-au-niveau-de-neymar-les-debuts-tonitruants-de-lespagnol-1016373",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-ferran-torres-deja-au-niveau-de-neymar-les-debuts-tonitruants-de-lespagnol-1016373",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdc9d727072f27bf",
+    "published": "2026-12-20T06:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016373/412883/1200-L-psg-ferran-torres-dj-au-niveau-de-neymar-les-dbuts-tonitruants-de-l-espagnol.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016373/412883/1200-L-psg-ferran-torres-dj-au-niveau-de-neymar-les-dbuts-tonitruants-de-l-espagnol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d4b7860dbfbd9724",
+    "title": "Liga : Deportivo La Corogne - Real Madrid : les compos probables",
+    "summary": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
+    "summary_short": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
+    "content": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
+    "paragraphs": [
+      "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga)."
+    ],
+    "key_points": [
+      "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga)."
+    ],
+    "telegram_summary": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-deportivo-la-corogne-real-madrid-les-compos-probables-549718.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-deportivo-la-corogne-real-madrid-les-compos-probables-549718.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d4b7860dbfbd9724",
+    "published": "2026-12-20T06:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261213215534-5923.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261213215534-5923.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773596",
+      "url": "https://www.espn.com/video/clip/_/id/50773596/real-madrid-vs-osasuna-game-highlights",
+      "published": "2026-12-13T22:06:48Z",
+      "score": 0.2,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Arda Güler",
+        "Bernardo Silva",
+        "Carlos Espí",
+        "Kylian Mbappé",
+        "Vinícius Júnior"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "bce401613bbc0258",
+    "title": "Man Utd's January signings need 'mentality for a relegation battle'",
+    "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+    "summary_short": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+    "content": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+    "paragraphs": [
+      "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
+    ],
+    "key_points": [
+      "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
+    ],
+    "telegram_summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bce401613bbc0258",
+    "published": "2026-12-20T06:37:35+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "06567e2014400a6d",
+    "title": "Équipe de France : le montant dingue demandé par Bournemouth pour Kroupi",
+    "summary": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
+    "summary_short": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
+    "content": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
+    "paragraphs": [
+      "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants."
+    ],
+    "key_points": [
+      "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens.",
+      "Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants."
+    ],
+    "telegram_summary": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
+    "link": "https://www.onzemondial.com/premier-league/equipe-de-france-le-montant-dingue-demande-par-bournemouth-pour-kroupi-1016314",
+    "source_url": "https://www.onzemondial.com/premier-league/equipe-de-france-le-montant-dingue-demande-par-bournemouth-pour-kroupi-1016314",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06567e2014400a6d",
+    "published": "2026-12-20T06:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016314/412867/1200-L-quipe-de-france-le-montant-dingue-demand-par-bournemouth-pour-kroupi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016314/412867/1200-L-quipe-de-france-le-montant-dingue-demand-par-bournemouth-pour-kroupi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50366900",
+      "url": "https://www.espn.com/soccer/story/_/id/50366900/transfer-rumors-news-real-madrid-tracking-arsenal-calafiori",
+      "published": "2026-11-04T04:58:15Z",
+      "score": 0.2,
+      "matched_terms": [
+        "bournemouth",
+        "kroupi"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Bayern Munich",
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Junior Kroupi"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "1222b982ce7e0a6a",
@@ -1381,7 +1580,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1451,40 +1650,6 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "b7138d6c2e38f651",
-    "title": "'Thief of our own wallets again' - Reedijk bemoans Hibs collapse",
-    "summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
-    "summary_short": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
-    "content": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
-    "paragraphs": [
-      "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players."
-    ],
-    "key_points": [
-      "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players."
-    ],
-    "telegram_summary": "After yet another disappointing result at Easter Road, Hibernian head coach Marink Reedijk bemoans the \"easy mistakes\" made by his players.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c67020dp5117o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b7138d6c2e38f651",
-    "published": "2026-12-19T22:44:58+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fd8c/live/58424ef0-fbe1-11f1-8a11-ef5424b11305.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -1751,7 +1916,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2154,7 +2319,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T06:40:12.399392+00:00"
+      "checked_at": "2026-12-20T07:10:16.003852+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2224,109 +2389,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Mercato",
     "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "36a379af760d9df4",
-    "title": "Real Madrid : Endrick d'accord avec l'AC Milan, le transfert proche d'être bouclé ?",
-    "summary": "Alors qu'Endrick souhaite ouvertement quitter le Real Madrid, son transfert à Milan touche au but.",
-    "summary_short": "Alors qu'Endrick souhaite ouvertement quitter le Real Madrid, son transfert à Milan touche au but.",
-    "content": "Alors qu'Endrick souhaite ouvertement quitter le Real Madrid, son transfert à Milan touche au but.",
-    "paragraphs": [
-      "Alors qu'Endrick souhaite ouvertement quitter le Real Madrid, son transfert à Milan touche au but."
-    ],
-    "key_points": [
-      "Alors qu'Endrick souhaite ouvertement quitter le Real Madrid, son transfert à Milan touche au but."
-    ],
-    "telegram_summary": "Alors qu'Endrick souhaite ouvertement quitter le Real Madrid, son transfert à Milan touche au but.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-endrick-daccord-avec-lac-milan-le-transfert-proche-detre-boucle-1016338",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-endrick-daccord-avec-lac-milan-le-transfert-proche-detre-boucle-1016338",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=36a379af760d9df4",
-    "published": "2026-12-19T21:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016338/412875/1200-L-real-madrid-endrick-d-accord-avec-l-ac-milan-le-transfert-proche-d-tre-boucl.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016338/412875/1200-L-real-madrid-endrick-d-accord-avec-l-ac-milan-le-transfert-proche-d-tre-boucl.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "9326bf123c1863a0",
-    "title": "PSG : Les supporters parisiens font passer un message à la direction concernant le choix du futur stade",
-    "summary": "Alors que le Paris Saint-Germain affronte Saint-Pierre Milizac (National 2) ce samedi 19 décembre, en 32ème de finale de la Coupe de France, les membres du Collectif Ultras Paris présents au Stade…",
-    "summary_short": "Alors que le Paris Saint-Germain affronte Saint-Pierre Milizac (National 2) ce samedi 19 décembre, en 32ème de finale de la Coupe de France, les membres du Collectif Ultras Paris présents au Stade…",
-    "content": "Alors que le Paris Saint-Germain affronte Saint-Pierre Milizac (National 2) ce samedi 19 décembre, en 32ème de finale de la Coupe de France, les membres du Collectif Ultras Paris présents au Stade…",
-    "paragraphs": [
-      "Alors que le Paris Saint-Germain affronte Saint-Pierre Milizac (National 2) ce samedi 19 décembre, en 32ème de finale de la Coupe de France, les membres du Collectif Ultras Paris présents au Stade…"
-    ],
-    "key_points": [
-      "Alors que le Paris Saint-Germain affronte Saint-Pierre Milizac (National 2) ce samedi 19 décembre, en 32ème de finale de la Coupe de France, les membres du Collectif Ultras Paris présents au Stade…"
-    ],
-    "telegram_summary": "Alors que le Paris Saint-Germain affronte Saint-Pierre Milizac (National 2) ce samedi 19 décembre, en 32ème de finale de la Coupe de France, les membres du Collectif Ultras Paris présents au Stade…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-supporters-parisiens-font-passer-un-message-a-la-direction-concernant-le-choix-du-futur-stade-549750.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-supporters-parisiens-font-passer-un-message-a-la-direction-concernant-le-choix-du-futur-stade-549750.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9326bf123c1863a0",
-    "published": "2026-12-19T21:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2016/une/l1-20161023214131-8296.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2016/une/l1-20161023214131-8296.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "afa9f229b38296be",
-    "title": "Balerdi au sol et finition clinique… le super but de Kolo Muani contre la Roma",
-    "summary": "Randal Kolo Muani retrouve de l’allant. Très critiqué en début de saison et expulsé il y a quelques semaines contre Côme pour un pétage de plomb, l’international tricolore (32 sélections, 9 buts) (…)",
-    "summary_short": "Randal Kolo Muani retrouve de l’allant. Très critiqué en début de saison et expulsé il y a quelques semaines contre Côme pour un pétage de plomb, l’international tricolore (32 sélections, 9 buts) (…)",
-    "content": "Randal Kolo Muani retrouve de l’allant. Très critiqué en début de saison et expulsé il y a quelques semaines contre Côme pour un pétage de plomb, l’international tricolore (32 sélections, 9 buts) (…)",
-    "paragraphs": [
-      "Randal Kolo Muani retrouve de l’allant. Très critiqué en début de saison et expulsé il y a quelques semaines contre Côme pour un pétage de plomb, l’international tricolore (32 sélections, 9 buts) (…)"
-    ],
-    "key_points": [
-      "Randal Kolo Muani retrouve de l’allant.",
-      "Très critiqué en début de saison et expulsé il y a quelques semaines contre Côme pour un pétage de plomb, l’international tricolore (32 sélections, 9 buts) (…)"
-    ],
-    "telegram_summary": "Randal Kolo Muani retrouve de l’allant. Très critiqué en début de saison et expulsé il y a quelques semaines contre Côme pour un pétage de plomb, l’international tricolore (32 sélections, 9 buts) (…)",
-    "link": "https://www.footmercato.net/a1296899974251886673-balerdi-au-sol-et-finition-clinique-le-super-but-de-kolo-muani-contre-la-roma",
-    "source_url": "https://www.footmercato.net/a1296899974251886673-balerdi-au-sol-et-finition-clinique-le-super-but-de-kolo-muani-contre-la-roma",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afa9f229b38296be",
-    "published": "2026-12-19T21:22:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kolo-6ad8d8c207071.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kolo-6ad8d8c207071.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
     "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
