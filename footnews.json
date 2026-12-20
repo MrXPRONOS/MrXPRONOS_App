@@ -1,5 +1,73 @@
 [
   {
+    "slug": "c028f932d5a4ae1c",
+    "title": "OM : Genesio et les ambitions en CdF",
+    "summary": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
+    "summary_short": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
+    "content": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
+    "paragraphs": [
+      "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......"
+    ],
+    "key_points": [
+      "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France."
+    ],
+    "telegram_summary": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
+    "link": "https://www.maxifoot.fr/om/genesio-et-les-ambitions-en-cdf-foot-470004.htm",
+    "source_url": "https://www.maxifoot.fr/om/genesio-et-les-ambitions-en-cdf-foot-470004.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c028f932d5a4ae1c",
+    "published": "2026-12-20T16:22:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470004.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470004.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
+    "slug": "a66edcfec660f400",
+    "title": "OL : La terrible statistique de Carlos Vicens pour ses débuts avec l'OL au Groupama Stadium",
+    "summary": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
+    "summary_short": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
+    "content": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
+    "paragraphs": [
+      "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…"
+    ],
+    "key_points": [
+      "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…"
+    ],
+    "telegram_summary": "Après le match nul concédé dans le temps réglementaire face à l'AS Nancy-Lorraine ce dimanche 20 décembre, malgré la victoire aux tirs au but synonyme de qualification pour les 16èmes de finale de la…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-terrible-statistique-de-carlos-vicens-pour-ses-debuts-avec-l-ol-au-groupama-stadium-549825.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-la-terrible-statistique-de-carlos-vicens-pour-ses-debuts-avec-l-ol-au-groupama-stadium-549825.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a66edcfec660f400",
+    "published": "2026-12-20T16:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261111160252-1411.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "10df3b3bddc52933",
     "title": "AC Milan : fin de saison confirmée pour Mario Gila",
     "summary": "L’AC Milan a officialisé une très mauvaise nouvelle concernant Mario Gila. Le défenseur espagnol a été opéré du genou gauche afin de réparer son tendon rotulien et de reconstruire sa capsule (…)",
@@ -122,7 +190,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T16:10:19.380884+00:00"
+      "checked_at": "2026-12-20T16:40:19.317972+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -428,83 +496,13 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T16:10:19.380884+00:00"
+      "checked_at": "2026-12-20T16:40:19.317972+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "48e55349718a6bbe",
-    "title": "OL - Nancy : les compositions officielles",
-    "summary": "Ce dimanche, la Coupe de France 2026/2027 nous offre un duel intéressant entre l’Olympique Lyonnais et l’AS Nancy-Lorraine. Les Gones s’organisent dans un 4-3-3 avec Dominik Greif qui officie comme (…)",
-    "summary_short": "Ce dimanche, la Coupe de France 2026/2027 nous offre un duel intéressant entre l’Olympique Lyonnais et l’AS Nancy-Lorraine. Les Gones s’organisent dans un 4-3-3 avec Dominik Greif qui officie comme (…)",
-    "content": "Ce dimanche, la Coupe de France 2026/2027 nous offre un duel intéressant entre l’Olympique Lyonnais et l’AS Nancy-Lorraine. Les Gones s’organisent dans un 4-3-3 avec Dominik Greif qui officie comme (…)",
-    "paragraphs": [
-      "Ce dimanche, la Coupe de France 2026/2027 nous offre un duel intéressant entre l’Olympique Lyonnais et l’AS Nancy-Lorraine. Les Gones s’organisent dans un 4-3-3 avec Dominik Greif qui officie comme (…)"
-    ],
-    "key_points": [
-      "Ce dimanche, la Coupe de France 2026/2027 nous offre un duel intéressant entre l’Olympique Lyonnais et l’AS Nancy-Lorraine.",
-      "Les Gones s’organisent dans un 4-3-3 avec Dominik Greif qui officie comme (…)"
-    ],
-    "telegram_summary": "Ce dimanche, la Coupe de France 2026/2027 nous offre un duel intéressant entre l’Olympique Lyonnais et l’AS Nancy-Lorraine. Les Gones s’organisent dans un 4-3-3 avec Dominik Greif qui officie comme (…)",
-    "link": "https://www.footmercato.net/a6716890594289318140-ol-nancy-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a6716890594289318140-ol-nancy-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48e55349718a6bbe",
-    "published": "2026-12-20T13:02:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "575a41587ba2e9c0",
-    "title": "Angleterre U16 : l’émouvant message de Thiago Silva pour son fils Iago",
-    "summary": "Les fils de Thiago Silva continuent de marcher sur les traces de leur père. Déjà convoqué avec les U15 anglais en octobre 2025, Iago Silva, le plus jeune fils de l’ancien capitaine du Paris (…)",
-    "summary_short": "Les fils de Thiago Silva continuent de marcher sur les traces de leur père. Déjà convoqué avec les U15 anglais en octobre 2025, Iago Silva, le plus jeune fils de l’ancien capitaine du Paris (…)",
-    "content": "Les fils de Thiago Silva continuent de marcher sur les traces de leur père. Déjà convoqué avec les U15 anglais en octobre 2025, Iago Silva, le plus jeune fils de l’ancien capitaine du Paris (…)",
-    "paragraphs": [
-      "Les fils de Thiago Silva continuent de marcher sur les traces de leur père. Déjà convoqué avec les U15 anglais en octobre 2025, Iago Silva, le plus jeune fils de l’ancien capitaine du Paris (…)"
-    ],
-    "key_points": [
-      "Les fils de Thiago Silva continuent de marcher sur les traces de leur père.",
-      "Déjà convoqué avec les U15 anglais en octobre 2025, Iago Silva, le plus jeune fils de l’ancien capitaine du Paris (…)"
-    ],
-    "telegram_summary": "Les fils de Thiago Silva continuent de marcher sur les traces de leur père. Déjà convoqué avec les U15 anglais en octobre 2025, Iago Silva, le plus jeune fils de l’ancien capitaine du Paris (…)",
-    "link": "https://www.footmercato.net/a3260842559386841578-angleterre-u16-lemouvant-message-de-thiago-silva-pour-son-fils-iago",
-    "source_url": "https://www.footmercato.net/a3260842559386841578-angleterre-u16-lemouvant-message-de-thiago-silva-pour-son-fils-iago",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=575a41587ba2e9c0",
-    "published": "2026-12-20T12:40:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-silva-2223-63d02ba5caa7f.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/thiago-silva-2223-63d02ba5caa7f.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "96a6c3b5c672cb8e",
@@ -628,7 +626,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T16:10:19.380884+00:00"
+      "checked_at": "2026-12-20T16:40:19.317972+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -923,6 +921,178 @@
     "quality_score": 82
   },
   {
+    "slug": "053450141bd2011c",
+    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
+    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "paragraphs": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "key_points": [
+      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
+    ],
+    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
+    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
+    "published": "2026-12-20T16:37:05+00:00",
+    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "586650b08aa96edd",
+    "title": "OL : la statistique très inquiétante de Carlos Vicens",
+    "summary": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "summary_short": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "content": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "paragraphs": [
+      "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)"
+    ],
+    "key_points": [
+      "Petite frayeur ce dimanche pour l’Olympique Lyonnais.",
+      "Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)"
+    ],
+    "telegram_summary": "Petite frayeur ce dimanche pour l’Olympique Lyonnais. Opposé à l’AS Nancy-Lorraine en 1/32e de finale de la Coupe de France, le club rhodanien s’est finalement imposé après une séance de tirs au but (…)",
+    "link": "https://www.footmercato.net/a6997770327868381416-ol-la-statistique-tres-inquietante-de-carlos-vicens",
+    "source_url": "https://www.footmercato.net/a6997770327868381416-ol-la-statistique-tres-inquietante-de-carlos-vicens",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=586650b08aa96edd",
+    "published": "2026-12-20T16:35:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo813581-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e4e02aad40b72080",
+    "title": "Gonzalo García, le flop à 40 millions que Fulham n’avait pas vu venir",
+    "summary": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham.",
+    "summary_short": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham.",
+    "content": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham. Recruté pour (…)",
+    "paragraphs": [
+      "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham. Recruté pour (…)"
+    ],
+    "key_points": [
+      "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham."
+    ],
+    "telegram_summary": "Arrivé cet été en provenance du Real Madrid avec l’ambition de s’imposer en Premier League, Gonzalo García vit des premiers mois particulièrement compliqués sous les couleurs de Fulham.",
+    "link": "https://www.footmercato.net/a38643482362080329-gonzalo-garcia-le-flop-a-40-millions-que-fulham-navait-pas-vu-venir",
+    "source_url": "https://www.footmercato.net/a38643482362080329-gonzalo-garcia-le-flop-a-40-millions-que-fulham-navait-pas-vu-venir",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4e02aad40b72080",
+    "published": "2026-12-20T16:30:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gonzalo-garcia.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gonzalo-garcia.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "70a311595a28f00d",
+    "title": "Barça : suspension en vue pour un cadre de Flick ?",
+    "summary": "Expulsé mardi en Coupe du Roi pour avoir mimé des lunettes face à l'arbitre, Joao Cancelo a refait le même geste samedi en célébrant son but contre la Real Sociedad (3-0). La Fédération espagnole a ouvert un dossier.",
+    "summary_short": "Expulsé mardi en Coupe du Roi pour avoir mimé des lunettes face à l'arbitre, Joao Cancelo a refait le même geste samedi en célébrant son but contre la Real Sociedad (3-0). La Fédération espagnole a ouvert un dossier.",
+    "content": "Expulsé mardi en Coupe du Roi pour avoir mimé des lunettes face à l'arbitre, Joao Cancelo a refait le même geste samedi en célébrant son but contre la Real Sociedad (3-0). La Fédération espagnole a ouvert un dossier.",
+    "paragraphs": [
+      "Expulsé mardi en Coupe du Roi pour avoir mimé des lunettes face à l'arbitre, Joao Cancelo a refait le même geste samedi en célébrant son but contre la Real Sociedad (3-0). La Fédération espagnole a ouvert un dossier."
+    ],
+    "key_points": [
+      "Expulsé mardi en Coupe du Roi pour avoir mimé des lunettes face à l'arbitre, Joao Cancelo a refait le même geste samedi en célébrant son but contre la Real Sociedad (3-0).",
+      "La Fédération espagnole a ouvert un dossier."
+    ],
+    "telegram_summary": "Expulsé mardi en Coupe du Roi pour avoir mimé des lunettes face à l'arbitre, Joao Cancelo a refait le même geste samedi en célébrant son but contre la Real Sociedad (3-0). La Fédération espagnole a ouvert un dossier.",
+    "link": "https://www.onzemondial.com/liga/barca-suspension-en-vue-pour-un-cadre-de-flick-1016459",
+    "source_url": "https://www.onzemondial.com/liga/barca-suspension-en-vue-pour-un-cadre-de-flick-1016459",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70a311595a28f00d",
+    "published": "2026-12-20T16:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016459/412903/1200-L-bara-suspension-en-vue-pour-un-cadre-de-flick.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016459/412903/1200-L-bara-suspension-en-vue-pour-un-cadre-de-flick.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5eba1b1f9d6959b0",
+    "title": "Coupe de France : US Castanet - OM : le résumé vidéo",
+    "summary": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "summary_short": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "content": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "paragraphs": [
+      "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…"
+    ],
+    "key_points": [
+      "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…"
+    ],
+    "telegram_summary": "Le résumé vidéo du 32e de finale de la Coupe de France entre l'US Castanet, pensionnaire de National 2, et l'OM (0-5, analyse et notes), disputé ce dimanche 20 décembre au Stadium et soldé par une…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-le-resume-video-549824.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-le-resume-video-549824.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5eba1b1f9d6959b0",
+    "published": "2026-12-20T16:10:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220162158-9548.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220162158-9548.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "1fae93168c94c766",
     "title": "OM : la banderole explosive des ultras du Standard de Liège contre l’UEFA !",
     "summary": "Les ultras du Standard de Liège ont affiché un soutien sans ambiguïté aux groupes de supporters de l’Olympique de Marseille dans la rencontre face à Anderlecht, au moyen d’une banderole (…)",
@@ -991,40 +1161,6 @@
     "quality_score": 88
   },
   {
-    "slug": "053450141bd2011c",
-    "title": "PSG-Mamelodi Sundowns : en maîtrise, Paris s'offre un doublé logique... Revivez la finale de la Coupe intercontinentale",
-    "summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "summary_short": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "content": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "paragraphs": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "key_points": [
-      "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar."
-    ],
-    "telegram_summary": "Déjà sacrés en 2025 face à Flamengo pour le retour de la Coupe intercontinentale, les Parisiens ont doublé la mise en dominant sereinement de timides Sud-Africains, mercredi au Qatar.",
-    "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T16:02:16+00:00",
-    "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
     "slug": "5db51b8380a63286",
     "title": "OM : Bruno Genesio dévoile ses ambitions en Coupe de France après le festival offensif face à l'US Castanet",
     "summary": "Bruno Genesio s'est exprimé au micro de France TV.",
@@ -1091,6 +1227,42 @@
       "Maxifoot"
     ],
     "quality_score": 78
+  },
+  {
+    "slug": "e641ca8fa20a0041",
+    "title": "L'UEFA en guerre contre l'OM, les chiffres fous des différentes amendes",
+    "summary": "Plus de 10 millions d'euros en six mois. Depuis juin, l'UEFA a infligé cinq amendes à l'Olympique de Marseille, pour un total de 10 280 500 euros. Entre fair-play financier et débordements en tribunes, la note est exorbitante pour un club déjà en proie à des difficultés financières.",
+    "summary_short": "Plus de 10 millions d'euros en six mois. Depuis juin, l'UEFA a infligé cinq amendes à l'Olympique de Marseille, pour un total de 10 280 500 euros. Entre fair-play financier et débordements en tribunes, la note est exorbitante pour un club déjà en proie à des difficultés financières.",
+    "content": "Plus de 10 millions d'euros en six mois. Depuis juin, l'UEFA a infligé cinq amendes à l'Olympique de Marseille, pour un total de 10 280 500 euros. Entre fair-play financier et débordements en tribunes, la note est exorbitante pour un club déjà en proie à des difficultés financières.",
+    "paragraphs": [
+      "Plus de 10 millions d'euros en six mois. Depuis juin, l'UEFA a infligé cinq amendes à l'Olympique de Marseille, pour un total de 10 280 500 euros. Entre fair-play financier et débordements en tribunes, la note est exorbitante pour un club déjà en proie à des difficultés financières."
+    ],
+    "key_points": [
+      "Plus de 10 millions d'euros en six mois.",
+      "Depuis juin, l'UEFA a infligé cinq amendes à l'Olympique de Marseille, pour un total de 10 280 500 euros.",
+      "Entre fair-play financier et débordements en tribunes, la note est exorbitante pour un club déjà en proie à des difficultés financières."
+    ],
+    "telegram_summary": "Plus de 10 millions d'euros en six mois. Depuis juin, l'UEFA a infligé cinq amendes à l'Olympique de Marseille, pour un total de 10 280 500 euros. Entre fair-play financier et débordements en tribunes, la note est exorbitante pour un club déjà en proie à des difficultés financières.",
+    "link": "https://www.onzemondial.com/europa-league/luefa-en-guerre-contre-lom-les-chiffres-fous-des-differentes-amendes-1016471",
+    "source_url": "https://www.onzemondial.com/europa-league/luefa-en-guerre-contre-lom-les-chiffres-fous-des-differentes-amendes-1016471",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e641ca8fa20a0041",
+    "published": "2026-12-20T16:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016471/412906/1200-L-l-uefa-en-guerre-contre-l-om-les-chiffres-fous-des-diffrentes-amendes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016471/412906/1200-L-l-uefa-en-guerre-contre-l-om-les-chiffres-fous-des-diffrentes-amendes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "25ccdc7f0a5eee7f",
@@ -1332,16 +1504,16 @@
   {
     "slug": "f17a1d2ffff9bf8f",
     "title": "Coupe de France : Le Paris FC se fait renverser et éliminer par le FC Sochaux-Montbéliard ! (résumé)",
-    "summary": "Ce dimanche 20 décembre, le Paris FC s'est incliné face au FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
-    "summary_short": "Ce dimanche 20 décembre, le Paris FC s'est incliné face au FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
-    "content": "Ce dimanche 20 décembre, le Paris FC s'est incliné face au FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
+    "summary": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
+    "summary_short": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
+    "content": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
     "paragraphs": [
-      "Ce dimanche 20 décembre, le Paris FC s'est incliné face au FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France."
+      "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France."
     ],
     "key_points": [
-      "Ce dimanche 20 décembre, le Paris FC s'est incliné face au FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France."
+      "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France."
     ],
-    "telegram_summary": "Ce dimanche 20 décembre, le Paris FC s'est incliné face au FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
+    "telegram_summary": "Ce dimanche 20 décembre, le Paris FC a été renversé par le FC Sochaux-Montbéliard (2-3), lors des 32èmes de finale de la Coupe de France.",
     "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-paris-fc-se-fait-renverser-et-eliminer-par-le-fc-sochaux-montbeliard-resume-549820.html",
     "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-paris-fc-se-fait-renverser-et-eliminer-par-le-fc-sochaux-montbeliard-resume-549820.html",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f17a1d2ffff9bf8f",
@@ -1707,40 +1879,6 @@
     "quality_score": 80
   },
   {
-    "slug": "9c11ddc39aad0f0f",
-    "title": "'Disappointing and embarrassing' - what now for Bristol City?",
-    "summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
-    "summary_short": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
-    "content": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
-    "paragraphs": [
-      "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands."
-    ],
-    "key_points": [
-      "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands."
-    ],
-    "telegram_summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9c11ddc39aad0f0f",
-    "published": "2026-12-20T14:34:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "5e6ef8984520b4cd",
     "title": "Rennes et l'OM déroulent, l'OL souffre, Lille et Paris gèrent... les gros font le boulot en Coupe de France",
     "summary": "Les gros évitent pour le moment le piège dans ces 16es de finale de la Coupe de France !",
@@ -2014,165 +2152,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "d2266ae5cef3bb82",
-    "title": "PSG : le cadeau de Noël de Luis Enrique à ses joueurs",
-    "summary": "Après un début de saison très chargé, les Parisiens auront droit à un peu plus de vacances que prévu. Luis Enrique leur a accordé deux jours de repos supplémentaires ce qui repousse la reprise au 30 décembre.",
-    "summary_short": "Après un début de saison très chargé, les Parisiens auront droit à un peu plus de vacances que prévu. Luis Enrique leur a accordé deux jours de repos supplémentaires ce qui repousse la reprise au 30 décembre.",
-    "content": "Après un début de saison très chargé, les Parisiens auront droit à un peu plus de vacances que prévu. Luis Enrique leur a accordé deux jours de repos supplémentaires ce qui repousse la reprise au 30 décembre.",
-    "paragraphs": [
-      "Après un début de saison très chargé, les Parisiens auront droit à un peu plus de vacances que prévu. Luis Enrique leur a accordé deux jours de repos supplémentaires ce qui repousse la reprise au 30 décembre."
-    ],
-    "key_points": [
-      "Après un début de saison très chargé, les Parisiens auront droit à un peu plus de vacances que prévu.",
-      "Luis Enrique leur a accordé deux jours de repos supplémentaires ce qui repousse la reprise au 30 décembre."
-    ],
-    "telegram_summary": "Après un début de saison très chargé, les Parisiens auront droit à un peu plus de vacances que prévu. Luis Enrique leur a accordé deux jours de repos supplémentaires ce qui repousse la reprise au 30 décembre.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-le-cadeau-de-noel-de-luis-enrique-a-ses-joueurs-1016409",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-le-cadeau-de-noel-de-luis-enrique-a-ses-joueurs-1016409",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2266ae5cef3bb82",
-    "published": "2026-12-20T13:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016409/412891/1200-L-psg-le-cadeau-de-nol-de-luis-enrique-ses-joueurs.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016409/412891/1200-L-psg-le-cadeau-de-nol-de-luis-enrique-ses-joueurs.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50677888",
-      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
-      "published": "2026-12-03T23:41:29Z",
-      "score": 0.25,
-      "matched_terms": [
-        "enrique",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-20T16:10:19.380884+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d7cfbd2feda1ea97",
-    "title": "Coupe de France : La composition officielle de l'OM pour son 32ème de finale de CDF face à l'US Castanet",
-    "summary": "Découvrez la composition officielle de l'OM pour son 32ème de finale de Coupe de France contre l'US Castanet (N2), ce dimanche 20 décembre.",
-    "summary_short": "Découvrez la composition officielle de l'OM pour son 32ème de finale de Coupe de France contre l'US Castanet (N2), ce dimanche 20 décembre.",
-    "content": "Découvrez la composition officielle de l'OM pour son 32ème de finale de Coupe de France contre l'US Castanet (N2), ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez la composition officielle de l'OM pour son 32ème de finale de Coupe de France contre l'US Castanet (N2), ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez la composition officielle de l'OM pour son 32ème de finale de Coupe de France contre l'US Castanet (N2), ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez la composition officielle de l'OM pour son 32ème de finale de Coupe de France contre l'US Castanet (N2), ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-composition-officielle-de-l-om-pour-son-32eme-de-finale-de-cdf-face-a-l-us-castanet-549798.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-composition-officielle-de-l-om-pour-son-32eme-de-finale-de-cdf-face-a-l-us-castanet-549798.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7cfbd2feda1ea97",
-    "published": "2026-12-20T13:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012092748-7472.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012092748-7472.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "95094df7b744ffaf",
-    "title": "Coupe de France : Valenciennes FC - LOSC : les compos officielles",
-    "summary": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "summary_short": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "content": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre le Valenciennes FC (L3) et le LOSC, programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-valenciennes-fc-losc-les-compos-officielles-549796.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-valenciennes-fc-losc-les-compos-officielles-549796.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=95094df7b744ffaf",
-    "published": "2026-12-20T13:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014125526-1225.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261014125526-1225.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "b4a325e0dd769005",
-    "title": "Coupe de France : OL - AS Nancy-Lorraine : les compos officielles",
-    "summary": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "summary_short": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "content": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-ol-as-nancy-lorraine-les-compos-officielles-549795.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-ol-as-nancy-lorraine-les-compos-officielles-549795.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4a325e0dd769005",
-    "published": "2026-12-20T13:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260216160938-5860.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260216160938-5860.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
