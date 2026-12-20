@@ -53,7 +53,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -186,7 +186,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -348,7 +348,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -412,7 +412,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -508,7 +508,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -549,7 +549,7 @@
       "source": "ESPN News API",
       "article_id": "50827556",
       "url": "https://www.espn.com/soccer/story/_/id/50827556/mikel-arteta-arsenal-premier-league-man-united",
-      "published": "2026-12-20T08:00:22Z",
+      "published": "2026-12-20T10:14:54Z",
       "score": 0.25,
       "matched_terms": [
         "best",
@@ -568,7 +568,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -989,7 +989,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1013,7 +1013,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T10:04:10+00:00",
+    "published": "2026-12-20T10:41:00+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1030,6 +1030,204 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "5a2ea89f5dc48d9c",
+    "title": "Stade Rennais : Le premier groupe de Walid Regragui pour le 32ème de finale de CDF face au Sablé FC",
+    "summary": "Le groupe du Stade Rennais pour affronter le Sablé FC en 32ème de finale de Coupe de France, ce dimanche 20 décembre.",
+    "summary_short": "Le groupe du Stade Rennais pour affronter le Sablé FC en 32ème de finale de Coupe de France, ce dimanche 20 décembre.",
+    "content": "Le groupe du Stade Rennais pour affronter le Sablé FC en 32ème de finale de Coupe de France, ce dimanche 20 décembre.",
+    "paragraphs": [
+      "Le groupe du Stade Rennais pour affronter le Sablé FC en 32ème de finale de Coupe de France, ce dimanche 20 décembre."
+    ],
+    "key_points": [
+      "Le groupe du Stade Rennais pour affronter le Sablé FC en 32ème de finale de Coupe de France, ce dimanche 20 décembre."
+    ],
+    "telegram_summary": "Le groupe du Stade Rennais pour affronter le Sablé FC en 32ème de finale de Coupe de France, ce dimanche 20 décembre.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-premier-groupe-de-walid-regragui-pour-le-32eme-de-finale-de-cdf-face-au-sable-fc-549794.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-premier-groupe-de-walid-regragui-pour-le-32eme-de-finale-de-cdf-face-au-sable-fc-549794.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a2ea89f5dc48d9c",
+    "published": "2026-12-20T10:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261215145526-8062.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261215145526-8062.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "2c75deac1e3784c3",
+    "title": "Liverpool renoue avec la victoire avec un doublé de Cody Gakpo contre Tottenham",
+    "summary": "L'équipe d'Andoni Iraola a retrouvé la troisième place avec une victoire contre Tottenham (2-1). Cody Gakpo, qui n'avait plus marqué depuis la première journée, a inscrit un doublé.",
+    "summary_short": "L'équipe d'Andoni Iraola a retrouvé la troisième place avec une victoire contre Tottenham (2-1). Cody Gakpo, qui n'avait plus marqué depuis la première journée, a inscrit un doublé.",
+    "content": "L'équipe d'Andoni Iraola a retrouvé la troisième place avec une victoire contre Tottenham (2-1). Cody Gakpo, qui n'avait plus marqué depuis la première journée, a inscrit un doublé.",
+    "paragraphs": [
+      "L'équipe d'Andoni Iraola a retrouvé la troisième place avec une victoire contre Tottenham (2-1). Cody Gakpo, qui n'avait plus marqué depuis la première journée, a inscrit un doublé."
+    ],
+    "key_points": [
+      "L'équipe d'Andoni Iraola a retrouvé la troisième place avec une victoire contre Tottenham (2-1).",
+      "Cody Gakpo, qui n'avait plus marqué depuis la première journée, a inscrit un doublé."
+    ],
+    "telegram_summary": "L'équipe d'Andoni Iraola a retrouvé la troisième place avec une victoire contre Tottenham (2-1). Cody Gakpo, qui n'avait plus marqué depuis la première journée, a inscrit un doublé.",
+    "link": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
+    "source_url": "https://www.france24.com/fr/%C3%A9missions/sports/20261220-liverpool-renoue-avec-la-victoire-avec-un-doubl%C3%A9-de-cody-gakpo-contre-tottenham",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c75deac1e3784c3",
+    "published": "2026-12-20T10:32:24+00:00",
+    "image": "https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg",
+    "source_image": "https://s.france24.com/media/display/272add78-fc22-11f1-95b4-dda51d11c6f2/w:1024/p:16x9/J24-Liverpool-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50830866",
+      "url": "https://www.espn.com/video/clip/_/id/50830866/cody-gakpo-silky-double-lifts-liverpool-spurs",
+      "published": "2026-12-19T22:10:22Z",
+      "score": 0.364,
+      "matched_terms": [
+        "cody",
+        "double",
+        "gakpo",
+        "liverpool"
+      ],
+      "topics": [],
+      "teams": [
+        "Liverpool",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+    },
+    "quality_sources": [
+      "France 24",
+      "ESPN"
+    ],
+    "quality_score": 91
+  },
+  {
+    "slug": "0934ca8500cd74e0",
+    "title": "PSG : Younes Idder revient sur sa première rêvée en professionnel face à Saint-Pierre Milizac",
+    "summary": "Buteur pour sa grande première avec les professionnels du PSG ce samedi 19 décembre, face à Saint-Pierre Milizac (victoire 6-0), en 32ème de finale de Coupe de France, Younes Idder, jeune milieu de…",
+    "summary_short": "Buteur pour sa grande première avec les professionnels du PSG ce samedi 19 décembre, face à Saint-Pierre Milizac (victoire 6-0), en 32ème de finale de Coupe de France, Younes Idder, jeune milieu de…",
+    "content": "Buteur pour sa grande première avec les professionnels du PSG ce samedi 19 décembre, face à Saint-Pierre Milizac (victoire 6-0), en 32ème de finale de Coupe de France, Younes Idder, jeune milieu de…",
+    "paragraphs": [
+      "Buteur pour sa grande première avec les professionnels du PSG ce samedi 19 décembre, face à Saint-Pierre Milizac (victoire 6-0), en 32ème de finale de Coupe de France, Younes Idder, jeune milieu de…"
+    ],
+    "key_points": [
+      "Buteur pour sa grande première avec les professionnels du PSG ce samedi 19 décembre, face à Saint-Pierre Milizac (victoire 6-0), en 32ème de finale de Coupe de France, Younes Idder, jeune milieu de…"
+    ],
+    "telegram_summary": "Buteur pour sa grande première avec les professionnels du PSG ce samedi 19 décembre, face à Saint-Pierre Milizac (victoire 6-0), en 32ème de finale de Coupe de France, Younes Idder, jeune milieu de…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-younes-idder-revient-sur-sa-premiere-revee-en-professionnel-face-a-saint-pierre-milizac-549790.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-younes-idder-revient-sur-sa-premiere-revee-en-professionnel-face-a-saint-pierre-milizac-549790.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0934ca8500cd74e0",
+    "published": "2026-12-20T10:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220111148-2638.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220111148-2638.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "309cb50c5a1196ef",
+    "title": "Juventus : malgré la victoire contre la Roma, Luciano Spalletti en attend encore plus",
+    "summary": "La Juventus a conclu son année 2026 par une victoire éclatante sur la pelouse de l’AS Roma. Au micro de Sky Sport après la rencontre, Luciano Spalletti a toutefois refusé de s’emballer : « nous avons (…)",
+    "summary_short": "La Juventus a conclu son année 2026 par une victoire éclatante sur la pelouse de l’AS Roma. Au micro de Sky Sport après la rencontre, Luciano Spalletti a toutefois refusé de s’emballer : « nous avons (…)",
+    "content": "La Juventus a conclu son année 2026 par une victoire éclatante sur la pelouse de l’AS Roma. Au micro de Sky Sport après la rencontre, Luciano Spalletti a toutefois refusé de s’emballer : « nous avons (…)",
+    "paragraphs": [
+      "La Juventus a conclu son année 2026 par une victoire éclatante sur la pelouse de l’AS Roma. Au micro de Sky Sport après la rencontre, Luciano Spalletti a toutefois refusé de s’emballer : « nous avons (…)"
+    ],
+    "key_points": [
+      "La Juventus a conclu son année 2026 par une victoire éclatante sur la pelouse de l’AS Roma.",
+      "Au micro de Sky Sport après la rencontre, Luciano Spalletti a toutefois refusé de s’emballer : « nous avons (…)"
+    ],
+    "telegram_summary": "La Juventus a conclu son année 2026 par une victoire éclatante sur la pelouse de l’AS Roma. Au micro de Sky Sport après la rencontre, Luciano Spalletti a toutefois refusé de s’emballer : « nous avons (…)",
+    "link": "https://www.footmercato.net/a4998938951733281643-juventus-malgre-la-victoire-contre-la-roma-luciano-spalletti-en-attend-encore-plus",
+    "source_url": "https://www.footmercato.net/a4998938951733281643-juventus-malgre-la-victoire-contre-la-roma-luciano-spalletti-en-attend-encore-plus",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=309cb50c5a1196ef",
+    "published": "2026-12-20T10:18:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luciano-spalletti-2526-697cae3abe218.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luciano-spalletti-2526-697cae3abe218.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "2636c65e5eb20de1",
+    "title": "Gianluigi Donnarumma se fait dézinguer par la presse, le retour en grâce de Christopher Nkunku",
+    "summary": "Gianluigi Donnarumma croule sous les critiques, Christopher Nkunku brille de nouveau et l’OM veut éviter un fiasco, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
+    "summary_short": "Gianluigi Donnarumma croule sous les critiques, Christopher Nkunku brille de nouveau et l’OM veut éviter un fiasco, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
+    "content": "Gianluigi Donnarumma croule sous les critiques, Christopher Nkunku brille de nouveau et l’OM veut éviter un fiasco, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
+    "paragraphs": [
+      "Gianluigi Donnarumma croule sous les critiques, Christopher Nkunku brille de nouveau et l’OM veut éviter un fiasco, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)"
+    ],
+    "key_points": [
+      "Gianluigi Donnarumma croule sous les critiques, Christopher Nkunku brille de nouveau et l’OM veut éviter un fiasco, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)"
+    ],
+    "telegram_summary": "Gianluigi Donnarumma croule sous les critiques, Christopher Nkunku brille de nouveau et l’OM veut éviter un fiasco, retrouvez dans votre revue de presse Foot Mercato les dernières informations de la (…)",
+    "link": "https://www.footmercato.net/a1258162272994121686-gianluigi-donnarumma-se-fait-dezinguer-par-la-presse-le-retour-en-grace-de-christopher-nkunku",
+    "source_url": "https://www.footmercato.net/a1258162272994121686-gianluigi-donnarumma-se-fait-dezinguer-par-la-presse-le-retour-en-grace-de-christopher-nkunku",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2636c65e5eb20de1",
+    "published": "2026-12-20T10:13:43+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-2012.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-rdp-2012.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "e9ce281216f48050",
@@ -1114,7 +1312,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1553,7 +1751,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1818,7 +2016,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1988,7 +2186,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
+      "checked_at": "2026-12-20T10:41:02.678929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2198,238 +2396,6 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "094f5aa89545bdef",
-    "title": "Who am I? Plus today's other quizzes",
-    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "paragraphs": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "key_points": [
-      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
-    ],
-    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9y7rr8e7dn2o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=094f5aa89545bdef",
-    "published": "2026-12-20T07:02:56+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "cdc9d727072f27bf",
-    "title": "PSG : Ferran Torres déjà au niveau de Neymar, les débuts tonitruants de l'Espagnol",
-    "summary": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
-    "summary_short": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
-    "content": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
-    "paragraphs": [
-      "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records."
-    ],
-    "key_points": [
-      "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records."
-    ],
-    "telegram_summary": "Encore buteur ce samedi soir en Coupe de France, Ferran Torres brise déjà des records.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-ferran-torres-deja-au-niveau-de-neymar-les-debuts-tonitruants-de-lespagnol-1016373",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-ferran-torres-deja-au-niveau-de-neymar-les-debuts-tonitruants-de-lespagnol-1016373",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdc9d727072f27bf",
-    "published": "2026-12-20T06:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016373/412883/1200-L-psg-ferran-torres-dj-au-niveau-de-neymar-les-dbuts-tonitruants-de-l-espagnol.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016373/412883/1200-L-psg-ferran-torres-dj-au-niveau-de-neymar-les-dbuts-tonitruants-de-l-espagnol.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d4b7860dbfbd9724",
-    "title": "Liga : Deportivo La Corogne - Real Madrid : les compos probables",
-    "summary": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
-    "summary_short": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
-    "content": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
-    "paragraphs": [
-      "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga)."
-    ],
-    "key_points": [
-      "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga)."
-    ],
-    "telegram_summary": "Les compos probables du match entre le Deportivo La Corogne et le Real Madrid (J17 Liga).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-deportivo-la-corogne-real-madrid-les-compos-probables-549718.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-deportivo-la-corogne-real-madrid-les-compos-probables-549718.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d4b7860dbfbd9724",
-    "published": "2026-12-20T06:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261213215534-5923.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261213215534-5923.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50836323",
-      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-      "published": "2026-12-20T10:06:35Z",
-      "score": 0.2,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Liverpool",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Dominik Szoboszlai"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "bce401613bbc0258",
-    "title": "Man Utd's January signings need 'mentality for a relegation battle'",
-    "summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-    "summary_short": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-    "content": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-    "paragraphs": [
-      "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
-    ],
-    "key_points": [
-      "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too."
-    ],
-    "telegram_summary": "Tony Pulis explains what Manchester United boss Mauricio Pochettino needs from any January signings, and why a tweak in playing style is necessary too.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c60md3zxl27do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bce401613bbc0258",
-    "published": "2026-12-20T06:37:35+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9ea5/live/07ffcdf0-fa3d-11f1-9bf3-3358e77b22d3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "06567e2014400a6d",
-    "title": "Équipe de France : le montant dingue demandé par Bournemouth pour Kroupi",
-    "summary": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
-    "summary_short": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
-    "content": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
-    "paragraphs": [
-      "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants."
-    ],
-    "key_points": [
-      "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens.",
-      "Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants."
-    ],
-    "telegram_summary": "Nouvel international français, Éli Junior Kroupi attire les plus grands clubs européens. Mais Bournemouth refuse de le vendre cet hiver et a déjà fixé son prix pour l'été qui risque de refroidir certains prétendants.",
-    "link": "https://www.onzemondial.com/premier-league/equipe-de-france-le-montant-dingue-demande-par-bournemouth-pour-kroupi-1016314",
-    "source_url": "https://www.onzemondial.com/premier-league/equipe-de-france-le-montant-dingue-demande-par-bournemouth-pour-kroupi-1016314",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06567e2014400a6d",
-    "published": "2026-12-20T06:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016314/412867/1200-L-quipe-de-france-le-montant-dingue-demand-par-bournemouth-pour-kroupi.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016314/412867/1200-L-quipe-de-france-le-montant-dingue-demand-par-bournemouth-pour-kroupi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50366900",
-      "url": "https://www.espn.com/soccer/story/_/id/50366900/transfer-rumors-news-real-madrid-tracking-arsenal-calafiori",
-      "published": "2026-11-04T04:58:15Z",
-      "score": 0.2,
-      "matched_terms": [
-        "bournemouth",
-        "kroupi"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Bayern Munich",
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Junior Kroupi"
-      ],
-      "leagues": [
-        "English Premier League",
-        "French Ligue 1",
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-20T10:10:36.514479+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
     ],
     "quality_score": 88
   }
