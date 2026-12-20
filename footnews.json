@@ -156,7 +156,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -289,7 +289,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -354,7 +354,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -901,7 +901,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -925,7 +925,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T04:34:47+00:00",
+    "published": "2026-12-20T05:10:28+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -942,6 +942,114 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "9cb5d01b0d7199e7",
+    "title": "Coupe de France : le Riviera FC, nouvelle attraction de la Côte d’Azur qui se frotte à l’AS Monaco",
+    "summary": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
+    "summary_short": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
+    "content": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
+    "paragraphs": [
+      "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?"
+    ],
+    "key_points": [
+      "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?"
+    ],
+    "telegram_summary": "Avec Hugo Lloris comme actionnaire, que peut viser ce club de National 2 ?",
+    "link": "https://www.sofoot.com/articles/coupe-de-france-le-riviera-fc-nouvelle-attraction-de-la-cote-dazur-qui-se-frotte-a-las-monaco",
+    "source_url": "https://www.sofoot.com/articles/coupe-de-france-le-riviera-fc-nouvelle-attraction-de-la-cote-dazur-qui-se-frotte-a-las-monaco",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9cb5d01b0d7199e7",
+    "published": "2026-12-20T05:00:25+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17165113/ICONSPORTxALAMY_GD86JK-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/17165113/ICONSPORTxALAMY_GD86JK-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "d5f1f7e3b5c0527e",
+    "title": "Deportivo La Corogne-Real Madrid : chaîne TV, streaming… À quelle heure et où suivre ce match de la 17ème journée de Liga ?",
+    "summary": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
+    "summary_short": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
+    "content": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor. 2èmes du championnat, les Merengue doivent absolument rester au contact du FC Barcelone. En face, le Deportivo occupe le 11ème rang et reste sur deux résultats encourageants.",
+    "paragraphs": [
+      "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor. 2èmes du championnat, les Merengue doivent absolument rester au contact du FC Barcelone.",
+      "En face, le Deportivo occupe le 11ème rang et reste sur deux résultats encourageants."
+    ],
+    "key_points": [
+      "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne.",
+      "Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
+      "2èmes du championnat, les Merengue doivent absolument rester au contact du FC Barcelone.",
+      "En face, le Deportivo occupe le 11ème rang et reste sur deux résultats encourageants."
+    ],
+    "telegram_summary": "La 17ème journée de Liga se poursuit ce dimanche soir avec le déplacement du Real Madrid sur la pelouse du Deportivo La Corogne. Les deux équipes se retrouveront à 21h00, au stade de Riazor.",
+    "link": "https://www.onzemondial.com/liga/deportivo-la-corogne-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-17eme-journee-de-liga-1015356",
+    "source_url": "https://www.onzemondial.com/liga/deportivo-la-corogne-real-madrid-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-ce-match-de-la-17eme-journee-de-liga-1015356",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d5f1f7e3b5c0527e",
+    "published": "2026-12-20T05:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015356/412633/1200-L-deportivo-la-corogne-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-17me-journe-de-liga.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015356/412633/1200-L-deportivo-la-corogne-real-madrid-chane-tv-streaming-quelle-heure-et-o-suivre-ce-match-de-la-17me-journe-de-liga.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "57a371f46ced616b",
+    "title": "Castanet-OM : chaîne TV, streaming… À quelle heure et où suivre le 32ème de finale de Coupe de France des Phocéens ?",
+    "summary": "Ce dimanche, l'US Castanet, pensionnaire de National 2, s'apprête à vivre un rendez-vous exceptionnel en accueillant l'Olympique de Marseille, en 32èmes de finale de la Coupe de France.",
+    "summary_short": "Ce dimanche, l'US Castanet, pensionnaire de National 2, s'apprête à vivre un rendez-vous exceptionnel en accueillant l'Olympique de Marseille, en 32èmes de finale de la Coupe de France.",
+    "content": "Ce dimanche, l'US Castanet, pensionnaire de National 2, s'apprête à vivre un rendez-vous exceptionnel en accueillant l'Olympique de Marseille, en 32èmes de finale de la Coupe de France. Dauphin du PSG en Ligue 1 à la trêve, le club phocéen retrouve une compétition qui occupe une place particulière dans son histoire. Mais les Haut-Garonnais ont déjà démontré qu'ils étaient capables de faire tomber des adversaires évoluant à un niveau supérieur.",
+    "paragraphs": [
+      "Ce dimanche, l'US Castanet, pensionnaire de National 2, s'apprête à vivre un rendez-vous exceptionnel en accueillant l'Olympique de Marseille, en 32èmes de finale de la Coupe de France. Dauphin du PSG en Ligue 1 à la trêve, le club phocéen retrouve une compétition qui occupe une place particulière dans son histoire. Mais les Haut-Garonnais ont déjà démontré qu'ils étaient capables de faire tomber des adversaires évoluant à un niveau supérieur."
+    ],
+    "key_points": [
+      "Ce dimanche, l'US Castanet, pensionnaire de National 2, s'apprête à vivre un rendez-vous exceptionnel en accueillant l'Olympique de Marseille, en 32èmes de finale de la Coupe de France.",
+      "Dauphin du PSG en Ligue 1 à la trêve, le club phocéen retrouve une compétition qui occupe une place particulière dans son histoire.",
+      "Mais les Haut-Garonnais ont déjà démontré qu'ils étaient capables de faire tomber des adversaires évoluant à un niveau supérieur."
+    ],
+    "telegram_summary": "Ce dimanche, l'US Castanet, pensionnaire de National 2, s'apprête à vivre un rendez-vous exceptionnel en accueillant l'Olympique de Marseille, en 32èmes de finale de la Coupe de France.",
+    "link": "https://www.onzemondial.com/coupe-de-france/castanet-om-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-32eme-de-finale-de-coupe-de-france-des-phoceens-1015869",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/castanet-om-chaine-tv-streaming-a-quelle-heure-et-ou-suivre-le-32eme-de-finale-de-coupe-de-france-des-phoceens-1015869",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=57a371f46ced616b",
+    "published": "2026-12-20T04:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1015869/412763/1200-L-castanet-om-chane-tv-streaming-quelle-heure-et-o-suivre-le-32me-de-finale-de-coupe-de-france-des-phocens.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1015869/412763/1200-L-castanet-om-chane-tv-streaming-quelle-heure-et-o-suivre-le-32me-de-finale-de-coupe-de-france-des-phocens.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "b75f51424fdcabfc",
@@ -1101,7 +1209,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1471,7 +1579,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1874,7 +1982,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T04:40:09.340517+00:00"
+      "checked_at": "2026-12-20T05:10:26.278326+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2190,109 +2298,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "3452af574fbf53f8",
-    "title": "PSG : le nouveau message fort des ultras pour le Parc des Princes",
-    "summary": "Les supporters du Paris Saint-Germain ne comptent pas lâcher l’affaire concernant l’avenir du Parc des Princes. Ce samedi soir, à l’occasion du 32e de finale de Coupe de France opposant le club de la (…)",
-    "summary_short": "Les supporters du Paris Saint-Germain ne comptent pas lâcher l’affaire concernant l’avenir du Parc des Princes. Ce samedi soir, à l’occasion du 32e de finale de Coupe de France opposant le club de la (…)",
-    "content": "Les supporters du Paris Saint-Germain ne comptent pas lâcher l’affaire concernant l’avenir du Parc des Princes. Ce samedi soir, à l’occasion du 32e de finale de Coupe de France opposant le club de la (…)",
-    "paragraphs": [
-      "Les supporters du Paris Saint-Germain ne comptent pas lâcher l’affaire concernant l’avenir du Parc des Princes. Ce samedi soir, à l’occasion du 32e de finale de Coupe de France opposant le club de la (…)"
-    ],
-    "key_points": [
-      "Les supporters du Paris Saint-Germain ne comptent pas lâcher l’affaire concernant l’avenir du Parc des Princes.",
-      "Ce samedi soir, à l’occasion du 32e de finale de Coupe de France opposant le club de la (…)"
-    ],
-    "telegram_summary": "Les supporters du Paris Saint-Germain ne comptent pas lâcher l’affaire concernant l’avenir du Parc des Princes. Ce samedi soir, à l’occasion du 32e de finale de Coupe de France opposant le club de la (…)",
-    "link": "https://www.footmercato.net/a3754220273641195688-psg-le-nouveau-message-fort-des-ultras-parisiens-pour-le-parc-des-princes",
-    "source_url": "https://www.footmercato.net/a3754220273641195688-psg-le-nouveau-message-fort-des-ultras-parisiens-pour-le-parc-des-princes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3452af574fbf53f8",
-    "published": "2026-12-19T20:44:14+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/supp-psg.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/supp-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3d918fafb639f482",
-    "title": "AC Milan : rien ne va plus pour Gonçalo Ramos, sorti sous une bronca",
-    "summary": "San Siro perd patience. Lors du choc de Serie A face à Côme ce samedi (1-1), Gonçalo Ramos est sorti sous une bronca assourdissante de ses propres supporters. L’international portugais (33 sélections, (…)",
-    "summary_short": "San Siro perd patience. Lors du choc de Serie A face à Côme ce samedi (1-1), Gonçalo Ramos est sorti sous une bronca assourdissante de ses propres supporters. L’international portugais (33 sélections, (…)",
-    "content": "San Siro perd patience. Lors du choc de Serie A face à Côme ce samedi (1-1), Gonçalo Ramos est sorti sous une bronca assourdissante de ses propres supporters. L’international portugais (33 sélections, (…)",
-    "paragraphs": [
-      "San Siro perd patience. Lors du choc de Serie A face à Côme ce samedi (1-1), Gonçalo Ramos est sorti sous une bronca assourdissante de ses propres supporters. L’international portugais (33 sélections, (…)"
-    ],
-    "key_points": [
-      "Lors du choc de Serie A face à Côme ce samedi (1-1), Gonçalo Ramos est sorti sous une bronca assourdissante de ses propres supporters.",
-      "L’international portugais (33 sélections, (…)"
-    ],
-    "telegram_summary": "San Siro perd patience. Lors du choc de Serie A face à Côme ce samedi (1-1), Gonçalo Ramos est sorti sous une bronca assourdissante de ses propres supporters. L’international portugais (33 sélections, (…)",
-    "link": "https://www.footmercato.net/a121831733517360978-ac-milan-rien-ne-va-plus-pour-goncalo-ramos-sorti-sous-une-bronca",
-    "source_url": "https://www.footmercato.net/a121831733517360978-ac-milan-rien-ne-va-plus-pour-goncalo-ramos-sorti-sous-une-bronca",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3d918fafb639f482",
-    "published": "2026-12-19T20:43:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ramos-6aab95e308926.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ramos-6aab95e308926.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "52af9ecdd9c50ec2",
-    "title": "McClaren takes interim charge of Rotherham after Bruce sacking",
-    "summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-    "summary_short": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-    "content": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-    "paragraphs": [
-      "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren."
-    ],
-    "key_points": [
-      "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren."
-    ],
-    "telegram_summary": "League Two strugglers Rotherham United sack boss Alex Bruce after less than five months in charge and replace him with head of football Steve McClaren.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqx2vzknk8p8o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52af9ecdd9c50ec2",
-    "published": "2026-12-19T20:35:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2255/live/1f79a1a0-fbea-11f1-83aa-1be806eb3ef7.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
