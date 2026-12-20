@@ -1,5 +1,39 @@
 [
   {
+    "slug": "ec9a8f8cab930ecb",
+    "title": "Lyon : Greif n'a pas aimé la manière",
+    "summary": "Poussé jusqu'aux tirs au but par Nancy (2-2, 4-1 tab) ce dimanche en Coupe de France, l'Olympique Lyonnais s'est qualifié dans la do......",
+    "summary_short": "Poussé jusqu'aux tirs au but par Nancy (2-2, 4-1 tab) ce dimanche en Coupe de France, l'Olympique Lyonnais s'est qualifié dans la do......",
+    "content": "Poussé jusqu'aux tirs au but par Nancy (2-2, 4-1 tab) ce dimanche en Coupe de France, l'Olympique Lyonnais s'est qualifié dans la do......",
+    "paragraphs": [
+      "Poussé jusqu'aux tirs au but par Nancy (2-2, 4-1 tab) ce dimanche en Coupe de France, l'Olympique Lyonnais s'est qualifié dans la do......"
+    ],
+    "key_points": [
+      "Poussé jusqu'aux tirs au but par Nancy (2-2, 4-1 tab) ce dimanche en Coupe de France, l'Olympique Lyonnais s'est qualifié dans la do......"
+    ],
+    "telegram_summary": "Poussé jusqu'aux tirs au but par Nancy (2-2, 4-1 tab) ce dimanche en Coupe de France, l'Olympique Lyonnais s'est qualifié dans la do......",
+    "link": "https://www.maxifoot.fr/lyon/greif-n-a-pas-aime-la-maniere-foot-470006.htm",
+    "source_url": "https://www.maxifoot.fr/lyon/greif-n-a-pas-aime-la-maniere-foot-470006.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec9a8f8cab930ecb",
+    "published": "2026-12-20T16:47:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470006.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470006.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "c028f932d5a4ae1c",
     "title": "OM : Genesio et les ambitions en CdF",
     "summary": "Qualifié après sa très large victoire contre Castanet (5-0) ce dimanche, l'OM disputera les 16es de finale de la Coupe de France. Après la rencontre, ......",
@@ -190,7 +224,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T16:40:19.317972+00:00"
+      "checked_at": "2026-12-20T17:10:25.252606+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -441,70 +475,6 @@
     "quality_score": 92
   },
   {
-    "slug": "d697196c59508045",
-    "title": "Real Madrid : Endrick s’est fait une raison…",
-    "summary": "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable. Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)",
-    "summary_short": "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable. Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)",
-    "content": "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable. Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)",
-    "paragraphs": [
-      "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable. Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)"
-    ],
-    "key_points": [
-      "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable.",
-      "Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)"
-    ],
-    "telegram_summary": "Le scénario d’un départ d’Endrick lors du prochain mercato hivernal semble de moins en moins probable. Selon le quotidien espagnol Marca, l’attaquant brésilien et son entourage commencent désormais à (…)",
-    "link": "https://www.footmercato.net/a2755707117322589973-real-madrid-endrick-sest-fait-une-raison",
-    "source_url": "https://www.footmercato.net/a2755707117322589973-real-madrid-endrick-sest-fait-une-raison",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d697196c59508045",
-    "published": "2026-12-20T13:05:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/endrick-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50836323",
-      "url": "https://www.espn.com/soccer/story/_/id/50836323/transfer-rumors-news-real-madrid-liverpool-szoboszlai",
-      "published": "2026-12-20T14:28:20Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Liverpool",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Dominik Szoboszlai"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-20T16:40:19.317972+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "96a6c3b5c672cb8e",
     "title": "OM : à Trets, le futur centre d'entraînement marseillais fait polémique, Stéphane Richard obligé de réagir ?",
     "summary": "Le projet à 70 millions d'euros de l'OM se heurte à la colère d'une partie des habitants et des agriculteurs.",
@@ -626,7 +596,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T16:40:19.317972+00:00"
+      "checked_at": "2026-12-20T17:10:25.252606+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -936,7 +906,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T16:37:05+00:00",
+    "published": "2026-12-20T17:05:33+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -953,6 +923,143 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "7c0793ac6f460448",
+    "title": "OL : Dominik Greif n'a pas aimé son match, ni celui de l'OL, face à l'AS Nancy-Lorraine !",
+    "summary": "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "summary_short": "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "content": "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "paragraphs": [
+      "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF)."
+    ],
+    "key_points": [
+      "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF)."
+    ],
+    "telegram_summary": "La réaction de Dominik Greif, gardien de but de l'OL, après la qualification obtenue sur le fil face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-dominik-greif-n-a-pas-aime-son-match-ni-celui-de-l-ol-face-a-l-as-nancy-lorraine-549829.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-dominik-greif-n-a-pas-aime-son-match-ni-celui-de-l-ol-face-a-l-as-nancy-lorraine-549829.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7c0793ac6f460448",
+    "published": "2026-12-20T16:59:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251214161709-9640.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20251214161709-9640.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9dee0274023c2cea",
+    "title": "JT Foot Mercato : le PSG se retire d’un gros dossier",
+    "summary": "Au programme de ce JT Foot Mercato : le PSG se retire d’un dossier important, des nouvelles de Bamba Dieng et Randal Kolo Muani qui revit.",
+    "summary_short": "Au programme de ce JT Foot Mercato : le PSG se retire d’un dossier important, des nouvelles de Bamba Dieng et Randal Kolo Muani qui revit.",
+    "content": "Au programme de ce JT Foot Mercato : le PSG se retire d’un dossier important, des nouvelles de Bamba Dieng et Randal Kolo Muani qui revit.",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : le PSG se retire d’un dossier important, des nouvelles de Bamba Dieng et Randal Kolo Muani qui revit."
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : le PSG se retire d’un dossier important, des nouvelles de Bamba Dieng et Randal Kolo Muani qui revit."
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : le PSG se retire d’un dossier important, des nouvelles de Bamba Dieng et Randal Kolo Muani qui revit.",
+    "link": "https://www.footmercato.net/a1339204028613750889-jt-foot-mercato-le-psg-se-retire-dun-gros-dossier",
+    "source_url": "https://www.footmercato.net/a1339204028613750889-jt-foot-mercato-le-psg-se-retire-dun-gros-dossier",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9dee0274023c2cea",
+    "published": "2026-12-20T16:54:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos-2324.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-luis-campos-2324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c1f5326fd3b1a2b1",
+    "title": "OL : \"Une soirée surprenante\" : la première réaction de Carlos Vicens après la qualification arrachée face à l'AS Nancy-Lorraine",
+    "summary": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "summary_short": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "content": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "paragraphs": [
+      "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF)."
+    ],
+    "key_points": [
+      "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF)."
+    ],
+    "telegram_summary": "La réaction de Carlos Vicens, entraîneur de l'OL, après la qualification arrachée face à l'AS Nancy-Lorraine (2-2, 4-1 aux TAB, 32ème de finale CDF).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-soiree-surprenante-la-premiere-reaction-de-carlos-vicens-apres-la-qualification-arrachee-face-a-l-as-nancy-lorraine-549828.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-une-soiree-surprenante-la-premiere-reaction-de-carlos-vicens-apres-la-qualification-arrachee-face-a-l-as-nancy-lorraine-549828.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1f5326fd3b1a2b1",
+    "published": "2026-12-20T16:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261123143022-2924.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7eddc8c37a9ee682",
+    "title": "Arsenal : l’incroyable pétard de Tzolis contre Manchester United",
+    "summary": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "summary_short": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "content": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "paragraphs": [
+      "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)"
+    ],
+    "key_points": [
+      "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer.",
+      "Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)"
+    ],
+    "telegram_summary": "Le choc entre Arsenal et Manchester United n’a mis que sept minutes à se débloquer. Après un une-deux rapide avec Gabriel, Christos Tzolis décochait une frappe puissante et, surtout, imparable pour (…)",
+    "link": "https://www.footmercato.net/a8352318194575410497-arsenal-lincroyable-petard-de-tzolis-contre-manchester-united",
+    "source_url": "https://www.footmercato.net/a8352318194575410497-arsenal-lincroyable-petard-de-tzolis-contre-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eddc8c37a9ee682",
+    "published": "2026-12-20T16:44:37+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine281124-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine281124-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "586650b08aa96edd",
@@ -1879,6 +1986,40 @@
     "quality_score": 80
   },
   {
+    "slug": "9c11ddc39aad0f0f",
+    "title": "'Disappointing and embarrassing' - what now for Bristol City?",
+    "summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
+    "summary_short": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
+    "content": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
+    "paragraphs": [
+      "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands."
+    ],
+    "key_points": [
+      "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands."
+    ],
+    "telegram_summary": "Defeat to Cardiff City has sent managerless Bristol City into the Championship bottom three for the first time since March 2017 with uncertainty on the pitch and in the dugout plus significant disquiet in the stands.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwzr5r0zngn6o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9c11ddc39aad0f0f",
+    "published": "2026-12-20T14:34:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9145/live/56922590-fbef-11f1-867a-df84f06698d8.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "5e6ef8984520b4cd",
     "title": "Rennes et l'OM déroulent, l'OL souffre, Lille et Paris gèrent... les gros font le boulot en Coupe de France",
     "summary": "Les gros évitent pour le moment le piège dans ces 16es de finale de la Coupe de France !",
@@ -1981,176 +2122,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "5dd10f7833a8fa89",
-    "title": "PSG : Luis Enrique ne tarit pas d'éloges sur Maghnes Akliouche et son intégration dans le collectif parisien",
-    "summary": "Luis Enrique a été interrogé sur le doublé de Maghnes Akliouche en conférence de presse.",
-    "summary_short": "Luis Enrique a été interrogé sur le doublé de Maghnes Akliouche en conférence de presse.",
-    "content": "Luis Enrique a été interrogé sur le doublé de Maghnes Akliouche en conférence de presse.",
-    "paragraphs": [
-      "Luis Enrique a été interrogé sur le doublé de Maghnes Akliouche en conférence de presse."
-    ],
-    "key_points": [
-      "Luis Enrique a été interrogé sur le doublé de Maghnes Akliouche en conférence de presse."
-    ],
-    "telegram_summary": "Luis Enrique a été interrogé sur le doublé de Maghnes Akliouche en conférence de presse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-ne-tarit-pas-d-eloges-sur-maghnes-akliouche-et-son-integration-dans-le-collectif-parisien-549811.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-ne-tarit-pas-d-eloges-sur-maghnes-akliouche-et-son-integration-dans-le-collectif-parisien-549811.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5dd10f7833a8fa89",
-    "published": "2026-12-20T13:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214715-8493.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214715-8493.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "35aeafd8853cb0bb",
-    "title": "Ex-OL : Afonso Moreira, après la période d'adaptation à Leverkusen, le déclic",
-    "summary": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
-    "summary_short": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
-    "content": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
-    "paragraphs": [
-      "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais."
-    ],
-    "key_points": [
-      "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais."
-    ],
-    "telegram_summary": "Afonso Moreira a enfin lancé son aventure à Leverkusen, six mois après son départ de l'Olympique Lyonnais.",
-    "link": "https://www.onzemondial.com/bundesliga/ex-ol-afonso-moreira-apres-la-periode-dadaptation-a-leverkusen-le-declic-1016411",
-    "source_url": "https://www.onzemondial.com/bundesliga/ex-ol-afonso-moreira-apres-la-periode-dadaptation-a-leverkusen-le-declic-1016411",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35aeafd8853cb0bb",
-    "published": "2026-12-20T13:24:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016411/412892/1200-L-ex-ol-afonso-moreira-aprs-la-priode-d-adaptation-leverkusen-le-dclic.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016411/412892/1200-L-ex-ol-afonso-moreira-aprs-la-priode-d-adaptation-leverkusen-le-dclic.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "605740efc9db19b3",
-    "title": "OM : Bixente Lizarazu donne son avis sur les conséquences des sanctions de la DNCG et de l'UEFA sur la saison marseillaise",
-    "summary": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
-    "summary_short": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
-    "content": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
-    "paragraphs": [
-      "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM."
-    ],
-    "key_points": [
-      "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM."
-    ],
-    "telegram_summary": "Bixente Lizarazu a donné son avis concernant les sanctions de la DNCG et de l'UEFA à l'encontre de l'OM.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-bixente-lizarazu-donne-son-avis-sur-les-consequences-des-sanctions-de-la-dncg-et-de-l-uefa-sur-la-saison-marseillaise-549806.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-bixente-lizarazu-donne-son-avis-sur-les-consequences-des-sanctions-de-la-dncg-et-de-l-uefa-sur-la-saison-marseillaise-549806.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=605740efc9db19b3",
-    "published": "2026-12-20T13:22:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240724115452-7484.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240724115452-7484.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "5315f08b95e698b0",
-    "title": "Liga : l’irrésistible retour aux sommets du Séville FC",
-    "summary": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
-    "summary_short": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
-    "content": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
-    "paragraphs": [
-      "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)"
-    ],
-    "key_points": [
-      "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison.",
-      "Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)"
-    ],
-    "telegram_summary": "Après plusieurs saisons au bord du précipice en Liga, le Séville FC est totalement en train de se relancer cette saison. Actuel cinquième de Liga, le club andalou est de retour dans les hautes sphères (…)",
-    "link": "https://www.footmercato.net/a8063802792140930048-liga-lirresistible-retour-aux-sommets-du-seville-fc",
-    "source_url": "https://www.footmercato.net/a8063802792140930048-liga-lirresistible-retour-aux-sommets-du-seville-fc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5315f08b95e698b0",
-    "published": "2026-12-20T13:15:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/villarreal-cf-v-deportivo-alaves-la-liga-ea-sports-2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/villarreal-cf-v-deportivo-alaves-la-liga-ea-sports-2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "880836d2b18a5193",
-    "title": "OL - Nancy, Paris FC - Sochaux, Sablé FC - Rennes, Valenciennes - Lille : les compositions officielles !",
-    "summary": "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !",
-    "summary_short": "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !",
-    "content": "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !",
-    "paragraphs": [
-      "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !"
-    ],
-    "key_points": [
-      "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !"
-    ],
-    "telegram_summary": "Découvrez les compositions officielles du multiplex de 14h45 en Coupe de France !",
-    "link": "https://www.onzemondial.com/coupe-de-france/ol-nancy-paris-fc-sochaux-sable-fc-rennes-valenciennes-lille-les-compositions-officielles-1016434",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/ol-nancy-paris-fc-sochaux-sable-fc-rennes-valenciennes-lille-les-compositions-officielles-1016434",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=880836d2b18a5193",
-    "published": "2026-12-20T13:07:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016434/412897/1200-L-ol-nancy-paris-fc-sochaux-sabl-fc-rennes-valenciennes-lille-les-compositions-officielles.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016434/412897/1200-L-ol-nancy-paris-fc-sochaux-sabl-fc-rennes-valenciennes-lille-les-compositions-officielles.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
