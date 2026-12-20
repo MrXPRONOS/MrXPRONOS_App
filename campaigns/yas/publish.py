@@ -5,6 +5,7 @@ import os
 import sys
 import time
 from pathlib import Path
+from xml.etree import ElementTree
 
 import requests
 
@@ -15,19 +16,12 @@ CODE = "AAXASCHR"
 REFERRAL_URL = "https://digitalselfcare.app.link/xZplkbvfi8b"
 
 CAPTION = (
-    "🎁 <b>REJOINS-MOI SUR YAS APP ET PROFITE DE TON BONUS !</b>\n\n"
-    "🆕 <b>Tu n’as pas encore Yas App ?</b>\n"
-    "Clique sur mon lien de parrainage, télécharge l’application et inscris-toi "
-    "pour bénéficier de <b>1 Go + 250 Mo</b>.\n\n"
-    "📲 <b>Tu as déjà Yas App ?</b>\n"
-    "Utilise le code <b>AAXASCHR</b> pour bénéficier de <b>250 Mo</b>.\n\n"
-    "<blockquote>🔑 <b>Code de parrainage : AAXASCHR</b>\n"
-    "🔗 <a href=\"https://digitalselfcare.app.link/xZplkbvfi8b\">Mon lien de parrainage</a></blockquote>\n\n"
-    "🎡 Profite aussi de <b>Win Pizz</b> et <b>Secouez &amp; Gagnez</b> "
-    "pour tenter de gagner encore plus de mégas.\n\n"
-    "👇 <b>Appuie sur le bouton ci-dessous pour rejoindre Yas App !</b>\n\n"
-    "<i>Bonus soumis aux conditions et à l’éligibilité de l’offre Yas. "
-    "Les gains des jeux ne sont pas garantis.</i>"
+    "🎁 <b>TON BONUS INTERNET SUR YAS APP</b>\n\n"
+    "<blockquote>🆕 <b>1 Go + 250 Mo</b>\n"
+    "<i>Nouveau sur Yas App ?</i> Inscris-toi via mon lien.\n\n"
+    "📲 <b>250 Mo supplémentaires</b>\n"
+    f"<i>Déjà sur Yas App ?</i> Utilise le code <b>{CODE}</b>.</blockquote>\n\n"
+    "<i>Offre soumise aux conditions de Yas.</i>"
 )
 
 KEYBOARD = {
@@ -36,6 +30,9 @@ KEYBOARD = {
         [{"text": "📋 Copier le code AAXASCHR", "copy_text": {"text": CODE}}],
     ]
 }
+
+# Publication du 7 décembre 2026, exécution 47896912559. Les liens sont permanents.
+MESSAGE_IDS = {1: 7198, 2: 7199, 3: 7200}
 
 STEPS = [
     (1, "sendPhoto", "photo", "affiche.png", CAPTION, KEYBOARD),
@@ -69,6 +66,8 @@ STEPS = [
 parser = argparse.ArgumentParser(description="Publication manuelle Yas App sur Telegram")
 parser.add_argument("--from-step", type=int, choices=[1, 2, 3], default=1)
 parser.add_argument("--dry-run", action="store_true")
+parser.add_argument("--update-existing", action="store_true",
+                    help="Modifier les trois messages Yas en place, sans nouvel envoi")
 args = parser.parse_args()
 
 missing = [name for _, _, _, name, _, _ in STEPS if not (ASSETS / name).is_file()]
@@ -91,6 +90,8 @@ if args.dry_run:
         if step >= args.from_step:
             path = ASSETS / name
             print(f"Étape {step} : {name} ({path.stat().st_size} octets)")
+            if args.update_existing:
+                print(f"Modification de https://t.me/{CHAT[1:]}/{MESSAGE_IDS[step]}")
             print(caption)
             if keyboard:
                 print(json.dumps(keyboard, ensure_ascii=False))
@@ -110,6 +111,7 @@ def api(method, data=None, files=None):
             data=data,
             files=files,
             timeout=(15, 120),
+            allow_redirects=False,
         )
         payload = response.json()
     except (requests.RequestException, ValueError):
@@ -121,7 +123,30 @@ def api(method, data=None, files=None):
         raise SystemExit(f"{method}: Telegram HTTP {response.status_code}: {detail}")
     return payload["result"]
 
+def verify_edit(message, step, field, name, caption, keyboard, chat_id):
+    plain = "".join(ElementTree.fromstring("<caption>" + caption + "</caption>").itertext())
+    entities = {e["type"] for e in message.get("caption_entities", [])}
+    expected = {"bold", "italic"} | ({"blockquote"} if step == 1 else set())
+    if (message.get("chat", {}).get("id") != chat_id
+            or message.get("message_id") != MESSAGE_IDS[step]
+            or not message.get(field)
+            or (field == "document" and message[field].get("file_name") != name)
+            or message.get("caption", "").split() != plain.split()
+            or not expected.issubset(entities)
+            or message.get("reply_markup") != keyboard):
+        sys.exit(f"Étape {step} : vérifier le message modifié avant toute autre action.")
+    print(f"Vérifié : https://t.me/{CHAT[1:]}/{MESSAGE_IDS[step]} "
+          f"({field}, {', '.join(sorted(entities))}, "
+          f"{len(keyboard['inline_keyboard']) if keyboard else 0} boutons)", flush=True)
+
+
 bot = api("getMe")
+if args.update_existing:
+    chat = api("getChat", {"chat_id": CHAT})
+    if (chat.get("type") != "channel" or chat.get("username", "").lower() != CHAT[1:]
+            or bot.get("username", "").lower() != "mrxpronos_canal_bot"):
+        sys.exit("Le canal ou le bot ne correspond pas à la publication d’origine.")
+
 member = api("getChatMember", {"chat_id": CHAT, "user_id": bot["id"]})
 if member.get("status") not in ("administrator", "creator") or (
     member.get("status") == "administrator" and not member.get("can_post_messages")
@@ -134,11 +159,21 @@ for step, method, field, name, caption, keyboard in STEPS:
     if step < args.from_step:
         continue
     data = {"chat_id": CHAT, "caption": caption, "parse_mode": "HTML"}
+    if args.update_existing:
+        method = "editMessageMedia"
+        media = {"type": field, "media": f"attach://{field}", "caption": caption,
+                 "parse_mode": "HTML"}
+        data = {"chat_id": chat["id"], "message_id": MESSAGE_IDS[step],
+                "media": json.dumps(media, ensure_ascii=False)}
     if keyboard:
         data["reply_markup"] = json.dumps(keyboard, ensure_ascii=False)
-    print(f"Envoi de l’étape {step}/3 : {name}", flush=True)
+    action = "Modification" if args.update_existing else "Envoi"
+    print(f"{action} de l’étape {step}/3 : {name}", flush=True)
     mime = "application/pdf" if field == "document" else "image/png"
     with (ASSETS / name).open("rb") as media:
         message = api(method, data, {field: (name, media, mime)})
-    print(f"Publié : https://t.me/{CHAT[1:]}/{message['message_id']}", flush=True)
+    if args.update_existing:
+        verify_edit(message, step, field, name, caption, keyboard, chat["id"])
+    else:
+        print(f"Publié : https://t.me/{CHAT[1:]}/{message['message_id']}", flush=True)
     time.sleep(2)
