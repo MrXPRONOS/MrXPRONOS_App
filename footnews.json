@@ -53,7 +53,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -186,7 +186,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -265,8 +265,8 @@
     "quality_score": 88
   },
   {
-    "slug": "ccecd43e0105abe6",
-    "title": "PSG : Les mots de Lucas Hernandez après la qualification en CDF face à Saint-Pierre Milizac",
+    "slug": "60fc0695e41bb9d5",
+    "title": "PSG : La réaction de Lucas Hernandez après la qualification en CDF face à Saint-Pierre Milizac",
     "summary": "Le Paris Saint-Germain s'est qualifié, ce samedi 19 décembre, pour les 16èmes de finale de la Coupe de France en dominant largement les amateurs de Saint-Pierre Milizac (N2), sur le score de 6 buts à…",
     "summary_short": "Le Paris Saint-Germain s'est qualifié, ce samedi 19 décembre, pour les 16èmes de finale de la Coupe de France en dominant largement les amateurs de Saint-Pierre Milizac (N2), sur le score de 6 buts à…",
     "content": "Le Paris Saint-Germain s'est qualifié, ce samedi 19 décembre, pour les 16èmes de finale de la Coupe de France en dominant largement les amateurs de Saint-Pierre Milizac (N2), sur le score de 6 buts à…",
@@ -277,9 +277,9 @@
       "Le Paris Saint-Germain s'est qualifié, ce samedi 19 décembre, pour les 16èmes de finale de la Coupe de France en dominant largement les amateurs de Saint-Pierre Milizac (N2), sur le score de 6 buts à…"
     ],
     "telegram_summary": "Le Paris Saint-Germain s'est qualifié, ce samedi 19 décembre, pour les 16èmes de finale de la Coupe de France en dominant largement les amateurs de Saint-Pierre Milizac (N2), sur le score de 6 buts à…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-mots-de-lucas-hernandez-apres-la-qualification-en-cdf-face-a-saint-pierre-milizac-549764.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-les-mots-de-lucas-hernandez-apres-la-qualification-en-cdf-face-a-saint-pierre-milizac-549764.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ccecd43e0105abe6",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-de-lucas-hernandez-apres-la-qualification-en-cdf-face-a-saint-pierre-milizac-549764.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-reaction-de-lucas-hernandez-apres-la-qualification-en-cdf-face-a-saint-pierre-milizac-549764.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60fc0695e41bb9d5",
     "published": "2026-12-20T08:15:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020223827-6497.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261020223827-6497.jpg",
@@ -348,7 +348,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -412,7 +412,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -508,7 +508,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -568,7 +568,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -989,7 +989,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "RFI Afrique Foot",
@@ -1013,7 +1013,7 @@
     "link": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/psg/direct-psg-mamelodi-sundowns-les-parisiens-pour-le-double-suivez-la-finale-de-la-coupe-intercontinentale-avec-nous_8331666.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=053450141bd2011c",
-    "published": "2026-12-20T10:41:00+00:00",
+    "published": "2026-12-20T11:02:05+00:00",
     "image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "source_image": "https://www.franceinfo.fr/pictures/nAV2YHTQTIZGengXXRNF5TPFVXg/0x0:5863x3297/432x243/filters:format(jpg)/2026/12/16/6b22d20e63faf580713249.jpg",
     "image_origin": "source",
@@ -1030,6 +1030,167 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "1cf02e8ff1ef9718",
+    "title": "« Un faux avant-centre » : Milan n’en peut plus de son boulet Gonçalo Ramos",
+    "summary": "Le ras-le-bol des supporters milanais contre Gonçalo Ramos a atteint un degré supérieur hier soir. L’attaquant portugais est sorti sous une bronca, et à Milan, tout le monde commence à perdre patience (…)",
+    "summary_short": "Le ras-le-bol des supporters milanais contre Gonçalo Ramos a atteint un degré supérieur hier soir. L’attaquant portugais est sorti sous une bronca, et à Milan, tout le monde commence à perdre patience (…)",
+    "content": "Le ras-le-bol des supporters milanais contre Gonçalo Ramos a atteint un degré supérieur hier soir. L’attaquant portugais est sorti sous une bronca, et à Milan, tout le monde commence à perdre patience (…)",
+    "paragraphs": [
+      "Le ras-le-bol des supporters milanais contre Gonçalo Ramos a atteint un degré supérieur hier soir. L’attaquant portugais est sorti sous une bronca, et à Milan, tout le monde commence à perdre patience (…)"
+    ],
+    "key_points": [
+      "Le ras-le-bol des supporters milanais contre Gonçalo Ramos a atteint un degré supérieur hier soir.",
+      "L’attaquant portugais est sorti sous une bronca, et à Milan, tout le monde commence à perdre patience (…)"
+    ],
+    "telegram_summary": "Le ras-le-bol des supporters milanais contre Gonçalo Ramos a atteint un degré supérieur hier soir. L’attaquant portugais est sorti sous une bronca, et à Milan, tout le monde commence à perdre patience (…)",
+    "link": "https://www.footmercato.net/a8542024995855092011-un-faux-avant-centre-milan-nen-peut-plus-de-son-boulet-goncalo-ramos",
+    "source_url": "https://www.footmercato.net/a8542024995855092011-un-faux-avant-centre-milan-nen-peut-plus-de-son-boulet-goncalo-ramos",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cf02e8ff1ef9718",
+    "published": "2026-12-20T11:00:53+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten303108-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten303108-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "01142061d9c9c757",
+    "title": "Coupe de France : Les mots classes de l'entraîneur de Saint-Pierre Milizac pour le PSG après le 32ème de finale de CDF",
+    "summary": "Bien que logiquement battue (0-6 ; analyse et notes) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges, en 32ème de finale de…",
+    "summary_short": "Bien que logiquement battue (0-6 ; analyse et notes) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges, en 32ème de finale de…",
+    "content": "Bien que logiquement battue (0-6 ; analyse et notes) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges, en 32ème de finale de…",
+    "paragraphs": [
+      "Bien que logiquement battue (0-6 ; analyse et notes) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges, en 32ème de finale de…"
+    ],
+    "key_points": [
+      "Bien que logiquement battue (0-6 ; analyse et notes) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges, en 32ème de finale de…"
+    ],
+    "telegram_summary": "Bien que logiquement battue (0-6 ; analyse et notes) par un PSG remanié, la Saint-Pierre Milizac aura été digne de son statut amateur dans un stade Francis-Le Blé aux anges, en 32ème de finale de…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-mots-classes-de-l-entraineur-de-saint-pierre-milizac-pour-le-psg-apres-le-32eme-de-finale-de-cdf-549785.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-mots-classes-de-l-entraineur-de-saint-pierre-milizac-pour-le-psg-apres-le-32eme-de-finale-de-cdf-549785.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=01142061d9c9c757",
+    "published": "2026-12-20T11:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220115507-8118.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220115507-8118.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7eae85163456b7c8",
+    "title": "PSG : qui est Younes Idder, buteur pour sa première en pro et nouveau chouchou de Luis Enrique ?",
+    "summary": "Ce samedi soir en Coupe de France, face à Saint-Pierre Milizac, Younes Idder (18 ans) a fait ses grands débuts avec le PSG en marquant sur l'un de ses premiers ballons.",
+    "summary_short": "Ce samedi soir en Coupe de France, face à Saint-Pierre Milizac, Younes Idder (18 ans) a fait ses grands débuts avec le PSG en marquant sur l'un de ses premiers ballons.",
+    "content": "Ce samedi soir en Coupe de France, face à Saint-Pierre Milizac, Younes Idder (18 ans) a fait ses grands débuts avec le PSG en marquant sur l'un de ses premiers ballons.",
+    "paragraphs": [
+      "Ce samedi soir en Coupe de France, face à Saint-Pierre Milizac, Younes Idder (18 ans) a fait ses grands débuts avec le PSG en marquant sur l'un de ses premiers ballons."
+    ],
+    "key_points": [
+      "Ce samedi soir en Coupe de France, face à Saint-Pierre Milizac, Younes Idder (18 ans) a fait ses grands débuts avec le PSG en marquant sur l'un de ses premiers ballons."
+    ],
+    "telegram_summary": "Ce samedi soir en Coupe de France, face à Saint-Pierre Milizac, Younes Idder (18 ans) a fait ses grands débuts avec le PSG en marquant sur l'un de ses premiers ballons.",
+    "link": "https://www.onzemondial.com/coupe-de-france/psg-qui-est-younes-idder-buteur-pour-sa-premiere-en-pro-et-chouchou-de-luis-enrique-1016388",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/psg-qui-est-younes-idder-buteur-pour-sa-premiere-en-pro-et-chouchou-de-luis-enrique-1016388",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7eae85163456b7c8",
+    "published": "2026-12-20T10:57:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016388/412887/1200-L-psg-qui-est-younes-idder-buteur-pour-sa-premire-en-pro-et-nouveau-chouchou-de-luis-enrique.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016388/412887/1200-L-psg-qui-est-younes-idder-buteur-pour-sa-premire-en-pro-et-nouveau-chouchou-de-luis-enrique.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ea3ffdb694488c51",
+    "title": "La Premier League réclame des comptes à la marque Puma",
+    "summary": "La Premier League a décidé d’interpeller son équipementier Puma après la multiplication d’incidents liés à des ballons dégonflés durant cette première partie de saison 2026-2027. Selon les (…)",
+    "summary_short": "La Premier League a décidé d’interpeller son équipementier Puma après la multiplication d’incidents liés à des ballons dégonflés durant cette première partie de saison 2026-2027. Selon les (…)",
+    "content": "La Premier League a décidé d’interpeller son équipementier Puma après la multiplication d’incidents liés à des ballons dégonflés durant cette première partie de saison 2026-2027. Selon les (…)",
+    "paragraphs": [
+      "La Premier League a décidé d’interpeller son équipementier Puma après la multiplication d’incidents liés à des ballons dégonflés durant cette première partie de saison 2026-2027. Selon les (…)"
+    ],
+    "key_points": [
+      "La Premier League a décidé d’interpeller son équipementier Puma après la multiplication d’incidents liés à des ballons dégonflés durant cette première partie de saison 2026-2027."
+    ],
+    "telegram_summary": "La Premier League a décidé d’interpeller son équipementier Puma après la multiplication d’incidents liés à des ballons dégonflés durant cette première partie de saison 2026-2027. Selon les (…)",
+    "link": "https://www.footmercato.net/a2469044419273708459-la-premier-league-reclame-des-comptes-a-la-marque-puma",
+    "source_url": "https://www.footmercato.net/a2469044419273708459-la-premier-league-reclame-des-comptes-a-la-marque-puma",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea3ffdb694488c51",
+    "published": "2026-12-20T10:44:28+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ball-nike-winterpl-20212022-img2-61c0ea04f4160.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ball-nike-winterpl-20212022-img2-61c0ea04f4160.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50818665",
+      "url": "https://www.espn.com/video/clip/_/id/50818665/manchester-united-relegated-premier-league",
+      "published": "2026-12-18T15:32:27Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "5a2ea89f5dc48d9c",
@@ -1118,7 +1279,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -1312,7 +1473,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1322,7 +1483,7 @@
   },
   {
     "slug": "f5031a150e9cdcc5",
-    "title": "AC Milan : luxation de la rotule et saison terminée pour Mario Gila",
+    "title": "AC Milan : saison terminée pour Mario Gila",
     "summary": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
     "summary_short": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
     "content": "Alors que l’AC Milan réalise une saison jusque-là intéressante en Serie A, solidement installé à la 3e place du podium malgré le nul concédé face à Côme, la situation en interne vire au cauchemar pour (…)",
@@ -1751,7 +1912,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2016,7 +2177,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2186,7 +2347,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-20T10:41:02.678929+00:00"
+      "checked_at": "2026-12-20T11:10:41.017538+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2262,141 +2423,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "652334e3c75b8157",
-    "title": "Coupe de France : Sablé FC - Stade Rennais : les compos probables",
-    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
-    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
-    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre le Sablé FC (N2) et le Stade Rennais, programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-sable-fc-stade-rennais-les-compos-probables-549771.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-sable-fc-stade-rennais-les-compos-probables-549771.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=652334e3c75b8157",
-    "published": "2026-12-20T07:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260827163531-3256.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260827163531-3256.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a7868018922bd8c8",
-    "title": "OM : la réponse sans appel d'un joueur aux sanctions de la DNCG et de l'UEFA",
-    "summary": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
-    "summary_short": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
-    "content": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
-    "paragraphs": [
-      "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière."
-    ],
-    "key_points": [
-      "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière."
-    ],
-    "telegram_summary": "Durement sanctionné par la DNCG, puis l'UEFA, un joueur de l'OM a répondu à sa manière.",
-    "link": "https://www.onzemondial.com/ligue-1/om-la-reponse-sans-appel-dun-joueur-aux-sanctions-de-la-dncg-et-de-luefa-1016316",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-la-reponse-sans-appel-dun-joueur-aux-sanctions-de-la-dncg-et-de-luefa-1016316",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a7868018922bd8c8",
-    "published": "2026-12-20T07:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016316/412868/1200-L-om-la-rponse-sans-appel-d-un-joueur-aux-sanctions-de-la-dncg-et-de-l-uefa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016316/412868/1200-L-om-la-rponse-sans-appel-d-un-joueur-aux-sanctions-de-la-dncg-et-de-l-uefa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "011a2a1221d2509a",
-    "title": "Coupe de France : US Castanet - OM : les compos probables",
-    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
-    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
-    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'US Castanet (N2) et l'OM, programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-les-compos-probables-549770.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-us-castanet-om-les-compos-probables-549770.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=011a2a1221d2509a",
-    "published": "2026-12-20T07:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820155435-9343.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260820155435-9343.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c17dfb812f9ce073",
-    "title": "Coupe de France : OL - AS Nancy-Lorraine : les compos probables",
-    "summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "summary_short": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "content": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "paragraphs": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre."
-    ],
-    "key_points": [
-      "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre."
-    ],
-    "telegram_summary": "Découvrez les compositions probables du 32ème de finale de Coupe de France entre l'OL et l'AS Nancy-Lorraine (L2), programmé ce dimanche 20 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-ol-as-nancy-lorraine-les-compos-probables-549769.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-ol-as-nancy-lorraine-les-compos-probables-549769.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c17dfb812f9ce073",
-    "published": "2026-12-20T07:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261125144519-7808.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261125144519-7808.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
