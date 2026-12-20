@@ -1,0 +1,52 @@
+name: Telegram - Guide de Noël uniquement (20 décembre)
+run-name: "Guide de Noël · diffusion ponctuelle à 444 F CFA"
+
+on:
+  push:
+    branches: ['campaign/telegram-guide-noel-20261220']
+    paths: ['.github/workflows/telegram-guide-noel-20261220.yml']
+
+permissions:
+  contents: read
+
+concurrency:
+  group: telegram-folder-mrxpronos-f-daily
+  cancel-in-progress: false
+
+jobs:
+  ebook-only:
+    if: github.event.before == 'fc5a63d7a90d38de3739a40fae87e2cf05ab0cc9' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            scripts/telegram_guide_noel_20261220.py
+            scripts/send_cinema_ebook_and_folder.py
+            scripts/publish_ebook_campaign_test.py
+            scripts/telegram_ebook_offer.py
+            scripts/send_telegram_folder_promo_test.py
+            scripts/telegram_test_guard.py
+            assets/marketing/telegram-ebook-2026-12/affiche-promo-444-fcfa.jpg
+            assets/telegram/mrxpronos_f_folder_promo.jpg
+          sparse-checkout-cone-mode: false
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Installer Requests
+        run: python -m pip install --disable-pip-version-check 'requests>=2.31,<3'
+      - name: Vérifier le guide et le bouton sans publier
+        run: |
+          python -m py_compile scripts/telegram_guide_noel_20261220.py
+          python scripts/send_cinema_ebook_and_folder.py --check
+          python scripts/publish_ebook_campaign_test.py --dry-run
+      - name: Diffuser uniquement le guide aux chaînes cinéma autorisées, sans doublon
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+          PYTHONUNBUFFERED: '1'
+        run: python scripts/telegram_guide_noel_20261220.py
