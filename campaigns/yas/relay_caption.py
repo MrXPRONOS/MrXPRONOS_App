@@ -63,12 +63,52 @@ def check():
     return src["id"], snap, item
 
 
+def apply_caption(source, initial):
+    for attempt in range(16):
+        before = read("manager_lease")
+        if json.loads(before)["until"] <= time.time()*1000:
+            break
+        if attempt == 15:
+            raise SystemExit("YAS_BUSY")
+        time.sleep(2)
+    lock = json.dumps({"token": str(uuid4()), "until": int(time.time()*1000)+600000}, separators=(",", ":"))
+    lease(before, lock)
+    try:
+        active()
+        snap, meta, (item, button, card) = routing(source)
+        require(snap == initial and item.get("relay_source") and card is not None, "CAMPAIGN_CHANGED")
+        require(item["unique"] == card["photo"]["unique"] and item["file"] == card["photo"]["file"]
+                and button == {"text": BUTTON, "url": GUIDE} and card["button"] == BUTTON, "POSTER_CHANGED")
+        item.update(raw=CAPTION, caption_entities=ENTITIES)
+        card.update(caption=CAPTION, caption_entities=ENTITIES)
+        stamp = datetime.now(timezone.utc).isoformat(timespec="milliseconds").replace("+00:00", "Z")
+        meta["content_revision"] = str(uuid4())
+        meta["updated_at"] = stamp
+        meta["audit"] = (meta.get("audit") or [])[-99:] + [{"at": stamp, "changes": ["content_revision"]}]
+        rows = [{"key": k, "value": json.dumps(v, ensure_ascii=False, separators=(",", ":"))}
+                for k, v in snap.items()]
+        require(len(rows) == 3 and read("manager_lease") == lock, "LOCK_LOST")
+        saved = db({"on_conflict": "key", "select": "key"}, "POST", rows)
+        require({r["key"] for r in saved} == set(snap), "SAVE_UNCERTAIN")
+        after, state, (live, cta, saved_card) = routing(source)
+        require(after == snap and live["raw"] == saved_card["caption"] == CAPTION
+                and live["caption_entities"] == saved_card["caption_entities"] == ENTITIES
+                and cta == button and state["status"] == "active", "RECEIPT_UNCERTAIN")
+        print("YAS_PRODUCTION_VERIFIED caption styles photo button schedule targets")
+    finally:
+        lease(lock, '{"token":"","until":0}')
+
+
 if __name__ == "__main__":
     try:
         require(os.environ.get("GITHUB_RUN_ATTEMPT") == "1" and
                 os.environ.get("GITHUB_REF") == "refs/heads/campaign/yas-relay-20261221", "SCOPE")
         source, initial, item = check()
-        require(sys.argv[1:] == ["--preview"], "ACTION")
-        preview(item)
+        if sys.argv[1:] == ["--preview"]:
+            preview(item)
+        elif sys.argv[1:] == ["--apply"]:
+            apply_caption(source, initial)
+        else:
+            raise SystemExit("YAS_ACTION")
     except Exception as exc:
         raise SystemExit("YAS_STOP " + type(exc).__name__) from None

@@ -1,0 +1,34 @@
+name: Yas - Activer la légende du relais 7198
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-caption-production.yml']
+permissions:
+  contents: read
+concurrency:
+  group: yas-relay-7198
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.event.before == 'ec7e2c19c38ae6cabbecd7ea2e7f2489b71ce660' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            campaigns/yas/assets/affiche-relais.png
+            campaigns/yas/relay_release.py
+            campaigns/yas/relay_caption.py
+      - name: Vérifier l’image approuvée
+        run: |
+          test "$(git hash-object campaigns/yas/assets/affiche-relais.png)" = "debce9240bab5ce45881ed301ff3a342716d4a55"
+          python3 -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Appliquer la légende vérifiée au seul relais Yas
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 campaigns/yas/relay_caption.py --apply
