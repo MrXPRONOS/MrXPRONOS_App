@@ -1,0 +1,34 @@
+name: Yas - Vérifier la légende sur l’aperçu existant
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-caption-preview.yml']
+permissions:
+  contents: read
+concurrency:
+  group: yas-relay-7198
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.event.before == 'b5a485c95de255a38fb464c65c2b97cebd567fea' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            campaigns/yas/assets/affiche-relais.png
+            campaigns/yas/relay_release.py
+            campaigns/yas/relay_caption.py
+      - name: Vérifier l’image approuvée
+        run: |
+          test "$(git hash-object campaigns/yas/assets/affiche-relais.png)" = "debce9240bab5ce45881ed301ff3a342716d4a55"
+          python3 -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Mettre en forme le message de test 1824
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 campaigns/yas/relay_caption.py --preview
