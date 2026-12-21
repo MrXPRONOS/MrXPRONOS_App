@@ -1,4 +1,4 @@
-name: Yas - Activer les styles Telegram des légendes de relais
+name: Yas - Conserver le bouton bleu lors de la réutilisation de la fiche
 on:
   push:
     branches: ['campaign/yas-relay-20261221']
@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   renderer:
-    if: github.event.before == 'a17bf570b11b9273091a2dc8f26a816f7a174905' && github.run_attempt == '1'
+    if: github.event.before == 'df71b2095b1f696bed241ca7b74a85906cac0840' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -59,7 +59,7 @@ jobs:
             done
             return "$result"
           }
-          if ! compare_live 15bc4d8233e214817c11ea66dfd6f8290d0b5af3; then
+          if ! compare_live df71b2095b1f696bed241ca7b74a85906cac0840; then
             echo YAS_PRODUCTION_CHANGED
             exit 1
           fi
