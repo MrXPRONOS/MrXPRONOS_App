@@ -230,7 +230,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -359,7 +359,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -490,7 +490,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -713,6 +713,213 @@
     "quality_score": 82
   },
   {
+    "slug": "226ca5984c989634",
+    "title": "OM : Genesio dévoile les grandes annonces d'Hojbjerg et Aguerd pour le mercato",
+    "summary": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio a fait un gros point mercato.",
+    "summary_short": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio a fait un gros point mercato.",
+    "content": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio a fait un gros point mercato.",
+    "paragraphs": [
+      "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio a fait un gros point mercato."
+    ],
+    "key_points": [
+      "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio a fait un gros point mercato."
+    ],
+    "telegram_summary": "Après la qualification de l'OM en 16e de finale de la Coupe de France, Bruno Genesio a fait un gros point mercato.",
+    "link": "https://www.onzemondial.com/ligue-1/om-genesio-devoile-les-grandes-annonces-dhojbjerg-et-aguerd-pour-le-mercato-1016554",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-genesio-devoile-les-grandes-annonces-dhojbjerg-et-aguerd-pour-le-mercato-1016554",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=226ca5984c989634",
+    "published": "2026-12-21T07:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016554/412927/1200-L-om-genesio-dvoile-les-grandes-annonces-d-hojbjerg-et-aguerd-pour-le-mercato.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016554/412927/1200-L-om-genesio-dvoile-les-grandes-annonces-d-hojbjerg-et-aguerd-pour-le-mercato.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "60689ab0d4df0f46",
+    "title": "Netflix, Amazon, Apple: les plateformes de streaming à la conquête du sport",
+    "summary": "Netflix a remporté les droits de diffusion aux États-Unis des Coupes du monde de football 2030 et 2034, pour un montant estimé entre 3,5 et 4 milliards de dollars.",
+    "summary_short": "Netflix a remporté les droits de diffusion aux États-Unis des Coupes du monde de football 2030 et 2034, pour un montant estimé entre 3,5 et 4 milliards de dollars.",
+    "content": "Netflix a remporté les droits de diffusion aux États-Unis des Coupes du monde de football 2030 et 2034, pour un montant estimé entre 3,5 et 4 milliards de dollars. Une acquisition spectaculaire qui illustre une tendance de fond : les plateformes de streaming investissent de plus en plus dans le sport en direct pour attirer des abonnés, fidéliser leur clientèle et développer leurs recettes publicitaires. Une stratégie qui bouscule les diffuseurs traditionnels.",
+    "paragraphs": [
+      "Netflix a remporté les droits de diffusion aux États-Unis des Coupes du monde de football 2030 et 2034, pour un montant estimé entre 3,5 et 4 milliards de dollars. Une acquisition spectaculaire qui illustre une tendance de fond : les plateformes de streaming investissent de plus en plus dans le sport en direct pour attirer des abonnés, fidéliser leur clientèle et développer leurs recettes publicitaires.",
+      "Une stratégie qui bouscule les diffuseurs traditionnels."
+    ],
+    "key_points": [
+      "Netflix a remporté les droits de diffusion aux États-Unis des Coupes du monde de football 2030 et 2034, pour un montant estimé entre 3,5 et 4 milliards de dollars.",
+      "Une acquisition spectaculaire qui illustre une tendance de fond : les plateformes de streaming investissent de plus en plus dans le sport en direct pour attirer des abonnés, fidéliser leur clientèle et développer leurs recettes publicitaires.",
+      "Une stratégie qui bouscule les diffuseurs traditionnels."
+    ],
+    "telegram_summary": "Netflix a remporté les droits de diffusion aux États-Unis des Coupes du monde de football 2030 et 2034, pour un montant estimé entre 3,5 et 4 milliards de dollars.",
+    "link": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261221-netflix-amazon-apple-plateformes-streaming-conqu%C3%AAte-sport-foot",
+    "source_url": "https://www.rfi.fr/fr/podcasts/aujourd-hui-l-%C3%A9conomie/20261221-netflix-amazon-apple-plateformes-streaming-conqu%C3%AAte-sport-foot",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60689ab0d4df0f46",
+    "published": "2026-12-21T07:25:48+00:00",
+    "image": "https://s.rfi.fr/media/display/de953fe4-5405-11ee-987d-005056a90284/w:1024/p:16x9/GettyImages-1479726965.jpg",
+    "source_image": "https://s.rfi.fr/media/display/de953fe4-5405-11ee-987d-005056a90284/w:1024/p:16x9/GettyImages-1479726965.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "b5f1202f340ce354",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge with today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5dj11e8xxxro?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b5f1202f340ce354",
+    "published": "2026-12-21T07:18:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f70e57406a2d9cf3",
+    "title": "Stade Rennais : Estéban Lepaul conquis par les premiers pas de Walid Regragui",
+    "summary": "Estéban Lepaul a dit tout le bien qu'il pensait de Walid Regragui.",
+    "summary_short": "Estéban Lepaul a dit tout le bien qu'il pensait de Walid Regragui.",
+    "content": "Estéban Lepaul a dit tout le bien qu'il pensait de Walid Regragui.",
+    "paragraphs": [
+      "Estéban Lepaul a dit tout le bien qu'il pensait de Walid Regragui."
+    ],
+    "key_points": [
+      "Estéban Lepaul a dit tout le bien qu'il pensait de Walid Regragui."
+    ],
+    "telegram_summary": "Estéban Lepaul a dit tout le bien qu'il pensait de Walid Regragui.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-esteban-lepaul-conquis-par-les-premiers-pas-de-walid-regragui-549879.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-esteban-lepaul-conquis-par-les-premiers-pas-de-walid-regragui-549879.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f70e57406a2d9cf3",
+    "published": "2026-12-21T07:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261213183448-8942.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261213183448-8942.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ec610661ce45a7ea",
+    "title": "Lionel Messi a régalé tout le monde pour son retour en Argentine !",
+    "summary": "De retour en Argentine à l’occasion du jubilé de son ami Carlos Tevez, Lionel Messi a volé la vedette lors de cette soirée avec un triplé et plusieurs scènes marquantes à la Bombonera.",
+    "summary_short": "De retour en Argentine à l’occasion du jubilé de son ami Carlos Tevez, Lionel Messi a volé la vedette lors de cette soirée avec un triplé et plusieurs scènes marquantes à la Bombonera.",
+    "content": "De retour en Argentine à l’occasion du jubilé de son ami Carlos Tevez, Lionel Messi a volé la vedette lors de cette soirée avec un triplé et plusieurs scènes marquantes à la Bombonera. Plus de deux (…)",
+    "paragraphs": [
+      "De retour en Argentine à l’occasion du jubilé de son ami Carlos Tevez, Lionel Messi a volé la vedette lors de cette soirée avec un triplé et plusieurs scènes marquantes à la Bombonera. Plus de deux (…)"
+    ],
+    "key_points": [
+      "De retour en Argentine à l’occasion du jubilé de son ami Carlos Tevez, Lionel Messi a volé la vedette lors de cette soirée avec un triplé et plusieurs scènes marquantes à la Bombonera."
+    ],
+    "telegram_summary": "De retour en Argentine à l’occasion du jubilé de son ami Carlos Tevez, Lionel Messi a volé la vedette lors de cette soirée avec un triplé et plusieurs scènes marquantes à la Bombonera.",
+    "link": "https://www.footmercato.net/a6677869117248202380-lionel-messi-a-regale-tout-le-monde-pour-son-retour-en-argentine",
+    "source_url": "https://www.footmercato.net/a6677869117248202380-lionel-messi-a-regale-tout-le-monde-pour-son-retour-en-argentine",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec610661ce45a7ea",
+    "published": "2026-12-21T07:13:25+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lionel-messi-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c581b1e9a5278971",
+    "title": "Rennes : le grand objectif d’Estéban Lepaul pour 2027",
+    "summary": "En inscrivant un triplé ce dimanche en 32es de finale de Coupe de France face à Sablé-sur-Sarthe, Estéban Lepaul s’est adjugé la deuxième place du classement des meilleurs buteurs français en 2026 (…)",
+    "summary_short": "En inscrivant un triplé ce dimanche en 32es de finale de Coupe de France face à Sablé-sur-Sarthe, Estéban Lepaul s’est adjugé la deuxième place du classement des meilleurs buteurs français en 2026 (…)",
+    "content": "En inscrivant un triplé ce dimanche en 32es de finale de Coupe de France face à Sablé-sur-Sarthe, Estéban Lepaul s’est adjugé la deuxième place du classement des meilleurs buteurs français en 2026 (…)",
+    "paragraphs": [
+      "En inscrivant un triplé ce dimanche en 32es de finale de Coupe de France face à Sablé-sur-Sarthe, Estéban Lepaul s’est adjugé la deuxième place du classement des meilleurs buteurs français en 2026 (…)"
+    ],
+    "key_points": [
+      "En inscrivant un triplé ce dimanche en 32es de finale de Coupe de France face à Sablé-sur-Sarthe, Estéban Lepaul s’est adjugé la deuxième place du classement des meilleurs buteurs français en 2026 (…)"
+    ],
+    "telegram_summary": "En inscrivant un triplé ce dimanche en 32es de finale de Coupe de France face à Sablé-sur-Sarthe, Estéban Lepaul s’est adjugé la deuxième place du classement des meilleurs buteurs français en 2026 (…)",
+    "link": "https://www.footmercato.net/a3089939026717903570-rennes-le-grand-objectif-desteban-lepaul-pour-2027",
+    "source_url": "https://www.footmercato.net/a3089939026717903570-rennes-le-grand-objectif-desteban-lepaul-pour-2027",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c581b1e9a5278971",
+    "published": "2026-12-21T07:11:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lepaul-6a8be158c4c28.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lepaul-6a8be158c4c28.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "836c57296ef53e64",
     "title": "Une adolescente iranienne entre sans voile sur un terrain de foot en plein match",
     "summary": "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux.",
@@ -800,7 +1007,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1170,7 +1377,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1265,7 +1472,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1328,7 +1535,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1525,7 +1732,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1622,7 +1829,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1784,7 +1991,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1847,7 +2054,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1911,7 +2118,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2007,7 +2214,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2236,243 +2443,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+      "checked_at": "2026-12-21T07:41:27.631929+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "062d25ba2f77e637",
-    "title": "\"L'une des périodes les plus chargées de ma vie\", Erling Haaland avoue être à bout de souffle !",
-    "summary": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
-    "summary_short": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
-    "content": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
-    "paragraphs": [
-      "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année."
-    ],
-    "key_points": [
-      "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année."
-    ],
-    "telegram_summary": "Encore buteur face à Hull City, Erling Haaland s'est confié sur son état de santé à l'approche de la fin de l'année.",
-    "link": "https://www.onzemondial.com/premier-league/lune-des-periodes-les-plus-chargees-de-ma-vie-erling-haaland-avoue-etre-a-bout-de-souffle-1016500",
-    "source_url": "https://www.onzemondial.com/premier-league/lune-des-periodes-les-plus-chargees-de-ma-vie-erling-haaland-avoue-etre-a-bout-de-souffle-1016500",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=062d25ba2f77e637",
-    "published": "2026-12-20T21:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016500/412914/1200-L-l-une-des-priodes-les-plus-charges-de-ma-vie-erling-haaland-avoue-tre-bout-de-souffle.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016500/412914/1200-L-l-une-des-priodes-les-plus-charges-de-ma-vie-erling-haaland-avoue-tre-bout-de-souffle.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3e42fd3a8036848b",
-    "title": "Mamelodi Sundonws : l’attaquant Arthur Sales hospitalisé en soins intensifs",
-    "summary": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
-    "summary_short": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
-    "content": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
-    "paragraphs": [
-      "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)"
-    ],
-    "key_points": [
-      "L’inquiétude est immense autour d’Arthur Sales.",
-      "L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)"
-    ],
-    "telegram_summary": "L’inquiétude est immense autour d’Arthur Sales. L’attaquant brésilien de 24 ans, qui évolue aux Mamelodi Sundowns, en Afrique du Sud, a été transporté d’urgence à l’hôpital après une grave blessure à (…)",
-    "link": "https://www.footmercato.net/a7068865372274908861-mamelodi-sundonws-lattaquant-arthur-sales-hospitalise-en-soins-intensifs-apres-une-grave-blessure",
-    "source_url": "https://www.footmercato.net/a7068865372274908861-mamelodi-sundonws-lattaquant-arthur-sales-hospitalise-en-soins-intensifs-apres-une-grave-blessure",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e42fd3a8036848b",
-    "published": "2026-12-20T21:17:47+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532034-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine532034-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "64afc7e8cbbd1228",
-    "title": "OM : Un collectif d'avocats prépare une action en justice pour contester les sanctions de l'UEFA",
-    "summary": "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA.",
-    "summary_short": "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA.",
-    "content": "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA.",
-    "paragraphs": [
-      "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA."
-    ],
-    "key_points": [
-      "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA."
-    ],
-    "telegram_summary": "Initié par Gérard Blanc, un collectif a l'intention de former un recours devant les tribunaux de Paris et de Marseille dans l'objectif de contester les sanctions de l'UEFA.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-un-collectif-d-avocats-prepare-une-action-en-justice-pour-contester-les-sanctions-de-l-uefa-549858.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-un-collectif-d-avocats-prepare-une-action-en-justice-pour-contester-les-sanctions-de-l-uefa-549858.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=64afc7e8cbbd1228",
-    "published": "2026-12-20T21:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2020/une/ldc-20200422112943-6664.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2020/une/ldc-20200422112943-6664.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a8fe180bae860fd9",
-    "title": "Man Utd hit rock bottom but Pochettino sure 'disaster' only temporary",
-    "summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
-    "summary_short": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
-    "content": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
-    "paragraphs": [
-      "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
-    ],
-    "key_points": [
-      "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936."
-    ],
-    "telegram_summary": "Head coach Mauricio Pochettino and skipper Bruno Fernandes are convinced Manchester United will not be relegated even though they will spend Christmas Day bottom of the top flight for the first time since 1936.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj200r4ev26po?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8fe180bae860fd9",
-    "published": "2026-12-20T21:04:39+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1ec/live/5e982930-fcb0-11f1-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50840730",
-      "url": "https://www.espn.com/video/clip/_/id/50840730/bottom-christmas-disaster-man-united",
-      "published": "2026-12-20T21:22:24Z",
-      "score": 0.333,
-      "matched_terms": [
-        "bottom",
-        "disaster",
-        "pochettino"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-21T07:10:05.173877+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "9bbfc0f8deeddf23",
-    "title": "La contre-attaque judiciaire des supporters de l'OM qui veulent faire plier l'UEFA !",
-    "summary": "Après la grosse sanction de l'UEFA envers l'OM, les supporters ont décidé de porter l'affaire devant la justice.",
-    "summary_short": "Après la grosse sanction de l'UEFA envers l'OM, les supporters ont décidé de porter l'affaire devant la justice.",
-    "content": "Après la grosse sanction de l'UEFA envers l'OM, les supporters ont décidé de porter l'affaire devant la justice.",
-    "paragraphs": [
-      "Après la grosse sanction de l'UEFA envers l'OM, les supporters ont décidé de porter l'affaire devant la justice."
-    ],
-    "key_points": [
-      "Après la grosse sanction de l'UEFA envers l'OM, les supporters ont décidé de porter l'affaire devant la justice."
-    ],
-    "telegram_summary": "Après la grosse sanction de l'UEFA envers l'OM, les supporters ont décidé de porter l'affaire devant la justice.",
-    "link": "https://www.onzemondial.com/europa-league/la-contre-attaque-judiciaire-des-supporters-de-lom-qui-veulent-faire-plier-luefa-1016531",
-    "source_url": "https://www.onzemondial.com/europa-league/la-contre-attaque-judiciaire-des-supporters-de-lom-qui-veulent-faire-plier-luefa-1016531",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9bbfc0f8deeddf23",
-    "published": "2026-12-20T21:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016531/412922/1200-L-la-contre-attaque-judiciaire-des-supporters-de-l-om-qui-veulent-faire-plier-l-uefa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016531/412922/1200-L-la-contre-attaque-judiciaire-des-supporters-de-l-om-qui-veulent-faire-plier-l-uefa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "deb95ee3cc943dd4",
-    "title": "PSG : un dirigeant sort du silence dans l’affaire de l’armée numérique",
-    "summary": "Le Paris Saint-Germain a été mis en examen en tant que personne morale dans le cadre de l’affaire des « barbouzeries ». À l’issue de l’audition de son directeur général, Victoriano Melero, le 3 (…)",
-    "summary_short": "Le Paris Saint-Germain a été mis en examen en tant que personne morale dans le cadre de l’affaire des « barbouzeries ». À l’issue de l’audition de son directeur général, Victoriano Melero, le 3 (…)",
-    "content": "Le Paris Saint-Germain a été mis en examen en tant que personne morale dans le cadre de l’affaire des « barbouzeries ». À l’issue de l’audition de son directeur général, Victoriano Melero, le 3 (…)",
-    "paragraphs": [
-      "Le Paris Saint-Germain a été mis en examen en tant que personne morale dans le cadre de l’affaire des « barbouzeries ». À l’issue de l’audition de son directeur général, Victoriano Melero, le 3 (…)"
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain a été mis en examen en tant que personne morale dans le cadre de l’affaire des « barbouzeries ».",
-      "À l’issue de l’audition de son directeur général, Victoriano Melero, le 3 (…)"
-    ],
-    "telegram_summary": "Le Paris Saint-Germain a été mis en examen en tant que personne morale dans le cadre de l’affaire des « barbouzeries ». À l’issue de l’audition de son directeur général, Victoriano Melero, le 3 (…)",
-    "link": "https://www.footmercato.net/a8403908484183620293-psg-un-dirigeant-sort-du-silence-dans-laffaire-de-larmee-numerique",
-    "source_url": "https://www.footmercato.net/a8403908484183620293-psg-un-dirigeant-sort-du-silence-dans-laffaire-de-larmee-numerique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=deb95ee3cc943dd4",
-    "published": "2026-12-20T21:00:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree245454-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree245454-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
