@@ -230,7 +230,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -394,7 +394,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -525,7 +525,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -748,6 +748,74 @@
     "quality_score": 82
   },
   {
+    "slug": "97849aa3a7472464",
+    "title": "Match ce soir : A quelle heure et sur quelle chaîne voir les matchs de foot du jour (21/12/2026) ?",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-21-12-2026-549878.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-21-12-2026-549878.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97849aa3a7472464",
+    "published": "2026-12-21T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "03ced98b13a7fdc5",
+    "title": "OM : qualif' en Coupe de France, Ligue Europa, Ligue 1... Genesio fait le point sur l'année 2026 !",
+    "summary": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
+    "summary_short": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
+    "content": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
+    "paragraphs": [
+      "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !"
+    ],
+    "key_points": [
+      "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !"
+    ],
+    "telegram_summary": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
+    "link": "https://www.onzemondial.com/coupe-de-france/om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-lannee-2026-1016502",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-lannee-2026-1016502",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=03ced98b13a7fdc5",
+    "published": "2026-12-21T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016502/412915/1200-L-om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-l-anne-2026.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016502/412915/1200-L-om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-l-anne-2026.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "3a3d65b76ed7d047",
     "title": "Barça : Raphinha en avance sur Messi, les chiffres dingues du Brésilien",
     "summary": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
@@ -903,7 +971,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -998,7 +1066,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1061,7 +1129,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1258,7 +1326,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1355,7 +1423,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1517,7 +1585,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1580,7 +1648,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1644,7 +1712,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1740,7 +1808,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1969,7 +2037,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2131,7 +2199,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:40:40.344782+00:00"
+      "checked_at": "2026-12-21T06:10:42.909866+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2379,74 +2447,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "047c1a25a0ff25a4",
-    "title": "Stade Rennais : La première réaction de Walid Regragui après ses débuts réussis en Coupe de France",
-    "summary": "La réaction de Walid Regragui après la qualification du Stade Rennais.",
-    "summary_short": "La réaction de Walid Regragui après la qualification du Stade Rennais.",
-    "content": "La réaction de Walid Regragui après la qualification du Stade Rennais.",
-    "paragraphs": [
-      "La réaction de Walid Regragui après la qualification du Stade Rennais."
-    ],
-    "key_points": [
-      "La réaction de Walid Regragui après la qualification du Stade Rennais."
-    ],
-    "telegram_summary": "La réaction de Walid Regragui après la qualification du Stade Rennais.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-la-premiere-reaction-de-walid-regragui-apres-ses-debuts-reussis-en-coupe-de-france-549850.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-la-premiere-reaction-de-walid-regragui-apres-ses-debuts-reussis-en-coupe-de-france-549850.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=047c1a25a0ff25a4",
-    "published": "2026-12-20T20:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261215145526-8062.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261215145526-8062.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "4fbe1c9743b4c8a2",
-    "title": "Lyon s’en sort après une fin de match folle en Coupe de France",
-    "summary": "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but. Lyon évite le pire et sera au rendez-vous des 16es de finale.",
-    "summary_short": "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but. Lyon évite le pire et sera au rendez-vous des 16es de finale.",
-    "content": "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but. Lyon évite le pire et sera au rendez-vous des 16es de finale.",
-    "paragraphs": [
-      "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but. Lyon évite le pire et sera au rendez-vous des 16es de finale."
-    ],
-    "key_points": [
-      "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but.",
-      "Lyon évite le pire et sera au rendez-vous des 16es de finale."
-    ],
-    "telegram_summary": "L’OL a vu Nancy revenir dans le temps additionnel, avant de s’imposer lors de la séance de tirs au but. Lyon évite le pire et sera au rendez-vous des 16es de finale.",
-    "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/lyon-s-en-sort-apres-une-fin-de-match-folle-en-coupe-de-france_8337894.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/lyon-s-en-sort-apres-une-fin-de-match-folle-en-coupe-de-france_8337894.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4fbe1c9743b4c8a2",
-    "published": "2026-12-20T20:16:17+00:00",
-    "image": "https://www.franceinfo.fr/pictures/5aUt1qCmcNklTZ_hfn2fkX2mDNQ/2268x0:4493x3955/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b28377898f59245224824.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/5aUt1qCmcNklTZ_hfn2fkX2mDNQ/2268x0:4493x3955/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/20/6b28377898f59245224824.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
