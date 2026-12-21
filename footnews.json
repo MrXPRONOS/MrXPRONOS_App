@@ -469,7 +469,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T11:40:38.520240+00:00"
+      "checked_at": "2026-12-21T12:10:43.630373+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -635,7 +635,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T11:40:38.520240+00:00"
+      "checked_at": "2026-12-21T12:10:43.630373+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -856,6 +856,241 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "027d9ec75225b643",
+    "title": "I block critics on social media - Kerkez",
+    "summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+    "summary_short": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+    "content": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+    "paragraphs": [
+      "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola."
+    ],
+    "key_points": [
+      "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola."
+    ],
+    "telegram_summary": "Liverpool's Milos Kerkez on dealing with social media criticism, how he is improving as a defender, and life under Andoni Iraola.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6177gn1ppw9o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=027d9ec75225b643",
+    "published": "2026-12-21T12:01:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afda/live/76481e00-fd1e-11f1-adc9-23e6e114da34.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/afda/live/76481e00-fd1e-11f1-adc9-23e6e114da34.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847466",
+      "url": "https://www.espn.com/soccer/story/_/id/50847466/liverpool-milos-kerkez",
+      "published": "2026-12-21T12:00:13Z",
+      "score": 0.364,
+      "matched_terms": [
+        "critics",
+        "kerkez",
+        "media",
+        "social"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Liverpool"
+      ],
+      "athletes": [
+        "Milos Kerkez"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-21T12:10:43.630373+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "63b938981a42c1ac",
+    "title": "De Doha à Côme : l'incroyable marathon loin de ses bases qui attend le PSG entre 2026 et 2027",
+    "summary": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
+    "summary_short": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
+    "content": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
+    "paragraphs": [
+      "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
+    "link": "https://www.onzemondial.com/ligue-1/de-doha-a-come-lincroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027-1016610",
+    "source_url": "https://www.onzemondial.com/ligue-1/de-doha-a-come-lincroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027-1016610",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63b938981a42c1ac",
+    "published": "2026-12-21T12:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016610/412939/1200-L-de-doha-cme-l-incroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016610/412939/1200-L-de-doha-cme-l-incroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5232259b738b2153",
+    "title": "REPORTAGE. \"C'était une piscine !\" : les matchs de foot amateurs reportés à cause des pluies hivernales",
+    "summary": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
+    "summary_short": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
+    "content": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
+    "paragraphs": [
+      "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies."
+    ],
+    "key_points": [
+      "Le changement climatique perturbe de plus en plus la pratique du football amateur.",
+      "Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies."
+    ],
+    "telegram_summary": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
+    "link": "https://www.franceinfo.fr/sports/foot/reportage-c-etait-une-piscine-les-matchs-de-foot-amateurs-reportes-a-cause-des-pluies-hivernales_8338463.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/reportage-c-etait-une-piscine-les-matchs-de-foot-amateurs-reportes-a-cause-des-pluies-hivernales_8338463.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5232259b738b2153",
+    "published": "2026-12-21T11:52:36+00:00",
+    "image": "https://www.franceinfo.fr/pictures/5qOyZrPk-pPZITLOqb8UCeunP_o/0x417:4000x2667/432x243/filters:format(jpg)/2026/12/21/6b2910033fa23516789861.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/5qOyZrPk-pPZITLOqb8UCeunP_o/0x417:4000x2667/432x243/filters:format(jpg)/2026/12/21/6b2910033fa23516789861.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "20d11e5798075bc5",
+    "title": "Marcos Llorente réagit aux sifflets : « j’imagine que ce sont des gens de gauche »",
+    "summary": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
+    "summary_short": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
+    "content": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
+    "paragraphs": [
+      "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)"
+    ],
+    "key_points": [
+      "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)"
+    ],
+    "telegram_summary": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
+    "link": "https://www.footmercato.net/a4325755266667830112-marcos-llorente-reagit-aux-sifflets-jimagine-que-ce-sont-des-gens-de-gauche",
+    "source_url": "https://www.footmercato.net/a4325755266667830112-marcos-llorente-reagit-aux-sifflets-jimagine-que-ce-sont-des-gens-de-gauche",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=20d11e5798075bc5",
+    "published": "2026-12-21T11:47:27+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marcos-llorente-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marcos-llorente-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "ff19e1d56a6d5032",
+    "title": "Ligue Europa : la provocation de l’OM pour défier l’UEFA",
+    "summary": "La sanction de l’UEFA ne passe pas sur la Canebière. Le club phocéen a immédiatement réagi en faisant appel au Tribunal arbitral du sport tandis que les supporters se mobilisent. Mieux, l’OM a même (…)",
+    "summary_short": "La sanction de l’UEFA ne passe pas sur la Canebière. Le club phocéen a immédiatement réagi en faisant appel au Tribunal arbitral du sport tandis que les supporters se mobilisent. Mieux, l’OM a même (…)",
+    "content": "La sanction de l’UEFA ne passe pas sur la Canebière. Le club phocéen a immédiatement réagi en faisant appel au Tribunal arbitral du sport tandis que les supporters se mobilisent. Mieux, l’OM a même (…)",
+    "paragraphs": [
+      "La sanction de l’UEFA ne passe pas sur la Canebière. Le club phocéen a immédiatement réagi en faisant appel au Tribunal arbitral du sport tandis que les supporters se mobilisent. Mieux, l’OM a même (…)"
+    ],
+    "key_points": [
+      "La sanction de l’UEFA ne passe pas sur la Canebière.",
+      "Le club phocéen a immédiatement réagi en faisant appel au Tribunal arbitral du sport tandis que les supporters se mobilisent."
+    ],
+    "telegram_summary": "La sanction de l’UEFA ne passe pas sur la Canebière. Le club phocéen a immédiatement réagi en faisant appel au Tribunal arbitral du sport tandis que les supporters se mobilisent. Mieux, l’OM a même (…)",
+    "link": "https://www.footmercato.net/a2564295237122908746-ligue-europa-la-provocation-de-lom-pour-defier-luefa",
+    "source_url": "https://www.footmercato.net/a2564295237122908746-ligue-europa-la-provocation-de-lom-pour-defier-luefa",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff19e1d56a6d5032",
+    "published": "2026-12-21T11:47:17+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825743-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo825743-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "108aec4db0edad82",
+    "title": "Rennes : Lepaul, à la table des plus grands",
+    "summary": "Franck Haise, Sébastien Tambouret, Walid Regragui : quel que soit l'entraîneur en poste, Estéban Lepaul cartonne. L'attaqu...",
+    "summary_short": "Franck Haise, Sébastien Tambouret, Walid Regragui : quel que soit l'entraîneur en poste, Estéban Lepaul cartonne. L'attaqu...",
+    "content": "Franck Haise, Sébastien Tambouret, Walid Regragui : quel que soit l'entraîneur en poste, Estéban Lepaul cartonne. L'attaqu...",
+    "paragraphs": [
+      "Franck Haise, Sébastien Tambouret, Walid Regragui : quel que soit l'entraîneur en poste, Estéban Lepaul cartonne. L'attaqu..."
+    ],
+    "key_points": [
+      "Franck Haise, Sébastien Tambouret, Walid Regragui : quel que soit l'entraîneur en poste, Estéban Lepaul cartonne."
+    ],
+    "telegram_summary": "Franck Haise, Sébastien Tambouret, Walid Regragui : quel que soit l'entraîneur en poste, Estéban Lepaul cartonne. L'attaqu...",
+    "link": "https://m.maxifoot.fr/football/article-66932.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66932.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=108aec4db0edad82",
+    "published": "2026-12-21T11:44:12+00:00",
+    "image": "https://photo.maxifoot.fr/lepaul-rennes-joie-41.jpg",
+    "source_image": "https://photo.maxifoot.fr/lepaul-rennes-joie-41.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "8a8411d9849b967b",
@@ -1387,7 +1622,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T11:40:38.520240+00:00"
+      "checked_at": "2026-12-21T12:10:43.630373+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1940,239 +2175,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "40f878303665a12c",
-    "title": "Coupe de France : Le Stade Vélodrome pour accueillir US Endoume (R1) - OL ? Le maire de Marseille dit oui !",
-    "summary": "Sur son compte X, Benoît Payan, le maire de Marseille, a tenu à féliciter l'US Endoume, club de Régional 1, pour sa qualification en 16ème de finale de Coupe de France.",
-    "summary_short": "Sur son compte X, Benoît Payan, le maire de Marseille, a tenu à féliciter l'US Endoume, club de Régional 1, pour sa qualification en 16ème de finale de Coupe de France.",
-    "content": "Sur son compte X, Benoît Payan, le maire de Marseille, a tenu à féliciter l'US Endoume, club de Régional 1, pour sa qualification en 16ème de finale de Coupe de France.",
-    "paragraphs": [
-      "Sur son compte X, Benoît Payan, le maire de Marseille, a tenu à féliciter l'US Endoume, club de Régional 1, pour sa qualification en 16ème de finale de Coupe de France."
-    ],
-    "key_points": [
-      "Sur son compte X, Benoît Payan, le maire de Marseille, a tenu à féliciter l'US Endoume, club de Régional 1, pour sa qualification en 16ème de finale de Coupe de France."
-    ],
-    "telegram_summary": "Sur son compte X, Benoît Payan, le maire de Marseille, a tenu à féliciter l'US Endoume, club de Régional 1, pour sa qualification en 16ème de finale de Coupe de France.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-velodrome-pour-accueillir-us-endoume-r1-ol-le-maire-de-marseille-dit-oui-549882.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-le-stade-velodrome-pour-accueillir-us-endoume-r1-ol-le-maire-de-marseille-dit-oui-549882.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=40f878303665a12c",
-    "published": "2026-12-21T08:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143959-3077.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331143959-3077.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c6fe25b73c0a6a43",
-    "title": "Ligue des champions CAF: les Camerounais de la Colombe du Sud encore battus",
-    "summary": "Toujours pas de victoire pour la Colombe du Dja et Lobo en Ligue des Champions pour sa première participation. Les Camerounais se sont inclinés à Yaoundé face aux Orlando Pirates (1-0).",
-    "summary_short": "Toujours pas de victoire pour la Colombe du Dja et Lobo en Ligue des Champions pour sa première participation. Les Camerounais se sont inclinés à Yaoundé face aux Orlando Pirates (1-0).",
-    "content": "Toujours pas de victoire pour la Colombe du Dja et Lobo en Ligue des Champions pour sa première participation. Les Camerounais se sont inclinés à Yaoundé face aux Orlando Pirates (1-0).",
-    "paragraphs": [
-      "Toujours pas de victoire pour la Colombe du Dja et Lobo en Ligue des Champions pour sa première participation. Les Camerounais se sont inclinés à Yaoundé face aux Orlando Pirates (1-0)."
-    ],
-    "key_points": [
-      "Toujours pas de victoire pour la Colombe du Dja et Lobo en Ligue des Champions pour sa première participation.",
-      "Les Camerounais se sont inclinés à Yaoundé face aux Orlando Pirates (1-0)."
-    ],
-    "telegram_summary": "Toujours pas de victoire pour la Colombe du Dja et Lobo en Ligue des Champions pour sa première participation. Les Camerounais se sont inclinés à Yaoundé face aux Orlando Pirates (1-0).",
-    "link": "https://www.rfi.fr/fr/podcasts/journal-des-sports-afrique/20261221-ligue-des-champions-caf-les-camerounais-de-la-colombe-du-sud-encore-battus",
-    "source_url": "https://www.rfi.fr/fr/podcasts/journal-des-sports-afrique/20261221-ligue-des-champions-caf-les-camerounais-de-la-colombe-du-sud-encore-battus",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6fe25b73c0a6a43",
-    "published": "2026-12-21T08:19:16+00:00",
-    "image": "https://s.rfi.fr/media/display/77f9885a-2e5e-11eb-9f58-005056bf87d6/w:1280/p:16x9/journal-des-sports-afrique-1.jpg",
-    "source_image": "https://s.rfi.fr/media/display/77f9885a-2e5e-11eb-9f58-005056bf87d6/w:1280/p:16x9/journal-des-sports-afrique-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "7a3fd82025e0ced9",
-    "title": "Lille : mécontent, Giroud a confronté Ancelotti !",
-    "summary": "Remplaçant ces deux derniers mois, l'avant-centre de Lille Olivier Giroud a mal vécu la gestion de son entraîneur Davide Ancel...",
-    "summary_short": "Remplaçant ces deux derniers mois, l'avant-centre de Lille Olivier Giroud a mal vécu la gestion de son entraîneur Davide Ancel...",
-    "content": "Remplaçant ces deux derniers mois, l'avant-centre de Lille Olivier Giroud a mal vécu la gestion de son entraîneur Davide Ancel...",
-    "paragraphs": [
-      "Remplaçant ces deux derniers mois, l'avant-centre de Lille Olivier Giroud a mal vécu la gestion de son entraîneur Davide Ancel..."
-    ],
-    "key_points": [
-      "Remplaçant ces deux derniers mois, l'avant-centre de Lille Olivier Giroud a mal vécu la gestion de son entraîneur Davide Ancel..."
-    ],
-    "telegram_summary": "Remplaçant ces deux derniers mois, l'avant-centre de Lille Olivier Giroud a mal vécu la gestion de son entraîneur Davide Ancel...",
-    "link": "https://m.maxifoot.fr/football/article-66929.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66929.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7a3fd82025e0ced9",
-    "published": "2026-12-21T08:17:30+00:00",
-    "image": "https://photo.maxifoot.fr/giroud-lille-111.jpg",
-    "source_image": "https://photo.maxifoot.fr/giroud-lille-111.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "5789238bba13ce0f",
-    "title": "Handball: les Françaises championnes d'Europe pour la deuxième fois",
-    "summary": "Tombeuses de l'Allemagne en finale (28-18), les Bleues ont remporté l'Euro de handball en Pologne.",
-    "summary_short": "Tombeuses de l'Allemagne en finale (28-18), les Bleues ont remporté l'Euro de handball en Pologne.",
-    "content": "Tombeuses de l'Allemagne en finale (28-18), les Bleues ont remporté l'Euro de handball en Pologne.",
-    "paragraphs": [
-      "Tombeuses de l'Allemagne en finale (28-18), les Bleues ont remporté l'Euro de handball en Pologne."
-    ],
-    "key_points": [
-      "Tombeuses de l'Allemagne en finale (28-18), les Bleues ont remporté l'Euro de handball en Pologne."
-    ],
-    "telegram_summary": "Tombeuses de l'Allemagne en finale (28-18), les Bleues ont remporté l'Euro de handball en Pologne.",
-    "link": "https://www.rfi.fr/fr/podcasts/journal-des-sports/20261221-handball-les-fran%C3%A7aises-championnes-d-europe-pour-la-deuxi%C3%A8me-fois",
-    "source_url": "https://www.rfi.fr/fr/podcasts/journal-des-sports/20261221-handball-les-fran%C3%A7aises-championnes-d-europe-pour-la-deuxi%C3%A8me-fois",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5789238bba13ce0f",
-    "published": "2026-12-21T08:16:44+00:00",
-    "image": "https://s.rfi.fr/media/display/e5b73216-fc9d-11f1-bea3-dda51d11c6f2/w:1024/p:16x9/AP26354636859477.jpg",
-    "source_image": "https://s.rfi.fr/media/display/e5b73216-fc9d-11f1-bea3-dda51d11c6f2/w:1024/p:16x9/AP26354636859477.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "387b33dc6e3395e2",
-    "title": "OM : sanctionné par l’UEFA, un collectif marseillais saisit la justice",
-    "summary": "La riposte face aux lourdes sanctions de l’UEFA continue de s’organiser dans la cité phocéenne. Quelques jours après l’annonce d’un recours immédiat de l’OM devant le Tribunal arbitral du sport (TAS), (…)",
-    "summary_short": "La riposte face aux lourdes sanctions de l’UEFA continue de s’organiser dans la cité phocéenne. Quelques jours après l’annonce d’un recours immédiat de l’OM devant le Tribunal arbitral du sport (TAS), (…)",
-    "content": "La riposte face aux lourdes sanctions de l’UEFA continue de s’organiser dans la cité phocéenne. Quelques jours après l’annonce d’un recours immédiat de l’OM devant le Tribunal arbitral du sport (TAS), (…)",
-    "paragraphs": [
-      "La riposte face aux lourdes sanctions de l’UEFA continue de s’organiser dans la cité phocéenne. Quelques jours après l’annonce d’un recours immédiat de l’OM devant le Tribunal arbitral du sport (TAS), (…)"
-    ],
-    "key_points": [
-      "La riposte face aux lourdes sanctions de l’UEFA continue de s’organiser dans la cité phocéenne.",
-      "Quelques jours après l’annonce d’un recours immédiat de l’OM devant le Tribunal arbitral du sport (TAS), (…)"
-    ],
-    "telegram_summary": "La riposte face aux lourdes sanctions de l’UEFA continue de s’organiser dans la cité phocéenne. Quelques jours après l’annonce d’un recours immédiat de l’OM devant le Tribunal arbitral du sport (TAS), (…)",
-    "link": "https://www.footmercato.net/a4656687851336931750-om-sanctionne-par-luefa-un-collectif-marseillais-saisit-la-justice",
-    "source_url": "https://www.footmercato.net/a4656687851336931750-om-sanctionne-par-luefa-un-collectif-marseillais-saisit-la-justice",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=387b33dc6e3395e2",
-    "published": "2026-12-21T08:04:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/supporters-om-69fb0c8b33108.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/supporters-om-69fb0c8b33108.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6c4e7a9ab47287c1",
-    "title": "Real Madrid : \"J'ai autant de Ballons d'Or que toi\", la provocation folle d'un joueur du Barça à Mbappé !",
-    "summary": "Auteur d'un doublé face à la Corogne, Kylian Mbappé a eu un accrochage remarqué avec un ancien du Barça.",
-    "summary_short": "Auteur d'un doublé face à la Corogne, Kylian Mbappé a eu un accrochage remarqué avec un ancien du Barça.",
-    "content": "Auteur d'un doublé face à la Corogne, Kylian Mbappé a eu un accrochage remarqué avec un ancien du Barça.",
-    "paragraphs": [
-      "Auteur d'un doublé face à la Corogne, Kylian Mbappé a eu un accrochage remarqué avec un ancien du Barça."
-    ],
-    "key_points": [
-      "Auteur d'un doublé face à la Corogne, Kylian Mbappé a eu un accrochage remarqué avec un ancien du Barça."
-    ],
-    "telegram_summary": "Auteur d'un doublé face à la Corogne, Kylian Mbappé a eu un accrochage remarqué avec un ancien du Barça.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-jai-autant-de-ballons-dor-que-toi-la-provocation-folle-dun-joueur-du-barca-a-mbappe-1016556",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-jai-autant-de-ballons-dor-que-toi-la-provocation-folle-dun-joueur-du-barca-a-mbappe-1016556",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6c4e7a9ab47287c1",
-    "published": "2026-12-21T07:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016556/412928/1200-L-real-madrid-j-ai-autant-de-ballons-d-or-que-toi-la-provocation-folle-d-un-joueur-du-bara-mbapp.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016556/412928/1200-L-real-madrid-j-ai-autant-de-ballons-d-or-que-toi-la-provocation-folle-d-un-joueur-du-bara-mbapp.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50796709",
-      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
-      "published": "2026-12-16T22:39:14Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "mbappe",
-        "real"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Kylian Mbappé"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-21T11:40:38.520240+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
