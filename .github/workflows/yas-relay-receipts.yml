@@ -1,0 +1,38 @@
+name: Yas - Suivi de l'envoi ponctuel sans nouvelle publication
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-receipts.yml']
+permissions:
+  contents: read
+jobs:
+  receipts:
+    if: github.event.before == '98c11e98080591d68148eb17a0d2b7d943264945' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: campaigns/yas/*.py
+      - run: python3 -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Compter uniquement les confirmations du relais 7198
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          PYTHONPATH=campaigns/yas python3 - <<'PY'
+          from relay_now_20261221 import ident, jobrow, query
+          from relay_release import DB, GUIDE, db, require
+          import json
+          try:
+              match = db({"key":"like.campaign_payload:*","value":"ilike.*"+GUIDE+"*","select":"value","limit":2})
+              require(len(match)==1,"UNIQUE")
+              p=json.loads(match[0]['value'])
+              j=jobrow(ident(p['id']), 'eq.'+str(p['owner_id']))
+              require(j and j["stats"].get("campaign_extra") is True and j["stats"]["campaign_id"]==p["id"],"VERIFY")
+              confirmed=query("receipts",{"job_id":"eq."+ident(p['id']),"stage":"eq.confirmed","select":"stage","limit":101})
+              print("YAS_PROGRESS",len(confirmed),"/",len(j["targets"]),"confirmed, preflight",int(j["stats"].get("preflight_cursor",0)),"processed",int(j["cursor"]),"state",j["state"])
+          except Exception as exc:
+              raise SystemExit('YAS_STATUS_UNAVAILABLE '+type(exc).__name__) from None
+          PY
