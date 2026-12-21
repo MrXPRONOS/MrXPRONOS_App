@@ -55,7 +55,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -306,40 +306,6 @@
     "quality_score": 80
   },
   {
-    "slug": "1ce00cae72a50ee4",
-    "title": "Belgique : Romelu Lukaku ne répond plus à aucun message",
-    "summary": "La retraite internationale récente de Romelu Lukaku continue de faire réagir en Belgique, et les coulisses de ce départ laissent transparaître un certain silence radio. Au micro de RTL, le CEO de (…)",
-    "summary_short": "La retraite internationale récente de Romelu Lukaku continue de faire réagir en Belgique, et les coulisses de ce départ laissent transparaître un certain silence radio. Au micro de RTL, le CEO de (…)",
-    "content": "La retraite internationale récente de Romelu Lukaku continue de faire réagir en Belgique, et les coulisses de ce départ laissent transparaître un certain silence radio. Au micro de RTL, le CEO de (…)",
-    "paragraphs": [
-      "La retraite internationale récente de Romelu Lukaku continue de faire réagir en Belgique, et les coulisses de ce départ laissent transparaître un certain silence radio. Au micro de RTL, le CEO de (…)"
-    ],
-    "key_points": [
-      "La retraite internationale récente de Romelu Lukaku continue de faire réagir en Belgique, et les coulisses de ce départ laissent transparaître un certain silence radio."
-    ],
-    "telegram_summary": "La retraite internationale récente de Romelu Lukaku continue de faire réagir en Belgique, et les coulisses de ce départ laissent transparaître un certain silence radio. Au micro de RTL, le CEO de (…)",
-    "link": "https://www.footmercato.net/a601284465653204433-belgique-romelu-lukaku-ne-repond-plus-a-aucun-message",
-    "source_url": "https://www.footmercato.net/a601284465653204433-belgique-romelu-lukaku-ne-repond-plus-a-aucun-message",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ce00cae72a50ee4",
-    "published": "2026-12-21T12:19:48+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/romelu-lukaku-2223-wm.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/romelu-lukaku-2223-wm.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "87fbe8c427946ed1",
     "title": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
     "summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
@@ -428,7 +394,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -594,7 +560,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -708,6 +674,237 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "3e4a4a4d2182c81a",
+    "title": "Le FC Barcelone baigne dans un nouveau scandale impliquant la famille de Lionel Messi",
+    "summary": "Le FC Barcelone est visé par une plainte pour fraude fiscale présumée, tout comme plusieurs anciens dirigeants et Rodrigo Messi, le frère de Lionel. Au cœur du dossier, 2,7 millions d’euros de (…)",
+    "summary_short": "Le FC Barcelone est visé par une plainte pour fraude fiscale présumée, tout comme plusieurs anciens dirigeants et Rodrigo Messi, le frère de Lionel. Au cœur du dossier, 2,7 millions d’euros de (…)",
+    "content": "Le FC Barcelone est visé par une plainte pour fraude fiscale présumée, tout comme plusieurs anciens dirigeants et Rodrigo Messi, le frère de Lionel. Au cœur du dossier, 2,7 millions d’euros de (…)",
+    "paragraphs": [
+      "Le FC Barcelone est visé par une plainte pour fraude fiscale présumée, tout comme plusieurs anciens dirigeants et Rodrigo Messi, le frère de Lionel. Au cœur du dossier, 2,7 millions d’euros de (…)"
+    ],
+    "key_points": [
+      "Le FC Barcelone est visé par une plainte pour fraude fiscale présumée, tout comme plusieurs anciens dirigeants et Rodrigo Messi, le frère de Lionel.",
+      "Au cœur du dossier, 2,7 millions d’euros de (…)"
+    ],
+    "telegram_summary": "Le FC Barcelone est visé par une plainte pour fraude fiscale présumée, tout comme plusieurs anciens dirigeants et Rodrigo Messi, le frère de Lionel. Au cœur du dossier, 2,7 millions d’euros de (…)",
+    "link": "https://www.footmercato.net/a94366381349015867-le-fc-barcelone-baigne-dans-un-nouveau-scandale-impliquant-la-famille-de-lionel-messi",
+    "source_url": "https://www.footmercato.net/a94366381349015867-le-fc-barcelone-baigne-dans-un-nouveau-scandale-impliquant-la-famille-de-lionel-messi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e4a4a4d2182c81a",
+    "published": "2026-12-21T17:05:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/messi-tete-basse.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/messi-tete-basse.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1f62c373fb3ce242",
+    "title": "Bayern : l’harceleur de Joshua Kimmich s’évade de l’hôpital psychiatrique et se présente à son domicile",
+    "summary": "Joshua Kimmich fait face à une situation particulièrement inquiétante. Selon les informations de Bild, un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, se (…)",
+    "summary_short": "Joshua Kimmich fait face à une situation particulièrement inquiétante. Selon les informations de Bild, un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, se (…)",
+    "content": "Joshua Kimmich fait face à une situation particulièrement inquiétante. Selon les informations de Bild, un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, se (…)",
+    "paragraphs": [
+      "Joshua Kimmich fait face à une situation particulièrement inquiétante. Selon les informations de Bild, un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, se (…)"
+    ],
+    "key_points": [
+      "Joshua Kimmich fait face à une situation particulièrement inquiétante.",
+      "Selon les informations de Bild, un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, se (…)"
+    ],
+    "telegram_summary": "Joshua Kimmich fait face à une situation particulièrement inquiétante. Selon les informations de Bild, un homme de 26 ans, déjà connu pour avoir tenté de rencontrer le capitaine du Bayern Munich, se (…)",
+    "link": "https://www.footmercato.net/a2050361292186450234-bayern-lharceleur-de-joshua-kimmich-sevade-de-lhopital-psychiatrique-et-se-presente-a-son-domicile",
+    "source_url": "https://www.footmercato.net/a2050361292186450234-bayern-lharceleur-de-joshua-kimmich-sevade-de-lhopital-psychiatrique-et-se-presente-a-son-domicile",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f62c373fb3ce242",
+    "published": "2026-12-21T17:00:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-2627-g.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joshua-kimmich-2627-g.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50621629",
+      "url": "https://www.espn.com/soccer/story/_/id/50621629/bayern-munich-joshua-kimmich-sent-hair-pull",
+      "published": "2026-11-28T16:36:41Z",
+      "score": 0.231,
+      "matched_terms": [
+        "bayern",
+        "joshua",
+        "kimmich"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Bayern Munich"
+      ],
+      "athletes": [
+        "Joshua Kimmich"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "ce03fd11404f7fa1",
+    "title": "OL : Prix des places en forte hausse, équipe peu séduisante, environnement dangereux... pourquoi le Groupama Stadium se dégarnit de plus en plus ?",
+    "summary": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
+    "summary_short": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
+    "content": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
+    "paragraphs": [
+      "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…"
+    ],
+    "key_points": [
+      "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…"
+    ],
+    "telegram_summary": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-prix-des-places-en-forte-hausse-equipe-peu-seduisante-environnement-dangereux-pourquoi-le-groupama-stadium-se-degarnit-de-plus-en-plus-549927.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-prix-des-places-en-forte-hausse-equipe-peu-seduisante-environnement-dangereux-pourquoi-le-groupama-stadium-se-degarnit-de-plus-en-plus-549927.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce03fd11404f7fa1",
+    "published": "2026-12-21T17:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221171828-4986.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221171828-4986.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "bdd3e5dceeca3e30",
+    "title": "Barça-Real Madrid à l'étranger, un pays pose sa candidature !",
+    "summary": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
+    "summary_short": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
+    "content": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
+    "paragraphs": [
+      "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature."
+    ],
+    "key_points": [
+      "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature."
+    ],
+    "telegram_summary": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
+    "link": "https://www.onzemondial.com/liga/barca-real-madrid-a-letranger-un-pays-pose-sa-candidature-1016601",
+    "source_url": "https://www.onzemondial.com/liga/barca-real-madrid-a-letranger-un-pays-pose-sa-candidature-1016601",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bdd3e5dceeca3e30",
+    "published": "2026-12-21T16:56:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016601/412937/1200-L-bara-real-madrid-l-tranger-un-pays-pose-sa-candidature.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016601/412937/1200-L-bara-real-madrid-l-tranger-un-pays-pose-sa-candidature.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "4147dbb916ca27a8",
+    "title": "Le Barça et Kvaratskhelia vont se rencontrer en janvier !",
+    "summary": "Non, le FC Barcelone ne compte pas déloger Khvicha Kvaratskhelia du Paris Saint-Germain. Mais dans la famille du virevoltant ailier géorgien, son petit frère Tornike commence sérieusement à faire (…)",
+    "summary_short": "Non, le FC Barcelone ne compte pas déloger Khvicha Kvaratskhelia du Paris Saint-Germain. Mais dans la famille du virevoltant ailier géorgien, son petit frère Tornike commence sérieusement à faire (…)",
+    "content": "Non, le FC Barcelone ne compte pas déloger Khvicha Kvaratskhelia du Paris Saint-Germain. Mais dans la famille du virevoltant ailier géorgien, son petit frère Tornike commence sérieusement à faire (…)",
+    "paragraphs": [
+      "Non, le FC Barcelone ne compte pas déloger Khvicha Kvaratskhelia du Paris Saint-Germain. Mais dans la famille du virevoltant ailier géorgien, son petit frère Tornike commence sérieusement à faire (…)"
+    ],
+    "key_points": [
+      "Non, le FC Barcelone ne compte pas déloger Khvicha Kvaratskhelia du Paris Saint-Germain.",
+      "Mais dans la famille du virevoltant ailier géorgien, son petit frère Tornike commence sérieusement à faire (…)"
+    ],
+    "telegram_summary": "Non, le FC Barcelone ne compte pas déloger Khvicha Kvaratskhelia du Paris Saint-Germain. Mais dans la famille du virevoltant ailier géorgien, son petit frère Tornike commence sérieusement à faire (…)",
+    "link": "https://www.footmercato.net/a7503924802129469950-le-barca-et-kvaratskhelia-vont-se-rencontrer-en-janvier",
+    "source_url": "https://www.footmercato.net/a7503924802129469950-le-barca-et-kvaratskhelia-vont-se-rencontrer-en-janvier",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4147dbb916ca27a8",
+    "published": "2026-12-21T16:40:36+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tornike-kvaratskhelia.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/tornike-kvaratskhelia.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "35251c740344668d",
@@ -1347,7 +1544,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1479,7 +1676,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2005,67 +2202,6 @@
     "quality_score": 88
   },
   {
-    "slug": "2c5b5e479a52f757",
-    "title": "Marcus Rashford se fait encore fracasser en Angleterre !",
-    "summary": "Malgré son passage au FC Barcelone et quelques éclairs de talent, Marcus Rashford est encore loin de faire l’unanimité en Angleterre…Marcus Rashford n’en a décidément pas terminé avec les turbulences. (…)",
-    "summary_short": "Malgré son passage au FC Barcelone et quelques éclairs de talent, Marcus Rashford est encore loin de faire l’unanimité en Angleterre…Marcus Rashford n’en a décidément pas terminé avec les turbulences. (…)",
-    "content": "Malgré son passage au FC Barcelone et quelques éclairs de talent, Marcus Rashford est encore loin de faire l’unanimité en Angleterre…Marcus Rashford n’en a décidément pas terminé avec les turbulences. (…)",
-    "paragraphs": [
-      "Malgré son passage au FC Barcelone et quelques éclairs de talent, Marcus Rashford est encore loin de faire l’unanimité en Angleterre…Marcus Rashford n’en a décidément pas terminé avec les turbulences. (…)"
-    ],
-    "key_points": [
-      "Malgré son passage au FC Barcelone et quelques éclairs de talent, Marcus Rashford est encore loin de faire l’unanimité en Angleterre…Marcus Rashford n’en a décidément pas terminé avec les turbulences. (…)"
-    ],
-    "telegram_summary": "Malgré son passage au FC Barcelone et quelques éclairs de talent, Marcus Rashford est encore loin de faire l’unanimité en Angleterre…Marcus Rashford n’en a décidément pas terminé avec les turbulences. (…)",
-    "link": "https://www.footmercato.net/a3085199607732210948-marcus-rashford-se-fait-encore-fracasser-en-angleterre",
-    "source_url": "https://www.footmercato.net/a3085199607732210948-marcus-rashford-se-fait-encore-fracasser-en-angleterre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c5b5e479a52f757",
-    "published": "2026-12-21T12:33:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour735677.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50837657",
-      "url": "https://www.espn.com/soccer/story/_/id/50837657/marcus-rashford-starts-arsenal-vs-manchester-united-team-news",
-      "published": "2026-12-20T15:31:31Z",
-      "score": 0.2,
-      "matched_terms": [
-        "marcus",
-        "rashford"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester United"
-      ],
-      "athletes": [
-        "Marcus Rashford"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "a84890b7ed33fa53",
     "title": "Le football amateur de plus en plus perturbé par le changement climatique",
     "summary": "Plus de neuf clubs amateurs sur 10 ont déjà dû reporter des matchs à cause des conditions météorologiques. Une situation qui pourrait fragiliser durablement le modèle économique des clubs.",
@@ -2155,115 +2291,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T16:40:22.952514+00:00"
+      "checked_at": "2026-12-21T17:10:18.500750+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "63b938981a42c1ac",
-    "title": "De Doha à Côme : l'incroyable marathon loin de ses bases qui attend le PSG entre 2026 et 2027",
-    "summary": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
-    "summary_short": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
-    "content": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
-    "paragraphs": [
-      "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain va faire face à une série inédite loin de ses bases à cheval entre 2026 et 2027.",
-    "link": "https://www.onzemondial.com/ligue-1/de-doha-a-come-lincroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027-1016610",
-    "source_url": "https://www.onzemondial.com/ligue-1/de-doha-a-come-lincroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027-1016610",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63b938981a42c1ac",
-    "published": "2026-12-21T12:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016610/412939/1200-L-de-doha-cme-l-incroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016610/412939/1200-L-de-doha-cme-l-incroyable-marathon-loin-de-ses-bases-qui-attend-le-psg-entre-2026-et-2027.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5232259b738b2153",
-    "title": "REPORTAGE. \"C'était une piscine !\" : les matchs de foot amateurs reportés à cause des pluies hivernales",
-    "summary": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
-    "summary_short": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
-    "content": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
-    "paragraphs": [
-      "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies."
-    ],
-    "key_points": [
-      "Le changement climatique perturbe de plus en plus la pratique du football amateur.",
-      "Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies."
-    ],
-    "telegram_summary": "Le changement climatique perturbe de plus en plus la pratique du football amateur. Dans les Yvelines, les jeunes licenciés d'un club sont privés d'entraînement depuis plusieurs semaines, leur terrain étant devenu impraticable à cause des pluies.",
-    "link": "https://www.franceinfo.fr/sports/foot/reportage-c-etait-une-piscine-les-matchs-de-foot-amateurs-reportes-a-cause-des-pluies-hivernales_8338463.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/reportage-c-etait-une-piscine-les-matchs-de-foot-amateurs-reportes-a-cause-des-pluies-hivernales_8338463.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5232259b738b2153",
-    "published": "2026-12-21T11:52:36+00:00",
-    "image": "https://www.franceinfo.fr/pictures/5qOyZrPk-pPZITLOqb8UCeunP_o/0x417:4000x2667/432x243/filters:format(jpg)/2026/12/21/6b2910033fa23516789861.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/5qOyZrPk-pPZITLOqb8UCeunP_o/0x417:4000x2667/432x243/filters:format(jpg)/2026/12/21/6b2910033fa23516789861.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "20d11e5798075bc5",
-    "title": "Marcos Llorente réagit aux sifflets : « j’imagine que ce sont des gens de gauche »",
-    "summary": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
-    "summary_short": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
-    "content": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
-    "paragraphs": [
-      "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)"
-    ],
-    "key_points": [
-      "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)"
-    ],
-    "telegram_summary": "Buteur lors du succès de l’Atlético de Madrid sur la pelouse du Celta de Vigo (2-0) ce dimanche en Liga, Marcos Llorente a surtout fait parler de lui pour l’accueil glacial reçu dans les tribunes (…)",
-    "link": "https://www.footmercato.net/a4325755266667830112-marcos-llorente-reagit-aux-sifflets-jimagine-que-ce-sont-des-gens-de-gauche",
-    "source_url": "https://www.footmercato.net/a4325755266667830112-marcos-llorente-reagit-aux-sifflets-jimagine-que-ce-sont-des-gens-de-gauche",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=20d11e5798075bc5",
-    "published": "2026-12-21T11:47:27+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marcos-llorente-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/marcos-llorente-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
