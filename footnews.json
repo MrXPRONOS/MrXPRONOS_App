@@ -366,7 +366,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -430,7 +430,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -527,7 +527,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -693,7 +693,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -770,6 +770,40 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "ff6a74a095a1acd6",
+    "title": "\"Ça me fait mal\" ... La détresse d'une légende du Real Madrid face à la descente aux enfers de Manchester United",
+    "summary": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
+    "summary_short": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
+    "content": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
+    "paragraphs": [
+      "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League."
+    ],
+    "key_points": [
+      "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League."
+    ],
+    "telegram_summary": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
+    "link": "https://www.onzemondial.com/premier-league/ca-me-fait-mal-la-detresse-dune-legende-du-real-madrid-face-a-la-descente-aux-enfers-de-manchester-united-1016700",
+    "source_url": "https://www.onzemondial.com/premier-league/ca-me-fait-mal-la-detresse-dune-legende-du-real-madrid-face-a-la-descente-aux-enfers-de-manchester-united-1016700",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff6a74a095a1acd6",
+    "published": "2026-12-21T23:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016700/412961/1200-L-a-me-fait-mal-la-dtresse-d-une-lgende-du-real-madrid-face-la-descente-aux-enfers-de-manchester-united.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016700/412961/1200-L-a-me-fait-mal-la-dtresse-d-une-lgende-du-real-madrid-face-la-descente-aux-enfers-de-manchester-united.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "6584e401dcf376e7",
@@ -1138,7 +1172,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1503,7 +1537,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1804,7 +1838,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2075,7 +2109,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:11:02.667712+00:00"
+      "checked_at": "2026-12-21T23:40:47.414846+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2241,40 +2275,6 @@
     "published": "2026-12-21T15:55:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c63d4a49306d49e3",
-    "title": "PSG : Paris alerte ses abonnés après un piratage informatique",
-    "summary": "Ce lundi 21 décembre, le Paris Saint-Germain a informé ses abonnés qu'il avait été victime d'un piratage informatique, le 25 novembre dernier.",
-    "summary_short": "Ce lundi 21 décembre, le Paris Saint-Germain a informé ses abonnés qu'il avait été victime d'un piratage informatique, le 25 novembre dernier.",
-    "content": "Ce lundi 21 décembre, le Paris Saint-Germain a informé ses abonnés qu'il avait été victime d'un piratage informatique, le 25 novembre dernier.",
-    "paragraphs": [
-      "Ce lundi 21 décembre, le Paris Saint-Germain a informé ses abonnés qu'il avait été victime d'un piratage informatique, le 25 novembre dernier."
-    ],
-    "key_points": [
-      "Ce lundi 21 décembre, le Paris Saint-Germain a informé ses abonnés qu'il avait été victime d'un piratage informatique, le 25 novembre dernier."
-    ],
-    "telegram_summary": "Ce lundi 21 décembre, le Paris Saint-Germain a informé ses abonnés qu'il avait été victime d'un piratage informatique, le 25 novembre dernier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-paris-alerte-ses-abonnes-apres-un-piratage-informatique-549919.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-paris-alerte-ses-abonnes-apres-un-piratage-informatique-549919.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c63d4a49306d49e3",
-    "published": "2026-12-21T15:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230807095448-7840.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230807095448-7840.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "MadeInFoot",
