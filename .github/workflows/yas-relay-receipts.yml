@@ -7,7 +7,7 @@ permissions:
   contents: read
 jobs:
   receipts:
-    if: github.event.before == '98c11e98080591d68148eb17a0d2b7d943264945' && github.run_attempt == '1'
+    if: github.event.before == 'aa1f95171fbe252df7af4430ee3804cc45a476b7' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 3
     steps:
