@@ -230,7 +230,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -359,7 +359,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -490,7 +490,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -711,6 +711,136 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "836c57296ef53e64",
+    "title": "Une adolescente iranienne entre sans voile sur un terrain de foot en plein match",
+    "summary": "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux.",
+    "summary_short": "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux.",
+    "content": "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux.",
+    "paragraphs": [
+      "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux."
+    ],
+    "key_points": [
+      "Acte politique ou coup de folie adolescent ?",
+      "Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien.",
+      "Son acte fait le tour des réseaux sociaux."
+    ],
+    "telegram_summary": "Acte politique ou coup de folie adolescent ? Arefeh Azimi, 13 ans, est entrée sans voile, en plein match de football, sur la pelouse d'un stade iranien. Son acte fait le tour des réseaux sociaux.",
+    "link": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-adolescente-iranienne-entre-sans-voile-sur-un-terrain-de-foot-en-plein-match_8319888.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/replay-radio/histoire-du-jour/une-adolescente-iranienne-entre-sans-voile-sur-un-terrain-de-foot-en-plein-match_8319888.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=836c57296ef53e64",
+    "published": "2026-12-21T07:01:01+00:00",
+    "image": "https://www.franceinfo.fr/pictures/Cf6cevddgmQ-TsJ-0BX2ECR19VM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b28ce0c2ca7b625419605.png",
+    "source_image": "https://www.franceinfo.fr/pictures/Cf6cevddgmQ-TsJ-0BX2ECR19VM/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/21/6b28ce0c2ca7b625419605.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "94faab438754665c",
+    "title": "Real Madrid : Mourinho lâche une bombe sur la \"mano negra\" et s'en prend encore aux arbitres",
+    "summary": "Pour terminer l'année 2026, José Mourinho a envoyé une petite bombe sur les arbitres espagnoles en les accusant de corruption.",
+    "summary_short": "Pour terminer l'année 2026, José Mourinho a envoyé une petite bombe sur les arbitres espagnoles en les accusant de corruption.",
+    "content": "Pour terminer l'année 2026, José Mourinho a envoyé une petite bombe sur les arbitres espagnoles en les accusant de corruption.",
+    "paragraphs": [
+      "Pour terminer l'année 2026, José Mourinho a envoyé une petite bombe sur les arbitres espagnoles en les accusant de corruption."
+    ],
+    "key_points": [
+      "Pour terminer l'année 2026, José Mourinho a envoyé une petite bombe sur les arbitres espagnoles en les accusant de corruption."
+    ],
+    "telegram_summary": "Pour terminer l'année 2026, José Mourinho a envoyé une petite bombe sur les arbitres espagnoles en les accusant de corruption.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-mourinho-lache-une-bombe-sur-la-mano-negra-et-sen-prend-encore-aux-arbitres-1016548",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-mourinho-lache-une-bombe-sur-la-mano-negra-et-sen-prend-encore-aux-arbitres-1016548",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=94faab438754665c",
+    "published": "2026-12-21T06:55:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016548/412926/1200-L-real-madrid-mourinho-lche-une-bombe-sur-la-mano-negra-et-s-en-prend-encore-aux-arbitres.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016548/412926/1200-L-real-madrid-mourinho-lche-une-bombe-sur-la-mano-negra-et-s-en-prend-encore-aux-arbitres.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.214,
+      "matched_terms": [
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "483975db15bb7a7c",
+    "title": "'I felt I was representing all girls' - life as a female Premier League official",
+    "summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+    "summary_short": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+    "content": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+    "paragraphs": [
+      "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave."
+    ],
+    "key_points": [
+      "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave."
+    ],
+    "telegram_summary": "Natalie Aspinall opens up about family life, the challenges she faced in football and the legacy she hopes to leave.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6kgrr711g04o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=483975db15bb7a7c",
+    "published": "2026-12-21T06:49:31+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ca25/live/804d6270-fa0d-11f1-9bd3-41cc38a77406.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "477d0b1f97788e50",
@@ -1040,7 +1170,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1135,7 +1265,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1198,7 +1328,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1395,7 +1525,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1492,7 +1622,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1654,7 +1784,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1717,7 +1847,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1781,7 +1911,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1877,7 +2007,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2106,7 +2236,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2268,7 +2398,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T06:40:16.969556+00:00"
+      "checked_at": "2026-12-21T07:10:05.173877+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2344,108 +2474,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "a0f7001a3841deaa",
-    "title": "Sunderland : Fofana n'y arrive vraiment pas",
-    "summary": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
-    "summary_short": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
-    "content": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
-    "paragraphs": [
-      "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#..."
-    ],
-    "key_points": [
-      "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland."
-    ],
-    "telegram_summary": "Arraché à Crystal Palace en fin de mercato estival, Malick Fofana peine à exister à Sunderland. L'ancien ailier de l&#...",
-    "link": "https://m.maxifoot.fr/football/article-66927.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66927.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a0f7001a3841deaa",
-    "published": "2026-12-20T20:55:43+00:00",
-    "image": "https://photo.maxifoot.fr/fofana-sunderland-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/fofana-sunderland-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "06b447b45440d30c",
-    "title": "Coupe de France : le Red Star dépose une réclamation à la FFF !",
-    "summary": "Le Red Star n’a pas digéré son élimination en Coupe de France. Battu 6-1 vendredi soir sur la pelouse de Clermont, pensionnaire de Ligue 2, en 32es de finale, le club audonien a décidé de déposer une (…)",
-    "summary_short": "Le Red Star n’a pas digéré son élimination en Coupe de France. Battu 6-1 vendredi soir sur la pelouse de Clermont, pensionnaire de Ligue 2, en 32es de finale, le club audonien a décidé de déposer une (…)",
-    "content": "Le Red Star n’a pas digéré son élimination en Coupe de France. Battu 6-1 vendredi soir sur la pelouse de Clermont, pensionnaire de Ligue 2, en 32es de finale, le club audonien a décidé de déposer une (…)",
-    "paragraphs": [
-      "Le Red Star n’a pas digéré son élimination en Coupe de France. Battu 6-1 vendredi soir sur la pelouse de Clermont, pensionnaire de Ligue 2, en 32es de finale, le club audonien a décidé de déposer une (…)"
-    ],
-    "key_points": [
-      "Le Red Star n’a pas digéré son élimination en Coupe de France.",
-      "Battu 6-1 vendredi soir sur la pelouse de Clermont, pensionnaire de Ligue 2, en 32es de finale, le club audonien a décidé de déposer une (…)"
-    ],
-    "telegram_summary": "Le Red Star n’a pas digéré son élimination en Coupe de France. Battu 6-1 vendredi soir sur la pelouse de Clermont, pensionnaire de Ligue 2, en 32es de finale, le club audonien a décidé de déposer une (…)",
-    "link": "https://www.footmercato.net/a6661693276315597539-coupe-de-france-le-red-star-depose-une-reclamation-a-la-fff",
-    "source_url": "https://www.footmercato.net/a6661693276315597539-coupe-de-france-le-red-star-depose-une-reclamation-a-la-fff",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=06b447b45440d30c",
-    "published": "2026-12-20T20:39:40+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/6-686d1df9d1ef9.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/6-686d1df9d1ef9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "6d4bcf3da7df7707",
-    "title": "Marseille Endoume hérite de l'OL, Concarneau affrontera le PSG, un derby breton Brest-Rennes… Découvrez les affiches des 16es de finale de la Coupe de France",
-    "summary": "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL.",
-    "summary_short": "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL.",
-    "content": "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL.",
-    "paragraphs": [
-      "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL."
-    ],
-    "key_points": [
-      "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL."
-    ],
-    "telegram_summary": "Le tirage au sort, effectué dimanche, avant le dernier match des 32es de finale, n'a pas mis de club de Ligue 1 sur la route ni du PSG, ni de l'OM, de l'AS Monaco ou de l'OL.",
-    "link": "https://www.franceinfo.fr/sports/foot/coupe-de-france/marseille-endoume-herite-de-l-ol-concarneau-affrontera-le-psg-un-derby-breton-brest-rennes-decouvrez-les-affiches-des-16es-de-finale-de-la-coupe-de-france_8337903.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/coupe-de-france/marseille-endoume-herite-de-l-ol-concarneau-affrontera-le-psg-un-derby-breton-brest-rennes-decouvrez-les-affiches-des-16es-de-finale-de-la-coupe-de-france_8337903.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6d4bcf3da7df7707",
-    "published": "2026-12-20T20:34:33+00:00",
-    "image": "https://www.franceinfo.fr/pictures/WveWY_Xp_n-nsJqKYjUqySF5Jps/0x399:5544x3518/432x243/filters:format(jpg)/2026/12/20/6b283bc247489054424672.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/WveWY_Xp_n-nsJqKYjUqySF5Jps/0x399:5544x3518/432x243/filters:format(jpg)/2026/12/20/6b283bc247489054424672.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
