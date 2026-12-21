@@ -230,7 +230,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -394,7 +394,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -525,7 +525,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -748,6 +748,40 @@
     "quality_score": 82
   },
   {
+    "slug": "3a3d65b76ed7d047",
+    "title": "Barça : Raphinha en avance sur Messi, les chiffres dingues du Brésilien",
+    "summary": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
+    "summary_short": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
+    "content": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
+    "paragraphs": [
+      "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs."
+    ],
+    "key_points": [
+      "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs."
+    ],
+    "telegram_summary": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
+    "link": "https://www.onzemondial.com/liga/barca-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-bresilien-1016437",
+    "source_url": "https://www.onzemondial.com/liga/barca-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-bresilien-1016437",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a3d65b76ed7d047",
+    "published": "2026-12-21T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016437/412898/1200-L-bara-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-brsilien.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016437/412898/1200-L-bara-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-brsilien.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "d72c114dc50a9197",
     "title": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end",
     "summary": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.",
@@ -869,7 +903,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -964,7 +998,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1027,7 +1061,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1224,7 +1258,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1321,7 +1355,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1483,7 +1517,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1546,7 +1580,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1610,7 +1644,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1706,7 +1740,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1935,7 +1969,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2097,7 +2131,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
+      "checked_at": "2026-12-21T05:40:40.344782+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2414,64 +2448,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "1cdfbc41b751fb05",
-    "title": "Arsenal edge five-goal contest to leave Man Utd bottom at Christmas",
-    "summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-    "summary_short": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-    "content": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-    "paragraphs": [
-      "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
-    ],
-    "key_points": [
-      "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas."
-    ],
-    "telegram_summary": "Reigning champions Arsenal hold on for a 3-2 win over Manchester United to restore their six-point lead at the top of the Premier League and leave Mauricio Pochettino's side bottom at Christmas.",
-    "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/videos/cxr5g11e830do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1cdfbc41b751fb05",
-    "published": "2026-12-20T20:03:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/edb4/live/794d3630-fca6-11f1-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841428",
-      "url": "https://www.espn.com/video/clip/_/id/50841428/arsenal-keep-man-united-bottom-table-christmas",
-      "published": "2026-12-20T22:08:46Z",
-      "score": 0.273,
-      "matched_terms": [
-        "arsenal",
-        "bottom",
-        "christmas"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "Manchester United"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-21T05:10:39.803522+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
