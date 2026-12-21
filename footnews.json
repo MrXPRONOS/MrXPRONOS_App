@@ -334,47 +334,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
-  },
-  {
-    "slug": "c56fbe90b1e9abc4",
-    "title": "OL-Nancy : but refusé, rouge oublié… Tanchot ne décolère pas après son élimination en Coupe de France",
-    "summary": "Oswald Tanchot a laissé éclater sa colère après la défaite de l'ASNL sur la pelouse de l'OL au bout de la séance de tirs au but.",
-    "summary_short": "Oswald Tanchot a laissé éclater sa colère après la défaite de l'ASNL sur la pelouse de l'OL au bout de la séance de tirs au but.",
-    "content": "Oswald Tanchot a laissé éclater sa colère après la défaite de l'ASNL sur la pelouse de l'OL au bout de la séance de tirs au but.",
-    "paragraphs": [
-      "Oswald Tanchot a laissé éclater sa colère après la défaite de l'ASNL sur la pelouse de l'OL au bout de la séance de tirs au but."
-    ],
-    "key_points": [
-      "Oswald Tanchot a laissé éclater sa colère après la défaite de l'ASNL sur la pelouse de l'OL au bout de la séance de tirs au but."
-    ],
-    "telegram_summary": "Oswald Tanchot a laissé éclater sa colère après la défaite de l'ASNL sur la pelouse de l'OL au bout de la séance de tirs au but.",
-    "link": "https://www.onzemondial.com/coupe-de-france/ol-nancy-but-refuse-rouge-oublie-tanchot-ne-decolere-pas-apres-son-elimination-en-coupe-de-france-1016523",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/ol-nancy-but-refuse-rouge-oublie-tanchot-ne-decolere-pas-apres-son-elimination-en-coupe-de-france-1016523",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c56fbe90b1e9abc4",
-    "published": "2026-12-20T20:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016523/412920/1200-L-ol-nancy-but-refus-rouge-oubli-tanchot-ne-dcolre-pas-aprs-son-limination-en-coupe-de-france.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016523/412920/1200-L-ol-nancy-but-refus-rouge-oubli-tanchot-ne-dcolre-pas-aprs-son-limination-en-coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "f55486a69ad966a1",
@@ -534,7 +500,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -755,6 +721,40 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "03f194546ccc897c",
+    "title": "\"Aujourd'hui, je crois que c'est devenu possible\", l'annonce folle d'Aulas sur le retour de Benzema à l'OL !",
+    "summary": "Jean-Michel Aulas, l'ancien président de l'Olympique Lyonnais, s'est confié sur un possible retour de Karim Benzema à l'Olympique Lyonnais.",
+    "summary_short": "Jean-Michel Aulas, l'ancien président de l'Olympique Lyonnais, s'est confié sur un possible retour de Karim Benzema à l'Olympique Lyonnais.",
+    "content": "Jean-Michel Aulas, l'ancien président de l'Olympique Lyonnais, s'est confié sur un possible retour de Karim Benzema à l'Olympique Lyonnais.",
+    "paragraphs": [
+      "Jean-Michel Aulas, l'ancien président de l'Olympique Lyonnais, s'est confié sur un possible retour de Karim Benzema à l'Olympique Lyonnais."
+    ],
+    "key_points": [
+      "Jean-Michel Aulas, l'ancien président de l'Olympique Lyonnais, s'est confié sur un possible retour de Karim Benzema à l'Olympique Lyonnais."
+    ],
+    "telegram_summary": "Jean-Michel Aulas, l'ancien président de l'Olympique Lyonnais, s'est confié sur un possible retour de Karim Benzema à l'Olympique Lyonnais.",
+    "link": "https://www.onzemondial.com/ligue-1/aujourdhui-je-crois-que-cest-devenu-possible-lannonce-folle-daulas-sur-le-retour-de-benzema-a-lol-1016584",
+    "source_url": "https://www.onzemondial.com/ligue-1/aujourdhui-je-crois-que-cest-devenu-possible-lannonce-folle-daulas-sur-le-retour-de-benzema-a-lol-1016584",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=03f194546ccc897c",
+    "published": "2026-12-21T08:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016584/412933/1200-L-aujourd-hui-je-crois-que-c-est-devenu-possible-l-annonce-folle-d-aulas-sur-le-retour-de-benzema-l-ol.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016584/412933/1200-L-aujourd-hui-je-crois-que-c-est-devenu-possible-l-annonce-folle-d-aulas-sur-le-retour-de-benzema-l-ol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "52a4d6ed8262a566",
@@ -1016,7 +1016,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1080,7 +1080,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1451,7 +1451,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1821,7 +1821,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1916,7 +1916,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1979,7 +1979,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2176,7 +2176,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2273,7 +2273,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T08:41:08.951570+00:00"
+      "checked_at": "2026-12-21T08:46:15.954430+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
