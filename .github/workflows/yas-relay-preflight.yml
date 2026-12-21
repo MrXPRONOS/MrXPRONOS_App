@@ -1,0 +1,36 @@
+name: Yas - valider la destination du relais sans lire les messages
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-preflight.yml']
+permissions: {}
+jobs:
+  check:
+    if: github.event.before == 'd4aa6bf21bd999b89da095e9900741e7c96be1f1' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: Vérifier par HEAD la présence du lien public Yas sans récupérer de contenu
+        env:
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os, urllib.request, urllib.parse
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, *args):
+                  return None
+          target = "https://t.me/mrxpronosfr/7198"
+          endpoint = "https://nhwafcpndlufzzxexikh.supabase.co/rest/v1/cinex_publish_settings"
+          key = os.environ['SUPABASE_SERVICE_ROLE_KEY']
+          query = urllib.parse.urlencode({"select":"key", "key":"like.campaign_payload:*", "value":"ilike.*" + target + "*", "limit":"1"})
+          req = urllib.request.Request(endpoint+"?"+query,method="HEAD",
+                  headers={"Prefer":"count=exact","apikey":key,"Authorization":"Bearer "+key})
+          try:
+              with urllib.request.build_opener(NoRedirect).open(req,timeout=15) as response:
+                  only = response.headers["Content-Range"].split("/")[-1] == "1"
+          except Exception:
+              raise SystemExit("YAS_UNAVAILABLE") from None
+          if not only:
+              raise SystemExit("YAS_NO_UNIQUE_MATCH")
+          print("YAS_TARGET_CONFIRMED")
+          PY
