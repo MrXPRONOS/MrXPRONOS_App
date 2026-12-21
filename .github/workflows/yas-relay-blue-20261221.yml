@@ -10,7 +10,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   relay:
-    if: github.event.before == 'e2191238c34ee7caafa65a970dc14978366c6221' && github.run_attempt == '1'
+    if: github.event.before == '1472ea2d7e759275d3a349bdae1db5cf6aa8a027' && github.run_attempt == '1'
     runs-on: ubuntu-latest
     timeout-minutes: 28
     steps:

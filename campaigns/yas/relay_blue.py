@@ -48,8 +48,8 @@ def validate(src):
             "UNEXPECTED_RELAY")
     targets = list(map(str, p["config"]["targets"]))
     require(0 < len(targets) <= 100 and len(targets) == len(set(targets))
-            and str(src) not in targets and str(STAGE) not in targets
-            and meta.get("rights_ack") is True, "ROUTE_CHECK")
+            and str(src) not in targets, "ROUTE_CHECK")
+    require(meta.get("rights_ack") is True,"RIGHTS_NOT_CONFIRMED")
     return snap, meta, item, cta, card
 
 
