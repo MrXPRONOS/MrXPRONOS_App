@@ -193,7 +193,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -491,7 +491,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -657,7 +657,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -773,6 +773,110 @@
     "quality_score": 83
   },
   {
+    "slug": "9bd84eeee7036cbb",
+    "title": "Coupe de France : un attaquant d’Endoume annonce marquer un doublé contre l’OL",
+    "summary": "Vainqueur de Bourg-en-Bresse (1-0) en 32e de finale de la Coupe de France, le club de l’US Marseille Endoume a réalisé un exploit. La formation de Régional 1 ira défier l’Olympique Lyonnais au tour (…)",
+    "summary_short": "Vainqueur de Bourg-en-Bresse (1-0) en 32e de finale de la Coupe de France, le club de l’US Marseille Endoume a réalisé un exploit. La formation de Régional 1 ira défier l’Olympique Lyonnais au tour (…)",
+    "content": "Vainqueur de Bourg-en-Bresse (1-0) en 32e de finale de la Coupe de France, le club de l’US Marseille Endoume a réalisé un exploit. La formation de Régional 1 ira défier l’Olympique Lyonnais au tour (…)",
+    "paragraphs": [
+      "Vainqueur de Bourg-en-Bresse (1-0) en 32e de finale de la Coupe de France, le club de l’US Marseille Endoume a réalisé un exploit. La formation de Régional 1 ira défier l’Olympique Lyonnais au tour (…)"
+    ],
+    "key_points": [
+      "Vainqueur de Bourg-en-Bresse (1-0) en 32e de finale de la Coupe de France, le club de l’US Marseille Endoume a réalisé un exploit.",
+      "La formation de Régional 1 ira défier l’Olympique Lyonnais au tour (…)"
+    ],
+    "telegram_summary": "Vainqueur de Bourg-en-Bresse (1-0) en 32e de finale de la Coupe de France, le club de l’US Marseille Endoume a réalisé un exploit. La formation de Régional 1 ira défier l’Olympique Lyonnais au tour (…)",
+    "link": "https://www.footmercato.net/a545520079266030822-coupe-de-france-un-attaquant-dendoume-annonce-marquer-un-double-contre-lol",
+    "source_url": "https://www.footmercato.net/a545520079266030822-coupe-de-france-un-attaquant-dendoume-annonce-marquer-un-double-contre-lol",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9bd84eeee7036cbb",
+    "published": "2026-12-21T19:33:43+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833383.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo833383.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c06837e4016dd3df",
+    "title": "VIDÉO - \"Je mets doublé contre Lyon\" ... Un joueur d'Endoume lance déjà le match contre l'OL !",
+    "summary": "L'Olympique lyonnais défiera l'US Marseille Endoume en 16e de finale de la Coupe de France. Une chose est sûre, les Phocéens ont déjà hâte d'y être !",
+    "summary_short": "L'Olympique lyonnais défiera l'US Marseille Endoume en 16e de finale de la Coupe de France. Une chose est sûre, les Phocéens ont déjà hâte d'y être !",
+    "content": "L'Olympique lyonnais défiera l'US Marseille Endoume en 16e de finale de la Coupe de France. Une chose est sûre, les Phocéens ont déjà hâte d'y être !",
+    "paragraphs": [
+      "L'Olympique lyonnais défiera l'US Marseille Endoume en 16e de finale de la Coupe de France. Une chose est sûre, les Phocéens ont déjà hâte d'y être !"
+    ],
+    "key_points": [
+      "L'Olympique lyonnais défiera l'US Marseille Endoume en 16e de finale de la Coupe de France.",
+      "Une chose est sûre, les Phocéens ont déjà hâte d'y être !"
+    ],
+    "telegram_summary": "L'Olympique lyonnais défiera l'US Marseille Endoume en 16e de finale de la Coupe de France. Une chose est sûre, les Phocéens ont déjà hâte d'y être !",
+    "link": "https://www.onzemondial.com/coupe-de-france/video-je-mets-double-contre-lyon-un-joueur-dendoume-lance-deja-le-match-contre-lol-1016652",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/video-je-mets-double-contre-lyon-un-joueur-dendoume-lance-deja-le-match-contre-lol-1016652",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c06837e4016dd3df",
+    "published": "2026-12-21T19:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016652/412949/1200-L-vido-je-mets-doubl-contre-lyon-un-joueur-d-endoume-lance-dj-le-match-contre-l-ol.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016652/412949/1200-L-vido-je-mets-doubl-contre-lyon-un-joueur-d-endoume-lance-dj-le-match-contre-l-ol.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "18e1a19e48e5a08a",
+    "title": "AS Monaco : Les six buts monégasques face au Riviera FC en Coupe de France (vidéo)",
+    "summary": "Les buts marqués par l'AS Monaco face au Riviera FC (0-6, 32ème de finale CDF).",
+    "summary_short": "Les buts marqués par l'AS Monaco face au Riviera FC (0-6, 32ème de finale CDF).",
+    "content": "Les buts marqués par l'AS Monaco face au Riviera FC (0-6, 32ème de finale CDF).",
+    "paragraphs": [
+      "Les buts marqués par l'AS Monaco face au Riviera FC (0-6, 32ème de finale CDF)."
+    ],
+    "key_points": [
+      "Les buts marqués par l'AS Monaco face au Riviera FC (0-6, 32ème de finale CDF)."
+    ],
+    "telegram_summary": "Les buts marqués par l'AS Monaco face au Riviera FC (0-6, 32ème de finale CDF).",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-les-six-buts-monegasques-face-au-riviera-fc-en-coupe-de-france-video-549935.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-les-six-buts-monegasques-face-au-riviera-fc-en-coupe-de-france-video-549935.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=18e1a19e48e5a08a",
+    "published": "2026-12-21T19:30:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220192605-3578.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220192605-3578.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "8d94323d558ad654",
     "title": "Burnley under transfer embargo for late accounts",
     "summary": "Burnley are placed under a transfer embargo for filing their annual accounts late.",
@@ -805,6 +909,40 @@
       "BBC Sport"
     ],
     "quality_score": 85
+  },
+  {
+    "slug": "6e7d27f1d83abed5",
+    "title": "OM : la grosse décision du club malgré la sanction infligée par l'UEFA",
+    "summary": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
+    "summary_short": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
+    "content": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
+    "paragraphs": [
+      "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain."
+    ],
+    "key_points": [
+      "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain."
+    ],
+    "telegram_summary": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
+    "link": "https://www.onzemondial.com/europa-league/om-la-grosse-decision-du-club-malgre-la-sanction-infligee-par-l-uefa-1016671",
+    "source_url": "https://www.onzemondial.com/europa-league/om-la-grosse-decision-du-club-malgre-la-sanction-infligee-par-l-uefa-1016671",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6e7d27f1d83abed5",
+    "published": "2026-12-21T19:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016671/412955/1200-L-om-la-grosse-dcision-du-club-malgr-la-sanction-inflige-par-l-uefa.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016671/412955/1200-L-om-la-grosse-dcision-du-club-malgr-la-sanction-inflige-par-l-uefa.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c073cd94f05b977f",
@@ -893,7 +1031,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1199,7 +1337,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1297,7 +1435,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1944,7 +2082,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1985,41 +2123,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "c06c79c455c16d74",
-    "title": "Le PSG victime d’un piratage informatique",
-    "summary": "Mauvaise nouvelle pour les abonnés du Paris Saint-Germain. Le Parisien révèle que le club de la capitale a envoyé ce lundi un mail à ses abonnés pour les informer qu’il avait été victime d’un piratage (…)",
-    "summary_short": "Mauvaise nouvelle pour les abonnés du Paris Saint-Germain. Le Parisien révèle que le club de la capitale a envoyé ce lundi un mail à ses abonnés pour les informer qu’il avait été victime d’un piratage (…)",
-    "content": "Mauvaise nouvelle pour les abonnés du Paris Saint-Germain. Le Parisien révèle que le club de la capitale a envoyé ce lundi un mail à ses abonnés pour les informer qu’il avait été victime d’un piratage (…)",
-    "paragraphs": [
-      "Mauvaise nouvelle pour les abonnés du Paris Saint-Germain. Le Parisien révèle que le club de la capitale a envoyé ce lundi un mail à ses abonnés pour les informer qu’il avait été victime d’un piratage (…)"
-    ],
-    "key_points": [
-      "Mauvaise nouvelle pour les abonnés du Paris Saint-Germain.",
-      "Le Parisien révèle que le club de la capitale a envoyé ce lundi un mail à ses abonnés pour les informer qu’il avait été victime d’un piratage (…)"
-    ],
-    "telegram_summary": "Mauvaise nouvelle pour les abonnés du Paris Saint-Germain. Le Parisien révèle que le club de la capitale a envoyé ce lundi un mail à ses abonnés pour les informer qu’il avait été victime d’un piratage (…)",
-    "link": "https://www.footmercato.net/a4279721749417625021-le-psg-victime-dun-piratage-informatique",
-    "source_url": "https://www.footmercato.net/a4279721749417625021-le-psg-victime-dun-piratage-informatique",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c06c79c455c16d74",
-    "published": "2026-12-21T14:45:47+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-tribune-parc-des-princes.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/psg-tribune-parc-des-princes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "0930449c2a2fd06c",
@@ -2076,7 +2179,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T19:10:41.651521+00:00"
+      "checked_at": "2026-12-21T19:41:09.012883+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2223,107 +2326,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "c7afcbc42fb7be9d",
-    "title": "Mercato PSG : Paris aurait pris une décision radicale sur le dossier Éli Junior Kroupi",
-    "summary": "Néo-international français, l'attaquant de Bournemouth, Éli Junior Kroupi, ne devrait pas venir au Paris Saint-Germain.",
-    "summary_short": "Néo-international français, l'attaquant de Bournemouth, Éli Junior Kroupi, ne devrait pas venir au Paris Saint-Germain.",
-    "content": "Néo-international français, l'attaquant de Bournemouth, Éli Junior Kroupi, ne devrait pas venir au Paris Saint-Germain.",
-    "paragraphs": [
-      "Néo-international français, l'attaquant de Bournemouth, Éli Junior Kroupi, ne devrait pas venir au Paris Saint-Germain."
-    ],
-    "key_points": [
-      "Néo-international français, l'attaquant de Bournemouth, Éli Junior Kroupi, ne devrait pas venir au Paris Saint-Germain."
-    ],
-    "telegram_summary": "Néo-international français, l'attaquant de Bournemouth, Éli Junior Kroupi, ne devrait pas venir au Paris Saint-Germain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-aurait-pris-une-decision-radicale-sur-le-dossier-eli-junior-kroupi-549908.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-aurait-pris-une-decision-radicale-sur-le-dossier-eli-junior-kroupi-549908.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c7afcbc42fb7be9d",
-    "published": "2026-12-21T13:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20260727165928-5706.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/premier-league/2026/une/pl-20260727165928-5706.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "deef462a8ea7f30d",
-    "title": "Manchester United dernier, les chiffres terribles qui condamnent déjà à la relégation",
-    "summary": "Manchester United s'apprête à passer Noël à la dernière place de Premier League, une situation historique qui rappelle de mauvais souvenirs aux supporters mancuniens.",
-    "summary_short": "Manchester United s'apprête à passer Noël à la dernière place de Premier League, une situation historique qui rappelle de mauvais souvenirs aux supporters mancuniens.",
-    "content": "Manchester United s'apprête à passer Noël à la dernière place de Premier League, une situation historique qui rappelle de mauvais souvenirs aux supporters mancuniens.",
-    "paragraphs": [
-      "Manchester United s'apprête à passer Noël à la dernière place de Premier League, une situation historique qui rappelle de mauvais souvenirs aux supporters mancuniens."
-    ],
-    "key_points": [
-      "Manchester United s'apprête à passer Noël à la dernière place de Premier League, une situation historique qui rappelle de mauvais souvenirs aux supporters mancuniens."
-    ],
-    "telegram_summary": "Manchester United s'apprête à passer Noël à la dernière place de Premier League, une situation historique qui rappelle de mauvais souvenirs aux supporters mancuniens.",
-    "link": "https://www.onzemondial.com/premier-league/manchester-united-dernier-les-chiffres-terribles-qui-condamnent-deja-a-la-relegation-1016600",
-    "source_url": "https://www.onzemondial.com/premier-league/manchester-united-dernier-les-chiffres-terribles-qui-condamnent-deja-a-la-relegation-1016600",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=deef462a8ea7f30d",
-    "published": "2026-12-21T13:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016600/412936/1200-L-manchester-united-dernier-les-chiffres-terribles-qui-condamnent-dj-la-relgation.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016600/412936/1200-L-manchester-united-dernier-les-chiffres-terribles-qui-condamnent-dj-la-relgation.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "fff779356c2f7942",
-    "title": "OM : La sanction infligée à l'OM en Ligue Europa divise Bertrand Latour et Laure Boulleau",
-    "summary": "Le débat entre Bertrand Latour et Laure Boulleau fait beaucoup parler.",
-    "summary_short": "Le débat entre Bertrand Latour et Laure Boulleau fait beaucoup parler.",
-    "content": "Le débat entre Bertrand Latour et Laure Boulleau fait beaucoup parler.",
-    "paragraphs": [
-      "Le débat entre Bertrand Latour et Laure Boulleau fait beaucoup parler."
-    ],
-    "key_points": [
-      "Le débat entre Bertrand Latour et Laure Boulleau fait beaucoup parler."
-    ],
-    "telegram_summary": "Le débat entre Bertrand Latour et Laure Boulleau fait beaucoup parler.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-la-sanction-infligee-a-l-om-en-ligue-europa-divise-bertrand-latour-et-laure-boulleau-549907.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-la-sanction-infligee-a-l-om-en-ligue-europa-divise-bertrand-latour-et-laure-boulleau-549907.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fff779356c2f7942",
-    "published": "2026-12-21T13:29:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-6414.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261127082212-6414.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
