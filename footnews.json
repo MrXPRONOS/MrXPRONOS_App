@@ -431,7 +431,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -597,7 +597,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -749,40 +749,209 @@
     "quality_score": 90
   },
   {
-    "slug": "f7b3235d03212512",
-    "title": "L'UEFA impose à l'OM de jouer les matches de Ligue Europa à huis clos, le club conteste",
-    "summary": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-    "summary_short": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-    "content": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde. Le club marseillais a annoncé contester cette décision devant le Tribunal arbitral du sport (TAS).",
+    "slug": "0d8475bc5f7bdd9b",
+    "title": "Rentrée scolaire, immobilier et avenir à Barcelone, l'échange sans filtre Messi-Tévez qui régale le web",
+    "summary": "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !",
+    "summary_short": "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !",
+    "content": "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !",
     "paragraphs": [
-      "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde. Le club marseillais a annoncé contester cette décision devant le Tribunal arbitral du sport (TAS)."
+      "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !"
     ],
     "key_points": [
-      "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison.",
-      "La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-      "Le club marseillais a annoncé contester cette décision devant le Tribunal arbitral du sport (TAS)."
+      "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !"
     ],
-    "telegram_summary": "L'OM ne pourra jouer ses matchs en Ligue Europa qu'à huis clos jusqu'à la fin de la saison. La sanction de l'UEFA, à la suite d'une enquête disciplinaire concernant les affrontements survenus lors d'un match contre Levski Sofia, est particulièrement lourde.",
-    "link": "https://www.france24.com/fr/sports/20261218-l-om-condamn%C3%A9-%C3%A0-jouer-les-matches-de-ligue-europa-en-huis-clos-par-l-uefa",
-    "source_url": "https://www.france24.com/fr/sports/20261218-l-om-condamn%C3%A9-%C3%A0-jouer-les-matches-de-ligue-europa-en-huis-clos-par-l-uefa",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f7b3235d03212512",
-    "published": "2026-12-18T15:19:50+00:00",
-    "image": "https://s.france24.com/media/display/7763b2d8-faf6-11f1-a19f-216aed18483f/w:1024/p:16x9/d1693a2ab3b585685087a9aec3581b47112073b8.jpg",
-    "source_image": "https://s.france24.com/media/display/7763b2d8-faf6-11f1-a19f-216aed18483f/w:1024/p:16x9/d1693a2ab3b585685087a9aec3581b47112073b8.jpg",
+    "telegram_summary": "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !",
+    "link": "https://www.onzemondial.com/liga/rentree-scolaire-immobilier-et-avenir-a-barcelone-lechange-sans-filtre-messi-tevez-qui-regale-le-web-1016633",
+    "source_url": "https://www.onzemondial.com/liga/rentree-scolaire-immobilier-et-avenir-a-barcelone-lechange-sans-filtre-messi-tevez-qui-regale-le-web-1016633",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0d8475bc5f7bdd9b",
+    "published": "2026-12-21T15:27:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016633/412945/1200-L-rentre-scolaire-immobilier-et-avenir-barcelone-l-change-sans-filtre-messi-tvez-qui-rgale-le-web.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016633/412945/1200-L-rentre-scolaire-immobilier-et-avenir-barcelone-l-change-sans-filtre-messi-tvez-qui-rgale-le-web.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "France 24"
+      "Onze Mondial"
     ],
-    "quality_score": 83
+    "quality_score": 80
+  },
+  {
+    "slug": "d88a520ed2e27547",
+    "title": "OL : En pleine rééducation, Pavel Sulc donne de ses bonnes nouvelles",
+    "summary": "Opéré du ménisque du genou droit durant la première quinzaine de novembre, Pavel Sulc, l'attaquant de l'Olympique lyonnais, s'apprête désormais à remarcher sans béquilles.",
+    "summary_short": "Opéré du ménisque du genou droit durant la première quinzaine de novembre, Pavel Sulc, l'attaquant de l'Olympique lyonnais, s'apprête désormais à remarcher sans béquilles.",
+    "content": "Opéré du ménisque du genou droit durant la première quinzaine de novembre, Pavel Sulc, l'attaquant de l'Olympique lyonnais, s'apprête désormais à remarcher sans béquilles.",
+    "paragraphs": [
+      "Opéré du ménisque du genou droit durant la première quinzaine de novembre, Pavel Sulc, l'attaquant de l'Olympique lyonnais, s'apprête désormais à remarcher sans béquilles."
+    ],
+    "key_points": [
+      "Opéré du ménisque du genou droit durant la première quinzaine de novembre, Pavel Sulc, l'attaquant de l'Olympique lyonnais, s'apprête désormais à remarcher sans béquilles."
+    ],
+    "telegram_summary": "Opéré du ménisque du genou droit durant la première quinzaine de novembre, Pavel Sulc, l'attaquant de l'Olympique lyonnais, s'apprête désormais à remarcher sans béquilles.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-en-pleine-reeducation-pavel-sulc-donne-de-ses-bonnes-nouvelles-549917.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-en-pleine-reeducation-pavel-sulc-donne-de-ses-bonnes-nouvelles-549917.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d88a520ed2e27547",
+    "published": "2026-12-21T15:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261018214359-5456.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261018214359-5456.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "682ab5b50b26e123",
+    "title": "Tottenham : Richarlison a dit oui à Trabzonspor",
+    "summary": "C’est la grande nouvelle de la journée pour Tottenham. Alors que le joueur n’a pas joué avec les Spurs depuis la fin du mois d’août, Richarlison pourrait bien quitter définitivement les Spurs, à 6 (…)",
+    "summary_short": "C’est la grande nouvelle de la journée pour Tottenham. Alors que le joueur n’a pas joué avec les Spurs depuis la fin du mois d’août, Richarlison pourrait bien quitter définitivement les Spurs, à 6 (…)",
+    "content": "C’est la grande nouvelle de la journée pour Tottenham. Alors que le joueur n’a pas joué avec les Spurs depuis la fin du mois d’août, Richarlison pourrait bien quitter définitivement les Spurs, à 6 (…)",
+    "paragraphs": [
+      "C’est la grande nouvelle de la journée pour Tottenham. Alors que le joueur n’a pas joué avec les Spurs depuis la fin du mois d’août, Richarlison pourrait bien quitter définitivement les Spurs, à 6 (…)"
+    ],
+    "key_points": [
+      "C’est la grande nouvelle de la journée pour Tottenham.",
+      "Alors que le joueur n’a pas joué avec les Spurs depuis la fin du mois d’août, Richarlison pourrait bien quitter définitivement les Spurs, à 6 (…)"
+    ],
+    "telegram_summary": "C’est la grande nouvelle de la journée pour Tottenham. Alors que le joueur n’a pas joué avec les Spurs depuis la fin du mois d’août, Richarlison pourrait bien quitter définitivement les Spurs, à 6 (…)",
+    "link": "https://www.footmercato.net/a5519346122200108627-tottenham-richarlison-a-dit-oui-a-trabzonspor",
+    "source_url": "https://www.footmercato.net/a5519346122200108627-tottenham-richarlison-a-dit-oui-a-trabzonspor",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=682ab5b50b26e123",
+    "published": "2026-12-21T15:18:05+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-6a0cccaf72a1b.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-6a0cccaf72a1b.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "dec54a0cb905450e",
+    "title": "Coupe de France : La programmation des 16èmes de finale",
+    "summary": "Découvrez la programmation des 16èmes de finale de Coupe de France.",
+    "summary_short": "Découvrez la programmation des 16èmes de finale de Coupe de France.",
+    "content": "Découvrez la programmation des 16èmes de finale de Coupe de France.",
+    "paragraphs": [
+      "Découvrez la programmation des 16èmes de finale de Coupe de France."
+    ],
+    "key_points": [
+      "Découvrez la programmation des 16èmes de finale de Coupe de France."
+    ],
+    "telegram_summary": "Découvrez la programmation des 16èmes de finale de Coupe de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-programmation-des-16emes-de-finale-549916.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-programmation-des-16emes-de-finale-549916.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dec54a0cb905450e",
+    "published": "2026-12-21T15:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2021/une/cdf-20211218001414-7026.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2021/une/cdf-20211218001414-7026.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c8ec7114a33aad5b",
+    "title": "No doubt Celtic still need McGregor, says Jackson",
+    "summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+    "summary_short": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+    "content": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+    "paragraphs": [
+      "Celtic still need captain Callum McGregor, says former player Darren Jackson."
+    ],
+    "key_points": [
+      "Celtic still need captain Callum McGregor, says former player Darren Jackson."
+    ],
+    "telegram_summary": "Celtic still need captain Callum McGregor, says former player Darren Jackson.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqzrrgj3m4k1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8ec7114a33aad5b",
+    "published": "2026-12-21T15:06:43+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e08f/live/f71da3e0-fd4d-11f1-846a-eb263a05727a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e08f/live/f71da3e0-fd4d-11f1-846a-eb263a05727a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "5db98010fe013cdc",
+    "title": "Coupe de France : la programmation TV officielle des 16es de finale",
+    "summary": "Découvrez la programmation TV officielle des 16es de finale de la Coupe de France !",
+    "summary_short": "Découvrez la programmation TV officielle des 16es de finale de la Coupe de France !",
+    "content": "Découvrez la programmation TV officielle des 16es de finale de la Coupe de France !",
+    "paragraphs": [
+      "Découvrez la programmation TV officielle des 16es de finale de la Coupe de France !"
+    ],
+    "key_points": [
+      "Découvrez la programmation TV officielle des 16es de finale de la Coupe de France !"
+    ],
+    "telegram_summary": "Découvrez la programmation TV officielle des 16es de finale de la Coupe de France !",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-la-programmation-tv-officielle-des-16es-de-finale-1016660",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-la-programmation-tv-officielle-des-16es-de-finale-1016660",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5db98010fe013cdc",
+    "published": "2026-12-21T15:04:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016660/412951/1200-L-coupe-de-france-la-programmation-tv-officielle-des-16es-de-finale.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016660/412951/1200-L-coupe-de-france-la-programmation-tv-officielle-des-16es-de-finale.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "1a8d8fa5f1c06b88",
@@ -872,7 +1041,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1004,7 +1173,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1582,7 +1751,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1680,7 +1849,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1743,7 +1912,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T15:11:16.546446+00:00"
+      "checked_at": "2026-12-21T15:40:25.946112+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2092,177 +2261,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "56b1f6fe81715e2d",
-    "title": "Le Barça obtient gain de cause dans le dossier Julián Álvarez !",
-    "summary": "Le FC Barcelone peut souffler dans le dossier Julián Álvarez. Selon les dernières informations de Mundo Deportivo, la Fédération espagnole de football a décidé d’annuler l’amende de 602 euros infligée (…)",
-    "summary_short": "Le FC Barcelone peut souffler dans le dossier Julián Álvarez. Selon les dernières informations de Mundo Deportivo, la Fédération espagnole de football a décidé d’annuler l’amende de 602 euros infligée (…)",
-    "content": "Le FC Barcelone peut souffler dans le dossier Julián Álvarez. Selon les dernières informations de Mundo Deportivo, la Fédération espagnole de football a décidé d’annuler l’amende de 602 euros infligée (…)",
-    "paragraphs": [
-      "Le FC Barcelone peut souffler dans le dossier Julián Álvarez. Selon les dernières informations de Mundo Deportivo, la Fédération espagnole de football a décidé d’annuler l’amende de 602 euros infligée (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone peut souffler dans le dossier Julián Álvarez.",
-      "Selon les dernières informations de Mundo Deportivo, la Fédération espagnole de football a décidé d’annuler l’amende de 602 euros infligée (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone peut souffler dans le dossier Julián Álvarez. Selon les dernières informations de Mundo Deportivo, la Fédération espagnole de football a décidé d’annuler l’amende de 602 euros infligée (…)",
-    "link": "https://www.footmercato.net/a8995977886561087314-le-barca-obtient-gain-de-cause-dans-le-dossier-julian-alvarez",
-    "source_url": "https://www.footmercato.net/a8995977886561087314-le-barca-obtient-gain-de-cause-dans-le-dossier-julian-alvarez",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=56b1f6fe81715e2d",
-    "published": "2026-12-21T10:47:08+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/julian-alvarez-69bb1de091eae.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/julian-alvarez-69bb1de091eae.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "4bad91dd8a4c37b0",
-    "title": "Stade Rennais : Yassir Zabiri règle ses comptes avec Franck Haise",
-    "summary": "Yassir Zabiri impute son manque de temps de jeu à Rennes à Franck Haise.",
-    "summary_short": "Yassir Zabiri impute son manque de temps de jeu à Rennes à Franck Haise.",
-    "content": "Yassir Zabiri impute son manque de temps de jeu à Rennes à Franck Haise.",
-    "paragraphs": [
-      "Yassir Zabiri impute son manque de temps de jeu à Rennes à Franck Haise."
-    ],
-    "key_points": [
-      "Yassir Zabiri impute son manque de temps de jeu à Rennes à Franck Haise."
-    ],
-    "telegram_summary": "Yassir Zabiri impute son manque de temps de jeu à Rennes à Franck Haise.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-yassir-zabiri-regle-ses-comptes-avec-franck-haise-549897.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-yassir-zabiri-regle-ses-comptes-avec-franck-haise-549897.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4bad91dd8a4c37b0",
-    "published": "2026-12-21T10:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261012095919-5088.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261012095919-5088.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "29cf141a7dcf7bee",
-    "title": "Tottenham agree to sell Richarlison to Trabzonspor",
-    "summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about Â£10m.",
-    "summary_short": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about Â£10m.",
-    "content": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about Â£10m.",
-    "paragraphs": [
-      "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about Â£10m."
-    ],
-    "key_points": [
-      "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about Â£10m."
-    ],
-    "telegram_summary": "Tottenham agree to sell Brazil forward Richarlison to Trabzonspor in a deal worth about Â£10m.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29cf141a7dcf7bee",
-    "published": "2026-12-21T10:44:59+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "f035f0478bc3ed66",
-    "title": "Iran: une adolescente brave l'obligation du port du voile pour faire irruption sur un terrain de foot",
-    "summary": "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi.",
-    "summary_short": "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi.",
-    "content": "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi.",
-    "paragraphs": [
-      "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi."
-    ],
-    "key_points": [
-      "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre.",
-      "Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi."
-    ],
-    "telegram_summary": "L'image d'une adolescente iranienne faisant irruption sur un terrain de football pour enlacer son joueur préféré est devenue virale ce week-end des 19 et 20 décembre. Son audace lui a valu les éloges de la lauréate du prix Nobel de la paix 2023, Narges Mohammadi.",
-    "link": "https://www.rfi.fr/fr/moyen-orient/20261221-iran-une-adolescente-brave-l-obligation-du-port-du-voile-pour-faire-irruption-sur-un-terrain-de-foot",
-    "source_url": "https://www.rfi.fr/fr/moyen-orient/20261221-iran-une-adolescente-brave-l-obligation-du-port-du-voile-pour-faire-irruption-sur-un-terrain-de-foot",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f035f0478bc3ed66",
-    "published": "2026-12-21T10:41:55+00:00",
-    "image": "https://s.rfi.fr/media/display/003e1780-fd2a-11f1-a612-93f4f5b28d02/w:1024/p:16x9/AFP-20240726-nikoubazl-familyra240725-npPEQ-v1-MidRes-FamilyRallyToSupportManda.jpg",
-    "source_image": "https://s.rfi.fr/media/display/003e1780-fd2a-11f1-a612-93f4f5b28d02/w:1024/p:16x9/AFP-20240726-nikoubazl-familyra240725-npPEQ-v1-MidRes-FamilyRallyToSupportManda.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "RFI",
-    "source_priority": 86,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "RFI"
-    ],
-    "quality_score": 86
-  },
-  {
-    "slug": "ca7c292c870622c0",
-    "title": "AS Monaco : Filipe Luis dresse un bilan très mitigé de la première partie de saison de l'ASM",
-    "summary": "Après la qualification obtenue pour les 16èmes de finale de la Coupe de France, face au Riviera FC (N2, 6-0), Filipe Luis, l'entraîneur de l'AS Monaco, a fait le point sur ses premiers mois sur le…",
-    "summary_short": "Après la qualification obtenue pour les 16èmes de finale de la Coupe de France, face au Riviera FC (N2, 6-0), Filipe Luis, l'entraîneur de l'AS Monaco, a fait le point sur ses premiers mois sur le…",
-    "content": "Après la qualification obtenue pour les 16èmes de finale de la Coupe de France, face au Riviera FC (N2, 6-0), Filipe Luis, l'entraîneur de l'AS Monaco, a fait le point sur ses premiers mois sur le…",
-    "paragraphs": [
-      "Après la qualification obtenue pour les 16èmes de finale de la Coupe de France, face au Riviera FC (N2, 6-0), Filipe Luis, l'entraîneur de l'AS Monaco, a fait le point sur ses premiers mois sur le…"
-    ],
-    "key_points": [
-      "Après la qualification obtenue pour les 16èmes de finale de la Coupe de France, face au Riviera FC (N2, 6-0), Filipe Luis, l'entraîneur de l'AS Monaco, a fait le point sur ses premiers mois sur le…"
-    ],
-    "telegram_summary": "Après la qualification obtenue pour les 16èmes de finale de la Coupe de France, face au Riviera FC (N2, 6-0), Filipe Luis, l'entraîneur de l'AS Monaco, a fait le point sur ses premiers mois sur le…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-dresse-un-bilan-tres-mitige-de-la-premiere-partie-de-saison-de-l-asm-549896.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-as-monaco-filipe-luis-dresse-un-bilan-tres-mitige-de-la-premiere-partie-de-saison-de-l-asm-549896.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca7c292c870622c0",
-    "published": "2026-12-21T10:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260823180703-8193.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260823180703-8193.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
