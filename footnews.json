@@ -227,7 +227,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -291,7 +291,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -367,40 +367,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d8fc243e721fd160",
-    "title": "Coupe de France : Thaon veut délocaliser son match face à l’OM sur un terrain de L2",
-    "summary": "Qualifié pour les 16es de finale de Coupe de France après son exploit face à Quevilly-Rouen, l'ES Thaon pourrait délocaliser la réception de l'Olympique de Marseille au stade Marcel-Picot, à Nancy.",
-    "summary_short": "Qualifié pour les 16es de finale de Coupe de France après son exploit face à Quevilly-Rouen, l'ES Thaon pourrait délocaliser la réception de l'Olympique de Marseille au stade Marcel-Picot, à Nancy.",
-    "content": "Qualifié pour les 16es de finale de Coupe de France après son exploit face à Quevilly-Rouen, l'ES Thaon pourrait délocaliser la réception de l'Olympique de Marseille au stade Marcel-Picot, à Nancy.",
-    "paragraphs": [
-      "Qualifié pour les 16es de finale de Coupe de France après son exploit face à Quevilly-Rouen, l'ES Thaon pourrait délocaliser la réception de l'Olympique de Marseille au stade Marcel-Picot, à Nancy."
-    ],
-    "key_points": [
-      "Qualifié pour les 16es de finale de Coupe de France après son exploit face à Quevilly-Rouen, l'ES Thaon pourrait délocaliser la réception de l'Olympique de Marseille au stade Marcel-Picot, à Nancy."
-    ],
-    "telegram_summary": "Qualifié pour les 16es de finale de Coupe de France après son exploit face à Quevilly-Rouen, l'ES Thaon pourrait délocaliser la réception de l'Olympique de Marseille au stade Marcel-Picot, à Nancy.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-thaon-veut-delocaliser-son-match-face-a-lom-sur-un-terrain-de-l2-1016607",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-thaon-veut-delocaliser-son-match-face-a-lom-sur-un-terrain-de-l2-1016607",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d8fc243e721fd160",
-    "published": "2026-12-21T12:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016607/412938/1200-L-coupe-de-france-thaon-veut-dlocaliser-son-match-face-lom-sur-un-terrain-de-l2.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016607/412938/1200-L-coupe-de-france-thaon-veut-dlocaliser-son-match-face-lom-sur-un-terrain-de-l2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "87fbe8c427946ed1",
@@ -491,7 +457,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -657,7 +623,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -773,6 +739,109 @@
     "quality_score": 83
   },
   {
+    "slug": "272557e9bc0747cf",
+    "title": "Le PSG victime d'une cyberattaque, des données d'abonnés potentiellement exposées en ligne",
+    "summary": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
+    "summary_short": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
+    "content": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
+    "paragraphs": [
+      "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football."
+    ],
+    "key_points": [
+      "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football."
+    ],
+    "telegram_summary": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
+    "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-psg-victime-d-une-cyberattaque-des-donnees-d-abonnes-potentiellement-exposees-en-ligne_8339114.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-psg-victime-d-une-cyberattaque-des-donnees-d-abonnes-potentiellement-exposees-en-ligne_8339114.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=272557e9bc0747cf",
+    "published": "2026-12-21T20:28:57+00:00",
+    "image": "https://www.franceinfo.fr/pictures/kwSZoDB5PNgOYrNSlpnsFIwo5xE/0x248:5472x3326/432x243/filters:format(jpg)/2022/10/12/phpQdXR8f.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/kwSZoDB5PNgOYrNSlpnsFIwo5xE/0x248:5472x3326/432x243/filters:format(jpg)/2022/10/12/phpQdXR8f.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "69c46b451434f5be",
+    "title": "OL : une magnifique nouvelle déjà en vue pour le match face à Endoume",
+    "summary": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
+    "summary_short": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
+    "content": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
+    "paragraphs": [
+      "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille."
+    ],
+    "key_points": [
+      "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille."
+    ],
+    "telegram_summary": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
+    "link": "https://www.onzemondial.com/coupe-de-france/ol-une-magnifique-nouvelle-deja-en-vue-pour-le-match-face-a-endoume-1016683",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/ol-une-magnifique-nouvelle-deja-en-vue-pour-le-match-face-a-endoume-1016683",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69c46b451434f5be",
+    "published": "2026-12-21T20:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016683/412957/1200-L-ol-une-magnifique-nouvelle-dj-en-vue-pour-le-match-face-endoume.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016683/412957/1200-L-ol-une-magnifique-nouvelle-dj-en-vue-pour-le-match-face-endoume.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5079df2c1f3e592d",
+    "title": "Iran : les femmes interdites de stade un match à Esteghlal",
+    "summary": "La Fédération iranienne de football a décidé de sanctionner Esteghlal après l’irruption d’Arefeh Azimi, une adolescente de 13 ans, sur la pelouse vendredi dernier. Selon l’AFP, le club de Téhéran a (…)",
+    "summary_short": "La Fédération iranienne de football a décidé de sanctionner Esteghlal après l’irruption d’Arefeh Azimi, une adolescente de 13 ans, sur la pelouse vendredi dernier. Selon l’AFP, le club de Téhéran a (…)",
+    "content": "La Fédération iranienne de football a décidé de sanctionner Esteghlal après l’irruption d’Arefeh Azimi, une adolescente de 13 ans, sur la pelouse vendredi dernier. Selon l’AFP, le club de Téhéran a (…)",
+    "paragraphs": [
+      "La Fédération iranienne de football a décidé de sanctionner Esteghlal après l’irruption d’Arefeh Azimi, une adolescente de 13 ans, sur la pelouse vendredi dernier. Selon l’AFP, le club de Téhéran a (…)"
+    ],
+    "key_points": [
+      "La Fédération iranienne de football a décidé de sanctionner Esteghlal après l’irruption d’Arefeh Azimi, une adolescente de 13 ans, sur la pelouse vendredi dernier.",
+      "Selon l’AFP, le club de Téhéran a (…)"
+    ],
+    "telegram_summary": "La Fédération iranienne de football a décidé de sanctionner Esteghlal après l’irruption d’Arefeh Azimi, une adolescente de 13 ans, sur la pelouse vendredi dernier. Selon l’AFP, le club de Téhéran a (…)",
+    "link": "https://www.footmercato.net/a8443747293662855686-iran-les-femmes-interdites-de-stade-un-match-a-esteghlal",
+    "source_url": "https://www.footmercato.net/a8443747293662855686-iran-les-femmes-interdites-de-stade-un-match-a-esteghlal",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5079df2c1f3e592d",
+    "published": "2026-12-21T20:20:29+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight105385-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight105385-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "647d64d87de0d89c",
     "title": "Mercato Nantes : Les dirigeants des Canaris ont une petite idée derrière la tête dans le dossier Johann Lepenant !",
     "summary": "Johann Lepenant, le milieu de terrain du FC Nantes, pourrait quitter les Canaris au cours du mercato d'hiver à venir.",
@@ -805,6 +874,40 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "722bc55e7e9c0739",
+    "title": "Barça : un scandale judiciaire à 2,7 M€ impliquant Bartomeu et le frère de Messi éclate",
+    "summary": "Le FC Barcelone, son ancien président Josep Maria Bartomeu et Rodrigo Messi seraient sous le coup d'une enquête pour fraude fiscale estimée à 2,7 millions d'euros.",
+    "summary_short": "Le FC Barcelone, son ancien président Josep Maria Bartomeu et Rodrigo Messi seraient sous le coup d'une enquête pour fraude fiscale estimée à 2,7 millions d'euros.",
+    "content": "Le FC Barcelone, son ancien président Josep Maria Bartomeu et Rodrigo Messi seraient sous le coup d'une enquête pour fraude fiscale estimée à 2,7 millions d'euros.",
+    "paragraphs": [
+      "Le FC Barcelone, son ancien président Josep Maria Bartomeu et Rodrigo Messi seraient sous le coup d'une enquête pour fraude fiscale estimée à 2,7 millions d'euros."
+    ],
+    "key_points": [
+      "Le FC Barcelone, son ancien président Josep Maria Bartomeu et Rodrigo Messi seraient sous le coup d'une enquête pour fraude fiscale estimée à 2,7 millions d'euros."
+    ],
+    "telegram_summary": "Le FC Barcelone, son ancien président Josep Maria Bartomeu et Rodrigo Messi seraient sous le coup d'une enquête pour fraude fiscale estimée à 2,7 millions d'euros.",
+    "link": "https://www.onzemondial.com/liga/barca-un-scandale-judiciaire-a-27-me-impliquant-bartomeu-et-le-frere-de-messi-eclate-1016711",
+    "source_url": "https://www.onzemondial.com/liga/barca-un-scandale-judiciaire-a-27-me-impliquant-bartomeu-et-le-frere-de-messi-eclate-1016711",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=722bc55e7e9c0739",
+    "published": "2026-12-21T20:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016711/412963/1200-L-bara-un-scandale-judiciaire-2-7-m-impliquant-bartomeu-et-le-frre-de-messi-clate.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016711/412963/1200-L-bara-un-scandale-judiciaire-2-7-m-impliquant-bartomeu-et-le-frre-de-messi-clate.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "96e78f8d986a752a",
@@ -856,7 +959,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1191,7 +1294,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1497,7 +1600,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1595,7 +1698,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1948,42 +2051,6 @@
     "quality_score": 88
   },
   {
-    "slug": "8838aeebbe7d3b8a",
-    "title": "Coupe de France : la programmation TV des 16es est tombée",
-    "summary": "On connaît toutes les affiches des seizièmes de finale de la Coupe de France depuis hier. Désormais, on a également la programmation TV. Les festivités débuteront le vendredi 8 janvier par le match (…)",
-    "summary_short": "On connaît toutes les affiches des seizièmes de finale de la Coupe de France depuis hier. Désormais, on a également la programmation TV. Les festivités débuteront le vendredi 8 janvier par le match (…)",
-    "content": "On connaît toutes les affiches des seizièmes de finale de la Coupe de France depuis hier. Désormais, on a également la programmation TV. Les festivités débuteront le vendredi 8 janvier par le match (…)",
-    "paragraphs": [
-      "On connaît toutes les affiches des seizièmes de finale de la Coupe de France depuis hier. Désormais, on a également la programmation TV. Les festivités débuteront le vendredi 8 janvier par le match (…)"
-    ],
-    "key_points": [
-      "On connaît toutes les affiches des seizièmes de finale de la Coupe de France depuis hier.",
-      "Désormais, on a également la programmation TV.",
-      "Les festivités débuteront le vendredi 8 janvier par le match (…)"
-    ],
-    "telegram_summary": "On connaît toutes les affiches des seizièmes de finale de la Coupe de France depuis hier. Désormais, on a également la programmation TV. Les festivités débuteront le vendredi 8 janvier par le match (…)",
-    "link": "https://www.footmercato.net/a8767135252526315681-coupe-de-france-la-programmation-tv-des-16es-est-tombee",
-    "source_url": "https://www.footmercato.net/a8767135252526315681-coupe-de-france-la-programmation-tv-des-16es-est-tombee",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8838aeebbe7d3b8a",
-    "published": "2026-12-21T15:47:43+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "0d8475bc5f7bdd9b",
     "title": "Rentrée scolaire, immobilier et avenir à Barcelone, l'échange sans filtre Messi-Tévez qui régale le web",
     "summary": "Une discussion de vestiaire entre Lionel Messi et Carlos Tevez régale les internautes !",
@@ -2242,80 +2309,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T20:11:30.274344+00:00"
+      "checked_at": "2026-12-21T20:40:10.166882+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "5fe70b810bee572e",
-    "title": "Mercato OL : Lyon bientôt libéré définitivement du fantôme Matt Turner, avec une petite somme à la clé",
-    "summary": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
-    "summary_short": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
-    "content": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
-    "paragraphs": [
-      "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon."
-    ],
-    "key_points": [
-      "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon."
-    ],
-    "telegram_summary": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-bientot-libere-definitivement-du-fantome-matt-turner-avec-une-petite-somme-a-la-cle-549913.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-bientot-libere-definitivement-du-fantome-matt-turner-avec-une-petite-somme-a-la-cle-549913.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fe70b810bee572e",
-    "published": "2026-12-21T14:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731122820-7124.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731122820-7124.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "35fa8089b46ebd22",
-    "title": "Stade Rennais : « Je ne sais toujours pas pourquoi », les révélations fracassantes de Zabiri sur Franck Haise",
-    "summary": "Prêté au Racing Santander, où il enchaîne les buts, Yassir Zabiri est revenu sur son passage compliqué au Stade Rennais et sa relation particulièrement tendue avec Franck Haise.",
-    "summary_short": "Prêté au Racing Santander, où il enchaîne les buts, Yassir Zabiri est revenu sur son passage compliqué au Stade Rennais et sa relation particulièrement tendue avec Franck Haise.",
-    "content": "Prêté au Racing Santander, où il enchaîne les buts, Yassir Zabiri est revenu sur son passage compliqué au Stade Rennais et sa relation particulièrement tendue avec Franck Haise.",
-    "paragraphs": [
-      "Prêté au Racing Santander, où il enchaîne les buts, Yassir Zabiri est revenu sur son passage compliqué au Stade Rennais et sa relation particulièrement tendue avec Franck Haise."
-    ],
-    "key_points": [
-      "Prêté au Racing Santander, où il enchaîne les buts, Yassir Zabiri est revenu sur son passage compliqué au Stade Rennais et sa relation particulièrement tendue avec Franck Haise."
-    ],
-    "telegram_summary": "Prêté au Racing Santander, où il enchaîne les buts, Yassir Zabiri est revenu sur son passage compliqué au Stade Rennais et sa relation particulièrement tendue avec Franck Haise.",
-    "link": "https://www.onzemondial.com/ligue-1/stade-rennais-je-ne-sais-toujours-pas-pourquoi-les-revelations-fracassantes-de-zabiri-sur-franck-haise-1016624",
-    "source_url": "https://www.onzemondial.com/ligue-1/stade-rennais-je-ne-sais-toujours-pas-pourquoi-les-revelations-fracassantes-de-zabiri-sur-franck-haise-1016624",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35fa8089b46ebd22",
-    "published": "2026-12-21T14:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016624/412943/1200-L-stade-rennais-je-ne-sais-toujours-pas-pourquoi-les-rvlations-fracassantes-de-zabiri-sur-franck-haise.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016624/412943/1200-L-stade-rennais-je-ne-sais-toujours-pas-pourquoi-les-rvlations-fracassantes-de-zabiri-sur-franck-haise.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
