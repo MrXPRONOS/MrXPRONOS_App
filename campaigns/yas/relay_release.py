@@ -132,6 +132,8 @@ def upload():
                              'reply_markup': json.dumps(markup)},
                {'photo': (ART.name, image, 'image/png')})
     require(m['chat']['id'] == STAGE and m['reply_markup'] == markup and m['photo'], 'UPLOAD_CHECK')
+    require(isinstance(m.get('message_id'), int) and m['message_id'] > 0, 'STAGE_RECEIPT')
+    print('YAS_PREVIEW https://t.me/predict_mrxp/' + str(m['message_id']), flush=True)
     return m['photo'][-1]
 
 
@@ -152,8 +154,13 @@ def main(apply):
     if not apply:
         return
     photo = upload()
-    before = read('manager_lease')
-    require(json.loads(before)['until'] <= time.time()*1000, 'BUSY')
+    for n in range(16):
+        before = read('manager_lease')
+        if json.loads(before)['until'] <= time.time()*1000:
+            break
+        if n == 15:
+            raise SystemExit('YAS_BUSY')
+        time.sleep(2)
     lock = json.dumps({'token': str(uuid4()), 'until': int(time.time()*1000)+600000}, separators=(',', ':'))
     lease(before, lock)
     try:

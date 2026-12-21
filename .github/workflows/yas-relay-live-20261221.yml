@@ -1,0 +1,33 @@
+name: Yas - Activer la nouvelle affiche du relais existant
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-live-20261221.yml']
+permissions:
+  contents: read
+concurrency:
+  group: yas-relay-7198
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.event.before == '4bf2e28fb2119b227d871009a51bb2be4423b273' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            campaigns/yas/assets/affiche-relais.png
+            campaigns/yas/relay_release.py
+      - name: Vérifier l’image approuvée
+        run: |
+          test "$(git hash-object campaigns/yas/assets/affiche-relais.png)" = "debce9240bab5ce45881ed301ff3a342716d4a55"
+          python3 -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Actualiser uniquement le relais du guide 7198
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 campaigns/yas/relay_release.py --apply
