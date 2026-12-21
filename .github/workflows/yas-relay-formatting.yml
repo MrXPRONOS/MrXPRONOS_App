@@ -1,0 +1,70 @@
+name: Yas - Activer les styles Telegram des légendes de relais
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-formatting.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mrxpronos-telegram-membership-setup
+  cancel-in-progress: false
+jobs:
+  renderer:
+    if: github.event.before == '15bc4d8233e214817c11ea66dfd6f8290d0b5af3' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            supabase/functions/telegram-membership/
+            supabase/config.toml
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Tester les relais, la programmation et les contrôles du bot hors ligne
+        run: deno test --no-check --allow-env supabase/functions/telegram-membership/*.test.ts
+      - uses: supabase/setup-cli@v1
+        with:
+          version: latest
+      - name: Vérifier la version en service et déployer uniquement telegram-membership
+        env:
+          SUPABASE_ACCESS_TOKEN: ${{ secrets.SUPABASE_ACCESS_TOKEN }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          project='nhwafcpndlufzzxexikh'
+          function_dir=supabase/functions/telegram-membership
+          supabase functions list --project-ref "$project" -o json | python3 -c 'import sys,json; f=[x for x in json.load(sys.stdin) if x["slug"]=="telegram-membership"]; assert len(f)==1 and f[0]["status"]=="ACTIVE" and f[0]["verify_jwt"] is False, "YAS_SETTINGS_CHANGED"'
+          compare_live() {
+            local tmp path expected live result=0
+            tmp="$(mktemp -d)"
+            (cd "$tmp" && supabase functions download telegram-membership --project-ref "$project" --use-api)
+            for path in "$function_dir"/*.ts; do
+              [[ "$path" = *.test.ts ]] && continue
+              expected="$(git rev-parse "$1:$path")"
+              if [[ ! -f "$tmp/$path" ]]; then
+                echo "YAS_MISSING $path"
+                result=1
+                continue
+              fi
+              live="$(git hash-object "$tmp/$path")"
+              if [[ "$live" != "$expected" ]]; then
+                echo "YAS_VERSION_DIFF $path"
+                result=1
+              fi
+            done
+            return "$result"
+          }
+          if ! compare_live HEAD^; then
+            echo YAS_PRODUCTION_CHANGED
+            exit 1
+          fi
+          echo YAS_BASELINE_OK
+          supabase functions deploy telegram-membership --project-ref "$project" --use-api
+          compare_live HEAD
+          curl -fsS --retry 3 --max-time 25 "https://$project.supabase.co/functions/v1/telegram-membership" | python3 -c 'import json,sys; j=json.load(sys.stdin); assert j["ok"] and j["service"]=="telegram-membership" and j.get("cinex_publish")'
+          echo YAS_RENDERER_DEPLOYED

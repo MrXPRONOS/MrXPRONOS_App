@@ -39,8 +39,29 @@ export function relaySourceMatches(source:R,info:R){
 export function relayEligible(inventory:R[],source?:unknown){
  return inventory.filter(c=>c.role==="distribution"&&chatId(c.chat_id)&&!eq(c.chat_id,source));
 }
+// Relay captions remain plain text. Only explicitly supplied Telegram emphasis
+// is forwarded, never link targets, HTML, or formatting from a channel profile.
+export function relayCaptionEntities(text:string, spans?:unknown):R[]{
+ if(!Array.isArray(spans)||spans.length>100)return [];
+ const boundary=(n:number)=>Number.isInteger(n)&&n>=0&&n<=text.length&&
+  !(n>0&&n<text.length&&/[\uD800-\uDBFF]/.test(text[n-1])&&/[\uDC00-\uDFFF]/.test(text[n]));
+ const valid:R[]=[];
+ for(const e of spans){
+  if(!e||!["bold","italic","blockquote"].includes(e.type))continue;
+  const {type,offset,length}=e,end=offset+length;
+  if(!boundary(offset)||!Number.isInteger(length)||length<1||!boundary(end))continue;
+  const conflict=valid.some(v=>{
+   const stop=v.offset+v.length;
+   if(stop<=offset||end<=v.offset)return false;
+   if(type===v.type)return true;
+   return !(v.offset<=offset&&end<=stop||offset<=v.offset&&stop<=end);
+  });
+  if(!conflict)valid.push({type,offset,length});
+ }
+ return valid.sort((a,b)=>a.offset-b.offset||b.length-a.length);
+}
 export function relayItem(card:R):R{
- return {id:1,kind:"poster",file:card.photo.file,unique:card.photo.unique,raw:card.caption,entities:[],markup:null,custom_buttons:[{text:card.button,url:relaySourceUrl(card.source)}],relay_source:card.source,relay_card_id:card.id};
+ return {id:1,kind:"poster",file:card.photo.file,unique:card.photo.unique,raw:card.caption,entities:[],caption_entities:relayCaptionEntities(card.caption,card.caption_entities),markup:null,custom_buttons:[{text:card.button,url:relaySourceUrl(card.source)}],relay_source:card.source,relay_card_id:card.id};
 }
 export function validRelayCard(c:R,uid:number){
  return !!c&&uuid(c.id)&&eq(c.owner_id,uid)&&typeof c.name==="string"&&c.name.trim().length>0&&c.name.length<=60&&typeof c.button==="string"&&c.button.trim().length>0&&c.button.length<=60&&typeof c.caption==="string"&&c.caption.trim().length>0&&c.caption.length<=1024&&!!relaySourceUrl(c.source)&&["forward","link"].includes(c.source.proof)&&typeof c.photo?.file==="string"&&!!c.photo.file&&typeof c.photo?.unique==="string"&&!!c.photo.unique;
@@ -74,7 +95,7 @@ export function createRelayEngine(d:Deps){
   ]));
  }
  async function photo(api:Api,uid:number,c:R){
-  await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,reply_markup:{inline_keyboard:[[{text:c.button,url:relaySourceUrl(c.source)}]]}});
+  await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,caption_entities:relayCaptionEntities(c.caption,c.caption_entities),reply_markup:{inline_keyboard:[[{text:c.button,url:relaySourceUrl(c.source)}]]}});
  }
  async function detail(api:Api,uid:number,c:R){
   await say(api,uid,"🔗 "+c.name+"\nSource : "+c.source.title+"\n"+relaySourceUrl(c.source)+"\nBouton : "+c.button+"\n"+(c.source.username?"Lien public.":"Lien privé : réservé aux membres du canal source.")+"\n"+(c.source.proof==="link"?"Lien fourni par toi ; Telegram ne permet pas au bot de lire arbitrairement le message.":"Référence issue d’un message transféré.")+"\nFiche sauvegardée, réutilisable à tout moment.",kb([[btn("👁 Aperçu privé","pub:relay:see:"+c.id)],[btn("📤 Diffuser / programmer","pub:relay:use:"+c.id)],[btn("Dupliquer et modifier","pub:relay:clone:"+c.id)],[back()]]));
@@ -129,7 +150,7 @@ export function createRelayEngine(d:Deps){
    if(open[1]==="card"){await detail(api,uid,c!);return true;}
    if(open[1]==="see"){await photo(api,uid,c!);await detail(api,uid,c!);return true;}
    idle(s);
-   if(open[1]==="clone"){s=await begin(uid,"relay_button",{card:{...c,id:crypto.randomUUID(),name:"",button:"",caption:"",photo:null}});await resume(api,s);return true;}
+   if(open[1]==="clone"){s=await begin(uid,"relay_button",{card:{...c,id:crypto.randomUUID(),name:"",button:"",caption:"",caption_entities:[],photo:null}});await resume(api,s);return true;}
    s=await begin(uid,"relay_targets",{card:c,targets:[]});await targets(api,s);return true;
   }
   if(cb){

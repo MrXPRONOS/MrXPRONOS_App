@@ -4,7 +4,7 @@ export { cleanText, styleText } from "./cinex-text.ts";
 import { Hold, TelegramFailure, classifyFailure, ready, state as safetyState, setting, setSetting, takeLease, releaseLease, managerMenu, isOwner, bootstrapOwner, durableNotice, drainNotices } from "./cinex-control.ts";
 import { historicalPublicationLabels, posterMatches, manualArchiveLabels, drainArchive, media, sequentialArchiveLabels, registerBundle, checkBundleAccess, archiveButtons, probeMedia, legacyProofTick } from "./cinex-archive.ts";
 import { createCampaignEngine } from "./cinex-campaign.ts";
-import { createRelayEngine, validRelayItem, relaySourceMatches } from "./cinex-relay.ts";
+import { createRelayEngine, validRelayItem, relaySourceMatches, relayCaptionEntities } from "./cinex-relay.ts";
 // Owner-only Telegram publication editor and durable Bot API delivery engine.
 type R=Record<string,any>;
 type Api=(method:string,data:R)=>Promise<any>;
@@ -346,7 +346,7 @@ export function normalizedItem(m:R):R|null{
  return {...f,id:m.message_id,raw:m.caption??m.text??"",entities:m.caption_entities??m.entities??[],markup:m.reply_markup||null};
 }
 function content(i:R,l:R,limit:number){
- if(i.relay_source){if(typeof i.raw!=="string"||i.raw.length>limit)throw new Review("Description du relais invalide.");return {text:i.raw,entities:[],parse_mode:undefined};}
+ if(i.relay_source){if(typeof i.raw!=="string"||i.raw.length>limit)throw new Review("Description du relais invalide.");return {text:i.raw,entities:relayCaptionEntities(i.raw,i.caption_entities),parse_mode:undefined};}
  const m=cleanTextDetailed(i.raw,i.entities,l.clean,l.cleanup_signatures),base=m.text;
  const footer=i.method==="sendVideoNote"?"":String(l.footer||""),t=base+(footer?(base?"\n\n":"")+footer:"");
  if(t.length>limit)throw new Review("Description trop longue ("+limit+" caractères).");

@@ -731,3 +731,18 @@ Deno.test("successful minimal PostgREST insert returns 201 with no body and must
  }
  let missing=false;try{await publicationDbRows(new Response(null,{status:201}),"return=representation");}catch{missing=true;}eq(missing,true);
 });
+
+import {relayCaptionEntities,relayItem,validRelayItem} from "./cinex-relay.ts";
+Deno.test("relay keeps Telegram emphasis and source protections without allowing links in captions",()=>{
+ const raw="🎁 Bonus\n📲 Voir le guide";
+ const spans=[{type:"bold",offset:3,length:5},{type:"blockquote",offset:9,length:16},{type:"italic",offset:12,length:4}];
+ const card={id:"12345678-abcd-1234-abcd-123456789012",caption:raw,photo:{file:"fixture",unique:"demo"},
+  source:{chat_id:"-100111111111",message_id:7198,username:"mrxpronosfr"},button:"Voir le guide"};
+ eq(relayItem(card).caption_entities,[]);
+ const item=relayItem({...card,caption_entities:spans});
+ eq(item.raw,raw);eq(item.caption_entities,spans);
+ eq(validRelayItem(item,{mode:"simple",targets:["-100222222222"]}),true);
+ eq(validRelayItem(item,{mode:"simple",targets:[card.source.chat_id]}),false);
+ eq(relayCaptionEntities(raw,[...spans,{type:"text_link",offset:3,length:5,url:"https://invalid.example"},
+  {type:"italic",offset:1,length:2},{type:"bold",offset:14,length:40},{type:"blockquote",offset:12,length:4}]),spans);
+});
