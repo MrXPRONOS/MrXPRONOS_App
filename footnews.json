@@ -123,7 +123,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -187,7 +187,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -456,7 +456,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -622,7 +622,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -736,6 +736,69 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "33c21f9d44fd34a5",
+    "title": "Le cri du cœur d’Iker Casillas sur la situation de Manchester United",
+    "summary": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
+    "summary_short": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
+    "content": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
+    "paragraphs": [
+      "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)"
+    ],
+    "key_points": [
+      "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)"
+    ],
+    "telegram_summary": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
+    "link": "https://www.footmercato.net/a3189945964097480458-le-cri-du-coeur-diker-casillas-sur-la-situation-de-manchester-united",
+    "source_url": "https://www.footmercato.net/a3189945964097480458-le-cri-du-coeur-diker-casillas-sur-la-situation-de-manchester-united",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33c21f9d44fd34a5",
+    "published": "2026-12-21T18:42:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/casillas.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/casillas.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50651521",
+      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
+      "published": "2026-12-01T23:58:21Z",
+      "score": 0.222,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Manchester United",
+        "Stade Rennais"
+      ],
+      "athletes": [
+        "Mahamadou Nagida"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
   },
   {
     "slug": "2307407f88ea840f",
@@ -1035,7 +1098,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1133,7 +1196,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1780,7 +1843,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1912,7 +1975,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T18:40:36.533262+00:00"
+      "checked_at": "2026-12-21T18:53:02.370471+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2094,41 +2157,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "1468a2f59cb379a6",
-    "title": "200 pantettoni, 400 bouteilles de vin… les cadeaux de Gattuso aux employés de la Lazio",
-    "summary": "Gennaro Gattuso a décidé de jouer les Pères Noël avant l’heure à la Lazio. L’entraîneur italien a commandé 200 panettoni et 400 bouteilles de vin auprès d’un domaine viticole réputé de Toscane, à (…)",
-    "summary_short": "Gennaro Gattuso a décidé de jouer les Pères Noël avant l’heure à la Lazio. L’entraîneur italien a commandé 200 panettoni et 400 bouteilles de vin auprès d’un domaine viticole réputé de Toscane, à (…)",
-    "content": "Gennaro Gattuso a décidé de jouer les Pères Noël avant l’heure à la Lazio. L’entraîneur italien a commandé 200 panettoni et 400 bouteilles de vin auprès d’un domaine viticole réputé de Toscane, à (…)",
-    "paragraphs": [
-      "Gennaro Gattuso a décidé de jouer les Pères Noël avant l’heure à la Lazio. L’entraîneur italien a commandé 200 panettoni et 400 bouteilles de vin auprès d’un domaine viticole réputé de Toscane, à (…)"
-    ],
-    "key_points": [
-      "Gennaro Gattuso a décidé de jouer les Pères Noël avant l’heure à la Lazio.",
-      "L’entraîneur italien a commandé 200 panettoni et 400 bouteilles de vin auprès d’un domaine viticole réputé de Toscane, à (…)"
-    ],
-    "telegram_summary": "Gennaro Gattuso a décidé de jouer les Pères Noël avant l’heure à la Lazio. L’entraîneur italien a commandé 200 panettoni et 400 bouteilles de vin auprès d’un domaine viticole réputé de Toscane, à (…)",
-    "link": "https://www.footmercato.net/a7056116419378364948-200-pantettoni-400-bouteilles-de-vin-les-cadeaux-de-gattuso-aux-employes-de-la-lazio",
-    "source_url": "https://www.footmercato.net/a7056116419378364948-200-pantettoni-400-bouteilles-de-vin-les-cadeaux-de-gattuso-aux-employes-de-la-lazio",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1468a2f59cb379a6",
-    "published": "2026-12-21T13:44:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine418369-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine418369-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "c7afcbc42fb7be9d",
