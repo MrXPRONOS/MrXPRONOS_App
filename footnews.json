@@ -1,5 +1,74 @@
 [
   {
+    "slug": "0145d0b9c36997d1",
+    "title": "Roberto Martinez est le nouveau sélectionneur des États-Unis",
+    "summary": "C’est désormais officiel : Roberto Martinez est le nouveau sélectionneur des États-Unis. La fédération américaine de football (US Soccer) a annoncé ce lundi la nomination du technicien espagnol de 53 (…)",
+    "summary_short": "C’est désormais officiel : Roberto Martinez est le nouveau sélectionneur des États-Unis. La fédération américaine de football (US Soccer) a annoncé ce lundi la nomination du technicien espagnol de 53 (…)",
+    "content": "C’est désormais officiel : Roberto Martinez est le nouveau sélectionneur des États-Unis. La fédération américaine de football (US Soccer) a annoncé ce lundi la nomination du technicien espagnol de 53 (…)",
+    "paragraphs": [
+      "C’est désormais officiel : Roberto Martinez est le nouveau sélectionneur des États-Unis. La fédération américaine de football (US Soccer) a annoncé ce lundi la nomination du technicien espagnol de 53 (…)"
+    ],
+    "key_points": [
+      "C’est désormais officiel : Roberto Martinez est le nouveau sélectionneur des États-Unis.",
+      "La fédération américaine de football (US Soccer) a annoncé ce lundi la nomination du technicien espagnol de 53 (…)"
+    ],
+    "telegram_summary": "C’est désormais officiel : Roberto Martinez est le nouveau sélectionneur des États-Unis. La fédération américaine de football (US Soccer) a annoncé ce lundi la nomination du technicien espagnol de 53 (…)",
+    "link": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis",
+    "source_url": "https://www.footmercato.net/a7395938458309328089-roberto-martinez-est-le-nouveau-selectionneur-des-etats-unis",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0145d0b9c36997d1",
+    "published": "2026-12-21T14:17:18+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-martinez-67e29ec8aa0f3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-martinez-67e29ec8aa0f3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 5,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "fafccc12416fae90",
+    "title": "Mercato Reims : Le Stade de Reims annonce le départ d'un joueur important (officiel)",
+    "summary": "Arrivé en janvier 2024 au Stade de Reims, le latéral gauche espagnol Sergio Akieme retourne au pays, du côté du Malaga CF, sous la forme d'un prêt avec option d'achat.",
+    "summary_short": "Arrivé en janvier 2024 au Stade de Reims, le latéral gauche espagnol Sergio Akieme retourne au pays, du côté du Malaga CF, sous la forme d'un prêt avec option d'achat.",
+    "content": "Arrivé en janvier 2024 au Stade de Reims, le latéral gauche espagnol Sergio Akieme retourne au pays, du côté du Malaga CF, sous la forme d'un prêt avec option d'achat.",
+    "paragraphs": [
+      "Arrivé en janvier 2024 au Stade de Reims, le latéral gauche espagnol Sergio Akieme retourne au pays, du côté du Malaga CF, sous la forme d'un prêt avec option d'achat."
+    ],
+    "key_points": [
+      "Arrivé en janvier 2024 au Stade de Reims, le latéral gauche espagnol Sergio Akieme retourne au pays, du côté du Malaga CF, sous la forme d'un prêt avec option d'achat."
+    ],
+    "telegram_summary": "Arrivé en janvier 2024 au Stade de Reims, le latéral gauche espagnol Sergio Akieme retourne au pays, du côté du Malaga CF, sous la forme d'un prêt avec option d'achat.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-reims-le-stade-de-reims-annonce-le-depart-d-un-joueur-important-officiel-549910.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-reims-le-stade-de-reims-annonce-le-depart-d-un-joueur-important-officiel-549910.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fafccc12416fae90",
+    "published": "2026-12-21T14:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220721-5820.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220721-5820.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "cb6a7bfe264664b4",
     "title": "Coupe de France : ES Thaon - OM : le 16ème de finale pourrait se jouer dans ce beau stade de Ligue 2",
     "summary": "Le Stade Robert-Sayer, d'une capacité de 3 000 places, n'étant pas propice à accueillir l'OM, l'ES Thaon (National 2), qualifié pour les 16èmes de finale de Coupe de France et futur adversaire de…",
@@ -274,40 +343,6 @@
     "quality_score": 88
   },
   {
-    "slug": "e4ef4be048ff6633",
-    "title": "Mercato Naples : feu vert pour le départ de De Bruyne",
-    "summary": "Ce n'est qu'une question de jours avant que Kevin De Bruyne (35 ans, 13 matchs et 4 buts en Serie A cette saison) quitte Na......",
-    "summary_short": "Ce n'est qu'une question de jours avant que Kevin De Bruyne (35 ans, 13 matchs et 4 buts en Serie A cette saison) quitte Na......",
-    "content": "Ce n'est qu'une question de jours avant que Kevin De Bruyne (35 ans, 13 matchs et 4 buts en Serie A cette saison) quitte Na......",
-    "paragraphs": [
-      "Ce n'est qu'une question de jours avant que Kevin De Bruyne (35 ans, 13 matchs et 4 buts en Serie A cette saison) quitte Na......"
-    ],
-    "key_points": [
-      "Ce n'est qu'une question de jours avant que Kevin De Bruyne (35 ans, 13 matchs et 4 buts en Serie A cette saison) quitte Na......"
-    ],
-    "telegram_summary": "Ce n'est qu'une question de jours avant que Kevin De Bruyne (35 ans, 13 matchs et 4 buts en Serie A cette saison) quitte Na......",
-    "link": "https://www.maxifoot.fr/naples/feu-vert-pour-le-depart-de-de-bruyne-foot-470038.htm",
-    "source_url": "https://www.maxifoot.fr/naples/feu-vert-pour-le-depart-de-de-bruyne-foot-470038.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e4ef4be048ff6633",
-    "published": "2026-12-21T10:47:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470038.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470038.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "73d596b57e3013d1",
     "title": "Le but dingue de Ryan Giggs lors du jubilé de Carlos Tévez",
     "summary": "Ce dimanche soir, lors du jubilé de Carlos Tévez disputé à la Bombonera, les anciens complices du couloir gauche de Manchester United ont rappelé que les automatismes ne s’effacent jamais.",
@@ -464,7 +499,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T14:10:36.246376+00:00"
+      "checked_at": "2026-12-21T14:40:40.552836+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -630,7 +665,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T14:10:36.246376+00:00"
+      "checked_at": "2026-12-21T14:40:40.552836+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -853,6 +888,74 @@
     "quality_score": 82
   },
   {
+    "slug": "5fe70b810bee572e",
+    "title": "Mercato OL : Lyon bientôt libéré définitivement du fantôme Matt Turner, avec une petite somme à la clé",
+    "summary": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
+    "summary_short": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
+    "content": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
+    "paragraphs": [
+      "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon."
+    ],
+    "key_points": [
+      "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon."
+    ],
+    "telegram_summary": "Acheté 8 millions d'euros par l'OL de John Textor à l'été 2025, Matt Turner, gardien international américain, n'a jamais mis un pied à Lyon.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-bientot-libere-definitivement-du-fantome-matt-turner-avec-une-petite-somme-a-la-cle-549913.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-bientot-libere-definitivement-du-fantome-matt-turner-avec-une-petite-somme-a-la-cle-549913.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5fe70b810bee572e",
+    "published": "2026-12-21T14:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731122820-7124.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731122820-7124.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "31ee5db899eec09f",
+    "title": "Striker, centre-back and left-back - rock bottom Man Utd's January transfer plan",
+    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "summary_short": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "content": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "paragraphs": [
+      "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy"
+    ],
+    "key_points": [
+      "Manchester United need to buy their way out of trouble at the bottom of the Premier League."
+    ],
+    "telegram_summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31ee5db899eec09f",
+    "published": "2026-12-21T14:14:15+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/999a/live/c6452d80-fd41-11f1-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "a1ccb7e4a6d1b8e8",
     "title": "Rennes : les premiers effets de la méthode Walid Regragui sont visibles",
     "summary": "Après des débuts fracassants sur le banc du Stade Rennais, Walid Regragui semble déjà avoir marqué les esprits. Avec une large victoire face à Sablé et un vestiaire visiblement séduit par son (…)",
@@ -886,6 +989,44 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "08f8679174fb788e",
+    "title": "EXCLU - Hamza Pvris : « Harry Kane, on dirait un chauffeur VTC »",
+    "summary": "Phénomène incontournable des réseaux, Hamza Pvris fait l'unanimité grâce à un humour piquant et authentique, régulièrement validé et repartagé par les plus grandes stars du football.",
+    "summary_short": "Phénomène incontournable des réseaux, Hamza Pvris fait l'unanimité grâce à un humour piquant et authentique, régulièrement validé et repartagé par les plus grandes stars du football.",
+    "content": "Phénomène incontournable des réseaux, Hamza Pvris fait l'unanimité grâce à un humour piquant et authentique, régulièrement validé et repartagé par les plus grandes stars du football. Mais au-delà des vannes et des millions de vues, c’est avant tout un pur connaisseur qui respire le ballon rond avec une vraie culture du jeu. De ses débuts tardifs sur les terrains rugueux de district jusqu'à ses tournages aux côtés de légendes, il rembobine le film de sa passion sans langue de bois ni filtre. Rencontre avec le créateur de contenu du moment.",
+    "paragraphs": [
+      "Phénomène incontournable des réseaux, Hamza Pvris fait l'unanimité grâce à un humour piquant et authentique, régulièrement validé et repartagé par les plus grandes stars du football. Mais au-delà des vannes et des millions de vues, c’est avant tout un pur connaisseur qui respire le ballon rond avec une vraie culture du jeu. De ses débuts tardifs sur les terrains rugueux de district jusqu'à ses tournages aux côtés de légendes, il rembobine le film de sa passion sans langue de bois ni filtre.",
+      "Rencontre avec le créateur de contenu du moment."
+    ],
+    "key_points": [
+      "Phénomène incontournable des réseaux, Hamza Pvris fait l'unanimité grâce à un humour piquant et authentique, régulièrement validé et repartagé par les plus grandes stars du football.",
+      "Mais au-delà des vannes et des millions de vues, c’est avant tout un pur connaisseur qui respire le ballon rond avec une vraie culture du jeu.",
+      "De ses débuts tardifs sur les terrains rugueux de district jusqu'à ses tournages aux côtés de légendes, il rembobine le film de sa passion sans langue de bois ni filtre.",
+      "Rencontre avec le créateur de contenu du moment."
+    ],
+    "telegram_summary": "Phénomène incontournable des réseaux, Hamza Pvris fait l'unanimité grâce à un humour piquant et authentique, régulièrement validé et repartagé par les plus grandes stars du football.",
+    "link": "https://www.onzemondial.com/ligue-1/exclu-hamza-pvris-harry-kane-on-dirait-un-chauffeur-vtc-1016618",
+    "source_url": "https://www.onzemondial.com/ligue-1/exclu-hamza-pvris-harry-kane-on-dirait-un-chauffeur-vtc-1016618",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08f8679174fb788e",
+    "published": "2026-12-21T14:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016618/412941/1200-L-exclu-hamza-pvris-harry-kane-on-dirait-un-chauffeur-vtc-.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016618/412941/1200-L-exclu-hamza-pvris-harry-kane-on-dirait-un-chauffeur-vtc-.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "0bf3de7dfeca6e58",
@@ -1178,8 +1319,8 @@
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cwp99rp8emgzo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8284573a5014475e",
     "published": "2026-12-21T12:35:27+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093d/live/21d85b30-fd34-11f1-83aa-1be806eb3ef7.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/093d/live/21d85b30-fd34-11f1-83aa-1be806eb3ef7.png",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d74e/live/91fb3510-fd4b-11f1-846a-eb263a05727a.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
     "source": "BBC Sport",
@@ -1282,7 +1423,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T14:10:36.246376+00:00"
+      "checked_at": "2026-12-21T14:40:40.552836+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1380,7 +1521,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T14:10:36.246376+00:00"
+      "checked_at": "2026-12-21T14:40:40.552836+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1443,7 +1584,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T14:10:36.246376+00:00"
+      "checked_at": "2026-12-21T14:40:40.552836+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2066,168 +2207,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "952e7fbc8ad36872",
-    "title": "Mercato OM : Le point de Bruno Genesio avant le mercato d'hiver",
-    "summary": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
-    "summary_short": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
-    "content": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
-    "paragraphs": [
-      "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier."
-    ],
-    "key_points": [
-      "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier."
-    ],
-    "telegram_summary": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-le-point-de-bruno-genesio-avant-le-mercato-d-hiver-549895.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-le-point-de-bruno-genesio-avant-le-mercato-d-hiver-549895.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=952e7fbc8ad36872",
-    "published": "2026-12-21T10:32:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113620-4795.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113620-4795.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c6c048bb417acb5a",
-    "title": "Real Madrid : la petite pique de Vinicius Jr en story",
-    "summary": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
-    "summary_short": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
-    "content": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
-    "paragraphs": [
-      "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)"
-    ],
-    "key_points": [
-      "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats.",
-      "Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)"
-    ],
-    "telegram_summary": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
-    "link": "https://www.footmercato.net/a6906023975465187587-real-madrid-la-petite-pique-de-vinicius-jr-en-story",
-    "source_url": "https://www.footmercato.net/a6906023975465187587-real-madrid-la-petite-pique-de-vinicius-jr-en-story",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6c048bb417acb5a",
-    "published": "2026-12-21T10:29:52+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-6ad9c128bc3f1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-6ad9c128bc3f1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773957",
-      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-      "published": "2026-12-13T22:36:32Z",
-      "score": 0.333,
-      "matched_terms": [
-        "madrid",
-        "real",
-        "vinicius"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-21T14:10:36.246376+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "c54fa9a63a4c6b1a",
-    "title": "OL : Dominik Greif commence à en avoir marre de jouer sans attaquant !",
-    "summary": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
-    "summary_short": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
-    "content": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
-    "paragraphs": [
-      "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…"
-    ],
-    "key_points": [
-      "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…"
-    ],
-    "telegram_summary": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-dominik-greif-commence-a-en-avoir-marre-de-jouer-sans-attaquant-549894.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-dominik-greif-commence-a-en-avoir-marre-de-jouer-sans-attaquant-549894.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c54fa9a63a4c6b1a",
-    "published": "2026-12-21T10:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250930095333-2134.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250930095333-2134.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a122b45612126e72",
-    "title": "Appel à la télé en plein vol, joueurs détruits sur X…le nouveau dérapage de De Laurentiis à Naples !",
-    "summary": "Mécontent des derniers résultats de son équipe, le président de Naples, Aurelio De Laurentiis, s’est emporté ce dimanche après le nul face à l’Atalanta. Entre post sur X pour fustiger des joueurs ou (…)",
-    "summary_short": "Mécontent des derniers résultats de son équipe, le président de Naples, Aurelio De Laurentiis, s’est emporté ce dimanche après le nul face à l’Atalanta. Entre post sur X pour fustiger des joueurs ou (…)",
-    "content": "Mécontent des derniers résultats de son équipe, le président de Naples, Aurelio De Laurentiis, s’est emporté ce dimanche après le nul face à l’Atalanta. Entre post sur X pour fustiger des joueurs ou (…)",
-    "paragraphs": [
-      "Mécontent des derniers résultats de son équipe, le président de Naples, Aurelio De Laurentiis, s’est emporté ce dimanche après le nul face à l’Atalanta. Entre post sur X pour fustiger des joueurs ou (…)"
-    ],
-    "key_points": [
-      "Mécontent des derniers résultats de son équipe, le président de Naples, Aurelio De Laurentiis, s’est emporté ce dimanche après le nul face à l’Atalanta.",
-      "Entre post sur X pour fustiger des joueurs ou (…)"
-    ],
-    "telegram_summary": "Mécontent des derniers résultats de son équipe, le président de Naples, Aurelio De Laurentiis, s’est emporté ce dimanche après le nul face à l’Atalanta. Entre post sur X pour fustiger des joueurs ou (…)",
-    "link": "https://www.footmercato.net/a6043874514268252661-appel-a-la-tele-en-plein-vol-joueurs-detruits-sur-x-le-nouveau-derapage-de-de-laurentiis-a-naples",
-    "source_url": "https://www.footmercato.net/a6043874514268252661-appel-a-la-tele-en-plein-vol-joueurs-detruits-sur-x-le-nouveau-derapage-de-de-laurentiis-a-naples",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a122b45612126e72",
-    "published": "2026-12-21T10:00:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivefive726564.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivefive726564.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
