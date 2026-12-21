@@ -1,0 +1,35 @@
+name: Yas - Bouton bleu Telegram du relais 7198
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-blue-20261221.yml']
+permissions:
+  contents: read
+concurrency:
+  group: yas-relay-7198
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.event.before == 'e2191238c34ee7caafa65a970dc14978366c6221' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            campaigns/yas/assets/affiche-relais.png
+            campaigns/yas/relay_release.py
+            campaigns/yas/relay_caption.py
+            campaigns/yas/relay_blue.py
+      - name: Vérifier l’image approuvée
+        run: |
+          test "$(git hash-object campaigns/yas/assets/affiche-relais.png)" = "debce9240bab5ce45881ed301ff3a342716d4a55"
+          python3 -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Bouton bleu Telegram du relais 7198
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 campaigns/yas/relay_blue.py
