@@ -739,6 +739,10 @@ Deno.test("relay keeps Telegram emphasis and source protections without allowing
  const card={id:"12345678-abcd-1234-abcd-123456789012",caption:raw,photo:{file:"fixture",unique:"demo"},
   source:{chat_id:"-100111111111",message_id:7198,username:"mrxpronosfr"},button:"Voir le guide"};
  eq(relayItem(card).caption_entities,[]);
+ const original={text:"Voir le guide",url:"https://t.me/mrxpronosfr/7198"};
+ eq(relayItem(card).custom_buttons,[original]);
+ eq(relayItem({...card,button_style:"primary"}).custom_buttons,[{...original,style:"primary"}]);
+ eq(relayItem({...card,button_style:"unknown"}).custom_buttons,[original]);
  const item=relayItem({...card,caption_entities:spans});
  eq(item.raw,raw);eq(item.caption_entities,spans);
  eq(validRelayItem(item,{mode:"simple",targets:["-100222222222"]}),true);

@@ -60,8 +60,11 @@ export function relayCaptionEntities(text:string, spans?:unknown):R[]{
  }
  return valid.sort((a,b)=>a.offset-b.offset||b.length-a.length);
 }
+function relayButton(card:R){
+ return {text:card.button,url:relaySourceUrl(card.source),...(card.button_style==="primary"?{style:"primary"}:{})};
+}
 export function relayItem(card:R):R{
- return {id:1,kind:"poster",file:card.photo.file,unique:card.photo.unique,raw:card.caption,entities:[],caption_entities:relayCaptionEntities(card.caption,card.caption_entities),markup:null,custom_buttons:[{text:card.button,url:relaySourceUrl(card.source)}],relay_source:card.source,relay_card_id:card.id};
+ return {id:1,kind:"poster",file:card.photo.file,unique:card.photo.unique,raw:card.caption,entities:[],caption_entities:relayCaptionEntities(card.caption,card.caption_entities),markup:null,custom_buttons:[relayButton(card)],relay_source:card.source,relay_card_id:card.id};
 }
 export function validRelayCard(c:R,uid:number){
  return !!c&&uuid(c.id)&&eq(c.owner_id,uid)&&typeof c.name==="string"&&c.name.trim().length>0&&c.name.length<=60&&typeof c.button==="string"&&c.button.trim().length>0&&c.button.length<=60&&typeof c.caption==="string"&&c.caption.trim().length>0&&c.caption.length<=1024&&!!relaySourceUrl(c.source)&&["forward","link"].includes(c.source.proof)&&typeof c.photo?.file==="string"&&!!c.photo.file&&typeof c.photo?.unique==="string"&&!!c.photo.unique;
@@ -95,7 +98,7 @@ export function createRelayEngine(d:Deps){
   ]));
  }
  async function photo(api:Api,uid:number,c:R){
-  await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,caption_entities:relayCaptionEntities(c.caption,c.caption_entities),reply_markup:{inline_keyboard:[[{text:c.button,url:relaySourceUrl(c.source)}]]}});
+  await api("sendPhoto",{chat_id:uid,photo:c.photo.file,caption:c.caption,caption_entities:relayCaptionEntities(c.caption,c.caption_entities),reply_markup:{inline_keyboard:[[relayButton(c)]]}});
  }
  async function detail(api:Api,uid:number,c:R){
   await say(api,uid,"🔗 "+c.name+"\nSource : "+c.source.title+"\n"+relaySourceUrl(c.source)+"\nBouton : "+c.button+"\n"+(c.source.username?"Lien public.":"Lien privé : réservé aux membres du canal source.")+"\n"+(c.source.proof==="link"?"Lien fourni par toi ; Telegram ne permet pas au bot de lire arbitrairement le message.":"Référence issue d’un message transféré.")+"\nFiche sauvegardée, réutilisable à tout moment.",kb([[btn("👁 Aperçu privé","pub:relay:see:"+c.id)],[btn("📤 Diffuser / programmer","pub:relay:use:"+c.id)],[btn("Dupliquer et modifier","pub:relay:clone:"+c.id)],[back()]]));
