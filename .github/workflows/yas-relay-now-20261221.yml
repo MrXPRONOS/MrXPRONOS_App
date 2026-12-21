@@ -1,0 +1,41 @@
+name: Yas - Diffusion immédiate du relais Yas avec bouton bleu
+on:
+  push:
+    branches: ['campaign/yas-relay-20261221']
+    paths: ['.github/workflows/yas-relay-now-20261221.yml']
+permissions:
+  contents: read
+concurrency:
+  group: yas-relay-7198
+  cancel-in-progress: false
+jobs:
+  relay:
+    if: github.event.before == '388bad871e37d0b267d141f0909aceaf418e7b00' && github.run_attempt == '1'
+    runs-on: ubuntu-latest
+    timeout-minutes: 28
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            campaigns/yas/assets/affiche-relais.png
+            campaigns/yas/relay_release.py
+            campaigns/yas/relay_caption.py
+            campaigns/yas/relay_blue.py
+            campaigns/yas/relay_now_20261221.py
+      - name: Vérifier l’image approuvée
+        run: |
+          test "$(git hash-object campaigns/yas/assets/affiche-relais.png)" = "debce9240bab5ce45881ed301ff3a342716d4a55"
+          python3 -m pip install --disable-pip-version-check 'requests>=2.32,<3'
+      - name: Diffusion immédiate du relais Yas avec bouton bleu
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 campaigns/yas/relay_now_20261221.py --enqueue
+      - name: Vérifier les confirmations après diffusion dans chaque canal
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
+        run: python3 campaigns/yas/relay_now_20261221.py --verify
