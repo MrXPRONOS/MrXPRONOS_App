@@ -245,40 +245,6 @@
     "quality_score": 80
   },
   {
-    "slug": "b7d72712b463ae2a",
-    "title": "Rennes : Estéban Lepaul est déjà séduit par Walid Regragui",
-    "summary": "Walid Regragui soigne ses débuts. Pour son premier match à la tête du Stade Rennais, l’ancien sélectionneur du Maroc a signé un carton ce dimanche en 32es de finale de Coupe de France.",
-    "summary_short": "Walid Regragui soigne ses débuts. Pour son premier match à la tête du Stade Rennais, l’ancien sélectionneur du Maroc a signé un carton ce dimanche en 32es de finale de Coupe de France.",
-    "content": "Walid Regragui soigne ses débuts. Pour son premier match à la tête du Stade Rennais, l’ancien sélectionneur du Maroc a signé un carton ce dimanche en 32es de finale de Coupe de France. Son équipe (…)",
-    "paragraphs": [
-      "Walid Regragui soigne ses débuts. Pour son premier match à la tête du Stade Rennais, l’ancien sélectionneur du Maroc a signé un carton ce dimanche en 32es de finale de Coupe de France. Son équipe (…)"
-    ],
-    "key_points": [
-      "Pour son premier match à la tête du Stade Rennais, l’ancien sélectionneur du Maroc a signé un carton ce dimanche en 32es de finale de Coupe de France."
-    ],
-    "telegram_summary": "Walid Regragui soigne ses débuts. Pour son premier match à la tête du Stade Rennais, l’ancien sélectionneur du Maroc a signé un carton ce dimanche en 32es de finale de Coupe de France.",
-    "link": "https://www.footmercato.net/a1988786708047531824-rennes-esteban-lepaul-est-deja-seduit-par-walid-regragui",
-    "source_url": "https://www.footmercato.net/a1988786708047531824-rennes-esteban-lepaul-est-deja-seduit-par-walid-regragui",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b7d72712b463ae2a",
-    "published": "2026-12-20T22:59:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2026-02-06t115647-258.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/design-sans-titre-2026-02-06t115647-258.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "87fbe8c427946ed1",
     "title": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
     "summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
@@ -367,7 +333,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T10:10:36.370627+00:00"
+      "checked_at": "2026-12-21T10:40:35.979534+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -533,7 +499,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T10:10:36.370627+00:00"
+      "checked_at": "2026-12-21T10:40:35.979534+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -754,6 +720,236 @@
       "Franceinfo"
     ],
     "quality_score": 82
+  },
+  {
+    "slug": "a3aa0c9d7eea845e",
+    "title": "ASSE : grosse blessure et longue absence officialisée pour Le Cardinal !",
+    "summary": "L'ASSE va devoir faire sans son capitaine Julien Le Cardinal pour plusieurs semaines !",
+    "summary_short": "L'ASSE va devoir faire sans son capitaine Julien Le Cardinal pour plusieurs semaines !",
+    "content": "L'ASSE va devoir faire sans son capitaine Julien Le Cardinal pour plusieurs semaines !",
+    "paragraphs": [
+      "L'ASSE va devoir faire sans son capitaine Julien Le Cardinal pour plusieurs semaines !"
+    ],
+    "key_points": [
+      "L'ASSE va devoir faire sans son capitaine Julien Le Cardinal pour plusieurs semaines !"
+    ],
+    "telegram_summary": "L'ASSE va devoir faire sans son capitaine Julien Le Cardinal pour plusieurs semaines !",
+    "link": "https://www.onzemondial.com/ligue-2/asse-grosse-blessure-et-longue-absence-officialisee-pour-le-cardinal-1016615",
+    "source_url": "https://www.onzemondial.com/ligue-2/asse-grosse-blessure-et-longue-absence-officialisee-pour-le-cardinal-1016615",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a3aa0c9d7eea845e",
+    "published": "2026-12-21T10:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016615/412940/1200-L-asse-grosse-blessure-et-longue-absence-officialise-pour-le-cardinal.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016615/412940/1200-L-asse-grosse-blessure-et-longue-absence-officialise-pour-le-cardinal.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "cccf628325a1bff2",
+    "title": "Rennes : \"Il a une mentalité de gagnant\" : Lepaul déjà sous le charme de Walid Regragui !",
+    "summary": "Esteban Lepaul a dressé un portrait élogieux de son nouvel entraîneur à Rennes, Walid Regragui, après le premier match sur le banc des Bretons.",
+    "summary_short": "Esteban Lepaul a dressé un portrait élogieux de son nouvel entraîneur à Rennes, Walid Regragui, après le premier match sur le banc des Bretons.",
+    "content": "Esteban Lepaul a dressé un portrait élogieux de son nouvel entraîneur à Rennes, Walid Regragui, après le premier match sur le banc des Bretons.",
+    "paragraphs": [
+      "Esteban Lepaul a dressé un portrait élogieux de son nouvel entraîneur à Rennes, Walid Regragui, après le premier match sur le banc des Bretons."
+    ],
+    "key_points": [
+      "Esteban Lepaul a dressé un portrait élogieux de son nouvel entraîneur à Rennes, Walid Regragui, après le premier match sur le banc des Bretons."
+    ],
+    "telegram_summary": "Esteban Lepaul a dressé un portrait élogieux de son nouvel entraîneur à Rennes, Walid Regragui, après le premier match sur le banc des Bretons.",
+    "link": "https://www.onzemondial.com/coupe-de-france/rennes-il-a-une-mentalite-de-gagnant-lepaul-deja-sous-le-charme-de-walid-regragui-1016574",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/rennes-il-a-une-mentalite-de-gagnant-lepaul-deja-sous-le-charme-de-walid-regragui-1016574",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cccf628325a1bff2",
+    "published": "2026-12-21T10:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016574/412931/1200-L-rennes-il-a-une-mentalit-de-gagnant-lepaul-dj-sous-le-charme-de-walid-regragui.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016574/412931/1200-L-rennes-il-a-une-mentalit-de-gagnant-lepaul-dj-sous-le-charme-de-walid-regragui.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "952e7fbc8ad36872",
+    "title": "Mercato OM : Le point de Bruno Genesio avant le mercato d'hiver",
+    "summary": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
+    "summary_short": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
+    "content": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
+    "paragraphs": [
+      "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier."
+    ],
+    "key_points": [
+      "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier."
+    ],
+    "telegram_summary": "Malgré un point en moins au classement suite à une sanction de la DNCG, l'Olympique de Marseille pourrait bien recruter au mois de janvier.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-le-point-de-bruno-genesio-avant-le-mercato-d-hiver-549895.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-le-point-de-bruno-genesio-avant-le-mercato-d-hiver-549895.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=952e7fbc8ad36872",
+    "published": "2026-12-21T10:32:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113620-4795.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113620-4795.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c6c048bb417acb5a",
+    "title": "Real Madrid : la petite pique de Vinicius Jr en story",
+    "summary": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
+    "summary_short": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
+    "content": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
+    "paragraphs": [
+      "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)"
+    ],
+    "key_points": [
+      "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats.",
+      "Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)"
+    ],
+    "telegram_summary": "La situation de Vinicius Jr au Real Madrid continue d’alimenter les débats. Ce dimanche soir, lors de la nette victoire des Merengues sur la pelouse du Deportivo La Corogne (3-0), marquée par un (…)",
+    "link": "https://www.footmercato.net/a6906023975465187587-real-madrid-la-petite-pique-de-vinicius-jr-en-story",
+    "source_url": "https://www.footmercato.net/a6906023975465187587-real-madrid-la-petite-pique-de-vinicius-jr-en-story",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c6c048bb417acb5a",
+    "published": "2026-12-21T10:29:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-6ad9c128bc3f1.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-6ad9c128bc3f1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773957",
+      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
+      "published": "2026-12-13T22:36:32Z",
+      "score": 0.333,
+      "matched_terms": [
+        "madrid",
+        "real",
+        "vinicius"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-21T10:40:35.979534+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "c54fa9a63a4c6b1a",
+    "title": "OL : Dominik Greif commence à en avoir marre de jouer sans attaquant !",
+    "summary": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
+    "summary_short": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
+    "content": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
+    "paragraphs": [
+      "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…"
+    ],
+    "key_points": [
+      "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…"
+    ],
+    "telegram_summary": "En zone mixte, après la qualification très difficile de l'OL pour les 16èmes de finale de la Coupe de France, face à l'AS Nancy-Lorraine (2-2, 4 TAB à 1), Dominik Greif, le gardien lyonnais, s'est…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-dominik-greif-commence-a-en-avoir-marre-de-jouer-sans-attaquant-549894.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-dominik-greif-commence-a-en-avoir-marre-de-jouer-sans-attaquant-549894.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c54fa9a63a4c6b1a",
+    "published": "2026-12-21T10:25:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250930095333-2134.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250930095333-2134.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c5548e136b845249",
+    "title": "Mercato : faut-il vraiment croire à un retour de Benzema à l'OL ?",
+    "summary": "A l'approche du mercato d'hiver, l'Olympique Lyonnais se trouve à la recherche d'un renfort offensif. Présenté co...",
+    "summary_short": "A l'approche du mercato d'hiver, l'Olympique Lyonnais se trouve à la recherche d'un renfort offensif. Présenté co...",
+    "content": "A l'approche du mercato d'hiver, l'Olympique Lyonnais se trouve à la recherche d'un renfort offensif. Présenté co...",
+    "paragraphs": [
+      "A l'approche du mercato d'hiver, l'Olympique Lyonnais se trouve à la recherche d'un renfort offensif. Présenté co..."
+    ],
+    "key_points": [
+      "A l'approche du mercato d'hiver, l'Olympique Lyonnais se trouve à la recherche d'un renfort offensif."
+    ],
+    "telegram_summary": "A l'approche du mercato d'hiver, l'Olympique Lyonnais se trouve à la recherche d'un renfort offensif. Présenté co...",
+    "link": "https://m.maxifoot.fr/football/article-66931.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66931.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5548e136b845249",
+    "published": "2026-12-21T10:18:07+00:00",
+    "image": "https://photo.maxifoot.fr/benzema-al-hilal-riyadh-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/benzema-al-hilal-riyadh-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "a122b45612126e72",
@@ -1459,7 +1655,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T10:10:36.370627+00:00"
+      "checked_at": "2026-12-21T10:40:35.979534+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1523,7 +1719,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T10:10:36.370627+00:00"
+      "checked_at": "2026-12-21T10:40:35.979534+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1894,7 +2090,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T10:10:36.370627+00:00"
+      "checked_at": "2026-12-21T10:40:35.979534+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2039,175 +2235,5 @@
       "France 24"
     ],
     "quality_score": 83
-  },
-  {
-    "slug": "97849aa3a7472464",
-    "title": "Match ce soir : A quelle heure et sur quelle chaîne voir les matchs de foot du jour (21/12/2026) ?",
-    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "paragraphs": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "key_points": [
-      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
-    ],
-    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-21-12-2026-549878.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-match-ce-soir-a-quelle-heure-et-sur-quelle-chaine-voir-les-matchs-de-foot-du-jour-21-12-2026-549878.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=97849aa3a7472464",
-    "published": "2026-12-21T06:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "03ced98b13a7fdc5",
-    "title": "OM : qualif' en Coupe de France, Ligue Europa, Ligue 1... Genesio fait le point sur l'année 2026 !",
-    "summary": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
-    "summary_short": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
-    "content": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
-    "paragraphs": [
-      "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !"
-    ],
-    "key_points": [
-      "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !"
-    ],
-    "telegram_summary": "Après la victoire de l'Olympique de Marseille face à Castanet en Coupe de France, Bruno Genesio a fait le point !",
-    "link": "https://www.onzemondial.com/coupe-de-france/om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-lannee-2026-1016502",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-lannee-2026-1016502",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=03ced98b13a7fdc5",
-    "published": "2026-12-21T06:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016502/412915/1200-L-om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-l-anne-2026.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016502/412915/1200-L-om-qualif-en-coupe-de-france-ligue-europa-ligue-1-genesio-fait-le-point-sur-l-anne-2026.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3a3d65b76ed7d047",
-    "title": "Barça : Raphinha en avance sur Messi, les chiffres dingues du Brésilien",
-    "summary": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
-    "summary_short": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
-    "content": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
-    "paragraphs": [
-      "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs."
-    ],
-    "key_points": [
-      "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs."
-    ],
-    "telegram_summary": "Encore double buteur lors de la large victoire catalane face à la Real Sociedad, Raphinha n'en finit plus de marquer et d'affoler les compteurs.",
-    "link": "https://www.onzemondial.com/liga/barca-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-bresilien-1016437",
-    "source_url": "https://www.onzemondial.com/liga/barca-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-bresilien-1016437",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3a3d65b76ed7d047",
-    "published": "2026-12-21T05:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016437/412898/1200-L-bara-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-brsilien.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016437/412898/1200-L-bara-raphinha-en-avance-sur-messi-les-chiffres-dingues-du-brsilien.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d72c114dc50a9197",
-    "title": "Le sacre européen des handballeuses françaises, des surprises en Coupe de France, Pau nouveau leader du Top 14… Le récap sport du week-end",
-    "summary": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.",
-    "summary_short": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.",
-    "content": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.",
-    "paragraphs": [
-      "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage."
-    ],
-    "key_points": [
-      "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage."
-    ],
-    "telegram_summary": "Si vous n'avez pas eu le temps de suivre l'actualité sportive samedi et dimanche, franceinfo: sport vous propose une session de rattrapage.",
-    "link": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/le-sacre-europeen-des-handballeuses-francaises-des-surprises-en-coupe-de-france-pau-nouveau-leader-du-top-14-le-recap-sport-du-week-end_8337309.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d72c114dc50a9197",
-    "published": "2026-12-21T05:00:03+00:00",
-    "image": "https://www.franceinfo.fr/pictures/4u-I383GGD7h7r_NsP0v4ImoyTU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b283ff7b3117377015517.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/4u-I383GGD7h7r_NsP0v4ImoyTU/0x0:1920x1080/432x243/filters:format(jpg)/2026/12/20/6b283ff7b3117377015517.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "ae83f7e6bea7b4d9",
-    "title": "Top 50 : les presque buts de légende (50 à 41)",
-    "summary": "Le royaume des buts refusés ou sauvés sur la ligne.",
-    "summary_short": "Le royaume des buts refusés ou sauvés sur la ligne.",
-    "content": "Le royaume des buts refusés ou sauvés sur la ligne.",
-    "paragraphs": [
-      "Le royaume des buts refusés ou sauvés sur la ligne."
-    ],
-    "key_points": [
-      "Le royaume des buts refusés ou sauvés sur la ligne."
-    ],
-    "telegram_summary": "Le royaume des buts refusés ou sauvés sur la ligne.",
-    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-50-a-41",
-    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-50-a-41",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ae83f7e6bea7b4d9",
-    "published": "2026-12-21T05:00:00+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/15161017/95232.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/15161017/95232.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
