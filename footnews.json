@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -293,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -372,6 +372,41 @@
     "quality_score": 83
   },
   {
+    "slug": "e46c8743085e3e74",
+    "title": "L’OM s’est plaint auprès de Canal+ après les propos de Tony Chapron",
+    "summary": "Il n’y a pas que les propos de Laure Boulleau sur les supporters marseillais face à ceux du Levski Sofia qui ont fait réagir sur Canal+. Tony Chapron aussi y est allé de son commentaire mais sur la (…)",
+    "summary_short": "Il n’y a pas que les propos de Laure Boulleau sur les supporters marseillais face à ceux du Levski Sofia qui ont fait réagir sur Canal+. Tony Chapron aussi y est allé de son commentaire mais sur la (…)",
+    "content": "Il n’y a pas que les propos de Laure Boulleau sur les supporters marseillais face à ceux du Levski Sofia qui ont fait réagir sur Canal+. Tony Chapron aussi y est allé de son commentaire mais sur la (…)",
+    "paragraphs": [
+      "Il n’y a pas que les propos de Laure Boulleau sur les supporters marseillais face à ceux du Levski Sofia qui ont fait réagir sur Canal+. Tony Chapron aussi y est allé de son commentaire mais sur la (…)"
+    ],
+    "key_points": [
+      "Il n’y a pas que les propos de Laure Boulleau sur les supporters marseillais face à ceux du Levski Sofia qui ont fait réagir sur Canal+.",
+      "Tony Chapron aussi y est allé de son commentaire mais sur la (…)"
+    ],
+    "telegram_summary": "Il n’y a pas que les propos de Laure Boulleau sur les supporters marseillais face à ceux du Levski Sofia qui ont fait réagir sur Canal+. Tony Chapron aussi y est allé de son commentaire mais sur la (…)",
+    "link": "https://www.footmercato.net/a9205467981105844850-lom-sest-plaint-aupres-de-canal-apres-les-propos-de-tony-chapron",
+    "source_url": "https://www.footmercato.net/a9205467981105844850-lom-sest-plaint-aupres-de-canal-apres-les-propos-de-tony-chapron",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e46c8743085e3e74",
+    "published": "2026-12-22T23:04:23+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/chapron.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/chapron.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "3a95e19e99e929b0",
     "title": "Manchester United a tenté de recruter cet hiver un remplaçant du Real Madrid",
     "summary": "Bon dernier du classement de Premier League et 19ᵉ défense du championnat ex æquo (35 buts encaissés), Manchester United vit une saison 2026-2027 apocalyptique. Et pour tenter de se sauver, les Red (…)",
@@ -428,13 +463,48 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "cf55897fb51d2464",
+    "title": "Coupe de France : le bilan terrible de Brest contre Rennes dans la compétition",
+    "summary": "Brest et Rennes vont s'affronter en seizième de finale de la Coupe de France le 9 janvier prochain (18h). L'histoire joue clairement en défaveur des Brestois, qui vont devoir sortir le grand jeu.",
+    "summary_short": "Brest et Rennes vont s'affronter en seizième de finale de la Coupe de France le 9 janvier prochain (18h). L'histoire joue clairement en défaveur des Brestois, qui vont devoir sortir le grand jeu.",
+    "content": "Brest et Rennes vont s'affronter en seizième de finale de la Coupe de France le 9 janvier prochain (18h). L'histoire joue clairement en défaveur des Brestois, qui vont devoir sortir le grand jeu.",
+    "paragraphs": [
+      "Brest et Rennes vont s'affronter en seizième de finale de la Coupe de France le 9 janvier prochain (18h). L'histoire joue clairement en défaveur des Brestois, qui vont devoir sortir le grand jeu."
+    ],
+    "key_points": [
+      "Brest et Rennes vont s'affronter en seizième de finale de la Coupe de France le 9 janvier prochain (18h).",
+      "L'histoire joue clairement en défaveur des Brestois, qui vont devoir sortir le grand jeu."
+    ],
+    "telegram_summary": "Brest et Rennes vont s'affronter en seizième de finale de la Coupe de France le 9 janvier prochain (18h). L'histoire joue clairement en défaveur des Brestois, qui vont devoir sortir le grand jeu.",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-bilan-terrible-de-brest-contre-rennes-dans-la-competition-1016985",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-bilan-terrible-de-brest-contre-rennes-dans-la-competition-1016985",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf55897fb51d2464",
+    "published": "2026-12-22T22:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016985/413026/1200-L-coupe-de-france-le-bilan-terrible-de-brest-contre-rennes-dans-la-comptition.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016985/413026/1200-L-coupe-de-france-le-bilan-terrible-de-brest-contre-rennes-dans-la-comptition.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "8ce6d55e70395422",
@@ -698,7 +768,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -999,7 +1069,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1064,7 +1134,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1330,7 +1400,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1532,7 +1602,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1837,7 +1907,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1901,7 +1971,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2101,7 +2171,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2161,7 +2231,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T22:41:12.203855+00:00"
+      "checked_at": "2026-12-22T23:10:50.627811+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2305,41 +2375,6 @@
     "quality_score": 80
   },
   {
-    "slug": "a4948dc26464003a",
-    "title": "Ciblé par l’OL, Youssouf Fofana est en train de tout arracher au Séville FC !",
-    "summary": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
-    "summary_short": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
-    "content": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
-    "paragraphs": [
-      "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)"
-    ],
-    "key_points": [
-      "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC.",
-      "Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)"
-    ],
-    "telegram_summary": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
-    "link": "https://www.footmercato.net/a1084602526946170255-cible-par-lol-youssouf-fofana-est-en-train-de-tout-arracher-au-seville-fc",
-    "source_url": "https://www.footmercato.net/a1084602526946170255-cible-par-lol-youssouf-fofana-est-en-train-de-tout-arracher-au-seville-fc",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a4948dc26464003a",
-    "published": "2026-12-22T18:03:15+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yossouf-fofana.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yossouf-fofana.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "d7b511b36b82767d",
     "title": "UEFA : vers le retour d'une compétition remportée par le PSG il y a 30 ans ?",
     "summary": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
@@ -2373,39 +2408,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "4736ddb720717e43",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "summary_short": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "content": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "paragraphs": [
-      "Maradona died while recovering at home from brain surgery to remove a blood clot."
-    ],
-    "key_points": [
-      "Maradona died while recovering at home from brain surgery to remove a blood clot."
-    ],
-    "telegram_summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
-    "published": "2026-12-22T17:58:06+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
