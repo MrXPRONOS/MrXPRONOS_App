@@ -1,5 +1,100 @@
 [
   {
+    "slug": "a490043f31dd75e7",
+    "title": "Tottenham : Roberto De Zerbi réclame quatre recrues",
+    "summary": "Actif cet été sur le mercato, Tottenham a déboursé 366 millions d’euros avec notamment les arrivées de Sandro Tonali (Newcastle), Mateus Fernandes (West Ham), Savinho (Manchester City) et Jan Paul van (…)",
+    "summary_short": "Actif cet été sur le mercato, Tottenham a déboursé 366 millions d’euros avec notamment les arrivées de Sandro Tonali (Newcastle), Mateus Fernandes (West Ham), Savinho (Manchester City) et Jan Paul van (…)",
+    "content": "Actif cet été sur le mercato, Tottenham a déboursé 366 millions d’euros avec notamment les arrivées de Sandro Tonali (Newcastle), Mateus Fernandes (West Ham), Savinho (Manchester City) et Jan Paul van (…)",
+    "paragraphs": [
+      "Actif cet été sur le mercato, Tottenham a déboursé 366 millions d’euros avec notamment les arrivées de Sandro Tonali (Newcastle), Mateus Fernandes (West Ham), Savinho (Manchester City) et Jan Paul van (…)"
+    ],
+    "key_points": [
+      "Actif cet été sur le mercato, Tottenham a déboursé 366 millions d’euros avec notamment les arrivées de Sandro Tonali (Newcastle), Mateus Fernandes (West Ham), Savinho (Manchester City) et Jan Paul van (…)"
+    ],
+    "telegram_summary": "Actif cet été sur le mercato, Tottenham a déboursé 366 millions d’euros avec notamment les arrivées de Sandro Tonali (Newcastle), Mateus Fernandes (West Ham), Savinho (Manchester City) et Jan Paul van (…)",
+    "link": "https://www.footmercato.net/a8561053101604894796-tottenham-roberto-de-zerbi-reclame-quatre-recrues",
+    "source_url": "https://www.footmercato.net/a8561053101604894796-tottenham-roberto-de-zerbi-reclame-quatre-recrues",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a490043f31dd75e7",
+    "published": "2026-12-22T10:37:06+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-de-zerbi-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 5,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50836908",
+      "url": "https://www.espn.com/soccer/story/_/id/50836908/andy-robertson-tottenham-hotspur-successful",
+      "published": "2026-12-20T12:59:26Z",
+      "score": 0.273,
+      "matched_terms": [
+        "roberto",
+        "tottenham",
+        "zerbi"
+      ],
+      "topics": [],
+      "teams": [
+        "Tottenham Hotspur"
+      ],
+      "athletes": [
+        "Andy Robertson"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "750a51ebda2f4964",
+    "title": "Mercato : un nouveau grand bazar se profile à Strasbourg",
+    "summary": "Déjà très actif l'été dernier, Strasbourg entend remettre ça lors du mercato hivernal. Le club alsacien cible plusieurs arrivées et départs....",
+    "summary_short": "Déjà très actif l'été dernier, Strasbourg entend remettre ça lors du mercato hivernal. Le club alsacien cible plusieurs arrivées et départs....",
+    "content": "Déjà très actif l'été dernier, Strasbourg entend remettre ça lors du mercato hivernal. Le club alsacien cible plusieurs arrivées et départs....",
+    "paragraphs": [
+      "Déjà très actif l'été dernier, Strasbourg entend remettre ça lors du mercato hivernal. Le club alsacien cible plusieurs arrivées et départs...."
+    ],
+    "key_points": [
+      "Déjà très actif l'été dernier, Strasbourg entend remettre ça lors du mercato hivernal.",
+      "Le club alsacien cible plusieurs arrivées et départs...."
+    ],
+    "telegram_summary": "Déjà très actif l'été dernier, Strasbourg entend remettre ça lors du mercato hivernal. Le club alsacien cible plusieurs arrivées et départs....",
+    "link": "https://m.maxifoot.fr/football/article-66940.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66940.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=750a51ebda2f4964",
+    "published": "2026-12-22T10:32:16+00:00",
+    "image": "https://photo.maxifoot.fr/strasbourg-logo-11.jpg",
+    "source_image": "https://photo.maxifoot.fr/strasbourg-logo-11.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "2bd2feab282edf29",
     "title": "Allemagne : le message fort de Jürgen Klopp après le calvaire de Jamal Musiala",
     "summary": "Alors que l’année 2026 touche à sa fin, Jürgen Klopp a accordé un entretien bilan à Sportschau pour revenir sur ses premiers mois à la tête de la Mannschaft, un poste qu’il a repris après (…)",
@@ -140,6 +235,40 @@
     "quality_score": 90
   },
   {
+    "slug": "3ed4bf9eba367969",
+    "title": "Mercato OM : L'OM a entamé des discussions avec Jeffrey de Lange",
+    "summary": "L'OM a débuté des négociations pour prolonger Jeffrey de Lange.",
+    "summary_short": "L'OM a débuté des négociations pour prolonger Jeffrey de Lange.",
+    "content": "L'OM a débuté des négociations pour prolonger Jeffrey de Lange.",
+    "paragraphs": [
+      "L'OM a débuté des négociations pour prolonger Jeffrey de Lange."
+    ],
+    "key_points": [
+      "L'OM a débuté des négociations pour prolonger Jeffrey de Lange."
+    ],
+    "telegram_summary": "L'OM a débuté des négociations pour prolonger Jeffrey de Lange.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-om-a-entame-des-discussions-avec-jeffrey-de-lange-549950.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-l-om-a-entame-des-discussions-avec-jeffrey-de-lange-549950.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3ed4bf9eba367969",
+    "published": "2026-12-22T08:27:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261118084633-2493.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261118084633-2493.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "0a2de3a6a7d3c65c",
     "title": "Chelsea : la statistique terrible qui enfonce Xabi Alonso",
     "summary": "La défaite de Chelsea face à Aston Villa ce lundi soir à Stamford Bridge (0-2), scellée par un doublé du jeune ailier brésilien Alysson dans un match marqué par plusieurs interventions de la VAR, fait (…)",
@@ -172,6 +301,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "0180ec267336b91a",
+    "title": "Mercato : Neymar prolonge avec Santos ! (officiel)",
+    "summary": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "summary_short": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "content": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "paragraphs": [
+      "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…"
+    ],
+    "key_points": [
+      "C’était attendu, c’est officiel, Neymar continue sa carrière !",
+      "L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…"
+    ],
+    "telegram_summary": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-neymar-prolonge-avec-santos-officiel-549944.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-neymar-prolonge-avec-santos-officiel-549944.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0180ec267336b91a",
+    "published": "2026-12-22T07:19:00+00:00",
+    "image": "https://placehold.co/200x130?text=Photo",
+    "source_image": "https://placehold.co/200x130?text=Photo",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "92608f6a9a6d32d4",
@@ -401,7 +565,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -443,6 +607,41 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "3f3a7a7c170a3a1e",
+    "title": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
+    "summary": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+    "summary_short": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+    "content": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+    "paragraphs": [
+      "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp."
+    ],
+    "key_points": [
+      "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche.",
+      "Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp."
+    ],
+    "telegram_summary": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+    "link": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+    "source_url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f3a7a7c170a3a1e",
+    "published": "2026-12-20T17:56:50+00:00",
+    "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
+    "source_image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "France 24",
+    "source_priority": 83,
+    "source_region": "international",
+    "source_feed": "https://www.france24.com/fr/tag/football/rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "France 24"
+    ],
+    "quality_score": 83
   },
   {
     "slug": "21e200fd452316a7",
@@ -532,7 +731,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -611,6 +810,173 @@
     "quality_score": 90
   },
   {
+    "slug": "873c93855c6bd895",
+    "title": "Triste nouvelle pour les Ulis et son match de Coupe de France contre Lorient !",
+    "summary": "Le conte de fées n'ira pas jusqu'au bout pour les Ulis qui voient leur choc face à Lorient en Coupe de France être déplacé.",
+    "summary_short": "Le conte de fées n'ira pas jusqu'au bout pour les Ulis qui voient leur choc face à Lorient en Coupe de France être déplacé.",
+    "content": "Le conte de fées n'ira pas jusqu'au bout pour les Ulis qui voient leur choc face à Lorient en Coupe de France être déplacé.",
+    "paragraphs": [
+      "Le conte de fées n'ira pas jusqu'au bout pour les Ulis qui voient leur choc face à Lorient en Coupe de France être déplacé."
+    ],
+    "key_points": [
+      "Le conte de fées n'ira pas jusqu'au bout pour les Ulis qui voient leur choc face à Lorient en Coupe de France être déplacé."
+    ],
+    "telegram_summary": "Le conte de fées n'ira pas jusqu'au bout pour les Ulis qui voient leur choc face à Lorient en Coupe de France être déplacé.",
+    "link": "https://www.onzemondial.com/coupe-de-france/triste-nouvelle-pour-les-ulis-et-son-match-de-coupe-de-france-contre-lorient-1016803",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/triste-nouvelle-pour-les-ulis-et-son-match-de-coupe-de-france-contre-lorient-1016803",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=873c93855c6bd895",
+    "published": "2026-12-22T10:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016803/412984/1200-L-triste-nouvelle-pour-les-ulis-et-son-match-de-coupe-de-france-contre-lorient.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016803/412984/1200-L-triste-nouvelle-pour-les-ulis-et-son-match-de-coupe-de-france-contre-lorient.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "bdb9a508dce45b07",
+    "title": "Mercato Lens : Plusieurs cadors européens poussent pour recruter Ismaelo Ganiou !",
+    "summary": "Selon les informations de L'Équipe, Ismaëlo Ganiou attise les convoitises à l’approche du mercato hivernal.",
+    "summary_short": "Selon les informations de L'Équipe, Ismaëlo Ganiou attise les convoitises à l’approche du mercato hivernal.",
+    "content": "Selon les informations de L'Équipe, Ismaëlo Ganiou attise les convoitises à l’approche du mercato hivernal.",
+    "paragraphs": [
+      "Selon les informations de L'Équipe, Ismaëlo Ganiou attise les convoitises à l’approche du mercato hivernal."
+    ],
+    "key_points": [
+      "Selon les informations de L'Équipe, Ismaëlo Ganiou attise les convoitises à l’approche du mercato hivernal."
+    ],
+    "telegram_summary": "Selon les informations de L'Équipe, Ismaëlo Ganiou attise les convoitises à l’approche du mercato hivernal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-plusieurs-cadors-europeens-poussent-pour-recruter-ismaelo-ganiou-549956.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-plusieurs-cadors-europeens-poussent-pour-recruter-ismaelo-ganiou-549956.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bdb9a508dce45b07",
+    "published": "2026-12-22T10:17:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105354-4669.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105354-4669.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ac4a2bf4d4147024",
+    "title": "Man Utd target Watkins has 'no interest' in Premier League return",
+    "summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+    "summary_short": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+    "content": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+    "paragraphs": [
+      "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham."
+    ],
+    "key_points": [
+      "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham."
+    ],
+    "telegram_summary": "Former Aston Villa striker Ollie Watkins says he has \"no interest\" in a move back to the Premier League after being linked with Manchester United and Tottenham.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac4a2bf4d4147024",
+    "published": "2026-12-22T10:12:36+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50850799",
+      "url": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
+      "published": "2026-12-21T20:29:38Z",
+      "score": 0.4,
+      "matched_terms": [
+        "interest",
+        "league",
+        "premier",
+        "watkins"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "Al Hilal"
+      ],
+      "athletes": [
+        "Ollie Watkins"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Saudi Pro League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "aa511c5e491c06c4",
+    "title": "L'OL discute toujours avec Benzema, le rêve toujours possible ?",
+    "summary": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
+    "summary_short": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
+    "content": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
+    "paragraphs": [
+      "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022."
+    ],
+    "key_points": [
+      "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022."
+    ],
+    "telegram_summary": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
+    "link": "https://www.onzemondial.com/ligue-1/lol-discute-toujours-avec-benzema-le-reve-toujours-possible-1016779",
+    "source_url": "https://www.onzemondial.com/ligue-1/lol-discute-toujours-avec-benzema-le-reve-toujours-possible-1016779",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa511c5e491c06c4",
+    "published": "2026-12-22T10:05:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016779/412979/1200-L-l-ol-discute-toujours-avec-benzema-le-rve-toujours-possible.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016779/412979/1200-L-l-ol-discute-toujours-avec-benzema-le-rve-toujours-possible.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "b81bf20a7e509502",
     "title": "Coupe de France : pas de Vélodrome contre Lyon, le petit poucet déchante",
     "summary": "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé...",
@@ -679,6 +1045,40 @@
     "quality_score": 85
   },
   {
+    "slug": "9eea8f1a7fb05301",
+    "title": "Mercato Strasbourg : Le RC Strasbourg s'apprête à perdre Dario Essugo et à récupérer un nouveau joueur de Chelsea !",
+    "summary": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "summary_short": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "content": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "paragraphs": [
+      "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo."
+    ],
+    "key_points": [
+      "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo."
+    ],
+    "telegram_summary": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-le-rc-strasbourg-s-apprete-a-perdre-dario-essugo-et-a-recuperer-un-nouveau-joueur-de-chelsea-549954.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-le-rc-strasbourg-s-apprete-a-perdre-dario-essugo-et-a-recuperer-un-nouveau-joueur-de-chelsea-549954.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9eea8f1a7fb05301",
+    "published": "2026-12-22T09:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261101155324-6222.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261101155324-6222.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "8d3c56cf95e6cebc",
     "title": "Manchester United : Patrice Evra dézingue Bruno Fernandes",
     "summary": "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes. Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)",
@@ -733,7 +1133,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -776,18 +1176,96 @@
     "quality_score": 80
   },
   {
-    "slug": "28db19f91a3b2dda",
-    "title": "Après les sanctions visant l'OM en Ligue Europa, le collectif Génération Marseille estime que l'UEFA est \"complaisante avec les nazis\"",
-    "summary": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
-    "summary_short": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
-    "content": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "slug": "11975c347dc07119",
+    "title": "Mercato Monaco : Folarin Balogun dans le viseur d'un club historique de Premier League",
+    "summary": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "summary_short": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "content": "Folarin Balogun serait dans le viseur de Manchester Untied.",
     "paragraphs": [
-      "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence."
+      "Folarin Balogun serait dans le viseur de Manchester Untied."
     ],
     "key_points": [
-      "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour"
+      "Folarin Balogun serait dans le viseur de Manchester Untied."
     ],
-    "telegram_summary": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant…",
+    "telegram_summary": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-folarin-balogun-dans-le-viseur-d-un-club-historique-de-premier-league-549955.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-folarin-balogun-dans-le-viseur-d-un-club-historique-de-premier-league-549955.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11975c347dc07119",
+    "published": "2026-12-22T09:27:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260702035618-2321.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260702035618-2321.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "28db19f91a3b2dda",
+    "title": "Après les sanctions visant l'OM en Ligue Europa, le collectif Génération Marseille estime que l'UEFA est \"complaisante avec les nazis\"",
+    "summary": "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "summary_short": "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "content": "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "paragraphs": [
+      "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence."
+    ],
+    "key_points": [
+      "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Générat"
+    ],
+    "telegram_summary": "A la suite des violents affrontements entre supporters lors du match d'Europa League entre l'OM et le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son…",
     "link": "https://www.franceinfo.fr/sports/foot/ligue-europa/apres-les-sanctions-visant-l-om-en-ligue-europa-le-collectif-generation-marseille-estime-que-l-uefa-est-complaisante-avec-les-nazis_8339783.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/ligue-europa/apres-les-sanctions-visant-l-om-en-ligue-europa-le-collectif-generation-marseille-estime-que-l-uefa-est-complaisante-avec-les-nazis_8339783.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28db19f91a3b2dda",
@@ -843,6 +1321,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "5da29d01c472d02e",
+    "title": "Mercato PSG : Le PSG peut dire adieu à quatre pistes offensives pour cet hiver",
+    "summary": "Le PSG va devoir trouver une nouvelle piste pour recruter son ailier.",
+    "summary_short": "Le PSG va devoir trouver une nouvelle piste pour recruter son ailier.",
+    "content": "Le PSG va devoir trouver une nouvelle piste pour recruter son ailier.",
+    "paragraphs": [
+      "Le PSG va devoir trouver une nouvelle piste pour recruter son ailier."
+    ],
+    "key_points": [
+      "Le PSG va devoir trouver une nouvelle piste pour recruter son ailier."
+    ],
+    "telegram_summary": "Le PSG va devoir trouver une nouvelle piste pour recruter son ailier.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-peut-dire-adieu-a-quatre-pistes-offensives-pour-cet-hiver-549953.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-peut-dire-adieu-a-quatre-pistes-offensives-pour-cet-hiver-549953.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5da29d01c472d02e",
+    "published": "2026-12-22T08:58:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250209193943-5894.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250209193943-5894.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "bb6d4ef3d7e9ee7d",
@@ -969,7 +1481,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1131,11 +1643,45 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a6dac57d2710a3a4",
+    "title": "Mercato Monaco : Des clubs allemands veulent relancer Mika Biereth",
+    "summary": "Trois clubs de Bundesliga s'intéressent à Mika Biereth.",
+    "summary_short": "Trois clubs de Bundesliga s'intéressent à Mika Biereth.",
+    "content": "Trois clubs de Bundesliga s'intéressent à Mika Biereth.",
+    "paragraphs": [
+      "Trois clubs de Bundesliga s'intéressent à Mika Biereth."
+    ],
+    "key_points": [
+      "Trois clubs de Bundesliga s'intéressent à Mika Biereth."
+    ],
+    "telegram_summary": "Trois clubs de Bundesliga s'intéressent à Mika Biereth.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-des-clubs-allemands-veulent-relancer-mika-biereth-549949.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-des-clubs-allemands-veulent-relancer-mika-biereth-549949.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a6dac57d2710a3a4",
+    "published": "2026-12-22T08:14:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250315202147-6793.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250315202147-6793.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
     ],
     "quality_score": 88
   },
@@ -1208,6 +1754,40 @@
     "quality_score": 85
   },
   {
+    "slug": "4d02fa4ac2fc1ac4",
+    "title": "Coupe de France : L'US Endoume peine à trouver un stade pour accueillir l'OL",
+    "summary": "L'US Endoume galère à trouver un stade pour accueillir l'OL lors du 16ème de finale de Coupe de France.",
+    "summary_short": "L'US Endoume galère à trouver un stade pour accueillir l'OL lors du 16ème de finale de Coupe de France.",
+    "content": "L'US Endoume galère à trouver un stade pour accueillir l'OL lors du 16ème de finale de Coupe de France.",
+    "paragraphs": [
+      "L'US Endoume galère à trouver un stade pour accueillir l'OL lors du 16ème de finale de Coupe de France."
+    ],
+    "key_points": [
+      "L'US Endoume galère à trouver un stade pour accueillir l'OL lors du 16ème de finale de Coupe de France."
+    ],
+    "telegram_summary": "L'US Endoume galère à trouver un stade pour accueillir l'OL lors du 16ème de finale de Coupe de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-us-endoume-peine-a-trouver-un-stade-pour-accueillir-l-ol-549947.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-us-endoume-peine-a-trouver-un-stade-pour-accueillir-l-ol-549947.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4d02fa4ac2fc1ac4",
+    "published": "2026-12-22T07:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142019-4037.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142019-4037.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "c9e5fb2187771f22",
     "title": "Le Bayern Munich pousse à fond pour recruter Rio Ngumoha",
     "summary": "Le Bayern Munich fait un pressing intense pour recruter Rio Ngumoha, en tentant de profiter de sa situation contractuelle avec Liverpool. Liverpool a beau s’être constitué une attaque à plus de 400 M€ (…)",
@@ -1264,7 +1844,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1327,13 +1907,47 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "c639f7d5d2e67f0f",
+    "title": "Mercato OM : Un club prestigieux veut récupérer deux cadres de Marseille",
+    "summary": "La Juventus Turin serait intéressée par Emerson Palmieri et Pierre-Emile Höjbjerg.",
+    "summary_short": "La Juventus Turin serait intéressée par Emerson Palmieri et Pierre-Emile Höjbjerg.",
+    "content": "La Juventus Turin serait intéressée par Emerson Palmieri et Pierre-Emile Höjbjerg.",
+    "paragraphs": [
+      "La Juventus Turin serait intéressée par Emerson Palmieri et Pierre-Emile Höjbjerg."
+    ],
+    "key_points": [
+      "La Juventus Turin serait intéressée par Emerson Palmieri et Pierre-Emile Höjbjerg."
+    ],
+    "telegram_summary": "La Juventus Turin serait intéressée par Emerson Palmieri et Pierre-Emile Höjbjerg.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-club-prestigieux-veut-recuperer-deux-cadres-de-marseille-549946.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-club-prestigieux-veut-recuperer-deux-cadres-de-marseille-549946.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c639f7d5d2e67f0f",
+    "published": "2026-12-22T07:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025183002-7142.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261025183002-7142.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "4c3aff51c6df0ebf",
@@ -1577,6 +2191,40 @@
     "quality_score": 92
   },
   {
+    "slug": "6ccbb36d75c2decd",
+    "title": "Programme TV Foot : Les matchs du jour à la télévision (22/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-22-12-2026-549943.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-22-12-2026-549943.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ccbb36d75c2decd",
+    "published": "2026-12-22T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "ccaab32c6968c14e",
     "title": "OM : Genesio frappe fort à Marseille et passe déjà devant De Zerbi",
     "summary": "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle.",
@@ -1667,7 +2315,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
+      "checked_at": "2026-12-22T10:40:06.889766+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1740,679 +2388,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "9488ff5a216c010d",
-    "title": "Alysson outshines Estevao as Villa's £10m Brazilian find impresses again",
-    "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-    "summary_short": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-    "content": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-    "paragraphs": [
-      "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped."
-    ],
-    "key_points": [
-      "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped."
-    ],
-    "telegram_summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9488ff5a216c010d",
-    "published": "2026-12-22T00:07:19+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "f41d103ef3598a3f",
-    "title": "One rushed and one overturned - Aston Villa's red-card chaos",
-    "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-    "summary_short": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-    "content": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-    "paragraphs": [
-      "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
-    ],
-    "key_points": [
-      "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
-    ],
-    "telegram_summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f41d103ef3598a3f",
-    "published": "2026-12-22T00:06:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50851991",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "published": "2026-12-21T23:57:47Z",
-      "score": 0.2,
-      "matched_terms": [
-        "aston",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Chelsea"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "1ebb65127aa4deff",
-    "title": "Who has made Troy's Premier League team of the week?",
-    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "summary_short": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "content": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "paragraphs": [
-      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
-    ],
-    "key_points": [
-      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week."
-    ],
-    "telegram_summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ebb65127aa4deff",
-    "published": "2026-12-21T23:59:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50816749",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "published": "2026-12-22T08:04:04Z",
-      "score": 0.25,
-      "matched_terms": [
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "ff6a74a095a1acd6",
-    "title": "\"Ça me fait mal\" ... La détresse d'une légende du Real Madrid face à la descente aux enfers de Manchester United",
-    "summary": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
-    "summary_short": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
-    "content": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
-    "paragraphs": [
-      "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League."
-    ],
-    "key_points": [
-      "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League."
-    ],
-    "telegram_summary": "Une légende du Real Madrid, qui a affronté Manchester United dans sa carrière, n'a pas caché sa tristesse face à la situation catastrophique des Red Devils en Premier League.",
-    "link": "https://www.onzemondial.com/premier-league/ca-me-fait-mal-la-detresse-dune-legende-du-real-madrid-face-a-la-descente-aux-enfers-de-manchester-united-1016700",
-    "source_url": "https://www.onzemondial.com/premier-league/ca-me-fait-mal-la-detresse-dune-legende-du-real-madrid-face-a-la-descente-aux-enfers-de-manchester-united-1016700",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff6a74a095a1acd6",
-    "published": "2026-12-21T23:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016700/412961/1200-L-a-me-fait-mal-la-dtresse-d-une-lgende-du-real-madrid-face-la-descente-aux-enfers-de-manchester-united.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016700/412961/1200-L-a-me-fait-mal-la-dtresse-d-une-lgende-du-real-madrid-face-la-descente-aux-enfers-de-manchester-united.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "6584e401dcf376e7",
-    "title": "Coupe de France : \"J'ai créé l'exploit\" ... La réaction géniale de Digard après la qualification de Lens en seizième de finale",
-    "summary": "Didier Digard, l'entraîneur du RC Lens, n'a pas manqué d'avoir une réaction enjouée au sortir de la victoire de son équipe contre l'US Reipertswiller en 32e de finale de la Coupe de France (2-0).",
-    "summary_short": "Didier Digard, l'entraîneur du RC Lens, n'a pas manqué d'avoir une réaction enjouée au sortir de la victoire de son équipe contre l'US Reipertswiller en 32e de finale de la Coupe de France (2-0).",
-    "content": "Didier Digard, l'entraîneur du RC Lens, n'a pas manqué d'avoir une réaction enjouée au sortir de la victoire de son équipe contre l'US Reipertswiller en 32e de finale de la Coupe de France (2-0).",
-    "paragraphs": [
-      "Didier Digard, l'entraîneur du RC Lens, n'a pas manqué d'avoir une réaction enjouée au sortir de la victoire de son équipe contre l'US Reipertswiller en 32e de finale de la Coupe de France (2-0)."
-    ],
-    "key_points": [
-      "Didier Digard, l'entraîneur du RC Lens, n'a pas manqué d'avoir une réaction enjouée au sortir de la victoire de son équipe contre l'US Reipertswiller en 32e de finale de la Coupe de France (2-0)."
-    ],
-    "telegram_summary": "Didier Digard, l'entraîneur du RC Lens, n'a pas manqué d'avoir une réaction enjouée au sortir de la victoire de son équipe contre l'US Reipertswiller en 32e de finale de la Coupe de France (2-0).",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-jai-cree-lexploit-la-reaction-geniale-de-digard-apres-la-qualification-de-lens-en-seizieme-de-finale-1016688",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-jai-cree-lexploit-la-reaction-geniale-de-digard-apres-la-qualification-de-lens-en-seizieme-de-finale-1016688",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6584e401dcf376e7",
-    "published": "2026-12-21T22:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016688/412958/1200-L-coupe-de-france-j-ai-cr-l-exploit-la-raction-gniale-de-digard-aprs-la-qualification-de-lens-en-seizime-de-finale.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016688/412958/1200-L-coupe-de-france-j-ai-cr-l-exploit-la-raction-gniale-de-digard-aprs-la-qualification-de-lens-en-seizime-de-finale.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "82d6f206cb329b13",
-    "title": "Allemagne : Klopp veut plus d’heures de sport dans les écoles allemandes",
-    "summary": "Jürgen Klopp souhaite élargir son influence au-delà du football et participer à une réflexion plus globale sur la place du sport dans la société. Dans un entretien accordé à Sky Germany, l’ancien (…)",
-    "summary_short": "Jürgen Klopp souhaite élargir son influence au-delà du football et participer à une réflexion plus globale sur la place du sport dans la société. Dans un entretien accordé à Sky Germany, l’ancien (…)",
-    "content": "Jürgen Klopp souhaite élargir son influence au-delà du football et participer à une réflexion plus globale sur la place du sport dans la société. Dans un entretien accordé à Sky Germany, l’ancien (…)",
-    "paragraphs": [
-      "Jürgen Klopp souhaite élargir son influence au-delà du football et participer à une réflexion plus globale sur la place du sport dans la société. Dans un entretien accordé à Sky Germany, l’ancien (…)"
-    ],
-    "key_points": [
-      "Jürgen Klopp souhaite élargir son influence au-delà du football et participer à une réflexion plus globale sur la place du sport dans la société.",
-      "Dans un entretien accordé à Sky Germany, l’ancien (…)"
-    ],
-    "telegram_summary": "Jürgen Klopp souhaite élargir son influence au-delà du football et participer à une réflexion plus globale sur la place du sport dans la société. Dans un entretien accordé à Sky Germany, l’ancien (…)",
-    "link": "https://www.footmercato.net/a6024464165419507621-allemagne-klopp-veut-plus-dheures-de-sport-dans-les-ecoles-allemandes",
-    "source_url": "https://www.footmercato.net/a6024464165419507621-allemagne-klopp-veut-plus-dheures-de-sport-dans-les-ecoles-allemandes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82d6f206cb329b13",
-    "published": "2026-12-21T22:24:51+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumfive361992-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibpremiumfive361992-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "5cfbe07f2533c141",
-    "title": "Mercato - Barça : une offre \"dérisoire\" refusée pour Baldé ?",
-    "summary": "Annoncé comme possible partant durant le Mercato hivernal, Alejandro Baldé aurait fait l'objet d'une offre. Cette dernière n'aurait pas été des plus emballantes pour le Barça et pour le joueur.",
-    "summary_short": "Annoncé comme possible partant durant le Mercato hivernal, Alejandro Baldé aurait fait l'objet d'une offre. Cette dernière n'aurait pas été des plus emballantes pour le Barça et pour le joueur.",
-    "content": "Annoncé comme possible partant durant le Mercato hivernal, Alejandro Baldé aurait fait l'objet d'une offre. Cette dernière n'aurait pas été des plus emballantes pour le Barça et pour le joueur.",
-    "paragraphs": [
-      "Annoncé comme possible partant durant le Mercato hivernal, Alejandro Baldé aurait fait l'objet d'une offre. Cette dernière n'aurait pas été des plus emballantes pour le Barça et pour le joueur."
-    ],
-    "key_points": [
-      "Annoncé comme possible partant durant le Mercato hivernal, Alejandro Baldé aurait fait l'objet d'une offre.",
-      "Cette dernière n'aurait pas été des plus emballantes pour le Barça et pour le joueur."
-    ],
-    "telegram_summary": "Annoncé comme possible partant durant le Mercato hivernal, Alejandro Baldé aurait fait l'objet d'une offre. Cette dernière n'aurait pas été des plus emballantes pour le Barça et pour le joueur.",
-    "link": "https://www.onzemondial.com/transferts/mercato-barca-une-offre-derisoire-refusee-pour-balde-1016669",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-barca-une-offre-derisoire-refusee-pour-balde-1016669",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5cfbe07f2533c141",
-    "published": "2026-12-21T22:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016669/412954/1200-L-mercato-bara-une-offre-drisoire-refuse-pour-bald.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016669/412954/1200-L-mercato-bara-une-offre-drisoire-refuse-pour-bald.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "52f09a6dbf230f67",
-    "title": "Premier League : le gros coup d'Aston Villa, qui douche Chelsea à Stamford Bridge",
-    "summary": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "summary_short": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "content": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "paragraphs": [
-      "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement."
-    ],
-    "key_points": [
-      "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0).",
-      "Les Villans passent devant les Blues au classement."
-    ],
-    "telegram_summary": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "link": "https://www.onzemondial.com/premier-league/premier-league-le-gros-coup-daston-villa-qui-douche-chelsea-a-stamford-bridge-1016749",
-    "source_url": "https://www.onzemondial.com/premier-league/premier-league-le-gros-coup-daston-villa-qui-douche-chelsea-a-stamford-bridge-1016749",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52f09a6dbf230f67",
-    "published": "2026-12-21T21:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016749/412972/1200-L-premier-league-le-gros-coup-d-aston-villa-qui-douche-chelsea-stamford-bridge.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016749/412972/1200-L-premier-league-le-gros-coup-d-aston-villa-qui-douche-chelsea-stamford-bridge.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50851991",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "published": "2026-12-21T23:57:47Z",
-      "score": 0.231,
-      "matched_terms": [
-        "aston",
-        "chelsea",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Chelsea"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f1faaa1c829c1da1",
-    "title": "Mercato : le PSG attend Chevalier",
-    "summary": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "summary_short": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "content": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "paragraphs": [
-      "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ..."
-    ],
-    "key_points": [
-      "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver.",
-      "Les dirigeants parisiens attendent que le gardien ..."
-    ],
-    "telegram_summary": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "link": "https://m.maxifoot.fr/football/article-66937.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66937.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1faaa1c829c1da1",
-    "published": "2026-12-21T21:44:06+00:00",
-    "image": "https://photo.maxifoot.fr/chevalier-paris-sg-91.jpg",
-    "source_image": "https://photo.maxifoot.fr/chevalier-paris-sg-91.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "82630f12602d297b",
-    "title": "Man City appeal hearing concludes with outcome expected in January",
-    "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-    "summary_short": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-    "content": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-    "paragraphs": [
-      "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
-    ],
-    "key_points": [
-      "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January."
-    ],
-    "telegram_summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82630f12602d297b",
-    "published": "2026-12-21T21:09:37+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/217b/live/79565be0-fd80-11f1-b2e6-7709823a694a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50108021",
-      "url": "https://www.espn.com/soccer/story/_/id/50108021/man-city-charges-appeal-premier-league",
-      "published": "2026-12-22T09:01:16Z",
-      "score": 0.273,
-      "matched_terms": [
-        "appeal",
-        "city",
-        "hearing"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Manchester City"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T10:10:39.148055+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "b9e8eede1ba99563",
-    "title": "Rennes : à peine arrivé, Regragui s'offre déjà une performance jamais vue depuis l'après-guerre",
-    "summary": "Pour ses débuts officiels sur le banc rennais, Walid Regragui a signé un large succès face à Sablé FC (0-6), devenant le premier entraîneur du club à s'imposer avec six buts d'écart depuis l'après-guerre.",
-    "summary_short": "Pour ses débuts officiels sur le banc rennais, Walid Regragui a signé un large succès face à Sablé FC (0-6), devenant le premier entraîneur du club à s'imposer avec six buts d'écart depuis l'après-guerre.",
-    "content": "Pour ses débuts officiels sur le banc rennais, Walid Regragui a signé un large succès face à Sablé FC (0-6), devenant le premier entraîneur du club à s'imposer avec six buts d'écart depuis l'après-guerre.",
-    "paragraphs": [
-      "Pour ses débuts officiels sur le banc rennais, Walid Regragui a signé un large succès face à Sablé FC (0-6), devenant le premier entraîneur du club à s'imposer avec six buts d'écart depuis l'après-guerre."
-    ],
-    "key_points": [
-      "Pour ses débuts officiels sur le banc rennais, Walid Regragui a signé un large succès face à Sablé FC (0-6), devenant le premier entraîneur du club à s'imposer avec six buts d'écart depuis l'après-guerre."
-    ],
-    "telegram_summary": "Pour ses débuts officiels sur le banc rennais, Walid Regragui a signé un large succès face à Sablé FC (0-6), devenant le premier entraîneur du club à s'imposer avec six buts d'écart depuis l'après-guerre.",
-    "link": "https://www.onzemondial.com/rennes-a-peine-arrive-regragui-s-offre-une-prerformance-jamais-vue-depuis-l-apres-guerre-1016649",
-    "source_url": "https://www.onzemondial.com/rennes-a-peine-arrive-regragui-s-offre-une-prerformance-jamais-vue-depuis-l-apres-guerre-1016649",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b9e8eede1ba99563",
-    "published": "2026-12-21T21:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016649/412953/1200-L-rennes-peine-arriv-regragui-s-offre-dj-une-performance-jamais-vue-depuis-l-aprs-guerre.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016649/412953/1200-L-rennes-peine-arriv-regragui-s-offre-dj-une-performance-jamais-vue-depuis-l-aprs-guerre.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1a6a97aca00a799c",
-    "title": "Man Utd want Espanyol's Fernandez - Tuesday's gossip",
-    "summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-    "summary_short": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-    "content": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-    "paragraphs": [
-      "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt."
-    ],
-    "key_points": [
-      "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt."
-    ],
-    "telegram_summary": "Manchester United are interested in Espanyol striker Roberto Fernandez, Liverpool will not sell Rio Ngumoha and Arsenal want Danish midfielder Victor Froholdt.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm7885gnddp0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1a6a97aca00a799c",
-    "published": "2026-12-21T20:47:06+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8783/live/4b296000-fd80-11f1-b462-6bbda1ac84cb.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "272557e9bc0747cf",
-    "title": "Le PSG victime d'une cyberattaque, des données d'abonnés potentiellement exposées en ligne",
-    "summary": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
-    "summary_short": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
-    "content": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
-    "paragraphs": [
-      "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football."
-    ],
-    "key_points": [
-      "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football."
-    ],
-    "telegram_summary": "Le 25 novembre, pendant quelques heures, le prénom, le nom, le genre, l'âge, le numéro de téléphone et l'adresse mail de clients ont pu être exposés en ligne avant que la faille soit réparée \"le jour même\" selon le club de football.",
-    "link": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-psg-victime-d-une-cyberattaque-des-donnees-d-abonnes-potentiellement-exposees-en-ligne_8339114.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/le-psg-victime-d-une-cyberattaque-des-donnees-d-abonnes-potentiellement-exposees-en-ligne_8339114.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=272557e9bc0747cf",
-    "published": "2026-12-21T20:28:57+00:00",
-    "image": "https://www.franceinfo.fr/pictures/kwSZoDB5PNgOYrNSlpnsFIwo5xE/0x248:5472x3326/432x243/filters:format(jpg)/2022/10/12/phpQdXR8f.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/kwSZoDB5PNgOYrNSlpnsFIwo5xE/0x248:5472x3326/432x243/filters:format(jpg)/2022/10/12/phpQdXR8f.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "69c46b451434f5be",
-    "title": "OL : une magnifique nouvelle déjà en vue pour le match face à Endoume",
-    "summary": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
-    "summary_short": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
-    "content": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
-    "paragraphs": [
-      "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille."
-    ],
-    "key_points": [
-      "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille."
-    ],
-    "telegram_summary": "L’Olympique Lyonnais possède un bilan historique impressionnant face aux équipes amateurs en Coupe de France, avant son déplacement à Marseille.",
-    "link": "https://www.onzemondial.com/coupe-de-france/ol-une-magnifique-nouvelle-deja-en-vue-pour-le-match-face-a-endoume-1016683",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/ol-une-magnifique-nouvelle-deja-en-vue-pour-le-match-face-a-endoume-1016683",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=69c46b451434f5be",
-    "published": "2026-12-21T20:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016683/412957/1200-L-ol-une-magnifique-nouvelle-dj-en-vue-pour-le-match-face-endoume.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016683/412957/1200-L-ol-une-magnifique-nouvelle-dj-en-vue-pour-le-match-face-endoume.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "11276b1853708dd4",
-    "title": "Un nuage d'abeilles interrompt un match de foot au Bénin",
-    "summary": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "summary_short": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "content": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "paragraphs": [
-      "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires."
-    ],
-    "key_points": [
-      "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre.",
-      "Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires."
-    ],
-    "telegram_summary": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "link": "https://www.franceinfo.fr/sports/foot/un-nuage-d-abeilles-interrompt-un-match-de-foot-au-benin_8338847.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/un-nuage-d-abeilles-interrompt-un-match-de-foot-au-benin_8338847.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11276b1853708dd4",
-    "published": "2026-12-21T18:00:01+00:00",
-    "image": "https://www.franceinfo.fr/pictures/NfXRA25HISkVc8FLjyrWUTBv1j8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b294cd302efb106493280.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/NfXRA25HISkVc8FLjyrWUTBv1j8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b294cd302efb106493280.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "ec5a342fc9e4822d",
-    "title": "A la découverte des coulisses de la VAR",
-    "summary": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-    "summary_short": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-    "content": "Que se passe-t-il vraiment derrière les écrans de la VAR ?\nAvec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir. Immersion au cœur d'un dispositif devenu incontournable dans le football !",
-    "paragraphs": [
-      "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir. Immersion au cœur d'un dispositif devenu incontournable dans le football !"
-    ],
-    "key_points": [
-      "Que se passe-t-il vraiment derrière les écrans de la VAR ?",
-      "Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-      "Immersion au cœur d'un dispositif devenu incontournable dans le football !"
-    ],
-    "telegram_summary": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/a-la-decouverte-des-coulisses-de-la-var_8338901.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/a-la-decouverte-des-coulisses-de-la-var_8338901.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec5a342fc9e4822d",
-    "published": "2026-12-21T16:23:34+00:00",
-    "image": "https://www.franceinfo.fr/pictures/xbNW3zia1KZcLRUnU9iD_6DvmLM/0x0:419x746/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b295267c3e6b991459685.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/xbNW3zia1KZcLRUnU9iD_6DvmLM/0x0:419x746/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b295267c3e6b991459685.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
