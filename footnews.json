@@ -281,7 +281,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -376,7 +376,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -446,40 +446,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Blessures",
     "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "e06552f9a80021ef",
-    "title": "Karim Benzema aimerait revenir à l’OL mais…",
-    "summary": "Alors que son arrivée ferait rêver Lyon et serait voulue des deux côtés, Karim Benzema n’est pas près de revenir à l’OL tant la situation contractuelle qui l’entoure est compliquée à résoudre…Malgré (…)",
-    "summary_short": "Alors que son arrivée ferait rêver Lyon et serait voulue des deux côtés, Karim Benzema n’est pas près de revenir à l’OL tant la situation contractuelle qui l’entoure est compliquée à résoudre…Malgré (…)",
-    "content": "Alors que son arrivée ferait rêver Lyon et serait voulue des deux côtés, Karim Benzema n’est pas près de revenir à l’OL tant la situation contractuelle qui l’entoure est compliquée à résoudre…Malgré (…)",
-    "paragraphs": [
-      "Alors que son arrivée ferait rêver Lyon et serait voulue des deux côtés, Karim Benzema n’est pas près de revenir à l’OL tant la situation contractuelle qui l’entoure est compliquée à résoudre…Malgré (…)"
-    ],
-    "key_points": [
-      "Alors que son arrivée ferait rêver Lyon et serait voulue des deux côtés, Karim Benzema n’est pas près de revenir à l’OL tant la situation contractuelle qui l’entoure est compliquée à résoudre…Malgré (…)"
-    ],
-    "telegram_summary": "Alors que son arrivée ferait rêver Lyon et serait voulue des deux côtés, Karim Benzema n’est pas près de revenir à l’OL tant la situation contractuelle qui l’entoure est compliquée à résoudre…Malgré (…)",
-    "link": "https://www.footmercato.net/a3224654546589965035-karim-benzema-aimerait-revenir-a-lol-mais",
-    "source_url": "https://www.footmercato.net/a3224654546589965035-karim-benzema-aimerait-revenir-a-lol-mais",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e06552f9a80021ef",
-    "published": "2026-12-22T10:02:27+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-benzema-2526-6aa9242cb9588.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-benzema-2526-6aa9242cb9588.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -648,7 +614,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -814,7 +780,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -891,6 +857,285 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "9ca4d0ec5dc72bff",
+    "title": "Real Madrid : bourbier confirmé dans un stade atypique en Copa del Rey",
+    "summary": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
+    "summary_short": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
+    "content": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
+    "paragraphs": [
+      "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier."
+    ],
+    "key_points": [
+      "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier."
+    ],
+    "telegram_summary": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-bourbier-confirme-dans-un-stade-atypique-en-copa-del-rey-1016815",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-bourbier-confirme-dans-un-stade-atypique-en-copa-del-rey-1016815",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ca4d0ec5dc72bff",
+    "published": "2026-12-22T14:29:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016815/412988/1200-L-real-madrid-bourbier-confirm-dans-un-stade-atypique-en-copa-del-rey.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016815/412988/1200-L-real-madrid-bourbier-confirm-dans-un-stade-atypique-en-copa-del-rey.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "74c44dceeeda3169",
+    "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+    "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "summary_short": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "content": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "paragraphs": [
+      "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
+    ],
+    "key_points": [
+      "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
+    ],
+    "telegram_summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74c44dceeeda3169",
+    "published": "2026-12-22T14:26:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "17a50a3c4a231886",
+    "title": "Erling Haaland aurait aimé fêter Noël avec Vinícius Jr",
+    "summary": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
+    "summary_short": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
+    "content": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
+    "paragraphs": [
+      "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)"
+    ],
+    "key_points": [
+      "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)"
+    ],
+    "telegram_summary": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
+    "link": "https://www.footmercato.net/a8917275848579184785-erling-haaland-aurait-aime-feter-noel-avec-vinicius-jr",
+    "source_url": "https://www.footmercato.net/a8917275848579184785-erling-haaland-aurait-aime-feter-noel-avec-vinicius-jr",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17a50a3c4a231886",
+    "published": "2026-12-22T14:22:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "1eb7b463e58d099b",
+    "title": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé la joueuse Jenni Hermoso de force",
+    "summary": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
+    "summary_short": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
+    "content": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
+    "paragraphs": [
+      "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023."
+    ],
+    "key_points": [
+      "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023."
+    ],
+    "telegram_summary": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
+    "link": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1eb7b463e58d099b",
+    "published": "2026-12-22T14:21:16+00:00",
+    "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
+  },
+  {
+    "slug": "bd28227dba7b9f42",
+    "title": "Mercato Paris FC : La Premier League en pince pour Lassine Sinayoko !",
+    "summary": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
+    "summary_short": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
+    "content": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
+    "paragraphs": [
+      "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche."
+    ],
+    "key_points": [
+      "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche."
+    ],
+    "telegram_summary": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-la-premier-league-en-pince-pour-lassine-sinayoko-549977.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-la-premier-league-en-pince-pour-lassine-sinayoko-549977.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd28227dba7b9f42",
+    "published": "2026-12-22T14:21:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153645-5902.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153645-5902.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.222,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "fed49b54021b2777",
+    "title": "Mercato - OM : une surprise de L1 pour remplacer Emerson ?",
+    "summary": "Alors qu'Emerson ne manque pas de prétendants à l'approche du mercato hivernal, l'OM a coché le nom d'une belle surprise de la première partie de saison en Ligue 1. Le club phocéen songe au Manceau Lucas Calodat....",
+    "summary_short": "Alors qu'Emerson ne manque pas de prétendants à l'approche du mercato hivernal, l'OM a coché le nom d'une belle surprise de la première partie de saison en Ligue 1. Le club phocéen songe au Manceau Lucas Calodat....",
+    "content": "Alors qu'Emerson ne manque pas de prétendants à l'approche du mercato hivernal, l'OM a coché le nom d'une belle surprise de la première partie de saison en Ligue 1. Le club phocéen songe au Manceau Lucas Calodat....",
+    "paragraphs": [
+      "Alors qu'Emerson ne manque pas de prétendants à l'approche du mercato hivernal, l'OM a coché le nom d'une belle surprise de la première partie de saison en Ligue 1. Le club phocéen songe au Manceau Lucas Calodat...."
+    ],
+    "key_points": [
+      "Alors qu'Emerson ne manque pas de prétendants à l'approche du mercato hivernal, l'OM a coché le nom d'une belle surprise de la première partie de saison en Ligue 1.",
+      "Le club phocéen songe au Manceau Lucas Calodat...."
+    ],
+    "telegram_summary": "Alors qu'Emerson ne manque pas de prétendants à l'approche du mercato hivernal, l'OM a coché le nom d'une belle surprise de la première partie de saison en Ligue 1. Le club phocéen songe au Manceau Lucas Calodat....",
+    "link": "https://m.maxifoot.fr/football/article-66944.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66944.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fed49b54021b2777",
+    "published": "2026-12-22T14:10:21+00:00",
+    "image": "https://photo.maxifoot.fr/le-mans-calodat-marseille-harit-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/le-mans-calodat-marseille-harit-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "b05598e13a99514d",
@@ -1234,40 +1479,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1eb7b463e58d099b",
-    "title": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé la joueuse Jenni Hermoso de force",
-    "summary": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023",
-    "summary_short": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023",
-    "content": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023",
-    "paragraphs": [
-      "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023"
-    ],
-    "key_points": [
-      "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023"
-    ],
-    "telegram_summary": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023",
-    "link": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1eb7b463e58d099b",
-    "published": "2026-12-22T13:13:25+00:00",
-    "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   },
   {
     "slug": "0a9cad03ece3d7cf",
@@ -1665,7 +1876,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1725,7 +1936,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2058,7 +2269,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
+      "checked_at": "2026-12-22T14:40:25.267630+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2133,172 +2344,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "ac4a2bf4d4147024",
-    "title": "Man Utd target Watkins has 'no interest' in Premier League return",
-    "summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-    "summary_short": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-    "content": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-    "paragraphs": [
-      "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham."
-    ],
-    "key_points": [
-      "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham."
-    ],
-    "telegram_summary": "Former Aston Villa striker Ollie Watkins has \"no interest\" in a move back to the Premier League after being linked with Man Utd and Tottenham.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmdxxr2yzkj9o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac4a2bf4d4147024",
-    "published": "2026-12-22T10:12:36+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e0af/live/0e806240-fdec-11f1-aeca-836e7cd560a6.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50850799",
-      "url": "https://www.espn.com/soccer/story/_/id/50850799/ollie-watkins-premier-league-saudi-pro-league-january-transfer-window",
-      "published": "2026-12-21T20:29:38Z",
-      "score": 0.4,
-      "matched_terms": [
-        "interest",
-        "league",
-        "premier",
-        "watkins"
-      ],
-      "topics": [
-        "news",
-        "soccer transfers"
-      ],
-      "teams": [
-        "Al Hilal"
-      ],
-      "athletes": [
-        "Ollie Watkins"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Saudi Pro League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-22T14:10:41.494542+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
-  },
-  {
-    "slug": "aa511c5e491c06c4",
-    "title": "L'OL discute toujours avec Benzema, le rêve toujours possible ?",
-    "summary": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
-    "summary_short": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
-    "content": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
-    "paragraphs": [
-      "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022."
-    ],
-    "key_points": [
-      "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022."
-    ],
-    "telegram_summary": "L'Olympique Lyonnais continue d'échanger avec Karim Benzema, et entretient toujours un rêve fou de faire revenir le Ballon d'Or 2022.",
-    "link": "https://www.onzemondial.com/ligue-1/lol-discute-toujours-avec-benzema-le-reve-toujours-possible-1016779",
-    "source_url": "https://www.onzemondial.com/ligue-1/lol-discute-toujours-avec-benzema-le-reve-toujours-possible-1016779",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa511c5e491c06c4",
-    "published": "2026-12-22T10:05:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016779/412979/1200-L-l-ol-discute-toujours-avec-benzema-le-rve-toujours-possible.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016779/412979/1200-L-l-ol-discute-toujours-avec-benzema-le-rve-toujours-possible.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "b81bf20a7e509502",
-    "title": "Coupe de France : pas de Vélodrome contre Lyon, le petit poucet déchante",
-    "summary": "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé...",
-    "summary_short": "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé...",
-    "content": "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé...",
-    "paragraphs": [
-      "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé..."
-    ],
-    "key_points": [
-      "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé..."
-    ],
-    "telegram_summary": "Les joueurs de l'US Endoume rêvaient du Vélodrome pour leur 16e de finale de Coupe de France, mais ce souhait s'est envolé...",
-    "link": "https://m.maxifoot.fr/football/article-66939.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66939.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b81bf20a7e509502",
-    "published": "2026-12-22T10:00:06+00:00",
-    "image": "https://photo.maxifoot.fr/stade-velodrome-31.jpg",
-    "source_image": "https://photo.maxifoot.fr/stade-velodrome-31.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "58e3f44c7ce2a8a1",
-    "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
-    "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-    "summary_short": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-    "content": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-    "paragraphs": [
-      "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe."
-    ],
-    "key_points": [
-      "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe."
-    ],
-    "telegram_summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58e3f44c7ce2a8a1",
-    "published": "2026-12-22T09:37:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
