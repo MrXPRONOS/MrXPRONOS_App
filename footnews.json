@@ -89,7 +89,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -130,41 +130,6 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "3b706bd982ebe511",
-    "title": "Un club étonnant veut s’offrir Mauro Icardi",
-    "summary": "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club. Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)",
-    "summary_short": "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club. Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)",
-    "content": "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club. Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)",
-    "paragraphs": [
-      "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club. Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)"
-    ],
-    "key_points": [
-      "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club.",
-      "Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)"
-    ],
-    "telegram_summary": "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club. Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)",
-    "link": "https://www.footmercato.net/a7096289910886625394-un-club-etonnant-veut-soffrir-mauro-icardi",
-    "source_url": "https://www.footmercato.net/a7096289910886625394-un-club-etonnant-veut-soffrir-mauro-icardi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3b706bd982ebe511",
-    "published": "2026-12-22T15:36:46+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mauro-icardi-2526-6aaa66ad0f947.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/mauro-icardi-2526-6aaa66ad0f947.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "fe3d0fdfbd71bfe7",
@@ -330,7 +295,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -496,13 +461,185 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "3579bb51bd2468a3",
+    "title": "Equipe de France : coup de froid annoncé pour le retour de Thierry Henry",
+    "summary": "Des rumeurs ont pris de l'épaisseur sur un possible retour de Thierry Henry dans le monde du coaching. Mais un coup de froid a déjà été jeté sur cette possibilité.",
+    "summary_short": "Des rumeurs ont pris de l'épaisseur sur un possible retour de Thierry Henry dans le monde du coaching. Mais un coup de froid a déjà été jeté sur cette possibilité.",
+    "content": "Des rumeurs ont pris de l'épaisseur sur un possible retour de Thierry Henry dans le monde du coaching. Mais un coup de froid a déjà été jeté sur cette possibilité.",
+    "paragraphs": [
+      "Des rumeurs ont pris de l'épaisseur sur un possible retour de Thierry Henry dans le monde du coaching. Mais un coup de froid a déjà été jeté sur cette possibilité."
+    ],
+    "key_points": [
+      "Des rumeurs ont pris de l'épaisseur sur un possible retour de Thierry Henry dans le monde du coaching.",
+      "Mais un coup de froid a déjà été jeté sur cette possibilité."
+    ],
+    "telegram_summary": "Des rumeurs ont pris de l'épaisseur sur un possible retour de Thierry Henry dans le monde du coaching. Mais un coup de froid a déjà été jeté sur cette possibilité.",
+    "link": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-coup-de-froid-annonce-pour-le-retour-de-thierry-henry-1016901",
+    "source_url": "https://www.onzemondial.com/equipe-de-france/equipe-de-france-coup-de-froid-annonce-pour-le-retour-de-thierry-henry-1016901",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3579bb51bd2468a3",
+    "published": "2026-12-22T20:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016901/413007/1200-L-equipe-de-france-coup-de-froid-annonc-pour-le-retour-de-thierry-henry.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016901/413007/1200-L-equipe-de-france-coup-de-froid-annonc-pour-le-retour-de-thierry-henry.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "ea21494762ec09e9",
+    "title": "Ipswich close to appointing England assistant Barry",
+    "summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+    "summary_short": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+    "content": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+    "paragraphs": [
+      "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach."
+    ],
+    "key_points": [
+      "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach."
+    ],
+    "telegram_summary": "Ipswich Town are moving closer to appointing England assistant manager Anthony Barry as head coach.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm0qqzp8yjvdo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea21494762ec09e9",
+    "published": "2026-12-22T20:19:51+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/28fe/live/cb029730-fe41-11f1-8688-0350b5f56099.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "464c499508342021",
+    "title": "OM : Stéphane Richard, le président marseillais, dévoile sa stratégie pour remettre de l'ordre dans les finances de l'OM !",
+    "summary": "Stéphane Richard, le président de l'OM, a expliqué sa stratégie pour remettre les finances du club phocéen dans le vert.",
+    "summary_short": "Stéphane Richard, le président de l'OM, a expliqué sa stratégie pour remettre les finances du club phocéen dans le vert.",
+    "content": "Stéphane Richard, le président de l'OM, a expliqué sa stratégie pour remettre les finances du club phocéen dans le vert.",
+    "paragraphs": [
+      "Stéphane Richard, le président de l'OM, a expliqué sa stratégie pour remettre les finances du club phocéen dans le vert."
+    ],
+    "key_points": [
+      "Stéphane Richard, le président de l'OM, a expliqué sa stratégie pour remettre les finances du club phocéen dans le vert."
+    ],
+    "telegram_summary": "Stéphane Richard, le président de l'OM, a expliqué sa stratégie pour remettre les finances du club phocéen dans le vert.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-le-president-marseillais-devoile-sa-strategie-pour-remettre-de-l-ordre-dans-les-finances-de-l-om-550001.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-stephane-richard-le-president-marseillais-devoile-sa-strategie-pour-remettre-de-l-ordre-dans-les-finances-de-l-om-550001.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=464c499508342021",
+    "published": "2026-12-22T20:18:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114250-6632.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114250-6632.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "f74570c05edc81f6",
+    "title": "L’OL a tenté un joueur de l’Atlético de Madrid",
+    "summary": "Révélation de ces dernières semaines du côté de l’Atlético de Madrid, Arnau Ortiz (25 ans) commence à faire son trou. Amené à jouer les utilitaires avec la réserve la saison dernière, il dépanne (…)",
+    "summary_short": "Révélation de ces dernières semaines du côté de l’Atlético de Madrid, Arnau Ortiz (25 ans) commence à faire son trou. Amené à jouer les utilitaires avec la réserve la saison dernière, il dépanne (…)",
+    "content": "Révélation de ces dernières semaines du côté de l’Atlético de Madrid, Arnau Ortiz (25 ans) commence à faire son trou. Amené à jouer les utilitaires avec la réserve la saison dernière, il dépanne (…)",
+    "paragraphs": [
+      "Révélation de ces dernières semaines du côté de l’Atlético de Madrid, Arnau Ortiz (25 ans) commence à faire son trou. Amené à jouer les utilitaires avec la réserve la saison dernière, il dépanne (…)"
+    ],
+    "key_points": [
+      "Révélation de ces dernières semaines du côté de l’Atlético de Madrid, Arnau Ortiz (25 ans) commence à faire son trou.",
+      "Amené à jouer les utilitaires avec la réserve la saison dernière, il dépanne (…)"
+    ],
+    "telegram_summary": "Révélation de ces dernières semaines du côté de l’Atlético de Madrid, Arnau Ortiz (25 ans) commence à faire son trou. Amené à jouer les utilitaires avec la réserve la saison dernière, il dépanne (…)",
+    "link": "https://www.footmercato.net/a5572546930705873783-lol-a-tente-un-joueur-de-latletico-de-madrid",
+    "source_url": "https://www.footmercato.net/a5572546930705873783-lol-a-tente-un-joueur-de-latletico-de-madrid",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f74570c05edc81f6",
+    "published": "2026-12-22T20:16:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arnau-ortiz.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/arnau-ortiz.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "c8ad4cf5f7cf946f",
+    "title": "UEFA : Une quatrième Coupe d'Europe pourrait voir le jour !",
+    "summary": "L'UEFA pourrait bientôt bouleverser le paysage du football européen avec la création d'une quatrième compétition continentale.",
+    "summary_short": "L'UEFA pourrait bientôt bouleverser le paysage du football européen avec la création d'une quatrième compétition continentale.",
+    "content": "L'UEFA pourrait bientôt bouleverser le paysage du football européen avec la création d'une quatrième compétition continentale.",
+    "paragraphs": [
+      "L'UEFA pourrait bientôt bouleverser le paysage du football européen avec la création d'une quatrième compétition continentale."
+    ],
+    "key_points": [
+      "L'UEFA pourrait bientôt bouleverser le paysage du football européen avec la création d'une quatrième compétition continentale."
+    ],
+    "telegram_summary": "L'UEFA pourrait bientôt bouleverser le paysage du football européen avec la création d'une quatrième compétition continentale.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-uefa-une-quatrieme-coupe-d-europe-pourrait-voir-le-jour-550000.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-uefa-une-quatrieme-coupe-d-europe-pourrait-voir-le-jour-550000.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8ad4cf5f7cf946f",
+    "published": "2026-12-22T20:12:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2020/une/uefa-president-aleksander-ceferin-pictured-during-a-press-conference-of-the-union-of-european-football-associations-uefa--tuesday-20-november-2018-in-20200423161338-5237.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2020/une/uefa-president-aleksander-ceferin-pictured-during-a-press-conference-of-the-union-of-european-football-associations-uefa--tuesday-20-november-2018-in-20200423161338-5237.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "0add58d39ad685ef",
@@ -556,7 +693,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -565,8 +702,8 @@
     "quality_score": 100
   },
   {
-    "slug": "aae8985e42869684",
-    "title": "San Diego transfère une internationale française à Denver contre son gré",
+    "slug": "d38851da95da2408",
+    "title": "Une internationale française transférée contre son gré",
     "summary": "Internationale française (76 sélections, 13 buts), la milieu de terrain Kenza Dali pensait terminer sa carrière à San Diego, club avec lequel la joueuse de 35 ans avait prolongé d’un an en mars 2026. (…)",
     "summary_short": "Internationale française (76 sélections, 13 buts), la milieu de terrain Kenza Dali pensait terminer sa carrière à San Diego, club avec lequel la joueuse de 35 ans avait prolongé d’un an en mars 2026. (…)",
     "content": "Internationale française (76 sélections, 13 buts), la milieu de terrain Kenza Dali pensait terminer sa carrière à San Diego, club avec lequel la joueuse de 35 ans avait prolongé d’un an en mars 2026. (…)",
@@ -577,9 +714,9 @@
       "Internationale française (76 sélections, 13 buts), la milieu de terrain Kenza Dali pensait terminer sa carrière à San Diego, club avec lequel la joueuse de 35 ans avait prolongé d’un an en mars 2026. (…)"
     ],
     "telegram_summary": "Internationale française (76 sélections, 13 buts), la milieu de terrain Kenza Dali pensait terminer sa carrière à San Diego, club avec lequel la joueuse de 35 ans avait prolongé d’un an en mars 2026. (…)",
-    "link": "https://www.footmercato.net/a5649851430179565155-san-diego-transfere-une-internationale-francaise-a-denver-contre-son-gre",
-    "source_url": "https://www.footmercato.net/a5649851430179565155-san-diego-transfere-une-internationale-francaise-a-denver-contre-son-gre",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aae8985e42869684",
+    "link": "https://www.footmercato.net/a5649851430179565155-nwsl-une-internationale-francaise-transferee-contre-son-gre",
+    "source_url": "https://www.footmercato.net/a5649851430179565155-nwsl-une-internationale-francaise-transferee-contre-son-gre",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d38851da95da2408",
     "published": "2026-12-22T20:05:54+00:00",
     "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree059578-1920x1080.jpg",
     "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree059578-1920x1080.jpg",
@@ -597,6 +734,41 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "2b3bb835c1db8a61",
+    "title": "Chelsea, Manchester City, Monaco... Avant Manchester United, ces 10 clubs légendaires descendus",
+    "summary": "Dernier de Premier League, Manchester United peut déjà regarder quels clubs historiques sont descendus avant lui. La liste fait peur pour les Red Devils, et elle n'épargne personne.",
+    "summary_short": "Dernier de Premier League, Manchester United peut déjà regarder quels clubs historiques sont descendus avant lui. La liste fait peur pour les Red Devils, et elle n'épargne personne.",
+    "content": "Dernier de Premier League, Manchester United peut déjà regarder quels clubs historiques sont descendus avant lui. La liste fait peur pour les Red Devils, et elle n'épargne personne.",
+    "paragraphs": [
+      "Dernier de Premier League, Manchester United peut déjà regarder quels clubs historiques sont descendus avant lui. La liste fait peur pour les Red Devils, et elle n'épargne personne."
+    ],
+    "key_points": [
+      "Dernier de Premier League, Manchester United peut déjà regarder quels clubs historiques sont descendus avant lui.",
+      "La liste fait peur pour les Red Devils, et elle n'épargne personne."
+    ],
+    "telegram_summary": "Dernier de Premier League, Manchester United peut déjà regarder quels clubs historiques sont descendus avant lui. La liste fait peur pour les Red Devils, et elle n'épargne personne.",
+    "link": "https://www.onzemondial.com/premier-league/chelsea-manchester-city-monaco-avant-manchester-united-ces-10-clubs-legendaires-descendus-1016812",
+    "source_url": "https://www.onzemondial.com/premier-league/chelsea-manchester-city-monaco-avant-manchester-united-ces-10-clubs-legendaires-descendus-1016812",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2b3bb835c1db8a61",
+    "published": "2026-12-22T20:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016812/412987/1200-L-chelsea-manchester-city-monaco-avant-manchester-united-ces-10-clubs-lgendaires-descendus.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016812/412987/1200-L-chelsea-manchester-city-monaco-avant-manchester-united-ces-10-clubs-lgendaires-descendus.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "140f2317f1ddabeb",
@@ -723,7 +895,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1028,7 +1200,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1092,7 +1264,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1292,7 +1464,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1352,7 +1524,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T20:10:26.828078+00:00"
+      "checked_at": "2026-12-22T20:41:14.158408+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2148,177 +2320,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "a9b421117696980f",
-    "title": "L’étonnante histoire d’Amedspor, le club kurde d’Alban Lafont et Gift Orban qui est détesté par la Turquie !",
-    "summary": "Promu en Turquie cet été, Amedspor est la sensation du début de saison. Quatrième et se mêlant à la lutte avec les géants du pays pour le titre, le club kurde est porté par des anciens de Ligue 1 avec (…)",
-    "summary_short": "Promu en Turquie cet été, Amedspor est la sensation du début de saison. Quatrième et se mêlant à la lutte avec les géants du pays pour le titre, le club kurde est porté par des anciens de Ligue 1 avec (…)",
-    "content": "Promu en Turquie cet été, Amedspor est la sensation du début de saison. Quatrième et se mêlant à la lutte avec les géants du pays pour le titre, le club kurde est porté par des anciens de Ligue 1 avec (…)",
-    "paragraphs": [
-      "Promu en Turquie cet été, Amedspor est la sensation du début de saison. Quatrième et se mêlant à la lutte avec les géants du pays pour le titre, le club kurde est porté par des anciens de Ligue 1 avec (…)"
-    ],
-    "key_points": [
-      "Promu en Turquie cet été, Amedspor est la sensation du début de saison.",
-      "Quatrième et se mêlant à la lutte avec les géants du pays pour le titre, le club kurde est porté par des anciens de Ligue 1 avec (…)"
-    ],
-    "telegram_summary": "Promu en Turquie cet été, Amedspor est la sensation du début de saison. Quatrième et se mêlant à la lutte avec les géants du pays pour le titre, le club kurde est porté par des anciens de Ligue 1 avec (…)",
-    "link": "https://www.footmercato.net/a4119150070806499533-letonnante-histoire-damedspor-le-club-kurde-dalban-lafont-et-gift-orban-qui-est-deteste-par-la-turquie",
-    "source_url": "https://www.footmercato.net/a4119150070806499533-letonnante-histoire-damedspor-le-club-kurde-dalban-lafont-et-gift-orban-qui-est-deteste-par-la-turquie",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9b421117696980f",
-    "published": "2026-12-22T16:02:19+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree228965.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsfrthree228965.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "0dde1674145abd5a",
-    "title": "EXCLU - Edan Diop : « Enchaîner les matchs, c'est vraiment ce qui a fait la différence pour moi »",
-    "summary": "Prêté par l'AS Monaco au Cercle Bruges cette saison, Edan Diop a crevé l'écran en Belgique. Alors qu’il s’apprête à retrouver le chemin de son club formateur, le petit frère de Sofiane s'est confié sur sa première véritable saison au plus haut niveau, son évolution en tant que professionnel et ses envies pour le futur.",
-    "summary_short": "Prêté par l'AS Monaco au Cercle Bruges cette saison, Edan Diop a crevé l'écran en Belgique. Alors qu’il s’apprête à retrouver le chemin de son club formateur, le petit frère de Sofiane s'est confié sur sa première véritable saison au plus haut niveau, son évolution en tant que professionnel et ses envies pour le futur.",
-    "content": "Prêté par l'AS Monaco au Cercle Bruges cette saison, Edan Diop a crevé l'écran en Belgique. Alors qu’il s’apprête à retrouver le chemin de son club formateur, le petit frère de Sofiane s'est confié sur sa première véritable saison au plus haut niveau, son évolution en tant que professionnel et ses envies pour le futur.",
-    "paragraphs": [
-      "Prêté par l'AS Monaco au Cercle Bruges cette saison, Edan Diop a crevé l'écran en Belgique. Alors qu’il s’apprête à retrouver le chemin de son club formateur, le petit frère de Sofiane s'est confié sur sa première véritable saison au plus haut niveau, son évolution en tant que professionnel et ses envies pour le futur."
-    ],
-    "key_points": [
-      "Prêté par l'AS Monaco au Cercle Bruges cette saison, Edan Diop a crevé l'écran en Belgique.",
-      "Alors qu’il s’apprête à retrouver le chemin de son club formateur, le petit frère de Sofiane s'est confié sur sa première véritable saison au plus haut niveau, son évolution en tant que professionnel et ses envies pour le futur."
-    ],
-    "telegram_summary": "Prêté par l'AS Monaco au Cercle Bruges cette saison, Edan Diop a crevé l'écran en Belgique. Alors qu’il s’apprête à retrouver le chemin de son club formateur, le petit frère de Sofiane s'est confié sur sa première véritable saison au plus haut niveau, son évolution en tant que professionnel et ses envies pour le futur.",
-    "link": "https://www.onzemondial.com/ligue-1/exclu-edan-diop-enchainer-les-matchs-cest-vraiment-ce-qui-a-fait-la-difference-pour-moi-1016828",
-    "source_url": "https://www.onzemondial.com/ligue-1/exclu-edan-diop-enchainer-les-matchs-cest-vraiment-ce-qui-a-fait-la-difference-pour-moi-1016828",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0dde1674145abd5a",
-    "published": "2026-12-22T16:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016828/412991/1200-L-exclu-edan-diop-enchaner-les-matchs-c-est-vraiment-ce-qui-a-fait-la-diffrence-pour-moi-.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016828/412991/1200-L-exclu-edan-diop-enchaner-les-matchs-c-est-vraiment-ce-qui-a-fait-la-diffrence-pour-moi-.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c7eb1ea2f3c6c9bf",
-    "title": "Mort de Maradona : le médecin personnel et cinq autres personnes condamnés à de la prison",
-    "summary": "Leopoldo Luque, médecin personnel de Diego Maradona, a été condamné ce mardi à dix ans de prison pour homicide avec intention éventuelle dans le cadre du procès sur la mort de la légende argentine.",
-    "summary_short": "Leopoldo Luque, médecin personnel de Diego Maradona, a été condamné ce mardi à dix ans de prison pour homicide avec intention éventuelle dans le cadre du procès sur la mort de la légende argentine.",
-    "content": "Leopoldo Luque, médecin personnel de Diego Maradona, a été condamné ce mardi à dix ans de prison pour homicide avec intention éventuelle dans le cadre du procès sur la mort de la légende argentine. Il (…)",
-    "paragraphs": [
-      "Leopoldo Luque, médecin personnel de Diego Maradona, a été condamné ce mardi à dix ans de prison pour homicide avec intention éventuelle dans le cadre du procès sur la mort de la légende argentine. Il (…)"
-    ],
-    "key_points": [
-      "Leopoldo Luque, médecin personnel de Diego Maradona, a été condamné ce mardi à dix ans de prison pour homicide avec intention éventuelle dans le cadre du procès sur la mort de la légende argentine."
-    ],
-    "telegram_summary": "Leopoldo Luque, médecin personnel de Diego Maradona, a été condamné ce mardi à dix ans de prison pour homicide avec intention éventuelle dans le cadre du procès sur la mort de la légende argentine.",
-    "link": "https://www.footmercato.net/a8848422744847616892-mort-de-maradona-le-medecin-personnel-et-cinq-autres-personnes-condamnes-a-de-la-prison",
-    "source_url": "https://www.footmercato.net/a8848422744847616892-mort-de-maradona-le-medecin-personnel-et-cinq-autres-personnes-condamnes-a-de-la-prison",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c7eb1ea2f3c6c9bf",
-    "published": "2026-12-22T15:58:09+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diego-maradona.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/diego-maradona.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "009bbcf7f6b65949",
-    "title": "Mercato Lorient : Les Merlus cherchent une porte de sortie pour ces trois joueurs",
-    "summary": "Le FC Lorient, comme plusieurs autres clubs de Ligue 1, devrait tenter de dégraisser son effectif cet hiver.",
-    "summary_short": "Le FC Lorient, comme plusieurs autres clubs de Ligue 1, devrait tenter de dégraisser son effectif cet hiver.",
-    "content": "Le FC Lorient, comme plusieurs autres clubs de Ligue 1, devrait tenter de dégraisser son effectif cet hiver.",
-    "paragraphs": [
-      "Le FC Lorient, comme plusieurs autres clubs de Ligue 1, devrait tenter de dégraisser son effectif cet hiver."
-    ],
-    "key_points": [
-      "Le FC Lorient, comme plusieurs autres clubs de Ligue 1, devrait tenter de dégraisser son effectif cet hiver."
-    ],
-    "telegram_summary": "Le FC Lorient, comme plusieurs autres clubs de Ligue 1, devrait tenter de dégraisser son effectif cet hiver.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lorient-les-merlus-cherchent-une-porte-de-sortie-pour-ces-trois-joueurs-549982.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lorient-les-merlus-cherchent-une-porte-de-sortie-pour-ces-trois-joueurs-549982.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=009bbcf7f6b65949",
-    "published": "2026-12-22T15:54:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240218140012-7456.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240218140012-7456.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ecb09aeeb9210332",
-    "title": "Rangers hit with ticket sanctions over fans' pyro use",
-    "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-    "summary_short": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-    "content": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-    "paragraphs": [
-      "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans."
-    ],
-    "key_points": [
-      "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans."
-    ],
-    "telegram_summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmwyyexr9q8vo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ecb09aeeb9210332",
-    "published": "2026-12-22T15:42:35+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/ff8d/live/50467ee0-fe1d-11f1-8a12-ff4890b186c7.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
