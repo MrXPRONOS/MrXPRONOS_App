@@ -372,7 +372,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T16:10:40.690006+00:00"
+      "checked_at": "2026-12-22T16:40:45.583733+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -538,7 +538,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T16:10:40.690006+00:00"
+      "checked_at": "2026-12-22T16:40:45.583733+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -581,6 +581,212 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "a8a185255bb7dec9",
+    "title": "Coupe de France : 3 stades bretons ou le Parc, quelle enceinte pour Concarneau-PSG ?",
+    "summary": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
+    "summary_short": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
+    "content": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
+    "paragraphs": [
+      "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence."
+    ],
+    "key_points": [
+      "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient.",
+      "Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence."
+    ],
+    "telegram_summary": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg-1016858",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg-1016858",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8a185255bb7dec9",
+    "published": "2026-12-22T16:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016858/412999/1200-L-coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016858/412999/1200-L-coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "263db09d8c8f48c4",
+    "title": "Kerr to rejoin Chelsea - just six months after leaving",
+    "summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+    "summary_short": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+    "content": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+    "paragraphs": [
+      "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
+    ],
+    "key_points": [
+      "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club."
+    ],
+    "telegram_summary": "Chelsea re-sign Australia striker Sam Kerr from Gotham FC on a three-and-a-half year deal - just six months after she left the club.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c63rrl4p4zlyo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=263db09d8c8f48c4",
+    "published": "2026-12-22T16:30:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f3db/live/46767eb0-fe22-11f1-8a12-ff4890b186c7.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f0f7167dce010cee",
+    "title": "Toulouse veut recruter Mitchell Baker",
+    "summary": "Dans une année de transition, Toulouse reste dans les clous. Douzièmes de Ligue 1, les Violets disposent de cinq points d’avance sur Auxerre qui est barragiste et n’ont que cinq points de retard sur (…)",
+    "summary_short": "Dans une année de transition, Toulouse reste dans les clous. Douzièmes de Ligue 1, les Violets disposent de cinq points d’avance sur Auxerre qui est barragiste et n’ont que cinq points de retard sur (…)",
+    "content": "Dans une année de transition, Toulouse reste dans les clous. Douzièmes de Ligue 1, les Violets disposent de cinq points d’avance sur Auxerre qui est barragiste et n’ont que cinq points de retard sur (…)",
+    "paragraphs": [
+      "Dans une année de transition, Toulouse reste dans les clous. Douzièmes de Ligue 1, les Violets disposent de cinq points d’avance sur Auxerre qui est barragiste et n’ont que cinq points de retard sur (…)"
+    ],
+    "key_points": [
+      "Dans une année de transition, Toulouse reste dans les clous.",
+      "Douzièmes de Ligue 1, les Violets disposent de cinq points d’avance sur Auxerre qui est barragiste et n’ont que cinq points de retard sur (…)"
+    ],
+    "telegram_summary": "Dans une année de transition, Toulouse reste dans les clous. Douzièmes de Ligue 1, les Violets disposent de cinq points d’avance sur Auxerre qui est barragiste et n’ont que cinq points de retard sur (…)",
+    "link": "https://www.footmercato.net/a7734695088461407177-toulouse-veut-recruter-mitchell-baker",
+    "source_url": "https://www.footmercato.net/a7734695088461407177-toulouse-veut-recruter-mitchell-baker",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f0f7167dce010cee",
+    "published": "2026-12-22T16:29:47+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jens-berthel-askou.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/jens-berthel-askou.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5b452e7c12a5f891",
+    "title": "Mercato TFC : Le Toulouse FC ne veut (déjà) plus de ces deux recrues estivales !",
+    "summary": "David Odogu et Mathis Amougou, prêtés au TFC lors du dernier mercato estival, pourraient quitter les Violets cet hiver.",
+    "summary_short": "David Odogu et Mathis Amougou, prêtés au TFC lors du dernier mercato estival, pourraient quitter les Violets cet hiver.",
+    "content": "David Odogu et Mathis Amougou, prêtés au TFC lors du dernier mercato estival, pourraient quitter les Violets cet hiver.",
+    "paragraphs": [
+      "David Odogu et Mathis Amougou, prêtés au TFC lors du dernier mercato estival, pourraient quitter les Violets cet hiver."
+    ],
+    "key_points": [
+      "David Odogu et Mathis Amougou, prêtés au TFC lors du dernier mercato estival, pourraient quitter les Violets cet hiver."
+    ],
+    "telegram_summary": "David Odogu et Mathis Amougou, prêtés au TFC lors du dernier mercato estival, pourraient quitter les Violets cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-ne-veut-deja-plus-de-ces-deux-recrues-estivales-549984.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-ne-veut-deja-plus-de-ces-deux-recrues-estivales-549984.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5b452e7c12a5f891",
+    "published": "2026-12-22T16:28:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220654-2108.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220654-2108.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "74c44dceeeda3169",
+    "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
+    "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "summary_short": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "content": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "paragraphs": [
+      "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
+    ],
+    "key_points": [
+      "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
+    ],
+    "telegram_summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74c44dceeeda3169",
+    "published": "2026-12-22T16:23:49+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "4736ddb720717e43",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "summary_short": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "content": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "paragraphs": [
+      "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
+    ],
+    "key_points": [
+      "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
+    ],
+    "telegram_summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
+    "published": "2026-12-22T16:22:21+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "417117652b91d215",
@@ -826,40 +1032,6 @@
     "quality_score": 86
   },
   {
-    "slug": "4736ddb720717e43",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "summary_short": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "content": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "paragraphs": [
-      "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
-    ],
-    "key_points": [
-      "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
-    ],
-    "telegram_summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
-    "published": "2026-12-22T15:51:34+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "ecb09aeeb9210332",
     "title": "Rangers hit with ticket sanctions over fans' pyro use",
     "summary": "Rangers' allocation at St Johnstone is reduced by 1,250 following the use of pyrotechnics by some of the Ibrox club's fans.",
@@ -962,16 +1134,16 @@
   {
     "slug": "6390bc9d37bdfc27",
     "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 20234?",
-    "summary_short": "The 2022 World Cup was different to those that went before - but what can we expect in 20234?",
-    "content": "The 2022 World Cup was different to those that went before - but what can we expect in 20234?",
+    "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+    "summary_short": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+    "content": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
     "paragraphs": [
-      "The 2022 World Cup was different to those that went before - but what can we expect in 20234?"
+      "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
     ],
     "key_points": [
-      "The 2022 World Cup was different to those that went before - but what can we expect in 20234?"
+      "The 2022 World Cup was different to those that went before - but what can we expect in 2034?"
     ],
-    "telegram_summary": "The 2022 World Cup was different to those that went before - but what can we expect in 20234?",
+    "telegram_summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
     "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
     "source_url": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6390bc9d37bdfc27",
@@ -1357,47 +1529,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T16:10:40.690006+00:00"
+      "checked_at": "2026-12-22T16:40:45.583733+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "74c44dceeeda3169",
-    "title": "Southampton fined £80K over 'inflammatory' behaviour in Boro match",
-    "summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-    "summary_short": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-    "content": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-    "paragraphs": [
-      "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
-    ],
-    "key_points": [
-      "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA."
-    ],
-    "telegram_summary": "Southampton's behaviour in last month's win over Middlesbrough is described as \"inflammatory\", with Saints fined £80,000 by the FA.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmx22lxg55ldo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=74c44dceeeda3169",
-    "published": "2026-12-22T14:26:55+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5047/live/a6034c60-fe0d-11f1-946f-6352b676968a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "17a50a3c4a231886",
@@ -1537,7 +1675,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T16:10:40.690006+00:00"
+      "checked_at": "2026-12-22T16:40:45.583733+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2059,142 +2197,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "fdc06b60a0cb5205",
-    "title": "OM : \"80 millions par an sur les dix dernières années\", l'inquiétante révélation de Richard sur les finances du club",
-    "summary": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "summary_short": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "content": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "paragraphs": [
-      "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans."
-    ],
-    "key_points": [
-      "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans."
-    ],
-    "telegram_summary": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "link": "https://www.onzemondial.com/ligue-1/om-80-millions-par-an-sur-les-dix-dernieres-annees-linquietante-revelation-de-richard-sur-les-finances-du-club-1016804",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-80-millions-par-an-sur-les-dix-dernieres-annees-linquietante-revelation-de-richard-sur-les-finances-du-club-1016804",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fdc06b60a0cb5205",
-    "published": "2026-12-22T12:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016804/412985/1200-L-om-80-millions-par-an-sur-les-dix-dernires-annes-l-inquitante-rvlation-de-richard-sur-les-finances-du-club.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016804/412985/1200-L-om-80-millions-par-an-sur-les-dix-dernires-annes-l-inquitante-rvlation-de-richard-sur-les-finances-du-club.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "31d4478285a7568a",
-    "title": "L’OL, l’OM et Rennes se disputent Lucas Calodat, la révélation du Mans !",
-    "summary": "Véritable révélation de cette première partie de saison en Ligue 1 sous les couleurs du Mans, Lucas Calodat voit sa cote exploser à l’approche du mercato hivernal. Evalué entre 4 et 5 millions (…)",
-    "summary_short": "Véritable révélation de cette première partie de saison en Ligue 1 sous les couleurs du Mans, Lucas Calodat voit sa cote exploser à l’approche du mercato hivernal. Evalué entre 4 et 5 millions (…)",
-    "content": "Véritable révélation de cette première partie de saison en Ligue 1 sous les couleurs du Mans, Lucas Calodat voit sa cote exploser à l’approche du mercato hivernal. Evalué entre 4 et 5 millions (…)",
-    "paragraphs": [
-      "Véritable révélation de cette première partie de saison en Ligue 1 sous les couleurs du Mans, Lucas Calodat voit sa cote exploser à l’approche du mercato hivernal. Evalué entre 4 et 5 millions (…)"
-    ],
-    "key_points": [
-      "Véritable révélation de cette première partie de saison en Ligue 1 sous les couleurs du Mans, Lucas Calodat voit sa cote exploser à l’approche du mercato hivernal."
-    ],
-    "telegram_summary": "Véritable révélation de cette première partie de saison en Ligue 1 sous les couleurs du Mans, Lucas Calodat voit sa cote exploser à l’approche du mercato hivernal. Evalué entre 4 et 5 millions (…)",
-    "link": "https://www.footmercato.net/a8642032590251852487-lol-lom-et-rennes-se-disputent-lucas-calodat-la-revelation-du-mans",
-    "source_url": "https://www.footmercato.net/a8642032590251852487-lol-lom-et-rennes-se-disputent-lucas-calodat-la-revelation-du-mans",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31d4478285a7568a",
-    "published": "2026-12-22T12:31:28+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo762901-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxnewsspecialtwo762901-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "befc63890143d831",
-    "title": "La Cour suprême espagnole confirme la condamnation de Luis Rubiales pour agression sexuelle",
-    "summary": "Luis Rubiales a subi un nouveau revers judiciaire. Le Tribunal suprême espagnol a confirmé, par quatre voix contre une, la condamnation de l’ancien président de la Fédération espagnole de football (…)",
-    "summary_short": "Luis Rubiales a subi un nouveau revers judiciaire. Le Tribunal suprême espagnol a confirmé, par quatre voix contre une, la condamnation de l’ancien président de la Fédération espagnole de football (…)",
-    "content": "Luis Rubiales a subi un nouveau revers judiciaire. Le Tribunal suprême espagnol a confirmé, par quatre voix contre une, la condamnation de l’ancien président de la Fédération espagnole de football (…)",
-    "paragraphs": [
-      "Luis Rubiales a subi un nouveau revers judiciaire. Le Tribunal suprême espagnol a confirmé, par quatre voix contre une, la condamnation de l’ancien président de la Fédération espagnole de football (…)"
-    ],
-    "key_points": [
-      "Luis Rubiales a subi un nouveau revers judiciaire.",
-      "Le Tribunal suprême espagnol a confirmé, par quatre voix contre une, la condamnation de l’ancien président de la Fédération espagnole de football (…)"
-    ],
-    "telegram_summary": "Luis Rubiales a subi un nouveau revers judiciaire. Le Tribunal suprême espagnol a confirmé, par quatre voix contre une, la condamnation de l’ancien président de la Fédération espagnole de football (…)",
-    "link": "https://www.footmercato.net/a4909974687307367603-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle",
-    "source_url": "https://www.footmercato.net/a4909974687307367603-la-cour-supreme-espagnole-confirme-la-condamnation-de-luis-rubiales-pour-agression-sexuelle",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=befc63890143d831",
-    "published": "2026-12-22T12:24:37+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hermosorubiales.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hermosorubiales.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "08383b3351b1500a",
-    "title": "Argentine : Leandro Paredes élu sportif de l’année devant Lionel Messi",
-    "summary": "C’est la surprise de cette fin d’année en Argentine : ce lundi soir, Leandro Paredes a remporté l’Olimpia d’or 2026, décerné par les journalistes locaux au meilleur sportif du pays toutes disciplines (…)",
-    "summary_short": "C’est la surprise de cette fin d’année en Argentine : ce lundi soir, Leandro Paredes a remporté l’Olimpia d’or 2026, décerné par les journalistes locaux au meilleur sportif du pays toutes disciplines (…)",
-    "content": "C’est la surprise de cette fin d’année en Argentine : ce lundi soir, Leandro Paredes a remporté l’Olimpia d’or 2026, décerné par les journalistes locaux au meilleur sportif du pays toutes disciplines (…)",
-    "paragraphs": [
-      "C’est la surprise de cette fin d’année en Argentine : ce lundi soir, Leandro Paredes a remporté l’Olimpia d’or 2026, décerné par les journalistes locaux au meilleur sportif du pays toutes disciplines (…)"
-    ],
-    "key_points": [
-      "C’est la surprise de cette fin d’année en Argentine : ce lundi soir, Leandro Paredes a remporté l’Olimpia d’or 2026, décerné par les journalistes locaux au meilleur sportif du pays toutes disciplines (…)"
-    ],
-    "telegram_summary": "C’est la surprise de cette fin d’année en Argentine : ce lundi soir, Leandro Paredes a remporté l’Olimpia d’or 2026, décerné par les journalistes locaux au meilleur sportif du pays toutes disciplines (…)",
-    "link": "https://www.footmercato.net/a1959784998019655468-argentine-leandro-paredes-elu-sportif-de-lannee-devant-lionel-messi",
-    "source_url": "https://www.footmercato.net/a1959784998019655468-argentine-leandro-paredes-elu-sportif-de-lannee-devant-lionel-messi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=08383b3351b1500a",
-    "published": "2026-12-22T12:20:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leandro-paredes-26-4.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/leandro-paredes-26-4.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
