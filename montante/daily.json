@@ -6,7 +6,7 @@
   "frozen": false,
   "policy": "bsd-v2-montante-daily-1",
   "rejections": {
-    "non_bsd_or_combo_or_finished": 66,
+    "non_bsd_or_combo_or_finished": 63,
     "match_started": 2
   },
   "eligible_count": 0,
