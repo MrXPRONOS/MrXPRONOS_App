@@ -261,7 +261,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -390,7 +390,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -454,7 +454,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -551,7 +551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -717,7 +717,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -794,6 +794,71 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "912f17df4b6c1571",
+    "title": "Mercato - Real Madrid : une grosse décision prise avec le revenant Rodrygo ?",
+    "summary": "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027. En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant.",
+    "summary_short": "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027. En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant.",
+    "content": "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027. En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant.",
+    "paragraphs": [
+      "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027. En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant."
+    ],
+    "key_points": [
+      "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027.",
+      "En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant."
+    ],
+    "telegram_summary": "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027. En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant.",
+    "link": "https://www.onzemondial.com/transferts/mercato-real-madrid-une-grosse-decision-prise-avec-le-revenant-rodrygo-1016705",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-real-madrid-une-grosse-decision-prise-avec-le-revenant-rodrygo-1016705",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=912f17df4b6c1571",
+    "published": "2026-12-22T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016705/412962/1200-L-mercato-real-madrid-une-grosse-dcision-prise-avec-le-revenant-rodrygo.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016705/412962/1200-L-mercato-real-madrid-une-grosse-dcision-prise-avec-le-revenant-rodrygo.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Convocations",
+    "category_emoji": "📋",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "09ba43aa2b645fdb",
@@ -947,7 +1012,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1024,7 +1089,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1258,7 +1323,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1320,7 +1385,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1487,7 +1552,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1852,7 +1917,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2153,7 +2218,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
+      "checked_at": "2026-12-22T05:40:43.151545+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2365,70 +2430,6 @@
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "bdd3e5dceeca3e30",
-    "title": "Barça-Real Madrid à l'étranger, un pays pose sa candidature !",
-    "summary": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
-    "summary_short": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
-    "content": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
-    "paragraphs": [
-      "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature."
-    ],
-    "key_points": [
-      "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature."
-    ],
-    "telegram_summary": "Tous les pays du monde rêvent d'accueillir le Clasico entre le Barça et le Real Madrid, et un candidat de poids vient de poser sa candidature.",
-    "link": "https://www.onzemondial.com/liga/barca-real-madrid-a-letranger-un-pays-pose-sa-candidature-1016601",
-    "source_url": "https://www.onzemondial.com/liga/barca-real-madrid-a-letranger-un-pays-pose-sa-candidature-1016601",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bdd3e5dceeca3e30",
-    "published": "2026-12-21T16:56:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016601/412937/1200-L-bara-real-madrid-l-tranger-un-pays-pose-sa-candidature.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016601/412937/1200-L-bara-real-madrid-l-tranger-un-pays-pose-sa-candidature.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T05:10:52.442876+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
     ],
     "quality_score": 88
   }
