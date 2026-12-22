@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T17:10:36.298584+00:00"
+      "checked_at": "2026-12-22T17:40:34.089057+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -400,7 +400,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T17:10:36.298584+00:00"
+      "checked_at": "2026-12-22T17:40:34.089057+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -566,13 +566,150 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T17:10:36.298584+00:00"
+      "checked_at": "2026-12-22T17:40:34.089057+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "5a682f38e3b02c0b",
+    "title": "Manchester City blinde sa pépite Nico O’Reilly",
+    "summary": "Manchester City tient à sécuriser l’avenir de l’un de ses grands espoirs. Selon nos informations, Nico O’Reilly a accepté de signer un nouveau contrat de longue durée avec les Skyblues.",
+    "summary_short": "Manchester City tient à sécuriser l’avenir de l’un de ses grands espoirs. Selon nos informations, Nico O’Reilly a accepté de signer un nouveau contrat de longue durée avec les Skyblues.",
+    "content": "Manchester City tient à sécuriser l’avenir de l’un de ses grands espoirs. Selon nos informations, Nico O’Reilly a accepté de signer un nouveau contrat de longue durée avec les Skyblues. L’accord est (…)",
+    "paragraphs": [
+      "Manchester City tient à sécuriser l’avenir de l’un de ses grands espoirs. Selon nos informations, Nico O’Reilly a accepté de signer un nouveau contrat de longue durée avec les Skyblues. L’accord est (…)"
+    ],
+    "key_points": [
+      "Manchester City tient à sécuriser l’avenir de l’un de ses grands espoirs.",
+      "Selon nos informations, Nico O’Reilly a accepté de signer un nouveau contrat de longue durée avec les Skyblues."
+    ],
+    "telegram_summary": "Manchester City tient à sécuriser l’avenir de l’un de ses grands espoirs. Selon nos informations, Nico O’Reilly a accepté de signer un nouveau contrat de longue durée avec les Skyblues.",
+    "link": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly",
+    "source_url": "https://www.footmercato.net/a7494525884735383855-manchester-city-blinde-sa-pepite-nico-oreilly",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5a682f38e3b02c0b",
+    "published": "2026-12-22T17:34:51+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-oreilly-2627.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/nico-oreilly-2627.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "05194354f71ed193",
+    "title": "Un ancien espoir de l'ASSE au coeur d'un duel OL-OM ?",
+    "summary": "Lucas Calodat, joueur de 24 ans auteur d'un début de saison remarqué avec Le Mans serait sur les tablettes de Lyon et Marseille.",
+    "summary_short": "Lucas Calodat, joueur de 24 ans auteur d'un début de saison remarqué avec Le Mans serait sur les tablettes de Lyon et Marseille.",
+    "content": "Lucas Calodat, joueur de 24 ans auteur d'un début de saison remarqué avec Le Mans serait sur les tablettes de Lyon et Marseille.",
+    "paragraphs": [
+      "Lucas Calodat, joueur de 24 ans auteur d'un début de saison remarqué avec Le Mans serait sur les tablettes de Lyon et Marseille."
+    ],
+    "key_points": [
+      "Lucas Calodat, joueur de 24 ans auteur d'un début de saison remarqué avec Le Mans serait sur les tablettes de Lyon et Marseille."
+    ],
+    "telegram_summary": "Lucas Calodat, joueur de 24 ans auteur d'un début de saison remarqué avec Le Mans serait sur les tablettes de Lyon et Marseille.",
+    "link": "https://www.onzemondial.com/ligue-1/un-ancien-espoir-de-lasse-au-coeur-dun-duel-ol-om-1016853",
+    "source_url": "https://www.onzemondial.com/ligue-1/un-ancien-espoir-de-lasse-au-coeur-dun-duel-ol-om-1016853",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=05194354f71ed193",
+    "published": "2026-12-22T17:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016853/412997/1200-L-un-ancien-espoir-de-l-asse-au-coeur-d-un-duel-ol-om.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016853/412997/1200-L-un-ancien-espoir-de-l-asse-au-coeur-d-un-duel-ol-om.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "3429d85f7b29f59f",
+    "title": "Bellingham takes nan as he is honoured by hometown",
+    "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+    "summary_short": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+    "content": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+    "paragraphs": [
+      "The England star receives the freedom of Dudley at the Black Country Living Museum."
+    ],
+    "key_points": [
+      "The England star receives the freedom of Dudley at the Black Country Living Museum."
+    ],
+    "telegram_summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
+    "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3429d85f7b29f59f",
+    "published": "2026-12-22T17:29:46+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f1d749d71ce881f6",
+    "title": "Mercato Monaco : L'ASM va chercher à se séparer de ce joueur pour réduire sa masse salariale",
+    "summary": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
+    "summary_short": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
+    "content": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
+    "paragraphs": [
+      "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver."
+    ],
+    "key_points": [
+      "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver."
+    ],
+    "telegram_summary": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-asm-va-chercher-a-se-separer-de-ce-joueur-pour-reduire-sa-masse-salariale-549987.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-asm-va-chercher-a-se-separer-de-ce-joueur-pour-reduire-sa-masse-salariale-549987.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1d749d71ce881f6",
+    "published": "2026-12-22T17:15:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241114103032-4922.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241114103032-4922.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "2c81b7e1de7a271f",
@@ -608,6 +745,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "8c2a1a6a087aea4a",
+    "title": "PSG : la nouvelle grande priorité de Luis Enrique pour l'hiver, le Real Madrid joue les troubles-fêtes",
+    "summary": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
+    "summary_short": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
+    "content": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
+    "paragraphs": [
+      "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire."
+    ],
+    "key_points": [
+      "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire."
+    ],
+    "telegram_summary": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-la-nouvelle-grande-priorite-de-luis-enrique-pour-lhiver-le-real-madrid-joue-les-troubles-fetes-1016846",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-nouvelle-grande-priorite-de-luis-enrique-pour-lhiver-le-real-madrid-joue-les-troubles-fetes-1016846",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c2a1a6a087aea4a",
+    "published": "2026-12-22T17:05:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016846/412996/1200-L-psg-la-nouvelle-grande-priorit-de-luis-enrique-pour-l-hiver-le-real-madrid-joue-les-troubles-ftes.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016846/412996/1200-L-psg-la-nouvelle-grande-priorit-de-luis-enrique-pour-l-hiver-le-real-madrid-joue-les-troubles-ftes.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "4736ddb720717e43",
@@ -1159,40 +1330,6 @@
     "quality_score": 77
   },
   {
-    "slug": "3429d85f7b29f59f",
-    "title": "Bellingham takes nan as he is honoured by hometown",
-    "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "summary_short": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "content": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "paragraphs": [
-      "The England star receives the freedom of Dudley at the Black Country Living Museum."
-    ],
-    "key_points": [
-      "The England star receives the freedom of Dudley at the Black Country Living Museum."
-    ],
-    "telegram_summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3429d85f7b29f59f",
-    "published": "2026-12-22T15:38:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
     "slug": "6390bc9d37bdfc27",
     "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
     "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
@@ -1590,7 +1727,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T17:10:36.298584+00:00"
+      "checked_at": "2026-12-22T17:40:34.089057+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1736,7 +1873,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T17:10:36.298584+00:00"
+      "checked_at": "2026-12-22T17:40:34.089057+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2087,141 +2224,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "0a9cad03ece3d7cf",
-    "title": "RC Lens : après le grand ménage, un énorme coup à la Saint-Maximin en attaque ?",
-    "summary": "Le RC Lens avance vers le mercato avec l'obligation de se renforcer en espérant réaliser un gros coup à la Saint-Maximin.",
-    "summary_short": "Le RC Lens avance vers le mercato avec l'obligation de se renforcer en espérant réaliser un gros coup à la Saint-Maximin.",
-    "content": "Le RC Lens avance vers le mercato avec l'obligation de se renforcer en espérant réaliser un gros coup à la Saint-Maximin.",
-    "paragraphs": [
-      "Le RC Lens avance vers le mercato avec l'obligation de se renforcer en espérant réaliser un gros coup à la Saint-Maximin."
-    ],
-    "key_points": [
-      "Le RC Lens avance vers le mercato avec l'obligation de se renforcer en espérant réaliser un gros coup à la Saint-Maximin."
-    ],
-    "telegram_summary": "Le RC Lens avance vers le mercato avec l'obligation de se renforcer en espérant réaliser un gros coup à la Saint-Maximin.",
-    "link": "https://www.onzemondial.com/ligue-1/rc-lens-apres-le-grand-menage-un-enorme-coup-a-la-saint-maximin-en-attaque-1016790",
-    "source_url": "https://www.onzemondial.com/ligue-1/rc-lens-apres-le-grand-menage-un-enorme-coup-a-la-saint-maximin-en-attaque-1016790",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a9cad03ece3d7cf",
-    "published": "2026-12-22T12:57:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016790/412981/1200-L-rc-lens-aprs-le-grand-mnage-un-norme-coup-la-saint-maximin-en-attaque.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016790/412981/1200-L-rc-lens-aprs-le-grand-mnage-un-norme-coup-la-saint-maximin-en-attaque.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "7f00580565b3d968",
-    "title": "Tottenham : Richarlison passe sa visite médicale avec Trabzonspor",
-    "summary": "Alors qu’il n’a plus disputé la moindre minute avec l’équipe première de Tottenham depuis la fin du mois d’août, l’attaquant brésilien est sur le point de quitter définitivement les Spurs, à six mois (…)",
-    "summary_short": "Alors qu’il n’a plus disputé la moindre minute avec l’équipe première de Tottenham depuis la fin du mois d’août, l’attaquant brésilien est sur le point de quitter définitivement les Spurs, à six mois (…)",
-    "content": "Alors qu’il n’a plus disputé la moindre minute avec l’équipe première de Tottenham depuis la fin du mois d’août, l’attaquant brésilien est sur le point de quitter définitivement les Spurs, à six mois (…)",
-    "paragraphs": [
-      "Alors qu’il n’a plus disputé la moindre minute avec l’équipe première de Tottenham depuis la fin du mois d’août, l’attaquant brésilien est sur le point de quitter définitivement les Spurs, à six mois (…)"
-    ],
-    "key_points": [
-      "Alors qu’il n’a plus disputé la moindre minute avec l’équipe première de Tottenham depuis la fin du mois d’août, l’attaquant brésilien est sur le point de quitter définitivement les Spurs, à six mois (…)"
-    ],
-    "telegram_summary": "Alors qu’il n’a plus disputé la moindre minute avec l’équipe première de Tottenham depuis la fin du mois d’août, l’attaquant brésilien est sur le point de quitter définitivement les Spurs, à six mois (…)",
-    "link": "https://www.footmercato.net/a2503439341071121180-tottenham-richarlison-passe-sa-visite-medicale-avec-trabzonspor",
-    "source_url": "https://www.footmercato.net/a2503439341071121180-tottenham-richarlison-passe-sa-visite-medicale-avec-trabzonspor",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7f00580565b3d968",
-    "published": "2026-12-22T12:51:20+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-2627-6b2a68baa59c9.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-2627-6b2a68baa59c9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "bcf968612efbf8c8",
-    "title": "Insolite : le frère d'une légende des Bleus nommé président de la Fédération... arménienne",
-    "summary": "Le frère de Youri Djorkaeff, Denis, a été élu président de la Fédération arménienne de football.",
-    "summary_short": "Le frère de Youri Djorkaeff, Denis, a été élu président de la Fédération arménienne de football.",
-    "content": "Le frère de Youri Djorkaeff, Denis, a été élu président de la Fédération arménienne de football.",
-    "paragraphs": [
-      "Le frère de Youri Djorkaeff, Denis, a été élu président de la Fédération arménienne de football."
-    ],
-    "key_points": [
-      "Le frère de Youri Djorkaeff, Denis, a été élu président de la Fédération arménienne de football."
-    ],
-    "telegram_summary": "Le frère de Youri Djorkaeff, Denis, a été élu président de la Fédération arménienne de football.",
-    "link": "https://www.onzemondial.com/equipe-de-france/insolite-le-frere-dune-legende-des-bleus-nomme-president-de-la-federation-armenienne-1016834",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/insolite-le-frere-dune-legende-des-bleus-nomme-president-de-la-federation-armenienne-1016834",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bcf968612efbf8c8",
-    "published": "2026-12-22T12:43:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016834/412993/1200-L-insolite-le-frre-d-une-lgende-des-bleus-nomm-prsident-de-la-fdration-armnienne.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016834/412993/1200-L-insolite-le-frre-d-une-lgende-des-bleus-nomm-prsident-de-la-fdration-armnienne.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "fdc06b60a0cb5205",
-    "title": "OM : \"80 millions par an sur les dix dernières années\", l'inquiétante révélation de Richard sur les finances du club",
-    "summary": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "summary_short": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "content": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "paragraphs": [
-      "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans."
-    ],
-    "key_points": [
-      "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans."
-    ],
-    "telegram_summary": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
-    "link": "https://www.onzemondial.com/ligue-1/om-80-millions-par-an-sur-les-dix-dernieres-annees-linquietante-revelation-de-richard-sur-les-finances-du-club-1016804",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-80-millions-par-an-sur-les-dix-dernieres-annees-linquietante-revelation-de-richard-sur-les-finances-du-club-1016804",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fdc06b60a0cb5205",
-    "published": "2026-12-22T12:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016804/412985/1200-L-om-80-millions-par-an-sur-les-dix-dernires-annes-l-inquitante-rvlation-de-richard-sur-les-finances-du-club.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016804/412985/1200-L-om-80-millions-par-an-sur-les-dix-dernires-annes-l-inquitante-rvlation-de-richard-sur-les-finances-du-club.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
