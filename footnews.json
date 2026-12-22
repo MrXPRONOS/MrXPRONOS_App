@@ -366,7 +366,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -463,7 +463,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -629,7 +629,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -706,6 +706,40 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "a79e74a30586171a",
+    "title": "Rooney to star in new BBC football quiz show",
+    "summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+    "summary_short": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+    "content": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+    "paragraphs": [
+      "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?"
+    ],
+    "key_points": [
+      "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?"
+    ],
+    "telegram_summary": "Former England and Manchester United captain Wayne Rooney is to feature in a new BBC football quiz show called Can You Beat Wayne Rooney?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqlyynkd3gjko?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a79e74a30586171a",
+    "published": "2026-12-22T08:00:07+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0319/live/7c7d2810-fd64-11f1-9a65-0bf1ce1069b4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "4d02fa4ac2fc1ac4",
@@ -798,7 +832,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -861,7 +895,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1269,7 +1303,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1429,7 +1463,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1468,16 +1502,16 @@
     "espn_verification": {
       "provider": "ESPN",
       "source": "ESPN News API",
-      "article_id": "50847007",
-      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-22T07:26:01Z",
-      "score": 0.222,
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.25,
       "matched_terms": [
         "league",
         "premier"
       ],
       "topics": [
-        "news"
+        "soccer transfers"
       ],
       "teams": [
         "AFC Bournemouth",
@@ -1498,15 +1532,16 @@
         "Manchester United",
         "Newcastle United",
         "Nottingham Forest",
-        "Sunderland"
+        "Sunderland",
+        "Tottenham Hotspur"
       ],
       "athletes": [],
       "leagues": [
         "English Premier League",
         "Soccer"
       ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "is_transfer": true,
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1740,7 +1775,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1802,7 +1837,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1969,7 +2004,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2107,11 +2142,55 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
+    },
     "quality_sources": [
-      "MadeInFoot"
+      "MadeInFoot",
+      "ESPN"
     ],
-    "quality_score": 88
+    "quality_score": 96
   },
   {
     "slug": "272557e9bc0747cf",
@@ -2334,7 +2413,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:55:58.749523+00:00"
+      "checked_at": "2026-12-22T08:10:18.795330+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2375,39 +2454,5 @@
       "Maxifoot"
     ],
     "quality_score": 78
-  },
-  {
-    "slug": "c1cb85b96d11c608",
-    "title": "Mercato Rennes : Le Stade Rennais FC pousse Quentin Merlin vers la sortie !",
-    "summary": "Quentin Merlin, le défenseur latéral gauche du Stade Rennais FC, pourrait quitter les Rouge-et-Noir lors du mercato hivernal à venir.",
-    "summary_short": "Quentin Merlin, le défenseur latéral gauche du Stade Rennais FC, pourrait quitter les Rouge-et-Noir lors du mercato hivernal à venir.",
-    "content": "Quentin Merlin, le défenseur latéral gauche du Stade Rennais FC, pourrait quitter les Rouge-et-Noir lors du mercato hivernal à venir.",
-    "paragraphs": [
-      "Quentin Merlin, le défenseur latéral gauche du Stade Rennais FC, pourrait quitter les Rouge-et-Noir lors du mercato hivernal à venir."
-    ],
-    "key_points": [
-      "Quentin Merlin, le défenseur latéral gauche du Stade Rennais FC, pourrait quitter les Rouge-et-Noir lors du mercato hivernal à venir."
-    ],
-    "telegram_summary": "Quentin Merlin, le défenseur latéral gauche du Stade Rennais FC, pourrait quitter les Rouge-et-Noir lors du mercato hivernal à venir.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-fc-pousse-quentin-merlin-vers-la-sortie-549936.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-le-stade-rennais-fc-pousse-quentin-merlin-vers-la-sortie-549936.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1cb85b96d11c608",
-    "published": "2026-12-21T19:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250816093407-2724.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250816093407-2724.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
