@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -293,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -407,6 +407,41 @@
     "quality_score": 92
   },
   {
+    "slug": "644fda9587bb85fa",
+    "title": "Ex - Real Madrid : à égalité avec Pochettino, les débuts inquiétants de Xabi Alonso à Chelsea en chiffres",
+    "summary": "Xabi Alonso a rejoint Chelsea cet été après sa courte expérience en tant qu'entraîneur du Real Madrid. Et les débuts sur le banc des Blues ne sont pas idylliques...",
+    "summary_short": "Xabi Alonso a rejoint Chelsea cet été après sa courte expérience en tant qu'entraîneur du Real Madrid. Et les débuts sur le banc des Blues ne sont pas idylliques...",
+    "content": "Xabi Alonso a rejoint Chelsea cet été après sa courte expérience en tant qu'entraîneur du Real Madrid. Et les débuts sur le banc des Blues ne sont pas idylliques...",
+    "paragraphs": [
+      "Xabi Alonso a rejoint Chelsea cet été après sa courte expérience en tant qu'entraîneur du Real Madrid. Et les débuts sur le banc des Blues ne sont pas idylliques..."
+    ],
+    "key_points": [
+      "Xabi Alonso a rejoint Chelsea cet été après sa courte expérience en tant qu'entraîneur du Real Madrid.",
+      "Et les débuts sur le banc des Blues ne sont pas idylliques..."
+    ],
+    "telegram_summary": "Xabi Alonso a rejoint Chelsea cet été après sa courte expérience en tant qu'entraîneur du Real Madrid. Et les débuts sur le banc des Blues ne sont pas idylliques...",
+    "link": "https://www.onzemondial.com/premier-league/ex-real-madrid-a-egalite-avec-pochettino-les-debuts-inquietants-de-xabi-alonso-a-chelsea-en-chiffres-1016926",
+    "source_url": "https://www.onzemondial.com/premier-league/ex-real-madrid-a-egalite-avec-pochettino-les-debuts-inquietants-de-xabi-alonso-a-chelsea-en-chiffres-1016926",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=644fda9587bb85fa",
+    "published": "2026-12-22T23:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016926/413011/1200-L-ex-real-madrid-galit-avec-pochettino-les-dbuts-inquitants-de-xabi-alonso-chelsea-en-chiffres.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016926/413011/1200-L-ex-real-madrid-galit-avec-pochettino-les-dbuts-inquitants-de-xabi-alonso-chelsea-en-chiffres.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "3a95e19e99e929b0",
     "title": "Manchester United a tenté de recruter cet hiver un remplaçant du Real Madrid",
     "summary": "Bon dernier du classement de Premier League et 19ᵉ défense du championnat ex æquo (35 buts encaissés), Manchester United vit une saison 2026-2027 apocalyptique. Et pour tenter de se sauver, les Red (…)",
@@ -463,7 +498,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -768,7 +803,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1069,7 +1104,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1134,7 +1169,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1400,7 +1435,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1602,7 +1637,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1907,7 +1942,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1971,7 +2006,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2171,7 +2206,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2231,7 +2266,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T23:10:50.627811+00:00"
+      "checked_at": "2026-12-22T23:40:28.366337+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2368,41 +2403,6 @@
     "category": "Officiel",
     "category_emoji": "✅",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "d7b511b36b82767d",
-    "title": "UEFA : vers le retour d'une compétition remportée par le PSG il y a 30 ans ?",
-    "summary": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
-    "summary_short": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
-    "content": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
-    "paragraphs": [
-      "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG."
-    ],
-    "key_points": [
-      "L'UEFA réfléchit à créer une quatrième Coupe d'Europe.",
-      "Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG."
-    ],
-    "telegram_summary": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
-    "link": "https://www.onzemondial.com/ligue-des-champions/uefa-vers-le-retour-dune-competition-remportee-par-le-psg-il-y-a-30-ans-1016914",
-    "source_url": "https://www.onzemondial.com/ligue-des-champions/uefa-vers-le-retour-dune-competition-remportee-par-le-psg-il-y-a-30-ans-1016914",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7b511b36b82767d",
-    "published": "2026-12-22T18:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016914/413009/1200-L-uefa-vers-le-retour-d-une-comptition-remporte-par-le-psg-il-y-a-30-ans.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016914/413009/1200-L-uefa-vers-le-retour-d-une-comptition-remporte-par-le-psg-il-y-a-30-ans.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
