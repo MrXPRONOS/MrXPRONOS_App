@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -184,7 +184,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -356,7 +356,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -468,6 +468,109 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "8ffeddd305e16831",
+    "title": "Arsenal and Palace last U21 sides to exit EFL Trophy",
+    "summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
+    "summary_short": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
+    "content": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
+    "paragraphs": [
+      "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition."
+    ],
+    "key_points": [
+      "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition."
+    ],
+    "telegram_summary": "Arsenal and Crystal Palace are knocked out of the Jersey Mike's Trophy, meaning no Premier League under-21s sides remain in the competition.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cvgllknrn6ewo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8ffeddd305e16831",
+    "published": "2026-12-22T21:29:19+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6109/live/73aca990-fe45-11f1-a1c3-f32b9e31c188.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "89d3a8b30744c225",
+    "title": "Mercato PSG : En plus de Lucas Chevalier, le PSG a aussi placé ce joueur sur la liste des transferts !",
+    "summary": "Lucas Beraldo, le défenseur central du PSG, pourrait quitter les Rouge-et-Bleu au cours du mercato hivernal.",
+    "summary_short": "Lucas Beraldo, le défenseur central du PSG, pourrait quitter les Rouge-et-Bleu au cours du mercato hivernal.",
+    "content": "Lucas Beraldo, le défenseur central du PSG, pourrait quitter les Rouge-et-Bleu au cours du mercato hivernal.",
+    "paragraphs": [
+      "Lucas Beraldo, le défenseur central du PSG, pourrait quitter les Rouge-et-Bleu au cours du mercato hivernal."
+    ],
+    "key_points": [
+      "Lucas Beraldo, le défenseur central du PSG, pourrait quitter les Rouge-et-Bleu au cours du mercato hivernal."
+    ],
+    "telegram_summary": "Lucas Beraldo, le défenseur central du PSG, pourrait quitter les Rouge-et-Bleu au cours du mercato hivernal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-en-plus-de-lucas-chevalier-le-psg-a-aussi-place-ce-joueur-sur-la-liste-des-transferts-550006.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-en-plus-de-lucas-chevalier-le-psg-a-aussi-place-ce-joueur-sur-la-liste-des-transferts-550006.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=89d3a8b30744c225",
+    "published": "2026-12-22T21:29:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214716-8540.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261219214716-8540.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "0a1273d565447366",
+    "title": "Coupe de France : le petit poucet Les Ulis va finalement se déplacer à Lorient",
+    "summary": "Le 16e de finale de la Coupe de France entre Les Ulis (R1) et Lorient se disputera finalement au stade du Moustoir comme le rapporte Le Télégramme. Initialement programmée dans l’Essonne en raison des (…)",
+    "summary_short": "Le 16e de finale de la Coupe de France entre Les Ulis (R1) et Lorient se disputera finalement au stade du Moustoir comme le rapporte Le Télégramme. Initialement programmée dans l’Essonne en raison des (…)",
+    "content": "Le 16e de finale de la Coupe de France entre Les Ulis (R1) et Lorient se disputera finalement au stade du Moustoir comme le rapporte Le Télégramme. Initialement programmée dans l’Essonne en raison des (…)",
+    "paragraphs": [
+      "Le 16e de finale de la Coupe de France entre Les Ulis (R1) et Lorient se disputera finalement au stade du Moustoir comme le rapporte Le Télégramme. Initialement programmée dans l’Essonne en raison des (…)"
+    ],
+    "key_points": [
+      "Le 16e de finale de la Coupe de France entre Les Ulis (R1) et Lorient se disputera finalement au stade du Moustoir comme le rapporte Le Télégramme.",
+      "Initialement programmée dans l’Essonne en raison des (…)"
+    ],
+    "telegram_summary": "Le 16e de finale de la Coupe de France entre Les Ulis (R1) et Lorient se disputera finalement au stade du Moustoir comme le rapporte Le Télégramme. Initialement programmée dans l’Essonne en raison des (…)",
+    "link": "https://www.footmercato.net/a2650562996085024386-coupe-de-france-le-petit-poucet-les-ulis-va-finalement-se-deplacer-a-lorient",
+    "source_url": "https://www.footmercato.net/a2650562996085024386-coupe-de-france-le-petit-poucet-les-ulis-va-finalement-se-deplacer-a-lorient",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0a1273d565447366",
+    "published": "2026-12-22T21:28:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "107c4d23f079f3ea",
@@ -590,7 +693,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -655,7 +758,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -921,7 +1024,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1123,7 +1226,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1428,7 +1531,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1492,7 +1595,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1692,7 +1795,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1752,7 +1855,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:25:26.443168+00:00"
+      "checked_at": "2026-12-22T21:40:25.319791+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2268,109 +2371,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "00d884ba67321d73",
-    "title": "Disparition : L'ASSE et l'OM sont en deuil, Bernard Bosquier est décédé",
-    "summary": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
-    "summary_short": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
-    "content": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
-    "paragraphs": [
-      "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans."
-    ],
-    "key_points": [
-      "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans."
-    ],
-    "telegram_summary": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-disparition-l-asse-et-l-om-sont-en-deuil-bernard-bosquier-est-decede-549986.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-disparition-l-asse-et-l-om-sont-en-deuil-bernard-bosquier-est-decede-549986.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=00d884ba67321d73",
-    "published": "2026-12-22T16:45:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220703230751-3950.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220703230751-3950.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "18cce3a3ececcb27",
-    "title": "Court upholds Rubiales conviction over World Cup kiss",
-    "summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-    "summary_short": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-    "content": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-    "paragraphs": [
-      "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso."
-    ],
-    "key_points": [
-      "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso."
-    ],
-    "telegram_summary": "Spain's Supreme Court upholds the conviction of former football federation president Luis Rubiales who was found guilty of sexually assaulting national team captain Jenni Hermoso.",
-    "link": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck799nqplw8eo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=18cce3a3ececcb27",
-    "published": "2026-12-22T16:41:08+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9862/live/d5d136f0-fe21-11f1-b462-6bbda1ac84cb.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "a8a185255bb7dec9",
-    "title": "Coupe de France : 3 stades bretons ou le Parc, quelle enceinte pour Concarneau-PSG ?",
-    "summary": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
-    "summary_short": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
-    "content": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
-    "paragraphs": [
-      "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence."
-    ],
-    "key_points": [
-      "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient.",
-      "Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence."
-    ],
-    "telegram_summary": "Le 16ème de finale entre Concarneau et le PSG devait se jouer au Moustoir de Lorient. Mais l'inversion du match Les Ulis-Lorient a fait tomber cette piste à l'eau et mis les dirigeants bretons face à l'urgence.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg-1016858",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg-1016858",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8a185255bb7dec9",
-    "published": "2026-12-22T16:32:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016858/412999/1200-L-coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016858/412999/1200-L-coupe-de-france-3-stades-bretons-ou-le-parc-quelle-enceinte-pour-concarneau-psg.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "Onze Mondial"
