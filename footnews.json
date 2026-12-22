@@ -261,7 +261,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -390,7 +390,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -454,7 +454,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -551,7 +551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -717,7 +717,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -794,6 +794,72 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "09ba43aa2b645fdb",
+    "title": "Top 50 : les presque buts de légende (40 à 31)",
+    "summary": "Neymar frustré, Platini allongé, Wilmots énervé.",
+    "summary_short": "Neymar frustré, Platini allongé, Wilmots énervé.",
+    "content": "Neymar frustré, Platini allongé, Wilmots énervé.",
+    "paragraphs": [
+      "Neymar frustré, Platini allongé, Wilmots énervé."
+    ],
+    "key_points": [
+      "Neymar frustré, Platini allongé, Wilmots énervé."
+    ],
+    "telegram_summary": "Neymar frustré, Platini allongé, Wilmots énervé.",
+    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-40-a-31",
+    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-40-a-31",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=09ba43aa2b645fdb",
+    "published": "2026-12-22T05:00:45+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21114656/ICONSPORT_004452_0017-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21114656/ICONSPORT_004452_0017-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "c029b9bfbb4d5d29",
+    "title": "Coupe de France : le capitaine Corentin Tolisso est-il vraiment un problème pour l’OL ?",
+    "summary": "Le capitaine coule.",
+    "summary_short": "Le capitaine coule.",
+    "content": "Le capitaine coule.",
+    "paragraphs": [
+      "Le capitaine coule."
+    ],
+    "key_points": [],
+    "telegram_summary": "Le capitaine coule.",
+    "link": "https://www.sofoot.com/articles/coupe-de-france-le-capitaine-corentin-tolisso-est-il-vraiment-un-probleme-pour-lol",
+    "source_url": "https://www.sofoot.com/articles/coupe-de-france-le-capitaine-corentin-tolisso-est-il-vraiment-un-probleme-pour-lol",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c029b9bfbb4d5d29",
+    "published": "2026-12-22T05:00:37+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21163520/ICONSPORT_382694_0195-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21163520/ICONSPORT_382694_0195-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "9488ff5a216c010d",
@@ -881,7 +947,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -958,7 +1024,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1192,7 +1258,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1254,7 +1320,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1421,7 +1487,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1786,7 +1852,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2087,7 +2153,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2358,83 +2424,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T04:40:38.854839+00:00"
+      "checked_at": "2026-12-22T05:10:52.442876+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "35251c740344668d",
-    "title": "PSG : mauvaise nouvelle pour les abonnés, le club passe à l'action",
-    "summary": "Le Paris Saint-Germain a annoncé une mauvaise nouvelle à ses abonnés ce lundi. Il est passé à l'action et à tenu à leur faire passer un message de vigilance.",
-    "summary_short": "Le Paris Saint-Germain a annoncé une mauvaise nouvelle à ses abonnés ce lundi. Il est passé à l'action et à tenu à leur faire passer un message de vigilance.",
-    "content": "Le Paris Saint-Germain a annoncé une mauvaise nouvelle à ses abonnés ce lundi. Il est passé à l'action et à tenu à leur faire passer un message de vigilance.",
-    "paragraphs": [
-      "Le Paris Saint-Germain a annoncé une mauvaise nouvelle à ses abonnés ce lundi. Il est passé à l'action et à tenu à leur faire passer un message de vigilance."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain a annoncé une mauvaise nouvelle à ses abonnés ce lundi.",
-      "Il est passé à l'action et à tenu à leur faire passer un message de vigilance."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain a annoncé une mauvaise nouvelle à ses abonnés ce lundi. Il est passé à l'action et à tenu à leur faire passer un message de vigilance.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-mauvaise-nouvelle-pour-les-abonnes-le-club-passe-a-laction-1016679",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-mauvaise-nouvelle-pour-les-abonnes-le-club-passe-a-laction-1016679",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=35251c740344668d",
-    "published": "2026-12-21T16:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016679/412956/1200-L-psg-mauvaise-nouvelle-pour-les-abonns-le-club-passe-l-action.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016679/412956/1200-L-psg-mauvaise-nouvelle-pour-les-abonns-le-club-passe-l-action.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ec5a342fc9e4822d",
-    "title": "A la découverte des coulisses de la VAR",
-    "summary": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-    "summary_short": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-    "content": "Que se passe-t-il vraiment derrière les écrans de la VAR ?\nAvec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir. Immersion au cœur d'un dispositif devenu incontournable dans le football !",
-    "paragraphs": [
-      "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir. Immersion au cœur d'un dispositif devenu incontournable dans le football !"
-    ],
-    "key_points": [
-      "Que se passe-t-il vraiment derrière les écrans de la VAR ?",
-      "Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-      "Immersion au cœur d'un dispositif devenu incontournable dans le football !"
-    ],
-    "telegram_summary": "Que se passe-t-il vraiment derrière les écrans de la VAR ? Avec Aurélien Petit, arbitre de Ligue 1, on a découvert les coulisses de l'assistance vidéo à l'arbitrage : les installations, le rôle des caméras et les différentes situations dans lesquelles elle peut intervenir.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/a-la-decouverte-des-coulisses-de-la-var_8338901.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/a-la-decouverte-des-coulisses-de-la-var_8338901.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec5a342fc9e4822d",
-    "published": "2026-12-21T16:23:34+00:00",
-    "image": "https://www.franceinfo.fr/pictures/xbNW3zia1KZcLRUnU9iD_6DvmLM/0x0:419x746/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b295267c3e6b991459685.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/xbNW3zia1KZcLRUnU9iD_6DvmLM/0x0:419x746/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b295267c3e6b991459685.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
