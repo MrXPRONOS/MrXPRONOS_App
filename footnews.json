@@ -1,5 +1,102 @@
 [
   {
+    "slug": "5301550abc91f50f",
+    "title": "JT Foot Mercato : le Bayern fonce sur Rio Ngumoha",
+    "summary": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
+    "summary_short": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
+    "content": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
+    "paragraphs": [
+      "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)"
+    ],
+    "key_points": [
+      "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)"
+    ],
+    "telegram_summary": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
+    "link": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
+    "source_url": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5301550abc91f50f",
+    "published": "2026-12-22T16:58:12+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-6ad8f0be8fdd2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-6ad8f0be8fdd2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50451226",
+      "url": "https://www.espn.com/soccer/story/_/id/50451226/transfer-rumors-news-gossip-manchester-united-brentford-nathan-collins",
+      "published": "2026-11-20T15:52:04Z",
+      "score": 0.25,
+      "matched_terms": [
+        "bayern",
+        "ngumoha"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Rio Ngumoha"
+      ],
+      "leagues": [
+        "English Premier League",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T17:10:36.298584+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "3857c1f15f990b69",
+    "title": "Mercato TFC : 2 recrues estivales déjà sur le départ ?",
+    "summary": "Prêté par le Milan AC lors du mercato estival, David Odogu (20 ans) n'a pas joué la moindre minute avec Toulouse depuis l......",
+    "summary_short": "Prêté par le Milan AC lors du mercato estival, David Odogu (20 ans) n'a pas joué la moindre minute avec Toulouse depuis l......",
+    "content": "Prêté par le Milan AC lors du mercato estival, David Odogu (20 ans) n'a pas joué la moindre minute avec Toulouse depuis l......",
+    "paragraphs": [
+      "Prêté par le Milan AC lors du mercato estival, David Odogu (20 ans) n'a pas joué la moindre minute avec Toulouse depuis l......"
+    ],
+    "key_points": [
+      "Prêté par le Milan AC lors du mercato estival, David Odogu (20 ans) n'a pas joué la moindre minute avec Toulouse depuis l......"
+    ],
+    "telegram_summary": "Prêté par le Milan AC lors du mercato estival, David Odogu (20 ans) n'a pas joué la moindre minute avec Toulouse depuis l......",
+    "link": "https://www.maxifoot.fr/tfc/2-recrues-estivales-deja-sur-le-depart-foot-470106.htm",
+    "source_url": "https://www.maxifoot.fr/tfc/2-recrues-estivales-deja-sur-le-depart-foot-470106.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3857c1f15f990b69",
+    "published": "2026-12-22T16:48:48+00:00",
+    "image": "https://news.maxifoot.fr/amp/470106.webp",
+    "source_image": "https://news.maxifoot.fr/amp/470106.webp",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "3b706bd982ebe511",
     "title": "Un club étonnant veut s’offrir Mauro Icardi",
     "summary": "Libre de tout contrat depuis cet été et son départ de Galatasaray, Mauro Icardi (33 ans) n’a pas retrouvé de club. Le buteur argentin prépare néanmoins son retour et ne pense pas encore à une fin de (…)",
@@ -106,40 +203,6 @@
     "quality_score": 92
   },
   {
-    "slug": "3f39d7d3cacc10f3",
-    "title": "Mercato Lille : Srdanovic déjà sur le départ ?",
-    "summary": "Recruté l'été dernier en provenance du Servette pour 3 millions d'euros, Loun Srdanovic (20 ans) se dirige vers un départ......",
-    "summary_short": "Recruté l'été dernier en provenance du Servette pour 3 millions d'euros, Loun Srdanovic (20 ans) se dirige vers un départ......",
-    "content": "Recruté l'été dernier en provenance du Servette pour 3 millions d'euros, Loun Srdanovic (20 ans) se dirige vers un départ......",
-    "paragraphs": [
-      "Recruté l'été dernier en provenance du Servette pour 3 millions d'euros, Loun Srdanovic (20 ans) se dirige vers un départ......"
-    ],
-    "key_points": [
-      "Recruté l'été dernier en provenance du Servette pour 3 millions d'euros, Loun Srdanovic (20 ans) se dirige vers un départ......"
-    ],
-    "telegram_summary": "Recruté l'été dernier en provenance du Servette pour 3 millions d'euros, Loun Srdanovic (20 ans) se dirige vers un départ......",
-    "link": "https://www.maxifoot.fr/lille/srdanovic-deja-sur-le-depart-foot-470083.htm",
-    "source_url": "https://www.maxifoot.fr/lille/srdanovic-deja-sur-le-depart-foot-470083.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f39d7d3cacc10f3",
-    "published": "2026-12-22T12:54:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470083.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470083.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "fe3d0fdfbd71bfe7",
     "title": "L’attaquant Lassine Sinayoko veut «emmener haut le PFC» et «chercher quelque chose de grand» avec le Mali",
     "summary": "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin. Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur.",
@@ -175,41 +238,6 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
-  },
-  {
-    "slug": "abe7ff225dfe77e9",
-    "title": "Le Barça redoute une perte de 100 millions de dollars",
-    "summary": "Leader de Liga et bien embarqué en Ligue des Champions, le FC Barcelone réalise une saison XXL avec de nombreux succès et une pluie de buts. Le club catalan dont les finances s’améliorent peut (…)",
-    "summary_short": "Leader de Liga et bien embarqué en Ligue des Champions, le FC Barcelone réalise une saison XXL avec de nombreux succès et une pluie de buts. Le club catalan dont les finances s’améliorent peut (…)",
-    "content": "Leader de Liga et bien embarqué en Ligue des Champions, le FC Barcelone réalise une saison XXL avec de nombreux succès et une pluie de buts. Le club catalan dont les finances s’améliorent peut (…)",
-    "paragraphs": [
-      "Leader de Liga et bien embarqué en Ligue des Champions, le FC Barcelone réalise une saison XXL avec de nombreux succès et une pluie de buts. Le club catalan dont les finances s’améliorent peut (…)"
-    ],
-    "key_points": [
-      "Leader de Liga et bien embarqué en Ligue des Champions, le FC Barcelone réalise une saison XXL avec de nombreux succès et une pluie de buts.",
-      "Le club catalan dont les finances s’améliorent peut (…)"
-    ],
-    "telegram_summary": "Leader de Liga et bien embarqué en Ligue des Champions, le FC Barcelone réalise une saison XXL avec de nombreux succès et une pluie de buts. Le club catalan dont les finances s’améliorent peut (…)",
-    "link": "https://www.footmercato.net/a5592857602989169356-le-barca-redoute-une-perte-de-100-millions-de-dollars",
-    "source_url": "https://www.footmercato.net/a5592857602989169356-le-barca-redoute-une-perte-de-100-millions-de-dollars",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=abe7ff225dfe77e9",
-    "published": "2026-12-22T11:53:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-2-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/hansi-flick-2627-2-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "f85a3534eaaf9b51",
@@ -372,7 +400,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T16:40:45.583733+00:00"
+      "checked_at": "2026-12-22T17:10:36.298584+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -538,7 +566,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T16:40:45.583733+00:00"
+      "checked_at": "2026-12-22T17:10:36.298584+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -547,40 +575,107 @@
     "quality_score": 94
   },
   {
-    "slug": "c80993829d5a0fbb",
-    "title": "Football: en plein match, le gardien algérien Farid Chaâl porte secours à un joueur congolais victime d’un malaise",
-    "summary": "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S. Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026.",
-    "summary_short": "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S. Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026.",
-    "content": "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S. Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026. Alors que la rencontre, comptant pour la 3e journée de la phase de groupes de la Coupe de la CAF, n'avait pas été interrompue, Chaâl a réclamé l'intervention des secours de longues secondes avant de s'occuper lui-même de son adversaire, victime d'un malaise.",
+    "slug": "2c81b7e1de7a271f",
+    "title": "PSG : que devient Presnel Kimpembe ?",
+    "summary": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
+    "summary_short": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
+    "content": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
     "paragraphs": [
-      "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S. Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026. Alors que la rencontre, comptant pour la 3e journée de la phase de groupes de la Coupe de la CAF, n'avait pas été interrompue, Chaâl a réclamé l'intervention des secours de longues secondes avant de s'occuper lui-même de son adversaire, victime d'un malaise."
+      "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)"
     ],
     "key_points": [
-      "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S.",
-      "Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026.",
-      "Alors que la rencontre, comptant pour la 3e journée de la phase de groupes de la Coupe de la CAF, n'avait pas été interrompue, Chaâl a réclamé l'intervention des secours de longues secondes avant de s'occuper lui-même de son adversaire, victime d'un malaise."
+      "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC.",
+      "Toujours très attaché à Paris, le champion du (…)"
     ],
-    "telegram_summary": "Le gardien de Belouizdad, Farid Chaâl, est venu au secours du défenseur de l'A.S. Maniema Union, Exaucia Moanda, après l'avoir percuté lors d'un match, ce vendredi 18 décembre 2026.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261219-football-en-plein-match-le-gardien-alg%C3%A9rien-farid-cha%C3%A2l-porte-secours-%C3%A0-un-joueur-congolais-victime-d-un-malaise",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c80993829d5a0fbb",
-    "published": "2026-12-19T16:58:08+00:00",
-    "image": "https://s.rfi.fr/media/display/4b450acc-fbcc-11f1-b7f5-b345180e84f4/w:1024/p:16x9/AFP-20221118-32NW6BV-v3-HighRes-FlbFriendlySweAlgTraining.jpg",
-    "source_image": "https://s.rfi.fr/media/display/4b450acc-fbcc-11f1-b7f5-b345180e84f4/w:1024/p:16x9/AFP-20221118-32NW6BV-v3-HighRes-FlbFriendlySweAlgTraining.jpg",
+    "telegram_summary": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
+    "link": "https://www.footmercato.net/a7509158832867706741-psg-que-devient-presnel-kimpembe",
+    "source_url": "https://www.footmercato.net/a7509158832867706741-psg-que-devient-presnel-kimpembe",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c81b7e1de7a271f",
+    "published": "2026-12-22T17:08:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kimpembe-955y7ssc83rbmy68jtnmoh83so.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kimpembe-955y7ssc83rbmy68jtnmoh83so.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 5,
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "Foot Mercato"
     ],
-    "quality_score": 90
+    "quality_score": 92
+  },
+  {
+    "slug": "4736ddb720717e43",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "summary_short": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "content": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "paragraphs": [
+      "Maradona died while recovering at home from brain surgery to remove a blood clot."
+    ],
+    "key_points": [
+      "Maradona died while recovering at home from brain surgery to remove a blood clot."
+    ],
+    "telegram_summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
+    "published": "2026-12-22T16:48:48+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "00d884ba67321d73",
+    "title": "Disparition : L'ASSE et l'OM sont en deuil, Bernard Bosquier est décédé",
+    "summary": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
+    "summary_short": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
+    "content": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
+    "paragraphs": [
+      "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans."
+    ],
+    "key_points": [
+      "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans."
+    ],
+    "telegram_summary": "Bernard Bosquier, ancien joueur de l'ASSE et de l'OM, est décédé à l'âge de 84 ans.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-disparition-l-asse-et-l-om-sont-en-deuil-bernard-bosquier-est-decede-549986.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-disparition-l-asse-et-l-om-sont-en-deuil-bernard-bosquier-est-decede-549986.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=00d884ba67321d73",
+    "published": "2026-12-22T16:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220703230751-3950.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20220703230751-3950.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a8a185255bb7dec9",
@@ -748,40 +843,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4736ddb720717e43",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "summary_short": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "content": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "paragraphs": [
-      "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
-    ],
-    "key_points": [
-      "The court has found six members of Maradona's medical team criminally responsible for his death in 2020."
-    ],
-    "telegram_summary": "The court has found six members of Maradona's medical team criminally responsible for his death in 2020.",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
-    "published": "2026-12-22T16:22:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
@@ -1529,7 +1590,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T16:40:45.583733+00:00"
+      "checked_at": "2026-12-22T17:10:36.298584+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1675,7 +1736,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T16:40:45.583733+00:00"
+      "checked_at": "2026-12-22T17:10:36.298584+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1752,40 +1813,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "ca371c69cafdc7f8",
-    "title": "Liga : Marcos Llorente, un joueur de football devenu adepte des théories du complot et dangereux sur les réseaux sociaux",
-    "summary": "Les délires du joueur de l’Atlético sont dangereux pour les autres.",
-    "summary_short": "Les délires du joueur de l’Atlético sont dangereux pour les autres.",
-    "content": "Les délires du joueur de l’Atlético sont dangereux pour les autres.",
-    "paragraphs": [
-      "Les délires du joueur de l’Atlético sont dangereux pour les autres."
-    ],
-    "key_points": [
-      "Les délires du joueur de l’Atlético sont dangereux pour les autres."
-    ],
-    "telegram_summary": "Les délires du joueur de l’Atlético sont dangereux pour les autres.",
-    "link": "https://www.sofoot.com/articles/liga-marcos-llorente-un-joueur-de-football-devenu-adepte-des-theories-du-complot-et-dangereux-sur-les-reseaux-sociaux",
-    "source_url": "https://www.sofoot.com/articles/liga-marcos-llorente-un-joueur-de-football-devenu-adepte-des-theories-du-complot-et-dangereux-sur-les-reseaux-sociaux",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ca371c69cafdc7f8",
-    "published": "2026-12-22T14:00:39+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22142228/15543128.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22142228/15543128.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   },
   {
     "slug": "fc6c89e2079ff5ad",
@@ -2164,38 +2191,37 @@
     "quality_score": 80
   },
   {
-    "slug": "fae55ea3e7a5b61c",
-    "title": "Mercato : le PSG a déjà écarté plusieurs pistes",
-    "summary": "A l'approche du mercato hivernal, le PSG s'active pour renforcer son secteur offensif. Si la piste Antonio Nusa est d'actualité, d&...",
-    "summary_short": "A l'approche du mercato hivernal, le PSG s'active pour renforcer son secteur offensif. Si la piste Antonio Nusa est d'actualité, d&...",
-    "content": "A l'approche du mercato hivernal, le PSG s'active pour renforcer son secteur offensif. Si la piste Antonio Nusa est d'actualité, d&...",
+    "slug": "fdc06b60a0cb5205",
+    "title": "OM : \"80 millions par an sur les dix dernières années\", l'inquiétante révélation de Richard sur les finances du club",
+    "summary": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
+    "summary_short": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
+    "content": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
     "paragraphs": [
-      "A l'approche du mercato hivernal, le PSG s'active pour renforcer son secteur offensif. Si la piste Antonio Nusa est d'actualité, d&..."
+      "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans."
     ],
     "key_points": [
-      "A l'approche du mercato hivernal, le PSG s'active pour renforcer son secteur offensif.",
-      "Si la piste Antonio Nusa est d'actualité, d&..."
+      "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans."
     ],
-    "telegram_summary": "A l'approche du mercato hivernal, le PSG s'active pour renforcer son secteur offensif. Si la piste Antonio Nusa est d'actualité, d&...",
-    "link": "https://m.maxifoot.fr/football/article-66943.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66943.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fae55ea3e7a5b61c",
-    "published": "2026-12-22T12:41:15+00:00",
-    "image": "https://photo.maxifoot.fr/luis-enrique-paris-sg-campos-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/luis-enrique-paris-sg-campos-1.jpg",
+    "telegram_summary": "Stéphane Richard a donné de nouveaux chiffres sur l'inquiétante dette de l'OM depuis maintenant dix ans.",
+    "link": "https://www.onzemondial.com/ligue-1/om-80-millions-par-an-sur-les-dix-dernieres-annees-linquietante-revelation-de-richard-sur-les-finances-du-club-1016804",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-80-millions-par-an-sur-les-dix-dernieres-annees-linquietante-revelation-de-richard-sur-les-finances-du-club-1016804",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fdc06b60a0cb5205",
+    "published": "2026-12-22T12:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016804/412985/1200-L-om-80-millions-par-an-sur-les-dix-dernires-annes-l-inquitante-rvlation-de-richard-sur-les-finances-du-club.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016804/412985/1200-L-om-80-millions-par-an-sur-les-dix-dernires-annes-l-inquitante-rvlation-de-richard-sur-les-finances-du-club.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
     "category_emoji": "🚨",
-    "editorial_score": 2,
+    "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "Maxifoot"
+      "Onze Mondial"
     ],
-    "quality_score": 78
+    "quality_score": 80
   }
 ]
