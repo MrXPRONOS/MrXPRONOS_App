@@ -316,7 +316,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -451,7 +451,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -617,7 +617,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -694,6 +694,38 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "b2e1fd9bf95e1d58",
+    "title": "Mort de Diego Maradona : Les trois principaux accusés du procès sont condamnés à dix, neuf et huit ans de prison",
+    "summary": "Tous condamnés pour négligence.",
+    "summary_short": "Tous condamnés pour négligence.",
+    "content": "Tous condamnés pour négligence.",
+    "paragraphs": [
+      "Tous condamnés pour négligence."
+    ],
+    "key_points": [],
+    "telegram_summary": "Tous condamnés pour négligence.",
+    "link": "https://www.sofoot.com/breves/mort-de-diego-maradona-les-trois-principaux-accuses-du-proces-sont-condamnes-a-dix-neuf-et-huit-ans-de-prison",
+    "source_url": "https://www.sofoot.com/breves/mort-de-diego-maradona-les-trois-principaux-accuses-du-proces-sont-condamnes-a-dix-neuf-et-huit-ans-de-prison",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b2e1fd9bf95e1d58",
+    "published": "2026-12-22T15:39:53+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22164556/ICONSPORT_003591_0066-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22164556/ICONSPORT_003591_0066-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "3429d85f7b29f59f",
@@ -1093,7 +1125,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1273,7 +1305,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2055,7 +2087,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2115,7 +2147,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T15:41:07.105967+00:00"
+      "checked_at": "2026-12-22T15:48:25.271691+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2259,39 +2291,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "3deb6eb3af1b280c",
-    "title": "Mercato LOSC : Cette recrue estivale pourrait déjà quitter Lille cet hiver !",
-    "summary": "Le LOSC pourrait se séparer temporairement de Loun Srdanovic lors du mercato hivernal.",
-    "summary_short": "Le LOSC pourrait se séparer temporairement de Loun Srdanovic lors du mercato hivernal.",
-    "content": "Le LOSC pourrait se séparer temporairement de Loun Srdanovic lors du mercato hivernal.",
-    "paragraphs": [
-      "Le LOSC pourrait se séparer temporairement de Loun Srdanovic lors du mercato hivernal."
-    ],
-    "key_points": [
-      "Le LOSC pourrait se séparer temporairement de Loun Srdanovic lors du mercato hivernal."
-    ],
-    "telegram_summary": "Le LOSC pourrait se séparer temporairement de Loun Srdanovic lors du mercato hivernal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-losc-cette-recrue-estivale-pourrait-deja-quitter-lille-cet-hiver-549963.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-losc-cette-recrue-estivale-pourrait-deja-quitter-lille-cet-hiver-549963.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3deb6eb3af1b280c",
-    "published": "2026-12-22T11:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220723-8164.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250731220723-8164.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
