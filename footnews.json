@@ -236,11 +236,38 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 4,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851991",
+      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+      "published": "2026-12-21T23:57:47Z",
+      "score": 0.375,
+      "matched_terms": [
+        "aston",
+        "chelsea",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Chelsea"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "674dee5d0a638476",
@@ -366,7 +393,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -430,7 +457,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -527,7 +554,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -693,7 +720,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -770,6 +797,177 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "9488ff5a216c010d",
+    "title": "Alysson outshines Estevao as Villa's Brazilian forward impresses again",
+    "summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+    "summary_short": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+    "content": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+    "paragraphs": [
+      "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped."
+    ],
+    "key_points": [
+      "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped."
+    ],
+    "telegram_summary": "A young, talented Brazilian winger was expected to make the headlines when Chelsea took on Aston Villa - and that's what happened, but not in the way many at Stamford Bridge would have hoped.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck0jjpj3d238o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9488ff5a216c010d",
+    "published": "2026-12-22T00:07:19+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c086/live/f83a0630-fd96-11f1-bffd-33d8b8a4049a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f41d103ef3598a3f",
+    "title": "One rushed and one overturned - Aston Villa's red card chaos",
+    "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+    "summary_short": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+    "content": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+    "paragraphs": [
+      "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
+    ],
+    "key_points": [
+      "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?"
+    ],
+    "telegram_summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f41d103ef3598a3f",
+    "published": "2026-12-22T00:06:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/fb2f/live/cde848b0-fd96-11f1-857b-116d6e26972c.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851991",
+      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+      "published": "2026-12-21T23:57:47Z",
+      "score": 0.2,
+      "matched_terms": [
+        "aston",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Chelsea"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
+  },
+  {
+    "slug": "1ebb65127aa4deff",
+    "title": "Who has made Troy's Premier League team of the week?",
+    "summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "summary_short": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "content": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "paragraphs": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?"
+    ],
+    "key_points": [
+      "After every round of Premier League matches this season, Troy Deeney gives us his team of the week."
+    ],
+    "telegram_summary": "After every round of Premier League matches this season, Troy Deeney gives us his team of the week. Do you agree with his choices?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/ck988582qyngo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ebb65127aa4deff",
+    "published": "2026-12-21T23:59:48+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/cb6d/live/30338d90-fd97-11f1-b462-6bbda1ac84cb.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50847007",
+      "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
+      "published": "2026-12-21T11:06:56Z",
+      "score": 0.222,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 93
   },
   {
     "slug": "ff6a74a095a1acd6",
@@ -972,11 +1170,38 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851991",
+      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+      "published": "2026-12-21T23:57:47Z",
+      "score": 0.231,
+      "matched_terms": [
+        "aston",
+        "chelsea",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Chelsea"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
+    },
     "quality_sources": [
-      "Foot Mercato"
+      "Foot Mercato",
+      "ESPN"
     ],
-    "quality_score": 92
+    "quality_score": 100
   },
   {
     "slug": "52f09a6dbf230f67",
@@ -1007,11 +1232,38 @@
     "category": "Compétitions",
     "category_emoji": "🏆",
     "editorial_score": 3,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50851991",
+      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
+      "published": "2026-12-21T23:57:47Z",
+      "score": 0.231,
+      "matched_terms": [
+        "aston",
+        "chelsea",
+        "villa"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Aston Villa",
+        "Chelsea"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
+    },
     "quality_sources": [
-      "Onze Mondial"
+      "Onze Mondial",
+      "ESPN"
     ],
-    "quality_score": 80
+    "quality_score": 88
   },
   {
     "slug": "f1faaa1c829c1da1",
@@ -1172,7 +1424,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1537,7 +1789,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1838,7 +2090,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2109,7 +2361,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-21T23:40:47.414846+00:00"
+      "checked_at": "2026-12-22T00:10:55.471654+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2187,107 +2439,5 @@
       "Franceinfo"
     ],
     "quality_score": 82
-  },
-  {
-    "slug": "984e73da10ee94ce",
-    "title": "OM : \"Ça fait des années qu’ils trichent\", l'énorme charge de Chapron envers Marseille",
-    "summary": "Tony Chapron, l'ancien arbitre de Ligue 1, n'a pas hésité à charger l'Olympique de Marseille après les sanctions de la DNCG.",
-    "summary_short": "Tony Chapron, l'ancien arbitre de Ligue 1, n'a pas hésité à charger l'Olympique de Marseille après les sanctions de la DNCG.",
-    "content": "Tony Chapron, l'ancien arbitre de Ligue 1, n'a pas hésité à charger l'Olympique de Marseille après les sanctions de la DNCG.",
-    "paragraphs": [
-      "Tony Chapron, l'ancien arbitre de Ligue 1, n'a pas hésité à charger l'Olympique de Marseille après les sanctions de la DNCG."
-    ],
-    "key_points": [
-      "Tony Chapron, l'ancien arbitre de Ligue 1, n'a pas hésité à charger l'Olympique de Marseille après les sanctions de la DNCG."
-    ],
-    "telegram_summary": "Tony Chapron, l'ancien arbitre de Ligue 1, n'a pas hésité à charger l'Olympique de Marseille après les sanctions de la DNCG.",
-    "link": "https://www.onzemondial.com/ligue-1/om-ca-fait-des-annees-quils-trichent-lenorme-charge-de-chapron-envers-marseille-1016640",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-ca-fait-des-annees-quils-trichent-lenorme-charge-de-chapron-envers-marseille-1016640",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=984e73da10ee94ce",
-    "published": "2026-12-21T16:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016640/412947/1200-L-om-a-fait-des-annes-quils-trichent-l-norme-charge-de-chapron-envers-marseille.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016640/412947/1200-L-om-a-fait-des-annes-quils-trichent-l-norme-charge-de-chapron-envers-marseille.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "bec92d61c60f274e",
-    "title": "États Unis : Les États-Unis tiennent leur nouveau sélectionneur (officiel)",
-    "summary": "Après avoir dirigé la Belgique et le Portugal, Roberto Martinez prend les commandes de la sélection américaine.",
-    "summary_short": "Après avoir dirigé la Belgique et le Portugal, Roberto Martinez prend les commandes de la sélection américaine.",
-    "content": "Après avoir dirigé la Belgique et le Portugal, Roberto Martinez prend les commandes de la sélection américaine.",
-    "paragraphs": [
-      "Après avoir dirigé la Belgique et le Portugal, Roberto Martinez prend les commandes de la sélection américaine."
-    ],
-    "key_points": [
-      "Après avoir dirigé la Belgique et le Portugal, Roberto Martinez prend les commandes de la sélection américaine."
-    ],
-    "telegram_summary": "Après avoir dirigé la Belgique et le Portugal, Roberto Martinez prend les commandes de la sélection américaine.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-etats-unis-les-etats-unis-tiennent-leur-nouveau-selectionneur-officiel-549918.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-etats-unis-les-etats-unis-tiennent-leur-nouveau-selectionneur-officiel-549918.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bec92d61c60f274e",
-    "published": "2026-12-21T15:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221114232841-9576.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221114232841-9576.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Convocations",
-    "category_emoji": "📋",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "917efdc26e8283f0",
-    "title": "OM : Timothy Weah juge la première partie de saison exceptionnelle d'Amine Gouiri",
-    "summary": "Timothy Weah a évoqué la première partie de saison d'Amine Gouiri.",
-    "summary_short": "Timothy Weah a évoqué la première partie de saison d'Amine Gouiri.",
-    "content": "Timothy Weah a évoqué la première partie de saison d'Amine Gouiri.",
-    "paragraphs": [
-      "Timothy Weah a évoqué la première partie de saison d'Amine Gouiri."
-    ],
-    "key_points": [
-      "Timothy Weah a évoqué la première partie de saison d'Amine Gouiri."
-    ],
-    "telegram_summary": "Timothy Weah a évoqué la première partie de saison d'Amine Gouiri.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-timothy-weah-juge-la-premiere-partie-de-saison-exceptionnelle-d-amine-gouiri-549920.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-timothy-weah-juge-la-premiere-partie-de-saison-exceptionnelle-d-amine-gouiri-549920.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=917efdc26e8283f0",
-    "published": "2026-12-21T15:55:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-europa/2026/une/c3-20261105225114-4913.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
