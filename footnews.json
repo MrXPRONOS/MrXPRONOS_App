@@ -89,7 +89,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T18:40:36.853763+00:00"
+      "checked_at": "2026-12-22T19:10:44.033425+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -240,40 +240,6 @@
     "quality_score": 90
   },
   {
-    "slug": "f85a3534eaaf9b51",
-    "title": "Coupe de France : Une rencontre des 16es de finale inversée (officiel)",
-    "summary": "Dans un communiqué publié ce mardi 22 décembre, le club des Ulis a annoncé que son 16e de finale de Coupe de France contre le FC Lorient est inversé.",
-    "summary_short": "Dans un communiqué publié ce mardi 22 décembre, le club des Ulis a annoncé que son 16e de finale de Coupe de France contre le FC Lorient est inversé.",
-    "content": "Dans un communiqué publié ce mardi 22 décembre, le club des Ulis a annoncé que son 16e de finale de Coupe de France contre le FC Lorient est inversé.",
-    "paragraphs": [
-      "Dans un communiqué publié ce mardi 22 décembre, le club des Ulis a annoncé que son 16e de finale de Coupe de France contre le FC Lorient est inversé."
-    ],
-    "key_points": [
-      "Dans un communiqué publié ce mardi 22 décembre, le club des Ulis a annoncé que son 16e de finale de Coupe de France contre le FC Lorient est inversé."
-    ],
-    "telegram_summary": "Dans un communiqué publié ce mardi 22 décembre, le club des Ulis a annoncé que son 16e de finale de Coupe de France contre le FC Lorient est inversé.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-une-rencontre-des-16es-de-finale-inversee-officiel-549966.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-une-rencontre-des-16es-de-finale-inversee-officiel-549966.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f85a3534eaaf9b51",
-    "published": "2026-12-22T11:37:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331204925-6853.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230331204925-6853.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "09737fa6e84b9cc5",
     "title": "Fifa : que cache la tournée africaine de Gianni Infantino?",
     "summary": "Nouakchott, Cotonou, Brazzaville, Kinshasa, Gianni Infantino multiplie les rencontres en Afrique. Officiellement consacrés au développement et au financement du football, ces déplacements interviennent à trois mois de l’élection à la présidence de la Fifa.",
@@ -400,7 +366,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T18:40:36.853763+00:00"
+      "checked_at": "2026-12-22T19:10:44.033425+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -566,13 +532,346 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T18:40:36.853763+00:00"
+      "checked_at": "2026-12-22T19:10:44.033425+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "8888fa59b2fc0abb",
+    "title": "Mercato Lens : Le RC Lens pourrait toucher un énorme chèque grâce à Ismaelo Ganiou !",
+    "summary": "Ismaëlo Ganiou pourrait bien quitter le RC Lens dès le mercato hivernal.",
+    "summary_short": "Ismaëlo Ganiou pourrait bien quitter le RC Lens dès le mercato hivernal.",
+    "content": "Ismaëlo Ganiou pourrait bien quitter le RC Lens dès le mercato hivernal.",
+    "paragraphs": [
+      "Ismaëlo Ganiou pourrait bien quitter le RC Lens dès le mercato hivernal."
+    ],
+    "key_points": [
+      "Ismaëlo Ganiou pourrait bien quitter le RC Lens dès le mercato hivernal."
+    ],
+    "telegram_summary": "Ismaëlo Ganiou pourrait bien quitter le RC Lens dès le mercato hivernal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-le-rc-lens-pourrait-toucher-un-enorme-cheque-grace-a-ismaelo-ganiou-549995.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-le-rc-lens-pourrait-toucher-un-enorme-cheque-grace-a-ismaelo-ganiou-549995.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8888fa59b2fc0abb",
+    "published": "2026-12-22T19:07:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105416-1529.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012105416-1529.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a5b2c4ff996ecf3a",
+    "title": "Coupe de France : l’OL n’ira pas au Vélodrome pour affronter Endoume",
+    "summary": "C’était le rêve des dirigeants d’Endoume, et du maire de Marseille, Benoît Payan, disputer ce 16e de finale de Coupe de France contre l’OL au stade Vélodrome. Mais après plusieurs réunions entre (…)",
+    "summary_short": "C’était le rêve des dirigeants d’Endoume, et du maire de Marseille, Benoît Payan, disputer ce 16e de finale de Coupe de France contre l’OL au stade Vélodrome. Mais après plusieurs réunions entre (…)",
+    "content": "C’était le rêve des dirigeants d’Endoume, et du maire de Marseille, Benoît Payan, disputer ce 16e de finale de Coupe de France contre l’OL au stade Vélodrome. Mais après plusieurs réunions entre (…)",
+    "paragraphs": [
+      "C’était le rêve des dirigeants d’Endoume, et du maire de Marseille, Benoît Payan, disputer ce 16e de finale de Coupe de France contre l’OL au stade Vélodrome. Mais après plusieurs réunions entre (…)"
+    ],
+    "key_points": [
+      "C’était le rêve des dirigeants d’Endoume, et du maire de Marseille, Benoît Payan, disputer ce 16e de finale de Coupe de France contre l’OL au stade Vélodrome.",
+      "Mais après plusieurs réunions entre (…)"
+    ],
+    "telegram_summary": "C’était le rêve des dirigeants d’Endoume, et du maire de Marseille, Benoît Payan, disputer ce 16e de finale de Coupe de France contre l’OL au stade Vélodrome. Mais après plusieurs réunions entre (…)",
+    "link": "https://www.footmercato.net/a4411267264029159772-coupe-de-france-lol-nira-pas-au-velodrome-pour-affronter-endoume",
+    "source_url": "https://www.footmercato.net/a4411267264029159772-coupe-de-france-lol-nira-pas-au-velodrome-pour-affronter-endoume",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5b2c4ff996ecf3a",
+    "published": "2026-12-22T19:05:39+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine393824-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine393824-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "5f0030529644468b",
+    "title": "L’OM tente d’aller piocher à Manchester United pour son mercato",
+    "summary": "A la recherche d’un latéral gauche pour cet hiver, l’OM est sur les traces d’un jeune élément de Manchester United : Harry Amass.L’OM n’a reçu qu’une moitié de bonne nouvelle de la part de la DNCG. (…)",
+    "summary_short": "A la recherche d’un latéral gauche pour cet hiver, l’OM est sur les traces d’un jeune élément de Manchester United : Harry Amass.L’OM n’a reçu qu’une moitié de bonne nouvelle de la part de la DNCG. (…)",
+    "content": "A la recherche d’un latéral gauche pour cet hiver, l’OM est sur les traces d’un jeune élément de Manchester United : Harry Amass.L’OM n’a reçu qu’une moitié de bonne nouvelle de la part de la DNCG. (…)",
+    "paragraphs": [
+      "A la recherche d’un latéral gauche pour cet hiver, l’OM est sur les traces d’un jeune élément de Manchester United : Harry Amass.L’OM n’a reçu qu’une moitié de bonne nouvelle de la part de la DNCG. (…)"
+    ],
+    "key_points": [
+      "A la recherche d’un latéral gauche pour cet hiver, l’OM est sur les traces d’un jeune élément de Manchester United : Harry Amass.L’OM n’a reçu qu’une moitié de bonne nouvelle de la part de la DNCG. (…)"
+    ],
+    "telegram_summary": "A la recherche d’un latéral gauche pour cet hiver, l’OM est sur les traces d’un jeune élément de Manchester United : Harry Amass.L’OM n’a reçu qu’une moitié de bonne nouvelle de la part de la DNCG. (…)",
+    "link": "https://www.footmercato.net/a6103800605757099746-lom-tente-daller-piocher-a-manchester-united-pour-son-mercato",
+    "source_url": "https://www.footmercato.net/a6103800605757099746-lom-tente-daller-piocher-a-manchester-united-pour-son-mercato",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f0030529644468b",
+    "published": "2026-12-22T19:01:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amass.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/amass.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50855812",
+      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
+      "published": "2026-12-22T07:48:36Z",
+      "score": 0.222,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Cameroon",
+        "Ivory Coast",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Amad Diallo",
+        "Bryan Mbeumo",
+        "Carlos Baleba",
+        "Noussair Mazraoui"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T19:10:44.033425+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "60aba9a9895f9ca9",
+    "title": "Ruiz leaves Brighton after only four months",
+    "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "summary_short": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "content": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "paragraphs": [
+      "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
+    ],
+    "key_points": [
+      "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
+    ],
+    "telegram_summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60aba9a9895f9ca9",
+    "published": "2026-12-22T18:54:36+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "315dc5cddd8233ef",
+    "title": "Coupe de France : changement d'horaire pour une affiche des 16es de finale",
+    "summary": "C'est officiel, une rencontre des seizièmes de finale de la Coupe de France change d'horaire !",
+    "summary_short": "C'est officiel, une rencontre des seizièmes de finale de la Coupe de France change d'horaire !",
+    "content": "C'est officiel, une rencontre des seizièmes de finale de la Coupe de France change d'horaire !",
+    "paragraphs": [
+      "C'est officiel, une rencontre des seizièmes de finale de la Coupe de France change d'horaire !"
+    ],
+    "key_points": [
+      "C'est officiel, une rencontre des seizièmes de finale de la Coupe de France change d'horaire !"
+    ],
+    "telegram_summary": "C'est officiel, une rencontre des seizièmes de finale de la Coupe de France change d'horaire !",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-changement-dhoraire-pour-une-affiche-des-16es-de-finale-1016988",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-changement-dhoraire-pour-une-affiche-des-16es-de-finale-1016988",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=315dc5cddd8233ef",
+    "published": "2026-12-22T18:51:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016988/413027/1200-L-coupe-de-france-changement-d-horaire-pour-une-affiche-des-16es-de-finale.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016988/413027/1200-L-coupe-de-france-changement-d-horaire-pour-une-affiche-des-16es-de-finale.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "184f8afe444f0796",
+    "title": "Mercato PSG : Après Khvicha, le PSG veut aussi s'offrir Tornike Kvaratskhelia !",
+    "summary": "Tornike Kvaratskhelia, le jeune ailier du Dinamo Tbilisi, et accessoirement petit frère de Khvicha Kvaratskhelia, serait sur les tablettes du PSG.",
+    "summary_short": "Tornike Kvaratskhelia, le jeune ailier du Dinamo Tbilisi, et accessoirement petit frère de Khvicha Kvaratskhelia, serait sur les tablettes du PSG.",
+    "content": "Tornike Kvaratskhelia, le jeune ailier du Dinamo Tbilisi, et accessoirement petit frère de Khvicha Kvaratskhelia, serait sur les tablettes du PSG.",
+    "paragraphs": [
+      "Tornike Kvaratskhelia, le jeune ailier du Dinamo Tbilisi, et accessoirement petit frère de Khvicha Kvaratskhelia, serait sur les tablettes du PSG."
+    ],
+    "key_points": [
+      "Tornike Kvaratskhelia, le jeune ailier du Dinamo Tbilisi, et accessoirement petit frère de Khvicha Kvaratskhelia, serait sur les tablettes du PSG."
+    ],
+    "telegram_summary": "Tornike Kvaratskhelia, le jeune ailier du Dinamo Tbilisi, et accessoirement petit frère de Khvicha Kvaratskhelia, serait sur les tablettes du PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-apres-khvicha-le-psg-veut-aussi-s-offrir-tornike-kvaratskhelia-549994.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-apres-khvicha-le-psg-veut-aussi-s-offrir-tornike-kvaratskhelia-549994.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=184f8afe444f0796",
+    "published": "2026-12-22T18:50:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260429093725-2577.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260429093725-2577.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "57e8bfb3d5c9f20a",
+    "title": "Coupe de France : L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais",
+    "summary": "L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais en 16es de finale de la Coupe de France.",
+    "summary_short": "L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais en 16es de finale de la Coupe de France.",
+    "content": "L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais en 16es de finale de la Coupe de France.",
+    "paragraphs": [
+      "L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais en 16es de finale de la Coupe de France."
+    ],
+    "key_points": [
+      "L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais en 16es de finale de la Coupe de France."
+    ],
+    "telegram_summary": "L'US Marseille Endoume a trouvé son stade pour accueillir l'Olympique Lyonnais en 16es de finale de la Coupe de France.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-us-marseille-endoume-a-trouve-son-stade-pour-accueillir-l-olympique-lyonnais-549993.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-us-marseille-endoume-a-trouve-son-stade-pour-accueillir-l-olympique-lyonnais-549993.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=57e8bfb3d5c9f20a",
+    "published": "2026-12-22T18:45:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261222194402-6162.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261222194402-6162.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "b14e2ae5c9b3c8a4",
+    "title": "Mercato - OM : une piste surprise à Manchester United ?",
+    "summary": "Libéré des mesures de la DNCG cet hiver, l'Olympique de Marseille pourrait s'activer sur ce mercato. Au poste de latéral ...",
+    "summary_short": "Libéré des mesures de la DNCG cet hiver, l'Olympique de Marseille pourrait s'activer sur ce mercato. Au poste de latéral ...",
+    "content": "Libéré des mesures de la DNCG cet hiver, l'Olympique de Marseille pourrait s'activer sur ce mercato. Au poste de latéral ...",
+    "paragraphs": [
+      "Libéré des mesures de la DNCG cet hiver, l'Olympique de Marseille pourrait s'activer sur ce mercato. Au poste de latéral ..."
+    ],
+    "key_points": [
+      "Libéré des mesures de la DNCG cet hiver, l'Olympique de Marseille pourrait s'activer sur ce mercato."
+    ],
+    "telegram_summary": "Libéré des mesures de la DNCG cet hiver, l'Olympique de Marseille pourrait s'activer sur ce mercato. Au poste de latéral ...",
+    "link": "https://m.maxifoot.fr/football/article-66946.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66946.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b14e2ae5c9b3c8a4",
+    "published": "2026-12-22T18:42:06+00:00",
+    "image": "https://photo.maxifoot.fr/amass-manchest-utd-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/amass-manchest-utd-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50855812",
+      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
+      "published": "2026-12-22T07:48:36Z",
+      "score": 0.25,
+      "matched_terms": [
+        "manchester",
+        "united"
+      ],
+      "topics": [],
+      "teams": [
+        "Cameroon",
+        "Ivory Coast",
+        "Manchester United"
+      ],
+      "athletes": [
+        "Amad Diallo",
+        "Bryan Mbeumo",
+        "Carlos Baleba",
+        "Noussair Mazraoui"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T19:10:44.033425+00:00"
+    },
+    "quality_sources": [
+      "Maxifoot",
+      "ESPN"
+    ],
+    "quality_score": 86
   },
   {
     "slug": "0efbb109aba9593c",
@@ -626,7 +925,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T18:40:36.853763+00:00"
+      "checked_at": "2026-12-22T19:10:44.033425+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1936,318 +2235,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "1567b7f15fc97810",
-    "title": "Scotland forward Davidson to join Tottenham",
-    "summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-    "summary_short": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-    "content": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-    "paragraphs": [
-      "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January."
-    ],
-    "key_points": [
-      "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January."
-    ],
-    "telegram_summary": "Scotland forward Lauren Davidson will join Tottenham from Norwegian champions SK Brann in January.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c9333v514ynyo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1567b7f15fc97810",
-    "published": "2026-12-22T14:43:21+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d1e/live/8de36600-fe13-11f1-946f-6352b676968a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6d1e/live/8de36600-fe13-11f1-946f-6352b676968a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "a7583ccd5848a61a",
-    "title": "OM : Un nouvel investisseur à l'OM ? Stéphane Richard, le président marseillais, en dit un peu plus sur le sujet",
-    "summary": "Stéphane Richard, le président de l'OM, a évoqué la possible arrivée d'un nouvel investisseur au sein du club phocéen.",
-    "summary_short": "Stéphane Richard, le président de l'OM, a évoqué la possible arrivée d'un nouvel investisseur au sein du club phocéen.",
-    "content": "Stéphane Richard, le président de l'OM, a évoqué la possible arrivée d'un nouvel investisseur au sein du club phocéen.",
-    "paragraphs": [
-      "Stéphane Richard, le président de l'OM, a évoqué la possible arrivée d'un nouvel investisseur au sein du club phocéen."
-    ],
-    "key_points": [
-      "Stéphane Richard, le président de l'OM, a évoqué la possible arrivée d'un nouvel investisseur au sein du club phocéen."
-    ],
-    "telegram_summary": "Stéphane Richard, le président de l'OM, a évoqué la possible arrivée d'un nouvel investisseur au sein du club phocéen.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-un-nouvel-investisseur-a-l-om-stephane-richard-le-president-marseillais-en-dit-un-peu-plus-sur-le-sujet-549978.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-un-nouvel-investisseur-a-l-om-stephane-richard-le-president-marseillais-en-dit-un-peu-plus-sur-le-sujet-549978.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a7583ccd5848a61a",
-    "published": "2026-12-22T14:39:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114246-1104.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114246-1104.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "9ca4d0ec5dc72bff",
-    "title": "Real Madrid : bourbier confirmé dans un stade atypique en Copa del Rey",
-    "summary": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
-    "summary_short": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
-    "content": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
-    "paragraphs": [
-      "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier."
-    ],
-    "key_points": [
-      "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier."
-    ],
-    "telegram_summary": "Le club de la capitale espagnole se rendra bien au Nou Sardenya, petit stade atypique du CE Europa que les joueurs de Mourinho affronteront en Coupe du Roi le 6 janvier.",
-    "link": "https://www.onzemondial.com/liga/real-madrid-bourbier-confirme-dans-un-stade-atypique-en-copa-del-rey-1016815",
-    "source_url": "https://www.onzemondial.com/liga/real-madrid-bourbier-confirme-dans-un-stade-atypique-en-copa-del-rey-1016815",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9ca4d0ec5dc72bff",
-    "published": "2026-12-22T14:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016815/412988/1200-L-real-madrid-bourbier-confirm-dans-un-stade-atypique-en-copa-del-rey.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016815/412988/1200-L-real-madrid-bourbier-confirm-dans-un-stade-atypique-en-copa-del-rey.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T18:40:36.853763+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "17a50a3c4a231886",
-    "title": "Erling Haaland aurait aimé fêter Noël avec Vinícius Jr",
-    "summary": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
-    "summary_short": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
-    "content": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
-    "paragraphs": [
-      "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)"
-    ],
-    "key_points": [
-      "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)"
-    ],
-    "telegram_summary": "Imperturbable sur le plan individuel avec déjà 21 buts en 22 titularisations toutes compétitions confondues cette saison, Erling Haaland s’est offert un moment plus léger à l’approche des fêtes. (…)",
-    "link": "https://www.footmercato.net/a8917275848579184785-erling-haaland-aurait-aime-feter-noel-avec-vinicius-jr",
-    "source_url": "https://www.footmercato.net/a8917275848579184785-erling-haaland-aurait-aime-feter-noel-avec-vinicius-jr",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=17a50a3c4a231886",
-    "published": "2026-12-22T14:22:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/erling-haaland-2627-p.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "1eb7b463e58d099b",
-    "title": "L'ancien président de la Fédération espagnole de football Luis Rubiales définitivement condamné pour avoir embrassé la joueuse Jenni Hermoso de force",
-    "summary": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
-    "summary_short": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
-    "content": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
-    "paragraphs": [
-      "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023."
-    ],
-    "key_points": [
-      "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023."
-    ],
-    "telegram_summary": "L'ex-dirigeant avait embrassé sa compatriote lors de la cérémonie de remise des médailles après le sacre de la Roja lors de la Coupe du monde 2023.",
-    "link": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/l-ancien-president-de-la-federation-espagnole-de-football-luis-rubiales-definitivement-condamne-pour-avoir-embrasse-une-joueuse-de-force_8340056.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1eb7b463e58d099b",
-    "published": "2026-12-22T14:21:16+00:00",
-    "image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/_VcFx2M_qtNdDNBmsOoKnxhn5wY/0x0:3864x2171/432x243/filters:format(jpg)/2025/02/11/000-36xk6pq-67ab387867ce4940141963.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "bd28227dba7b9f42",
-    "title": "Mercato Paris FC : La Premier League en pince pour Lassine Sinayoko !",
-    "summary": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
-    "summary_short": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
-    "content": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
-    "paragraphs": [
-      "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche."
-    ],
-    "key_points": [
-      "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche."
-    ],
-    "telegram_summary": "Lassine Sinayoko, l'attaquant du Paris FC, aurait une très grosse cote outre-Manche.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-la-premier-league-en-pince-pour-lassine-sinayoko-549977.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-paris-fc-la-premier-league-en-pince-pour-lassine-sinayoko-549977.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd28227dba7b9f42",
-    "published": "2026-12-22T14:21:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153645-5902.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153645-5902.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50816749",
-      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
-      "published": "2026-12-22T08:04:04Z",
-      "score": 0.222,
-      "matched_terms": [
-        "league",
-        "premier"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "AFC Bournemouth",
-        "Arsenal",
-        "Aston Villa",
-        "Brentford",
-        "Brighton & Hove Albion",
-        "Chelsea",
-        "Coventry City",
-        "Crystal Palace",
-        "Everton",
-        "Fulham",
-        "Hull City",
-        "Ipswich Town",
-        "Leeds United",
-        "Liverpool",
-        "Manchester City",
-        "Manchester United",
-        "Newcastle United",
-        "Nottingham Forest",
-        "Sunderland",
-        "Tottenham Hotspur"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-22T18:40:36.853763+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
-    "slug": "b05598e13a99514d",
-    "title": "Et si l’UEFA créait une quatrième Coupe d’Europe ?",
-    "summary": "Alors que l’UEFA réfléchit à l’avenir de ses compétitions européennes, l’idée d’une quatrième Coupe d’Europe refait surface. Plusieurs pistes pourraient permettre d’offrir une vitrine aux clubs les (…)",
-    "summary_short": "Alors que l’UEFA réfléchit à l’avenir de ses compétitions européennes, l’idée d’une quatrième Coupe d’Europe refait surface. Plusieurs pistes pourraient permettre d’offrir une vitrine aux clubs les (…)",
-    "content": "Alors que l’UEFA réfléchit à l’avenir de ses compétitions européennes, l’idée d’une quatrième Coupe d’Europe refait surface. Plusieurs pistes pourraient permettre d’offrir une vitrine aux clubs les (…)",
-    "paragraphs": [
-      "Alors que l’UEFA réfléchit à l’avenir de ses compétitions européennes, l’idée d’une quatrième Coupe d’Europe refait surface. Plusieurs pistes pourraient permettre d’offrir une vitrine aux clubs les (…)"
-    ],
-    "key_points": [
-      "Alors que l’UEFA réfléchit à l’avenir de ses compétitions européennes, l’idée d’une quatrième Coupe d’Europe refait surface.",
-      "Plusieurs pistes pourraient permettre d’offrir une vitrine aux clubs les (…)"
-    ],
-    "telegram_summary": "Alors que l’UEFA réfléchit à l’avenir de ses compétitions européennes, l’idée d’une quatrième Coupe d’Europe refait surface. Plusieurs pistes pourraient permettre d’offrir une vitrine aux clubs les (…)",
-    "link": "https://www.footmercato.net/a1846864406320402897-et-si-luefa-creait-une-quatrieme-coupe-deurope",
-    "source_url": "https://www.footmercato.net/a1846864406320402897-et-si-luefa-creait-une-quatrieme-coupe-deurope",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b05598e13a99514d",
-    "published": "2026-12-22T14:09:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine824071-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine824071-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   }
 ]
