@@ -348,70 +348,6 @@
     "quality_score": 80
   },
   {
-    "slug": "1726f653bea3738d",
-    "title": "Mercato Real Madrid : Le Real Madrid a pris une grande décision pour l'avenir de Rodrygo",
-    "summary": "Alors qu'il s'apprête à faire son retour à la compétition après avoir contracté une rupture du ligament croisé en mars dernier, Rodrygo, l'attaquant du Real Madrid, pourrait également prolonger son…",
-    "summary_short": "Alors qu'il s'apprête à faire son retour à la compétition après avoir contracté une rupture du ligament croisé en mars dernier, Rodrygo, l'attaquant du Real Madrid, pourrait également prolonger son…",
-    "content": "Alors qu'il s'apprête à faire son retour à la compétition après avoir contracté une rupture du ligament croisé en mars dernier, Rodrygo, l'attaquant du Real Madrid, pourrait également prolonger son…",
-    "paragraphs": [
-      "Alors qu'il s'apprête à faire son retour à la compétition après avoir contracté une rupture du ligament croisé en mars dernier, Rodrygo, l'attaquant du Real Madrid, pourrait également prolonger son…"
-    ],
-    "key_points": [
-      "Alors qu'il s'apprête à faire son retour à la compétition après avoir contracté une rupture du ligament croisé en mars dernier, Rodrygo, l'attaquant du Real Madrid, pourrait également prolonger son…"
-    ],
-    "telegram_summary": "Alors qu'il s'apprête à faire son retour à la compétition après avoir contracté une rupture du ligament croisé en mars dernier, Rodrygo, l'attaquant du Real Madrid, pourrait également prolonger son…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-a-pris-une-grande-decision-pour-l-avenir-de-rodrygo-549923.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-a-pris-une-grande-decision-pour-l-avenir-de-rodrygo-549923.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1726f653bea3738d",
-    "published": "2026-12-21T16:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250723141319-1246.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250723141319-1246.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "87fbe8c427946ed1",
     "title": "Coupe de France : Sochaux surprend le Paris FC, les autres cadors de Ligue 1 qualifiés, la belle histoire pour Endoume",
     "summary": "Les derniers matchs des 32es de finale de Coupe de France se tiennent sur les pelouses de l'Hexagone, dimanche.",
@@ -500,7 +436,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -666,7 +602,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -743,6 +679,283 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "58e3f44c7ce2a8a1",
+    "title": "The Arsenal youngster stepping out of his comfort zone to make a name for himself",
+    "summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+    "summary_short": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+    "content": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+    "paragraphs": [
+      "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe."
+    ],
+    "key_points": [
+      "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe."
+    ],
+    "telegram_summary": "BBC Sport talks to Arsenal's Charles Sagoe Jr about his journey from academy to playing in Europe.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c64gnnegex0lo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=58e3f44c7ce2a8a1",
+    "published": "2026-12-22T09:37:14+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/f4b3/live/d32eaa50-fa29-11f1-89f2-4ff09550d950.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "9eea8f1a7fb05301",
+    "title": "Mercato Strasbourg : Le RC Strasbourg s'apprête à perdre Dario Essugo et à récupérer un nouveau joueur de Chelsea !",
+    "summary": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "summary_short": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "content": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "paragraphs": [
+      "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo."
+    ],
+    "key_points": [
+      "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo."
+    ],
+    "telegram_summary": "Le RC Strasbourg pourrait profiter de l'aide de Chelsea pour remodeler son milieu de terrain cet hiver, après la blessure au genou de Dario Essugo.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-le-rc-strasbourg-s-apprete-a-perdre-dario-essugo-et-a-recuperer-un-nouveau-joueur-de-chelsea-549954.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-le-rc-strasbourg-s-apprete-a-perdre-dario-essugo-et-a-recuperer-un-nouveau-joueur-de-chelsea-549954.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9eea8f1a7fb05301",
+    "published": "2026-12-22T09:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261101155324-6222.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261101155324-6222.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "8d3c56cf95e6cebc",
+    "title": "Manchester United : Patrice Evra dézingue Bruno Fernandes",
+    "summary": "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes. Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)",
+    "summary_short": "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes. Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)",
+    "content": "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes. Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)",
+    "paragraphs": [
+      "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes. Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)"
+    ],
+    "key_points": [
+      "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes.",
+      "Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)"
+    ],
+    "telegram_summary": "En pleine crise historique, Manchester United se déchire autour de son capitaine Bruno Fernandes. Malgré le doublé du Portugais à l’Emirates, Patrice Evra n’a pas mâché ses mots dans le podcast Rio (…)",
+    "link": "https://www.footmercato.net/a8778486218351938128-manchester-united-patrice-evra-dezingue-bruno-fernandes",
+    "source_url": "https://www.footmercato.net/a8778486218351938128-manchester-united-patrice-evra-dezingue-bruno-fernandes",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8d3c56cf95e6cebc",
+    "published": "2026-12-22T09:34:58+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra-5f917ac664032.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/evra-5f917ac664032.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50839275",
+      "url": "https://www.espn.com/soccer/story/_/id/50839275/bruno-fernandes-man-united-relegation",
+      "published": "2026-12-20T21:27:04Z",
+      "score": 0.333,
+      "matched_terms": [
+        "bruno",
+        "fernandes",
+        "united"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [
+        "Bruno Fernandes"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "657e7f8713974c11",
+    "title": "Rennes : une vente à la Jacquet pour Regragui cet hiver ?",
+    "summary": "Si le Stade Rennais veut garder ses cadres, l'écurie bretonne pourrait se laisser la porte ouverte à un deal similaire au transfert de Jérémy Jacquet à Liverpool.",
+    "summary_short": "Si le Stade Rennais veut garder ses cadres, l'écurie bretonne pourrait se laisser la porte ouverte à un deal similaire au transfert de Jérémy Jacquet à Liverpool.",
+    "content": "Si le Stade Rennais veut garder ses cadres, l'écurie bretonne pourrait se laisser la porte ouverte à un deal similaire au transfert de Jérémy Jacquet à Liverpool.",
+    "paragraphs": [
+      "Si le Stade Rennais veut garder ses cadres, l'écurie bretonne pourrait se laisser la porte ouverte à un deal similaire au transfert de Jérémy Jacquet à Liverpool."
+    ],
+    "key_points": [
+      "Si le Stade Rennais veut garder ses cadres, l'écurie bretonne pourrait se laisser la porte ouverte à un deal similaire au transfert de Jérémy Jacquet à Liverpool."
+    ],
+    "telegram_summary": "Si le Stade Rennais veut garder ses cadres, l'écurie bretonne pourrait se laisser la porte ouverte à un deal similaire au transfert de Jérémy Jacquet à Liverpool.",
+    "link": "https://www.onzemondial.com/ligue-1/rennes-une-vente-a-la-jacquet-pour-regragui-cet-hiver-1016774",
+    "source_url": "https://www.onzemondial.com/ligue-1/rennes-une-vente-a-la-jacquet-pour-regragui-cet-hiver-1016774",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=657e7f8713974c11",
+    "published": "2026-12-22T09:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016774/412978/1200-L-rennes-une-vente-la-jacquet-pour-regragui-cet-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016774/412978/1200-L-rennes-une-vente-la-jacquet-pour-regragui-cet-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "11975c347dc07119",
+    "title": "Mercato Monaco : Folarin Balogun dans le viseur d'un club historique de Premier League",
+    "summary": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "summary_short": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "content": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "paragraphs": [
+      "Folarin Balogun serait dans le viseur de Manchester Untied."
+    ],
+    "key_points": [
+      "Folarin Balogun serait dans le viseur de Manchester Untied."
+    ],
+    "telegram_summary": "Folarin Balogun serait dans le viseur de Manchester Untied.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-folarin-balogun-dans-le-viseur-d-un-club-historique-de-premier-league-549955.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-folarin-balogun-dans-le-viseur-d-un-club-historique-de-premier-league-549955.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11975c347dc07119",
+    "published": "2026-12-22T09:27:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260702035618-2321.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-du-monde/2026/une/cdm-20260702035618-2321.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50816749",
+      "url": "https://www.espn.com/soccer/story/_/id/50816749/january-transfer-needs-premier-league-teams",
+      "published": "2026-12-22T08:04:04Z",
+      "score": 0.2,
+      "matched_terms": [
+        "league",
+        "premier"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AFC Bournemouth",
+        "Arsenal",
+        "Aston Villa",
+        "Brentford",
+        "Brighton & Hove Albion",
+        "Chelsea",
+        "Coventry City",
+        "Crystal Palace",
+        "Everton",
+        "Fulham",
+        "Hull City",
+        "Ipswich Town",
+        "Leeds United",
+        "Liverpool",
+        "Manchester City",
+        "Manchester United",
+        "Newcastle United",
+        "Nottingham Forest",
+        "Sunderland",
+        "Tottenham Hotspur"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "28db19f91a3b2dda",
+    "title": "Après les sanctions visant l'OM en Ligue Europa, le collectif Génération Marseille estime que l'UEFA est \"complaisante avec les nazis\"",
+    "summary": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "summary_short": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "content": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence.",
+    "paragraphs": [
+      "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant mardi sur ICI Provence."
+    ],
+    "key_points": [
+      "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour"
+    ],
+    "telegram_summary": "Suite aux violents affrontements entre supporters lors du match d'Europa League entre l'OM le Levski Sofia, et la décision de l'UEFA d'imposer aux Marseillais un huis clos total dans la compétition jusqu'à la fin de la saison, le collectif \"Une Génération pour Marseille\" a déposé plusieurs recours, annonce son représentant…",
+    "link": "https://www.franceinfo.fr/sports/foot/ligue-europa/apres-les-sanctions-visant-l-om-en-ligue-europa-le-collectif-generation-marseille-estime-que-l-uefa-est-complaisante-avec-les-nazis_8339783.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-europa/apres-les-sanctions-visant-l-om-en-ligue-europa-le-collectif-generation-marseille-estime-que-l-uefa-est-complaisante-avec-les-nazis_8339783.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28db19f91a3b2dda",
+    "published": "2026-12-22T09:18:26+00:00",
+    "image": "https://www.franceinfo.fr/pictures/U2Hc0grbdGakgNij1hdOu1jSX6k/0x0:4096x2304/432x243/filters:format(jpg)/2026/12/22/6b2a3f513ad91550771879.jpg",
+    "source_image": "https://www.franceinfo.fr/pictures/U2Hc0grbdGakgNij1hdOu1jSX6k/0x0:4096x2304/432x243/filters:format(jpg)/2026/12/22/6b2a3f513ad91550771879.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Franceinfo",
+    "source_priority": 82,
+    "source_region": "international",
+    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Franceinfo"
+    ],
+    "quality_score": 82
   },
   {
     "slug": "d03070a69945f02a",
@@ -938,7 +1151,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1100,7 +1313,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1301,7 +1514,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1364,7 +1577,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1772,7 +1985,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1932,7 +2145,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2010,7 +2223,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
+      "checked_at": "2026-12-22T09:40:44.045432+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2189,233 +2402,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "1244d673f0cb984c",
-    "title": "Premier League : réduit à dix, Aston Villa surclasse Chelsea et revient dans la course à l’Europe",
-    "summary": "Aston Villa a frappé un grand coup sur la pelouse de Chelsea. Malgré l’expulsion de João Gomes en seconde période, les hommes d’Unai Emery ont pu compter sur un doublé d’Alysson pour faire tomber les (…)",
-    "summary_short": "Aston Villa a frappé un grand coup sur la pelouse de Chelsea. Malgré l’expulsion de João Gomes en seconde période, les hommes d’Unai Emery ont pu compter sur un doublé d’Alysson pour faire tomber les (…)",
-    "content": "Aston Villa a frappé un grand coup sur la pelouse de Chelsea. Malgré l’expulsion de João Gomes en seconde période, les hommes d’Unai Emery ont pu compter sur un doublé d’Alysson pour faire tomber les (…)",
-    "paragraphs": [
-      "Aston Villa a frappé un grand coup sur la pelouse de Chelsea. Malgré l’expulsion de João Gomes en seconde période, les hommes d’Unai Emery ont pu compter sur un doublé d’Alysson pour faire tomber les (…)"
-    ],
-    "key_points": [
-      "Aston Villa a frappé un grand coup sur la pelouse de Chelsea.",
-      "Malgré l’expulsion de João Gomes en seconde période, les hommes d’Unai Emery ont pu compter sur un doublé d’Alysson pour faire tomber les (…)"
-    ],
-    "telegram_summary": "Aston Villa a frappé un grand coup sur la pelouse de Chelsea. Malgré l’expulsion de João Gomes en seconde période, les hommes d’Unai Emery ont pu compter sur un doublé d’Alysson pour faire tomber les (…)",
-    "link": "https://www.footmercato.net/a2871187731132175086-premier-league-reduit-a-dix-aston-villa-surclasse-chelsea-et-revient-dans-la-course-a-leurope",
-    "source_url": "https://www.footmercato.net/a2871187731132175086-premier-league-reduit-a-dix-aston-villa-surclasse-chelsea-et-revient-dans-la-course-a-leurope",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1244d673f0cb984c",
-    "published": "2026-12-21T22:01:15+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine540705.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine540705.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50851991",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "published": "2026-12-21T23:57:47Z",
-      "score": 0.231,
-      "matched_terms": [
-        "aston",
-        "chelsea",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Chelsea"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "52f09a6dbf230f67",
-    "title": "Premier League : le gros coup d'Aston Villa, qui douche Chelsea à Stamford Bridge",
-    "summary": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "summary_short": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "content": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "paragraphs": [
-      "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement."
-    ],
-    "key_points": [
-      "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0).",
-      "Les Villans passent devant les Blues au classement."
-    ],
-    "telegram_summary": "Aston Villa a réussi un gros coup ce lundi soir à l'occasion de la 16e journée de Premier League en s'imposant à Stamford Bridge sur le terrain de Chelsea (2-0). Les Villans passent devant les Blues au classement.",
-    "link": "https://www.onzemondial.com/premier-league/premier-league-le-gros-coup-daston-villa-qui-douche-chelsea-a-stamford-bridge-1016749",
-    "source_url": "https://www.onzemondial.com/premier-league/premier-league-le-gros-coup-daston-villa-qui-douche-chelsea-a-stamford-bridge-1016749",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=52f09a6dbf230f67",
-    "published": "2026-12-21T21:59:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016749/412972/1200-L-premier-league-le-gros-coup-d-aston-villa-qui-douche-chelsea-stamford-bridge.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016749/412972/1200-L-premier-league-le-gros-coup-d-aston-villa-qui-douche-chelsea-stamford-bridge.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50851991",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "published": "2026-12-21T23:57:47Z",
-      "score": 0.231,
-      "matched_terms": [
-        "aston",
-        "chelsea",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Chelsea"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T09:10:41.285625+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "f1faaa1c829c1da1",
-    "title": "Mercato : le PSG attend Chevalier",
-    "summary": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "summary_short": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "content": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "paragraphs": [
-      "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ..."
-    ],
-    "key_points": [
-      "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver.",
-      "Les dirigeants parisiens attendent que le gardien ..."
-    ],
-    "telegram_summary": "Barré par Matvey Safonov, Lucas Chevalier pourrait quitter le Paris Saint-Germain cet hiver. Les dirigeants parisiens attendent que le gardien ...",
-    "link": "https://m.maxifoot.fr/football/article-66937.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66937.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1faaa1c829c1da1",
-    "published": "2026-12-21T21:44:06+00:00",
-    "image": "https://photo.maxifoot.fr/chevalier-paris-sg-91.jpg",
-    "source_image": "https://photo.maxifoot.fr/chevalier-paris-sg-91.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "699ac27be0957066",
-    "title": "Manchester City fixé sur son sort avant la fin du mois de janvier",
-    "summary": "Manchester City va bientôt être fixé sur son sort dans le cadre de son bras de fer juridique avec la Premier League. Selon la BBC, l’audience d’appel du club anglais contre le verdict de la commission (…)",
-    "summary_short": "Manchester City va bientôt être fixé sur son sort dans le cadre de son bras de fer juridique avec la Premier League. Selon la BBC, l’audience d’appel du club anglais contre le verdict de la commission (…)",
-    "content": "Manchester City va bientôt être fixé sur son sort dans le cadre de son bras de fer juridique avec la Premier League. Selon la BBC, l’audience d’appel du club anglais contre le verdict de la commission (…)",
-    "paragraphs": [
-      "Manchester City va bientôt être fixé sur son sort dans le cadre de son bras de fer juridique avec la Premier League. Selon la BBC, l’audience d’appel du club anglais contre le verdict de la commission (…)"
-    ],
-    "key_points": [
-      "Manchester City va bientôt être fixé sur son sort dans le cadre de son bras de fer juridique avec la Premier League.",
-      "Selon la BBC, l’audience d’appel du club anglais contre le verdict de la commission (…)"
-    ],
-    "telegram_summary": "Manchester City va bientôt être fixé sur son sort dans le cadre de son bras de fer juridique avec la Premier League. Selon la BBC, l’audience d’appel du club anglais contre le verdict de la commission (…)",
-    "link": "https://www.footmercato.net/a3006621733476875475-manchester-city-fixe-sur-son-sort-avant-la-fin-du-mois-de-janvier",
-    "source_url": "https://www.footmercato.net/a3006621733476875475-manchester-city-fixe-sur-son-sort-avant-la-fin-du-mois-de-janvier",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=699ac27be0957066",
-    "published": "2026-12-21T21:38:03+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/man-city-5f476dea757ab.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/man-city-5f476dea757ab.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "eb73c14c84ee2b50",
-    "title": "Mercato PSG : Ce célèbre consultant encourage Lucas Chevalier à aller au clash avec les dirigeants du PSG !",
-    "summary": "Sidney Govou, l'ancien attaquant de l'OL, conseille à Lucas Chevalier d'aller \"au bras de fer\" avec ses dirigeants du PSG.",
-    "summary_short": "Sidney Govou, l'ancien attaquant de l'OL, conseille à Lucas Chevalier d'aller \"au bras de fer\" avec ses dirigeants du PSG.",
-    "content": "Sidney Govou, l'ancien attaquant de l'OL, conseille à Lucas Chevalier d'aller \"au bras de fer\" avec ses dirigeants du PSG.",
-    "paragraphs": [
-      "Sidney Govou, l'ancien attaquant de l'OL, conseille à Lucas Chevalier d'aller \"au bras de fer\" avec ses dirigeants du PSG."
-    ],
-    "key_points": [
-      "Sidney Govou, l'ancien attaquant de l'OL, conseille à Lucas Chevalier d'aller \"au bras de fer\" avec ses dirigeants du PSG."
-    ],
-    "telegram_summary": "Sidney Govou, l'ancien attaquant de l'OL, conseille à Lucas Chevalier d'aller \"au bras de fer\" avec ses dirigeants du PSG.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-ce-celebre-consultant-encourage-lucas-chevalier-a-aller-au-clash-avec-les-dirigeants-du-psg-549939.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-ce-celebre-consultant-encourage-lucas-chevalier-a-aller-au-clash-avec-les-dirigeants-du-psg-549939.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb73c14c84ee2b50",
-    "published": "2026-12-21T21:24:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260428084833-4911.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260428084833-4911.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
