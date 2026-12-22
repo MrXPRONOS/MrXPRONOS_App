@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -128,69 +128,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "5301550abc91f50f",
-    "title": "JT Foot Mercato : le Bayern fonce sur Rio Ngumoha",
-    "summary": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
-    "summary_short": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
-    "content": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
-    "paragraphs": [
-      "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)"
-    ],
-    "key_points": [
-      "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)"
-    ],
-    "telegram_summary": "Au programme de ce JT Foot Mercato : le Bayern veut recruter sur Rio Ngumoha, Lassine Sinayoko est courtisé en Premier League et le conflit entre l’Espagne et le Maroc au sujet de la finale de la (…)",
-    "link": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
-    "source_url": "https://www.footmercato.net/a9043832883372985669-jt-foot-mercato-le-bayern-fonce-sur-rio-ngumoha",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5301550abc91f50f",
-    "published": "2026-12-22T16:58:12+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-6ad8f0be8fdd2.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-6ad8f0be8fdd2.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50451226",
-      "url": "https://www.espn.com/soccer/story/_/id/50451226/transfer-rumors-news-gossip-manchester-united-brentford-nathan-collins",
-      "published": "2026-11-20T15:52:04Z",
-      "score": 0.25,
-      "matched_terms": [
-        "bayern",
-        "ngumoha"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Bayern Munich",
-        "Liverpool"
-      ],
-      "athletes": [
-        "Rio Ngumoha"
-      ],
-      "leagues": [
-        "English Premier League",
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "fe3d0fdfbd71bfe7",
@@ -356,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -435,39 +372,240 @@
     "quality_score": 83
   },
   {
-    "slug": "21e200fd452316a7",
-    "title": "Ligue des champions CAF: le MC Alger se relance, Zamalek enchaîne",
-    "summary": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
-    "summary_short": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
-    "content": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
+    "slug": "96db2b323015f2c4",
+    "title": "Mercato OM : Les dirigeants marseillais ont tranché pour l'avenir de ces deux joueurs !",
+    "summary": "Geoffrey Kondogbia et Amine Harit, en fin de contrat en juin 2027, ne devraient pas être prolongés par l'OM.",
+    "summary_short": "Geoffrey Kondogbia et Amine Harit, en fin de contrat en juin 2027, ne devraient pas être prolongés par l'OM.",
+    "content": "Geoffrey Kondogbia et Amine Harit, en fin de contrat en juin 2027, ne devraient pas être prolongés par l'OM.",
     "paragraphs": [
-      "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF."
+      "Geoffrey Kondogbia et Amine Harit, en fin de contrat en juin 2027, ne devraient pas être prolongés par l'OM."
     ],
     "key_points": [
-      "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B.",
-      "De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF."
+      "Geoffrey Kondogbia et Amine Harit, en fin de contrat en juin 2027, ne devraient pas être prolongés par l'OM."
     ],
-    "telegram_summary": "Avec un succès contre le Young Africans ce samedi 19 décembre (3-1), le Zamalek SC enchaîne et prend solidement la tête du groupe B. De leur côté, le MC Alger et la RS Berkane se sont relancés dans cette troisième journée de la phase de groupes de la Ligue des champions CAF.",
-    "link": "https://www.rfi.fr/fr/afrique-foot/20261219-ligue-des-champions-caf-le-mc-alger-se-relance-zamalek-encha%C3%AEne",
-    "source_url": "https://www.rfi.fr/fr/afrique-foot/20261219-ligue-des-champions-caf-le-mc-alger-se-relance-zamalek-encha%C3%AEne",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=21e200fd452316a7",
-    "published": "2026-12-19T21:58:13+00:00",
-    "image": "https://s.rfi.fr/media/display/3e9afa7c-fbf7-11f1-b0e8-93f4f5b28d02/w:1024/p:16x9/AFP-20261205-app-notitle261204-npteM-v1-HighRes-McAlgerVZamalekSc202627CafChamp.jpg",
-    "source_image": "https://s.rfi.fr/media/display/3e9afa7c-fbf7-11f1-b0e8-93f4f5b28d02/w:1024/p:16x9/AFP-20261205-app-notitle261204-npteM-v1-HighRes-McAlgerVZamalekSc202627CafChamp.jpg",
+    "telegram_summary": "Geoffrey Kondogbia et Amine Harit, en fin de contrat en juin 2027, ne devraient pas être prolongés par l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-dirigeants-marseillais-ont-tranche-pour-l-avenir-de-ces-deux-joueurs-550010.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-les-dirigeants-marseillais-ont-tranche-pour-l-avenir-de-ces-deux-joueurs-550010.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=96db2b323015f2c4",
+    "published": "2026-12-22T22:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129164846-3200.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261129164846-3200.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "RFI Afrique Foot",
-    "source_priority": 90,
-    "source_region": "afrique",
-    "source_feed": "https://www.rfi.fr/fr/afrique-foot/rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
-      "RFI Afrique Foot"
+      "MadeInFoot"
     ],
-    "quality_score": 90
+    "quality_score": 88
+  },
+  {
+    "slug": "b73dc39d842afcf4",
+    "title": "La Lazio bat l'Inter et s'offre la Supercoupe d'Italie !",
+    "summary": "La Lazio Rome, leader de Serie A, a confirmé son impressionnante première partie de saison en remportant la Supercoupe d'Italie à Giuseppe Meazza contre l'Inter Milan (2-1).",
+    "summary_short": "La Lazio Rome, leader de Serie A, a confirmé son impressionnante première partie de saison en remportant la Supercoupe d'Italie à Giuseppe Meazza contre l'Inter Milan (2-1).",
+    "content": "La Lazio Rome, leader de Serie A, a confirmé son impressionnante première partie de saison en remportant la Supercoupe d'Italie à Giuseppe Meazza contre l'Inter Milan (2-1).",
+    "paragraphs": [
+      "La Lazio Rome, leader de Serie A, a confirmé son impressionnante première partie de saison en remportant la Supercoupe d'Italie à Giuseppe Meazza contre l'Inter Milan (2-1)."
+    ],
+    "key_points": [
+      "La Lazio Rome, leader de Serie A, a confirmé son impressionnante première partie de saison en remportant la Supercoupe d'Italie à Giuseppe Meazza contre l'Inter Milan (2-1)."
+    ],
+    "telegram_summary": "La Lazio Rome, leader de Serie A, a confirmé son impressionnante première partie de saison en remportant la Supercoupe d'Italie à Giuseppe Meazza contre l'Inter Milan (2-1).",
+    "link": "https://www.onzemondial.com/autres-championnats/la-lazio-bat-linter-et-soffre-la-supercoupe-ditalie-1017002",
+    "source_url": "https://www.onzemondial.com/autres-championnats/la-lazio-bat-linter-et-soffre-la-supercoupe-ditalie-1017002",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b73dc39d842afcf4",
+    "published": "2026-12-22T21:59:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017002/413030/1200-L-la-lazio-bat-l-inter-et-s-offre-la-supercoupe-d-italie.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017002/413030/1200-L-la-lazio-bat-l-inter-et-s-offre-la-supercoupe-d-italie.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "8301364d33ebe6f7",
+    "title": "La Lazio bat l’Inter et remporte la Supercoupe d’Italie",
+    "summary": "Qui pour succéder au Napoli, vainqueur de l’édition 2025 de la Supercoupe d’Italie ? L’Inter était opposé à la Lazio imbattable de Gennaro Gattuso. Leader du classement de Serie A, le club romain est (…)",
+    "summary_short": "Qui pour succéder au Napoli, vainqueur de l’édition 2025 de la Supercoupe d’Italie ? L’Inter était opposé à la Lazio imbattable de Gennaro Gattuso. Leader du classement de Serie A, le club romain est (…)",
+    "content": "Qui pour succéder au Napoli, vainqueur de l’édition 2025 de la Supercoupe d’Italie ? L’Inter était opposé à la Lazio imbattable de Gennaro Gattuso. Leader du classement de Serie A, le club romain est (…)",
+    "paragraphs": [
+      "Qui pour succéder au Napoli, vainqueur de l’édition 2025 de la Supercoupe d’Italie ? L’Inter était opposé à la Lazio imbattable de Gennaro Gattuso. Leader du classement de Serie A, le club romain est (…)"
+    ],
+    "key_points": [
+      "Qui pour succéder au Napoli, vainqueur de l’édition 2025 de la Supercoupe d’Italie ?",
+      "L’Inter était opposé à la Lazio imbattable de Gennaro Gattuso.",
+      "Leader du classement de Serie A, le club romain est (…)"
+    ],
+    "telegram_summary": "Qui pour succéder au Napoli, vainqueur de l’édition 2025 de la Supercoupe d’Italie ? L’Inter était opposé à la Lazio imbattable de Gennaro Gattuso. Leader du classement de Serie A, le club romain est (…)",
+    "link": "https://www.footmercato.net/a2955399540403684413-la-lazio-bat-linter-et-remporte-la-supercoupe-ditalie",
+    "source_url": "https://www.footmercato.net/a2955399540403684413-la-lazio-bat-linter-et-remporte-la-supercoupe-ditalie",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8301364d33ebe6f7",
+    "published": "2026-12-22T21:57:07+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine541751-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine541751-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "0ed49a112295eec9",
+    "title": "Mercato Monaco : Un club anglais prépare une énorme offensive pour Lamine Camara",
+    "summary": "Liverpool pourrait préparer une grosse offensive pour recruter Lamine Camara lors du prochain mercato hivernal.",
+    "summary_short": "Liverpool pourrait préparer une grosse offensive pour recruter Lamine Camara lors du prochain mercato hivernal.",
+    "content": "Liverpool pourrait préparer une grosse offensive pour recruter Lamine Camara lors du prochain mercato hivernal.",
+    "paragraphs": [
+      "Liverpool pourrait préparer une grosse offensive pour recruter Lamine Camara lors du prochain mercato hivernal."
+    ],
+    "key_points": [
+      "Liverpool pourrait préparer une grosse offensive pour recruter Lamine Camara lors du prochain mercato hivernal."
+    ],
+    "telegram_summary": "Liverpool pourrait préparer une grosse offensive pour recruter Lamine Camara lors du prochain mercato hivernal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-un-club-anglais-prepare-une-enorme-offensive-pour-lamine-camara-550008.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-un-club-anglais-prepare-une-enorme-offensive-pour-lamine-camara-550008.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ed49a112295eec9",
+    "published": "2026-12-22T21:56:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113615-2236.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113615-2236.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50315695",
+      "url": "https://www.espn.com/soccer/story/_/id/50315695/transfer-rumors-news-everton-eye-loan-man-uniteds-rashford",
+      "published": "2026-10-29T20:20:34Z",
+      "score": 0.2,
+      "matched_terms": [
+        "camara",
+        "monaco"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "AS Monaco",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Lamine Camara"
+      ],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "d702adaf86890c50",
+    "title": "Le FC Barcelone revoit son prix pour Alejandro Balde",
+    "summary": "Alejandro Balde (23 ans) dispose d’un bon de sortie pour cet hiver. Il a été dépassé dans la hiérarchie par Joao Cancelo, Xavi Espart et même Gerard Martin, habituel défenseur central.",
+    "summary_short": "Alejandro Balde (23 ans) dispose d’un bon de sortie pour cet hiver. Il a été dépassé dans la hiérarchie par Joao Cancelo, Xavi Espart et même Gerard Martin, habituel défenseur central.",
+    "content": "Alejandro Balde (23 ans) dispose d’un bon de sortie pour cet hiver. Il a été dépassé dans la hiérarchie par Joao Cancelo, Xavi Espart et même Gerard Martin, habituel défenseur central. Avec seulement (…)",
+    "paragraphs": [
+      "Alejandro Balde (23 ans) dispose d’un bon de sortie pour cet hiver. Il a été dépassé dans la hiérarchie par Joao Cancelo, Xavi Espart et même Gerard Martin, habituel défenseur central. Avec seulement (…)"
+    ],
+    "key_points": [
+      "Alejandro Balde (23 ans) dispose d’un bon de sortie pour cet hiver.",
+      "Il a été dépassé dans la hiérarchie par Joao Cancelo, Xavi Espart et même Gerard Martin, habituel défenseur central."
+    ],
+    "telegram_summary": "Alejandro Balde (23 ans) dispose d’un bon de sortie pour cet hiver. Il a été dépassé dans la hiérarchie par Joao Cancelo, Xavi Espart et même Gerard Martin, habituel défenseur central.",
+    "link": "https://www.footmercato.net/a164595384181430921-le-fc-barcelone-revoit-son-prix-pour-alejandro-balde",
+    "source_url": "https://www.footmercato.net/a164595384181430921-le-fc-barcelone-revoit-son-prix-pour-alejandro-balde",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d702adaf86890c50",
+    "published": "2026-12-22T21:50:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alejandro-balde-2627-1-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/alejandro-balde-2627-1-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "953bbf4c08bc2964",
+    "title": "Barça : le club de nouveau contraint de quitter le Camp Nou ?",
+    "summary": "Les travaux du Camp Nou n'étant pas fini, le club catalan pourrait disputer une grande partie de la saison prochaine au stade de Montjuïc, qu'il a occupé pendant plusieurs saisons.",
+    "summary_short": "Les travaux du Camp Nou n'étant pas fini, le club catalan pourrait disputer une grande partie de la saison prochaine au stade de Montjuïc, qu'il a occupé pendant plusieurs saisons.",
+    "content": "Les travaux du Camp Nou n'étant pas fini, le club catalan pourrait disputer une grande partie de la saison prochaine au stade de Montjuïc, qu'il a occupé pendant plusieurs saisons.",
+    "paragraphs": [
+      "Les travaux du Camp Nou n'étant pas fini, le club catalan pourrait disputer une grande partie de la saison prochaine au stade de Montjuïc, qu'il a occupé pendant plusieurs saisons."
+    ],
+    "key_points": [
+      "Les travaux du Camp Nou n'étant pas fini, le club catalan pourrait disputer une grande partie de la saison prochaine au stade de Montjuïc, qu'il a occupé pendant plusieurs saisons."
+    ],
+    "telegram_summary": "Les travaux du Camp Nou n'étant pas fini, le club catalan pourrait disputer une grande partie de la saison prochaine au stade de Montjuïc, qu'il a occupé pendant plusieurs saisons.",
+    "link": "https://www.onzemondial.com/liga/barca-le-club-de-nouveau-contraint-de-quitter-le-camp-nou-1016865",
+    "source_url": "https://www.onzemondial.com/liga/barca-le-club-de-nouveau-contraint-de-quitter-le-camp-nou-1016865",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=953bbf4c08bc2964",
+    "published": "2026-12-22T21:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016865/413000/1200-L-bara-le-club-de-nouveau-contraint-de-quitter-le-camp-nou.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016865/413000/1200-L-bara-le-club-de-nouveau-contraint-de-quitter-le-camp-nou.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "8ffeddd305e16831",
@@ -693,7 +831,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -758,7 +896,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1024,7 +1162,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1226,7 +1364,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1531,7 +1669,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1595,7 +1733,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1795,7 +1933,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1855,7 +1993,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T21:40:25.319791+00:00"
+      "checked_at": "2026-12-22T22:10:46.211147+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2233,143 +2371,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Matchs",
     "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "3429d85f7b29f59f",
-    "title": "Bellingham takes nan as he is honoured by hometown",
-    "summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "summary_short": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "content": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "paragraphs": [
-      "The England star receives the freedom of Dudley at the Black Country Living Museum."
-    ],
-    "key_points": [
-      "The England star receives the freedom of Dudley at the Black Country Living Museum."
-    ],
-    "telegram_summary": "The England star receives the freedom of Dudley at the Black Country Living Museum.",
-    "link": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/ck0jjwgley8do?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3429d85f7b29f59f",
-    "published": "2026-12-22T17:29:46+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6e97/live/6e09dd50-fe13-11f1-946f-6352b676968a.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "f1d749d71ce881f6",
-    "title": "Mercato Monaco : L'ASM va chercher à se séparer de ce joueur pour réduire sa masse salariale",
-    "summary": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
-    "summary_short": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
-    "content": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
-    "paragraphs": [
-      "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver."
-    ],
-    "key_points": [
-      "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver."
-    ],
-    "telegram_summary": "Mohamed Salisu, le défenseur central de l'AS Monaco, pourrait quitter le Rocher cet hiver.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-asm-va-chercher-a-se-separer-de-ce-joueur-pour-reduire-sa-masse-salariale-549987.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-monaco-l-asm-va-chercher-a-se-separer-de-ce-joueur-pour-reduire-sa-masse-salariale-549987.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f1d749d71ce881f6",
-    "published": "2026-12-22T17:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241114103032-4922.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20241114103032-4922.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2c81b7e1de7a271f",
-    "title": "PSG : que devient Presnel Kimpembe ?",
-    "summary": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
-    "summary_short": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
-    "content": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
-    "paragraphs": [
-      "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)"
-    ],
-    "key_points": [
-      "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC.",
-      "Toujours très attaché à Paris, le champion du (…)"
-    ],
-    "telegram_summary": "Parti du PSG après 20 années au club, Presnel Kimpembe poursuit sa carrière au Qatar, où il tente de retrouver son meilleur niveau avec Al-Kharaitiyat SC. Toujours très attaché à Paris, le champion du (…)",
-    "link": "https://www.footmercato.net/a7509158832867706741-psg-que-devient-presnel-kimpembe",
-    "source_url": "https://www.footmercato.net/a7509158832867706741-psg-que-devient-presnel-kimpembe",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2c81b7e1de7a271f",
-    "published": "2026-12-22T17:08:52+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kimpembe-955y7ssc83rbmy68jtnmoh83so.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/kimpembe-955y7ssc83rbmy68jtnmoh83so.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "8c2a1a6a087aea4a",
-    "title": "PSG : la nouvelle grande priorité de Luis Enrique pour l'hiver, le Real Madrid joue les troubles-fêtes",
-    "summary": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
-    "summary_short": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
-    "content": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
-    "paragraphs": [
-      "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire."
-    ],
-    "key_points": [
-      "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire."
-    ],
-    "telegram_summary": "Le PSG pourrait bien se montrer actif pendant le mercato d'hiver, avec une grande priorité en ligne de mire.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-la-nouvelle-grande-priorite-de-luis-enrique-pour-lhiver-le-real-madrid-joue-les-troubles-fetes-1016846",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-la-nouvelle-grande-priorite-de-luis-enrique-pour-lhiver-le-real-madrid-joue-les-troubles-fetes-1016846",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c2a1a6a087aea4a",
-    "published": "2026-12-22T17:05:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016846/412996/1200-L-psg-la-nouvelle-grande-priorit-de-luis-enrique-pour-l-hiver-le-real-madrid-joue-les-troubles-ftes.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016846/412996/1200-L-psg-la-nouvelle-grande-priorit-de-luis-enrique-pour-l-hiver-le-real-madrid-joue-les-troubles-ftes.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
