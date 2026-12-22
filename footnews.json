@@ -261,7 +261,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -390,7 +390,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -454,7 +454,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -551,7 +551,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -717,7 +717,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -796,6 +796,74 @@
     "quality_score": 90
   },
   {
+    "slug": "6ccbb36d75c2decd",
+    "title": "Programme TV Foot : Les matchs du jour à la télévision (22/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-22-12-2026-549943.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-22-12-2026-549943.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ccbb36d75c2decd",
+    "published": "2026-12-22T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/illustrations/2014/une/ballons-officiel-de-la-liga-24-08-2014-barcelone---elche-1ere-journee-liga-20140923155803-2841.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "ccaab32c6968c14e",
+    "title": "OM : Genesio frappe fort à Marseille et passe déjà devant De Zerbi",
+    "summary": "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle.",
+    "summary_short": "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle.",
+    "content": "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle.",
+    "paragraphs": [
+      "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle."
+    ],
+    "key_points": [
+      "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle."
+    ],
+    "telegram_summary": "L'entraîneur marseillais affiche le meilleur pourcentage de victoires parmi les techniciens ayant dirigé au moins 20 rencontres officielles avec l'OM au XXIe siècle.",
+    "link": "https://www.onzemondial.com/coupe-de-france/om-genesio-frappe-fort-a-marseille-et-passe-deja-devant-de-zerbi-1016694",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/om-genesio-frappe-fort-a-marseille-et-passe-deja-devant-de-zerbi-1016694",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ccaab32c6968c14e",
+    "published": "2026-12-22T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016694/412959/1200-L-om-genesio-frappe-fort-marseille-et-passe-dj-devant-de-zerbi.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016694/412959/1200-L-om-genesio-frappe-fort-marseille-et-passe-dj-devant-de-zerbi.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "912f17df4b6c1571",
     "title": "Mercato - Real Madrid : une grosse décision prise avec le revenant Rodrygo ?",
     "summary": "Rodrygo est appelé à faire son grand retour à la compétition en janvier 2027. En interne, le Real Madrid semble déjà avoir pris une grosse décision le concernant.",
@@ -852,7 +920,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1012,7 +1080,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1089,7 +1157,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1323,7 +1391,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1385,7 +1453,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1552,7 +1620,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1917,7 +1985,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2218,7 +2286,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T05:40:43.151545+00:00"
+      "checked_at": "2026-12-22T06:10:39.021838+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2359,74 +2427,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "784c14b315f696ce",
-    "title": "Stade Rennais : Le triplé d'Estéban Lepaul et les buts rennais inscrits face au Sablé FC en Coupe de France (vidéos)",
-    "summary": "Les buts marqués par le Stade Rennais FC face au Sablé FC (0-6, 32ème de finale CDF).",
-    "summary_short": "Les buts marqués par le Stade Rennais FC face au Sablé FC (0-6, 32ème de finale CDF).",
-    "content": "Les buts marqués par le Stade Rennais FC face au Sablé FC (0-6, 32ème de finale CDF).",
-    "paragraphs": [
-      "Les buts marqués par le Stade Rennais FC face au Sablé FC (0-6, 32ème de finale CDF)."
-    ],
-    "key_points": [
-      "Les buts marqués par le Stade Rennais FC face au Sablé FC (0-6, 32ème de finale CDF)."
-    ],
-    "telegram_summary": "Les buts marqués par le Stade Rennais FC face au Sablé FC (0-6, 32ème de finale CDF).",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-triple-d-esteban-lepaul-et-les-buts-rennais-inscrits-face-au-sable-fc-en-coupe-de-france-videos-549929.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-rennais-le-triple-d-esteban-lepaul-et-les-buts-rennais-inscrits-face-au-sable-fc-en-coupe-de-france-videos-549929.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=784c14b315f696ce",
-    "published": "2026-12-21T17:24:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153605-9004.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261220153605-9004.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ce03fd11404f7fa1",
-    "title": "OL : Prix des places en forte hausse, équipe peu séduisante, environnement dangereux... pourquoi le Groupama Stadium se dégarnit de plus en plus ?",
-    "summary": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
-    "summary_short": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
-    "content": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
-    "paragraphs": [
-      "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…"
-    ],
-    "key_points": [
-      "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…"
-    ],
-    "telegram_summary": "Entre les prix des places de matches qui augmentent, des parkings relais et navette devenus payants, une équipe beaucoup moins séduisante et des agressions caractérisées qui en effraient plus d'un…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-prix-des-places-en-forte-hausse-equipe-peu-seduisante-environnement-dangereux-pourquoi-le-groupama-stadium-se-degarnit-de-plus-en-plus-549927.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-prix-des-places-en-forte-hausse-equipe-peu-seduisante-environnement-dangereux-pourquoi-le-groupama-stadium-se-degarnit-de-plus-en-plus-549927.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ce03fd11404f7fa1",
-    "published": "2026-12-21T17:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221171828-4986.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2026/une/cdf-20261221171828-4986.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
