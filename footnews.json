@@ -1,5 +1,40 @@
 [
   {
+    "slug": "0180ec267336b91a",
+    "title": "Mercato : Neymar prolonge avec Santos ! (officiel)",
+    "summary": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "summary_short": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "content": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "paragraphs": [
+      "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…"
+    ],
+    "key_points": [
+      "C’était attendu, c’est officiel, Neymar continue sa carrière !",
+      "L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…"
+    ],
+    "telegram_summary": "C’était attendu, c’est officiel, Neymar continue sa carrière ! L'attaquant brésilien de 34 ans a décidé de prolonger son contrat pour une saison supplémentaire avec Santos, son club formateur, soit…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-neymar-prolonge-avec-santos-officiel-549944.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-neymar-prolonge-avec-santos-officiel-549944.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0180ec267336b91a",
+    "published": "2026-12-22T07:19:00+00:00",
+    "image": "https://placehold.co/200x130?text=Photo",
+    "source_image": "https://placehold.co/200x130?text=Photo",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "92608f6a9a6d32d4",
     "title": "Kvaratskhelia affole le Mercato, le Barça sur les rangs ?",
     "summary": "Le FC Barcelone serait déjà aux aguets sur le Mercato. Le club culé aimerait réaliser un bien joli coup alors qu'il est sur les rangs pour recruter Tornike Kvaratskhelia, le petit frère de Khvicha.",
@@ -277,68 +312,6 @@
     "quality_score": 92
   },
   {
-    "slug": "0ad1ca9d5b24dfdd",
-    "title": "Chelsea - Aston Villa : les compositions officielles",
-    "summary": "Ce lundi, on dispute la seizième journée de la Premier League 2026/2027 avec un choc entre Chelsea et Aston Villa. À domicile, les Blues s’organisent dans un 4-2-3-1 avec Emiliano Martinez qui officie (…)",
-    "summary_short": "Ce lundi, on dispute la seizième journée de la Premier League 2026/2027 avec un choc entre Chelsea et Aston Villa. À domicile, les Blues s’organisent dans un 4-2-3-1 avec Emiliano Martinez qui officie (…)",
-    "content": "Ce lundi, on dispute la seizième journée de la Premier League 2026/2027 avec un choc entre Chelsea et Aston Villa. À domicile, les Blues s’organisent dans un 4-2-3-1 avec Emiliano Martinez qui officie (…)",
-    "paragraphs": [
-      "Ce lundi, on dispute la seizième journée de la Premier League 2026/2027 avec un choc entre Chelsea et Aston Villa. À domicile, les Blues s’organisent dans un 4-2-3-1 avec Emiliano Martinez qui officie (…)"
-    ],
-    "key_points": [
-      "Ce lundi, on dispute la seizième journée de la Premier League 2026/2027 avec un choc entre Chelsea et Aston Villa.",
-      "À domicile, les Blues s’organisent dans un 4-2-3-1 avec Emiliano Martinez qui officie (…)"
-    ],
-    "telegram_summary": "Ce lundi, on dispute la seizième journée de la Premier League 2026/2027 avec un choc entre Chelsea et Aston Villa. À domicile, les Blues s’organisent dans un 4-2-3-1 avec Emiliano Martinez qui officie (…)",
-    "link": "https://www.footmercato.net/a8666587064231693962-chelsea-aston-villa-les-compositions-officielles",
-    "source_url": "https://www.footmercato.net/a8666587064231693962-chelsea-aston-villa-les-compositions-officielles",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0ad1ca9d5b24dfdd",
-    "published": "2026-12-21T18:56:01+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xabi-alonso-2324-65d741d32a90a.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/xabi-alonso-2324-65d741d32a90a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50851991",
-      "url": "https://www.espn.com/soccer/story/_/id/50851991/unai-emery-aston-villa-chelsea",
-      "published": "2026-12-21T23:57:47Z",
-      "score": 0.375,
-      "matched_terms": [
-        "aston",
-        "chelsea",
-        "villa"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Aston Villa",
-        "Chelsea"
-      ],
-      "athletes": [],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "674dee5d0a638476",
     "title": "RC Lens : « C'est encore un gamin », Sotoca recadre les supporters après les sifflets contre Mesloub",
     "summary": "Malgré les sifflets reçus à sa sortie face à Reipertswiller en Coupe de France, Mezian Mesloub a pu compter sur le soutien de Florian Sotoca, qui a tenu à rappeler le potentiel et le jeune âge de son coéquipier.",
@@ -365,41 +338,6 @@
     "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Convocations",
     "category_emoji": "📋",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "54477d07a3231b05",
-    "title": "VIDÉO - INSOLITE : joueurs à plat ventre, fuite des supporters ... Une invasion d'abeilles sème le chaos au Bénin",
-    "summary": "Des abeilles ont envahi le terrain pendant le match de championnat entre l'Espoir FC et le Djeffa FC au Bénin. La rencontre a été interrompue pendant quelques instants mais a heureusement pu répondre.",
-    "summary_short": "Des abeilles ont envahi le terrain pendant le match de championnat entre l'Espoir FC et le Djeffa FC au Bénin. La rencontre a été interrompue pendant quelques instants mais a heureusement pu répondre.",
-    "content": "Des abeilles ont envahi le terrain pendant le match de championnat entre l'Espoir FC et le Djeffa FC au Bénin. La rencontre a été interrompue pendant quelques instants mais a heureusement pu répondre.",
-    "paragraphs": [
-      "Des abeilles ont envahi le terrain pendant le match de championnat entre l'Espoir FC et le Djeffa FC au Bénin. La rencontre a été interrompue pendant quelques instants mais a heureusement pu répondre."
-    ],
-    "key_points": [
-      "Des abeilles ont envahi le terrain pendant le match de championnat entre l'Espoir FC et le Djeffa FC au Bénin.",
-      "La rencontre a été interrompue pendant quelques instants mais a heureusement pu répondre."
-    ],
-    "telegram_summary": "Des abeilles ont envahi le terrain pendant le match de championnat entre l'Espoir FC et le Djeffa FC au Bénin. La rencontre a été interrompue pendant quelques instants mais a heureusement pu répondre.",
-    "link": "https://www.onzemondial.com/autres-championnats/video-insolite-joueurs-a-plat-ventre-fuite-des-supporters-une-invasion-dabeilles-seme-le-chaos-au-benin-1016697",
-    "source_url": "https://www.onzemondial.com/autres-championnats/video-insolite-joueurs-a-plat-ventre-fuite-des-supporters-une-invasion-dabeilles-seme-le-chaos-au-benin-1016697",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=54477d07a3231b05",
-    "published": "2026-12-21T18:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016697/412960/1200-L-vido-insolite-joueurs-plat-ventre-fuite-des-supporters-une-invasion-d-abeilles-sme-le-chaos-au-bnin.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016697/412960/1200-L-vido-insolite-joueurs-plat-ventre-fuite-des-supporters-une-invasion-d-abeilles-sme-le-chaos-au-bnin.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -463,7 +401,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -560,7 +498,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -726,7 +664,7 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -803,6 +741,178 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "4c3aff51c6df0ebf",
+    "title": "The teenager capped by three countries and tipped to replace Kane",
+    "summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+    "summary_short": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+    "content": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+    "paragraphs": [
+      "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela."
+    ],
+    "key_points": [
+      "Thomas Tuchel must find a long-term replacement for England striker Harry Kane.",
+      "The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela."
+    ],
+    "telegram_summary": "Thomas Tuchel must find a long-term replacement for England striker Harry Kane. The solution could be an 18-year-old playing in France who has already represented Portugal and Venezuela.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cx30gggeg1p0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c3aff51c6df0ebf",
+    "published": "2026-12-22T07:31:03+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/17b3/live/c0da2760-fad0-11f1-8681-e74b0f3b9c42.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "c042e1c897b5ce97",
+    "title": "\"Il y a un prix PSG et un prix pour le reste\", pourquoi le transfert d'Antonio Nusa bloque cet hiver !",
+    "summary": "Le Paris Saint-Germain veut absolument recruter un ailier gauche cet été mais le club de la capitale refuse de rentrer dans un jeu de la surenchère avec ses adversaires.",
+    "summary_short": "Le Paris Saint-Germain veut absolument recruter un ailier gauche cet été mais le club de la capitale refuse de rentrer dans un jeu de la surenchère avec ses adversaires.",
+    "content": "Le Paris Saint-Germain veut absolument recruter un ailier gauche cet été mais le club de la capitale refuse de rentrer dans un jeu de la surenchère avec ses adversaires.",
+    "paragraphs": [
+      "Le Paris Saint-Germain veut absolument recruter un ailier gauche cet été mais le club de la capitale refuse de rentrer dans un jeu de la surenchère avec ses adversaires."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain veut absolument recruter un ailier gauche cet été mais le club de la capitale refuse de rentrer dans un jeu de la surenchère avec ses adversaires."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain veut absolument recruter un ailier gauche cet été mais le club de la capitale refuse de rentrer dans un jeu de la surenchère avec ses adversaires.",
+    "link": "https://www.onzemondial.com/ligue-1/il-y-a-un-prix-psg-et-un-prix-pour-le-reste-pourquoi-le-transfert-dantonio-nusa-bloque-cet-hiver-1016757",
+    "source_url": "https://www.onzemondial.com/ligue-1/il-y-a-un-prix-psg-et-un-prix-pour-le-reste-pourquoi-le-transfert-dantonio-nusa-bloque-cet-hiver-1016757",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c042e1c897b5ce97",
+    "published": "2026-12-22T07:28:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016757/412974/1200-L-il-y-a-un-prix-psg-et-un-prix-pour-le-reste-pourquoi-le-transfert-d-antonio-nusa-bloque-cet-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016757/412974/1200-L-il-y-a-un-prix-psg-et-un-prix-pour-le-reste-pourquoi-le-transfert-d-antonio-nusa-bloque-cet-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "4b6cc170a8fa058c",
+    "title": "L’OM sérieusement attaqué pour deux cadres !",
+    "summary": "L’Olympique de Marseille se prépare à un mercato hivernal très compliqué, entre volonté de conserver son ossature et besoin d’alléger la masse salariale. Cette situation attire forcément les regards, (…)",
+    "summary_short": "L’Olympique de Marseille se prépare à un mercato hivernal très compliqué, entre volonté de conserver son ossature et besoin d’alléger la masse salariale. Cette situation attire forcément les regards, (…)",
+    "content": "L’Olympique de Marseille se prépare à un mercato hivernal très compliqué, entre volonté de conserver son ossature et besoin d’alléger la masse salariale. Cette situation attire forcément les regards, (…)",
+    "paragraphs": [
+      "L’Olympique de Marseille se prépare à un mercato hivernal très compliqué, entre volonté de conserver son ossature et besoin d’alléger la masse salariale. Cette situation attire forcément les regards, (…)"
+    ],
+    "key_points": [
+      "L’Olympique de Marseille se prépare à un mercato hivernal très compliqué, entre volonté de conserver son ossature et besoin d’alléger la masse salariale.",
+      "Cette situation attire forcément les regards, (…)"
+    ],
+    "telegram_summary": "L’Olympique de Marseille se prépare à un mercato hivernal très compliqué, entre volonté de conserver son ossature et besoin d’alléger la masse salariale. Cette situation attire forcément les regards, (…)",
+    "link": "https://www.footmercato.net/a4946599489074978688-lom-serieusement-attaque-pour-deux-cadres",
+    "source_url": "https://www.footmercato.net/a4946599489074978688-lom-serieusement-attaque-pour-deux-cadres",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4b6cc170a8fa058c",
+    "published": "2026-12-22T07:19:32+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/emerson-hojbjerg.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/emerson-hojbjerg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "be86d8fa155eee11",
+    "title": "Who am I? Plus today's other quizzes",
+    "summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "summary_short": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "content": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "paragraphs": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "key_points": [
+      "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser."
+    ],
+    "telegram_summary": "Test your ball knowledge against today's Who Am I?, Five in Five and Brainteaser.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c623jjkedkvpo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=be86d8fa155eee11",
+    "published": "2026-12-22T07:18:25+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1fbf/live/38bd3c70-bda7-11f1-bc2e-018d645d8d21.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "eb7b068d3e827b93",
+    "title": "Monaco : des clubs allemands se penchent sur Mika Biereth",
+    "summary": "Peu utilisé cette saison où il est passé derrière Paris Brunner, Folarin Balogun et Matthis Abline dans la hiérarchie des attaquants, le Danois Mika Biereth (23 ans) doit se contenter des miettes.",
+    "summary_short": "Peu utilisé cette saison où il est passé derrière Paris Brunner, Folarin Balogun et Matthis Abline dans la hiérarchie des attaquants, le Danois Mika Biereth (23 ans) doit se contenter des miettes.",
+    "content": "Peu utilisé cette saison où il est passé derrière Paris Brunner, Folarin Balogun et Matthis Abline dans la hiérarchie des attaquants, le Danois Mika Biereth (23 ans) doit se contenter des miettes. En (…)",
+    "paragraphs": [
+      "Peu utilisé cette saison où il est passé derrière Paris Brunner, Folarin Balogun et Matthis Abline dans la hiérarchie des attaquants, le Danois Mika Biereth (23 ans) doit se contenter des miettes. En (…)"
+    ],
+    "key_points": [
+      "Peu utilisé cette saison où il est passé derrière Paris Brunner, Folarin Balogun et Matthis Abline dans la hiérarchie des attaquants, le Danois Mika Biereth (23 ans) doit se contenter des miettes."
+    ],
+    "telegram_summary": "Peu utilisé cette saison où il est passé derrière Paris Brunner, Folarin Balogun et Matthis Abline dans la hiérarchie des attaquants, le Danois Mika Biereth (23 ans) doit se contenter des miettes.",
+    "link": "https://www.footmercato.net/a9131718230742757681-monaco-des-clubs-allemands-se-penchent-sur-mika-biereth",
+    "source_url": "https://www.footmercato.net/a9131718230742757681-monaco-des-clubs-allemands-se-penchent-sur-mika-biereth",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=eb7b068d3e827b93",
+    "published": "2026-12-22T07:12:18+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/biereth-6aca36f326316.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/biereth-6aca36f326316.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "fb9b28552058a750",
@@ -998,7 +1108,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1108,7 +1218,7 @@
   },
   {
     "slug": "f41d103ef3598a3f",
-    "title": "One rushed and one overturned - Aston Villa's red card chaos",
+    "title": "One rushed and one overturned - Aston Villa's red-card chaos",
     "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
     "summary_short": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
     "content": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
@@ -1158,7 +1268,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1199,7 +1309,7 @@
       "source": "ESPN News API",
       "article_id": "50847007",
       "url": "https://www.espn.com/soccer/story/_/id/50847007/premier-league-players-banned-boxing-day",
-      "published": "2026-12-21T11:06:56Z",
+      "published": "2026-12-22T07:26:01Z",
       "score": 0.222,
       "matched_terms": [
         "league",
@@ -1235,7 +1345,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1469,7 +1579,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1531,7 +1641,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1698,7 +1808,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2063,7 +2173,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
+      "checked_at": "2026-12-22T07:41:13.670224+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2242,169 +2352,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "6e7d27f1d83abed5",
-    "title": "OM : la grosse décision du club malgré la sanction infligée par l'UEFA",
-    "summary": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
-    "summary_short": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
-    "content": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
-    "paragraphs": [
-      "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain."
-    ],
-    "key_points": [
-      "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain."
-    ],
-    "telegram_summary": "Malgré la sanction de l’UEFA, l’Olympique de Marseille espère retrouver ses supporters au Vélodrome pour la réception d’Anderlecht, le 28 janvier prochain.",
-    "link": "https://www.onzemondial.com/europa-league/om-la-grosse-decision-du-club-malgre-la-sanction-infligee-par-l-uefa-1016671",
-    "source_url": "https://www.onzemondial.com/europa-league/om-la-grosse-decision-du-club-malgre-la-sanction-infligee-par-l-uefa-1016671",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6e7d27f1d83abed5",
-    "published": "2026-12-21T19:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016671/412955/1200-L-om-la-grosse-dcision-du-club-malgr-la-sanction-inflige-par-l-uefa.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016671/412955/1200-L-om-la-grosse-dcision-du-club-malgr-la-sanction-inflige-par-l-uefa.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c073cd94f05b977f",
-    "title": "Coupe de France : Pourquoi le stade Malpassé de l’US Endoume est un stade mythique de Marseille",
-    "summary": "Ça ne pouvait pas Malpassé.",
-    "summary_short": "Ça ne pouvait pas Malpassé.",
-    "content": "Ça ne pouvait pas Malpassé.",
-    "paragraphs": [
-      "Ça ne pouvait pas Malpassé."
-    ],
-    "key_points": [],
-    "telegram_summary": "Ça ne pouvait pas Malpassé.",
-    "link": "https://www.sofoot.com/articles/coupe-de-france-pourquoi-le-stade-malpasse-de-lus-endoume-est-un-stade-mythique-de-marseille",
-    "source_url": "https://www.sofoot.com/articles/coupe-de-france-pourquoi-le-stade-malpasse-de-lus-endoume-est-un-stade-mythique-de-marseille",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c073cd94f05b977f",
-    "published": "2026-12-21T18:45:38+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21193651/WhatsApp-Image-2026-12-21-at-19.36.11.jpeg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21193651/WhatsApp-Image-2026-12-21-at-19.36.11.jpeg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "33c21f9d44fd34a5",
-    "title": "Le cri du cœur d’Iker Casillas sur la situation de Manchester United",
-    "summary": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
-    "summary_short": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
-    "content": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
-    "paragraphs": [
-      "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)"
-    ],
-    "key_points": [
-      "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)"
-    ],
-    "telegram_summary": "Battu 3-2 par Arsenal à l’Emirates Stadium ce dimanche lors de la 16e journée, Manchester United s’enfonce dans une crise historique et passera Noël à la dernière place de Premier League : une (…)",
-    "link": "https://www.footmercato.net/a3189945964097480458-le-cri-du-coeur-diker-casillas-sur-la-situation-de-manchester-united",
-    "source_url": "https://www.footmercato.net/a3189945964097480458-le-cri-du-coeur-diker-casillas-sur-la-situation-de-manchester-united",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33c21f9d44fd34a5",
-    "published": "2026-12-21T18:42:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/casillas.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/casillas.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50651521",
-      "url": "https://www.espn.com/soccer/story/_/id/50651521/transfer-rumors-news-liverpool-man-united-milan-fernandes-van-dijk",
-      "published": "2026-12-01T23:58:21Z",
-      "score": 0.222,
-      "matched_terms": [
-        "manchester",
-        "united"
-      ],
-      "topics": [
-        "soccer transfers"
-      ],
-      "teams": [
-        "Manchester United",
-        "Stade Rennais"
-      ],
-      "athletes": [
-        "Mahamadou Nagida"
-      ],
-      "leagues": [
-        "English Premier League",
-        "French Ligue 1",
-        "Soccer"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-22T07:10:22.559658+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "11276b1853708dd4",
-    "title": "Un nuage d'abeilles interrompt un match de foot au Bénin",
-    "summary": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "summary_short": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "content": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "paragraphs": [
-      "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires."
-    ],
-    "key_points": [
-      "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre.",
-      "Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires."
-    ],
-    "telegram_summary": "Un essaim d’abeilles a envahi le terrain lors d’un match de première division, à Savalou, au Bénin, dimanche 20 décembre. Les joueurs ont été forcés de se coucher et de ramper vers les vestiaires.",
-    "link": "https://www.franceinfo.fr/sports/foot/un-nuage-d-abeilles-interrompt-un-match-de-foot-au-benin_8338847.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/un-nuage-d-abeilles-interrompt-un-match-de-foot-au-benin_8338847.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11276b1853708dd4",
-    "published": "2026-12-21T18:00:01+00:00",
-    "image": "https://www.franceinfo.fr/pictures/NfXRA25HISkVc8FLjyrWUTBv1j8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b294cd302efb106493280.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/NfXRA25HISkVc8FLjyrWUTBv1j8/0x0:1080x1920/fit-in/432x243/filters:upscale():fill(blur):format(jpg)/2026/12/21/6b294cd302efb106493280.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
