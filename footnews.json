@@ -54,7 +54,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T17:40:34.089057+00:00"
+      "checked_at": "2026-12-22T18:10:25.212726+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -400,7 +400,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T17:40:34.089057+00:00"
+      "checked_at": "2026-12-22T18:10:25.212726+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -566,13 +566,220 @@
         "German Bundesliga"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T17:40:34.089057+00:00"
+      "checked_at": "2026-12-22T18:10:25.212726+00:00"
     },
     "quality_sources": [
       "RFI",
       "ESPN"
     ],
     "quality_score": 94
+  },
+  {
+    "slug": "c8770c1b6dea3e1d",
+    "title": "Coupe de France : le lieu du match Endoume-OL officiellement connu",
+    "summary": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
+    "summary_short": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
+    "content": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
+    "paragraphs": [
+      "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France."
+    ],
+    "key_points": [
+      "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France."
+    ],
+    "telegram_summary": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
+    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu-1016882",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu-1016882",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8770c1b6dea3e1d",
+    "published": "2026-12-22T18:07:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016882/413003/1200-L-coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016882/413003/1200-L-coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "a4948dc26464003a",
+    "title": "Ciblé par l’OL, Youssouf Fofana est en train de tout arracher au Séville FC !",
+    "summary": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
+    "summary_short": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
+    "content": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
+    "paragraphs": [
+      "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)"
+    ],
+    "key_points": [
+      "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC.",
+      "Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)"
+    ],
+    "telegram_summary": "Poussé vers la sortie par l’AC Milan, Youssouf Fofana est en train de crever l’écran avec le Séville FC. Proche de rejoindre Lyon cet été, le milieu français de 27 ans s’est imposé comme l’un des (…)",
+    "link": "https://www.footmercato.net/a1084602526946170255-cible-par-lol-youssouf-fofana-est-en-train-de-tout-arracher-au-seville-fc",
+    "source_url": "https://www.footmercato.net/a1084602526946170255-cible-par-lol-youssouf-fofana-est-en-train-de-tout-arracher-au-seville-fc",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a4948dc26464003a",
+    "published": "2026-12-22T18:03:15+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yossouf-fofana.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yossouf-fofana.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "d7b511b36b82767d",
+    "title": "UEFA : vers le retour d'une compétition remportée par le PSG il y a 30 ans ?",
+    "summary": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
+    "summary_short": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
+    "content": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
+    "paragraphs": [
+      "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG."
+    ],
+    "key_points": [
+      "L'UEFA réfléchit à créer une quatrième Coupe d'Europe.",
+      "Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG."
+    ],
+    "telegram_summary": "L'UEFA réfléchit à créer une quatrième Coupe d'Europe. Parmi les pistes étudiées figurerait le retour de la Coupe des vainqueurs de coupes, le premier trophée européen de l'histoire du PSG.",
+    "link": "https://www.onzemondial.com/ligue-des-champions/uefa-vers-le-retour-dune-competition-remportee-par-le-psg-il-y-a-30-ans-1016914",
+    "source_url": "https://www.onzemondial.com/ligue-des-champions/uefa-vers-le-retour-dune-competition-remportee-par-le-psg-il-y-a-30-ans-1016914",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7b511b36b82767d",
+    "published": "2026-12-22T18:01:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016914/413009/1200-L-uefa-vers-le-retour-d-une-comptition-remporte-par-le-psg-il-y-a-30-ans.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016914/413009/1200-L-uefa-vers-le-retour-d-une-comptition-remporte-par-le-psg-il-y-a-30-ans.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "9fff528bf1ff5ef8",
+    "title": "PSG : la légende Manu Ginobili rejoint un grand projet de QSI",
+    "summary": "Qatar Sports Investments continue d’étendre son influence dans le monde du sport. Le groupe présidé par Nasser Al-Khelaïfi vient d’attirer une nouvelle personnalité de premier plan avec Manu Ginóbili. (…)",
+    "summary_short": "Qatar Sports Investments continue d’étendre son influence dans le monde du sport. Le groupe présidé par Nasser Al-Khelaïfi vient d’attirer une nouvelle personnalité de premier plan avec Manu Ginóbili. (…)",
+    "content": "Qatar Sports Investments continue d’étendre son influence dans le monde du sport. Le groupe présidé par Nasser Al-Khelaïfi vient d’attirer une nouvelle personnalité de premier plan avec Manu Ginóbili. (…)",
+    "paragraphs": [
+      "Qatar Sports Investments continue d’étendre son influence dans le monde du sport. Le groupe présidé par Nasser Al-Khelaïfi vient d’attirer une nouvelle personnalité de premier plan avec Manu Ginóbili. (…)"
+    ],
+    "key_points": [
+      "Qatar Sports Investments continue d’étendre son influence dans le monde du sport.",
+      "Le groupe présidé par Nasser Al-Khelaïfi vient d’attirer une nouvelle personnalité de premier plan avec Manu Ginóbili. (…)"
+    ],
+    "telegram_summary": "Qatar Sports Investments continue d’étendre son influence dans le monde du sport. Le groupe présidé par Nasser Al-Khelaïfi vient d’attirer une nouvelle personnalité de premier plan avec Manu Ginóbili. (…)",
+    "link": "https://www.footmercato.net/a8623808044723648549-psg-la-legende-manu-ginobili-rejoint-un-grand-projet-de-qsi",
+    "source_url": "https://www.footmercato.net/a8623808044723648549-psg-la-legende-manu-ginobili-rejoint-un-grand-projet-de-qsi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9fff528bf1ff5ef8",
+    "published": "2026-12-22T17:59:22+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight519728.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epaliveeight519728.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "4736ddb720717e43",
+    "title": "Six members of Maradona's medical team guilty of contributing to his death",
+    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "summary_short": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "content": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "paragraphs": [
+      "Maradona died while recovering at home from brain surgery to remove a blood clot."
+    ],
+    "key_points": [
+      "Maradona died while recovering at home from brain surgery to remove a blood clot."
+    ],
+    "telegram_summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
+    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
+    "published": "2026-12-22T17:58:06+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "884c6d8460c7dfc6",
+    "title": "Carnet noir : Bernard Bosquier, ancien joueur des Bleus, de l'OM et de l'ASSE, est décédé à 84 ans",
+    "summary": "International français à 42 reprises entre 1964 et 1972 et passé par l'AS Saint-Étienne et l'Olympique de Marseille, Bernard Bosquier s'est éteint ce mardi à l'âge de 84 ans.",
+    "summary_short": "International français à 42 reprises entre 1964 et 1972 et passé par l'AS Saint-Étienne et l'Olympique de Marseille, Bernard Bosquier s'est éteint ce mardi à l'âge de 84 ans.",
+    "content": "International français à 42 reprises entre 1964 et 1972 et passé par l'AS Saint-Étienne et l'Olympique de Marseille, Bernard Bosquier s'est éteint ce mardi à l'âge de 84 ans.",
+    "paragraphs": [
+      "International français à 42 reprises entre 1964 et 1972 et passé par l'AS Saint-Étienne et l'Olympique de Marseille, Bernard Bosquier s'est éteint ce mardi à l'âge de 84 ans."
+    ],
+    "key_points": [
+      "International français à 42 reprises entre 1964 et 1972 et passé par l'AS Saint-Étienne et l'Olympique de Marseille, Bernard Bosquier s'est éteint ce mardi à l'âge de 84 ans."
+    ],
+    "telegram_summary": "International français à 42 reprises entre 1964 et 1972 et passé par l'AS Saint-Étienne et l'Olympique de Marseille, Bernard Bosquier s'est éteint ce mardi à l'âge de 84 ans.",
+    "link": "https://www.onzemondial.com/ligue-1/carnet-noir-bernard-bosquier-ancien-joueur-des-bleus-de-lom-et-de-lasse-est-decede-a-84-ans-1016965",
+    "source_url": "https://www.onzemondial.com/ligue-1/carnet-noir-bernard-bosquier-ancien-joueur-des-bleus-de-lom-et-de-lasse-est-decede-a-84-ans-1016965",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=884c6d8460c7dfc6",
+    "published": "2026-12-22T17:45:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016965/413020/1200-L-carnet-noir-bernard-bosquier-ancien-joueur-des-bleus-de-l-om-et-de-l-asse-est-dcd-84-ans.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016965/413020/1200-L-carnet-noir-bernard-bosquier-ancien-joueur-des-bleus-de-l-om-et-de-l-asse-est-dcd-84-ans.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "5a682f38e3b02c0b",
@@ -779,40 +986,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "4736ddb720717e43",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "summary_short": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "content": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "paragraphs": [
-      "Maradona died while recovering at home from brain surgery to remove a blood clot."
-    ],
-    "key_points": [
-      "Maradona died while recovering at home from brain surgery to remove a blood clot."
-    ],
-    "telegram_summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4736ddb720717e43",
-    "published": "2026-12-22T16:48:48+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/22ed/live/eb7958d0-fe16-11f1-946f-6352b676968a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "00d884ba67321d73",
@@ -1023,16 +1196,16 @@
   {
     "slug": "417117652b91d215",
     "title": "Des peines allant de huit à dix ans de prison pour les trois principaux accusés dans le procès de la mort de Diego Maradona",
-    "summary": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence.",
-    "summary_short": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence.",
-    "content": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence.",
+    "summary": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona, qui ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence, feront appel.",
+    "summary_short": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona, qui ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence, feront appel.",
+    "content": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona, qui ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence, feront appel.",
     "paragraphs": [
-      "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence."
+      "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona, qui ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence, feront appel."
     ],
     "key_points": [
-      "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence."
+      "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona, qui ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence, feront appel."
     ],
-    "telegram_summary": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence.",
+    "telegram_summary": "Les trois principaux acteurs du procès autour de la mort de la légende du football argentin Diego Maradona, qui ont écopé mardi de peines lourdes de dix, neuf, et huit ans pour négligence, feront appel.",
     "link": "https://www.franceinfo.fr/sports/foot/mort-de-diego-maradona/des-peines-allant-de-huit-a-dix-ans-de-prison-pour-les-trois-principaux-accuses-dans-le-proces-de-la-mort-de-diego-maradona_8340347.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "source_url": "https://www.franceinfo.fr/sports/foot/mort-de-diego-maradona/des-peines-allant-de-huit-a-dix-ans-de-prison-pour-les-trois-principaux-accuses-dans-le-proces-de-la-mort-de-diego-maradona_8340347.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
     "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=417117652b91d215",
@@ -1727,7 +1900,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-22T17:40:34.089057+00:00"
+      "checked_at": "2026-12-22T18:10:25.212726+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1873,7 +2046,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-22T17:40:34.089057+00:00"
+      "checked_at": "2026-12-22T18:10:25.212726+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2048,177 +2221,6 @@
     "category": "Mercato",
     "category_emoji": "🚨",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ed767ba84207123b",
-    "title": "ASSE : Cathro a fixé une grosse priorité à ses dirigeants pour le mercato",
-    "summary": "En tête de la Ligue 2 à la trêve, l'ASSE espère pouvoir profiter du mercato hivernal pour se renforcer dans un secteur bien précis.",
-    "summary_short": "En tête de la Ligue 2 à la trêve, l'ASSE espère pouvoir profiter du mercato hivernal pour se renforcer dans un secteur bien précis.",
-    "content": "En tête de la Ligue 2 à la trêve, l'ASSE espère pouvoir profiter du mercato hivernal pour se renforcer dans un secteur bien précis.",
-    "paragraphs": [
-      "En tête de la Ligue 2 à la trêve, l'ASSE espère pouvoir profiter du mercato hivernal pour se renforcer dans un secteur bien précis."
-    ],
-    "key_points": [
-      "En tête de la Ligue 2 à la trêve, l'ASSE espère pouvoir profiter du mercato hivernal pour se renforcer dans un secteur bien précis."
-    ],
-    "telegram_summary": "En tête de la Ligue 2 à la trêve, l'ASSE espère pouvoir profiter du mercato hivernal pour se renforcer dans un secteur bien précis.",
-    "link": "https://www.onzemondial.com/ligue-2/asse-cathro-a-fixe-une-grosse-priorite-a-ses-dirigeants-pour-le-mercato-1016811",
-    "source_url": "https://www.onzemondial.com/ligue-2/asse-cathro-a-fixe-une-grosse-priorite-a-ses-dirigeants-pour-le-mercato-1016811",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed767ba84207123b",
-    "published": "2026-12-22T13:29:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016811/412986/1200-L-asse-cathro-a-fix-une-grosse-priorit-ses-dirigeants-pour-le-mercato.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016811/412986/1200-L-asse-cathro-a-fix-une-grosse-priorit-ses-dirigeants-pour-le-mercato.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "29cf141a7dcf7bee",
-    "title": "Richarlison agrees to join Trabzonspor from Tottenham",
-    "summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
-    "summary_short": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
-    "content": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
-    "paragraphs": [
-      "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side."
-    ],
-    "key_points": [
-      "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side."
-    ],
-    "telegram_summary": "Richarlison is set to join Trabzonspor from Tottenham after agreeing personal terms with the Turkish side.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmdxx6kdr9p7o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29cf141a7dcf7bee",
-    "published": "2026-12-22T13:27:14+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "4bcb8110fc532da5",
-    "title": "Manchester United : c’est déjà cuit pour Roberto Fernandez ?",
-    "summary": "Manchester United recherche un attaquant sur le marché des transferts, et le moindre buteur en forme est cité dans le viseur des Red Devils. C’est le cas de Roberto Fernandez, âgé de 24 ans, qui (…)",
-    "summary_short": "Manchester United recherche un attaquant sur le marché des transferts, et le moindre buteur en forme est cité dans le viseur des Red Devils. C’est le cas de Roberto Fernandez, âgé de 24 ans, qui (…)",
-    "content": "Manchester United recherche un attaquant sur le marché des transferts, et le moindre buteur en forme est cité dans le viseur des Red Devils. C’est le cas de Roberto Fernandez, âgé de 24 ans, qui (…)",
-    "paragraphs": [
-      "Manchester United recherche un attaquant sur le marché des transferts, et le moindre buteur en forme est cité dans le viseur des Red Devils. C’est le cas de Roberto Fernandez, âgé de 24 ans, qui (…)"
-    ],
-    "key_points": [
-      "Manchester United recherche un attaquant sur le marché des transferts, et le moindre buteur en forme est cité dans le viseur des Red Devils.",
-      "C’est le cas de Roberto Fernandez, âgé de 24 ans, qui (…)"
-    ],
-    "telegram_summary": "Manchester United recherche un attaquant sur le marché des transferts, et le moindre buteur en forme est cité dans le viseur des Red Devils. C’est le cas de Roberto Fernandez, âgé de 24 ans, qui (…)",
-    "link": "https://www.footmercato.net/a2076279261151770742-manchester-united-cest-deja-cuit-pour-roberto-fernandez",
-    "source_url": "https://www.footmercato.net/a2076279261151770742-manchester-united-cest-deja-cuit-pour-roberto-fernandez",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4bcb8110fc532da5",
-    "published": "2026-12-22T13:25:38+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-fernandez.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/roberto-fernandez.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "b56ec971767bd543",
-    "title": "Mercato Le Mans FC : L'OL, l'OM et le Stade Rennais FC se disputent une révélation du Mans FC !",
-    "summary": "Lucas Calodat, le défenseur latéral gauche du Mans FC, serait pisté par trois clubs de Ligue 1 : l'OL, l'OM et le Stade Rennais FC.",
-    "summary_short": "Lucas Calodat, le défenseur latéral gauche du Mans FC, serait pisté par trois clubs de Ligue 1 : l'OL, l'OM et le Stade Rennais FC.",
-    "content": "Lucas Calodat, le défenseur latéral gauche du Mans FC, serait pisté par trois clubs de Ligue 1 : l'OL, l'OM et le Stade Rennais FC.",
-    "paragraphs": [
-      "Lucas Calodat, le défenseur latéral gauche du Mans FC, serait pisté par trois clubs de Ligue 1 : l'OL, l'OM et le Stade Rennais FC."
-    ],
-    "key_points": [
-      "Lucas Calodat, le défenseur latéral gauche du Mans FC, serait pisté par trois clubs de Ligue 1 : l'OL, l'OM et le Stade Rennais FC."
-    ],
-    "telegram_summary": "Lucas Calodat, le défenseur latéral gauche du Mans FC, serait pisté par trois clubs de Ligue 1 : l'OL, l'OM et le Stade Rennais FC.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-mans-fc-l-ol-l-om-et-le-stade-rennais-fc-se-disputent-une-revelation-du-mans-fc-549971.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-mans-fc-l-ol-l-om-et-le-stade-rennais-fc-se-disputent-une-revelation-du-mans-fc-549971.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b56ec971767bd543",
-    "published": "2026-12-22T13:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128222721-4183.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261128222721-4183.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d92029d56a6109e3",
-    "title": "États Unis : Thierry Henry dans le staff ? Roberto Martinez précise qu'il veut un coach US !",
-    "summary": "Roberto Martinez nouvellement nommé sélectionneur des États-Unis, la question de son staff était une interrogation lors de sa conférence de presse.",
-    "summary_short": "Roberto Martinez nouvellement nommé sélectionneur des États-Unis, la question de son staff était une interrogation lors de sa conférence de presse.",
-    "content": "Roberto Martinez nouvellement nommé sélectionneur des États-Unis, la question de son staff était une interrogation lors de sa conférence de presse.",
-    "paragraphs": [
-      "Roberto Martinez nouvellement nommé sélectionneur des États-Unis, la question de son staff était une interrogation lors de sa conférence de presse."
-    ],
-    "key_points": [
-      "Roberto Martinez nouvellement nommé sélectionneur des États-Unis, la question de son staff était une interrogation lors de sa conférence de presse."
-    ],
-    "telegram_summary": "Roberto Martinez nouvellement nommé sélectionneur des États-Unis, la question de son staff était une interrogation lors de sa conférence de presse.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-etats-unis-thierry-henry-dans-le-staff-roberto-martinez-precise-qu-il-veut-un-coach-us-549972.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-etats-unis-thierry-henry-dans-le-staff-roberto-martinez-precise-qu-il-veut-un-coach-us-549972.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d92029d56a6109e3",
-    "published": "2026-12-22T13:15:00+00:00",
-    "image": "https://s1.dmcdn.net/v/h_oiA1hAdZ9OofMEY/x1080",
-    "source_image": "https://s1.dmcdn.net/v/h_oiA1hAdZ9OofMEY/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
