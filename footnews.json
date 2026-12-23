@@ -122,7 +122,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -180,7 +180,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -243,81 +243,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "bbb7461c6eaad728",
-    "title": "Coupe de France : L'AS Nancy-Lorraine écrit à la FFF après son élimination controversée face à l'OL",
-    "summary": "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France.",
-    "summary_short": "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France.",
-    "content": "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France.",
-    "paragraphs": [
-      "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France."
-    ],
-    "key_points": [
-      "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France."
-    ],
-    "telegram_summary": "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-as-nancy-lorraine-ecrit-a-la-fff-apres-son-elimination-controversee-face-a-l-ol-550052.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-l-as-nancy-lorraine-ecrit-a-la-fff-apres-son-elimination-controversee-face-a-l-ol-550052.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bbb7461c6eaad728",
-    "published": "2026-12-23T13:18:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261223114201-2619.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2026/une/l2-20261223114201-2619.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a9b13ff71c59cb30",
-    "title": "Coupe de France : on connait enfin l’affiche du dernier 16e de finale",
-    "summary": "La FFF a tranché. Après sa défaite 6-1 face à Clermont en 32es de finale de Coupe de France, le Red Star avait déposé une réclamation auprès de la Fédération, reprochant au corps arbitral d’avoir fait (…)",
-    "summary_short": "La FFF a tranché. Après sa défaite 6-1 face à Clermont en 32es de finale de Coupe de France, le Red Star avait déposé une réclamation auprès de la Fédération, reprochant au corps arbitral d’avoir fait (…)",
-    "content": "La FFF a tranché. Après sa défaite 6-1 face à Clermont en 32es de finale de Coupe de France, le Red Star avait déposé une réclamation auprès de la Fédération, reprochant au corps arbitral d’avoir fait (…)",
-    "paragraphs": [
-      "La FFF a tranché. Après sa défaite 6-1 face à Clermont en 32es de finale de Coupe de France, le Red Star avait déposé une réclamation auprès de la Fédération, reprochant au corps arbitral d’avoir fait (…)"
-    ],
-    "key_points": [
-      "Après sa défaite 6-1 face à Clermont en 32es de finale de Coupe de France, le Red Star avait déposé une réclamation auprès de la Fédération, reprochant au corps arbitral d’avoir fait (…)"
-    ],
-    "telegram_summary": "La FFF a tranché. Après sa défaite 6-1 face à Clermont en 32es de finale de Coupe de France, le Red Star avait déposé une réclamation auprès de la Fédération, reprochant au corps arbitral d’avoir fait (…)",
-    "link": "https://www.footmercato.net/a396933241042229341-coupe-de-france-on-connait-enfin-laffiche-du-dernier-16e-de-finale",
-    "source_url": "https://www.footmercato.net/a396933241042229341-coupe-de-france-on-connait-enfin-laffiche-du-dernier-16e-de-finale",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a9b13ff71c59cb30",
-    "published": "2026-12-23T13:14:13+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/coupe-de-france.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "82ff503eb32013b7",
@@ -483,7 +415,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -527,39 +459,165 @@
     "quality_score": 90
   },
   {
-    "slug": "3f3a7a7c170a3a1e",
-    "title": "Soudan : des dizaines de morts, dont des enfants, tués en plein match de football dans un camp",
-    "summary": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
-    "summary_short": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
-    "content": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
+    "slug": "b1e3da49a5fb0ecd",
+    "title": "Liverpool : mauvaise nouvelle confirmée pour Ekitike",
+    "summary": "Victime d'une rupture du tendon d'Achille en avril dernier, l'attaquant de Liverpool Hugo Ekitike voit sa convalescence se prolonger. Son ...",
+    "summary_short": "Victime d'une rupture du tendon d'Achille en avril dernier, l'attaquant de Liverpool Hugo Ekitike voit sa convalescence se prolonger. Son ...",
+    "content": "Victime d'une rupture du tendon d'Achille en avril dernier, l'attaquant de Liverpool Hugo Ekitike voit sa convalescence se prolonger. Son ...",
     "paragraphs": [
-      "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp."
+      "Victime d'une rupture du tendon d'Achille en avril dernier, l'attaquant de Liverpool Hugo Ekitike voit sa convalescence se prolonger. Son ..."
     ],
     "key_points": [
-      "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche.",
-      "Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp."
+      "Victime d'une rupture du tendon d'Achille en avril dernier, l'attaquant de Liverpool Hugo Ekitike voit sa convalescence se prolonger."
     ],
-    "telegram_summary": "Des dizaines de personnes sont mortes dans un camp de déplacés du Darfour, au Soudan, a annoncé l'ONU dimanche. Parmi les victimes, plusieurs enfants, qui jouaient au football sur un terrain de Nyala, ont été visés samedi soir par des drones qui ont également ciblé un marché du camp.",
-    "link": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
-    "source_url": "https://www.france24.com/fr/afrique/20261220-soudan-des-dizaines-de-morts-dont-enfants-tu%C3%A9s-en-plein-match-de-football-dans-un-camp-d%C3%A9plac%C3%A9es",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3f3a7a7c170a3a1e",
-    "published": "2026-12-20T17:56:50+00:00",
-    "image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
-    "source_image": "https://s.france24.com/media/display/1b923872-954d-11f0-ac3c-005056bf30b7/w:1024/p:16x9/2025-09-12t040032z-1731995333-rc2kpga09ri6-rtrmadp-3-sudan-politics-drones.jpg",
+    "telegram_summary": "Victime d'une rupture du tendon d'Achille en avril dernier, l'attaquant de Liverpool Hugo Ekitike voit sa convalescence se prolonger. Son ...",
+    "link": "https://m.maxifoot.fr/football/article-66955.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66955.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b1e3da49a5fb0ecd",
+    "published": "2026-12-23T18:04:00+00:00",
+    "image": "https://photo.maxifoot.fr/ekitike-liverpool-21.jpg",
+    "source_image": "https://photo.maxifoot.fr/ekitike-liverpool-21.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "France 24",
-    "source_priority": 83,
+    "source": "Maxifoot",
+    "source_priority": 78,
     "source_region": "international",
-    "source_feed": "https://www.france24.com/fr/tag/football/rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
-      "France 24"
+      "Maxifoot"
     ],
-    "quality_score": 83
+    "quality_score": 78
+  },
+  {
+    "slug": "877f290ff8018a0f",
+    "title": "L’OL fonce sur l’un des meilleurs buteurs de Liga !",
+    "summary": "En manque de buts sur ce début de saison, l’Olympique Lyonnais a rencontré certains problèmes avec notamment les pépins physiques de Loïs Openda. Souhaitant recruter un avant-centre, le club rhodanien (…)",
+    "summary_short": "En manque de buts sur ce début de saison, l’Olympique Lyonnais a rencontré certains problèmes avec notamment les pépins physiques de Loïs Openda. Souhaitant recruter un avant-centre, le club rhodanien (…)",
+    "content": "En manque de buts sur ce début de saison, l’Olympique Lyonnais a rencontré certains problèmes avec notamment les pépins physiques de Loïs Openda. Souhaitant recruter un avant-centre, le club rhodanien (…)",
+    "paragraphs": [
+      "En manque de buts sur ce début de saison, l’Olympique Lyonnais a rencontré certains problèmes avec notamment les pépins physiques de Loïs Openda. Souhaitant recruter un avant-centre, le club rhodanien (…)"
+    ],
+    "key_points": [
+      "En manque de buts sur ce début de saison, l’Olympique Lyonnais a rencontré certains problèmes avec notamment les pépins physiques de Loïs Openda.",
+      "Souhaitant recruter un avant-centre, le club rhodanien (…)"
+    ],
+    "telegram_summary": "En manque de buts sur ce début de saison, l’Olympique Lyonnais a rencontré certains problèmes avec notamment les pépins physiques de Loïs Openda. Souhaitant recruter un avant-centre, le club rhodanien (…)",
+    "link": "https://www.footmercato.net/a2709756880401863908-lol-fonce-sur-lun-des-meilleurs-buteurs-de-liga",
+    "source_url": "https://www.footmercato.net/a2709756880401863908-lol-fonce-sur-lun-des-meilleurs-buteurs-de-liga",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=877f290ff8018a0f",
+    "published": "2026-12-23T18:01:48+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine480828.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine480828.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "27accf4ae9b40d1a",
+    "title": "Barça : Luis Enrique aurait pu faire son retour",
+    "summary": "Avant de prendre les commandes du Paris Saint-Germain à l’été 2023, Luis Enrique aurait pu retrouver le banc du FC Barcelone. Présent ce mercredi à Gavà, en Catalogne, à l’occasion de la présentation (…)",
+    "summary_short": "Avant de prendre les commandes du Paris Saint-Germain à l’été 2023, Luis Enrique aurait pu retrouver le banc du FC Barcelone. Présent ce mercredi à Gavà, en Catalogne, à l’occasion de la présentation (…)",
+    "content": "Avant de prendre les commandes du Paris Saint-Germain à l’été 2023, Luis Enrique aurait pu retrouver le banc du FC Barcelone. Présent ce mercredi à Gavà, en Catalogne, à l’occasion de la présentation (…)",
+    "paragraphs": [
+      "Avant de prendre les commandes du Paris Saint-Germain à l’été 2023, Luis Enrique aurait pu retrouver le banc du FC Barcelone. Présent ce mercredi à Gavà, en Catalogne, à l’occasion de la présentation (…)"
+    ],
+    "key_points": [
+      "Avant de prendre les commandes du Paris Saint-Germain à l’été 2023, Luis Enrique aurait pu retrouver le banc du FC Barcelone.",
+      "Présent ce mercredi à Gavà, en Catalogne, à l’occasion de la présentation (…)"
+    ],
+    "telegram_summary": "Avant de prendre les commandes du Paris Saint-Germain à l’été 2023, Luis Enrique aurait pu retrouver le banc du FC Barcelone. Présent ce mercredi à Gavà, en Catalogne, à l’occasion de la présentation (…)",
+    "link": "https://www.footmercato.net/a1387122565541077193-barca-luis-enrique-aurait-pu-faire-son-retour",
+    "source_url": "https://www.footmercato.net/a1387122565541077193-barca-luis-enrique-aurait-pu-faire-son-retour",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=27accf4ae9b40d1a",
+    "published": "2026-12-23T17:49:53+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-psg-2024.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique-psg-2024.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "ff6958663f572eea",
+    "title": "Who is in Ballon d'Or contention at halfway point?",
+    "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+    "summary_short": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+    "content": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+    "paragraphs": [
+      "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders."
+    ],
+    "key_points": [
+      "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or."
+    ],
+    "telegram_summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff6958663f572eea",
+    "published": "2026-12-23T17:45:27+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "63cecfaa8ff9ca02",
@@ -614,7 +672,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -675,13 +733,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "bebefb00815c6256",
+    "title": "Mercato Arsenal : Declan Rice, Jurriën Timber et Piero Hincapié ont prolongé, Mikel Arteta annonce qu'il y en aura d'autres !",
+    "summary": "Arsenal a entamé une vague de prolongations de contrat avec Declan Rice, Jurriën Timber et Piero Hincapié.",
+    "summary_short": "Arsenal a entamé une vague de prolongations de contrat avec Declan Rice, Jurriën Timber et Piero Hincapié.",
+    "content": "Arsenal a entamé une vague de prolongations de contrat avec Declan Rice, Jurriën Timber et Piero Hincapié.",
+    "paragraphs": [
+      "Arsenal a entamé une vague de prolongations de contrat avec Declan Rice, Jurriën Timber et Piero Hincapié."
+    ],
+    "key_points": [
+      "Arsenal a entamé une vague de prolongations de contrat avec Declan Rice, Jurriën Timber et Piero Hincapié."
+    ],
+    "telegram_summary": "Arsenal a entamé une vague de prolongations de contrat avec Declan Rice, Jurriën Timber et Piero Hincapié.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-arsenal-declan-rice-jurrien-timber-et-piero-hincapie-ont-prolonge-mikel-arteta-annonce-qu-il-y-en-aura-d-autres-550081.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-arsenal-declan-rice-jurrien-timber-et-piero-hincapie-ont-prolonge-mikel-arteta-annonce-qu-il-y-en-aura-d-autres-550081.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bebefb00815c6256",
+    "published": "2026-12-23T17:15:00+00:00",
+    "image": "https://s1.dmcdn.net/v/i1tew1hB0D2_fF9qW/x1080",
+    "source_image": "https://s1.dmcdn.net/v/i1tew1hB0D2_fF9qW/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "2168f030bdcb0aae",
@@ -732,7 +824,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -901,7 +993,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1100,7 +1192,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1192,7 +1284,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1496,7 +1588,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1692,7 +1784,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1749,7 +1841,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1977,47 +2069,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T17:40:25.681915+00:00"
+      "checked_at": "2026-12-23T18:10:48.557092+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "48db93dc763da2a0",
-    "title": "Manchester City : des ailes coupées",
-    "summary": "Toujours aussi prolifique, Erling Haaland masque de moins en moins la perte de qualité offensive de Manchester City. Malgré des investis...",
-    "summary_short": "Toujours aussi prolifique, Erling Haaland masque de moins en moins la perte de qualité offensive de Manchester City. Malgré des investis...",
-    "content": "Toujours aussi prolifique, Erling Haaland masque de moins en moins la perte de qualité offensive de Manchester City. Malgré des investis...",
-    "paragraphs": [
-      "Toujours aussi prolifique, Erling Haaland masque de moins en moins la perte de qualité offensive de Manchester City. Malgré des investis..."
-    ],
-    "key_points": [
-      "Toujours aussi prolifique, Erling Haaland masque de moins en moins la perte de qualité offensive de Manchester City."
-    ],
-    "telegram_summary": "Toujours aussi prolifique, Erling Haaland masque de moins en moins la perte de qualité offensive de Manchester City. Malgré des investis...",
-    "link": "https://m.maxifoot.fr/football/article-66953.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66953.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=48db93dc763da2a0",
-    "published": "2026-12-23T14:07:49+00:00",
-    "image": "https://photo.maxifoot.fr/manchest-city-haland-211.jpg",
-    "source_image": "https://photo.maxifoot.fr/manchest-city-haland-211.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "7644bc5caab4f15c",
@@ -2121,41 +2179,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1ca7c6ad457b8c09",
-    "title": "Karim Adeyemi devrait encore coûter cher au FC Barcelone",
-    "summary": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
-    "summary_short": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
-    "content": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
-    "paragraphs": [
-      "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)"
-    ],
-    "key_points": [
-      "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€.",
-      "S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)"
-    ],
-    "telegram_summary": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
-    "link": "https://www.footmercato.net/a8143996680318483664-karim-adeyemi-devrait-encore-couter-cher-au-fc-barcelone",
-    "source_url": "https://www.footmercato.net/a8143996680318483664-karim-adeyemi-devrait-encore-couter-cher-au-fc-barcelone",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ca7c6ad457b8c09",
-    "published": "2026-12-23T13:44:30+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad222fe851f3.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad222fe851f3.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "3854b419cadb7ea5",
