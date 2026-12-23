@@ -1,5 +1,40 @@
 [
   {
+    "slug": "c2a383e3229c7afa",
+    "title": "Luis Enrique répond aux attaques répétées de José Mourinho contre le Barça",
+    "summary": "Premier du classement de Liga avec huit points d’avance sur le Real Madrid, le FC Barcelone est régulièrement attaqué dans les médias par José Mourinho. Le coach merengue ne cesse de faire référence (…)",
+    "summary_short": "Premier du classement de Liga avec huit points d’avance sur le Real Madrid, le FC Barcelone est régulièrement attaqué dans les médias par José Mourinho. Le coach merengue ne cesse de faire référence (…)",
+    "content": "Premier du classement de Liga avec huit points d’avance sur le Real Madrid, le FC Barcelone est régulièrement attaqué dans les médias par José Mourinho. Le coach merengue ne cesse de faire référence (…)",
+    "paragraphs": [
+      "Premier du classement de Liga avec huit points d’avance sur le Real Madrid, le FC Barcelone est régulièrement attaqué dans les médias par José Mourinho. Le coach merengue ne cesse de faire référence (…)"
+    ],
+    "key_points": [
+      "Premier du classement de Liga avec huit points d’avance sur le Real Madrid, le FC Barcelone est régulièrement attaqué dans les médias par José Mourinho.",
+      "Le coach merengue ne cesse de faire référence (…)"
+    ],
+    "telegram_summary": "Premier du classement de Liga avec huit points d’avance sur le Real Madrid, le FC Barcelone est régulièrement attaqué dans les médias par José Mourinho. Le coach merengue ne cesse de faire référence (…)",
+    "link": "https://www.footmercato.net/a689732250908696252-luis-enrique-repond-aux-attaques-repetees-de-jose-mourinho-contre-le-barca",
+    "source_url": "https://www.footmercato.net/a689732250908696252-luis-enrique-repond-aux-attaques-repetees-de-jose-mourinho-contre-le-barca",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c2a383e3229c7afa",
+    "published": "2026-12-23T16:16:54+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine782601-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosnine782601-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "3d1cddbe702cffae",
     "title": "Chelsea : Xabi Alonso commence à en avoir marre",
     "summary": "Face à l’irrégularité de son Chelsea, Xabi Alonso a tapé du poing sur la table en conférence de presse. Il met ses joueurs devant leurs responsabilités.Chelsea espérait mettre fin à son instabilité (…)",
@@ -52,7 +87,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -110,7 +145,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -173,7 +208,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -248,67 +283,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "6555b945daefbb46",
-    "title": "Mercato Arsenal : Hincapié déjà prolongé (off.)",
-    "summary": "Définitivement recruté par Arsenal pour 40 millions d'euros l'été dernier suite à son prêt en provenance du Bayer Leverkusen, Piero ......",
-    "summary_short": "Définitivement recruté par Arsenal pour 40 millions d'euros l'été dernier suite à son prêt en provenance du Bayer Leverkusen, Piero ......",
-    "content": "Définitivement recruté par Arsenal pour 40 millions d'euros l'été dernier suite à son prêt en provenance du Bayer Leverkusen, Piero ......",
-    "paragraphs": [
-      "Définitivement recruté par Arsenal pour 40 millions d'euros l'été dernier suite à son prêt en provenance du Bayer Leverkusen, Piero ......"
-    ],
-    "key_points": [
-      "Définitivement recruté par Arsenal pour 40 millions d'euros l'été dernier suite à son prêt en provenance du Bayer Leverkusen, Piero ......"
-    ],
-    "telegram_summary": "Définitivement recruté par Arsenal pour 40 millions d'euros l'été dernier suite à son prêt en provenance du Bayer Leverkusen, Piero ......",
-    "link": "https://www.maxifoot.fr/arsenal/hincapie-deja-prolonge-off-foot-470149.htm",
-    "source_url": "https://www.maxifoot.fr/arsenal/hincapie-deja-prolonge-off-foot-470149.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6555b945daefbb46",
-    "published": "2026-12-23T12:32:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470149.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470149.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50865819",
-      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-      "published": "2026-12-23T15:42:39Z",
-      "score": 0.222,
-      "matched_terms": [
-        "arsenal",
-        "hincapie"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal"
-      ],
-      "athletes": [
-        "Piero Hincapié"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
-    },
-    "quality_sources": [
-      "Maxifoot",
-      "ESPN"
-    ],
-    "quality_score": 86
   },
   {
     "slug": "82ff503eb32013b7",
@@ -399,7 +373,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -537,7 +511,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -614,6 +588,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "ec5f4b75403a5dd2",
+    "title": "Strasbourg : l'aventure à Chelsea tourne à la catastrophe pour Barco, vers un retour en Alsace cet hiver ?",
+    "summary": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
+    "summary_short": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
+    "content": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
+    "paragraphs": [
+      "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA."
+    ],
+    "key_points": [
+      "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA."
+    ],
+    "telegram_summary": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
+    "link": "https://www.onzemondial.com/ligue-1/strasbourg-laventure-a-chelsea-tourne-a-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver-1017043",
+    "source_url": "https://www.onzemondial.com/ligue-1/strasbourg-laventure-a-chelsea-tourne-a-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver-1017043",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec5f4b75403a5dd2",
+    "published": "2026-12-23T16:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017043/413039/1200-L-strasbourg-l-aventure-chelsea-tourne-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017043/413039/1200-L-strasbourg-l-aventure-chelsea-tourne-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c2bee55563a2aded",
@@ -802,7 +810,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1106,7 +1114,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1302,7 +1310,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1359,7 +1367,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1587,7 +1595,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1988,7 +1996,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2254,7 +2262,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:10:33.905976+00:00"
+      "checked_at": "2026-12-23T16:30:27.982955+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2365,39 +2373,5 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "997ba74d6aaecbf7",
-    "title": "Ex-midfielder Barton in prison for Christmas as bail refused",
-    "summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-    "summary_short": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-    "content": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-    "paragraphs": [
-      "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent."
-    ],
-    "key_points": [
-      "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent."
-    ],
-    "telegram_summary": "The 44-year-old is due to stand trial next year accused of causing grievous bodily harm with intent.",
-    "link": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/news/articles/cmn88je29wv5o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=997ba74d6aaecbf7",
-    "published": "2026-12-23T11:26:55+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/970e/live/eb1b6af0-326e-11f1-a16a-396ab9b34017.png",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
