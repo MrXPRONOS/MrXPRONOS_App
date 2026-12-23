@@ -87,7 +87,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -145,7 +145,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -208,7 +208,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -317,69 +317,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "63520c5fc8073cfe",
-    "title": "Piero Hincapié prolonge à Arsenal",
-    "summary": "Prêté la saison dernière par le Bayer Leverkusen avant de voir sa clause libératoire levée cet été, Piero Hincapié (24 ans) a coûté 40 millions d’euros à Arsenal. Sous contrat jusqu’en juin 2031 avec (…)",
-    "summary_short": "Prêté la saison dernière par le Bayer Leverkusen avant de voir sa clause libératoire levée cet été, Piero Hincapié (24 ans) a coûté 40 millions d’euros à Arsenal. Sous contrat jusqu’en juin 2031 avec (…)",
-    "content": "Prêté la saison dernière par le Bayer Leverkusen avant de voir sa clause libératoire levée cet été, Piero Hincapié (24 ans) a coûté 40 millions d’euros à Arsenal. Sous contrat jusqu’en juin 2031 avec (…)",
-    "paragraphs": [
-      "Prêté la saison dernière par le Bayer Leverkusen avant de voir sa clause libératoire levée cet été, Piero Hincapié (24 ans) a coûté 40 millions d’euros à Arsenal. Sous contrat jusqu’en juin 2031 avec (…)"
-    ],
-    "key_points": [
-      "Prêté la saison dernière par le Bayer Leverkusen avant de voir sa clause libératoire levée cet été, Piero Hincapié (24 ans) a coûté 40 millions d’euros à Arsenal.",
-      "Sous contrat jusqu’en juin 2031 avec (…)"
-    ],
-    "telegram_summary": "Prêté la saison dernière par le Bayer Leverkusen avant de voir sa clause libératoire levée cet été, Piero Hincapié (24 ans) a coûté 40 millions d’euros à Arsenal. Sous contrat jusqu’en juin 2031 avec (…)",
-    "link": "https://www.footmercato.net/a4185421674140841892-piero-hincapie-prolonge-a-arsenal",
-    "source_url": "https://www.footmercato.net/a4185421674140841892-piero-hincapie-prolonge-a-arsenal",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=63520c5fc8073cfe",
-    "published": "2026-12-23T12:18:59+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/piero-hincapie-2627.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/piero-hincapie-2627.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50865819",
-      "url": "https://www.espn.com/soccer/story/_/id/50865819/piero-hincapie-arsenal-contract",
-      "published": "2026-12-23T15:42:39Z",
-      "score": 0.375,
-      "matched_terms": [
-        "arsenal",
-        "hincapie",
-        "piero"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Arsenal"
-      ],
-      "athletes": [
-        "Piero Hincapié"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "fe3d0fdfbd71bfe7",
@@ -511,7 +448,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -588,6 +525,139 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "2da0897398c74723",
+    "title": "Un ancien joueur de Rennes placé en coma artificiel après un arrêt cardiaque",
+    "summary": "Ancien latéral gauche de 33 ans, Afonso Figueiredo a mis fin à sa carrière en 2023 après une dernière pige à Penafiel. Passé en France entre 2016 et 2018, il avait disputé 10 matchs avec l’équipe (…)",
+    "summary_short": "Ancien latéral gauche de 33 ans, Afonso Figueiredo a mis fin à sa carrière en 2023 après une dernière pige à Penafiel. Passé en France entre 2016 et 2018, il avait disputé 10 matchs avec l’équipe (…)",
+    "content": "Ancien latéral gauche de 33 ans, Afonso Figueiredo a mis fin à sa carrière en 2023 après une dernière pige à Penafiel. Passé en France entre 2016 et 2018, il avait disputé 10 matchs avec l’équipe (…)",
+    "paragraphs": [
+      "Ancien latéral gauche de 33 ans, Afonso Figueiredo a mis fin à sa carrière en 2023 après une dernière pige à Penafiel. Passé en France entre 2016 et 2018, il avait disputé 10 matchs avec l’équipe (…)"
+    ],
+    "key_points": [
+      "Ancien latéral gauche de 33 ans, Afonso Figueiredo a mis fin à sa carrière en 2023 après une dernière pige à Penafiel.",
+      "Passé en France entre 2016 et 2018, il avait disputé 10 matchs avec l’équipe (…)"
+    ],
+    "telegram_summary": "Ancien latéral gauche de 33 ans, Afonso Figueiredo a mis fin à sa carrière en 2023 après une dernière pige à Penafiel. Passé en France entre 2016 et 2018, il avait disputé 10 matchs avec l’équipe (…)",
+    "link": "https://www.footmercato.net/a4445462504550016563-un-ancien-joueur-de-rennes-place-en-coma-artificiel-apres-un-arret-cardiaque",
+    "source_url": "https://www.footmercato.net/a4445462504550016563-un-ancien-joueur-de-rennes-place-en-coma-artificiel-apres-un-arret-cardiaque",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2da0897398c74723",
+    "published": "2026-12-23T16:34:52+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo480445.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo480445.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "84fed8fe5c245700",
+    "title": "Real Madrid : pourquoi Militão ne devrait pas quitter le club cet hiver ?",
+    "summary": "Annoncé sur le départ, Eder Militão ne devrait pas bouger de la capitale espagnole de sitôt.",
+    "summary_short": "Annoncé sur le départ, Eder Militão ne devrait pas bouger de la capitale espagnole de sitôt.",
+    "content": "Annoncé sur le départ, Eder Militão ne devrait pas bouger de la capitale espagnole de sitôt.",
+    "paragraphs": [
+      "Annoncé sur le départ, Eder Militão ne devrait pas bouger de la capitale espagnole de sitôt."
+    ],
+    "key_points": [
+      "Annoncé sur le départ, Eder Militão ne devrait pas bouger de la capitale espagnole de sitôt."
+    ],
+    "telegram_summary": "Annoncé sur le départ, Eder Militão ne devrait pas bouger de la capitale espagnole de sitôt.",
+    "link": "https://www.onzemondial.com/liga/real-madrid-pourquoi-militao-ne-devrait-pas-quitter-le-club-cet-hiver-1017053",
+    "source_url": "https://www.onzemondial.com/liga/real-madrid-pourquoi-militao-ne-devrait-pas-quitter-le-club-cet-hiver-1017053",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=84fed8fe5c245700",
+    "published": "2026-12-23T16:33:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017053/413041/1200-L-real-madrid-pourquoi-milito-ne-devrait-pas-quitter-le-club-cet-hiver.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017053/413041/1200-L-real-madrid-pourquoi-milito-ne-devrait-pas-quitter-le-club-cet-hiver.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50841349",
+      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
+      "published": "2026-12-20T22:05:24Z",
+      "score": 0.222,
+      "matched_terms": [
+        "madrid",
+        "real"
+      ],
+      "topics": [],
+      "teams": [
+        "Deportivo",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Eduardo Camavinga",
+        "Jude Bellingham",
+        "Kylian Mbappé",
+        "Marc Casadó",
+        "Yan Diomande"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "7e1e157d3837bc02",
+    "title": "Oxford given January transfer fee restriction",
+    "summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+    "summary_short": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+    "content": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+    "paragraphs": [
+      "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January."
+    ],
+    "key_points": [
+      "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January."
+    ],
+    "telegram_summary": "Oxford United are given a transfer restriction by the English Football League (EFL) that will prevent them from paying fees for new signings in January.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwzdd19mz66vo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e1e157d3837bc02",
+    "published": "2026-12-23T16:07:33+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ae0/live/77478de0-fee5-11f1-9f6b-0f12987c0a22.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "ec5f4b75403a5dd2",
@@ -720,11 +790,39 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50867300",
+      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
+      "published": "2026-12-23T16:36:54Z",
+      "score": 0.3,
+      "matched_terms": [
+        "arsenal",
+        "arteta",
+        "saka"
+      ],
+      "topics": [],
+      "teams": [
+        "Arsenal",
+        "England"
+      ],
+      "athletes": [
+        "Bukayo Saka"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "UEFA Nations League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
+    },
     "quality_sources": [
-      "BBC Sport"
+      "BBC Sport",
+      "ESPN"
     ],
-    "quality_score": 85
+    "quality_score": 93
   },
   {
     "slug": "8d9f5088b35a04a1",
@@ -810,7 +908,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1114,7 +1212,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1310,7 +1408,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1367,7 +1465,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1595,7 +1693,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1996,7 +2094,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2262,7 +2360,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T16:30:27.982955+00:00"
+      "checked_at": "2026-12-23T16:43:11.372008+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2303,75 +2401,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "fc3598f0427f3b0e",
-    "title": "Hommage : quand Clint Eastwood donnait le coup d’envoi d’un match de Ligue 1",
-    "summary": "La légende du cinéma américain Clint Eastwood est partie ce mercredi 23 décembre. L'occasion de revenir sur un moment très particulier, à Gerland.",
-    "summary_short": "La légende du cinéma américain Clint Eastwood est partie ce mercredi 23 décembre. L'occasion de revenir sur un moment très particulier, à Gerland.",
-    "content": "La légende du cinéma américain Clint Eastwood est partie ce mercredi 23 décembre. L'occasion de revenir sur un moment très particulier, à Gerland.",
-    "paragraphs": [
-      "La légende du cinéma américain Clint Eastwood est partie ce mercredi 23 décembre. L'occasion de revenir sur un moment très particulier, à Gerland."
-    ],
-    "key_points": [
-      "La légende du cinéma américain Clint Eastwood est partie ce mercredi 23 décembre.",
-      "L'occasion de revenir sur un moment très particulier, à Gerland."
-    ],
-    "telegram_summary": "La légende du cinéma américain Clint Eastwood est partie ce mercredi 23 décembre. L'occasion de revenir sur un moment très particulier, à Gerland.",
-    "link": "https://www.onzemondial.com/ligue-1/hommage-quand-clint-eastwood-donnait-le-coup-denvoi-dun-match-de-ligue-1-1017062",
-    "source_url": "https://www.onzemondial.com/ligue-1/hommage-quand-clint-eastwood-donnait-le-coup-denvoi-dun-match-de-ligue-1-1017062",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fc3598f0427f3b0e",
-    "published": "2026-12-23T12:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017062/413043/1200-L-hommage-quand-clint-eastwood-donnait-le-coup-denvoi-dun-match-de-ligue-1.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017062/413043/1200-L-hommage-quand-clint-eastwood-donnait-le-coup-denvoi-dun-match-de-ligue-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "38534bc2d577d24e",
-    "title": "Concarneau - PSG : le lieu du match enfin dévoilé !",
-    "summary": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
-    "summary_short": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
-    "content": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
-    "paragraphs": [
-      "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h)."
-    ],
-    "key_points": [
-      "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France.",
-      "Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h)."
-    ],
-    "telegram_summary": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
-    "link": "https://www.onzemondial.com/coupe-de-france/concarneau-psg-le-lieu-du-match-enfin-devoile-1017067",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/concarneau-psg-le-lieu-du-match-enfin-devoile-1017067",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38534bc2d577d24e",
-    "published": "2026-12-23T11:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017067/413044/1200-L-concarneau-psg-le-lieu-du-match-enfin-dvoil.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017067/413044/1200-L-concarneau-psg-le-lieu-du-match-enfin-dvoil.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
