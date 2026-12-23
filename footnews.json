@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -293,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -370,6 +370,41 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "a933eab2e499d89f",
+    "title": "OM : Genesio veut absolument garder Hojbjerg, la stat' qui lui donne raison",
+    "summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a déjà révélé qu'il souhaitait absolument garder Pierre-Emile Hojbjerg cet hiver. Une statistique donne raison à cette volonté farouche.",
+    "summary_short": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a déjà révélé qu'il souhaitait absolument garder Pierre-Emile Hojbjerg cet hiver. Une statistique donne raison à cette volonté farouche.",
+    "content": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a déjà révélé qu'il souhaitait absolument garder Pierre-Emile Hojbjerg cet hiver. Une statistique donne raison à cette volonté farouche.",
+    "paragraphs": [
+      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a déjà révélé qu'il souhaitait absolument garder Pierre-Emile Hojbjerg cet hiver. Une statistique donne raison à cette volonté farouche."
+    ],
+    "key_points": [
+      "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a déjà révélé qu'il souhaitait absolument garder Pierre-Emile Hojbjerg cet hiver.",
+      "Une statistique donne raison à cette volonté farouche."
+    ],
+    "telegram_summary": "Bruno Genesio, l'entraîneur de l'Olympique de Marseille, a déjà révélé qu'il souhaitait absolument garder Pierre-Emile Hojbjerg cet hiver. Une statistique donne raison à cette volonté farouche.",
+    "link": "https://www.onzemondial.com/transferts/om-genesio-veut-absolument-garder-hojbjerg-la-stat-qui-lui-donne-raison-1016950",
+    "source_url": "https://www.onzemondial.com/transferts/om-genesio-veut-absolument-garder-hojbjerg-la-stat-qui-lui-donne-raison-1016950",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a933eab2e499d89f",
+    "published": "2026-12-23T05:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016950/413017/1200-L-om-genesio-veut-absolument-garder-hojbjerg-la-performance-folle-qui-lui-donne-raison.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016950/413017/1200-L-om-genesio-veut-absolument-garder-hojbjerg-la-performance-folle-qui-lui-donne-raison.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "5931be2f2e825b02",
@@ -600,7 +635,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -905,7 +940,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1206,7 +1241,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1271,7 +1306,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1537,7 +1572,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1739,7 +1774,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2044,7 +2079,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2108,7 +2143,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2274,7 +2309,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2334,7 +2369,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:10:21.435789+00:00"
+      "checked_at": "2026-12-23T05:40:29.082352+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2373,39 +2408,5 @@
       "So Foot"
     ],
     "quality_score": 77
-  },
-  {
-    "slug": "c1b7f5f785212905",
-    "title": "Coupe de France : Une affiche des 16es de finale décalée (officiel)",
-    "summary": "La rencontre comptant pour les 16es de finale de la Coupe de France entre le Nîmes Olympique et le MHSC a été décalée.",
-    "summary_short": "La rencontre comptant pour les 16es de finale de la Coupe de France entre le Nîmes Olympique et le MHSC a été décalée.",
-    "content": "La rencontre comptant pour les 16es de finale de la Coupe de France entre le Nîmes Olympique et le MHSC a été décalée.",
-    "paragraphs": [
-      "La rencontre comptant pour les 16es de finale de la Coupe de France entre le Nîmes Olympique et le MHSC a été décalée."
-    ],
-    "key_points": [
-      "La rencontre comptant pour les 16es de finale de la Coupe de France entre le Nîmes Olympique et le MHSC a été décalée."
-    ],
-    "telegram_summary": "La rencontre comptant pour les 16es de finale de la Coupe de France entre le Nîmes Olympique et le MHSC a été décalée.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-une-affiche-des-16es-de-finale-decalee-officiel-549990.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-une-affiche-des-16es-de-finale-decalee-officiel-549990.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1b7f5f785212905",
-    "published": "2026-12-22T18:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240122142017-2215.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
