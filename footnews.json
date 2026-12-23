@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -293,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -370,6 +370,102 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "c120e6ccc6d3c9a2",
+    "title": "PSG : les frères Kvaratskhelia réunis, un possible obstacle nommé Luis Enrique ?",
+    "summary": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
+    "summary_short": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
+    "content": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
+    "paragraphs": [
+      "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur."
+    ],
+    "key_points": [
+      "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur."
+    ],
+    "telegram_summary": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-les-freres-kvaratskhelia-reunis-un-possible-obstacle-nomme-luis-enrique-1016895",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-les-freres-kvaratskhelia-reunis-un-possible-obstacle-nomme-luis-enrique-1016895",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c120e6ccc6d3c9a2",
+    "published": "2026-12-23T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016895/413005/1200-L-psg-les-frres-kvaratskhelia-runis-un-possible-obstacle-nomm-luis-enrique.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016895/413005/1200-L-psg-les-frres-kvaratskhelia-runis-un-possible-obstacle-nomm-luis-enrique.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50584788",
+      "url": "https://www.espn.com/soccer/story/_/id/50584788/psg-luis-enrique-injuries-desire-doue-khvicha-kvaratskhelia",
+      "published": "2026-11-24T19:21:12Z",
+      "score": 0.231,
+      "matched_terms": [
+        "enrique",
+        "kvaratskhelia",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [
+        "Désiré Doué",
+        "Khvicha Kvaratskhelia"
+      ],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "271e01a3728848ba",
+    "title": "Programme TV Foot : Les matchs du jour à la télévision (23/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-23-12-2026-550013.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-programme-tv-foot-les-matchs-du-jour-a-la-television-23-12-2026-550013.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=271e01a3728848ba",
+    "published": "2026-12-23T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "a933eab2e499d89f",
@@ -635,7 +731,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -940,7 +1036,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1241,7 +1337,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1306,7 +1402,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1572,7 +1668,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1774,7 +1870,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2079,7 +2175,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2143,7 +2239,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2309,104 +2405,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
+      "checked_at": "2026-12-23T06:10:38.229593+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "0efbb109aba9593c",
-    "title": "Mercato : Vinicius Jr a un énorme rêve après le Real Madrid",
-    "summary": "Vinicius Jr n'a pas caché qu'il avait un gros rêve une fois son aventure au Real Madrid terminée. L'international brésilien s'est confié comme jamais et n'a pas manié la langue de bois.",
-    "summary_short": "Vinicius Jr n'a pas caché qu'il avait un gros rêve une fois son aventure au Real Madrid terminée. L'international brésilien s'est confié comme jamais et n'a pas manié la langue de bois.",
-    "content": "Vinicius Jr n'a pas caché qu'il avait un gros rêve une fois son aventure au Real Madrid terminée. L'international brésilien s'est confié comme jamais et n'a pas manié la langue de bois.",
-    "paragraphs": [
-      "Vinicius Jr n'a pas caché qu'il avait un gros rêve une fois son aventure au Real Madrid terminée. L'international brésilien s'est confié comme jamais et n'a pas manié la langue de bois."
-    ],
-    "key_points": [
-      "Vinicius Jr n'a pas caché qu'il avait un gros rêve une fois son aventure au Real Madrid terminée.",
-      "L'international brésilien s'est confié comme jamais et n'a pas manié la langue de bois."
-    ],
-    "telegram_summary": "Vinicius Jr n'a pas caché qu'il avait un gros rêve une fois son aventure au Real Madrid terminée. L'international brésilien s'est confié comme jamais et n'a pas manié la langue de bois.",
-    "link": "https://www.onzemondial.com/transferts/mercato-vinicius-jr-a-un-enorme-reve-apres-le-real-madrid-1016975",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-vinicius-jr-a-un-enorme-reve-apres-le-real-madrid-1016975",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0efbb109aba9593c",
-    "published": "2026-12-22T18:27:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016975/413023/1200-L-mercato-vinicius-jr-a-un-norme-rve-aprs-le-real-madrid.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016975/413023/1200-L-mercato-vinicius-jr-a-un-norme-rve-aprs-le-real-madrid.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773957",
-      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-      "published": "2026-12-13T22:36:32Z",
-      "score": 0.333,
-      "matched_terms": [
-        "madrid",
-        "real",
-        "vinicius"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-23T05:40:29.082352+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "fb8d9b1de54d8efe",
-    "title": "Coupe de France : le seizième de finale entre l’US Endoume et l’Olympique lyonnais se jouera au stade Francis-Turcan de Martigues",
-    "summary": "Malpassé, Vélodrome ou Martigues ?",
-    "summary_short": "Malpassé, Vélodrome ou Martigues ?",
-    "content": "Malpassé, Vélodrome ou Martigues ?",
-    "paragraphs": [
-      "Malpassé, Vélodrome ou Martigues ?"
-    ],
-    "key_points": [],
-    "telegram_summary": "Malpassé, Vélodrome ou Martigues ?",
-    "link": "https://www.sofoot.com/breves/coupe-de-france-le-seizieme-de-finale-entre-lus-endoume-et-lolympique-lyonnais-se-jouera-au-stade-francis-turcan-de-martigues",
-    "source_url": "https://www.sofoot.com/breves/coupe-de-france-le-seizieme-de-finale-entre-lus-endoume-et-lolympique-lyonnais-se-jouera-au-stade-francis-turcan-de-martigues",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb8d9b1de54d8efe",
-    "published": "2026-12-22T18:26:58+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22192551/ICONSPORT_373563_0004-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22192551/ICONSPORT_373563_0004-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   }
 ]
