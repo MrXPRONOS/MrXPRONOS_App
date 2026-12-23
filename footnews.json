@@ -1,5 +1,68 @@
 [
   {
+    "slug": "e8326bcb9bddb1e6",
+    "title": "Mercato PSG : Le RB Leipzig fixe un prix démentiel pour Antonio Nusa",
+    "summary": "Le RB Leipzig a fixé le prix de départ d'Antonio Nusa à 120 millions d'euros.",
+    "summary_short": "Le RB Leipzig a fixé le prix de départ d'Antonio Nusa à 120 millions d'euros.",
+    "content": "Le RB Leipzig a fixé le prix de départ d'Antonio Nusa à 120 millions d'euros.",
+    "paragraphs": [
+      "Le RB Leipzig a fixé le prix de départ d'Antonio Nusa à 120 millions d'euros."
+    ],
+    "key_points": [
+      "Le RB Leipzig a fixé le prix de départ d'Antonio Nusa à 120 millions d'euros."
+    ],
+    "telegram_summary": "Le RB Leipzig a fixé le prix de départ d'Antonio Nusa à 120 millions d'euros.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-rb-leipzig-fixe-un-prix-dementiel-pour-antonio-nusa-550054.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-rb-leipzig-fixe-un-prix-dementiel-pour-antonio-nusa-550054.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e8326bcb9bddb1e6",
+    "published": "2026-12-23T13:35:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224422-5902.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124224422-5902.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50740699",
+      "url": "https://www.espn.com/soccer/story/_/id/50740699/antonio-nusa-rb-leipzig-arsenal",
+      "published": "2026-12-10T15:01:33Z",
+      "score": 0.231,
+      "matched_terms": [
+        "antonio",
+        "leipzig",
+        "nusa"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "RB Leipzig"
+      ],
+      "athletes": [
+        "Antonio Nusa"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "bbb7461c6eaad728",
     "title": "Coupe de France : L'AS Nancy-Lorraine écrit à la FFF après son élimination controversée face à l'OL",
     "summary": "Dans un communiqué publié ce mercredi midi, l'AS Nancy-Lorraine a annoncé avoir écrit à la FFF après la fin de match controversée dimanche dernier face à l'OL, en 32es de finale de la Coupe de France.",
@@ -120,7 +183,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -217,7 +280,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -280,7 +343,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -408,7 +471,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -580,7 +643,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -657,6 +720,339 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "11ea4f470ac9e28c",
+    "title": "PSG : Luis Enrique juge la concurrence en Ligue des champions",
+    "summary": "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne. Présent en Espagne à l’occasion (…)",
+    "summary_short": "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne. Présent en Espagne à l’occasion (…)",
+    "content": "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne. Présent en Espagne à l’occasion (…)",
+    "paragraphs": [
+      "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne. Présent en Espagne à l’occasion (…)"
+    ],
+    "key_points": [
+      "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne.",
+      "Présent en Espagne à l’occasion (…)"
+    ],
+    "telegram_summary": "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne. Présent en Espagne à l’occasion (…)",
+    "link": "https://www.footmercato.net/a3119647290615065234-psg-luis-enrique-juge-la-concurrence-en-ligue-des-champions",
+    "source_url": "https://www.footmercato.net/a3119647290615065234-psg-luis-enrique-juge-la-concurrence-en-ligue-des-champions",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=11ea4f470ac9e28c",
+    "published": "2026-12-23T14:08:33+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/luis-enrique3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "7644bc5caab4f15c",
+    "title": "Chelsea : le terrible double fiasco à plus de 100 M€ des Blues",
+    "summary": "Chelsea traverse une saison assez compliquée et certaines recrues vivent des situations compliquées. Deux ailiers des Blues commencent à ressembler à des catastrophes industrielles.",
+    "summary_short": "Chelsea traverse une saison assez compliquée et certaines recrues vivent des situations compliquées. Deux ailiers des Blues commencent à ressembler à des catastrophes industrielles.",
+    "content": "Chelsea traverse une saison assez compliquée et certaines recrues vivent des situations compliquées. Deux ailiers des Blues commencent à ressembler à des catastrophes industrielles. La saison de (…)",
+    "paragraphs": [
+      "Chelsea traverse une saison assez compliquée et certaines recrues vivent des situations compliquées. Deux ailiers des Blues commencent à ressembler à des catastrophes industrielles. La saison de (…)"
+    ],
+    "key_points": [
+      "Chelsea traverse une saison assez compliquée et certaines recrues vivent des situations compliquées.",
+      "Deux ailiers des Blues commencent à ressembler à des catastrophes industrielles."
+    ],
+    "telegram_summary": "Chelsea traverse une saison assez compliquée et certaines recrues vivent des situations compliquées. Deux ailiers des Blues commencent à ressembler à des catastrophes industrielles.",
+    "link": "https://www.footmercato.net/a4993968653983552185-chelsea-le-terrible-double-fiasco-a-plus-de-100-meur-des-blues",
+    "source_url": "https://www.footmercato.net/a4993968653983552185-chelsea-le-terrible-double-fiasco-a-plus-de-100-meur-des-blues",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7644bc5caab4f15c",
+    "published": "2026-12-23T14:07:38+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour796495.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour796495.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "0e30f928ab0cf151",
+    "title": "Mercato PSG : Luis Enrique fait une grosse mise au point sur un retour au Barça et clame son amour pour Paris",
+    "summary": "Dans une interview donnée à AS, Luis Enrique a dévoilé pourquoi il ne comptait pas retourner au FC Barcelone et a lâché une très belle déclaration d'amour sur le PSG.",
+    "summary_short": "Dans une interview donnée à AS, Luis Enrique a dévoilé pourquoi il ne comptait pas retourner au FC Barcelone et a lâché une très belle déclaration d'amour sur le PSG.",
+    "content": "Dans une interview donnée à AS, Luis Enrique a dévoilé pourquoi il ne comptait pas retourner au FC Barcelone et a lâché une très belle déclaration d'amour sur le PSG.",
+    "paragraphs": [
+      "Dans une interview donnée à AS, Luis Enrique a dévoilé pourquoi il ne comptait pas retourner au FC Barcelone et a lâché une très belle déclaration d'amour sur le PSG."
+    ],
+    "key_points": [
+      "Dans une interview donnée à AS, Luis Enrique a dévoilé pourquoi il ne comptait pas retourner au FC Barcelone et a lâché une très belle déclaration d'amour sur le PSG."
+    ],
+    "telegram_summary": "Dans une interview donnée à AS, Luis Enrique a dévoilé pourquoi il ne comptait pas retourner au FC Barcelone et a lâché une très belle déclaration d'amour sur le PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-fait-une-grosse-mise-au-point-sur-un-retour-au-barca-et-clame-son-amour-pour-paris-550059.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-luis-enrique-fait-une-grosse-mise-au-point-sur-un-retour-au-barca-et-clame-son-amour-pour-paris-550059.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0e30f928ab0cf151",
+    "published": "2026-12-23T14:01:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164239-2225.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164239-2225.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "1ca7c6ad457b8c09",
+    "title": "Karim Adeyemi devrait encore coûter cher au FC Barcelone",
+    "summary": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
+    "summary_short": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
+    "content": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
+    "paragraphs": [
+      "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)"
+    ],
+    "key_points": [
+      "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€.",
+      "S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)"
+    ],
+    "telegram_summary": "Karim Adeyemi donne largement satisfaction au FC Barcelone, surtout pour 22 M€. S’il n’est pas toujours titulaire, l’international allemand (13 sélections, 1 but) s’est rapidement mis au niveau après (…)",
+    "link": "https://www.footmercato.net/a8143996680318483664-karim-adeyemi-devrait-encore-couter-cher-au-fc-barcelone",
+    "source_url": "https://www.footmercato.net/a8143996680318483664-karim-adeyemi-devrait-encore-couter-cher-au-fc-barcelone",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ca7c6ad457b8c09",
+    "published": "2026-12-23T13:44:30+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad222fe851f3.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/karim-adeyemi-2627-6ad222fe851f3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "3854b419cadb7ea5",
+    "title": "PSG : Luis Enrique ne veut surtout pas croiser la route du FC Barcelone et explique pourquoi",
+    "summary": "Luis Enrique s'est exprimé dans une interview accordée à AS.",
+    "summary_short": "Luis Enrique s'est exprimé dans une interview accordée à AS.",
+    "content": "Luis Enrique s'est exprimé dans une interview accordée à AS.",
+    "paragraphs": [
+      "Luis Enrique s'est exprimé dans une interview accordée à AS."
+    ],
+    "key_points": [
+      "Luis Enrique s'est exprimé dans une interview accordée à AS."
+    ],
+    "telegram_summary": "Luis Enrique s'est exprimé dans une interview accordée à AS.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-ne-veut-surtout-pas-croiser-la-route-du-fc-barcelone-et-explique-pourquoi-550056.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-luis-enrique-ne-veut-surtout-pas-croiser-la-route-du-fc-barcelone-et-explique-pourquoi-550056.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3854b419cadb7ea5",
+    "published": "2026-12-23T13:44:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164230-6803.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164230-6803.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "94f91d91b5a5cc06",
+    "title": "Coupe de France : La FFF rend son verdict après le recours du Red Star FC, le dernier qualifié pour les 16es de finale est connu",
+    "summary": "Ce mercredi 23 décembre, la FFF s'est prononcée après le recours du Red Star FC et a donné raison au Clermont Foot 63.",
+    "summary_short": "Ce mercredi 23 décembre, la FFF s'est prononcée après le recours du Red Star FC et a donné raison au Clermont Foot 63.",
+    "content": "Ce mercredi 23 décembre, la FFF s'est prononcée après le recours du Red Star FC et a donné raison au Clermont Foot 63.",
+    "paragraphs": [
+      "Ce mercredi 23 décembre, la FFF s'est prononcée après le recours du Red Star FC et a donné raison au Clermont Foot 63."
+    ],
+    "key_points": [
+      "Ce mercredi 23 décembre, la FFF s'est prononcée après le recours du Red Star FC et a donné raison au Clermont Foot 63."
+    ],
+    "telegram_summary": "Ce mercredi 23 décembre, la FFF s'est prononcée après le recours du Red Star FC et a donné raison au Clermont Foot 63.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-fff-rend-son-verdict-apres-le-recours-du-red-star-fc-le-dernier-qualifie-pour-les-16es-de-finale-est-connu-550055.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-la-fff-rend-son-verdict-apres-le-recours-du-red-star-fc-le-dernier-qualifie-pour-les-16es-de-finale-est-connu-550055.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=94f91d91b5a5cc06",
+    "published": "2026-12-23T13:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130425-9949.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130425-9949.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "41109c5d210458bd",
+    "title": "'I won't be a Grinch' - will struggling sides be able to enjoy Christmas?",
+    "summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
+    "summary_short": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
+    "content": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
+    "paragraphs": [
+      "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players."
+    ],
+    "key_points": [
+      "What does a relegation fight mean for Christmas?",
+      "Championship bosses shed light on what demands will be on their players."
+    ],
+    "telegram_summary": "What does a relegation fight mean for Christmas? Championship bosses shed light on what demands will be on their players.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwj335gmke2xo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=41109c5d210458bd",
+    "published": "2026-12-23T13:37:35+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29fa/live/266c59e0-fd42-11f1-846a-eb263a05727a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "77462bcddcecdf78",
+    "title": "Celtic to 'robustly' defend O'Neill over 'misjudged' SFA charge",
+    "summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+    "summary_short": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+    "content": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+    "paragraphs": [
+      "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts."
+    ],
+    "key_points": [
+      "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts."
+    ],
+    "telegram_summary": "Celtic will \"robustly\" defend manager Martin O'Neill against a \"misjudged\" charge for comments made following their defeat at Hearts.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6j99jmnlx8vo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=77462bcddcecdf78",
+    "published": "2026-12-23T13:33:43+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/203e/live/454169c0-fed5-11f1-83aa-1be806eb3ef7.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "fdad8668036aac81",
+    "title": "UEFA : Ceferin tend la main à la Russie ?",
+    "summary": "Le président de l'instance européenne a regretté l'exclusion totale de la Russie du football mondial, notamment poour les enfants.",
+    "summary_short": "Le président de l'instance européenne a regretté l'exclusion totale de la Russie du football mondial, notamment poour les enfants.",
+    "content": "Le président de l'instance européenne a regretté l'exclusion totale de la Russie du football mondial, notamment poour les enfants.",
+    "paragraphs": [
+      "Le président de l'instance européenne a regretté l'exclusion totale de la Russie du football mondial, notamment poour les enfants."
+    ],
+    "key_points": [
+      "Le président de l'instance européenne a regretté l'exclusion totale de la Russie du football mondial, notamment poour les enfants."
+    ],
+    "telegram_summary": "Le président de l'instance européenne a regretté l'exclusion totale de la Russie du football mondial, notamment poour les enfants.",
+    "link": "https://www.onzemondial.com/euro/uefa-ceferin-tend-la-main-a-la-russie-1017059",
+    "source_url": "https://www.onzemondial.com/euro/uefa-ceferin-tend-la-main-a-la-russie-1017059",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fdad8668036aac81",
+    "published": "2026-12-23T13:32:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017059/413042/1200-L-uefa-ceferin-tend-la-main-la-russie.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017059/413042/1200-L-uefa-ceferin-tend-la-main-la-russie.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "f46d84cc362af98e",
@@ -742,7 +1138,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1077,7 +1473,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1317,7 +1713,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1486,7 +1882,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1651,7 +2047,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1793,41 +2189,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "3e9cdd30548e7591",
-    "title": "Barça : gros coup dur pour Shane Kluivert",
-    "summary": "Décidément, Shane Kluivert n’en a pas terminé avec ses pépins physiques. Éloigné des terrains depuis le 17 octobre dernier à la suite d’une blessure contractée lors de la rencontre entre le Barça (…)",
-    "summary_short": "Décidément, Shane Kluivert n’en a pas terminé avec ses pépins physiques. Éloigné des terrains depuis le 17 octobre dernier à la suite d’une blessure contractée lors de la rencontre entre le Barça (…)",
-    "content": "Décidément, Shane Kluivert n’en a pas terminé avec ses pépins physiques. Éloigné des terrains depuis le 17 octobre dernier à la suite d’une blessure contractée lors de la rencontre entre le Barça (…)",
-    "paragraphs": [
-      "Décidément, Shane Kluivert n’en a pas terminé avec ses pépins physiques. Éloigné des terrains depuis le 17 octobre dernier à la suite d’une blessure contractée lors de la rencontre entre le Barça (…)"
-    ],
-    "key_points": [
-      "Décidément, Shane Kluivert n’en a pas terminé avec ses pépins physiques.",
-      "Éloigné des terrains depuis le 17 octobre dernier à la suite d’une blessure contractée lors de la rencontre entre le Barça (…)"
-    ],
-    "telegram_summary": "Décidément, Shane Kluivert n’en a pas terminé avec ses pépins physiques. Éloigné des terrains depuis le 17 octobre dernier à la suite d’une blessure contractée lors de la rencontre entre le Barça (…)",
-    "link": "https://www.footmercato.net/a2530578072626328763-barca-gros-coup-dur-pour-shane-kluivert",
-    "source_url": "https://www.footmercato.net/a2530578072626328763-barca-gros-coup-dur-pour-shane-kluivert",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3e9cdd30548e7591",
-    "published": "2026-12-23T10:32:07+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotoseight938399.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotoseight938399.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "dad42ce7a03b7b39",
@@ -1981,48 +2342,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
+      "checked_at": "2026-12-23T14:10:59.258583+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "28d2d4d18015ab36",
-    "title": "Bayer : Ibrahim Maza réagit à l’intérêt du PSG",
-    "summary": "Véritable révélation du Bayer Leverkusen, Ibrahim Maza suscite déjà l’intérêt de plusieurs cadors européens, parmi lesquels le Paris Saint-Germain. Annoncé dans le viseur du club de la capitale à la (…)",
-    "summary_short": "Véritable révélation du Bayer Leverkusen, Ibrahim Maza suscite déjà l’intérêt de plusieurs cadors européens, parmi lesquels le Paris Saint-Germain. Annoncé dans le viseur du club de la capitale à la (…)",
-    "content": "Véritable révélation du Bayer Leverkusen, Ibrahim Maza suscite déjà l’intérêt de plusieurs cadors européens, parmi lesquels le Paris Saint-Germain. Annoncé dans le viseur du club de la capitale à la (…)",
-    "paragraphs": [
-      "Véritable révélation du Bayer Leverkusen, Ibrahim Maza suscite déjà l’intérêt de plusieurs cadors européens, parmi lesquels le Paris Saint-Germain. Annoncé dans le viseur du club de la capitale à la (…)"
-    ],
-    "key_points": [
-      "Véritable révélation du Bayer Leverkusen, Ibrahim Maza suscite déjà l’intérêt de plusieurs cadors européens, parmi lesquels le Paris Saint-Germain.",
-      "Annoncé dans le viseur du club de la capitale à la (…)"
-    ],
-    "telegram_summary": "Véritable révélation du Bayer Leverkusen, Ibrahim Maza suscite déjà l’intérêt de plusieurs cadors européens, parmi lesquels le Paris Saint-Germain. Annoncé dans le viseur du club de la capitale à la (…)",
-    "link": "https://www.footmercato.net/a481987783029247129-bayer-ibrahim-maza-reagit-a-linteret-du-psg",
-    "source_url": "https://www.footmercato.net/a481987783029247129-bayer-ibrahim-maza-reagit-a-linteret-du-psg",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28d2d4d18015ab36",
-    "published": "2026-12-23T10:03:17+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibrahim-maza-2526-1.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ibrahim-maza-2526-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "1ae200003018f712",
@@ -2059,70 +2385,6 @@
     "quality_score": 80
   },
   {
-    "slug": "cf6a05eb251f40e0",
-    "title": "Le mercato de Manchester United tourne déjà au fiasco",
-    "summary": "Alors que Manchester United comptait sur plusieurs ventes pour financer son mercato hivernal, le dossier Joshua Zirkzee connaît un sérieux coup d’arrêt, et le Bayern Munich ne viendra pas à la (…)",
-    "summary_short": "Alors que Manchester United comptait sur plusieurs ventes pour financer son mercato hivernal, le dossier Joshua Zirkzee connaît un sérieux coup d’arrêt, et le Bayern Munich ne viendra pas à la (…)",
-    "content": "Alors que Manchester United comptait sur plusieurs ventes pour financer son mercato hivernal, le dossier Joshua Zirkzee connaît un sérieux coup d’arrêt, et le Bayern Munich ne viendra pas à la (…)",
-    "paragraphs": [
-      "Alors que Manchester United comptait sur plusieurs ventes pour financer son mercato hivernal, le dossier Joshua Zirkzee connaît un sérieux coup d’arrêt, et le Bayern Munich ne viendra pas à la (…)"
-    ],
-    "key_points": [
-      "Alors que Manchester United comptait sur plusieurs ventes pour financer son mercato hivernal, le dossier Joshua Zirkzee connaît un sérieux coup d’arrêt, et le Bayern Munich ne viendra pas à la (…)"
-    ],
-    "telegram_summary": "Alors que Manchester United comptait sur plusieurs ventes pour financer son mercato hivernal, le dossier Joshua Zirkzee connaît un sérieux coup d’arrêt, et le Bayern Munich ne viendra pas à la (…)",
-    "link": "https://www.footmercato.net/a589980908581909534-le-mercato-de-manchester-united-tourne-deja-au-fiasco",
-    "source_url": "https://www.footmercato.net/a589980908581909534-le-mercato-de-manchester-united-tourne-deja-au-fiasco",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cf6a05eb251f40e0",
-    "published": "2026-12-23T10:02:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50855812",
-      "url": "https://www.espn.com/espn/story/_/id/50855812/manchester-united-mbeumo-diallo-premier-league-relegation",
-      "published": "2026-12-22T07:48:36Z",
-      "score": 0.222,
-      "matched_terms": [
-        "manchester",
-        "united"
-      ],
-      "topics": [],
-      "teams": [
-        "Cameroon",
-        "Ivory Coast",
-        "Manchester United"
-      ],
-      "athletes": [
-        "Amad Diallo",
-        "Bryan Mbeumo",
-        "Carlos Baleba",
-        "Noussair Mazraoui"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-23T13:40:40.970408+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "ea8d84fdfdfe3af0",
     "title": "PSG : Paris prépare un maillot third en hommage à ses Ultras pour la saison 2027-2028 (photo)",
     "summary": "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…",
@@ -2149,245 +2411,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Actualité",
     "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "29f016b588fe824b",
-    "title": "OM : un talentueux défenseur de Premier League sur les tablettes, l'énorme coup tenté par Lorenzi",
-    "summary": "Alors que le mercato approche, Gréogry Lorenzi tente un énorme coup venu de Manchester United.",
-    "summary_short": "Alors que le mercato approche, Gréogry Lorenzi tente un énorme coup venu de Manchester United.",
-    "content": "Alors que le mercato approche, Gréogry Lorenzi tente un énorme coup venu de Manchester United.",
-    "paragraphs": [
-      "Alors que le mercato approche, Gréogry Lorenzi tente un énorme coup venu de Manchester United."
-    ],
-    "key_points": [
-      "Alors que le mercato approche, Gréogry Lorenzi tente un énorme coup venu de Manchester United."
-    ],
-    "telegram_summary": "Alors que le mercato approche, Gréogry Lorenzi tente un énorme coup venu de Manchester United.",
-    "link": "https://www.onzemondial.com/ligue-1/om-un-talentueux-defenseur-de-premier-league-sur-les-tablettes-lenorme-coup-tente-par-lorenzi-1017024",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-un-talentueux-defenseur-de-premier-league-sur-les-tablettes-lenorme-coup-tente-par-lorenzi-1017024",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=29f016b588fe824b",
-    "published": "2026-12-23T09:25:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017024/413035/1200-L-om-un-talentueux-dfenseur-de-premier-league-sur-les-tablettes-l-norme-coup-tent-par-lorenzi.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017024/413035/1200-L-om-un-talentueux-dfenseur-de-premier-league-sur-les-tablettes-l-norme-coup-tent-par-lorenzi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "9224890be4fda979",
-    "title": "OM : Jeffrey de Lange a sauvé à de nombreuses reprises l'OM cette saison, cette statistique le prouve !",
-    "summary": "Jeffrey de Lange domine un classement qui le place au sommet de l'échelle européenne, selon les statistiques d'Opta.",
-    "summary_short": "Jeffrey de Lange domine un classement qui le place au sommet de l'échelle européenne, selon les statistiques d'Opta.",
-    "content": "Jeffrey de Lange domine un classement qui le place au sommet de l'échelle européenne, selon les statistiques d'Opta.",
-    "paragraphs": [
-      "Jeffrey de Lange domine un classement qui le place au sommet de l'échelle européenne, selon les statistiques d'Opta."
-    ],
-    "key_points": [
-      "Jeffrey de Lange domine un classement qui le place au sommet de l'échelle européenne, selon les statistiques d'Opta."
-    ],
-    "telegram_summary": "Jeffrey de Lange domine un classement qui le place au sommet de l'échelle européenne, selon les statistiques d'Opta.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-jeffrey-de-lange-a-sauve-a-de-nombreuses-reprises-l-om-cette-saison-cette-statistique-le-prouve-550027.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-jeffrey-de-lange-a-sauve-a-de-nombreuses-reprises-l-om-cette-saison-cette-statistique-le-prouve-550027.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9224890be4fda979",
-    "published": "2026-12-23T09:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260819145621-7274.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260819145621-7274.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "1f3fbe024044e38e",
-    "title": "OL : Les retours de blessures de Loïs Openda et Pavel Sulc repoussés !",
-    "summary": "Loïs Openda, qui a rechuté de sa fissure du péroné droit le 26 novembre dernier, ne devrait faire son retour avec l'OL que durant la deuxième quinzaine de janvier.",
-    "summary_short": "Loïs Openda, qui a rechuté de sa fissure du péroné droit le 26 novembre dernier, ne devrait faire son retour avec l'OL que durant la deuxième quinzaine de janvier.",
-    "content": "Loïs Openda, qui a rechuté de sa fissure du péroné droit le 26 novembre dernier, ne devrait faire son retour avec l'OL que durant la deuxième quinzaine de janvier.",
-    "paragraphs": [
-      "Loïs Openda, qui a rechuté de sa fissure du péroné droit le 26 novembre dernier, ne devrait faire son retour avec l'OL que durant la deuxième quinzaine de janvier."
-    ],
-    "key_points": [
-      "Loïs Openda, qui a rechuté de sa fissure du péroné droit le 26 novembre dernier, ne devrait faire son retour avec l'OL que durant la deuxième quinzaine de janvier."
-    ],
-    "telegram_summary": "Loïs Openda, qui a rechuté de sa fissure du péroné droit le 26 novembre dernier, ne devrait faire son retour avec l'OL que durant la deuxième quinzaine de janvier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-les-retours-de-blessures-de-lois-openda-et-pavel-sulc-repousses-550025.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-les-retours-de-blessures-de-lois-openda-et-pavel-sulc-repousses-550025.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f3fbe024044e38e",
-    "published": "2026-12-23T09:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260812083556-1332.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260812083556-1332.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "459be4d4db5a9549",
-    "title": "Mercato Lens : La piste Eliesse Ben Seghir n'est pas d'actualité",
-    "summary": "Apparu à seulement 1 reprise depuis le début de la saison, Eliesse Ben Seghir est placardisé au Bayer Leverkusen.",
-    "summary_short": "Apparu à seulement 1 reprise depuis le début de la saison, Eliesse Ben Seghir est placardisé au Bayer Leverkusen.",
-    "content": "Apparu à seulement 1 reprise depuis le début de la saison, Eliesse Ben Seghir est placardisé au Bayer Leverkusen.",
-    "paragraphs": [
-      "Apparu à seulement 1 reprise depuis le début de la saison, Eliesse Ben Seghir est placardisé au Bayer Leverkusen."
-    ],
-    "key_points": [
-      "Apparu à seulement 1 reprise depuis le début de la saison, Eliesse Ben Seghir est placardisé au Bayer Leverkusen."
-    ],
-    "telegram_summary": "Apparu à seulement 1 reprise depuis le début de la saison, Eliesse Ben Seghir est placardisé au Bayer Leverkusen.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-la-piste-eliesse-ben-seghir-n-est-pas-d-actualite-550026.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-lens-la-piste-eliesse-ben-seghir-n-est-pas-d-actualite-550026.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=459be4d4db5a9549",
-    "published": "2026-12-23T09:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2025/une/ldc-20250918204048-2093.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "c46980fed99cf85e",
-    "title": "EXCLU - Ibrahim Maza : \"Devenir l'un des meilleurs joueurs du monde\"",
-    "summary": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "summary_short": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "content": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "paragraphs": [
-      "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !"
-    ],
-    "key_points": [
-      "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !"
-    ],
-    "telegram_summary": "En couverture du dernier numéro de Onze Mondial, Ibrahim Maza se confie longuement sur sa carrière, son parcours, ses ambitions en club comme en sélection !",
-    "link": "https://www.onzemondial.com/can/exclu-ibrahim-maza-devenir-lun-des-meilleurs-joueurs-du-monde-1016033",
-    "source_url": "https://www.onzemondial.com/can/exclu-ibrahim-maza-devenir-lun-des-meilleurs-joueurs-du-monde-1016033",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c46980fed99cf85e",
-    "published": "2026-12-23T09:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016033/412798/1200-L-exclu-ibrahim-maza-devenir-l-un-des-meilleurs-joueurs-du-monde.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016033/412798/1200-L-exclu-ibrahim-maza-devenir-l-un-des-meilleurs-joueurs-du-monde.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "4919ccff5f37358c",
-    "title": "REPORTAGE. \"Cette condamnation va lui permettre de reposer en paix\" : en Argentine, l'émotion de la famille et des fans de Maradona après le verdict du procès sur sa mort",
-    "summary": "Les membres de l'équipe médicale du footballeur ont été reconnus coupables de négligences dans sa prise en charge. Les peines prononcées vont de trois ans de prison avec sursis à dix ans de prison ferme.",
-    "summary_short": "Les membres de l'équipe médicale du footballeur ont été reconnus coupables de négligences dans sa prise en charge. Les peines prononcées vont de trois ans de prison avec sursis à dix ans de prison ferme.",
-    "content": "Les membres de l'équipe médicale du footballeur ont été reconnus coupables de négligences dans sa prise en charge. Les peines prononcées vont de trois ans de prison avec sursis à dix ans de prison ferme. Les avocats vont faire appel.",
-    "paragraphs": [
-      "Les membres de l'équipe médicale du footballeur ont été reconnus coupables de négligences dans sa prise en charge. Les peines prononcées vont de trois ans de prison avec sursis à dix ans de prison ferme. Les avocats vont faire appel."
-    ],
-    "key_points": [
-      "Les membres de l'équipe médicale du footballeur ont été reconnus coupables de négligences dans sa prise en charge.",
-      "Les peines prononcées vont de trois ans de prison avec sursis à dix ans de prison ferme."
-    ],
-    "telegram_summary": "Les membres de l'équipe médicale du footballeur ont été reconnus coupables de négligences dans sa prise en charge. Les peines prononcées vont de trois ans de prison avec sursis à dix ans de prison ferme.",
-    "link": "https://www.franceinfo.fr/sports/foot/diego-maradona/reportage-cette-condamnation-va-lui-permettre-de-reposer-en-paix-en-argentine-l-emotion-de-la-famille-et-des-fans-de-maradona-apres-le-verdict-du-proces-sur-sa-mort_8341151.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/diego-maradona/reportage-cette-condamnation-va-lui-permettre-de-reposer-en-paix-en-argentine-l-emotion-de-la-famille-et-des-fans-de-maradona-apres-le-verdict-du-proces-sur-sa-mort_8341151.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4919ccff5f37358c",
-    "published": "2026-12-23T08:59:52+00:00",
-    "image": "https://www.franceinfo.fr/pictures/XdTvo-XCEkfBU9BeZzX3GQ2VIW4/0x0:1937x1089/432x243/filters:format(jpg)/2026/12/23/6b2b879e8394f133678658.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/XdTvo-XCEkfBU9BeZzX3GQ2VIW4/0x0:1937x1089/432x243/filters:format(jpg)/2026/12/23/6b2b879e8394f133678658.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
-  },
-  {
-    "slug": "e502437eaecab5a7",
-    "title": "Girondins : Benoît Trémoulinas explique pourquoi il a accepté de rejouer \"bénévolement\" à Bordeaux",
-    "summary": "Après avoir officiellement fait son retour, treize ans après, aux Girondins de Bordeaux, en Régional 1, Benoît Trémoulinas a disputé ses premières minutes le week-end dernier.",
-    "summary_short": "Après avoir officiellement fait son retour, treize ans après, aux Girondins de Bordeaux, en Régional 1, Benoît Trémoulinas a disputé ses premières minutes le week-end dernier.",
-    "content": "Après avoir officiellement fait son retour, treize ans après, aux Girondins de Bordeaux, en Régional 1, Benoît Trémoulinas a disputé ses premières minutes le week-end dernier.",
-    "paragraphs": [
-      "Après avoir officiellement fait son retour, treize ans après, aux Girondins de Bordeaux, en Régional 1, Benoît Trémoulinas a disputé ses premières minutes le week-end dernier."
-    ],
-    "key_points": [
-      "Après avoir officiellement fait son retour, treize ans après, aux Girondins de Bordeaux, en Régional 1, Benoît Trémoulinas a disputé ses premières minutes le week-end dernier."
-    ],
-    "telegram_summary": "Après avoir officiellement fait son retour, treize ans après, aux Girondins de Bordeaux, en Régional 1, Benoît Trémoulinas a disputé ses premières minutes le week-end dernier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-girondins-benoit-tremoulinas-explique-pourquoi-il-a-accepte-de-rejouer-benevolement-a-bordeaux-550021.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-girondins-benoit-tremoulinas-explique-pourquoi-il-a-accepte-de-rejouer-benevolement-a-bordeaux-550021.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e502437eaecab5a7",
-    "published": "2026-12-23T08:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119150723-1605.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261119150723-1605.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
     "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
