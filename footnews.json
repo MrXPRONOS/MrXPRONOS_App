@@ -54,7 +54,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -183,7 +183,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -280,7 +280,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -343,7 +343,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -471,47 +471,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Maxifoot",
       "ESPN"
     ],
     "quality_score": 86
-  },
-  {
-    "slug": "60f433d9497e6f18",
-    "title": "Mercato Nantes : Le FC Nantes a un oeil sur ce défenseur central français de Bundesliga",
-    "summary": "En fin de contrat en juin 2027 et en manque de temps de jeu du côté d'Elversberg, en Bundesliga, Florian Le Joncour, défenseur central français de 31 ans, fait partie des pistes étudiées par le FC…",
-    "summary_short": "En fin de contrat en juin 2027 et en manque de temps de jeu du côté d'Elversberg, en Bundesliga, Florian Le Joncour, défenseur central français de 31 ans, fait partie des pistes étudiées par le FC…",
-    "content": "En fin de contrat en juin 2027 et en manque de temps de jeu du côté d'Elversberg, en Bundesliga, Florian Le Joncour, défenseur central français de 31 ans, fait partie des pistes étudiées par le FC…",
-    "paragraphs": [
-      "En fin de contrat en juin 2027 et en manque de temps de jeu du côté d'Elversberg, en Bundesliga, Florian Le Joncour, défenseur central français de 31 ans, fait partie des pistes étudiées par le FC…"
-    ],
-    "key_points": [
-      "En fin de contrat en juin 2027 et en manque de temps de jeu du côté d'Elversberg, en Bundesliga, Florian Le Joncour, défenseur central français de 31 ans, fait partie des pistes étudiées par le FC…"
-    ],
-    "telegram_summary": "En fin de contrat en juin 2027 et en manque de temps de jeu du côté d'Elversberg, en Bundesliga, Florian Le Joncour, défenseur central français de 31 ans, fait partie des pistes étudiées par le FC…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nantes-le-fc-nantes-a-un-oeil-sur-ce-defenseur-central-francais-de-bundesliga-550032.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nantes-le-fc-nantes-a-un-oeil-sur-ce-defenseur-central-francais-de-bundesliga-550032.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60f433d9497e6f18",
-    "published": "2026-12-23T10:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261223105220-1522.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261223105220-1522.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "fe3d0fdfbd71bfe7",
@@ -643,7 +609,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -722,6 +688,199 @@
     "quality_score": 83
   },
   {
+    "slug": "f9a2fc0c3efe12e9",
+    "title": "PSG : La sortie de Luis Enrique sur ses concurrents en Ligue des Champions",
+    "summary": "Luis Enrique a évalué la concurrence en Ligue des Champions cette saison lors d'un déplacement en Espagne ce mercredi Double tenant du titre, le Paris Saint-Germain sait que la route vers le three…",
+    "summary_short": "Luis Enrique a évalué la concurrence en Ligue des Champions cette saison lors d'un déplacement en Espagne ce mercredi Double tenant du titre, le Paris Saint-Germain sait que la route vers le three…",
+    "content": "Luis Enrique a évalué la concurrence en Ligue des Champions cette saison lors d'un déplacement en Espagne ce mercredi Double tenant du titre, le Paris Saint-Germain sait que la route vers le three…",
+    "paragraphs": [
+      "Luis Enrique a évalué la concurrence en Ligue des Champions cette saison lors d'un déplacement en Espagne ce mercredi Double tenant du titre, le Paris Saint-Germain sait que la route vers le three…"
+    ],
+    "key_points": [
+      "Luis Enrique a évalué la concurrence en Ligue des Champions cette saison lors d'un déplacement en Espagne ce mercredi Double tenant du titre, le Paris Saint-Germain sait que la route vers le three…"
+    ],
+    "telegram_summary": "Luis Enrique a évalué la concurrence en Ligue des Champions cette saison lors d'un déplacement en Espagne ce mercredi Double tenant du titre, le Paris Saint-Germain sait que la route vers le three…",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-sortie-de-luis-enrique-sur-ses-concurrents-en-ligue-des-champions-550062.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-la-sortie-de-luis-enrique-sur-ses-concurrents-en-ligue-des-champions-550062.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9a2fc0c3efe12e9",
+    "published": "2026-12-23T14:34:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164312-9506.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164312-9506.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.222,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "f059d6f9fe5ea58a",
+    "title": "OM : Ulisses Garcia donne des nouvelles rassurantes sur sa blessure et dévoile sa date de retour",
+    "summary": "Dans une interview donnée au Temps, Ulisses Garcia a donné de ses nouvelles après sa blessure contre l'OL.",
+    "summary_short": "Dans une interview donnée au Temps, Ulisses Garcia a donné de ses nouvelles après sa blessure contre l'OL.",
+    "content": "Dans une interview donnée au Temps, Ulisses Garcia a donné de ses nouvelles après sa blessure contre l'OL.",
+    "paragraphs": [
+      "Dans une interview donnée au Temps, Ulisses Garcia a donné de ses nouvelles après sa blessure contre l'OL."
+    ],
+    "key_points": [
+      "Dans une interview donnée au Temps, Ulisses Garcia a donné de ses nouvelles après sa blessure contre l'OL."
+    ],
+    "telegram_summary": "Dans une interview donnée au Temps, Ulisses Garcia a donné de ses nouvelles après sa blessure contre l'OL.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-donne-des-nouvelles-rassurantes-sur-sa-blessure-et-devoile-sa-date-de-retour-550063.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-donne-des-nouvelles-rassurantes-sur-sa-blessure-et-devoile-sa-date-de-retour-550063.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f059d6f9fe5ea58a",
+    "published": "2026-12-23T14:34:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250420105735-9594.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250420105735-9594.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Blessures",
+    "category_emoji": "🚑",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e33d7a0c0125f38d",
+    "title": "Liverpool, Iraola : « Ekitike progresse plus lentement que prévu. Pas énormément »",
+    "summary": "Indisponible depuis le 14 avril dernier et sa rupture du tendon d’Achille survenue face au Paris Saint-Germain en Ligue des Champions, Hugo Ekitike (24 ans) espérait faire son grand retour au mois de (…)",
+    "summary_short": "Indisponible depuis le 14 avril dernier et sa rupture du tendon d’Achille survenue face au Paris Saint-Germain en Ligue des Champions, Hugo Ekitike (24 ans) espérait faire son grand retour au mois de (…)",
+    "content": "Indisponible depuis le 14 avril dernier et sa rupture du tendon d’Achille survenue face au Paris Saint-Germain en Ligue des Champions, Hugo Ekitike (24 ans) espérait faire son grand retour au mois de (…)",
+    "paragraphs": [
+      "Indisponible depuis le 14 avril dernier et sa rupture du tendon d’Achille survenue face au Paris Saint-Germain en Ligue des Champions, Hugo Ekitike (24 ans) espérait faire son grand retour au mois de (…)"
+    ],
+    "key_points": [
+      "Indisponible depuis le 14 avril dernier et sa rupture du tendon d’Achille survenue face au Paris Saint-Germain en Ligue des Champions, Hugo Ekitike (24 ans) espérait faire son grand retour au mois de (…)"
+    ],
+    "telegram_summary": "Indisponible depuis le 14 avril dernier et sa rupture du tendon d’Achille survenue face au Paris Saint-Germain en Ligue des Champions, Hugo Ekitike (24 ans) espérait faire son grand retour au mois de (…)",
+    "link": "https://www.footmercato.net/a6092297816794772012-liverpool-iraola-ekitike-progresse-plus-lentement-que-prevu-pas-enormement",
+    "source_url": "https://www.footmercato.net/a6092297816794772012-liverpool-iraola-ekitike-progresse-plus-lentement-que-prevu-pas-enormement",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e33d7a0c0125f38d",
+    "published": "2026-12-23T14:32:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ekitike2.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ekitike2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "65cdadca79e0df6b",
+    "title": "Mercato Strasbourg : Jacobo Ortega a déjà la tête à Chelsea",
+    "summary": "Arrivé cet été en provenance du Real Madrid pour 10 millions d'euros, Jacobo Ortega (20 ans) a signé avec Strasbourg jusqu'en juin 2031.",
+    "summary_short": "Arrivé cet été en provenance du Real Madrid pour 10 millions d'euros, Jacobo Ortega (20 ans) a signé avec Strasbourg jusqu'en juin 2031.",
+    "content": "Arrivé cet été en provenance du Real Madrid pour 10 millions d'euros, Jacobo Ortega (20 ans) a signé avec Strasbourg jusqu'en juin 2031.",
+    "paragraphs": [
+      "Arrivé cet été en provenance du Real Madrid pour 10 millions d'euros, Jacobo Ortega (20 ans) a signé avec Strasbourg jusqu'en juin 2031."
+    ],
+    "key_points": [
+      "Arrivé cet été en provenance du Real Madrid pour 10 millions d'euros, Jacobo Ortega (20 ans) a signé avec Strasbourg jusqu'en juin 2031."
+    ],
+    "telegram_summary": "Arrivé cet été en provenance du Real Madrid pour 10 millions d'euros, Jacobo Ortega (20 ans) a signé avec Strasbourg jusqu'en juin 2031.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-jacobo-ortega-a-deja-la-tete-a-chelsea-550061.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-strasbourg-jacobo-ortega-a-deja-la-tete-a-chelsea-550061.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=65cdadca79e0df6b",
+    "published": "2026-12-23T14:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260829181807-4673.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260829181807-4673.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "dc42591a4c70cee7",
+    "title": "OM : Ulisses Garcia se confie sans détour sur les exigences et la passion des supporters marseillais",
+    "summary": "Ulisses Garcia s'est exprimé dans une interview accordée au Temps.",
+    "summary_short": "Ulisses Garcia s'est exprimé dans une interview accordée au Temps.",
+    "content": "Ulisses Garcia s'est exprimé dans une interview accordée au Temps.",
+    "paragraphs": [
+      "Ulisses Garcia s'est exprimé dans une interview accordée au Temps."
+    ],
+    "key_points": [
+      "Ulisses Garcia s'est exprimé dans une interview accordée au Temps."
+    ],
+    "telegram_summary": "Ulisses Garcia s'est exprimé dans une interview accordée au Temps.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-se-confie-sans-detour-sur-les-exigences-et-la-passion-des-supporters-marseillais-550060.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-ulisses-garcia-se-confie-sans-detour-sur-les-exigences-et-la-passion-des-supporters-marseillais-550060.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dc42591a4c70cee7",
+    "published": "2026-12-23T14:20:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261214100733-2445.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261214100733-2445.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "11ea4f470ac9e28c",
     "title": "PSG : Luis Enrique juge la concurrence en Ligue des champions",
     "summary": "Double tenant du titre en Ligue des champions, le Paris Saint-Germain devra une nouvelle fois faire face à une rude concurrence pour conserver sa couronne européenne. Présent en Espagne à l’occasion (…)",
@@ -771,7 +930,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -813,6 +972,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "a58f40b45e2c5235",
+    "title": "« Le leader absolu\", Laurent Blanc dévoile le patron de son PSG",
+    "summary": "L'ancien entraîneur du PSG est revenu sur son passage dans la capitale lors de l'épisode du podcast Kampo qui lui a récemment été consacré.",
+    "summary_short": "L'ancien entraîneur du PSG est revenu sur son passage dans la capitale lors de l'épisode du podcast Kampo qui lui a récemment été consacré.",
+    "content": "L'ancien entraîneur du PSG est revenu sur son passage dans la capitale lors de l'épisode du podcast Kampo qui lui a récemment été consacré.",
+    "paragraphs": [
+      "L'ancien entraîneur du PSG est revenu sur son passage dans la capitale lors de l'épisode du podcast Kampo qui lui a récemment été consacré."
+    ],
+    "key_points": [
+      "L'ancien entraîneur du PSG est revenu sur son passage dans la capitale lors de l'épisode du podcast Kampo qui lui a récemment été consacré."
+    ],
+    "telegram_summary": "L'ancien entraîneur du PSG est revenu sur son passage dans la capitale lors de l'épisode du podcast Kampo qui lui a récemment été consacré.",
+    "link": "https://www.onzemondial.com/ligue-1/le-leader-absolu-laurent-blanc-devoile-le-patron-de-son-psg-1017037",
+    "source_url": "https://www.onzemondial.com/ligue-1/le-leader-absolu-laurent-blanc-devoile-le-patron-de-son-psg-1017037",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a58f40b45e2c5235",
+    "published": "2026-12-23T14:04:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017037/413038/1200-L--le-leader-absolu-laurent-blanc-dvoile-le-patron-de-son-psg.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017037/413038/1200-L--le-leader-absolu-laurent-blanc-dvoile-le-patron-de-son-psg.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "0e30f928ab0cf151",
@@ -1138,7 +1331,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1473,7 +1666,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1713,7 +1906,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1882,7 +2075,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2047,7 +2240,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2122,41 +2315,6 @@
     "quality_score": 80
   },
   {
-    "slug": "1ecbbec03526cded",
-    "title": "« C’est sa première erreur en 5 mois » : la prise de parole forte de Maresca sur Donnarumma",
-    "summary": "Gianluigi Donnarumma a commis une erreur de relance face à Hull City le weekend dernier, qui a coûté un but, mais pas la victoire, à son équipe. Fortement critiqué depuis, le portier italien peut (…)",
-    "summary_short": "Gianluigi Donnarumma a commis une erreur de relance face à Hull City le weekend dernier, qui a coûté un but, mais pas la victoire, à son équipe. Fortement critiqué depuis, le portier italien peut (…)",
-    "content": "Gianluigi Donnarumma a commis une erreur de relance face à Hull City le weekend dernier, qui a coûté un but, mais pas la victoire, à son équipe. Fortement critiqué depuis, le portier italien peut (…)",
-    "paragraphs": [
-      "Gianluigi Donnarumma a commis une erreur de relance face à Hull City le weekend dernier, qui a coûté un but, mais pas la victoire, à son équipe. Fortement critiqué depuis, le portier italien peut (…)"
-    ],
-    "key_points": [
-      "Gianluigi Donnarumma a commis une erreur de relance face à Hull City le weekend dernier, qui a coûté un but, mais pas la victoire, à son équipe.",
-      "Fortement critiqué depuis, le portier italien peut (…)"
-    ],
-    "telegram_summary": "Gianluigi Donnarumma a commis une erreur de relance face à Hull City le weekend dernier, qui a coûté un but, mais pas la victoire, à son équipe. Fortement critiqué depuis, le portier italien peut (…)",
-    "link": "https://www.footmercato.net/a598096049743295594-cest-sa-premiere-erreur-en-5-mois-la-prise-de-parole-forte-de-maresca-sur-donnarumma",
-    "source_url": "https://www.footmercato.net/a598096049743295594-cest-sa-premiere-erreur-en-5-mois-la-prise-de-parole-forte-de-maresca-sur-donnarumma",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ecbbec03526cded",
-    "published": "2026-12-23T10:55:58+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gianluigi-donnarumma-2526.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gianluigi-donnarumma-2526.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "a9248d54516d6580",
     "title": "Coupe de France : Nouvelle avancée concernant la délocalisation du match entre l'ES Thaon et l'OM",
     "summary": "L'Olympique de Marseille devrait bien affronter l'ES Thaon au stade Marcel-Picot, à Nancy, lors des 16es de finale de la Coupe de France.",
@@ -2184,40 +2342,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "dad42ce7a03b7b39",
-    "title": "Mercato PSG : La nouvelle déclaration d'Ibrahim Maza sur l'intérêt du PSG",
-    "summary": "Alors qu'il vient tout juste de prolonger son contrat jusqu'en 2031 avec le Bayer Leverkusen, Ibrahim Maza n'a pas oublié l'intérêt que lui porte le Paris Saint-Germain.",
-    "summary_short": "Alors qu'il vient tout juste de prolonger son contrat jusqu'en 2031 avec le Bayer Leverkusen, Ibrahim Maza n'a pas oublié l'intérêt que lui porte le Paris Saint-Germain.",
-    "content": "Alors qu'il vient tout juste de prolonger son contrat jusqu'en 2031 avec le Bayer Leverkusen, Ibrahim Maza n'a pas oublié l'intérêt que lui porte le Paris Saint-Germain.",
-    "paragraphs": [
-      "Alors qu'il vient tout juste de prolonger son contrat jusqu'en 2031 avec le Bayer Leverkusen, Ibrahim Maza n'a pas oublié l'intérêt que lui porte le Paris Saint-Germain."
-    ],
-    "key_points": [
-      "Alors qu'il vient tout juste de prolonger son contrat jusqu'en 2031 avec le Bayer Leverkusen, Ibrahim Maza n'a pas oublié l'intérêt que lui porte le Paris Saint-Germain."
-    ],
-    "telegram_summary": "Alors qu'il vient tout juste de prolonger son contrat jusqu'en 2031 avec le Bayer Leverkusen, Ibrahim Maza n'a pas oublié l'intérêt que lui porte le Paris Saint-Germain.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-nouvelle-declaration-d-ibrahim-maza-sur-l-interet-du-psg-550034.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-la-nouvelle-declaration-d-ibrahim-maza-sur-l-interet-du-psg-550034.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=dad42ce7a03b7b39",
-    "published": "2026-12-23T10:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261031172938-3075.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261031172938-3075.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
@@ -2257,40 +2381,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "5f342de24f7102d5",
-    "title": "Mercato PSG : Le PSG a envoyé un scout pour observer le crack Johan Manzambi",
-    "summary": "Le PSG a envoyé un scout à Stamford Bridge pour observer le crack Johan Manzambi ce lundi.",
-    "summary_short": "Le PSG a envoyé un scout à Stamford Bridge pour observer le crack Johan Manzambi ce lundi.",
-    "content": "Le PSG a envoyé un scout à Stamford Bridge pour observer le crack Johan Manzambi ce lundi.",
-    "paragraphs": [
-      "Le PSG a envoyé un scout à Stamford Bridge pour observer le crack Johan Manzambi ce lundi."
-    ],
-    "key_points": [
-      "Le PSG a envoyé un scout à Stamford Bridge pour observer le crack Johan Manzambi ce lundi."
-    ],
-    "telegram_summary": "Le PSG a envoyé un scout à Stamford Bridge pour observer le crack Johan Manzambi ce lundi.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-a-envoye-un-scout-pour-observer-le-crack-johan-manzambi-550033.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-le-psg-a-envoye-un-scout-pour-observer-le-crack-johan-manzambi-550033.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5f342de24f7102d5",
-    "published": "2026-12-23T10:18:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261223111742-3595.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261223111742-3595.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "f5bcd351c3b39aac",
@@ -2342,80 +2432,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T14:10:59.258583+00:00"
+      "checked_at": "2026-12-23T14:40:38.042410+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "1ae200003018f712",
-    "title": "Le PSG à la conquête de l'Écosse, une nouvelle académie va ouvrir",
-    "summary": "Le PSG va ouvrir une nouvelle académie en Écosse prochainement.",
-    "summary_short": "Le PSG va ouvrir une nouvelle académie en Écosse prochainement.",
-    "content": "Le PSG va ouvrir une nouvelle académie en Écosse prochainement.",
-    "paragraphs": [
-      "Le PSG va ouvrir une nouvelle académie en Écosse prochainement."
-    ],
-    "key_points": [
-      "Le PSG va ouvrir une nouvelle académie en Écosse prochainement."
-    ],
-    "telegram_summary": "Le PSG va ouvrir une nouvelle académie en Écosse prochainement.",
-    "link": "https://www.onzemondial.com/ligue-1/le-psg-a-la-conquete-de-lecosse-une-nouvelle-academie-va-ouvrir-1017029",
-    "source_url": "https://www.onzemondial.com/ligue-1/le-psg-a-la-conquete-de-lecosse-une-nouvelle-academie-va-ouvrir-1017029",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ae200003018f712",
-    "published": "2026-12-23T10:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017029/413036/1200-L-le-psg-la-conqute-de-l-cosse-une-nouvelle-acadmie-va-ouvrir.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017029/413036/1200-L-le-psg-la-conqute-de-l-cosse-une-nouvelle-acadmie-va-ouvrir.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "ea8d84fdfdfe3af0",
-    "title": "PSG : Paris prépare un maillot third en hommage à ses Ultras pour la saison 2027-2028 (photo)",
-    "summary": "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…",
-    "summary_short": "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…",
-    "content": "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…",
-    "paragraphs": [
-      "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…"
-    ],
-    "key_points": [
-      "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…"
-    ],
-    "telegram_summary": "Pour la saison 2027-2028, le Paris Saint-Germain prépare un maillot third rouge, en hommage à ses Ultras et rappelant la couleur des fumigènes allumés par les supporters en déplacement dans les…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-paris-prepare-un-maillot-third-en-hommage-a-ses-ultras-pour-la-saison-2027-2028-photo-550029.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-paris-prepare-un-maillot-third-en-hommage-a-ses-ultras-pour-la-saison-2027-2028-photo-550029.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ea8d84fdfdfe3af0",
-    "published": "2026-12-23T09:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261123085624-1828.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261123085624-1828.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
