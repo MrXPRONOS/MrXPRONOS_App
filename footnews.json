@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -293,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -370,6 +370,40 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "60aba9a9895f9ca9",
+    "title": "Ruiz leaves Brighton after only four months",
+    "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "summary_short": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "content": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "paragraphs": [
+      "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
+    ],
+    "key_points": [
+      "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
+    ],
+    "telegram_summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60aba9a9895f9ca9",
+    "published": "2026-12-23T00:14:21+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "e46c8743085e3e74",
@@ -498,7 +532,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -803,7 +837,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1104,7 +1138,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1169,7 +1203,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1435,7 +1469,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1637,7 +1671,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1942,7 +1976,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2006,47 +2040,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "60aba9a9895f9ca9",
-    "title": "Ruiz leaves Brighton after only four months",
-    "summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-    "summary_short": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-    "content": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-    "paragraphs": [
-      "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
-    ],
-    "key_points": [
-      "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season."
-    ],
-    "telegram_summary": "Arturo Ruiz leaves his position as Brighton manager just four months after joining on the eve of the Women's Super League season.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cw8ddj7810j0o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=60aba9a9895f9ca9",
-    "published": "2026-12-22T18:54:36+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/03f6/live/b7da8b20-fe39-11f1-956f-bf3173795f07.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   },
   {
     "slug": "315dc5cddd8233ef",
@@ -2206,7 +2206,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2266,7 +2266,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T00:11:15.733702+00:00"
+      "checked_at": "2026-12-23T00:40:28.727974+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
