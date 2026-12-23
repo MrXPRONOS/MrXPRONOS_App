@@ -119,7 +119,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -355,7 +355,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -448,7 +448,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -489,41 +489,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "fb46259aee2baad4",
-    "title": "Le FC Barcelone a trouvé son nouveau Lionel Messi",
-    "summary": "Le FC Barcelone a flashé sur Giovanni Baroni, jeune pépite argentine de 17 ans qui affole déjà l’Europe. Surnommé le \"nouveau numéro 10 argentin\", le talent de Talleres est aussi dans le (…)",
-    "summary_short": "Le FC Barcelone a flashé sur Giovanni Baroni, jeune pépite argentine de 17 ans qui affole déjà l’Europe. Surnommé le \"nouveau numéro 10 argentin\", le talent de Talleres est aussi dans le (…)",
-    "content": "Le FC Barcelone a flashé sur Giovanni Baroni, jeune pépite argentine de 17 ans qui affole déjà l’Europe. Surnommé le \"nouveau numéro 10 argentin\", le talent de Talleres est aussi dans le (…)",
-    "paragraphs": [
-      "Le FC Barcelone a flashé sur Giovanni Baroni, jeune pépite argentine de 17 ans qui affole déjà l’Europe. Surnommé le \"nouveau numéro 10 argentin\", le talent de Talleres est aussi dans le (…)"
-    ],
-    "key_points": [
-      "Le FC Barcelone a flashé sur Giovanni Baroni, jeune pépite argentine de 17 ans qui affole déjà l’Europe.",
-      "Surnommé le \"nouveau numéro 10 argentin\", le talent de Talleres est aussi dans le (…)"
-    ],
-    "telegram_summary": "Le FC Barcelone a flashé sur Giovanni Baroni, jeune pépite argentine de 17 ans qui affole déjà l’Europe. Surnommé le \"nouveau numéro 10 argentin\", le talent de Talleres est aussi dans le (…)",
-    "link": "https://www.footmercato.net/a2832392196637630978-le-fc-barcelone-a-trouve-son-nouveau-lionel-messi",
-    "source_url": "https://www.footmercato.net/a2832392196637630978-le-fc-barcelone-a-trouve-son-nouveau-lionel-messi",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fb46259aee2baad4",
-    "published": "2026-12-23T07:10:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamalflick.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/lamineyamalflick.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "fe3d0fdfbd71bfe7",
@@ -655,7 +620,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -732,6 +697,175 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "81f2d7fbbfa77387",
+    "title": "Bundesliga : Le premier bilan de la saison 2026-2027",
+    "summary": "À l'heure où la Bundesliga est en trêve hivernale, voici le bilan de cette première partie de saison en chiffres.",
+    "summary_short": "À l'heure où la Bundesliga est en trêve hivernale, voici le bilan de cette première partie de saison en chiffres.",
+    "content": "À l'heure où la Bundesliga est en trêve hivernale, voici le bilan de cette première partie de saison en chiffres.",
+    "paragraphs": [
+      "À l'heure où la Bundesliga est en trêve hivernale, voici le bilan de cette première partie de saison en chiffres."
+    ],
+    "key_points": [
+      "À l'heure où la Bundesliga est en trêve hivernale, voici le bilan de cette première partie de saison en chiffres."
+    ],
+    "telegram_summary": "À l'heure où la Bundesliga est en trêve hivernale, voici le bilan de cette première partie de saison en chiffres.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-bundesliga-le-premier-bilan-de-la-saison-2026-2027-550041.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-bundesliga-le-premier-bilan-de-la-saison-2026-2027-550041.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=81f2d7fbbfa77387",
+    "published": "2026-12-23T11:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/i1HYo1hAwOX_k_2T8/x1080",
+    "source_image": "https://s1.dmcdn.net/v/i1HYo1hAwOX_k_2T8/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "38534bc2d577d24e",
+    "title": "Concarneau - PSG : le lieu du match enfin dévoilé !",
+    "summary": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
+    "summary_short": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
+    "content": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
+    "paragraphs": [
+      "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h)."
+    ],
+    "key_points": [
+      "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France.",
+      "Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h)."
+    ],
+    "telegram_summary": "Après plusieurs jours d'incertitude, l'US Concarneau a enfin trouvé une enceinte pour recevoir le Paris Saint-Germain en seizièmes de finale de la Coupe de France. Les Bretons accueilleront les doubles champions d'Europe au stade du Roudourou de Guingamp le samedi 9 janvier 2027 (21h).",
+    "link": "https://www.onzemondial.com/coupe-de-france/concarneau-psg-le-lieu-du-match-enfin-devoile-1017067",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/concarneau-psg-le-lieu-du-match-enfin-devoile-1017067",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=38534bc2d577d24e",
+    "published": "2026-12-23T11:30:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017067/413044/1200-L-concarneau-psg-le-lieu-du-match-enfin-dvoil.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017067/413044/1200-L-concarneau-psg-le-lieu-du-match-enfin-dvoil.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "5be8f9b7124e1a4d",
+    "title": "Liverpool : la déclaration de Rio Ngumoha qui climatise le Bayern Munich",
+    "summary": "Le Bayern Munich a ciblé Rio Ngumoha pour son mercato hivernal, et il fait tout son possible pour attirer la jeune pépite de Liverpool, âgée de 18 ans. Son contrat jusqu’en 2028 seulement permet une (…)",
+    "summary_short": "Le Bayern Munich a ciblé Rio Ngumoha pour son mercato hivernal, et il fait tout son possible pour attirer la jeune pépite de Liverpool, âgée de 18 ans. Son contrat jusqu’en 2028 seulement permet une (…)",
+    "content": "Le Bayern Munich a ciblé Rio Ngumoha pour son mercato hivernal, et il fait tout son possible pour attirer la jeune pépite de Liverpool, âgée de 18 ans. Son contrat jusqu’en 2028 seulement permet une (…)",
+    "paragraphs": [
+      "Le Bayern Munich a ciblé Rio Ngumoha pour son mercato hivernal, et il fait tout son possible pour attirer la jeune pépite de Liverpool, âgée de 18 ans. Son contrat jusqu’en 2028 seulement permet une (…)"
+    ],
+    "key_points": [
+      "Le Bayern Munich a ciblé Rio Ngumoha pour son mercato hivernal, et il fait tout son possible pour attirer la jeune pépite de Liverpool, âgée de 18 ans.",
+      "Son contrat jusqu’en 2028 seulement permet une (…)"
+    ],
+    "telegram_summary": "Le Bayern Munich a ciblé Rio Ngumoha pour son mercato hivernal, et il fait tout son possible pour attirer la jeune pépite de Liverpool, âgée de 18 ans. Son contrat jusqu’en 2028 seulement permet une (…)",
+    "link": "https://www.footmercato.net/a8004884840047862714-liverpool-la-declaration-de-rio-ngumoha-qui-climatise-le-bayern-munich",
+    "source_url": "https://www.footmercato.net/a8004884840047862714-liverpool-la-declaration-de-rio-ngumoha-qui-climatise-le-bayern-munich",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5be8f9b7124e1a4d",
+    "published": "2026-12-23T11:25:31+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-a.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/rio-ngumoha-2627-a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50406508",
+      "url": "https://www.espn.com/soccer/story/_/id/50406508/transfer-rumors-news-liverpool-rio-ngumoha-bayern-munich",
+      "published": "2026-11-20T15:50:35Z",
+      "score": 0.444,
+      "matched_terms": [
+        "bayern",
+        "liverpool",
+        "munich",
+        "ngumoha"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Liverpool"
+      ],
+      "athletes": [
+        "Rio Ngumoha"
+      ],
+      "leagues": [
+        "English Premier League",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "7e72cf2aefbb2e0b",
+    "title": "McInnes 'pretty sure' over permanent Penrice deal",
+    "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "summary_short": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "content": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "paragraphs": [
+      "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes."
+    ],
+    "key_points": [
+      "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes."
+    ],
+    "telegram_summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cqdrrj76y1n1o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7e72cf2aefbb2e0b",
+    "published": "2026-12-23T11:14:22+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ac1/live/69d2bab0-fec0-11f1-b629-6b90790b66f4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5ac1/live/69d2bab0-fec0-11f1-b629-6b90790b66f4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "003ebc579cbc7abe",
@@ -822,7 +956,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1152,7 +1286,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1285,7 +1419,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1516,7 +1650,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -1815,7 +1949,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1960,40 +2094,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "d8b33c74e258e1e4",
-    "title": "OM : L'Olympique de Marseille a envoyé un courrier à Canal+",
-    "summary": "L'OM a envoyé un courrier à Canal+ après les propos tenus par Tony Chapron dans le Late Football Club vendredi dernier.",
-    "summary_short": "L'OM a envoyé un courrier à Canal+ après les propos tenus par Tony Chapron dans le Late Football Club vendredi dernier.",
-    "content": "L'OM a envoyé un courrier à Canal+ après les propos tenus par Tony Chapron dans le Late Football Club vendredi dernier.",
-    "paragraphs": [
-      "L'OM a envoyé un courrier à Canal+ après les propos tenus par Tony Chapron dans le Late Football Club vendredi dernier."
-    ],
-    "key_points": [
-      "L'OM a envoyé un courrier à Canal+ après les propos tenus par Tony Chapron dans le Late Football Club vendredi dernier."
-    ],
-    "telegram_summary": "L'OM a envoyé un courrier à Canal+ après les propos tenus par Tony Chapron dans le Late Football Club vendredi dernier.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-l-olympique-de-marseille-a-envoye-un-courrier-a-canal-550015.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-l-olympique-de-marseille-a-envoye-un-courrier-a-canal-550015.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d8b33c74e258e1e4",
-    "published": "2026-12-23T07:41:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2016/une/l1-20160320145217-4644.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2016/une/l1-20160320145217-4644.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "24ff7c8348fb783f",
@@ -2255,109 +2355,12 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
+      "checked_at": "2026-12-23T11:41:21.153978+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "ac25e71bd809efa3",
-    "title": "Fin des matchs dans des stades \"bourbiers\"... La magie de la Coupe de France est-elle en train de s'évaporer ?",
-    "summary": "La Coupe de France perd peu à peu ce qui fait son charme : les exploits des petits poucets sur leurs terres. Entre difficultés financières et délocalisations à répétition, le football amateur paie le prix fort.",
-    "summary_short": "La Coupe de France perd peu à peu ce qui fait son charme : les exploits des petits poucets sur leurs terres. Entre difficultés financières et délocalisations à répétition, le football amateur paie le prix fort.",
-    "content": "La Coupe de France perd peu à peu ce qui fait son charme : les exploits des petits poucets sur leurs terres. Entre difficultés financières et délocalisations à répétition, le football amateur paie le prix fort.",
-    "paragraphs": [
-      "La Coupe de France perd peu à peu ce qui fait son charme : les exploits des petits poucets sur leurs terres. Entre difficultés financières et délocalisations à répétition, le football amateur paie le prix fort."
-    ],
-    "key_points": [
-      "La Coupe de France perd peu à peu ce qui fait son charme : les exploits des petits poucets sur leurs terres.",
-      "Entre difficultés financières et délocalisations à répétition, le football amateur paie le prix fort."
-    ],
-    "telegram_summary": "La Coupe de France perd peu à peu ce qui fait son charme : les exploits des petits poucets sur leurs terres. Entre difficultés financières et délocalisations à répétition, le football amateur paie le prix fort.",
-    "link": "https://www.onzemondial.com/coupe-de-france/fin-des-matchs-dans-des-stades-bourbiers-la-magie-de-la-coupe-de-france-est-elle-en-train-de-sevaporer-1016937",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/fin-des-matchs-dans-des-stades-bourbiers-la-magie-de-la-coupe-de-france-est-elle-en-train-de-sevaporer-1016937",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ac25e71bd809efa3",
-    "published": "2026-12-23T06:30:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016937/413014/1200-L-fin-des-matchs-dans-des-stades-bourbiers-la-magie-de-la-coupe-de-france-est-elle-en-train-de-s-vaporer.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016937/413014/1200-L-fin-des-matchs-dans-des-stades-bourbiers-la-magie-de-la-coupe-de-france-est-elle-en-train-de-s-vaporer.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "c120e6ccc6d3c9a2",
-    "title": "PSG : les frères Kvaratskhelia réunis, un possible obstacle nommé Luis Enrique ?",
-    "summary": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
-    "summary_short": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
-    "content": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
-    "paragraphs": [
-      "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur."
-    ],
-    "key_points": [
-      "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur."
-    ],
-    "telegram_summary": "Si les rumeurs autour d'un intérêt pour un certain Tornike Kvaratskhelia vont bon train, Luis Enrique pourrait rapidement venir jeter un grand coup de froid à la rumeur.",
-    "link": "https://www.onzemondial.com/ligue-1/psg-les-freres-kvaratskhelia-reunis-un-possible-obstacle-nomme-luis-enrique-1016895",
-    "source_url": "https://www.onzemondial.com/ligue-1/psg-les-freres-kvaratskhelia-reunis-un-possible-obstacle-nomme-luis-enrique-1016895",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c120e6ccc6d3c9a2",
-    "published": "2026-12-23T06:00:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016895/413005/1200-L-psg-les-frres-kvaratskhelia-runis-un-possible-obstacle-nomm-luis-enrique.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016895/413005/1200-L-psg-les-frres-kvaratskhelia-runis-un-possible-obstacle-nomm-luis-enrique.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50584788",
-      "url": "https://www.espn.com/soccer/story/_/id/50584788/psg-luis-enrique-injuries-desire-doue-khvicha-kvaratskhelia",
-      "published": "2026-11-24T19:21:12Z",
-      "score": 0.231,
-      "matched_terms": [
-        "enrique",
-        "kvaratskhelia",
-        "luis"
-      ],
-      "topics": [],
-      "teams": [
-        "Paris Saint-Germain"
-      ],
-      "athletes": [
-        "Désiré Doué",
-        "Khvicha Kvaratskhelia"
-      ],
-      "leagues": [
-        "French Ligue 1",
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-23T11:11:29.650596+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
   }
 ]
