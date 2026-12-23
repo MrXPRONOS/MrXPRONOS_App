@@ -54,7 +54,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -149,7 +149,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -190,40 +190,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "72460081caed2e35",
-    "title": "Mercato OL : Lyon aurait flairé un très joli coup en Espagne, mais...",
-    "summary": "Alors que l'OL a fait d'un buteur une opportunité de recrutement pour cet hiver, pour pallier les nombreuses blessures à ce poste, Adrián Niño, qui évolue du côté de Malaga et qui a déjà inscrit 9…",
-    "summary_short": "Alors que l'OL a fait d'un buteur une opportunité de recrutement pour cet hiver, pour pallier les nombreuses blessures à ce poste, Adrián Niño, qui évolue du côté de Malaga et qui a déjà inscrit 9…",
-    "content": "Alors que l'OL a fait d'un buteur une opportunité de recrutement pour cet hiver, pour pallier les nombreuses blessures à ce poste, Adrián Niño, qui évolue du côté de Malaga et qui a déjà inscrit 9…",
-    "paragraphs": [
-      "Alors que l'OL a fait d'un buteur une opportunité de recrutement pour cet hiver, pour pallier les nombreuses blessures à ce poste, Adrián Niño, qui évolue du côté de Malaga et qui a déjà inscrit 9…"
-    ],
-    "key_points": [
-      "Alors que l'OL a fait d'un buteur une opportunité de recrutement pour cet hiver, pour pallier les nombreuses blessures à ce poste, Adrián Niño, qui évolue du côté de Malaga et qui a déjà inscrit 9…"
-    ],
-    "telegram_summary": "Alors que l'OL a fait d'un buteur une opportunité de recrutement pour cet hiver, pour pallier les nombreuses blessures à ce poste, Adrián Niño, qui évolue du côté de Malaga et qui a déjà inscrit 9…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-aurait-flaire-un-tres-joli-coup-en-espagne-mais-550040.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-lyon-aurait-flaire-un-tres-joli-coup-en-espagne-mais-550040.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=72460081caed2e35",
-    "published": "2026-12-23T10:50:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151921-4335.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250903151921-4335.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "fe3d0fdfbd71bfe7",
@@ -355,7 +321,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -432,6 +398,172 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "d0c10a6e9a10243b",
+    "title": "Coupe de France : Les supporters de l'US Concarneau en colère après la délocalisation du match contre le PSG à Guingamp",
+    "summary": "L'US Concarneau a informé que la rencontre contre le PSG en 16es de finale de la Coupe de France se jouera au stade du Roudourou.",
+    "summary_short": "L'US Concarneau a informé que la rencontre contre le PSG en 16es de finale de la Coupe de France se jouera au stade du Roudourou.",
+    "content": "L'US Concarneau a informé que la rencontre contre le PSG en 16es de finale de la Coupe de France se jouera au stade du Roudourou.",
+    "paragraphs": [
+      "L'US Concarneau a informé que la rencontre contre le PSG en 16es de finale de la Coupe de France se jouera au stade du Roudourou."
+    ],
+    "key_points": [
+      "L'US Concarneau a informé que la rencontre contre le PSG en 16es de finale de la Coupe de France se jouera au stade du Roudourou."
+    ],
+    "telegram_summary": "L'US Concarneau a informé que la rencontre contre le PSG en 16es de finale de la Coupe de France se jouera au stade du Roudourou.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-supporters-de-l-us-concarneau-en-colere-apres-la-delocalisation-du-match-contre-le-psg-a-guingamp-550071.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-coupe-de-france-les-supporters-de-l-us-concarneau-en-colere-apres-la-delocalisation-du-match-contre-le-psg-a-guingamp-550071.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d0c10a6e9a10243b",
+    "published": "2026-12-23T15:38:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250210161536-1416.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250210161536-1416.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "9fd719e1da4be17b",
+    "title": "Promes drug smuggling sentence extended",
+    "summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+    "summary_short": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+    "content": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+    "paragraphs": [
+      "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase."
+    ],
+    "key_points": [
+      "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase."
+    ],
+    "telegram_summary": "Former Netherlands international Quincy Promes has his prison sentence for drug smuggling and aggravated assault extended to eight years - a six-month increase.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cj622gp11xqzo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9fd719e1da4be17b",
+    "published": "2026-12-23T15:32:59+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c234/live/3971e8b0-fedd-11f1-9964-5fae67907ab3.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d27840e7d5a73664",
+    "title": "Mercato : concurrence Arsenal - PSG, 120M€... Pourquoi Antonio Nusa déchaîne autant les passions ?",
+    "summary": "Antonio Nusa risque d'être le dossier chaud de l'hiver, alors que le PSG en aurait fait sa priorité pour remplacer Désiré Doué et Khvicha Kvaratskhelia.",
+    "summary_short": "Antonio Nusa risque d'être le dossier chaud de l'hiver, alors que le PSG en aurait fait sa priorité pour remplacer Désiré Doué et Khvicha Kvaratskhelia.",
+    "content": "Antonio Nusa risque d'être le dossier chaud de l'hiver, alors que le PSG en aurait fait sa priorité pour remplacer Désiré Doué et Khvicha Kvaratskhelia.",
+    "paragraphs": [
+      "Antonio Nusa risque d'être le dossier chaud de l'hiver, alors que le PSG en aurait fait sa priorité pour remplacer Désiré Doué et Khvicha Kvaratskhelia."
+    ],
+    "key_points": [
+      "Antonio Nusa risque d'être le dossier chaud de l'hiver, alors que le PSG en aurait fait sa priorité pour remplacer Désiré Doué et Khvicha Kvaratskhelia."
+    ],
+    "telegram_summary": "Antonio Nusa risque d'être le dossier chaud de l'hiver, alors que le PSG en aurait fait sa priorité pour remplacer Désiré Doué et Khvicha Kvaratskhelia.",
+    "link": "https://www.onzemondial.com/transferts/mercato-concurrence-arsenal-psg-120m-e-pourquoi-antonio-nusa-dechaine-autant-les-passions-1017079",
+    "source_url": "https://www.onzemondial.com/transferts/mercato-concurrence-arsenal-psg-120m-e-pourquoi-antonio-nusa-dechaine-autant-les-passions-1017079",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d27840e7d5a73664",
+    "published": "2026-12-23T15:26:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017079/413047/1200-L-mercato-concurrence-arsenal-psg-120m-pourquoi-antonio-nusa-dchane-autant-les-passions.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017079/413047/1200-L-mercato-concurrence-arsenal-psg-120m-pourquoi-antonio-nusa-dchane-autant-les-passions.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50846543",
+      "url": "https://www.espn.com/soccer/story/_/id/50846543/transfer-rumors-news-bayern-man-united-zirkzee-kane",
+      "published": "2026-12-21T20:21:06Z",
+      "score": 0.231,
+      "matched_terms": [
+        "antonio",
+        "arsenal",
+        "nusa"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Arsenal",
+        "RB Leipzig"
+      ],
+      "athletes": [
+        "Antonio Nusa"
+      ],
+      "leagues": [
+        "English Premier League",
+        "German Bundesliga",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "925088a0bbd919a0",
+    "title": "Justice : Quincy Promes condamné à 8 ans de prison ferme",
+    "summary": "Quincy Promes, l'ancien attaquant de l'Ajax Amsterdam, va passer une bonne partie de sa vie derrière les barreaux.",
+    "summary_short": "Quincy Promes, l'ancien attaquant de l'Ajax Amsterdam, va passer une bonne partie de sa vie derrière les barreaux.",
+    "content": "Quincy Promes, l'ancien attaquant de l'Ajax Amsterdam, va passer une bonne partie de sa vie derrière les barreaux.",
+    "paragraphs": [
+      "Quincy Promes, l'ancien attaquant de l'Ajax Amsterdam, va passer une bonne partie de sa vie derrière les barreaux."
+    ],
+    "key_points": [
+      "Quincy Promes, l'ancien attaquant de l'Ajax Amsterdam, va passer une bonne partie de sa vie derrière les barreaux."
+    ],
+    "telegram_summary": "Quincy Promes, l'ancien attaquant de l'Ajax Amsterdam, va passer une bonne partie de sa vie derrière les barreaux.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-justice-quincy-promes-condamne-a-8-ans-de-prison-ferme-550066.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-justice-quincy-promes-condamne-a-8-ans-de-prison-ferme-550066.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=925088a0bbd919a0",
+    "published": "2026-12-23T15:12:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2019/une/ldc-20190917221250-7835.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2019/une/ldc-20190917221250-7835.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   },
   {
     "slug": "77462bcddcecdf78",
@@ -552,7 +684,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -609,7 +741,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1439,40 +1571,6 @@
     "quality_score": 85
   },
   {
-    "slug": "429e0501e341fad4",
-    "title": "Russie : Ceferin dénonce l'hypocrisie politique",
-    "summary": "Près de cinq ans après l'exclusion des clubs et sélections russes des compétitions internationales, Aleksander Ceferin...",
-    "summary_short": "Près de cinq ans après l'exclusion des clubs et sélections russes des compétitions internationales, Aleksander Ceferin...",
-    "content": "Près de cinq ans après l'exclusion des clubs et sélections russes des compétitions internationales, Aleksander Ceferin...",
-    "paragraphs": [
-      "Près de cinq ans après l'exclusion des clubs et sélections russes des compétitions internationales, Aleksander Ceferin..."
-    ],
-    "key_points": [
-      "Près de cinq ans après l'exclusion des clubs et sélections russes des compétitions internationales, Aleksander Ceferin..."
-    ],
-    "telegram_summary": "Près de cinq ans après l'exclusion des clubs et sélections russes des compétitions internationales, Aleksander Ceferin...",
-    "link": "https://m.maxifoot.fr/football/article-66951.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66951.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=429e0501e341fad4",
-    "published": "2026-12-23T11:15:18+00:00",
-    "image": "https://photo.maxifoot.fr/ceferin-instance-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/ceferin-instance-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "7e72cf2aefbb2e0b",
     "title": "McInnes 'pretty sure' of Penrice deal & hints at Bouanani talks",
     "summary": "Manager Derek McInnes expects left-back James Penrice to stay at Rangers after his loan deal from AEK Athens finishes.",
@@ -1505,40 +1603,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "003ebc579cbc7abe",
-    "title": "UEFA : Aleksander Ceferin s'interroge sur l'exclusion de la Russie",
-    "summary": "Aleksander Čeferin, le président de l'UEFA, a évoqué la suspension de la Russie de toutes les compétitions internationales de foot, que ce soit en sélection ou en club.",
-    "summary_short": "Aleksander Čeferin, le président de l'UEFA, a évoqué la suspension de la Russie de toutes les compétitions internationales de foot, que ce soit en sélection ou en club.",
-    "content": "Aleksander Čeferin, le président de l'UEFA, a évoqué la suspension de la Russie de toutes les compétitions internationales de foot, que ce soit en sélection ou en club.",
-    "paragraphs": [
-      "Aleksander Čeferin, le président de l'UEFA, a évoqué la suspension de la Russie de toutes les compétitions internationales de foot, que ce soit en sélection ou en club."
-    ],
-    "key_points": [
-      "Aleksander Čeferin, le président de l'UEFA, a évoqué la suspension de la Russie de toutes les compétitions internationales de foot, que ce soit en sélection ou en club."
-    ],
-    "telegram_summary": "Aleksander Čeferin, le président de l'UEFA, a évoqué la suspension de la Russie de toutes les compétitions internationales de foot, que ce soit en sélection ou en club.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-uefa-aleksander-ceferin-s-interroge-sur-l-exclusion-de-la-russie-550042.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-uefa-aleksander-ceferin-s-interroge-sur-l-exclusion-de-la-russie-550042.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=003ebc579cbc7abe",
-    "published": "2026-12-23T11:04:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2021/une/-20211011120329-1737.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2021/une/-20211011120329-1737.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "3f8a45bb10958005",
@@ -1658,7 +1722,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1872,40 +1936,6 @@
     "quality_score": 80
   },
   {
-    "slug": "70baeb1378d98ebc",
-    "title": "Lens : Ganiou définitivement sur le marché, les Lensois résignés à vendre leur pépite ?",
-    "summary": "Le RC Lens commence à se faire une raison concernant Ismaëlo Ganiou, alors que des cadors sont intéressés par le défenseur.",
-    "summary_short": "Le RC Lens commence à se faire une raison concernant Ismaëlo Ganiou, alors que des cadors sont intéressés par le défenseur.",
-    "content": "Le RC Lens commence à se faire une raison concernant Ismaëlo Ganiou, alors que des cadors sont intéressés par le défenseur.",
-    "paragraphs": [
-      "Le RC Lens commence à se faire une raison concernant Ismaëlo Ganiou, alors que des cadors sont intéressés par le défenseur."
-    ],
-    "key_points": [
-      "Le RC Lens commence à se faire une raison concernant Ismaëlo Ganiou, alors que des cadors sont intéressés par le défenseur."
-    ],
-    "telegram_summary": "Le RC Lens commence à se faire une raison concernant Ismaëlo Ganiou, alors que des cadors sont intéressés par le défenseur.",
-    "link": "https://www.onzemondial.com/ligue-1/lens-ganiou-definitivement-sur-le-marche-les-lensois-resignes-a-vendre-leur-pepite-1017009",
-    "source_url": "https://www.onzemondial.com/ligue-1/lens-ganiou-definitivement-sur-le-marche-les-lensois-resignes-a-vendre-leur-pepite-1017009",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=70baeb1378d98ebc",
-    "published": "2026-12-23T07:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017009/413032/1200-L-lens-ganiou-dfinitivement-sur-le-march-les-lensois-rsigns-vendre-leur-ppite.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017009/413032/1200-L-lens-ganiou-dfinitivement-sur-le-march-les-lensois-rsigns-vendre-leur-ppite.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "3067d5f9d36c42c6",
     "title": "Argentine : lourdes peines prononcées dans le cadre de la mort de Diego Maradona",
     "summary": "Six professionnels de santé ont été condamnés à de la prison pour leur rôle dans la mort de Diego Maradona. Ses proches avaient fait état d'un équipement médical insuffisant et de mauvaises conditions d'hygiène.",
@@ -2096,7 +2126,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T15:10:39.418134+00:00"
+      "checked_at": "2026-12-23T15:40:16.738992+00:00"
     },
     "quality_sources": [
       "BBC Sport",
