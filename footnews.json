@@ -51,7 +51,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -293,7 +293,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "RFI",
@@ -370,6 +370,74 @@
       "France 24"
     ],
     "quality_score": 83
+  },
+  {
+    "slug": "5931be2f2e825b02",
+    "title": "Top 50 : les presque buts de légende (30 à 21)",
+    "summary": "Feat. Zico, Griezmann, Balotelli and Pogba.",
+    "summary_short": "Feat. Zico, Griezmann, Balotelli and Pogba.",
+    "content": "Feat. Zico, Griezmann, Balotelli and Pogba.",
+    "paragraphs": [
+      "Feat. Zico, Griezmann, Balotelli and Pogba."
+    ],
+    "key_points": [
+      "Zico, Griezmann, Balotelli and Pogba."
+    ],
+    "telegram_summary": "Feat. Zico, Griezmann, Balotelli and Pogba.",
+    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-30-a-21",
+    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-30-a-21",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5931be2f2e825b02",
+    "published": "2026-12-23T05:00:45+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22092355/ICONSPORT_021750_0008-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22092355/ICONSPORT_021750_0008-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "fcc9523fda480ecf",
+    "title": "Romain Simmarano après l’affaire OM-Levski Sofia : « La complaisance de l’UEFA vis-à-vis des fascistes en Europe devient un problème »",
+    "summary": "Entretien avec l’un des cofondateurs du collectif politique à l’origine d’un recours après les sanctions.",
+    "summary_short": "Entretien avec l’un des cofondateurs du collectif politique à l’origine d’un recours après les sanctions.",
+    "content": "Entretien avec l’un des cofondateurs du collectif politique à l’origine d’un recours après les sanctions.",
+    "paragraphs": [
+      "Entretien avec l’un des cofondateurs du collectif politique à l’origine d’un recours après les sanctions."
+    ],
+    "key_points": [
+      "Entretien avec l’un des cofondateurs du collectif politique à l’origine d’un recours après les sanctions."
+    ],
+    "telegram_summary": "Entretien avec l’un des cofondateurs du collectif politique à l’origine d’un recours après les sanctions.",
+    "link": "https://www.sofoot.com/articles/romain-simmarano-apres-laffaire-om-levski-sofia-la-complaisance-de-luefa-vis-a-vis-des-fascistes-en-europe-devient-un-probleme",
+    "source_url": "https://www.sofoot.com/articles/romain-simmarano-apres-laffaire-om-levski-sofia-la-complaisance-de-luefa-vis-a-vis-des-fascistes-en-europe-devient-un-probleme",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fcc9523fda480ecf",
+    "published": "2026-12-23T05:00:00+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22181039/ICONSPORT_381422_0035-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/22181039/ICONSPORT_381422_0035-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   },
   {
     "slug": "60aba9a9895f9ca9",
@@ -532,7 +600,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -837,7 +905,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1138,7 +1206,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1203,7 +1271,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1469,7 +1537,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1671,7 +1739,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1976,7 +2044,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2040,7 +2108,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2206,7 +2274,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Maxifoot",
@@ -2266,7 +2334,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-23T04:40:41.746523+00:00"
+      "checked_at": "2026-12-23T05:10:21.435789+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2339,74 +2407,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "377d195db9d4ea12",
-    "title": "Bernard Bosquier est décédé à 84 ans",
-    "summary": "L’ancien défenseur international français Bernard Bosquier est décédé à l’âge de 84 ans. L’annonce a été faite ce mardi par l’Olympique de Marseille, qui a rendu hommage à celui qui a porté les (…)",
-    "summary_short": "L’ancien défenseur international français Bernard Bosquier est décédé à l’âge de 84 ans. L’annonce a été faite ce mardi par l’Olympique de Marseille, qui a rendu hommage à celui qui a porté les (…)",
-    "content": "L’ancien défenseur international français Bernard Bosquier est décédé à l’âge de 84 ans. L’annonce a été faite ce mardi par l’Olympique de Marseille, qui a rendu hommage à celui qui a porté les (…)",
-    "paragraphs": [
-      "L’ancien défenseur international français Bernard Bosquier est décédé à l’âge de 84 ans. L’annonce a été faite ce mardi par l’Olympique de Marseille, qui a rendu hommage à celui qui a porté les (…)"
-    ],
-    "key_points": [
-      "L’ancien défenseur international français Bernard Bosquier est décédé à l’âge de 84 ans.",
-      "L’annonce a été faite ce mardi par l’Olympique de Marseille, qui a rendu hommage à celui qui a porté les (…)"
-    ],
-    "telegram_summary": "L’ancien défenseur international français Bernard Bosquier est décédé à l’âge de 84 ans. L’annonce a été faite ce mardi par l’Olympique de Marseille, qui a rendu hommage à celui qui a porté les (…)",
-    "link": "https://www.footmercato.net/a1806854629010909439-bernard-bosquier-est-decede-a-84-ans",
-    "source_url": "https://www.footmercato.net/a1806854629010909439-bernard-bosquier-est-decede-a-84-ans",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=377d195db9d4ea12",
-    "published": "2026-12-22T18:13:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree275529-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree275529-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c8770c1b6dea3e1d",
-    "title": "Coupe de France : le lieu du match Endoume-OL officiellement connu",
-    "summary": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
-    "summary_short": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
-    "content": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
-    "paragraphs": [
-      "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France."
-    ],
-    "key_points": [
-      "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France."
-    ],
-    "telegram_summary": "Après plusieurs heures d'incertitudes, on sait désormais où se déroulera la rencontre entre Endoume et l'Olympique lyonnais pour le compte des seizièmes de finale de la Coupe de France.",
-    "link": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu-1016882",
-    "source_url": "https://www.onzemondial.com/coupe-de-france/coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu-1016882",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c8770c1b6dea3e1d",
-    "published": "2026-12-22T18:07:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016882/413003/1200-L-coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016882/413003/1200-L-coupe-de-france-le-lieu-du-match-endoume-ol-officiellement-connu.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
