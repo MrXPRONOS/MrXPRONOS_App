@@ -1,5 +1,101 @@
 [
   {
+    "slug": "ef170b84d1d1f1cd",
+    "title": "Real Madrid : l’incroyable coup de fil à 5h du matin de José Mourinho pour détourner Yan Diomande du PSG",
+    "summary": "José Mourinho était prêt à tout pour attirer Yan Diomande au Real Madrid l’été dernier. Selon les révélations de Marca, l’ailier ivoirien avait pourtant donné son accord au Paris Saint-Germain durant (…)",
+    "summary_short": "José Mourinho était prêt à tout pour attirer Yan Diomande au Real Madrid l’été dernier. Selon les révélations de Marca, l’ailier ivoirien avait pourtant donné son accord au Paris Saint-Germain durant (…)",
+    "content": "José Mourinho était prêt à tout pour attirer Yan Diomande au Real Madrid l’été dernier. Selon les révélations de Marca, l’ailier ivoirien avait pourtant donné son accord au Paris Saint-Germain durant (…)",
+    "paragraphs": [
+      "José Mourinho était prêt à tout pour attirer Yan Diomande au Real Madrid l’été dernier. Selon les révélations de Marca, l’ailier ivoirien avait pourtant donné son accord au Paris Saint-Germain durant (…)"
+    ],
+    "key_points": [
+      "José Mourinho était prêt à tout pour attirer Yan Diomande au Real Madrid l’été dernier.",
+      "Selon les révélations de Marca, l’ailier ivoirien avait pourtant donné son accord au Paris Saint-Germain durant (…)"
+    ],
+    "telegram_summary": "José Mourinho était prêt à tout pour attirer Yan Diomande au Real Madrid l’été dernier. Selon les révélations de Marca, l’ailier ivoirien avait pourtant donné son accord au Paris Saint-Germain durant (…)",
+    "link": "https://www.footmercato.net/a4257127950773341737-real-madrid-lincroyable-coup-de-fil-a-5h-du-matin-de-jose-mourinho-pour-detourner-yan-diomande-du-psg",
+    "source_url": "https://www.footmercato.net/a4257127950773341737-real-madrid-lincroyable-coup-de-fil-a-5h-du-matin-de-jose-mourinho-pour-detourner-yan-diomande-du-psg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ef170b84d1d1f1cd",
+    "published": "2026-12-24T10:59:03+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yan-diomande-wm26.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/yan-diomande-wm26.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50735846",
+      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
+      "published": "2026-12-10T10:00:32Z",
+      "score": 0.333,
+      "matched_terms": [
+        "jose",
+        "madrid",
+        "mourinho",
+        "real"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "e43db64f14292919",
+    "title": "RC Lens : Les fortes confidences d'Élie Baup sur Florian Thauvin, de son arrivée à l'OM à sa renaissance au RC Lens",
+    "summary": "Dans une interview accordée à L'Équipe, Élie Baup a évoqué Florian Thauvin lorsqu'il était à l'OM.",
+    "summary_short": "Dans une interview accordée à L'Équipe, Élie Baup a évoqué Florian Thauvin lorsqu'il était à l'OM.",
+    "content": "Dans une interview accordée à L'Équipe, Élie Baup a évoqué Florian Thauvin lorsqu'il était à l'OM.",
+    "paragraphs": [
+      "Dans une interview accordée à L'Équipe, Élie Baup a évoqué Florian Thauvin lorsqu'il était à l'OM."
+    ],
+    "key_points": [
+      "Dans une interview accordée à L'Équipe, Élie Baup a évoqué Florian Thauvin lorsqu'il était à l'OM."
+    ],
+    "telegram_summary": "Dans une interview accordée à L'Équipe, Élie Baup a évoqué Florian Thauvin lorsqu'il était à l'OM.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-les-fortes-confidences-d-elie-baup-sur-florian-thauvin-de-son-arrivee-a-l-om-a-sa-renaissance-au-rc-lens-550143.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-rc-lens-les-fortes-confidences-d-elie-baup-sur-florian-thauvin-de-son-arrivee-a-l-om-a-sa-renaissance-au-rc-lens-550143.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e43db64f14292919",
+    "published": "2026-12-24T10:53:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261108223735-9675.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261108223735-9675.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "6ff07015c2bda401",
     "title": "Bayern Munich : un départ se précise pour une pépite",
     "summary": "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière. Selon les informations de Sky Sport Allemagne, la (…)",
@@ -51,7 +147,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -337,105 +433,6 @@
     "quality_score": 86
   },
   {
-    "slug": "2f927e5ea6e68759",
-    "title": "Une légende de Manchester United réclame l’arrivée de Robert Lewandowski",
-    "summary": "Lanterne rouge de Premier League et plombé par son manque de réalisme offensif (seulement 21 buts inscrits), Manchester United cherche désespérément un avant-centre pour sauver sa saison cet hiver.",
-    "summary_short": "Lanterne rouge de Premier League et plombé par son manque de réalisme offensif (seulement 21 buts inscrits), Manchester United cherche désespérément un avant-centre pour sauver sa saison cet hiver.",
-    "content": "Lanterne rouge de Premier League et plombé par son manque de réalisme offensif (seulement 21 buts inscrits), Manchester United cherche désespérément un avant-centre pour sauver sa saison cet hiver. Et (…)",
-    "paragraphs": [
-      "Lanterne rouge de Premier League et plombé par son manque de réalisme offensif (seulement 21 buts inscrits), Manchester United cherche désespérément un avant-centre pour sauver sa saison cet hiver. Et (…)"
-    ],
-    "key_points": [
-      "Lanterne rouge de Premier League et plombé par son manque de réalisme offensif (seulement 21 buts inscrits), Manchester United cherche désespérément un avant-centre pour sauver sa saison cet hiver."
-    ],
-    "telegram_summary": "Lanterne rouge de Premier League et plombé par son manque de réalisme offensif (seulement 21 buts inscrits), Manchester United cherche désespérément un avant-centre pour sauver sa saison cet hiver.",
-    "link": "https://www.footmercato.net/a566241346747475005-une-legende-de-manchester-united-reclame-larrivee-de-robert-lewandowski",
-    "source_url": "https://www.footmercato.net/a566241346747475005-une-legende-de-manchester-united-reclame-larrivee-de-robert-lewandowski",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2f927e5ea6e68759",
-    "published": "2026-12-24T06:40:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robert-lewandowski-2627-a.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robert-lewandowski-2627-a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50865573",
-      "url": "https://www.espn.com/soccer/story/_/id/50865573/man-united-robert-lewandowski-relegation-paul-scholes",
-      "published": "2026-12-23T09:17:42Z",
-      "score": 0.231,
-      "matched_terms": [
-        "lewandowski",
-        "robert",
-        "united"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Chicago Fire FC",
-        "Manchester United"
-      ],
-      "athletes": [
-        "Robert Lewandowski"
-      ],
-      "leagues": [
-        "English Premier League",
-        "MLS",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
-    "slug": "92d6aedaefa7f388",
-    "title": "Afrique du Sud : six personnes tuées par la foudre lors d’un match de football",
-    "summary": "Un drame s’est produit mercredi en Afrique du Sud. Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)",
-    "summary_short": "Un drame s’est produit mercredi en Afrique du Sud. Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)",
-    "content": "Un drame s’est produit mercredi en Afrique du Sud. Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)",
-    "paragraphs": [
-      "Un drame s’est produit mercredi en Afrique du Sud. Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)"
-    ],
-    "key_points": [
-      "Un drame s’est produit mercredi en Afrique du Sud.",
-      "Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)"
-    ],
-    "telegram_summary": "Un drame s’est produit mercredi en Afrique du Sud. Six personnes ont été tuées et onze autres blessées, après avoir été frappées par la foudre alors qu’elles jouaient au football dans le village de (…)",
-    "link": "https://www.footmercato.net/a7348849759318096696-afrique-du-sud-six-personnes-tuees-par-la-foudre-lors-dun-match-de-football",
-    "source_url": "https://www.footmercato.net/a7348849759318096696-afrique-du-sud-six-personnes-tuees-par-la-foudre-lors-dun-match-de-football",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92d6aedaefa7f388",
-    "published": "2026-12-23T23:00:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ballons-foot.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ballons-foot.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "89fe325f3096719c",
     "title": "La folle anecdote d'Eden Hazard du temps où il jouait à Lille",
     "summary": "Dans l'émission The Bridge diffusée sur Disney+, Eden Hazard est revenu sur son arrivée dans le monde professionnel à Lille et sur son comportement qui lui a valu certaines remontrances.",
@@ -545,6 +542,267 @@
     "quality_score": 90
   },
   {
+    "slug": "a50aca8652302751",
+    "title": "Mercato Le Havre AC : Les dirigeants havrais vont s'attacher les services d'un jeune espoir du RC Strasbourg",
+    "summary": "D'après les informations de L'Équipe, Jean-Baptiste Bosey, l'avant-centre strasbourgeois, va s'engager au Havre AC jusqu'à la fin de la saison.",
+    "summary_short": "D'après les informations de L'Équipe, Jean-Baptiste Bosey, l'avant-centre strasbourgeois, va s'engager au Havre AC jusqu'à la fin de la saison.",
+    "content": "D'après les informations de L'Équipe, Jean-Baptiste Bosey, l'avant-centre strasbourgeois, va s'engager au Havre AC jusqu'à la fin de la saison.",
+    "paragraphs": [
+      "D'après les informations de L'Équipe, Jean-Baptiste Bosey, l'avant-centre strasbourgeois, va s'engager au Havre AC jusqu'à la fin de la saison."
+    ],
+    "key_points": [
+      "D'après les informations de L'Équipe, Jean-Baptiste Bosey, l'avant-centre strasbourgeois, va s'engager au Havre AC jusqu'à la fin de la saison."
+    ],
+    "telegram_summary": "D'après les informations de L'Équipe, Jean-Baptiste Bosey, l'avant-centre strasbourgeois, va s'engager au Havre AC jusqu'à la fin de la saison.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-havre-ac-les-dirigeants-havrais-vont-s-attacher-les-services-d-un-jeune-espoir-du-rc-strasbourg-550148.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-havre-ac-les-dirigeants-havrais-vont-s-attacher-les-services-d-un-jeune-espoir-du-rc-strasbourg-550148.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a50aca8652302751",
+    "published": "2026-12-24T11:07:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230701115925-8584.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20230701115925-8584.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "16b75174a53c0901",
+    "title": "25 sujets de football pour couper court aux discussions politiques à Noël",
+    "summary": "En espérant que vous passiez un joyeux Noël !",
+    "summary_short": "En espérant que vous passiez un joyeux Noël !",
+    "content": "En espérant que vous passiez un joyeux Noël !",
+    "paragraphs": [
+      "En espérant que vous passiez un joyeux Noël !"
+    ],
+    "key_points": [
+      "En espérant que vous passiez un joyeux Noël !"
+    ],
+    "telegram_summary": "En espérant que vous passiez un joyeux Noël !",
+    "link": "https://www.sofoot.com/articles/25-sujets-de-football-pour-couper-court-aux-discussions-politiques-a-noel",
+    "source_url": "https://www.sofoot.com/articles/25-sujets-de-football-pour-couper-court-aux-discussions-politiques-a-noel",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16b75174a53c0901",
+    "published": "2026-12-24T11:00:38+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/23165447/11842624-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/23165447/11842624-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
+  },
+  {
+    "slug": "92ad34c57b921982",
+    "title": "Mercato Real Madrid : Michael Olise est déjà promis au Real Madrid",
+    "summary": "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich.",
+    "summary_short": "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich.",
+    "content": "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich.",
+    "paragraphs": [
+      "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich."
+    ],
+    "key_points": [
+      "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich."
+    ],
+    "telegram_summary": "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-michael-olise-est-deja-promis-au-real-madrid-550147.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-michael-olise-est-deja-promis-au-real-madrid-550147.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=92ad34c57b921982",
+    "published": "2026-12-24T11:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261008091051-9189.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261008091051-9189.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50469742",
+      "url": "https://www.espn.com/soccer/story/_/id/50469742/transfer-rumors-news-man-united-balogun-freeman-pochettino",
+      "published": "2026-11-20T15:52:40Z",
+      "score": 0.364,
+      "matched_terms": [
+        "madrid",
+        "michael",
+        "olise",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Bayern Munich",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Michael Olise"
+      ],
+      "leagues": [
+        "German Bundesliga",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "afb9852ec0583d3c",
+    "title": "Mercato PSG : Les dirigeants parisiens viennent aux renseignements pour Kenan Yildiz !",
+    "summary": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
+    "summary_short": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
+    "content": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
+    "paragraphs": [
+      "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal."
+    ],
+    "key_points": [
+      "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal."
+    ],
+    "telegram_summary": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-viennent-aux-renseignements-pour-kenan-yildiz-550144.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-viennent-aux-renseignements-pour-kenan-yildiz-550144.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afb9852ec0583d3c",
+    "published": "2026-12-24T10:58:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "e75d9d488d691393",
+    "title": "Le Real Madrid ouvre la porte à un prêt de Vinicius Jr, Arsenal revient à la charge !",
+    "summary": "Après avoir tenté de le faire venir l’été dernier, sans succès, Arsenal est prêt à relancer la piste Vinicius Jr. Les conditions ont changé puisque le Brésilien a perdu sa place de titulaire.",
+    "summary_short": "Après avoir tenté de le faire venir l’été dernier, sans succès, Arsenal est prêt à relancer la piste Vinicius Jr. Les conditions ont changé puisque le Brésilien a perdu sa place de titulaire.",
+    "content": "Après avoir tenté de le faire venir l’été dernier, sans succès, Arsenal est prêt à relancer la piste Vinicius Jr. Les conditions ont changé puisque le Brésilien a perdu sa place de titulaire. Au point (…)",
+    "paragraphs": [
+      "Après avoir tenté de le faire venir l’été dernier, sans succès, Arsenal est prêt à relancer la piste Vinicius Jr. Les conditions ont changé puisque le Brésilien a perdu sa place de titulaire. Au point (…)"
+    ],
+    "key_points": [
+      "Après avoir tenté de le faire venir l’été dernier, sans succès, Arsenal est prêt à relancer la piste Vinicius Jr.",
+      "Les conditions ont changé puisque le Brésilien a perdu sa place de titulaire."
+    ],
+    "telegram_summary": "Après avoir tenté de le faire venir l’été dernier, sans succès, Arsenal est prêt à relancer la piste Vinicius Jr. Les conditions ont changé puisque le Brésilien a perdu sa place de titulaire.",
+    "link": "https://www.footmercato.net/a6207928227426041649-le-real-madrid-ouvre-la-porte-a-un-pret-de-vinicius-jr-arsenal-revient-a-la-charge",
+    "source_url": "https://www.footmercato.net/a6207928227426041649-le-real-madrid-ouvre-la-porte-a-un-pret-de-vinicius-jr-arsenal-revient-a-la-charge",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e75d9d488d691393",
+    "published": "2026-12-24T10:41:09+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-6ab511e663749.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/vinicius-junior-2627-6ab511e663749.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773957",
+      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
+      "published": "2026-12-13T22:36:32Z",
+      "score": 0.25,
+      "matched_terms": [
+        "madrid",
+        "real",
+        "vinicius"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "d610db835f1bfe6c",
+    "title": "Onze Mondial numéro 387 : Ibrahim Maza, le présent et le futur du football mondial !",
+    "summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "summary_short": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "content": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "paragraphs": [
+      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
+    ],
+    "key_points": [
+      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
+    ],
+    "telegram_summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "link": "https://kiosque.menlife.fr/common/product-article/352",
+    "source_url": "https://kiosque.menlife.fr/common/product-article/352",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d610db835f1bfe6c",
+    "published": "2026-12-24T10:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "b4f1922f315a8f0c",
     "title": "Norwich to appoint Tomasson as interim head coach",
     "summary": "Norwich City will appoint Jon Dahl Tomasson as interim head coach while Philippe Clement undergoes treatment for cancer, the BBC understands.",
@@ -635,7 +893,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -941,7 +1199,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1138,7 +1396,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1373,7 +1631,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1540,7 +1798,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2029,7 +2287,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T10:41:15.410072+00:00"
+      "checked_at": "2026-12-24T11:11:13.852015+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2099,208 +2357,6 @@
     "category": "Matchs",
     "category_emoji": "⚽",
     "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "a8e6fcef15f8691d",
-    "title": "Monaco : un international anglais bientôt dans la Principauté ?",
-    "summary": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
-    "summary_short": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
-    "content": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
-    "paragraphs": [
-      "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions."
-    ],
-    "key_points": [
-      "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions."
-    ],
-    "telegram_summary": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
-    "link": "https://www.onzemondial.com/ligue-1/monaco-un-international-anglais-bientot-dans-la-principaute-1017144",
-    "source_url": "https://www.onzemondial.com/ligue-1/monaco-un-international-anglais-bientot-dans-la-principaute-1017144",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8e6fcef15f8691d",
-    "published": "2026-12-24T05:31:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017144/413062/1200-L-monaco-un-international-anglais-bientt-dans-la-principaut.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017144/413062/1200-L-monaco-un-international-anglais-bientt-dans-la-principaut.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "119b9958968d7b3b",
-    "title": "Huit ans de prison : comment Quincy Promes, joueur des Pays-Bas, a basculé du mauvais côté",
-    "summary": "En 2024, So Foot expliquait comment l'international néerlandais en était arrivé là.",
-    "summary_short": "En 2024, So Foot expliquait comment l'international néerlandais en était arrivé là.",
-    "content": "En 2024, So Foot expliquait comment l'international néerlandais en était arrivé là.",
-    "paragraphs": [
-      "En 2024, So Foot expliquait comment l'international néerlandais en était arrivé là."
-    ],
-    "key_points": [
-      "En 2024, So Foot expliquait comment l'international néerlandais en était arrivé là."
-    ],
-    "telegram_summary": "En 2024, So Foot expliquait comment l'international néerlandais en était arrivé là.",
-    "link": "https://www.sofoot.com/articles/huit-ans-de-prison-comment-quincy-promes-joueur-des-pays-bas-a-bascule-du-mauvais-cote",
-    "source_url": "https://www.sofoot.com/articles/huit-ans-de-prison-comment-quincy-promes-joueur-des-pays-bas-a-bascule-du-mauvais-cote",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=119b9958968d7b3b",
-    "published": "2026-12-24T05:00:56+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/23195039/ICONSPORT_201816_0045-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/23195039/ICONSPORT_201816_0045-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "bc6c8475e937ff58",
-    "title": "Top 50 : les presque buts de légende (20 à 11)",
-    "summary": "Le poteau de Dédé Gignac...",
-    "summary_short": "Le poteau de Dédé Gignac...",
-    "content": "Le poteau de Dédé Gignac...",
-    "paragraphs": [
-      "Le poteau de Dédé Gignac..."
-    ],
-    "key_points": [],
-    "telegram_summary": "Le poteau de Dédé Gignac...",
-    "link": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-20-a-11",
-    "source_url": "https://www.sofoot.com/articles/top-50-les-presque-buts-de-legende-20-a-11",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bc6c8475e937ff58",
-    "published": "2026-12-24T05:00:11+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21181624/1899570.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/21181624/1899570.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
-    "slug": "981da5097e166807",
-    "title": "Mercato - OL : les Gones foncent sur une révélation de Liga",
-    "summary": "L'OL a coché le nom d'Adrián Niño, auteur de neuf buts en Liga cette saison.",
-    "summary_short": "L'OL a coché le nom d'Adrián Niño, auteur de neuf buts en Liga cette saison.",
-    "content": "L'OL a coché le nom d'Adrián Niño, auteur de neuf buts en Liga cette saison.",
-    "paragraphs": [
-      "L'OL a coché le nom d'Adrián Niño, auteur de neuf buts en Liga cette saison."
-    ],
-    "key_points": [
-      "L'OL a coché le nom d'Adrián Niño, auteur de neuf buts en Liga cette saison."
-    ],
-    "telegram_summary": "L'OL a coché le nom d'Adrián Niño, auteur de neuf buts en Liga cette saison.",
-    "link": "https://www.onzemondial.com/mercato-ol-les-gones-foncent-sur-une-revelation-de-liga-1017152",
-    "source_url": "https://www.onzemondial.com/mercato-ol-les-gones-foncent-sur-une-revelation-de-liga-1017152",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=981da5097e166807",
-    "published": "2026-12-23T22:58:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017152/413067/1200-L-mercato-ol-les-gones-foncent-sur-une-rvlation-de-liga.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017152/413067/1200-L-mercato-ol-les-gones-foncent-sur-une-rvlation-de-liga.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "5374688bdf511f9d",
-    "title": "Real Madrid : Florentino Pérez prépare déjà un coup de force pour sauver Mastantuono",
-    "summary": "En difficulté à la Fiorentina, Franco Mastantuono pourrait voir son prêt écourté dès cet hiver.",
-    "summary_short": "En difficulté à la Fiorentina, Franco Mastantuono pourrait voir son prêt écourté dès cet hiver.",
-    "content": "En difficulté à la Fiorentina, Franco Mastantuono pourrait voir son prêt écourté dès cet hiver.",
-    "paragraphs": [
-      "En difficulté à la Fiorentina, Franco Mastantuono pourrait voir son prêt écourté dès cet hiver."
-    ],
-    "key_points": [
-      "En difficulté à la Fiorentina, Franco Mastantuono pourrait voir son prêt écourté dès cet hiver."
-    ],
-    "telegram_summary": "En difficulté à la Fiorentina, Franco Mastantuono pourrait voir son prêt écourté dès cet hiver.",
-    "link": "https://www.onzemondial.com/real-madrid-florentino-perez-prepare-deja-un-coup-de-force-pour-sauver-mastantuono-1017157",
-    "source_url": "https://www.onzemondial.com/real-madrid-florentino-perez-prepare-deja-un-coup-de-force-pour-sauver-mastantuono-1017157",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5374688bdf511f9d",
-    "published": "2026-12-23T22:26:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017157/413069/1200-L-real-madrid-florentino-prez-prpare-dj-un-coup-de-force-pour-sauver-mastantuono.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017157/413069/1200-L-real-madrid-florentino-prez-prpare-dj-un-coup-de-force-pour-sauver-mastantuono.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "b936cb0e14c8a78f",
-    "title": "Mercato : Ces deux clubs de Ligue 1 sont à la lutte pour s'offrir un attaquant suédois prometteur",
-    "summary": "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste.",
-    "summary_short": "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste.",
-    "content": "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste.",
-    "paragraphs": [
-      "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste."
-    ],
-    "key_points": [
-      "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste."
-    ],
-    "telegram_summary": "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ces-deux-clubs-de-ligue-1-sont-a-la-lutte-pour-s-offrir-un-attaquant-suedois-prometteur-550117.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ces-deux-clubs-de-ligue-1-sont-a-la-lutte-pour-s-offrir-un-attaquant-suedois-prometteur-550117.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b936cb0e14c8a78f",
-    "published": "2026-12-23T22:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150519-9007.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831150519-9007.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
