@@ -189,48 +189,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "f3df77ff8c3d2d77",
-    "title": "Mercato : Arsenal veut toujours Vinicius, le Real prêt à dire oui ?",
-    "summary": "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver. Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !...",
-    "summary_short": "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver. Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !...",
-    "content": "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver. Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !...",
-    "paragraphs": [
-      "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver. Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !..."
-    ],
-    "key_points": [
-      "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver.",
-      "Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !..."
-    ],
-    "telegram_summary": "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver. Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !...",
-    "link": "https://m.maxifoot.fr/football/article-66961.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66961.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f3df77ff8c3d2d77",
-    "published": "2026-12-24T13:24:58+00:00",
-    "image": "https://photo.maxifoot.fr/vinicius-junior-real-madrid-281.jpg",
-    "source_image": "https://photo.maxifoot.fr/vinicius-junior-real-madrid-281.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "1ed7fe84ea370d72",
@@ -283,7 +248,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -627,7 +592,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -924,7 +889,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -988,7 +953,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1051,7 +1016,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1726,7 +1691,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1925,7 +1890,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2296,7 +2261,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T17:40:46.244143+00:00"
+      "checked_at": "2026-12-24T18:10:45.175965+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2337,5 +2302,39 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "d610db835f1bfe6c",
+    "title": "Onze Mondial numéro 387 : Ibrahim Maza, le présent et le futur du football mondial !",
+    "summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "summary_short": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "content": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "paragraphs": [
+      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
+    ],
+    "key_points": [
+      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
+    ],
+    "telegram_summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
+    "link": "https://kiosque.menlife.fr/common/product-article/352",
+    "source_url": "https://kiosque.menlife.fr/common/product-article/352",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d610db835f1bfe6c",
+    "published": "2026-12-24T10:40:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   }
 ]
