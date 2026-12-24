@@ -257,174 +257,13 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "1ed7fe84ea370d72",
-    "title": "Le Real Madrid prêt à lâcher Vinicius, énorme bombe du côté d'Arsenal dès cet hiver !",
-    "summary": "Le Real Madrid pourrait finalement ouvrir la porte à un départ de Vinicius Junior dès cet hiver et Arsenal se tient prêt à dégainer.",
-    "summary_short": "Le Real Madrid pourrait finalement ouvrir la porte à un départ de Vinicius Junior dès cet hiver et Arsenal se tient prêt à dégainer.",
-    "content": "Le Real Madrid pourrait finalement ouvrir la porte à un départ de Vinicius Junior dès cet hiver et Arsenal se tient prêt à dégainer.",
-    "paragraphs": [
-      "Le Real Madrid pourrait finalement ouvrir la porte à un départ de Vinicius Junior dès cet hiver et Arsenal se tient prêt à dégainer."
-    ],
-    "key_points": [
-      "Le Real Madrid pourrait finalement ouvrir la porte à un départ de Vinicius Junior dès cet hiver et Arsenal se tient prêt à dégainer."
-    ],
-    "telegram_summary": "Le Real Madrid pourrait finalement ouvrir la porte à un départ de Vinicius Junior dès cet hiver et Arsenal se tient prêt à dégainer.",
-    "link": "https://www.onzemondial.com/liga/le-real-madrid-pret-a-lacher-vinicius-enorme-bombe-du-cote-darsenal-des-cet-hiver-1017209",
-    "source_url": "https://www.onzemondial.com/liga/le-real-madrid-pret-a-lacher-vinicius-enorme-bombe-du-cote-darsenal-des-cet-hiver-1017209",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1ed7fe84ea370d72",
-    "published": "2026-12-24T12:28:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017209/413081/1200-L-le-real-madrid-prt-lcher-vinicius-norme-bombe-du-ct-d-arsenal-ds-cet-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017209/413081/1200-L-le-real-madrid-prt-lcher-vinicius-norme-bombe-du-ct-d-arsenal-ds-cet-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50773957",
-      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
-      "published": "2026-12-13T22:36:32Z",
-      "score": 0.231,
-      "matched_terms": [
-        "madrid",
-        "real",
-        "vinicius"
-      ],
-      "topics": [],
-      "teams": [
-        "Osasuna",
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
-    },
-    "quality_sources": [
-      "Onze Mondial",
-      "ESPN"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ff4c549daac72798",
-    "title": "Mercato MHSC : Ça bloque pour une prolongation de Zoumana Camara à Montpellier",
-    "summary": "Le MHSC et Zoumana Camara n'arrivent pas à trouver d'accord pour une prolongation.",
-    "summary_short": "Le MHSC et Zoumana Camara n'arrivent pas à trouver d'accord pour une prolongation.",
-    "content": "Le MHSC et Zoumana Camara n'arrivent pas à trouver d'accord pour une prolongation.",
-    "paragraphs": [
-      "Le MHSC et Zoumana Camara n'arrivent pas à trouver d'accord pour une prolongation."
-    ],
-    "key_points": [
-      "Le MHSC et Zoumana Camara n'arrivent pas à trouver d'accord pour une prolongation."
-    ],
-    "telegram_summary": "Le MHSC et Zoumana Camara n'arrivent pas à trouver d'accord pour une prolongation.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-mhsc-ca-bloque-pour-une-prolongation-de-zoumana-camara-a-montpellier-550154.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-mhsc-ca-bloque-pour-une-prolongation-de-zoumana-camara-a-montpellier-550154.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff4c549daac72798",
-    "published": "2026-12-24T12:25:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2025/une/l2-20251108194206-6355.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-2/2025/une/l2-20251108194206-6355.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "e320c135cb1e5d8d",
-    "title": "Mercato TFC : Le Toulouse FC a pris une décision radicale concernant Mathis Amougou !",
-    "summary": "Le Toulouse FC va mettre un terme au prêt de Mathis Amougou cet hiver, seulement quelques mois après son arrivée au club.",
-    "summary_short": "Le Toulouse FC va mettre un terme au prêt de Mathis Amougou cet hiver, seulement quelques mois après son arrivée au club.",
-    "content": "Le Toulouse FC va mettre un terme au prêt de Mathis Amougou cet hiver, seulement quelques mois après son arrivée au club.",
-    "paragraphs": [
-      "Le Toulouse FC va mettre un terme au prêt de Mathis Amougou cet hiver, seulement quelques mois après son arrivée au club."
-    ],
-    "key_points": [
-      "Le Toulouse FC va mettre un terme au prêt de Mathis Amougou cet hiver, seulement quelques mois après son arrivée au club."
-    ],
-    "telegram_summary": "Le Toulouse FC va mettre un terme au prêt de Mathis Amougou cet hiver, seulement quelques mois après son arrivée au club.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-a-pris-une-decision-radicale-concernant-mathis-amougou-550153.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-tfc-le-toulouse-fc-a-pris-une-decision-radicale-concernant-mathis-amougou-550153.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e320c135cb1e5d8d",
-    "published": "2026-12-24T12:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224131239-5544.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224131239-5544.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "604732953969bbe1",
-    "title": "Mercato - PSG : blessure, prix… pourquoi une arrivée de Yildiz à Paris semble presque impossible",
-    "summary": "Malgré une prise de renseignements auprès de son entourage, le PSG se heurte à plusieurs obstacles pour attirer Kenan Yildiz, entre sa récente blessure et les exigences financières de la Juventus.",
-    "summary_short": "Malgré une prise de renseignements auprès de son entourage, le PSG se heurte à plusieurs obstacles pour attirer Kenan Yildiz, entre sa récente blessure et les exigences financières de la Juventus.",
-    "content": "Malgré une prise de renseignements auprès de son entourage, le PSG se heurte à plusieurs obstacles pour attirer Kenan Yildiz, entre sa récente blessure et les exigences financières de la Juventus.",
-    "paragraphs": [
-      "Malgré une prise de renseignements auprès de son entourage, le PSG se heurte à plusieurs obstacles pour attirer Kenan Yildiz, entre sa récente blessure et les exigences financières de la Juventus."
-    ],
-    "key_points": [
-      "Malgré une prise de renseignements auprès de son entourage, le PSG se heurte à plusieurs obstacles pour attirer Kenan Yildiz, entre sa récente blessure et les exigences financières de la Juventus."
-    ],
-    "telegram_summary": "Malgré une prise de renseignements auprès de son entourage, le PSG se heurte à plusieurs obstacles pour attirer Kenan Yildiz, entre sa récente blessure et les exigences financières de la Juventus.",
-    "link": "https://www.onzemondial.com/transferts/mercato-psg-blessure-prix-pourquoi-une-arrivee-de-yildiz-a-paris-semble-presque-impossible-1017211",
-    "source_url": "https://www.onzemondial.com/transferts/mercato-psg-blessure-prix-pourquoi-une-arrivee-de-yildiz-a-paris-semble-presque-impossible-1017211",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=604732953969bbe1",
-    "published": "2026-12-24T12:03:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017211/413082/1200-L-mercato-psg-blessure-prix-pourquoi-une-arrive-de-yildiz-paris-semble-presque-impossible.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017211/413082/1200-L-mercato-psg-blessure-prix-pourquoi-une-arrive-de-yildiz-paris-semble-presque-impossible.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "284c54805d20444f",
@@ -535,6 +374,203 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "0b616d2918bcf16b",
+    "title": "Premier League : Le premier bilan de la saison 2026-2027",
+    "summary": "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres.",
+    "summary_short": "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres.",
+    "content": "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres.",
+    "paragraphs": [
+      "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres."
+    ],
+    "key_points": [
+      "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres."
+    ],
+    "telegram_summary": "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-le-premier-bilan-de-la-saison-2026-2027-550152.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-premier-league-le-premier-bilan-de-la-saison-2026-2027-550152.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0b616d2918bcf16b",
+    "published": "2026-12-24T20:30:00+00:00",
+    "image": "https://s1.dmcdn.net/v/i2yoU1hBGY3KmkV-v/x1080",
+    "source_image": "https://s1.dmcdn.net/v/i2yoU1hBGY3KmkV-v/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50683044",
+      "url": "https://www.espn.com/soccer/story/_/id/50683044/january-transfer-window-close-premier-league-serie-laliga-bundesliga-ligue-1",
+      "published": "2026-12-04T09:58:08Z",
+      "score": 0.231,
+      "matched_terms": [
+        "2027",
+        "league",
+        "premier"
+      ],
+      "topics": [],
+      "teams": [],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "French Ligue 1",
+        "German Bundesliga",
+        "Italian Serie A",
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
+    "slug": "80ee94b7fc2adbb6",
+    "title": "Comment l'Espagne se fait doubler par le Maroc pour la finale du Mondial 2030 à cause de l'extrême droite",
+    "summary": "Les récents résultats des élections en Espagne pourraient finalement offrir une opportunité en or au Maroc pour accueillir la finale de la Coupe du Monde.",
+    "summary_short": "Les récents résultats des élections en Espagne pourraient finalement offrir une opportunité en or au Maroc pour accueillir la finale de la Coupe du Monde.",
+    "content": "Les récents résultats des élections en Espagne pourraient finalement offrir une opportunité en or au Maroc pour accueillir la finale de la Coupe du Monde.",
+    "paragraphs": [
+      "Les récents résultats des élections en Espagne pourraient finalement offrir une opportunité en or au Maroc pour accueillir la finale de la Coupe du Monde."
+    ],
+    "key_points": [
+      "Les récents résultats des élections en Espagne pourraient finalement offrir une opportunité en or au Maroc pour accueillir la finale de la Coupe du Monde."
+    ],
+    "telegram_summary": "Les récents résultats des élections en Espagne pourraient finalement offrir une opportunité en or au Maroc pour accueillir la finale de la Coupe du Monde.",
+    "link": "https://www.onzemondial.com/coupe-du-monde/comment-lespagne-se-fait-doubler-par-le-maroc-pour-la-finale-du-mondial-2030-a-cause-de-lextreme-droite-1017290",
+    "source_url": "https://www.onzemondial.com/coupe-du-monde/comment-lespagne-se-fait-doubler-par-le-maroc-pour-la-finale-du-mondial-2030-a-cause-de-lextreme-droite-1017290",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=80ee94b7fc2adbb6",
+    "published": "2026-12-24T20:25:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017290/413101/1200-L-comment-l-espagne-se-fait-doubler-par-le-maroc-pour-la-finale-du-mondial-2030-cause-de-l-extrme-droite.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017290/413101/1200-L-comment-l-espagne-se-fait-doubler-par-le-maroc-pour-la-finale-du-mondial-2030-cause-de-l-extrme-droite.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "6a21049288c63b55",
+    "title": "Mercato OM : Un ancien espoir du centre de formation échappe aux dirigeants marseillais et va filer en Italie",
+    "summary": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
+    "summary_short": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
+    "content": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
+    "paragraphs": [
+      "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme."
+    ],
+    "key_points": [
+      "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme."
+    ],
+    "telegram_summary": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-ancien-espoir-du-centre-de-formation-echappe-aux-dirigeants-marseillais-et-va-filer-en-italie-550179.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-ancien-espoir-du-centre-de-formation-echappe-aux-dirigeants-marseillais-et-va-filer-en-italie-550179.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a21049288c63b55",
+    "published": "2026-12-24T20:22:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260217083906-5380.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260217083906-5380.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "c5083436d6e03f5a",
+    "title": "Liga : Course au titre : les prédictions",
+    "summary": "Le Barça, grand favori de la course au titre en Liga, peut-il voir le Real Madrid - ou l'Atlético - revenir dans la seconde partie de saison ? Les Blaugrana font un quasi sans-faute pour le moment.",
+    "summary_short": "Le Barça, grand favori de la course au titre en Liga, peut-il voir le Real Madrid - ou l'Atlético - revenir dans la seconde partie de saison ? Les Blaugrana font un quasi sans-faute pour le moment.",
+    "content": "Le Barça, grand favori de la course au titre en Liga, peut-il voir le Real Madrid - ou l'Atlético - revenir dans la seconde partie de saison ? Les Blaugrana font un quasi sans-faute pour le moment.",
+    "paragraphs": [
+      "Le Barça, grand favori de la course au titre en Liga, peut-il voir le Real Madrid - ou l'Atlético - revenir dans la seconde partie de saison ? Les Blaugrana font un quasi sans-faute pour le moment."
+    ],
+    "key_points": [
+      "Le Barça, grand favori de la course au titre en Liga, peut-il voir le Real Madrid - ou l'Atlético - revenir dans la seconde partie de saison ?",
+      "Les Blaugrana font un quasi sans-faute pour le moment."
+    ],
+    "telegram_summary": "Le Barça, grand favori de la course au titre en Liga, peut-il voir le Real Madrid - ou l'Atlético - revenir dans la seconde partie de saison ? Les Blaugrana font un quasi sans-faute pour le moment.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-liga-course-au-titre-les-predictions-550141.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-liga-course-au-titre-les-predictions-550141.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c5083436d6e03f5a",
+    "published": "2026-12-24T20:15:00+00:00",
+    "image": "https://s2.dmcdn.net/v/i2pZo1hBF6NgFqGr3/x1080",
+    "source_image": "https://s2.dmcdn.net/v/i2pZo1hBF6NgFqGr3/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "062d3811ab339303",
+    "title": "Un duel OL-Paris FC pour remplacer Al-Khelaïfi... quelques semaines ? Les coulisses de l'élection de la LFP",
+    "summary": "La LFP va vivre un renouvellement de certains de ses postes mais cela pourrait être l'affaire de seulement quelques semaines.",
+    "summary_short": "La LFP va vivre un renouvellement de certains de ses postes mais cela pourrait être l'affaire de seulement quelques semaines.",
+    "content": "La LFP va vivre un renouvellement de certains de ses postes mais cela pourrait être l'affaire de seulement quelques semaines.",
+    "paragraphs": [
+      "La LFP va vivre un renouvellement de certains de ses postes mais cela pourrait être l'affaire de seulement quelques semaines."
+    ],
+    "key_points": [
+      "La LFP va vivre un renouvellement de certains de ses postes mais cela pourrait être l'affaire de seulement quelques semaines."
+    ],
+    "telegram_summary": "La LFP va vivre un renouvellement de certains de ses postes mais cela pourrait être l'affaire de seulement quelques semaines.",
+    "link": "https://www.onzemondial.com/ligue-1/un-duel-ol-paris-fc-pour-remplacer-al-khelaifi-quelques-semaines-les-coulisses-de-lelection-de-la-lfp-1017284",
+    "source_url": "https://www.onzemondial.com/ligue-1/un-duel-ol-paris-fc-pour-remplacer-al-khelaifi-quelques-semaines-les-coulisses-de-lelection-de-la-lfp-1017284",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=062d3811ab339303",
+    "published": "2026-12-24T20:04:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017284/413099/1200-L-un-duel-ol-paris-fc-pour-remplacer-al-khelafi-quelques-semaines-les-coulisses-de-l-lection-de-la-lfp.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017284/413099/1200-L-un-duel-ol-paris-fc-pour-remplacer-al-khelafi-quelques-semaines-les-coulisses-de-l-lection-de-la-lfp.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "67688c59b466baeb",
@@ -691,7 +727,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -959,7 +995,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1256,7 +1292,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1320,7 +1356,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1383,7 +1419,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2024,7 +2060,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2223,7 +2259,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:10:35.798889+00:00"
+      "checked_at": "2026-12-24T20:40:42.957062+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2298,39 +2334,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "de53baf7acbbe722",
-    "title": "Justice : Joey Barton placé à l'isolement après la découverte d'un téléphone et de cannabis dans sa cellule de prison",
-    "summary": "Joey Barton va passer Noël à l'isolement dans sa cellule à Liverpool.",
-    "summary_short": "Joey Barton va passer Noël à l'isolement dans sa cellule à Liverpool.",
-    "content": "Joey Barton va passer Noël à l'isolement dans sa cellule à Liverpool.",
-    "paragraphs": [
-      "Joey Barton va passer Noël à l'isolement dans sa cellule à Liverpool."
-    ],
-    "key_points": [
-      "Joey Barton va passer Noël à l'isolement dans sa cellule à Liverpool."
-    ],
-    "telegram_summary": "Joey Barton va passer Noël à l'isolement dans sa cellule à Liverpool.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-justice-joey-barton-place-a-l-isolement-apres-la-decouverte-d-un-telephone-et-de-cannabis-dans-sa-cellule-de-prison-550155.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-justice-joey-barton-place-a-l-isolement-apres-la-decouverte-d-un-telephone-et-de-cannabis-dans-sa-cellule-de-prison-550155.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=de53baf7acbbe722",
-    "published": "2026-12-24T12:43:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240219115350-6142.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240219115350-6142.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
