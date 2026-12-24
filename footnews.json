@@ -18,8 +18,8 @@
     "published": "2026-12-24T19:20:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/coupe-de-france/2023/une/cdf-20230210165615-4619.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -52,8 +52,8 @@
     "published": "2026-12-24T19:00:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224154336-1834.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224154336-1834.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -224,8 +224,8 @@
     "published": "2026-12-24T14:32:00+00:00",
     "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
     "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
+    "image_origin": "generated_fallback",
+    "image_layout": "general-banner",
     "source": "MadeInFoot",
     "source_priority": 88,
     "source_region": "international",
@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -376,6 +376,76 @@
     "quality_score": 90
   },
   {
+    "slug": "b95f2ab6baed9430",
+    "title": "Portugal : Cristiano Ronaldo, la folle course aux 1000 buts",
+    "summary": "Cristiano Ronaldo, buteur sur penalty contre Al-Ahli en Supercoupe d'Arabie Saoudite, compte désormais 992 buts dans sa carrière.",
+    "summary_short": "Cristiano Ronaldo, buteur sur penalty contre Al-Ahli en Supercoupe d'Arabie Saoudite, compte désormais 992 buts dans sa carrière.",
+    "content": "Cristiano Ronaldo, buteur sur penalty contre Al-Ahli en Supercoupe d'Arabie Saoudite, compte désormais 992 buts dans sa carrière.",
+    "paragraphs": [
+      "Cristiano Ronaldo, buteur sur penalty contre Al-Ahli en Supercoupe d'Arabie Saoudite, compte désormais 992 buts dans sa carrière."
+    ],
+    "key_points": [
+      "Cristiano Ronaldo, buteur sur penalty contre Al-Ahli en Supercoupe d'Arabie Saoudite, compte désormais 992 buts dans sa carrière."
+    ],
+    "telegram_summary": "Cristiano Ronaldo, buteur sur penalty contre Al-Ahli en Supercoupe d'Arabie Saoudite, compte désormais 992 buts dans sa carrière.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-portugal-cristiano-ronaldo-la-folle-course-aux-1000-buts-550158.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-portugal-cristiano-ronaldo-la-folle-course-aux-1000-buts-550158.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b95f2ab6baed9430",
+    "published": "2026-12-24T20:45:00+00:00",
+    "image": "https://s1.dmcdn.net/v/i33d-1hBHe76ZpjVJ/x1080",
+    "source_image": "https://s1.dmcdn.net/v/i33d-1hBHe76ZpjVJ/x1080",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50075485",
+      "url": "https://www.espn.com/soccer/story/_/id/50075485/cristiano-ronaldo-long-history-rows-portugal-manchester-united-real-madrid-juventus-coaches",
+      "published": "2026-11-05T16:21:16Z",
+      "score": 0.214,
+      "matched_terms": [
+        "cristiano",
+        "portugal",
+        "ronaldo"
+      ],
+      "topics": [
+        "blog - the toe poke"
+      ],
+      "teams": [
+        "Al Nassr",
+        "Juventus",
+        "Manchester United",
+        "Portugal",
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Cristiano Ronaldo"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Italian Serie A",
+        "Saudi Pro League",
+        "Soccer",
+        "Spanish LALIGA",
+        "UEFA Nations League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "0b616d2918bcf16b",
     "title": "Premier League : Le premier bilan de la saison 2026-2027",
     "summary": "À l'heure où la Premier League s'apprête à vivre un Boxing Day plein d'enjeu, voici un premier bilan de cette première partie de saison en chiffres.",
@@ -427,7 +497,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -468,40 +538,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "6a21049288c63b55",
-    "title": "Mercato OM : Un ancien espoir du centre de formation échappe aux dirigeants marseillais et va filer en Italie",
-    "summary": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
-    "summary_short": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
-    "content": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
-    "paragraphs": [
-      "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme."
-    ],
-    "key_points": [
-      "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme."
-    ],
-    "telegram_summary": "Selon les informations de Foot Mercato, Aman Moegne, ancien joueur du centre de formation de l'OM qui est actuellement au Burel FC, va signer professionnel à Côme.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-ancien-espoir-du-centre-de-formation-echappe-aux-dirigeants-marseillais-et-va-filer-en-italie-550179.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-un-ancien-espoir-du-centre-de-formation-echappe-aux-dirigeants-marseillais-et-va-filer-en-italie-550179.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6a21049288c63b55",
-    "published": "2026-12-24T20:22:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260217083906-5380.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260217083906-5380.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "c5083436d6e03f5a",
@@ -571,40 +607,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "67688c59b466baeb",
-    "title": "Mercato PSG : Godts en progression, Ferran Torres irrégulier, Digne en difficulté : le bilan des recrues estivales",
-    "summary": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
-    "summary_short": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
-    "content": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
-    "paragraphs": [
-      "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres."
-    ],
-    "key_points": [
-      "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres."
-    ],
-    "telegram_summary": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-godts-en-progression-ferran-torres-irregulier-digne-en-difficulte-le-bilan-des-recrues-estivales-550178.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-godts-en-progression-ferran-torres-irregulier-digne-en-difficulte-le-bilan-des-recrues-estivales-550178.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67688c59b466baeb",
-    "published": "2026-12-24T19:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261216184507-7656.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261216184507-7656.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "d5cfce85ee2058de",
@@ -727,81 +729,13 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "BBC Sport",
       "ESPN"
     ],
     "quality_score": 93
-  },
-  {
-    "slug": "9da4e51daf73fcb2",
-    "title": "Stade Brestois : Les Bretons devraient être privés d'un élément de taille en attaque pour la réception de l'OM",
-    "summary": "Le Stade Brestois affrontera l'OM le 2 janvier 2027.",
-    "summary_short": "Le Stade Brestois affrontera l'OM le 2 janvier 2027.",
-    "content": "Le Stade Brestois affrontera l'OM le 2 janvier 2027.",
-    "paragraphs": [
-      "Le Stade Brestois affrontera l'OM le 2 janvier 2027."
-    ],
-    "key_points": [
-      "Le Stade Brestois affrontera l'OM le 2 janvier 2027."
-    ],
-    "telegram_summary": "Le Stade Brestois affrontera l'OM le 2 janvier 2027.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-stade-brestois-les-bretons-devraient-etre-prives-d-un-element-de-taille-en-attaque-pour-la-reception-de-l-om-550176.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-stade-brestois-les-bretons-devraient-etre-prives-d-un-element-de-taille-en-attaque-pour-la-reception-de-l-om-550176.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9da4e51daf73fcb2",
-    "published": "2026-12-24T18:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221224091517-1903.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2022/une/-20221224091517-1903.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Polémique",
-    "category_emoji": "🔥",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "28f654d87616b6a6",
-    "title": "LFP : Plusieurs dirigeants de Ligue 1 à la lutte pour succéder à Nasser Al-Khelaïfi et Waldemar Kita",
-    "summary": "Deux sièges sont à pourvoir au sein du conseil d'administration de la LFP à la suite du départ de Nasser Al-Khelaïfi et de Waldemar Kita.",
-    "summary_short": "Deux sièges sont à pourvoir au sein du conseil d'administration de la LFP à la suite du départ de Nasser Al-Khelaïfi et de Waldemar Kita.",
-    "content": "Deux sièges sont à pourvoir au sein du conseil d'administration de la LFP à la suite du départ de Nasser Al-Khelaïfi et de Waldemar Kita.",
-    "paragraphs": [
-      "Deux sièges sont à pourvoir au sein du conseil d'administration de la LFP à la suite du départ de Nasser Al-Khelaïfi et de Waldemar Kita."
-    ],
-    "key_points": [
-      "Deux sièges sont à pourvoir au sein du conseil d'administration de la LFP à la suite du départ de Nasser Al-Khelaïfi et de Waldemar Kita."
-    ],
-    "telegram_summary": "Deux sièges sont à pourvoir au sein du conseil d'administration de la LFP à la suite du départ de Nasser Al-Khelaïfi et de Waldemar Kita.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-lfp-plusieurs-dirigeants-de-ligue-1-a-la-lutte-pour-succeder-a-nasser-al-khelaifi-et-waldemar-kita-550175.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-lfp-plusieurs-dirigeants-de-ligue-1-a-la-lutte-pour-succeder-a-nasser-al-khelaifi-et-waldemar-kita-550175.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=28f654d87616b6a6",
-    "published": "2026-12-24T18:40:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250518121000-9471.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2025/une/l1-20250518121000-9471.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "9afbab497465983a",
@@ -836,40 +770,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "7cda63784e6efea4",
-    "title": "Mercato Rennes : Les dirigeants rennais sur le point de boucler une prolongation majeure avant le mercato hivernal",
-    "summary": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "summary_short": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "content": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "paragraphs": [
-      "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal."
-    ],
-    "key_points": [
-      "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal."
-    ],
-    "telegram_summary": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-550174.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-550174.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7cda63784e6efea4",
-    "published": "2026-12-24T18:16:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012162829-4857.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012162829-4857.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "d8dc3068889f3f1f",
@@ -995,7 +895,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1206,40 +1106,6 @@
     "quality_score": 90
   },
   {
-    "slug": "bd9a26a8c6819eca",
-    "title": "Mercato OM : Marseille vient aux renseignements pour cet attaquant, son agent sort du silence !",
-    "summary": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
-    "summary_short": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
-    "content": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
-    "paragraphs": [
-      "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal."
-    ],
-    "key_points": [
-      "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal."
-    ],
-    "telegram_summary": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-vient-aux-renseignements-pour-cet-attaquant-son-agent-sort-du-silence-550171.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-vient-aux-renseignements-pour-cet-attaquant-son-agent-sort-du-silence-550171.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd9a26a8c6819eca",
-    "published": "2026-12-24T16:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261224171018-2573.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261224171018-2573.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "562f3fceed3fadea",
     "title": "Manchester United : Mauricio Pochettino met un gros coup de pression pour le mercato",
     "summary": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
@@ -1292,7 +1158,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1356,7 +1222,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1419,7 +1285,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1460,40 +1326,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "44e76e34fc86d680",
-    "title": "Le Havre AC : Un joueur du HAC subit une opération et manquera les premiers matchs de l'année 2027",
-    "summary": "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien.",
-    "summary_short": "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien.",
-    "content": "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien.",
-    "paragraphs": [
-      "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien."
-    ],
-    "key_points": [
-      "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien."
-    ],
-    "telegram_summary": "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-le-havre-ac-un-joueur-du-hac-subit-une-operation-et-manquera-les-premiers-matchs-de-l-annee-2027-550168.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-le-havre-ac-un-joueur-du-hac-subit-une-operation-et-manquera-les-premiers-matchs-de-l-annee-2027-550168.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=44e76e34fc86d680",
-    "published": "2026-12-24T15:34:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261112191326-6181.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261112191326-6181.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "b90e63195b89e26c",
@@ -1737,40 +1569,6 @@
     "quality_score": 92
   },
   {
-    "slug": "a5976d7168f533c3",
-    "title": "LFP : Michael Gerlinger et Jean-Marc Gallot postulent pour rejoindre le CA de la LFP",
-    "summary": "Ce 8 janvier prochain, la LFP va réunior son conseil d'administration de la Ligue.",
-    "summary_short": "Ce 8 janvier prochain, la LFP va réunior son conseil d'administration de la Ligue.",
-    "content": "Ce 8 janvier prochain, la LFP va réunior son conseil d'administration de la Ligue.",
-    "paragraphs": [
-      "Ce 8 janvier prochain, la LFP va réunior son conseil d'administration de la Ligue."
-    ],
-    "key_points": [
-      "Ce 8 janvier prochain, la LFP va réunior son conseil d'administration de la Ligue."
-    ],
-    "telegram_summary": "Ce 8 janvier prochain, la LFP va réunior son conseil d'administration de la Ligue.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-lfp-michael-gerlinger-et-jean-marc-gallot-postulent-pour-rejoindre-le-ca-de-la-lfp-550165.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-lfp-michael-gerlinger-et-jean-marc-gallot-postulent-pour-rejoindre-le-ca-de-la-lfp-550165.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a5976d7168f533c3",
-    "published": "2026-12-24T14:52:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217093213-2605.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217093213-2605.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "7a5ebef16f83ff9b",
     "title": "Ex-OM : cannabis, clé USB et téléphone caché en cellule… Joey Barton va passer Noël à l'isolement !",
     "summary": "Emprisonné depuis plusieurs mois, Joey Barton continue de faire parler de lui derrière les barreaux !",
@@ -1872,40 +1670,6 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "83888f6945de9df8",
-    "title": "Mercato : Le Sporting refuse une offre XXL pour l'ancien flop de l'OM Luis Suárez",
-    "summary": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
-    "summary_short": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
-    "content": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
-    "paragraphs": [
-      "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez."
-    ],
-    "key_points": [
-      "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez."
-    ],
-    "telegram_summary": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-sporting-refuse-une-offre-xxl-pour-l-ancien-flop-de-l-om-luis-suarez-550162.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-sporting-refuse-une-offre-xxl-pour-l-ancien-flop-de-l-om-luis-suarez-550162.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=83888f6945de9df8",
-    "published": "2026-12-24T14:02:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/lp-20261010102042-4317.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/lp-20261010102042-4317.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "564dc6de563d8ad9",
@@ -2060,47 +1824,13 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
+      "checked_at": "2026-12-24T21:12:31.966762+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
-  },
-  {
-    "slug": "6014a6a19cf397c9",
-    "title": "Ligue 1 : Rulli, Sangaré, Maitland-Niles... Que deviennent ces anciens joueurs de L1 qui ont rejoint la Premier League l'été dernier ? (épisode 1/4)",
-    "summary": "Arrivés en Angleterre durant l'été, ces cinq anciens pensionnaires de Ligue 1 vivent des premiers mois très différents en Premier League.",
-    "summary_short": "Arrivés en Angleterre durant l'été, ces cinq anciens pensionnaires de Ligue 1 vivent des premiers mois très différents en Premier League.",
-    "content": "Arrivés en Angleterre durant l'été, ces cinq anciens pensionnaires de Ligue 1 vivent des premiers mois très différents en Premier League.",
-    "paragraphs": [
-      "Arrivés en Angleterre durant l'été, ces cinq anciens pensionnaires de Ligue 1 vivent des premiers mois très différents en Premier League."
-    ],
-    "key_points": [
-      "Arrivés en Angleterre durant l'été, ces cinq anciens pensionnaires de Ligue 1 vivent des premiers mois très différents en Premier League."
-    ],
-    "telegram_summary": "Arrivés en Angleterre durant l'été, ces cinq anciens pensionnaires de Ligue 1 vivent des premiers mois très différents en Premier League.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-rulli-sangare-maitland-niles-que-deviennent-ces-anciens-joueurs-de-l1-qui-ont-rejoint-la-premier-league-l-ete-dernier-episode-1-4-550160.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-rulli-sangare-maitland-niles-que-deviennent-ces-anciens-joueurs-de-l1-qui-ont-rejoint-la-premier-league-l-ete-dernier-episode-1-4-550160.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6014a6a19cf397c9",
-    "published": "2026-12-24T13:44:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224144250-2578.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224144250-2578.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   },
   {
     "slug": "40255d1e3d039ee9",
@@ -2207,67 +1937,6 @@
     "quality_score": 82
   },
   {
-    "slug": "4f6a4e2e66f29d4c",
-    "title": "Mercato Real Madrid : L'appel décisif de José Mourinho pour détourner Yan Diomandé du PSG",
-    "summary": "Cet été, Yan Diomandé a eu l'embarras du choix pour trouver son nouveau club.",
-    "summary_short": "Cet été, Yan Diomandé a eu l'embarras du choix pour trouver son nouveau club.",
-    "content": "Cet été, Yan Diomandé a eu l'embarras du choix pour trouver son nouveau club.",
-    "paragraphs": [
-      "Cet été, Yan Diomandé a eu l'embarras du choix pour trouver son nouveau club."
-    ],
-    "key_points": [
-      "Cet été, Yan Diomandé a eu l'embarras du choix pour trouver son nouveau club."
-    ],
-    "telegram_summary": "Cet été, Yan Diomandé a eu l'embarras du choix pour trouver son nouveau club.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-l-appel-decisif-de-jose-mourinho-pour-detourner-yan-diomande-du-psg-550157.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-l-appel-decisif-de-jose-mourinho-pour-detourner-yan-diomande-du-psg-550157.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4f6a4e2e66f29d4c",
-    "published": "2026-12-24T13:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261025220239-2384.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/liga-20261025220239-2384.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50735846",
-      "url": "https://www.espn.com/soccer/story/_/id/50735846/mourinho-real-madrid-champions-league",
-      "published": "2026-12-10T10:00:32Z",
-      "score": 0.364,
-      "matched_terms": [
-        "jose",
-        "madrid",
-        "mourinho",
-        "real"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Real Madrid"
-      ],
-      "athletes": [],
-      "leagues": [
-        "Soccer",
-        "UEFA Champions League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T20:40:42.957062+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
-  },
-  {
     "slug": "f0cdc7048c2c59a7",
     "title": "Équipe de France : gros coup dur pour un attaquant de Premier League, le rêve Bleu s'éloigne",
     "summary": "Jean-Philippe Mateta va manquer plusieurs semaines de compétition avec Crystal Palace.",
@@ -2329,6 +1998,347 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "d3e5df568de4b4f5",
+    "title": "Quiz: Can you guess our EFL festive footballers XI?",
+    "summary": "Can you guess our EFL Festive Footballer XI?",
+    "summary_short": "Can you guess our EFL Festive Footballer XI?",
+    "content": "Can you guess our EFL Festive Footballer XI?",
+    "paragraphs": [
+      "Can you guess our EFL Festive Footballer XI?"
+    ],
+    "key_points": [
+      "Can you guess our EFL Festive Footballer XI?"
+    ],
+    "telegram_summary": "Can you guess our EFL Festive Footballer XI?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3e5df568de4b4f5",
+    "published": "2026-12-24T12:12:02+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Afrique",
+    "category_emoji": "🌍",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f94e8de117583df1",
+    "title": "Liverpool favour Fajardo as new technical director",
+    "summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "summary_short": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "content": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "paragraphs": [
+      "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window."
+    ],
+    "key_points": [
+      "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window."
+    ],
+    "telegram_summary": "Real Betis sporting director Manu Fajardo is expected to become Liverpool's technical director after the January transfer window.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmwyyxrj9g3wo?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f94e8de117583df1",
+    "published": "2026-12-24T12:01:03+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4ee7/live/a0df5480-ff85-11f1-9fa0-6d7365de9e4a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "b4f1922f315a8f0c",
+    "title": "Norwich appoint Tomasson head coach in Clement's absence",
+    "summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+    "summary_short": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+    "content": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+    "paragraphs": [
+      "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
+    ],
+    "key_points": [
+      "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer."
+    ],
+    "telegram_summary": "Norwich City appoint Jon Dahl Tomasson as head coach while Philippe Clement undergoes treatment for cancer.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/crlyygdxql3do?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4f1922f315a8f0c",
+    "published": "2026-12-24T12:00:35+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2844/live/9df73ed0-ff7c-11f1-8061-f1fe7bbd3e63.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "1021763bca3a2288",
+    "title": "'Right place for me' - winger Gassama extends Rangers stay",
+    "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+    "summary_short": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+    "content": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+    "paragraphs": [
+      "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
+    ],
+    "key_points": [
+      "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
+    ],
+    "telegram_summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1021763bca3a2288",
+    "published": "2026-12-24T10:04:16+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "f9c0bcc64ae46208",
+    "title": "EFL preview: Boro going up? McClaren going down?",
+    "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "summary_short": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "content": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "paragraphs": [
+      "BBC Sport picks five key talking points from the EFL for Boxing Day."
+    ],
+    "key_points": [
+      "BBC Sport picks five key talking points from the EFL for Boxing Day."
+    ],
+    "telegram_summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9c0bcc64ae46208",
+    "published": "2026-12-24T08:26:09+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "7d6bb3b271604998",
+    "title": "Chasing Messi and solving No 9 issue - inside Raphinha's brilliant season",
+    "summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+    "summary_short": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+    "content": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+    "paragraphs": [
+      "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?"
+    ],
+    "key_points": [
+      "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?"
+    ],
+    "telegram_summary": "Raphinha is on track to beat Lionel Messi's record La Liga goalscoring season - how has he adapted so well to being Barcelona's striker?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmdxx9xkz5d9o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7d6bb3b271604998",
+    "published": "2026-12-24T07:57:18+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/04c9/live/72741990-fef5-11f1-b2da-2b3f653cd9b4.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "980da992587d1b3c",
+    "title": "Dopage: éclaboussé par de nombreux cas, le Kenya adopte une nouvelle loi",
+    "summary": "Depuis 2017, plus de 140 athlètes kényans ont été sanctionnés pour dopage. À deux ans des championnats du monde d'athlétisme à Nairobi, le pays vient d'adopter une nouvelle législation le 22 décembre 2026.",
+    "summary_short": "Depuis 2017, plus de 140 athlètes kényans ont été sanctionnés pour dopage. À deux ans des championnats du monde d'athlétisme à Nairobi, le pays vient d'adopter une nouvelle législation le 22 décembre 2026.",
+    "content": "Depuis 2017, plus de 140 athlètes kényans ont été sanctionnés pour dopage. À deux ans des championnats du monde d'athlétisme à Nairobi, le pays vient d'adopter une nouvelle législation le 22 décembre 2026.",
+    "paragraphs": [
+      "Depuis 2017, plus de 140 athlètes kényans ont été sanctionnés pour dopage. À deux ans des championnats du monde d'athlétisme à Nairobi, le pays vient d'adopter une nouvelle législation le 22 décembre 2026."
+    ],
+    "key_points": [
+      "Depuis 2017, plus de 140 athlètes kényans ont été sanctionnés pour dopage.",
+      "À deux ans des championnats du monde d'athlétisme à Nairobi, le pays vient d'adopter une nouvelle législation le 22 décembre 2026."
+    ],
+    "telegram_summary": "Depuis 2017, plus de 140 athlètes kényans ont été sanctionnés pour dopage. À deux ans des championnats du monde d'athlétisme à Nairobi, le pays vient d'adopter une nouvelle législation le 22 décembre 2026.",
+    "link": "https://www.rfi.fr/fr/podcasts/journal-des-sports-afrique/20261224-dopage-%C3%A9clabouss%C3%A9-par-de-nombreux-cas-le-kenya-adopte-une-nouvelle-loi",
+    "source_url": "https://www.rfi.fr/fr/podcasts/journal-des-sports-afrique/20261224-dopage-%C3%A9clabouss%C3%A9-par-de-nombreux-cas-le-kenya-adopte-une-nouvelle-loi",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=980da992587d1b3c",
+    "published": "2026-12-24T07:08:03+00:00",
+    "image": "https://s.rfi.fr/media/display/2d4357d8-e3f6-11f1-a1cb-ff16da94d1fe/w:1024/p:16x9/Peres-Jepchirchir.jpg",
+    "source_image": "https://s.rfi.fr/media/display/2d4357d8-e3f6-11f1-a1cb-ff16da94d1fe/w:1024/p:16x9/Peres-Jepchirchir.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "1bad623d8e393dc7",
+    "title": "Yeboah, Asprilla, Wanchope - who is your club's cult hero?",
+    "summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+    "summary_short": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+    "content": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+    "paragraphs": [
+      "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too."
+    ],
+    "key_points": [
+      "We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too."
+    ],
+    "telegram_summary": "Every club has a cult hero. We've remembered 10 of the Premier League's greatest, and would love to hear your stories, too.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/c5vg21m8emlro?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1bad623d8e393dc7",
+    "published": "2026-12-24T06:20:16+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3515/live/0bf81b50-f318-11f1-99b6-a35a62fa4264.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "9a2dafbe031e8f31",
+    "title": "West Brom 'great escape' hero Hoult dies aged 54",
+    "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+    "summary_short": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+    "content": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+    "paragraphs": [
+      "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54."
+    ],
+    "key_points": [
+      "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54."
+    ],
+    "telegram_summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a2dafbe031e8f31",
+    "published": "2026-12-23T21:14:42+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/9b37/live/7a276660-ff13-11f1-aebd-79a7a320d3e1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
+    "slug": "b0f11175644a3252",
+    "title": "Ronaldo scores 992nd goal as Al-Nassr win Super Cup",
+    "summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+    "summary_short": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+    "content": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+    "paragraphs": [
+      "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup."
+    ],
+    "key_points": [
+      "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup."
+    ],
+    "telegram_summary": "Cristiano Ronaldo scores his 992nd goal to close in on 1,000 competitive goals as Al-Nassr beat Al-Ahli 3–1 in the final of the Saudi Super Cup.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwdrrdlv1z56o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b0f11175644a3252",
+    "published": "2026-12-23T19:20:34+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/2dc6/live/404451c0-ff03-11f1-9fa6-cf13276c3d88.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "BBC Sport"
