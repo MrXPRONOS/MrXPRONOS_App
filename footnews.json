@@ -189,7 +189,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -248,7 +248,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -537,6 +537,108 @@
     "quality_score": 90
   },
   {
+    "slug": "7cda63784e6efea4",
+    "title": "Mercato Rennes : Les dirigeants rennais sur le point de boucler une prolongation majeure avant le mercato hivernal",
+    "summary": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
+    "summary_short": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
+    "content": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
+    "paragraphs": [
+      "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal."
+    ],
+    "key_points": [
+      "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal."
+    ],
+    "telegram_summary": "D'après les informations de Fabrizio Romano, le Stade Rennais est sur le point de prolonger le contrat d'Abdelhamid Aït Boudlal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-550174.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-rennes-les-dirigeants-rennais-sur-le-point-de-boucler-une-prolongation-majeure-avant-le-mercato-hivernal-550174.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7cda63784e6efea4",
+    "published": "2026-12-24T18:16:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012162829-4857.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261012162829-4857.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "d8dc3068889f3f1f",
+    "title": "\"Une question de gros sous\", la délocalisation de Concarneau-PSG déclenche un tollé en Bretagne",
+    "summary": "Le choc de Coupe de France entre Concarneau et le PSG va se tenir à Guingamp, et ça ne plait pas du tout aux supporters de l'écurie bretonne.",
+    "summary_short": "Le choc de Coupe de France entre Concarneau et le PSG va se tenir à Guingamp, et ça ne plait pas du tout aux supporters de l'écurie bretonne.",
+    "content": "Le choc de Coupe de France entre Concarneau et le PSG va se tenir à Guingamp, et ça ne plait pas du tout aux supporters de l'écurie bretonne.",
+    "paragraphs": [
+      "Le choc de Coupe de France entre Concarneau et le PSG va se tenir à Guingamp, et ça ne plait pas du tout aux supporters de l'écurie bretonne."
+    ],
+    "key_points": [
+      "Le choc de Coupe de France entre Concarneau et le PSG va se tenir à Guingamp, et ça ne plait pas du tout aux supporters de l'écurie bretonne."
+    ],
+    "telegram_summary": "Le choc de Coupe de France entre Concarneau et le PSG va se tenir à Guingamp, et ça ne plait pas du tout aux supporters de l'écurie bretonne.",
+    "link": "https://www.onzemondial.com/coupe-de-france/une-question-de-gros-sous-la-delocalisation-de-concarneau-psg-declenche-un-tolle-en-bretagne-1017259",
+    "source_url": "https://www.onzemondial.com/coupe-de-france/une-question-de-gros-sous-la-delocalisation-de-concarneau-psg-declenche-un-tolle-en-bretagne-1017259",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d8dc3068889f3f1f",
+    "published": "2026-12-24T18:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017259/413093/1200-L-une-question-de-gros-sous-la-dlocalisation-de-concarneau-psg-dclenche-un-toll-en-bretagne.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017259/413093/1200-L-une-question-de-gros-sous-la-dlocalisation-de-concarneau-psg-dclenche-un-toll-en-bretagne.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "d490872755c1cff8",
+    "title": "Europe : la malédiction des croisés",
+    "summary": "Avec 14 ruptures du ligament croisé antérieur en cinq mois, la Liga fait face à une hécatombe. Loin de se limiter au champ...",
+    "summary_short": "Avec 14 ruptures du ligament croisé antérieur en cinq mois, la Liga fait face à une hécatombe. Loin de se limiter au champ...",
+    "content": "Avec 14 ruptures du ligament croisé antérieur en cinq mois, la Liga fait face à une hécatombe. Loin de se limiter au champ...",
+    "paragraphs": [
+      "Avec 14 ruptures du ligament croisé antérieur en cinq mois, la Liga fait face à une hécatombe. Loin de se limiter au champ..."
+    ],
+    "key_points": [
+      "Avec 14 ruptures du ligament croisé antérieur en cinq mois, la Liga fait face à une hécatombe."
+    ],
+    "telegram_summary": "Avec 14 ruptures du ligament croisé antérieur en cinq mois, la Liga fait face à une hécatombe. Loin de se limiter au champ...",
+    "link": "https://m.maxifoot.fr/football/article-66964.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66964.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d490872755c1cff8",
+    "published": "2026-12-24T17:44:53+00:00",
+    "image": "https://photo.maxifoot.fr/paris-sg-kvaratskhelia-doue-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/paris-sg-kvaratskhelia-doue-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
+  },
+  {
     "slug": "e1c1297acb3dd3fa",
     "title": "Real Madrid : un coup de fil au beau milieu de la nuit, comment Mourinho a détourné Diomande du PSG ?",
     "summary": "L'été dernier, alors que Yan Diomande semblait promis au PSG, José Mourinho a pris les choses en main.",
@@ -592,7 +694,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -889,7 +991,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -953,7 +1055,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1016,7 +1118,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1537,40 +1639,6 @@
     "quality_score": 77
   },
   {
-    "slug": "6fe16b88a3527852",
-    "title": "Lazio : l'incroyable revanche de Mandas",
-    "summary": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
-    "summary_short": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
-    "content": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
-    "paragraphs": [
-      "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac..."
-    ],
-    "key_points": [
-      "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio."
-    ],
-    "telegram_summary": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
-    "link": "https://m.maxifoot.fr/football/article-66962.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66962.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6fe16b88a3527852",
-    "published": "2026-12-24T13:59:28+00:00",
-    "image": "https://photo.maxifoot.fr/lazio-rome-mandas-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/lazio-rome-mandas-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "e23f04890e63ea93",
     "title": "Rennes met le paquet sur un attaquant brésilien, une énorme concurrence sur le dossier",
     "summary": "Le Stade Rennais place ses premiers pions sur le mercato d'hiver et s'intéresse à un ailier brésilien.",
@@ -1691,7 +1759,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1890,7 +1958,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2261,80 +2329,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T18:10:45.175965+00:00"
+      "checked_at": "2026-12-24T18:40:23.862351+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "afb9852ec0583d3c",
-    "title": "Mercato PSG : Les dirigeants parisiens viennent aux renseignements pour Kenan Yildiz !",
-    "summary": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
-    "summary_short": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
-    "content": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
-    "paragraphs": [
-      "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal."
-    ],
-    "key_points": [
-      "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal."
-    ],
-    "telegram_summary": "Le Paris Saint-Germain aurait pris des renseignements sur Kenan Yildiz, le jeune talent de la Juventus, en vue du mercato hivernal.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-viennent-aux-renseignements-pour-kenan-yildiz-550144.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-les-dirigeants-parisiens-viennent-aux-renseignements-pour-kenan-yildiz-550144.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=afb9852ec0583d3c",
-    "published": "2026-12-24T10:58:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/serie-a/2026/une/serie-a-20261224115736-6499.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "d610db835f1bfe6c",
-    "title": "Onze Mondial numéro 387 : Ibrahim Maza, le présent et le futur du football mondial !",
-    "summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "summary_short": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "content": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "paragraphs": [
-      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
-    ],
-    "key_points": [
-      "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !"
-    ],
-    "telegram_summary": "Retrouvez le numéro 386 de Onze Mondial désormais disponible en kiosque et sur notre boutique en ligne !",
-    "link": "https://kiosque.menlife.fr/common/product-article/352",
-    "source_url": "https://kiosque.menlife.fr/common/product-article/352",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d610db835f1bfe6c",
-    "published": "2026-12-24T10:40:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016653/412950/1200-L-onze-mondial-numro-387-ibrahim-maza-le-prsent-et-le-futur-du-football-mondial.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
