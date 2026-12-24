@@ -55,7 +55,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -223,7 +223,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -615,6 +615,40 @@
     "quality_score": 90
   },
   {
+    "slug": "e426ef4ff0668051",
+    "title": "Droits TV : l'OM et trois immenses clubs de Ligue 1 s'opposent à l'accord avec beIN Sports",
+    "summary": "L'OM, Lens, Rennes et le Paris FC réclament un réexamen des offres et s'opposent catégoriquement à l'accord convenu avec beIN Sports.",
+    "summary_short": "L'OM, Lens, Rennes et le Paris FC réclament un réexamen des offres et s'opposent catégoriquement à l'accord convenu avec beIN Sports.",
+    "content": "L'OM, Lens, Rennes et le Paris FC réclament un réexamen des offres et s'opposent catégoriquement à l'accord convenu avec beIN Sports.",
+    "paragraphs": [
+      "L'OM, Lens, Rennes et le Paris FC réclament un réexamen des offres et s'opposent catégoriquement à l'accord convenu avec beIN Sports."
+    ],
+    "key_points": [
+      "L'OM, Lens, Rennes et le Paris FC réclament un réexamen des offres et s'opposent catégoriquement à l'accord convenu avec beIN Sports."
+    ],
+    "telegram_summary": "L'OM, Lens, Rennes et le Paris FC réclament un réexamen des offres et s'opposent catégoriquement à l'accord convenu avec beIN Sports.",
+    "link": "https://www.onzemondial.com/ligue-1/droits-tv-lom-et-trois-immenses-clubs-de-ligue-1-sopposent-a-laccord-avec-bein-sports-1017160",
+    "source_url": "https://www.onzemondial.com/ligue-1/droits-tv-lom-et-trois-immenses-clubs-de-ligue-1-sopposent-a-laccord-avec-bein-sports-1017160",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e426ef4ff0668051",
+    "published": "2026-12-24T06:55:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017160/413070/1200-L-droits-tv-l-om-et-trois-immenses-clubs-de-ligue-1-s-opposent-l-accord-avec-bein-sports.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017160/413070/1200-L-droits-tv-l-om-et-trois-immenses-clubs-de-ligue-1-s-opposent-l-accord-avec-bein-sports.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
     "slug": "ec94211f7150ced7",
     "title": "Barça : « C'est très difficile », Luis Enrique ferme la porte à un retour en Catalogne",
     "summary": "Malgré son immense réussite au FC Barcelone, Luis Enrique ne se voit pas retrouver le banc blaugrana.",
@@ -752,7 +786,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1711,7 +1745,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1782,7 +1816,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1843,7 +1877,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2045,7 +2079,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2171,7 +2205,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2303,46 +2337,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T06:41:04.017178+00:00"
+      "checked_at": "2026-12-24T07:11:59.559805+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "ff6958663f572eea",
-    "title": "Who is in Ballon d'Or contention at halfway point?",
-    "summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-    "summary_short": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-    "content": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-    "paragraphs": [
-      "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders."
-    ],
-    "key_points": [
-      "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or."
-    ],
-    "telegram_summary": "We are only halfway through the season but some are wondering who might be in the running for the 2027 Ballon d'Or. BBC Sport looks at the contenders.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6x2w93xw0lro?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ff6958663f572eea",
-    "published": "2026-12-23T17:45:27+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/8bfc/live/3093cc20-feee-11f1-9d10-b1d652b84ce0.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
