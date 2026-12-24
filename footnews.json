@@ -155,7 +155,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -283,7 +283,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -572,6 +572,105 @@
     "quality_score": 90
   },
   {
+    "slug": "76a948265751a36d",
+    "title": "Liverpool : comment Jürgen Klopp a reboosté Florian Wirtz",
+    "summary": "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)",
+    "summary_short": "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)",
+    "content": "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)",
+    "paragraphs": [
+      "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)"
+    ],
+    "key_points": [
+      "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison.",
+      "Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)"
+    ],
+    "telegram_summary": "Tout va bien mieux pour Florian Wirtz à Liverpool cette saison. Le milieu offensif allemand est ainsi déjà impliqué dans plus de buts après 16 apparitions en Premier League que lors de toute la saison (…)",
+    "link": "https://www.footmercato.net/a8029306213378719173-liverpool-comment-jurgen-klopp-a-rebooste-florian-wirtz",
+    "source_url": "https://www.footmercato.net/a8029306213378719173-liverpool-comment-jurgen-klopp-a-rebooste-florian-wirtz",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=76a948265751a36d",
+    "published": "2026-12-24T16:30:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florian-wirtz-2627-6b16c04d77f80.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/florian-wirtz-2627-6b16c04d77f80.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "01db07c171ec3e39",
+    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
+    "summary_short": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
+    "content": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
+    "paragraphs": [
+      "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January."
+    ],
+    "key_points": [
+      "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January."
+    ],
+    "telegram_summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=01db07c171ec3e39",
+    "published": "2026-12-24T16:25:39+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50872476",
+      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "published": "2026-12-24T12:25:07Z",
+      "score": 0.286,
+      "matched_terms": [
+        "richarlison",
+        "trabzonspor"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "Tottenham Hotspur",
+        "Trabzonspor"
+      ],
+      "athletes": [
+        "Richarlison"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "Turkish Super Lig"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+    },
+    "quality_sources": [
+      "BBC Sport",
+      "ESPN"
+    ],
+    "quality_score": 90
+  },
+  {
     "slug": "bd9a26a8c6819eca",
     "title": "Mercato OM : Marseille vient aux renseignements pour cet attaquant, son agent sort du silence !",
     "summary": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
@@ -658,7 +757,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -722,7 +821,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -785,7 +884,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1460,7 +1559,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1694,77 +1793,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
       "ESPN"
     ],
     "quality_score": 96
-  },
-  {
-    "slug": "01db07c171ec3e39",
-    "title": "Richarlison departs Spurs to join Trabzonspor in £10m deal",
-    "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
-    "summary_short": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
-    "content": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
-    "paragraphs": [
-      "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January."
-    ],
-    "key_points": [
-      "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January."
-    ],
-    "telegram_summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to Â£10m on 1 January.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=01db07c171ec3e39",
-    "published": "2026-12-24T13:10:57+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b6da/live/4520d770-fd2a-11f1-92be-130b135e015a.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50872476",
-      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "published": "2026-12-24T12:25:07Z",
-      "score": 0.286,
-      "matched_terms": [
-        "richarlison",
-        "trabzonspor"
-      ],
-      "topics": [
-        "news",
-        "soccer transfers"
-      ],
-      "teams": [
-        "Tottenham Hotspur",
-        "Trabzonspor"
-      ],
-      "athletes": [
-        "Richarlison"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "Turkish Super Lig"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   },
   {
     "slug": "f0cdc7048c2c59a7",
@@ -1833,72 +1868,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "112b7b8214cfc86f",
-    "title": "Atlético de Madrid : un club italien se penche sur Robin Le Normand",
-    "summary": "Désireux de renforcer son secteur défensif lors du prochain mercato hivernal, l’Inter Milan explore plusieurs pistes sur le marché européen. Selon les informations du Corriere dello Sport, les (…)",
-    "summary_short": "Désireux de renforcer son secteur défensif lors du prochain mercato hivernal, l’Inter Milan explore plusieurs pistes sur le marché européen. Selon les informations du Corriere dello Sport, les (…)",
-    "content": "Désireux de renforcer son secteur défensif lors du prochain mercato hivernal, l’Inter Milan explore plusieurs pistes sur le marché européen. Selon les informations du Corriere dello Sport, les (…)",
-    "paragraphs": [
-      "Désireux de renforcer son secteur défensif lors du prochain mercato hivernal, l’Inter Milan explore plusieurs pistes sur le marché européen. Selon les informations du Corriere dello Sport, les (…)"
-    ],
-    "key_points": [
-      "Désireux de renforcer son secteur défensif lors du prochain mercato hivernal, l’Inter Milan explore plusieurs pistes sur le marché européen.",
-      "Selon les informations du Corriere dello Sport, les (…)"
-    ],
-    "telegram_summary": "Désireux de renforcer son secteur défensif lors du prochain mercato hivernal, l’Inter Milan explore plusieurs pistes sur le marché européen. Selon les informations du Corriere dello Sport, les (…)",
-    "link": "https://www.footmercato.net/a6677240466021013411-atletico-de-madrid-un-club-italien-se-penche-sur-robin-le-normand",
-    "source_url": "https://www.footmercato.net/a6677240466021013411-atletico-de-madrid-un-club-italien-se-penche-sur-robin-le-normand",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=112b7b8214cfc86f",
-    "published": "2026-12-24T12:48:50+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robin-le-normand-660d80ad70f9d.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/robin-le-normand-660d80ad70f9d.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50769650",
-      "url": "https://www.espn.com/video/clip/_/id/50769650/atletico-madrid-valencia-draw-2-2",
-      "published": "2026-12-13T17:33:33Z",
-      "score": 0.25,
-      "matched_terms": [
-        "atletico",
-        "madrid"
-      ],
-      "topics": [],
-      "teams": [
-        "Atlético Madrid",
-        "Valencia"
-      ],
-      "athletes": [
-        "Alejandro Grimaldo",
-        "Arnaut Danjuma",
-        "Copete",
-        "José Gayà",
-        "Pablo Barrios",
-        "Umar Sadiq"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "de53baf7acbbe722",
@@ -2195,7 +2164,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2328,7 +2297,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:24:05.786588+00:00"
+      "checked_at": "2026-12-24T16:40:27.913429+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
