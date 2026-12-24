@@ -1,5 +1,65 @@
 [
   {
+    "slug": "0cb6d29c3a006f0b",
+    "title": "Mercato Real Madrid : Le Real Madrid ouvre la porte à un départ de Vinicius Junior !",
+    "summary": "Le Real Madrid songerait à envoyer en prêt Vinicius Junior.",
+    "summary_short": "Le Real Madrid songerait à envoyer en prêt Vinicius Junior.",
+    "content": "Le Real Madrid songerait à envoyer en prêt Vinicius Junior.",
+    "paragraphs": [
+      "Le Real Madrid songerait à envoyer en prêt Vinicius Junior."
+    ],
+    "key_points": [
+      "Le Real Madrid songerait à envoyer en prêt Vinicius Junior."
+    ],
+    "telegram_summary": "Le Real Madrid songerait à envoyer en prêt Vinicius Junior.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-ouvre-la-porte-a-un-depart-de-vinicius-junior-550163.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-real-madrid-le-real-madrid-ouvre-la-porte-a-un-depart-de-vinicius-junior-550163.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=0cb6d29c3a006f0b",
+    "published": "2026-12-24T14:32:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20261124214355-7912.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50773957",
+      "url": "https://www.espn.com/video/clip/_/id/50773957/vinicius-junior-stunner-real-madrid-big-win-osasuna",
+      "published": "2026-12-13T22:36:32Z",
+      "score": 0.444,
+      "matched_terms": [
+        "junior",
+        "madrid",
+        "real",
+        "vinicius"
+      ],
+      "topics": [],
+      "teams": [
+        "Osasuna",
+        "Real Madrid"
+      ],
+      "athletes": [],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "f3df77ff8c3d2d77",
     "title": "Mercato : Arsenal veut toujours Vinicius, le Real prêt à dire oui ?",
     "summary": "Intéressé par Vinicius Junior l'été dernier, avant que l'ailier ne prolonge finalement son contrat au Real Madrid jusqu'en 2032, Arsenal pourrait revenir à la charge cet hiver. Et, cette fois-ci, les Merengue seraient prêts à ouvrir la porte !...",
@@ -119,7 +179,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -353,7 +413,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -394,66 +454,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "6ff07015c2bda401",
-    "title": "Bayern Munich : un départ se précise pour une pépite",
-    "summary": "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière. Selon les informations de Sky Sport Allemagne, la (…)",
-    "summary_short": "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière. Selon les informations de Sky Sport Allemagne, la (…)",
-    "content": "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière. Selon les informations de Sky Sport Allemagne, la (…)",
-    "paragraphs": [
-      "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière. Selon les informations de Sky Sport Allemagne, la (…)"
-    ],
-    "key_points": [
-      "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière.",
-      "Selon les informations de Sky Sport Allemagne, la (…)"
-    ],
-    "telegram_summary": "Considéré comme l’un des jeunes talents prometteurs du Bayern Munich, David Santos Daiber s’apprête à franchir une nouvelle étape dans sa carrière. Selon les informations de Sky Sport Allemagne, la (…)",
-    "link": "https://www.footmercato.net/a8864381706249958281-bayern-munich-un-depart-se-precise-pour-une-pepite",
-    "source_url": "https://www.footmercato.net/a8864381706249958281-bayern-munich-un-depart-se-precise-pour-une-pepite",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6ff07015c2bda401",
-    "published": "2026-12-24T10:30:24+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten238525-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dpaphotosten238525-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 5,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50778976",
-      "url": "https://www.espn.com/soccer/story/_/id/50778976/vincent-kompany-bayern-munich-shocking-slump-no-excuse",
-      "published": "2026-12-14T12:15:18Z",
-      "score": 0.2,
-      "matched_terms": [
-        "bayern",
-        "munich"
-      ],
-      "topics": [
-        "news"
-      ],
-      "teams": [
-        "Bayern Munich"
-      ],
-      "athletes": [],
-      "leagues": [
-        "German Bundesliga",
-        "Soccer"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "2a4dd5dc01faf574",
@@ -600,6 +600,40 @@
     "quality_score": 90
   },
   {
+    "slug": "9369eb9bc88302ec",
+    "title": "Toulouse : Guillaume Restes fait le point sur son avenir",
+    "summary": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
+    "summary_short": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
+    "content": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
+    "paragraphs": [
+      "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)"
+    ],
+    "key_points": [
+      "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)"
+    ],
+    "telegram_summary": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
+    "link": "https://www.footmercato.net/a694275841995443227-toulouse-guillaume-restes-fait-le-point-sur-son-avenir",
+    "source_url": "https://www.footmercato.net/a694275841995443227-toulouse-guillaume-restes-fait-le-point-sur-son-avenir",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9369eb9bc88302ec",
+    "published": "2026-12-24T14:14:34+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/guillaume-restes-2324.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/guillaume-restes-2324.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
     "slug": "cb645d66599d6548",
     "title": "Al-Nassr : redevenu le phénomène qu’il était, João Félix a un compte à régler avec l’Europe",
     "summary": "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs. À 27 ans, le Portugais semble avoir retrouvé son meilleur football. Mais après plusieurs (…)",
@@ -635,6 +669,40 @@
     "quality_score": 92
   },
   {
+    "slug": "83888f6945de9df8",
+    "title": "Mercato : Le Sporting refuse une offre XXL pour l'ancien flop de l'OM Luis Suárez",
+    "summary": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
+    "summary_short": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
+    "content": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
+    "paragraphs": [
+      "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez."
+    ],
+    "key_points": [
+      "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez."
+    ],
+    "telegram_summary": "Le Sporting a refusé une offre de 45 millions d'euros pour Luis Suárez.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-sporting-refuse-une-offre-xxl-pour-l-ancien-flop-de-l-om-luis-suarez-550162.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-le-sporting-refuse-une-offre-xxl-pour-l-ancien-flop-de-l-om-luis-suarez-550162.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=83888f6945de9df8",
+    "published": "2026-12-24T14:02:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/lp-20261010102042-4317.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/liga/2026/une/lp-20261010102042-4317.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "564dc6de563d8ad9",
     "title": "Cristiano Ronaldo et la quête des 1000 buts : le tonton gênant des repas de Noël, c’est lui",
     "summary": "Il faut s'arrêter, Cristiano.",
@@ -665,6 +733,40 @@
       "So Foot"
     ],
     "quality_score": 77
+  },
+  {
+    "slug": "6fe16b88a3527852",
+    "title": "Lazio : l'incroyable revanche de Mandas",
+    "summary": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
+    "summary_short": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
+    "content": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
+    "paragraphs": [
+      "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac..."
+    ],
+    "key_points": [
+      "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio."
+    ],
+    "telegram_summary": "Auteur d'un seul match officiel la saison dernière, Christos Mandas réalise des prouesses avec la Lazio. Le gardien grec, relanc&eac...",
+    "link": "https://m.maxifoot.fr/football/article-66962.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66962.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6fe16b88a3527852",
+    "published": "2026-12-24T13:59:28+00:00",
+    "image": "https://photo.maxifoot.fr/lazio-rome-mandas-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/lazio-rome-mandas-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "e23f04890e63ea93",
@@ -787,7 +889,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1021,7 +1123,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1085,7 +1187,7 @@
         "Turkish Super Lig"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1253,7 +1355,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1387,7 +1489,7 @@
         "Turkish Super Lig"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1589,7 +1691,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1687,7 +1789,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1764,40 +1866,6 @@
     "quality_score": 80
   },
   {
-    "slug": "16b75174a53c0901",
-    "title": "25 sujets de football pour couper court aux discussions politiques à Noël",
-    "summary": "En espérant que vous passiez un joyeux Noël !",
-    "summary_short": "En espérant que vous passiez un joyeux Noël !",
-    "content": "En espérant que vous passiez un joyeux Noël !",
-    "paragraphs": [
-      "En espérant que vous passiez un joyeux Noël !"
-    ],
-    "key_points": [
-      "En espérant que vous passiez un joyeux Noël !"
-    ],
-    "telegram_summary": "En espérant que vous passiez un joyeux Noël !",
-    "link": "https://www.sofoot.com/articles/25-sujets-de-football-pour-couper-court-aux-discussions-politiques-a-noel",
-    "source_url": "https://www.sofoot.com/articles/25-sujets-de-football-pour-couper-court-aux-discussions-politiques-a-noel",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=16b75174a53c0901",
-    "published": "2026-12-24T11:00:38+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/23165447/11842624-scaled.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/23165447/11842624-scaled.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
-  },
-  {
     "slug": "92ad34c57b921982",
     "title": "Mercato Real Madrid : Michael Olise est déjà promis au Real Madrid",
     "summary": "Michael Olise devrait bien signer au Real Madrid après son aventure au Bayern Munich.",
@@ -1854,7 +1922,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1982,7 +2050,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2081,7 +2149,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2122,41 +2190,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d7a7e3b83f992d27",
-    "title": "BlueCo : la folie des grandeurs",
-    "summary": "Propriétaire de Chelsea et de Strasbourg, BlueCo s'apprête à refinancer une dette de près de 1,8 milliard d'euros. Une opération qui interroge au regard des investissements colossaux réalisés et des résultats sportifs obtenus....",
-    "summary_short": "Propriétaire de Chelsea et de Strasbourg, BlueCo s'apprête à refinancer une dette de près de 1,8 milliard d'euros. Une opération qui interroge au regard des investissements colossaux réalisés et des résultats sportifs obtenus....",
-    "content": "Propriétaire de Chelsea et de Strasbourg, BlueCo s'apprête à refinancer une dette de près de 1,8 milliard d'euros. Une opération qui interroge au regard des investissements colossaux réalisés et des résultats sportifs obtenus....",
-    "paragraphs": [
-      "Propriétaire de Chelsea et de Strasbourg, BlueCo s'apprête à refinancer une dette de près de 1,8 milliard d'euros. Une opération qui interroge au regard des investissements colossaux réalisés et des résultats sportifs obtenus...."
-    ],
-    "key_points": [
-      "Propriétaire de Chelsea et de Strasbourg, BlueCo s'apprête à refinancer une dette de près de 1,8 milliard d'euros.",
-      "Une opération qui interroge au regard des investissements colossaux réalisés et des résultats sportifs obtenus...."
-    ],
-    "telegram_summary": "Propriétaire de Chelsea et de Strasbourg, BlueCo s'apprête à refinancer une dette de près de 1,8 milliard d'euros. Une opération qui interroge au regard des investissements colossaux réalisés et des résultats sportifs obtenus....",
-    "link": "https://m.maxifoot.fr/football/article-66959.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66959.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d7a7e3b83f992d27",
-    "published": "2026-12-24T10:21:20+00:00",
-    "image": "https://photo.maxifoot.fr/blueco-1.jpg",
-    "source_image": "https://photo.maxifoot.fr/blueco-1.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
   },
   {
     "slug": "2225055a85001063",
@@ -2317,7 +2350,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T14:10:54.860133+00:00"
+      "checked_at": "2026-12-24T14:40:45.750065+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2394,71 +2427,37 @@
     "quality_score": 88
   },
   {
-    "slug": "6e1ca0c03909693f",
-    "title": "Mercato OM : Emerson Palmieri a tranché concernant son avenir, un coup dur pour Bruno Genesio",
-    "summary": "D'après les informations de L'Équipe, Emerson Palmieri souhaite quitter l'OM cet hiver.",
-    "summary_short": "D'après les informations de L'Équipe, Emerson Palmieri souhaite quitter l'OM cet hiver.",
-    "content": "D'après les informations de L'Équipe, Emerson Palmieri souhaite quitter l'OM cet hiver.",
+    "slug": "79265aa1f438505d",
+    "title": "OM : Emerson demande à partir cet hiver, Genesio dos au mur",
+    "summary": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "summary_short": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "content": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
     "paragraphs": [
-      "D'après les informations de L'Équipe, Emerson Palmieri souhaite quitter l'OM cet hiver."
+      "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club."
     ],
     "key_points": [
-      "D'après les informations de L'Équipe, Emerson Palmieri souhaite quitter l'OM cet hiver."
+      "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club."
     ],
-    "telegram_summary": "D'après les informations de L'Équipe, Emerson Palmieri souhaite quitter l'OM cet hiver.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-emerson-palmieri-a-tranche-concernant-son-avenir-un-coup-dur-pour-bruno-genesio-550133.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-emerson-palmieri-a-tranche-concernant-son-avenir-un-coup-dur-pour-bruno-genesio-550133.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6e1ca0c03909693f",
-    "published": "2026-12-24T09:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217114001-1869.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217114001-1869.jpg",
+    "telegram_summary": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "link": "https://www.onzemondial.com/ligue-1/om-emerson-demande-a-partir-cet-hiver-genesio-dos-au-mur-1017189",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-emerson-demande-a-partir-cet-hiver-genesio-dos-au-mur-1017189",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=79265aa1f438505d",
+    "published": "2026-12-24T08:53:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017189/413076/1200-L-om-emerson-demande-partir-cet-hiver-genesio-dos-au-mur.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017189/413076/1200-L-om-emerson-demande-partir-cet-hiver-genesio-dos-au-mur.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
+    "source": "Onze Mondial",
+    "source_priority": 80,
     "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "aa5a00ac6a638857",
-    "title": "OM : Le premier maillot domicile d'Adidas pour la saison 2027-2028 aurait fuité",
-    "summary": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
-    "summary_short": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
-    "content": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
-    "paragraphs": [
-      "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré."
-    ],
-    "key_points": [
-      "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré."
-    ],
-    "telegram_summary": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-premier-maillot-domicile-d-adidas-pour-la-saison-2027-2028-aurait-fuite-550130.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-premier-maillot-domicile-d-adidas-pour-la-saison-2027-2028-aurait-fuite-550130.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa5a00ac6a638857",
-    "published": "2026-12-24T08:54:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114235-8117.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114235-8117.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
     "espn_verification": {},
     "quality_sources": [
-      "MadeInFoot"
+      "Onze Mondial"
     ],
-    "quality_score": 88
+    "quality_score": 80
   }
 ]
