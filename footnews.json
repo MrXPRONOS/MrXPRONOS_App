@@ -155,7 +155,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -283,7 +283,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -572,6 +572,40 @@
     "quality_score": 90
   },
   {
+    "slug": "bd9a26a8c6819eca",
+    "title": "Mercato OM : Marseille vient aux renseignements pour cet attaquant, son agent sort du silence !",
+    "summary": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
+    "summary_short": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
+    "content": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
+    "paragraphs": [
+      "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal."
+    ],
+    "key_points": [
+      "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal."
+    ],
+    "telegram_summary": "L'Olympique de Marseille aurait pris des renseignements sur David Mokwa, l'attaquant franco-camerounais d'Elversberg, en vue du mercato hivernal.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-vient-aux-renseignements-pour-cet-attaquant-son-agent-sort-du-silence-550171.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-vient-aux-renseignements-pour-cet-attaquant-son-agent-sort-du-silence-550171.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=bd9a26a8c6819eca",
+    "published": "2026-12-24T16:05:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261224171018-2573.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/bundesliga/2026/une/bu-20261224171018-2573.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "562f3fceed3fadea",
     "title": "Manchester United : Mauricio Pochettino met un gros coup de pression pour le mercato",
     "summary": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
@@ -624,7 +658,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -688,7 +722,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -751,13 +785,47 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
       "ESPN"
     ],
     "quality_score": 100
+  },
+  {
+    "slug": "39fe5f62a4ad4ea6",
+    "title": "Buoyant Boro, Moylan & Morrison excel - Parkin's half-term Championship report",
+    "summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+    "summary_short": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+    "content": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+    "paragraphs": [
+      "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign."
+    ],
+    "key_points": [
+      "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign."
+    ],
+    "telegram_summary": "Final Score pundit Sam Parkin puts together his top performers in the Championship so far this campaign.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cq39g92mypero?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=39fe5f62a4ad4ea6",
+    "published": "2026-12-24T15:38:55+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/065c/live/2a22ab00-feca-11f1-83aa-1be806eb3ef7.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
   },
   {
     "slug": "44e76e34fc86d680",
@@ -1392,7 +1460,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1626,7 +1694,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1690,7 +1758,7 @@
         "Turkish Super Lig"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1731,40 +1799,6 @@
       "Onze Mondial"
     ],
     "quality_score": 80
-  },
-  {
-    "slug": "31a82584bc080bc7",
-    "title": "Droits TV : une nouvelle valse menée par le Paris FC, l’OM, Lens et Rennes",
-    "summary": "L'OM, le Paris FC, Lens et Rennes sont sortis du bois.",
-    "summary_short": "L'OM, le Paris FC, Lens et Rennes sont sortis du bois.",
-    "content": "L'OM, le Paris FC, Lens et Rennes sont sortis du bois.",
-    "paragraphs": [
-      "L'OM, le Paris FC, Lens et Rennes sont sortis du bois."
-    ],
-    "key_points": [
-      "L'OM, le Paris FC, Lens et Rennes sont sortis du bois."
-    ],
-    "telegram_summary": "L'OM, le Paris FC, Lens et Rennes sont sortis du bois.",
-    "link": "https://www.sofoot.com/articles/droits-tv-une-nouvelle-valse-menee-par-le-paris-fc-lom-lens-et-rennes",
-    "source_url": "https://www.sofoot.com/articles/droits-tv-une-nouvelle-valse-menee-par-le-paris-fc-lom-lens-et-rennes",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=31a82584bc080bc7",
-    "published": "2026-12-24T13:00:19+00:00",
-    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/07/25161334/9814500.jpg",
-    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2025/07/25161334/9814500.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "So Foot",
-    "source_priority": 77,
-    "source_region": "international",
-    "source_feed": "https://www.sofoot.com/rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "So Foot"
-    ],
-    "quality_score": 77
   },
   {
     "slug": "7495a0de37f475a7",
@@ -1858,7 +1892,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2161,7 +2195,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2294,7 +2328,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+      "checked_at": "2026-12-24T16:24:05.786588+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2330,40 +2364,6 @@
     "category": "Actualité",
     "category_emoji": "🚨",
     "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "2225055a85001063",
-    "title": "Mercato : Nouveau flop pour Ethan Nwaneri, Arsenal envisage de le récupérer",
-    "summary": "Après Marseille la saison passée, Ethan Nwaneri enchaine un deuxième prêt catastrophique, cette fois à Dortmund.",
-    "summary_short": "Après Marseille la saison passée, Ethan Nwaneri enchaine un deuxième prêt catastrophique, cette fois à Dortmund.",
-    "content": "Après Marseille la saison passée, Ethan Nwaneri enchaine un deuxième prêt catastrophique, cette fois à Dortmund.",
-    "paragraphs": [
-      "Après Marseille la saison passée, Ethan Nwaneri enchaine un deuxième prêt catastrophique, cette fois à Dortmund."
-    ],
-    "key_points": [
-      "Après Marseille la saison passée, Ethan Nwaneri enchaine un deuxième prêt catastrophique, cette fois à Dortmund."
-    ],
-    "telegram_summary": "Après Marseille la saison passée, Ethan Nwaneri enchaine un deuxième prêt catastrophique, cette fois à Dortmund.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nouveau-flop-pour-ethan-nwaneri-arsenal-envisage-de-le-recuperer-550142.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-nouveau-flop-pour-ethan-nwaneri-arsenal-envisage-de-le-recuperer-550142.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=2225055a85001063",
-    "published": "2026-12-24T10:13:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260124221630-8243.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260124221630-8243.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
     "espn_verification": {},
     "quality_sources": [
       "MadeInFoot"
