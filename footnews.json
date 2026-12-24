@@ -159,7 +159,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -549,6 +549,108 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "cdc9df9ff3d0ed55",
+    "title": "Équipe de France : un remplaçant de Zinédine Zidane affole l'Angleterre",
+    "summary": "Alors qu'il n'a toujours pas disputé la moindre minute sous les ordres de Zinédine Zidane en équipe de France, Marcus Thuram voit plusieurs clubs de Premier League s'intéresser de près à sa situation à l'Inter Milan.",
+    "summary_short": "Alors qu'il n'a toujours pas disputé la moindre minute sous les ordres de Zinédine Zidane en équipe de France, Marcus Thuram voit plusieurs clubs de Premier League s'intéresser de près à sa situation à l'Inter Milan.",
+    "content": "Alors qu'il n'a toujours pas disputé la moindre minute sous les ordres de Zinédine Zidane en équipe de France, Marcus Thuram voit plusieurs clubs de Premier League s'intéresser de près à sa situation à l'Inter Milan.",
+    "paragraphs": [
+      "Alors qu'il n'a toujours pas disputé la moindre minute sous les ordres de Zinédine Zidane en équipe de France, Marcus Thuram voit plusieurs clubs de Premier League s'intéresser de près à sa situation à l'Inter Milan."
+    ],
+    "key_points": [
+      "Alors qu'il n'a toujours pas disputé la moindre minute sous les ordres de Zinédine Zidane en équipe de France, Marcus Thuram voit plusieurs clubs de Premier League s'intéresser de près à sa situation à l'Inter Milan."
+    ],
+    "telegram_summary": "Alors qu'il n'a toujours pas disputé la moindre minute sous les ordres de Zinédine Zidane en équipe de France, Marcus Thuram voit plusieurs clubs de Premier League s'intéresser de près à sa situation à l'Inter Milan.",
+    "link": "https://www.onzemondial.com/equipe-de-france-un-remplacant-de-zinedine-zidane-affole-l-angleterre-1017146",
+    "source_url": "https://www.onzemondial.com/equipe-de-france-un-remplacant-de-zinedine-zidane-affole-l-angleterre-1017146",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cdc9df9ff3d0ed55",
+    "published": "2026-12-24T06:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017146/413064/1200-L-quipe-de-france-un-remplaant-de-zindine-zidane-affole-l-angleterre.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017146/413064/1200-L-quipe-de-france-un-remplaant-de-zindine-zidane-affole-l-angleterre.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "7912210fb1fb0719",
+    "title": "Foot ce soir : Le programme TV complet des matchs du jour (24/12/2026)",
+    "summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "summary_short": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "content": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "paragraphs": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "key_points": [
+      "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web."
+    ],
+    "telegram_summary": "Retrouvez le programme télé complet des matchs de foot du jour en direct diffusés sur toutes les chaînes françaises de la TNT, du câble, du satellite et du web.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-24-12-2026-550124.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-foot-ce-soir-le-programme-tv-complet-des-matchs-du-jour-24-12-2026-550124.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7912210fb1fb0719",
+    "published": "2026-12-24T06:00:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2024/une/l1-20240123130427-5058.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "a8e6fcef15f8691d",
+    "title": "Monaco : un international anglais bientôt dans la Principauté ?",
+    "summary": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
+    "summary_short": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
+    "content": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
+    "paragraphs": [
+      "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions."
+    ],
+    "key_points": [
+      "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions."
+    ],
+    "telegram_summary": "Le club de la Principauté pourrait frapper fort lors du prochain mercato à en croire la presse anglaise qui relaie des rumeurs concernant un joueur des Three Lions.",
+    "link": "https://www.onzemondial.com/ligue-1/monaco-un-international-anglais-bientot-dans-la-principaute-1017144",
+    "source_url": "https://www.onzemondial.com/ligue-1/monaco-un-international-anglais-bientot-dans-la-principaute-1017144",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a8e6fcef15f8691d",
+    "published": "2026-12-24T05:31:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017144/413062/1200-L-monaco-un-international-anglais-bientt-dans-la-principaut.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017144/413062/1200-L-monaco-un-international-anglais-bientt-dans-la-principaut.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "119b9958968d7b3b",
@@ -1399,7 +1501,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1470,7 +1572,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1531,7 +1633,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1733,7 +1835,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1774,71 +1876,6 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "71d4db159b876194",
-    "title": "Atlético Madrid : Diego Simeone, 15 ans sur le banc des Colchoneros !",
-    "summary": "Diego Simeone fête ses 15 ans sur le banc de l'Atlético Madrid.",
-    "summary_short": "Diego Simeone fête ses 15 ans sur le banc de l'Atlético Madrid.",
-    "content": "Diego Simeone fête ses 15 ans sur le banc de l'Atlético Madrid.",
-    "paragraphs": [
-      "Diego Simeone fête ses 15 ans sur le banc de l'Atlético Madrid."
-    ],
-    "key_points": [
-      "Diego Simeone fête ses 15 ans sur le banc de l'Atlético Madrid."
-    ],
-    "telegram_summary": "Diego Simeone fête ses 15 ans sur le banc de l'Atlético Madrid.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-atletico-madrid-diego-simeone-15-ans-sur-le-banc-des-colchoneros-550094.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-atletico-madrid-diego-simeone-15-ans-sur-le-banc-des-colchoneros-550094.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=71d4db159b876194",
-    "published": "2026-12-23T19:15:00+00:00",
-    "image": "https://s2.dmcdn.net/v/i20dQ1hB1wekUz1zE/x1080",
-    "source_image": "https://s2.dmcdn.net/v/i20dQ1hB1wekUz1zE/x1080",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50769650",
-      "url": "https://www.espn.com/video/clip/_/id/50769650/atletico-madrid-valencia-draw-2-2",
-      "published": "2026-12-13T17:33:33Z",
-      "score": 0.25,
-      "matched_terms": [
-        "atletico",
-        "madrid"
-      ],
-      "topics": [],
-      "teams": [
-        "Atlético Madrid",
-        "Valencia"
-      ],
-      "athletes": [
-        "Alejandro Grimaldo",
-        "Arnaut Danjuma",
-        "Copete",
-        "José Gayà",
-        "Pablo Barrios",
-        "Umar Sadiq"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   },
   {
     "slug": "a9884c0e398d9bbe",
@@ -1958,7 +1995,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2090,7 +2127,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2185,7 +2222,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2242,7 +2279,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2306,108 +2343,12 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
+      "checked_at": "2026-12-24T06:11:04.260086+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
       "ESPN"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "ec5f4b75403a5dd2",
-    "title": "Strasbourg : l'aventure à Chelsea tourne à la catastrophe pour Barco, vers un retour en Alsace cet hiver ?",
-    "summary": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
-    "summary_short": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
-    "content": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
-    "paragraphs": [
-      "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA."
-    ],
-    "key_points": [
-      "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA."
-    ],
-    "telegram_summary": "En grande difficulté à Chelsea, Valentin Barco pourrait faire son grand retour au RCSA.",
-    "link": "https://www.onzemondial.com/ligue-1/strasbourg-laventure-a-chelsea-tourne-a-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver-1017043",
-    "source_url": "https://www.onzemondial.com/ligue-1/strasbourg-laventure-a-chelsea-tourne-a-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver-1017043",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ec5f4b75403a5dd2",
-    "published": "2026-12-23T16:02:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017043/413039/1200-L-strasbourg-l-aventure-chelsea-tourne-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017043/413039/1200-L-strasbourg-l-aventure-chelsea-tourne-la-catastrophe-pour-barco-vers-un-retour-en-alsace-cet-hiver.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "a03b0d02cd6b4478",
-    "title": "Arsenal must 'minimise risk' to Saka - Arteta",
-    "summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-    "summary_short": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-    "content": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-    "paragraphs": [
-      "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action."
-    ],
-    "key_points": [
-      "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action."
-    ],
-    "telegram_summary": "Mikel Arteta says Arsenal have to \"minimise every risk\" as Bukayo Saka gets closer to a return to first team action.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cmvgglgjeln3o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=a03b0d02cd6b4478",
-    "published": "2026-12-23T15:59:43+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/29d7/live/8f8b24b0-fee6-11f1-9f6b-0f12987c0a22.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50867300",
-      "url": "https://www.espn.com/video/clip/_/id/50867300/arteta-rush-bukayo-saka-back-arsenal-action",
-      "published": "2026-12-23T16:36:54Z",
-      "score": 0.3,
-      "matched_terms": [
-        "arsenal",
-        "arteta",
-        "saka"
-      ],
-      "topics": [],
-      "teams": [
-        "Arsenal",
-        "England"
-      ],
-      "athletes": [
-        "Bukayo Saka"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "UEFA Nations League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T05:41:58.276315+00:00"
-    },
-    "quality_sources": [
-      "BBC Sport",
-      "ESPN"
-    ],
-    "quality_score": 93
   }
 ]
