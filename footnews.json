@@ -257,7 +257,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -316,7 +316,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -537,6 +537,40 @@
     "quality_score": 90
   },
   {
+    "slug": "67688c59b466baeb",
+    "title": "Mercato PSG : Godts en progression, Ferran Torres irrégulier, Digne en difficulté : le bilan des recrues estivales",
+    "summary": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
+    "summary_short": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
+    "content": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
+    "paragraphs": [
+      "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres."
+    ],
+    "key_points": [
+      "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres."
+    ],
+    "telegram_summary": "Lors du dernier mercato estival, le PSG s'est attaché les services de Mika Godts, Maghnes Akliouche, Lucas Digne et Ferran Torres.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-godts-en-progression-ferran-torres-irregulier-digne-en-difficulte-le-bilan-des-recrues-estivales-550178.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-godts-en-progression-ferran-torres-irregulier-digne-en-difficulte-le-bilan-des-recrues-estivales-550178.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=67688c59b466baeb",
+    "published": "2026-12-24T19:58:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261216184507-7656.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/buzz/2026/une/buzz-20261216184507-7656.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "d5cfce85ee2058de",
     "title": "Barça : l'exploit dingue que doit réaliser Raphinha pour égaler Messi",
     "summary": "Avec 24 buts en seulement 17 journées de Liga, Raphinha réalise un début de saison exceptionnel et peut commencer à rêver du mythique record de Lionel Messi.",
@@ -657,7 +691,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -925,7 +959,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1203,7 +1237,7 @@
       "source": "ESPN News API",
       "article_id": "50872801",
       "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
-      "published": "2026-12-24T13:24:13Z",
+      "published": "2026-12-24T19:59:11Z",
       "score": 0.273,
       "matched_terms": [
         "mauricio",
@@ -1222,7 +1256,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1286,7 +1320,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1349,7 +1383,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1990,7 +2024,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2189,7 +2223,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T19:40:22.389049+00:00"
+      "checked_at": "2026-12-24T20:10:35.798889+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2298,39 +2332,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "d3e5df568de4b4f5",
-    "title": "Quiz: Can you guess our EFL festive footballers XI?",
-    "summary": "Can you guess our EFL Festive Footballer XI?",
-    "summary_short": "Can you guess our EFL Festive Footballer XI?",
-    "content": "Can you guess our EFL Festive Footballer XI?",
-    "paragraphs": [
-      "Can you guess our EFL Festive Footballer XI?"
-    ],
-    "key_points": [
-      "Can you guess our EFL Festive Footballer XI?"
-    ],
-    "telegram_summary": "Can you guess our EFL Festive Footballer XI?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/c6y00r7e4pkdo?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d3e5df568de4b4f5",
-    "published": "2026-12-24T12:12:02+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/955e/live/862ea090-fd5b-11f1-bba1-1dc7aaef0ea9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
   }
 ]
