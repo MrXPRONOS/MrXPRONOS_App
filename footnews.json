@@ -229,7 +229,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
+      "checked_at": "2026-12-24T09:10:20.740515+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -397,7 +397,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
+      "checked_at": "2026-12-24T09:10:20.740515+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -543,40 +543,6 @@
     "quality_score": 78
   },
   {
-    "slug": "cb14e33f3b0f0af9",
-    "title": "OL : Quand Clint Eastwood découvrait Lyon, l'OL et Gerland",
-    "summary": "Alors qu'il s'est éteint ce mardi 22 décembre à l'âge de 96 ans, le célèbre acteur et réalisateur américain Clint Eastwood avait, un soir d'octobre 2009, donné le coup d'envoi d'un match de l'OL…",
-    "summary_short": "Alors qu'il s'est éteint ce mardi 22 décembre à l'âge de 96 ans, le célèbre acteur et réalisateur américain Clint Eastwood avait, un soir d'octobre 2009, donné le coup d'envoi d'un match de l'OL…",
-    "content": "Alors qu'il s'est éteint ce mardi 22 décembre à l'âge de 96 ans, le célèbre acteur et réalisateur américain Clint Eastwood avait, un soir d'octobre 2009, donné le coup d'envoi d'un match de l'OL…",
-    "paragraphs": [
-      "Alors qu'il s'est éteint ce mardi 22 décembre à l'âge de 96 ans, le célèbre acteur et réalisateur américain Clint Eastwood avait, un soir d'octobre 2009, donné le coup d'envoi d'un match de l'OL…"
-    ],
-    "key_points": [
-      "Alors qu'il s'est éteint ce mardi 22 décembre à l'âge de 96 ans, le célèbre acteur et réalisateur américain Clint Eastwood avait, un soir d'octobre 2009, donné le coup d'envoi d'un match de l'OL…"
-    ],
-    "telegram_summary": "Alors qu'il s'est éteint ce mardi 22 décembre à l'âge de 96 ans, le célèbre acteur et réalisateur américain Clint Eastwood avait, un soir d'octobre 2009, donné le coup d'envoi d'un match de l'OL…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-quand-clint-eastwood-decouvrait-lyon-l-ol-et-gerland-550100.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-quand-clint-eastwood-decouvrait-lyon-l-ol-et-gerland-550100.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb14e33f3b0f0af9",
-    "published": "2026-12-23T20:05:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261223204708-7497.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261223204708-7497.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Matchs",
-    "category_emoji": "⚽",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
     "slug": "fe3d0fdfbd71bfe7",
     "title": "L’attaquant Lassine Sinayoko veut «emmener haut le PFC» et «chercher quelque chose de grand» avec le Mali",
     "summary": "Jovial, détendu et souriant, Lassine Sinayoko a reçu vendredi 18 décembre RFI au centre d’entraînement du Paris FC, à Orly, en région parisienne avant la séance du matin. Six mois après son arrivée dans la capitale, en provenance d’Auxerre, l’attaquant malien s’est imposé comme l’une des révélations de cette première partie de saison en Ligue 1 avec neuf buts au compteur.",
@@ -652,6 +618,142 @@
     "quality_score": 90
   },
   {
+    "slug": "8c9d891c8b022833",
+    "title": "« Soit l’été prochain, soit à l’été 2028 » : la prédiction redoutable sur l’avenir de Michael Olise",
+    "summary": "L’avenir de Michael Olise est un sujet régulièrement débattu en Allemagne, alors que l’international français ne semble pas pressé de prolonger son contrat avec le Bayern Munich, qui s’achève en 2029. (…)",
+    "summary_short": "L’avenir de Michael Olise est un sujet régulièrement débattu en Allemagne, alors que l’international français ne semble pas pressé de prolonger son contrat avec le Bayern Munich, qui s’achève en 2029. (…)",
+    "content": "L’avenir de Michael Olise est un sujet régulièrement débattu en Allemagne, alors que l’international français ne semble pas pressé de prolonger son contrat avec le Bayern Munich, qui s’achève en 2029. (…)",
+    "paragraphs": [
+      "L’avenir de Michael Olise est un sujet régulièrement débattu en Allemagne, alors que l’international français ne semble pas pressé de prolonger son contrat avec le Bayern Munich, qui s’achève en 2029. (…)"
+    ],
+    "key_points": [
+      "L’avenir de Michael Olise est un sujet régulièrement débattu en Allemagne, alors que l’international français ne semble pas pressé de prolonger son contrat avec le Bayern Munich, qui s’achève en 2029. (…)"
+    ],
+    "telegram_summary": "L’avenir de Michael Olise est un sujet régulièrement débattu en Allemagne, alors que l’international français ne semble pas pressé de prolonger son contrat avec le Bayern Munich, qui s’achève en 2029. (…)",
+    "link": "https://www.footmercato.net/a3430509696804834909-soit-lete-prochain-soit-a-lete-2028-la-prediction-redoutable-sur-lavenir-de-michael-olise",
+    "source_url": "https://www.footmercato.net/a3430509696804834909-soit-lete-prochain-soit-a-lete-2028-la-prediction-redoutable-sur-lavenir-de-michael-olise",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8c9d891c8b022833",
+    "published": "2026-12-24T09:02:46+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6ae741d6bc377.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/michael-olise-2627-6ae741d6bc377.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "aa5a00ac6a638857",
+    "title": "OM : Le premier maillot domicile d'Adidas pour la saison 2027-2028 aurait fuité",
+    "summary": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
+    "summary_short": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
+    "content": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
+    "paragraphs": [
+      "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré."
+    ],
+    "key_points": [
+      "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré."
+    ],
+    "telegram_summary": "À en croire les indiscrétions de Footy Headlines, média spécialisé dans le commerce du maillot, la tunique de l'OM 2027-2028 aurait filtré.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-om-le-premier-maillot-domicile-d-adidas-pour-la-saison-2027-2028-aurait-fuite-550130.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-om-le-premier-maillot-domicile-d-adidas-pour-la-saison-2027-2028-aurait-fuite-550130.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aa5a00ac6a638857",
+    "published": "2026-12-24T08:54:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114235-8117.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260414114235-8117.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "79265aa1f438505d",
+    "title": "OM : Emerson demande à partir cet hiver, Genesio dos au mur",
+    "summary": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "summary_short": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "content": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "paragraphs": [
+      "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club."
+    ],
+    "key_points": [
+      "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club."
+    ],
+    "telegram_summary": "Emerson aurait formulé son souhait de quitter l'OM cet hiver pour rejoindre son ancien club.",
+    "link": "https://www.onzemondial.com/ligue-1/om-emerson-demande-a-partir-cet-hiver-genesio-dos-au-mur-1017189",
+    "source_url": "https://www.onzemondial.com/ligue-1/om-emerson-demande-a-partir-cet-hiver-genesio-dos-au-mur-1017189",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=79265aa1f438505d",
+    "published": "2026-12-24T08:53:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017189/413076/1200-L-om-emerson-demande-partir-cet-hiver-genesio-dos-au-mur.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017189/413076/1200-L-om-emerson-demande-partir-cet-hiver-genesio-dos-au-mur.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "b4fddae3faf6ce9e",
+    "title": "FC Barcelone : L'incroyable geste de Raphina pour gâter des centaines de familles dans sa région natale au Brésil",
+    "summary": "Voilà un superbe geste de la part de Raphinha.",
+    "summary_short": "Voilà un superbe geste de la part de Raphinha.",
+    "content": "Voilà un superbe geste de la part de Raphinha.",
+    "paragraphs": [
+      "Voilà un superbe geste de la part de Raphinha."
+    ],
+    "key_points": [
+      "Voilà un superbe geste de la part de Raphinha."
+    ],
+    "telegram_summary": "Voilà un superbe geste de la part de Raphinha.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-l-incroyable-geste-de-raphina-pour-gater-des-centaines-de-familles-dans-sa-region-natale-au-bresil-550129.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-fc-barcelone-l-incroyable-geste-de-raphina-pour-gater-des-centaines-de-familles-dans-sa-region-natale-au-bresil-550129.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=b4fddae3faf6ce9e",
+    "published": "2026-12-24T08:40:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260909204438-6244.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260909204438-6244.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
+  },
+  {
     "slug": "3e4353e65a3d526d",
     "title": "Real Madrid : énorme rebondissement dans l’avenir de Franco Mastantuono",
     "summary": "Déclassé à la Fiorentina depuis plusieurs semaines, Franco Mastantuono susciterait certaines crispations en interne en raison de ses états d’âme. L’idée d’un retour à Madrid dès janvier serait à (…)",
@@ -708,7 +810,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
+      "checked_at": "2026-12-24T09:10:20.740515+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -786,6 +888,40 @@
     "quality_score": 88
   },
   {
+    "slug": "f9c0bcc64ae46208",
+    "title": "EFL preview: Boro going up? McClaren going down?",
+    "summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "summary_short": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "content": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "paragraphs": [
+      "BBC Sport picks five key talking points from the EFL for Boxing Day."
+    ],
+    "key_points": [
+      "BBC Sport picks five key talking points from the EFL for Boxing Day."
+    ],
+    "telegram_summary": "BBC Sport picks five key talking points from the EFL for Boxing Day.",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+    "source_url": "https://www.bbc.co.uk/sport/football/articles/cwzdd16yy4r3o?at_medium=RSS&at_campaign=rss",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f9c0bcc64ae46208",
+    "published": "2026-12-24T08:26:09+00:00",
+    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
+    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/d341/live/1813cff0-feea-11f1-857b-116d6e26972c.png",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "BBC Sport",
+    "source_priority": 85,
+    "source_region": "international",
+    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "BBC Sport"
+    ],
+    "quality_score": 85
+  },
+  {
     "slug": "47d4d5c55d199fec",
     "title": "Mercato : Lewandowski à Manchester United, une ancienne gloire milite !",
     "summary": "Une ancienne star de Manchester United n'a pas caché son envie de voir évoluer Robert Lewandowski à Manchester United.",
@@ -841,7 +977,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
+      "checked_at": "2026-12-24T09:10:20.740515+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1364,7 +1500,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
+      "checked_at": "2026-12-24T09:10:20.740515+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1870,7 +2006,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
+      "checked_at": "2026-12-24T09:10:20.740515+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2049,41 +2185,6 @@
     "quality_score": 80
   },
   {
-    "slug": "d2745b4fc788ec9e",
-    "title": "Le PSG réagit au cambriolage de Lucas Digne",
-    "summary": "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé. En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)",
-    "summary_short": "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé. En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)",
-    "content": "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé. En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)",
-    "paragraphs": [
-      "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé. En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)"
-    ],
-    "key_points": [
-      "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé.",
-      "En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)"
-    ],
-    "telegram_summary": "Dans la nuit de mardi à ce mercredi, le domicile de Lucas Digne - situé dans les Hauts-de-Seine - a été cambriolé. En effet, trois individus encagoulés se sont introduits par effraction, peu avant 2 (…)",
-    "link": "https://www.footmercato.net/a912813993752319566-le-psg-reagit-au-cambriolage-de-lucas-digne",
-    "source_url": "https://www.footmercato.net/a912813993752319566-le-psg-reagit-au-cambriolage-de-lucas-digne",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=d2745b4fc788ec9e",
-    "published": "2026-12-23T21:00:36+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour694123-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour694123-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "d75bd895b91bcde1",
     "title": "Coupe de France : L'US Endoume rêve de faire tomber l'OL et compte bien profiter de la magie de la compétition",
     "summary": "Jean-Claude Abeddou, le directeur sportif d'Endoume, s'est exprimé à Foot Mercato sur la possibilité de réaliser l'exploit face à l'OL en 16es de finale de la Coupe de France.",
@@ -2150,144 +2251,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "3530c24ec5642095",
-    "title": "Mercato - Monaco : un indésirable de Filipe Luis a la cote en Allemagne",
-    "summary": "En manque de temps de jeu à Monaco, Mika Biereth pourrait profiter du mercato hivernal pour se relancer en Allemagne.",
-    "summary_short": "En manque de temps de jeu à Monaco, Mika Biereth pourrait profiter du mercato hivernal pour se relancer en Allemagne.",
-    "content": "En manque de temps de jeu à Monaco, Mika Biereth pourrait profiter du mercato hivernal pour se relancer en Allemagne.",
-    "paragraphs": [
-      "En manque de temps de jeu à Monaco, Mika Biereth pourrait profiter du mercato hivernal pour se relancer en Allemagne."
-    ],
-    "key_points": [
-      "En manque de temps de jeu à Monaco, Mika Biereth pourrait profiter du mercato hivernal pour se relancer en Allemagne."
-    ],
-    "telegram_summary": "En manque de temps de jeu à Monaco, Mika Biereth pourrait profiter du mercato hivernal pour se relancer en Allemagne.",
-    "link": "https://www.onzemondial.com/ligue-1/mercato-monaco-un-indesirable-de-filipe-luis-a-la-cote-en-allemagne-1017140",
-    "source_url": "https://www.onzemondial.com/ligue-1/mercato-monaco-un-indesirable-de-filipe-luis-a-la-cote-en-allemagne-1017140",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3530c24ec5642095",
-    "published": "2026-12-23T20:33:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017140/413061/1200-L-mercato-monaco-un-indsirable-de-filipe-luis-a-la-cote-en-allemagne.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017140/413061/1200-L-mercato-monaco-un-indsirable-de-filipe-luis-a-la-cote-en-allemagne.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
-    "slug": "1224ea331d8583d6",
-    "title": "PSG : Ousmane Dembélé a choisi une destination bien spéciale pour ses vacances",
-    "summary": "Libéré par le Paris Saint-Germain et en repos depuis le 17 décembre, au lendemain du sacre de son équipe en Coupe Intercontinentale, Ousmane Dembélé profite de ses vacances à La Mecque, en Arabie…",
-    "summary_short": "Libéré par le Paris Saint-Germain et en repos depuis le 17 décembre, au lendemain du sacre de son équipe en Coupe Intercontinentale, Ousmane Dembélé profite de ses vacances à La Mecque, en Arabie…",
-    "content": "Libéré par le Paris Saint-Germain et en repos depuis le 17 décembre, au lendemain du sacre de son équipe en Coupe Intercontinentale, Ousmane Dembélé profite de ses vacances à La Mecque, en Arabie…",
-    "paragraphs": [
-      "Libéré par le Paris Saint-Germain et en repos depuis le 17 décembre, au lendemain du sacre de son équipe en Coupe Intercontinentale, Ousmane Dembélé profite de ses vacances à La Mecque, en Arabie…"
-    ],
-    "key_points": [
-      "Libéré par le Paris Saint-Germain et en repos depuis le 17 décembre, au lendemain du sacre de son équipe en Coupe Intercontinentale, Ousmane Dembélé profite de ses vacances à La Mecque, en Arabie…"
-    ],
-    "telegram_summary": "Libéré par le Paris Saint-Germain et en repos depuis le 17 décembre, au lendemain du sacre de son équipe en Coupe Intercontinentale, Ousmane Dembélé profite de ses vacances à La Mecque, en Arabie…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-choisi-une-destination-bien-speciale-pour-ses-vacances-550103.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-ousmane-dembele-a-choisi-une-destination-bien-speciale-pour-ses-vacances-550103.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1224ea331d8583d6",
-    "published": "2026-12-23T20:30:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260915082559-4639.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2026/une/ldc-20260915082559-4639.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "abe46f16a5b1fda6",
-    "title": "Al Nassr : Cristiano Ronaldo s'offre un nouveau trophée et se rapproche des 1 000 buts, le Real Madrid lui rend hommage",
-    "summary": "Cristiano Ronaldo a remporté un nouveau trophée ce mercredi 23 décembre.",
-    "summary_short": "Cristiano Ronaldo a remporté un nouveau trophée ce mercredi 23 décembre.",
-    "content": "Cristiano Ronaldo a remporté un nouveau trophée ce mercredi 23 décembre.",
-    "paragraphs": [
-      "Cristiano Ronaldo a remporté un nouveau trophée ce mercredi 23 décembre."
-    ],
-    "key_points": [
-      "Cristiano Ronaldo a remporté un nouveau trophée ce mercredi 23 décembre."
-    ],
-    "telegram_summary": "Cristiano Ronaldo a remporté un nouveau trophée ce mercredi 23 décembre.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-cristiano-ronaldo-s-offre-un-nouveau-trophee-et-se-rapproche-des-1-000-buts-le-real-madrid-lui-rend-hommage-550101.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-al-nassr-cristiano-ronaldo-s-offre-un-nouveau-trophee-et-se-rapproche-des-1-000-buts-le-real-madrid-lui-rend-hommage-550101.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=abe46f16a5b1fda6",
-    "published": "2026-12-23T20:10:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231121100912-3605.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2023/une/l1-20231121100912-3605.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50075485",
-      "url": "https://www.espn.com/soccer/story/_/id/50075485/cristiano-ronaldo-long-history-rows-portugal-manchester-united-real-madrid-juventus-coaches",
-      "published": "2026-11-05T16:21:16Z",
-      "score": 0.222,
-      "matched_terms": [
-        "cristiano",
-        "madrid",
-        "real",
-        "ronaldo"
-      ],
-      "topics": [
-        "blog - the toe poke"
-      ],
-      "teams": [
-        "Al Nassr",
-        "Juventus",
-        "Manchester United",
-        "Portugal",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Cristiano Ronaldo"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Italian Serie A",
-        "Saudi Pro League",
-        "Soccer",
-        "Spanish LALIGA",
-        "UEFA Nations League"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-24T08:43:37.330122+00:00"
-    },
-    "quality_sources": [
-      "MadeInFoot",
-      "ESPN"
-    ],
-    "quality_score": 96
   }
 ]
