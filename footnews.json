@@ -350,6 +350,42 @@
     "quality_score": 90
   },
   {
+    "slug": "7f0cf199c1e35757",
+    "title": "Afrique du Sud: la foudre tue six personnes pendant un match de football dans le nord du pays",
+    "summary": "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg. Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local.",
+    "summary_short": "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg. Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local.",
+    "content": "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg. Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local. Selon des témoins, la météo a rapidement changé, le match a été arrêté, et face aux pluies diluviennes, certains ont trouvé refuge sous un arbre, avant qu’un éclair ne les frappe.",
+    "paragraphs": [
+      "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg. Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local. Selon des témoins, la météo a rapidement changé, le match a été arrêté, et face aux pluies diluviennes, certains ont trouvé refuge sous un arbre, avant qu’un éclair ne les frappe."
+    ],
+    "key_points": [
+      "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg.",
+      "Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local.",
+      "Selon des témoins, la météo a rapidement changé, le match a été arrêté, et face aux pluies diluviennes, certains ont trouvé refuge sous un arbre, avant qu’un éclair ne les frappe."
+    ],
+    "telegram_summary": "C’est un drame qui a choqué la communauté du village de Raphahlelo dans la province du Limpopo, à un peu plus de 400 km au nord-est de Johannesburg. Six personnes ont été tuées par la foudre mercredi 23 décembre 2026 lors d’un tournoi de football local.",
+    "link": "https://www.rfi.fr/fr/afrique/20261224-afrique-du-sud-la-foudre-tue-six-personnes-pendant-un-match-de-football-dans-le-nord-du-pays",
+    "source_url": "https://www.rfi.fr/fr/afrique/20261224-afrique-du-sud-la-foudre-tue-six-personnes-pendant-un-match-de-football-dans-le-nord-du-pays",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7f0cf199c1e35757",
+    "published": "2026-12-24T23:20:54+00:00",
+    "image": "https://s.rfi.fr/media/display/cc5044c6-8c6e-11ea-8aec-005056a98db9/w:1024/p:16x9/0df8c4b25e966ea5d840a380b5c850fc24bb7bf2.jpg",
+    "source_image": "https://s.rfi.fr/media/display/cc5044c6-8c6e-11ea-8aec-005056a98db9/w:1024/p:16x9/0df8c4b25e966ea5d840a380b5c850fc24bb7bf2.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Matchs",
+    "category_emoji": "⚽",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
     "slug": "049f4f0a678ae2fe",
     "title": "Who will be football's winners and losers in 2027? BBC Sport predictions",
     "summary": "BBC Sport predict who will be the big winners and losers this season in the Premier League, WSL, Europe and Women's World Cup.",
@@ -469,7 +505,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -529,7 +565,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -769,7 +805,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -829,7 +865,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1129,7 +1165,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1397,7 +1433,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1660,7 +1696,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1724,7 +1760,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1787,7 +1823,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2292,7 +2328,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T23:10:37.313863+00:00"
+      "checked_at": "2026-12-24T23:40:10.627927+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2334,39 +2370,5 @@
       "Foot Mercato"
     ],
     "quality_score": 92
-  },
-  {
-    "slug": "ee1cf3e77b7751b1",
-    "title": "L'OM, Rennes, Lens et le Paris FC demandent un nouvel examen des offres dans l'attribution des droits TV de la Ligue 1",
-    "summary": "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1.",
-    "summary_short": "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1.",
-    "content": "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1.",
-    "paragraphs": [
-      "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1."
-    ],
-    "key_points": [
-      "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1."
-    ],
-    "telegram_summary": "Les quatre clubs ont adressé une lettre, mercredi, au président du collège de Ligue 1.",
-    "link": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-rennes-lens-et-le-paris-fc-demandent-un-reexamen-des-offres-dans-l-attribution-des-droits-tv-de-la-ligue-1_8342894.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "source_url": "https://www.franceinfo.fr/sports/foot/ligue-1/l-om-rennes-lens-et-le-paris-fc-demandent-un-reexamen-des-offres-dans-l-attribution-des-droits-tv-de-la-ligue-1_8342894.html#xtor=RSS-3-%5Bsports%2Ffoot%5D",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ee1cf3e77b7751b1",
-    "published": "2026-12-24T13:21:55+00:00",
-    "image": "https://www.franceinfo.fr/pictures/5BR8IdhEYLwGTEI7E6GGJxetd3k/0x122:3150x1893/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg",
-    "source_image": "https://www.franceinfo.fr/pictures/5BR8IdhEYLwGTEI7E6GGJxetd3k/0x122:3150x1893/432x243/filters:format(jpg)/2026/10/08/6ac773bce2354394821580.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Franceinfo",
-    "source_priority": 82,
-    "source_region": "international",
-    "source_feed": "https://www.franceinfo.fr/sports/foot.rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Franceinfo"
-    ],
-    "quality_score": 82
   }
 ]
