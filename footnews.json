@@ -155,7 +155,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -283,7 +283,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -572,6 +572,194 @@
     "quality_score": 90
   },
   {
+    "slug": "562f3fceed3fadea",
+    "title": "Manchester United : Mauricio Pochettino met un gros coup de pression pour le mercato",
+    "summary": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
+    "summary_short": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
+    "content": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
+    "paragraphs": [
+      "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)"
+    ],
+    "key_points": [
+      "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal.",
+      "Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)"
+    ],
+    "telegram_summary": "Lanterne rouge de Premier League, Manchester United joue gros lors du prochain mercato hivernal. Conscient de l’urgence de la situation, Mauricio Pochettino a envoyé un message fort à sa direction (…)",
+    "link": "https://www.footmercato.net/a2969452423358185408-manchester-united-mauricio-pochettino-met-un-gros-coup-de-pression-pour-le-mercato",
+    "source_url": "https://www.footmercato.net/a2969452423358185408-manchester-united-mauricio-pochettino-met-un-gros-coup-de-pression-pour-le-mercato",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=562f3fceed3fadea",
+    "published": "2026-12-24T16:00:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxpaimagesfour834276-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50872801",
+      "url": "https://www.espn.com/soccer/story/_/id/50872801/mauricio-pochettino-manchester-united-transfers",
+      "published": "2026-12-24T13:24:13Z",
+      "score": 0.273,
+      "matched_terms": [
+        "mauricio",
+        "pochettino",
+        "united"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Manchester United"
+      ],
+      "athletes": [],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "6234bbe8d6929789",
+    "title": "2031 ou 2032 et un salaire record, le plan XXL du Real Madrid pour blinder Kylian Mbappé dès 2027",
+    "summary": "Le Real Madrid va s'attaquer à l'un des plus grands chantiers de son année 2027 : assurer l'avenir de Kylian Mbappé.",
+    "summary_short": "Le Real Madrid va s'attaquer à l'un des plus grands chantiers de son année 2027 : assurer l'avenir de Kylian Mbappé.",
+    "content": "Le Real Madrid va s'attaquer à l'un des plus grands chantiers de son année 2027 : assurer l'avenir de Kylian Mbappé.",
+    "paragraphs": [
+      "Le Real Madrid va s'attaquer à l'un des plus grands chantiers de son année 2027 : assurer l'avenir de Kylian Mbappé."
+    ],
+    "key_points": [
+      "Le Real Madrid va s'attaquer à l'un des plus grands chantiers de son année 2027 : assurer l'avenir de Kylian Mbappé."
+    ],
+    "telegram_summary": "Le Real Madrid va s'attaquer à l'un des plus grands chantiers de son année 2027 : assurer l'avenir de Kylian Mbappé.",
+    "link": "https://www.onzemondial.com/liga/2031-ou-2032-et-un-salaire-record-le-plan-xxl-du-real-madrid-pour-blinder-kylian-mbappe-des-2027-1017229",
+    "source_url": "https://www.onzemondial.com/liga/2031-ou-2032-et-un-salaire-record-le-plan-xxl-du-real-madrid-pour-blinder-kylian-mbappe-des-2027-1017229",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6234bbe8d6929789",
+    "published": "2026-12-24T16:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017229/413086/1200-L-2031-ou-2032-et-un-salaire-record-le-plan-xxl-du-real-madrid-pour-blinder-kylian-mbapp-ds-2027.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017229/413086/1200-L-2031-ou-2032-et-un-salaire-record-le-plan-xxl-du-real-madrid-pour-blinder-kylian-mbapp-ds-2027.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50796709",
+      "url": "https://www.espn.com/soccer/story/_/id/50796709/transfer-rumors-news-liverpool-man-united-barcelona-balde",
+      "published": "2026-12-16T22:39:14Z",
+      "score": 0.385,
+      "matched_terms": [
+        "kylian",
+        "madrid",
+        "mbappe",
+        "plan",
+        "real"
+      ],
+      "topics": [
+        "soccer transfers"
+      ],
+      "teams": [
+        "Real Madrid"
+      ],
+      "athletes": [
+        "Kylian Mbappé"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+    },
+    "quality_sources": [
+      "Onze Mondial",
+      "ESPN"
+    ],
+    "quality_score": 88
+  },
+  {
+    "slug": "825d1eb448e6bf33",
+    "title": "Liverpool : Andoni Iraola se prononce sur l’avenir de Rio Ngumoha",
+    "summary": "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool. Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)",
+    "summary_short": "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool. Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)",
+    "content": "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool. Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)",
+    "paragraphs": [
+      "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool. Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)"
+    ],
+    "key_points": [
+      "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool.",
+      "Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)"
+    ],
+    "telegram_summary": "Considéré comme l’un des plus grands espoirs du football anglais, Rio Ngumoha suscite quelques inquiétudes du côté de Liverpool. Alors que son contrat expire en juin 2028, le jeune ailier de 18 ans (…)",
+    "link": "https://www.footmercato.net/a6400571988800037798-liverpool-andoni-iraola-se-prononce-sur-lavenir-de-rio-ngumoha",
+    "source_url": "https://www.footmercato.net/a6400571988800037798-liverpool-andoni-iraola-se-prononce-sur-lavenir-de-rio-ngumoha",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=825d1eb448e6bf33",
+    "published": "2026-12-24T15:55:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/andoni-iraola-2425.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/andoni-iraola-2425.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50866878",
+      "url": "https://www.espn.com/soccer/story/_/id/50866878/andoni-iraola-rio-ngumoha-liverpool",
+      "published": "2026-12-23T16:35:09Z",
+      "score": 0.273,
+      "matched_terms": [
+        "iraola",
+        "liverpool",
+        "ngumoha"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Liverpool"
+      ],
+      "athletes": [
+        "Rio Ngumoha"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "44e76e34fc86d680",
     "title": "Le Havre AC : Un joueur du HAC subit une opération et manquera les premiers matchs de l'année 2027",
     "summary": "Le Havre devra se passer d'Ahmed Touba pendant environ quatre semaines, après l'opération du défenseur algérien.",
@@ -708,6 +896,40 @@
       "Onze Mondial"
     ],
     "quality_score": 80
+  },
+  {
+    "slug": "c870edca542609b5",
+    "title": "Leverkusen : la patte Martínez Novell",
+    "summary": "En tête de la Bundesliga et deuxième de la phase de ligue de la Ligue Europa, le Bayer Leverkusen a retrouvé des couleurs sous les...",
+    "summary_short": "En tête de la Bundesliga et deuxième de la phase de ligue de la Ligue Europa, le Bayer Leverkusen a retrouvé des couleurs sous les...",
+    "content": "En tête de la Bundesliga et deuxième de la phase de ligue de la Ligue Europa, le Bayer Leverkusen a retrouvé des couleurs sous les...",
+    "paragraphs": [
+      "En tête de la Bundesliga et deuxième de la phase de ligue de la Ligue Europa, le Bayer Leverkusen a retrouvé des couleurs sous les..."
+    ],
+    "key_points": [
+      "En tête de la Bundesliga et deuxième de la phase de ligue de la Ligue Europa, le Bayer Leverkusen a retrouvé des couleurs sous les..."
+    ],
+    "telegram_summary": "En tête de la Bundesliga et deuxième de la phase de ligue de la Ligue Europa, le Bayer Leverkusen a retrouvé des couleurs sous les...",
+    "link": "https://m.maxifoot.fr/football/article-66963.htm",
+    "source_url": "https://m.maxifoot.fr/football/article-66963.htm",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c870edca542609b5",
+    "published": "2026-12-24T15:25:02+00:00",
+    "image": "https://photo.maxifoot.fr/b-leverkusen-martinez-1.jpg",
+    "source_image": "https://photo.maxifoot.fr/b-leverkusen-martinez-1.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Maxifoot",
+    "source_priority": 78,
+    "source_region": "international",
+    "source_feed": "http://rss.maxifoot.com/football-general.xml",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Maxifoot"
+    ],
+    "quality_score": 78
   },
   {
     "slug": "8cab3639701cced4",
@@ -1170,7 +1392,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1404,7 +1626,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1468,7 +1690,7 @@
         "Turkish Super Lig"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1636,7 +1858,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1677,106 +1899,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "03cf1d83ffe5546a",
-    "title": "Joey Barton placé à l’isolement après la découverte de cannabis dans sa cellule",
-    "summary": "Les fêtes de Noël s’annoncent particulièrement difficiles pour Joey Barton. L’ancien milieu de terrain anglais a été placé à l’isolement à la prison de Liverpool après la découverte d’un nouveau (…)",
-    "summary_short": "Les fêtes de Noël s’annoncent particulièrement difficiles pour Joey Barton. L’ancien milieu de terrain anglais a été placé à l’isolement à la prison de Liverpool après la découverte d’un nouveau (…)",
-    "content": "Les fêtes de Noël s’annoncent particulièrement difficiles pour Joey Barton. L’ancien milieu de terrain anglais a été placé à l’isolement à la prison de Liverpool après la découverte d’un nouveau (…)",
-    "paragraphs": [
-      "Les fêtes de Noël s’annoncent particulièrement difficiles pour Joey Barton. L’ancien milieu de terrain anglais a été placé à l’isolement à la prison de Liverpool après la découverte d’un nouveau (…)"
-    ],
-    "key_points": [
-      "Les fêtes de Noël s’annoncent particulièrement difficiles pour Joey Barton.",
-      "L’ancien milieu de terrain anglais a été placé à l’isolement à la prison de Liverpool après la découverte d’un nouveau (…)"
-    ],
-    "telegram_summary": "Les fêtes de Noël s’annoncent particulièrement difficiles pour Joey Barton. L’ancien milieu de terrain anglais a été placé à l’isolement à la prison de Liverpool après la découverte d’un nouveau (…)",
-    "link": "https://www.footmercato.net/a5860426561161137922-joey-barton-place-a-lisolement-apres-la-decouverte-de-cannabis-dans-sa-cellule",
-    "source_url": "https://www.footmercato.net/a5860426561161137922-joey-barton-place-a-lisolement-apres-la-decouverte-de-cannabis-dans-sa-cellule",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=03cf1d83ffe5546a",
-    "published": "2026-12-24T12:28:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joey-barton-eng.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joey-barton-eng.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "88a7ea689a07c992",
-    "title": "Tottenham vend Richarlison à Trabzonspor",
-    "summary": "Richarlison file en Turquie. En manque cruel de temps de jeu à Tottenham, l’avant-centre âgé de 29 ans a été vendu par Tottenham à Trabzonspor, contre un chèque de 12 millions d’euros, bonus compris, (…)",
-    "summary_short": "Richarlison file en Turquie. En manque cruel de temps de jeu à Tottenham, l’avant-centre âgé de 29 ans a été vendu par Tottenham à Trabzonspor, contre un chèque de 12 millions d’euros, bonus compris, (…)",
-    "content": "Richarlison file en Turquie. En manque cruel de temps de jeu à Tottenham, l’avant-centre âgé de 29 ans a été vendu par Tottenham à Trabzonspor, contre un chèque de 12 millions d’euros, bonus compris, (…)",
-    "paragraphs": [
-      "Richarlison file en Turquie. En manque cruel de temps de jeu à Tottenham, l’avant-centre âgé de 29 ans a été vendu par Tottenham à Trabzonspor, contre un chèque de 12 millions d’euros, bonus compris, (…)"
-    ],
-    "key_points": [
-      "En manque cruel de temps de jeu à Tottenham, l’avant-centre âgé de 29 ans a été vendu par Tottenham à Trabzonspor, contre un chèque de 12 millions d’euros, bonus compris, (…)"
-    ],
-    "telegram_summary": "Richarlison file en Turquie. En manque cruel de temps de jeu à Tottenham, l’avant-centre âgé de 29 ans a été vendu par Tottenham à Trabzonspor, contre un chèque de 12 millions d’euros, bonus compris, (…)",
-    "link": "https://www.footmercato.net/a6584003491683179194-tottenham-vend-richarlison-a-trabzonspor",
-    "source_url": "https://www.footmercato.net/a6584003491683179194-tottenham-vend-richarlison-a-trabzonspor",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=88a7ea689a07c992",
-    "published": "2026-12-24T12:15:29+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-2627-6b2a68baa59c9.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/richarlison-2627-6b2a68baa59c9.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50872476",
-      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
-      "published": "2026-12-24T12:25:07Z",
-      "score": 0.6,
-      "matched_terms": [
-        "richarlison",
-        "tottenham",
-        "trabzonspor"
-      ],
-      "topics": [
-        "news",
-        "soccer transfers"
-      ],
-      "teams": [
-        "Tottenham Hotspur",
-        "Trabzonspor"
-      ],
-      "athletes": [
-        "Richarlison"
-      ],
-      "leagues": [
-        "English Premier League",
-        "Soccer",
-        "Turkish Super Lig"
-      ],
-      "is_transfer": true,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
   },
   {
     "slug": "d3e5df568de4b4f5",
@@ -2039,7 +2161,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -2172,7 +2294,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T15:40:26.012585+00:00"
+      "checked_at": "2026-12-24T16:10:59.703969+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2247,73 +2369,5 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "1021763bca3a2288",
-    "title": "'Right place for me' - winger Gassama extends Rangers stay",
-    "summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-    "summary_short": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-    "content": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-    "paragraphs": [
-      "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
-    ],
-    "key_points": [
-      "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030."
-    ],
-    "telegram_summary": "Djeidi Gassama signs a new contract with Rangers, keeping the winger at Ibrox until the summer of 2030.",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
-    "source_url": "https://www.bbc.co.uk/sport/football/articles/cm755l410g30o?at_medium=RSS&at_campaign=rss",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1021763bca3a2288",
-    "published": "2026-12-24T10:04:16+00:00",
-    "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
-    "source_image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/57c3/live/28dd1e80-ff81-11f1-8061-f1fe7bbd3e63.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "BBC Sport",
-    "source_priority": 85,
-    "source_region": "international",
-    "source_feed": "https://feeds.bbci.co.uk/sport/football/rss.xml",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "BBC Sport"
-    ],
-    "quality_score": 85
-  },
-  {
-    "slug": "aafa1c0f632d7817",
-    "title": "OM : un ex-crack disponible sur le marché, le gros coup du mercato signé Lorenzi ?",
-    "summary": "Un ancien joueur de l'OM va chercher un nouveau club où rebondir cet hiver.",
-    "summary_short": "Un ancien joueur de l'OM va chercher un nouveau club où rebondir cet hiver.",
-    "content": "Un ancien joueur de l'OM va chercher un nouveau club où rebondir cet hiver.",
-    "paragraphs": [
-      "Un ancien joueur de l'OM va chercher un nouveau club où rebondir cet hiver."
-    ],
-    "key_points": [
-      "Un ancien joueur de l'OM va chercher un nouveau club où rebondir cet hiver."
-    ],
-    "telegram_summary": "Un ancien joueur de l'OM va chercher un nouveau club où rebondir cet hiver.",
-    "link": "https://www.onzemondial.com/ligue-1/om-un-ex-crack-disponible-sur-le-marche-le-gros-coup-du-mercato-signe-lorenzi-1017184",
-    "source_url": "https://www.onzemondial.com/ligue-1/om-un-ex-crack-disponible-sur-le-marche-le-gros-coup-du-mercato-signe-lorenzi-1017184",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=aafa1c0f632d7817",
-    "published": "2026-12-24T10:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017184/413075/1200-L-om-un-ex-crack-disponible-sur-le-march-le-gros-coup-du-mercato-sign-lorenzi.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017184/413075/1200-L-om-un-ex-crack-disponible-sur-le-march-le-gros-coup-du-mercato-sign-lorenzi.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   }
 ]
