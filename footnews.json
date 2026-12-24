@@ -298,7 +298,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T09:40:22.875528+00:00"
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -334,41 +334,6 @@
     "source_feed": "https://www.footmercato.net/flux-rss",
     "category": "Blessures",
     "category_emoji": "🚑",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "c24759b32f06193d",
-    "title": "Arsenal va rappeler Ethan Nwaneri",
-    "summary": "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund. En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)",
-    "summary_short": "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund. En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)",
-    "content": "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund. En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)",
-    "paragraphs": [
-      "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund. En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)"
-    ],
-    "key_points": [
-      "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund.",
-      "En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)"
-    ],
-    "telegram_summary": "L’expérience d’Ethan Nwaneri n’aura pas fait long feu au Borussia Dortmund. En une demi-saison de présence, le milieu de terrain ne compte que 17 apparitions toutes compétitions confondues pour 534 (…)",
-    "link": "https://www.footmercato.net/a5421331145047407641-arsenal-va-rappeler-ethan-nwaneri",
-    "source_url": "https://www.footmercato.net/a5421331145047407641-arsenal-va-rappeler-ethan-nwaneri",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c24759b32f06193d",
-    "published": "2026-12-23T22:30:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ethan-nwaneri-2627-6b093ade22105.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ethan-nwaneri-2627-6b093ade22105.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Convocations",
-    "category_emoji": "📋",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -520,6 +485,141 @@
     "quality_score": 90
   },
   {
+    "slug": "6cc989944d7d648a",
+    "title": "Barça : la réponse cinglante de Gavi à un fan du Real",
+    "summary": "Même en vacances, Gavi ne plaisante pas avec la rivalité entre le FC Barcelone et le Real Madrid. Parti en Suisse pour profiter de la trêve hivernale en compagnie de sa sœur et de sa compagne, le (…)",
+    "summary_short": "Même en vacances, Gavi ne plaisante pas avec la rivalité entre le FC Barcelone et le Real Madrid. Parti en Suisse pour profiter de la trêve hivernale en compagnie de sa sœur et de sa compagne, le (…)",
+    "content": "Même en vacances, Gavi ne plaisante pas avec la rivalité entre le FC Barcelone et le Real Madrid. Parti en Suisse pour profiter de la trêve hivernale en compagnie de sa sœur et de sa compagne, le (…)",
+    "paragraphs": [
+      "Même en vacances, Gavi ne plaisante pas avec la rivalité entre le FC Barcelone et le Real Madrid. Parti en Suisse pour profiter de la trêve hivernale en compagnie de sa sœur et de sa compagne, le (…)"
+    ],
+    "key_points": [
+      "Même en vacances, Gavi ne plaisante pas avec la rivalité entre le FC Barcelone et le Real Madrid.",
+      "Parti en Suisse pour profiter de la trêve hivernale en compagnie de sa sœur et de sa compagne, le (…)"
+    ],
+    "telegram_summary": "Même en vacances, Gavi ne plaisante pas avec la rivalité entre le FC Barcelone et le Real Madrid. Parti en Suisse pour profiter de la trêve hivernale en compagnie de sa sœur et de sa compagne, le (…)",
+    "link": "https://www.footmercato.net/a7026151578967658732-barca-la-reponse-cinglante-de-gavi-a-un-fan-du-real",
+    "source_url": "https://www.footmercato.net/a7026151578967658732-barca-la-reponse-cinglante-de-gavi-a-un-fan-du-real",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6cc989944d7d648a",
+    "published": "2026-12-24T10:07:59+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gavibarcelone.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/gavibarcelone.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "8221ba7bce25c68f",
+    "title": "Près de 2 milliards d’euros de dette… la bombe financière qui menace Chelsea et Strasbourg !",
+    "summary": "Propriétaires de Chelsea et de Strasbourg, les dirigeants de BlueCo doivent faire face à une dette estimée à 1,8 milliard d’euros. Un endettement massif qui soulève des questions sur la gestion du (…)",
+    "summary_short": "Propriétaires de Chelsea et de Strasbourg, les dirigeants de BlueCo doivent faire face à une dette estimée à 1,8 milliard d’euros. Un endettement massif qui soulève des questions sur la gestion du (…)",
+    "content": "Propriétaires de Chelsea et de Strasbourg, les dirigeants de BlueCo doivent faire face à une dette estimée à 1,8 milliard d’euros. Un endettement massif qui soulève des questions sur la gestion du (…)",
+    "paragraphs": [
+      "Propriétaires de Chelsea et de Strasbourg, les dirigeants de BlueCo doivent faire face à une dette estimée à 1,8 milliard d’euros. Un endettement massif qui soulève des questions sur la gestion du (…)"
+    ],
+    "key_points": [
+      "Propriétaires de Chelsea et de Strasbourg, les dirigeants de BlueCo doivent faire face à une dette estimée à 1,8 milliard d’euros.",
+      "Un endettement massif qui soulève des questions sur la gestion du (…)"
+    ],
+    "telegram_summary": "Propriétaires de Chelsea et de Strasbourg, les dirigeants de BlueCo doivent faire face à une dette estimée à 1,8 milliard d’euros. Un endettement massif qui soulève des questions sur la gestion du (…)",
+    "link": "https://www.footmercato.net/a4785022334282759804-pres-de-2-milliards-deuros-de-dette-la-bombe-financiere-qui-menace-chelsea-et-strasbourg",
+    "source_url": "https://www.footmercato.net/a4785022334282759804-pres-de-2-milliards-deuros-de-dette-la-bombe-financiere-qui-menace-chelsea-et-strasbourg",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=8221ba7bce25c68f",
+    "published": "2026-12-24T10:00:57+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stamford-bridge-622af70159b59.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/stamford-bridge-622af70159b59.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "614cbf5937fbcb34",
+    "title": "Mercato OL : L'Olympique Lyonnais vise un ancien attaquant de l'Atlético Madrid",
+    "summary": "L'Olympique Lyonnais suivrait Adrián Niño, l'attaquant de Malaga, pour renforcer son secteur offensif cet hiver.",
+    "summary_short": "L'Olympique Lyonnais suivrait Adrián Niño, l'attaquant de Malaga, pour renforcer son secteur offensif cet hiver.",
+    "content": "L'Olympique Lyonnais suivrait Adrián Niño, l'attaquant de Malaga, pour renforcer son secteur offensif cet hiver.",
+    "paragraphs": [
+      "L'Olympique Lyonnais suivrait Adrián Niño, l'attaquant de Malaga, pour renforcer son secteur offensif cet hiver."
+    ],
+    "key_points": [
+      "L'Olympique Lyonnais suivrait Adrián Niño, l'attaquant de Malaga, pour renforcer son secteur offensif cet hiver."
+    ],
+    "telegram_summary": "L'Olympique Lyonnais suivrait Adrián Niño, l'attaquant de Malaga, pour renforcer son secteur offensif cet hiver.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-l-olympique-lyonnais-vise-un-ancien-attaquant-de-l-atletico-madrid-550138.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-ol-l-olympique-lyonnais-vise-un-ancien-attaquant-de-l-atletico-madrid-550138.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=614cbf5937fbcb34",
+    "published": "2026-12-24T09:48:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217151050-7314.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261217151050-7314.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50769650",
+      "url": "https://www.espn.com/video/clip/_/id/50769650/atletico-madrid-valencia-draw-2-2",
+      "published": "2026-12-13T17:33:33Z",
+      "score": 0.222,
+      "matched_terms": [
+        "atletico",
+        "madrid"
+      ],
+      "topics": [],
+      "teams": [
+        "Atlético Madrid",
+        "Valencia"
+      ],
+      "athletes": [
+        "Alejandro Grimaldo",
+        "Arnaut Danjuma",
+        "Copete",
+        "José Gayà",
+        "Pablo Barrios",
+        "Umar Sadiq"
+      ],
+      "leagues": [
+        "Soccer",
+        "Spanish LALIGA"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "fe2312788d3443dd",
     "title": "Liverpool a trouvé son nouveau directeur technique",
     "summary": "Liverpool poursuit la restructuration de sa direction sportive. Selon les informations de The Athletic, les Reds travaillent actuellement sur la nomination de Manu Fajardo, directeur sportif du Real (…)",
@@ -553,6 +653,40 @@
       "Foot Mercato"
     ],
     "quality_score": 92
+  },
+  {
+    "slug": "85887f8bd2b7e248",
+    "title": "PSG : \"Je me sens comme chez moi\", Luis Enrique déclare une fois de plus sa flamme à Paris",
+    "summary": "Luis Enrique a réaffirmé son amour pour le PSG, alors qu'il a été interrogé sur un potentiel retour au Barça.",
+    "summary_short": "Luis Enrique a réaffirmé son amour pour le PSG, alors qu'il a été interrogé sur un potentiel retour au Barça.",
+    "content": "Luis Enrique a réaffirmé son amour pour le PSG, alors qu'il a été interrogé sur un potentiel retour au Barça.",
+    "paragraphs": [
+      "Luis Enrique a réaffirmé son amour pour le PSG, alors qu'il a été interrogé sur un potentiel retour au Barça."
+    ],
+    "key_points": [
+      "Luis Enrique a réaffirmé son amour pour le PSG, alors qu'il a été interrogé sur un potentiel retour au Barça."
+    ],
+    "telegram_summary": "Luis Enrique a réaffirmé son amour pour le PSG, alors qu'il a été interrogé sur un potentiel retour au Barça.",
+    "link": "https://www.onzemondial.com/ligue-1/psg-je-me-sens-comme-chez-moi-luis-enrique-declare-une-fois-de-plus-sa-flamme-a-paris-1017172",
+    "source_url": "https://www.onzemondial.com/ligue-1/psg-je-me-sens-comme-chez-moi-luis-enrique-declare-une-fois-de-plus-sa-flamme-a-paris-1017172",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=85887f8bd2b7e248",
+    "published": "2026-12-24T09:34:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017172/413073/1200-L-psg-je-me-sens-comme-chez-moi-luis-enrique-dclare-une-fois-de-plus-sa-flamme-paris.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017172/413073/1200-L-psg-je-me-sens-comme-chez-moi-luis-enrique-dclare-une-fois-de-plus-sa-flamme-paris.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "c82beb816f34f41b",
@@ -674,7 +808,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T09:40:22.875528+00:00"
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -909,7 +1043,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T09:40:22.875528+00:00"
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1076,7 +1210,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T09:40:22.875528+00:00"
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1633,7 +1767,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-24T09:40:22.875528+00:00"
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -1914,41 +2048,6 @@
     "quality_score": 80
   },
   {
-    "slug": "5adc32f2c92a71ab",
-    "title": "Maroc : Hilal Ferdaoussi décède tragiquement à l’âge de 27 ans",
-    "summary": "Le football marocain est en deuil ce mercredi soir. Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route. Une terrible nouvelle (…)",
-    "summary_short": "Le football marocain est en deuil ce mercredi soir. Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route. Une terrible nouvelle (…)",
-    "content": "Le football marocain est en deuil ce mercredi soir. Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route. Une terrible nouvelle (…)",
-    "paragraphs": [
-      "Le football marocain est en deuil ce mercredi soir. Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route. Une terrible nouvelle (…)"
-    ],
-    "key_points": [
-      "Le football marocain est en deuil ce mercredi soir.",
-      "Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route."
-    ],
-    "telegram_summary": "Le football marocain est en deuil ce mercredi soir. Hilal Ferdaoussi, joueur du FUS de Rabat, a tragiquement perdu la vie à l’âge de 27 ans, victime d’un accident de la route. Une terrible nouvelle (…)",
-    "link": "https://www.footmercato.net/a1540091448088059352-maroc-hilal-ferdaoussi-decede-tragiquement-a-lage-de-27-ans",
-    "source_url": "https://www.footmercato.net/a1540091448088059352-maroc-hilal-ferdaoussi-decede-tragiquement-a-lage-de-27-ans",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=5adc32f2c92a71ab",
-    "published": "2026-12-23T22:08:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ballons-foot.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/ballons-foot.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
     "slug": "b936cb0e14c8a78f",
     "title": "Mercato : Ces deux clubs de Ligue 1 sont à la lutte pour s'offrir un attaquant suédois prometteur",
     "summary": "Tous les deux à la recherche d'un attaquant de métier durant le mercato hivernal, Le Havre AC et Le Mans FC, qui disposent de moyens limités, s'intéressent de très près à la même piste.",
@@ -2139,7 +2238,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-24T09:40:22.875528+00:00"
+      "checked_at": "2026-12-24T10:10:10.497891+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2180,73 +2279,5 @@
       "BBC Sport"
     ],
     "quality_score": 85
-  },
-  {
-    "slug": "7f5b3891eda91ec5",
-    "title": "PSG : Le club parisien réagit officiellement après le cambriolage dont a été victime Lucas Digne",
-    "summary": "Le PSG a tenu à apporter son soutien à Lucas Digne après que ce dernier a été victime d'un cambriolage.",
-    "summary_short": "Le PSG a tenu à apporter son soutien à Lucas Digne après que ce dernier a été victime d'un cambriolage.",
-    "content": "Le PSG a tenu à apporter son soutien à Lucas Digne après que ce dernier a été victime d'un cambriolage.",
-    "paragraphs": [
-      "Le PSG a tenu à apporter son soutien à Lucas Digne après que ce dernier a été victime d'un cambriolage."
-    ],
-    "key_points": [
-      "Le PSG a tenu à apporter son soutien à Lucas Digne après que ce dernier a été victime d'un cambriolage."
-    ],
-    "telegram_summary": "Le PSG a tenu à apporter son soutien à Lucas Digne après que ce dernier a été victime d'un cambriolage.",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-club-parisien-reagit-officiellement-apres-le-cambriolage-dont-a-ete-victime-lucas-digne-550110.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-psg-le-club-parisien-reagit-officiellement-apres-le-cambriolage-dont-a-ete-victime-lucas-digne-550110.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=7f5b3891eda91ec5",
-    "published": "2026-12-23T21:20:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831090355-2363.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260831090355-2363.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Officiel",
-    "category_emoji": "✅",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "ed3b2a90987b07c0",
-    "title": "OL Lyonnes : Wendie Renard devient la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus",
-    "summary": "Face au BK Häcken, en Women's Champions League, le 16 décembre, Wendie Renard, la capitaine d'OL Lyonnes, est devenue la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus (543…",
-    "summary_short": "Face au BK Häcken, en Women's Champions League, le 16 décembre, Wendie Renard, la capitaine d'OL Lyonnes, est devenue la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus (543…",
-    "content": "Face au BK Häcken, en Women's Champions League, le 16 décembre, Wendie Renard, la capitaine d'OL Lyonnes, est devenue la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus (543…",
-    "paragraphs": [
-      "Face au BK Häcken, en Women's Champions League, le 16 décembre, Wendie Renard, la capitaine d'OL Lyonnes, est devenue la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus (543…"
-    ],
-    "key_points": [
-      "Face au BK Häcken, en Women's Champions League, le 16 décembre, Wendie Renard, la capitaine d'OL Lyonnes, est devenue la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus (543…"
-    ],
-    "telegram_summary": "Face au BK Häcken, en Women's Champions League, le 16 décembre, Wendie Renard, la capitaine d'OL Lyonnes, est devenue la joueuse la plus capée de l'histoire de l'OL, hommes et femmes confondus (543…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ol-lyonnes-wendie-renard-devient-la-joueuse-la-plus-capee-de-l-histoire-de-l-ol-hommes-et-femmes-confondus-550108.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ol-lyonnes-wendie-renard-devient-la-joueuse-la-plus-capee-de-l-histoire-de-l-ol-hommes-et-femmes-confondus-550108.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=ed3b2a90987b07c0",
-    "published": "2026-12-23T21:15:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2022/une/ldc-20220323210836-4336.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-des-champions/2022/une/ldc-20220323210836-4336.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
   }
 ]
