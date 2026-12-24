@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-d749919126f8730f:UNDER_35",
+    "recorded_at_utc": "2026-12-24T17:53:53+00:00",
+    "kickoff_utc": "2026-12-26T16:00:00+00:00",
+    "fixture": {
+      "home_team": "Union Touarga Sport",
+      "away_team": "Renaissance Zemamra",
+      "league": "The Botola Pro"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.2,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "19a24fbc0cf95cf225fe9f002d0baf4bfe0ae632934cd6a49c982a75adcdd5ab"
+}
