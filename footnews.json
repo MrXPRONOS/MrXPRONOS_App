@@ -192,7 +192,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
+      "checked_at": "2026-12-25T21:32:52.162956+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -287,7 +287,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
+      "checked_at": "2026-12-25T21:32:52.162956+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -520,7 +520,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
+      "checked_at": "2026-12-25T21:32:52.162956+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -549,75 +549,6 @@
     "source_image": "https://photo.maxifoot.fr/leonardo-jardim-61.jpg",
     "image_origin": "source",
     "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Afrique",
-    "category_emoji": "🌍",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
-    "slug": "adc9026c196da158",
-    "title": "« Je n’avais rien à lui envier » : la comparaison osée d’Eden Hazard avec Cristiano Ronaldo",
-    "summary": "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? Dans un nouvel extrait du podcast The Bridge d’Aurélien Tchouameni, l’ancien ailier gauche âgé de 35 ans a répondu avec humour à cette (…)",
-    "summary_short": "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? Dans un nouvel extrait du podcast The Bridge d’Aurélien Tchouameni, l’ancien ailier gauche âgé de 35 ans a répondu avec humour à cette (…)",
-    "content": "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? Dans un nouvel extrait du podcast The Bridge d’Aurélien Tchouameni, l’ancien ailier gauche âgé de 35 ans a répondu avec humour à cette (…)",
-    "paragraphs": [
-      "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? Dans un nouvel extrait du podcast The Bridge d’Aurélien Tchouameni, l’ancien ailier gauche âgé de 35 ans a répondu avec humour à cette (…)"
-    ],
-    "key_points": [
-      "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ?",
-      "Dans un nouvel extrait du podcast The Bridge d’Aurélien Tchouameni, l’ancien ailier gauche âgé de 35 ans a répondu avec humour à cette (…)"
-    ],
-    "telegram_summary": "Eden Hazard à la table de Cristiano Ronaldo et Lionel Messi ? Dans un nouvel extrait du podcast The Bridge d’Aurélien Tchouameni, l’ancien ailier gauche âgé de 35 ans a répondu avec humour à cette (…)",
-    "link": "https://www.footmercato.net/a6037721058590731132-je-navais-rien-a-lui-envier-la-comparaison-osee-deden-hazard-avec-cristiano-ronaldo",
-    "source_url": "https://www.footmercato.net/a6037721058590731132-je-navais-rien-a-lui-envier-la-comparaison-osee-deden-hazard-avec-cristiano-ronaldo",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=adc9026c196da158",
-    "published": "2026-12-25T16:20:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/eden-hazard-6093b98eed953.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/eden-hazard-6093b98eed953.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "248b38c968489667",
-    "title": "Mercato Algérie : Jardim a reçu une offre",
-    "summary": "Fragilisé par la lourde défaite concédée face au Togo (0-3) en novembre, Brahim Hemdani vit-il ses derniers jours en tant que sélectionneur de l&rsquo......",
-    "summary_short": "Fragilisé par la lourde défaite concédée face au Togo (0-3) en novembre, Brahim Hemdani vit-il ses derniers jours en tant que sélectionneur de l&rsquo......",
-    "content": "Fragilisé par la lourde défaite concédée face au Togo (0-3) en novembre, Brahim Hemdani vit-il ses derniers jours en tant que sélectionneur de l&rsquo......",
-    "paragraphs": [
-      "Fragilisé par la lourde défaite concédée face au Togo (0-3) en novembre, Brahim Hemdani vit-il ses derniers jours en tant que sélectionneur de l&rsquo......"
-    ],
-    "key_points": [
-      "Fragilisé par la lourde défaite concédée face au Togo (0-3) en novembre, Brahim Hemdani vit-il ses derniers jours en tant que sélectionneur de l&rsquo......"
-    ],
-    "telegram_summary": "Fragilisé par la lourde défaite concédée face au Togo (0-3) en novembre, Brahim Hemdani vit-il ses derniers jours en tant que sélectionneur de l&rsquo......",
-    "link": "https://www.maxifoot.fr/algerie/jardim-a-recu-une-offre-foot-470236.htm",
-    "source_url": "https://www.maxifoot.fr/algerie/jardim-a-recu-une-offre-foot-470236.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=248b38c968489667",
-    "published": "2026-12-25T16:03:48+00:00",
-    "image": "https://news.maxifoot.fr/amp/470236.webp",
-    "source_image": "https://news.maxifoot.fr/amp/470236.webp",
-    "image_origin": "generated_fallback",
-    "image_layout": "general-banner",
     "source": "Maxifoot",
     "source_priority": 78,
     "source_region": "international",
@@ -714,7 +645,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
+      "checked_at": "2026-12-25T21:32:52.162956+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -794,6 +725,109 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "12baa0d4b321c0f1",
+    "title": "Michael Olise et Eduardo Camavinga sont à New York",
+    "summary": "Profitant de la trêve hivernale, Michael Olise et Eduardo Camavinga ont mis le cap sur New York pour les fêtes de Noël. Comme de nombreux footballeurs qui ont privilégié Dubaï durant cette courte (…)",
+    "summary_short": "Profitant de la trêve hivernale, Michael Olise et Eduardo Camavinga ont mis le cap sur New York pour les fêtes de Noël. Comme de nombreux footballeurs qui ont privilégié Dubaï durant cette courte (…)",
+    "content": "Profitant de la trêve hivernale, Michael Olise et Eduardo Camavinga ont mis le cap sur New York pour les fêtes de Noël. Comme de nombreux footballeurs qui ont privilégié Dubaï durant cette courte (…)",
+    "paragraphs": [
+      "Profitant de la trêve hivernale, Michael Olise et Eduardo Camavinga ont mis le cap sur New York pour les fêtes de Noël. Comme de nombreux footballeurs qui ont privilégié Dubaï durant cette courte (…)"
+    ],
+    "key_points": [
+      "Profitant de la trêve hivernale, Michael Olise et Eduardo Camavinga ont mis le cap sur New York pour les fêtes de Noël.",
+      "Comme de nombreux footballeurs qui ont privilégié Dubaï durant cette courte (…)"
+    ],
+    "telegram_summary": "Profitant de la trêve hivernale, Michael Olise et Eduardo Camavinga ont mis le cap sur New York pour les fêtes de Noël. Comme de nombreux footballeurs qui ont privilégié Dubaï durant cette courte (…)",
+    "link": "https://www.footmercato.net/a3853470831114299700-michael-olise-et-eduardo-camavinga-sont-a-new-york",
+    "source_url": "https://www.footmercato.net/a3853470831114299700-michael-olise-et-eduardo-camavinga-sont-a-new-york",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=12baa0d4b321c0f1",
+    "published": "2026-12-25T21:27:01+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/olise-edf-2026.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/olise-edf-2026.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "cd35a87c8b6892ef",
+    "title": "Equipe de France : un attaquant de Premier League envoie sa candidature à Zinedine Zidane",
+    "summary": "Depuis sa prise de fonctions, Zinedine Zidane a instauré une nouvelle dynamique chez les Bleus, en multipliant les opportunités pour des joueurs jusqu’ici éloignés de la sélection.",
+    "summary_short": "Depuis sa prise de fonctions, Zinedine Zidane a instauré une nouvelle dynamique chez les Bleus, en multipliant les opportunités pour des joueurs jusqu’ici éloignés de la sélection.",
+    "content": "Depuis sa prise de fonctions, Zinedine Zidane a instauré une nouvelle dynamique chez les Bleus, en multipliant les opportunités pour des joueurs jusqu’ici éloignés de la sélection. Une ouverture qui (…)",
+    "paragraphs": [
+      "Depuis sa prise de fonctions, Zinedine Zidane a instauré une nouvelle dynamique chez les Bleus, en multipliant les opportunités pour des joueurs jusqu’ici éloignés de la sélection. Une ouverture qui (…)"
+    ],
+    "key_points": [
+      "Depuis sa prise de fonctions, Zinedine Zidane a instauré une nouvelle dynamique chez les Bleus, en multipliant les opportunités pour des joueurs jusqu’ici éloignés de la sélection."
+    ],
+    "telegram_summary": "Depuis sa prise de fonctions, Zinedine Zidane a instauré une nouvelle dynamique chez les Bleus, en multipliant les opportunités pour des joueurs jusqu’ici éloignés de la sélection.",
+    "link": "https://www.footmercato.net/a1092750310337457089-equipe-de-france-un-attaquant-de-premier-league-envoie-sa-candidature-a-zinedine-zidane",
+    "source_url": "https://www.footmercato.net/a1092750310337457089-equipe-de-france-un-attaquant-de-premier-league-envoie-sa-candidature-a-zinedine-zidane",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cd35a87c8b6892ef",
+    "published": "2026-12-25T21:15:15+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zidane-edf.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/zidane-edf.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "14bdf4920b45b224",
+    "title": "OL : l'année record de Corentin Tolisso",
+    "summary": "Indispensable à Lyon depuis son retour il y a quelques années, Corentin Tolisso affiche toujours un excellent niveau de jeu, en témoigne ses statistiques de l'année 2026.",
+    "summary_short": "Indispensable à Lyon depuis son retour il y a quelques années, Corentin Tolisso affiche toujours un excellent niveau de jeu, en témoigne ses statistiques de l'année 2026.",
+    "content": "Indispensable à Lyon depuis son retour il y a quelques années, Corentin Tolisso affiche toujours un excellent niveau de jeu, en témoigne ses statistiques de l'année 2026.",
+    "paragraphs": [
+      "Indispensable à Lyon depuis son retour il y a quelques années, Corentin Tolisso affiche toujours un excellent niveau de jeu, en témoigne ses statistiques de l'année 2026."
+    ],
+    "key_points": [
+      "Indispensable à Lyon depuis son retour il y a quelques années, Corentin Tolisso affiche toujours un excellent niveau de jeu, en témoigne ses statistiques de l'année 2026."
+    ],
+    "telegram_summary": "Indispensable à Lyon depuis son retour il y a quelques années, Corentin Tolisso affiche toujours un excellent niveau de jeu, en témoigne ses statistiques de l'année 2026.",
+    "link": "https://www.onzemondial.com/ligue-1/ol-lannee-record-de-corentin-tolisso-1017371",
+    "source_url": "https://www.onzemondial.com/ligue-1/ol-lannee-record-de-corentin-tolisso-1017371",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=14bdf4920b45b224",
+    "published": "2026-12-25T21:02:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017371/413121/1200-L-ol-l-anne-record-de-corentin-tolisso.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017371/413121/1200-L-ol-l-anne-record-de-corentin-tolisso.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "5d5d8a01cfc9e692",
@@ -881,7 +915,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
+      "checked_at": "2026-12-25T21:32:52.162956+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1542,71 +1576,6 @@
     "quality_score": 80
   },
   {
-    "slug": "82f5dc982a312fe0",
-    "title": "Le Real Madrid enrage contre la Fiorentina pour Franco Mastantuono !",
-    "summary": "Prêté à la Fiorentina pour poursuivre sa progression, Franco Mastantuono peine à convaincre en Italie. Le Real Madrid attendait davantage de son expérience italienne et pourrait rapidement devoir (…)",
-    "summary_short": "Prêté à la Fiorentina pour poursuivre sa progression, Franco Mastantuono peine à convaincre en Italie. Le Real Madrid attendait davantage de son expérience italienne et pourrait rapidement devoir (…)",
-    "content": "Prêté à la Fiorentina pour poursuivre sa progression, Franco Mastantuono peine à convaincre en Italie. Le Real Madrid attendait davantage de son expérience italienne et pourrait rapidement devoir (…)",
-    "paragraphs": [
-      "Prêté à la Fiorentina pour poursuivre sa progression, Franco Mastantuono peine à convaincre en Italie. Le Real Madrid attendait davantage de son expérience italienne et pourrait rapidement devoir (…)"
-    ],
-    "key_points": [
-      "Prêté à la Fiorentina pour poursuivre sa progression, Franco Mastantuono peine à convaincre en Italie.",
-      "Le Real Madrid attendait davantage de son expérience italienne et pourrait rapidement devoir (…)"
-    ],
-    "telegram_summary": "Prêté à la Fiorentina pour poursuivre sa progression, Franco Mastantuono peine à convaincre en Italie. Le Real Madrid attendait davantage de son expérience italienne et pourrait rapidement devoir (…)",
-    "link": "https://www.footmercato.net/a5099005743788076409-le-real-madrid-enrage-contre-la-fiorentina-pour-franco-mastantuono",
-    "source_url": "https://www.footmercato.net/a5099005743788076409-le-real-madrid-enrage-contre-la-fiorentina-pour-franco-mastantuono",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=82f5dc982a312fe0",
-    "published": "2026-12-25T16:00:00+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine512999-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine512999-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {
-      "provider": "ESPN",
-      "source": "ESPN News API",
-      "article_id": "50841349",
-      "url": "https://www.espn.com/video/clip/_/id/50841349/real-madrid-cruises-3-0-road",
-      "published": "2026-12-20T22:05:24Z",
-      "score": 0.222,
-      "matched_terms": [
-        "madrid",
-        "real"
-      ],
-      "topics": [],
-      "teams": [
-        "Deportivo",
-        "Real Madrid"
-      ],
-      "athletes": [
-        "Eduardo Camavinga",
-        "Jude Bellingham",
-        "Kylian Mbappé",
-        "Marc Casadó",
-        "Yan Diomande"
-      ],
-      "leagues": [
-        "Soccer",
-        "Spanish LALIGA"
-      ],
-      "is_transfer": false,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
-    },
-    "quality_sources": [
-      "Foot Mercato",
-      "ESPN"
-    ],
-    "quality_score": 100
-  },
-  {
     "slug": "808b58b61e3939b7",
     "title": "OL : Une inquiétude pour Carlos Vicens concernant Moussa Niakhaté avant la reprise de la Ligue Europa",
     "summary": "Moussa Niakhaté a été averti contre l’Union Saint-Gilloise lors du dernier match de l'OL en Ligue Europa.",
@@ -1843,40 +1812,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "c1b5196b0e87059a",
-    "title": "Luis Enrique, Mikel Arteta, Cesc Fabregas : comment la philosophie du Barça règne en maître sur l'Europe !",
-    "summary": "La philosophie du Barça règne plus que jamais sur le vieux continent !",
-    "summary_short": "La philosophie du Barça règne plus que jamais sur le vieux continent !",
-    "content": "La philosophie du Barça règne plus que jamais sur le vieux continent !",
-    "paragraphs": [
-      "La philosophie du Barça règne plus que jamais sur le vieux continent !"
-    ],
-    "key_points": [
-      "La philosophie du Barça règne plus que jamais sur le vieux continent !"
-    ],
-    "telegram_summary": "La philosophie du Barça règne plus que jamais sur le vieux continent !",
-    "link": "https://www.onzemondial.com/liga/luis-enrique-mikel-arteta-cesc-fabregas-comment-la-philosophie-du-barca-regne-en-maitre-sur-leurope-1017328",
-    "source_url": "https://www.onzemondial.com/liga/luis-enrique-mikel-arteta-cesc-fabregas-comment-la-philosophie-du-barca-regne-en-maitre-sur-leurope-1017328",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=c1b5196b0e87059a",
-    "published": "2026-12-25T14:04:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017328/413111/1200-L-luis-enrique-mikel-arteta-cesc-fabregas-comment-la-philosophie-du-bara-rgne-en-matre-sur-l-europe.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017328/413111/1200-L-luis-enrique-mikel-arteta-cesc-fabregas-comment-la-philosophie-du-bara-rgne-en-matre-sur-l-europe.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 1,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "0fed2750cbc44952",
@@ -2171,7 +2106,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T21:10:25.086808+00:00"
+      "checked_at": "2026-12-25T21:32:52.162956+00:00"
     },
     "quality_sources": [
       "France 24",
@@ -2246,5 +2181,39 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "19ca932c56d82902",
+    "title": "Mercato OM : Marseille a ciblé un secteur de jeu stratégique pour son recrutement hivernal",
+    "summary": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
+    "summary_short": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
+    "content": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
+    "paragraphs": [
+      "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain."
+    ],
+    "key_points": [
+      "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain."
+    ],
+    "telegram_summary": "D'après les informations de Nicolo Schira, l'OM travaillerait sur le recrutement d'un milieu de terrain.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-a-cible-un-secteur-de-jeu-strategique-pour-son-recrutement-hivernal-550185.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-om-marseille-a-cible-un-secteur-de-jeu-strategique-pour-son-recrutement-hivernal-550185.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=19ca932c56d82902",
+    "published": "2026-12-25T08:34:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20260901113616-9083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "MadeInFoot"
+    ],
+    "quality_score": 88
   }
 ]
