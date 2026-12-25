@@ -1,0 +1,22 @@
+{
+  "schema": "mx-public-proof-v1",
+  "snapshot": {
+    "id": "match-e0f559bf8acbc317:UNDER_35",
+    "recorded_at_utc": "2026-12-25T17:51:36+00:00",
+    "kickoff_utc": "2026-12-26T13:00:00+00:00",
+    "fixture": {
+      "home_team": "ES Zarzis",
+      "away_team": "Etoile Sportive Du Sahel",
+      "league": "Tunisian Professional League 1"
+    },
+    "category": "vip",
+    "selection": {
+      "selection_key": "UNDER_35",
+      "type": "Total buts : Under 3,5",
+      "confidence": 83.3,
+      "odds": 1.2,
+      "estimated_odds": true
+    }
+  },
+  "sha256": "0b9dde9618e3ebe8d77f549ad6f7188c4d3374cefed90bc1b9d4956899331817"
+}
