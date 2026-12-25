@@ -1,5 +1,62 @@
 [
   {
+    "slug": "4727d03b2833cf63",
+    "title": "Mercato PSG : Paris s'apprête à blinder l'un des cadres indispensables de Luis Enrique",
+    "summary": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
+    "summary_short": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
+    "content": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
+    "paragraphs": [
+      "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG."
+    ],
+    "key_points": [
+      "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG."
+    ],
+    "telegram_summary": "Selon les informations de Nicolo Schira, Nuno Mendes se rapproche d'une prolongation avec le PSG.",
+    "link": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-s-apprete-a-blinder-l-un-des-cadres-indispensables-de-luis-enrique-550186.html",
+    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-mercato-psg-paris-s-apprete-a-blinder-l-un-des-cadres-indispensables-de-luis-enrique-550186.html",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4727d03b2833cf63",
+    "published": "2026-12-25T08:46:00+00:00",
+    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
+    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261026164305-8083.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "MadeInFoot",
+    "source_priority": 88,
+    "source_region": "international",
+    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50677888",
+      "url": "https://www.espn.com/video/clip/_/id/50677888/luis-enrique-reveals-already-finished-gta-vi",
+      "published": "2026-12-03T23:41:29Z",
+      "score": 0.2,
+      "matched_terms": [
+        "enrique",
+        "luis"
+      ],
+      "topics": [],
+      "teams": [
+        "Paris Saint-Germain"
+      ],
+      "athletes": [],
+      "leagues": [
+        "French Ligue 1",
+        "Soccer"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
+    },
+    "quality_sources": [
+      "MadeInFoot",
+      "ESPN"
+    ],
+    "quality_score": 96
+  },
+  {
     "slug": "4e97f25424fdfc52",
     "title": "Rétrospective: le foot africain dans tous ses états en 2026",
     "summary": "L’année 2026 du foot africain a débuté par la CAN 2025 et s’est quasiment achevée avec la… CAN 2025. Entre-temps, les Sundowns ont gagné la Ligue des champions, puis ont trouvé le moyen de ne pas participer à la suivante.",
@@ -98,40 +155,6 @@
     "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
     "category": "Officiel",
     "category_emoji": "✅",
-    "editorial_score": 4,
-    "espn_verification": {},
-    "quality_sources": [
-      "MadeInFoot"
-    ],
-    "quality_score": 88
-  },
-  {
-    "slug": "fa9286840d73f44d",
-    "title": "Ligue 1 : Bouaddi, Mbaye, Timber... Que deviennent ces anciens joueurs de L1 qui ont rejoint la Premier League l'été dernier ? (épisode 2/4)",
-    "summary": "Suite de notre série sur ces anciens pensionnaires de Ligue 1 qui ont été transférés en Premier League l'été dernier avec, pour ce deuxième épisode, un premier bilan pour Quinten Timber, Emersonn…",
-    "summary_short": "Suite de notre série sur ces anciens pensionnaires de Ligue 1 qui ont été transférés en Premier League l'été dernier avec, pour ce deuxième épisode, un premier bilan pour Quinten Timber, Emersonn…",
-    "content": "Suite de notre série sur ces anciens pensionnaires de Ligue 1 qui ont été transférés en Premier League l'été dernier avec, pour ce deuxième épisode, un premier bilan pour Quinten Timber, Emersonn…",
-    "paragraphs": [
-      "Suite de notre série sur ces anciens pensionnaires de Ligue 1 qui ont été transférés en Premier League l'été dernier avec, pour ce deuxième épisode, un premier bilan pour Quinten Timber, Emersonn…"
-    ],
-    "key_points": [
-      "Suite de notre série sur ces anciens pensionnaires de Ligue 1 qui ont été transférés en Premier League l'été dernier avec, pour ce deuxième épisode, un premier bilan pour Quinten Timber, Emersonn…"
-    ],
-    "telegram_summary": "Suite de notre série sur ces anciens pensionnaires de Ligue 1 qui ont été transférés en Premier League l'été dernier avec, pour ce deuxième épisode, un premier bilan pour Quinten Timber, Emersonn…",
-    "link": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-bouaddi-mbaye-timber-que-deviennent-ces-anciens-joueurs-de-l1-qui-ont-rejoint-la-premier-league-l-ete-dernier-episode-2-4-550167.html",
-    "source_url": "https://madeinfoot.ouest-france.fr/infos/article-ligue-1-bouaddi-mbaye-timber-que-deviennent-ces-anciens-joueurs-de-l1-qui-ont-rejoint-la-premier-league-l-ete-dernier-episode-2-4-550167.html",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=fa9286840d73f44d",
-    "published": "2026-12-24T19:00:00+00:00",
-    "image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224154336-1834.jpg",
-    "source_image": "https://madeinfoot.ouest-france.fr/photos/ligue-1/2026/une/l1-20261224154336-1834.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "MadeInFoot",
-    "source_priority": 88,
-    "source_region": "international",
-    "source_feed": "https://madeinfoot.ouest-france.fr/flux/rss_news.php",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
     "editorial_score": 4,
     "espn_verification": {},
     "quality_sources": [
@@ -386,6 +409,140 @@
       "RFI Afrique Foot"
     ],
     "quality_score": 90
+  },
+  {
+    "slug": "4c244196e393e6d6",
+    "title": "Tottenham : le message d’adieu de Richarlison",
+    "summary": "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière. Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)",
+    "summary_short": "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière. Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)",
+    "content": "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière. Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)",
+    "paragraphs": [
+      "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière. Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)"
+    ],
+    "key_points": [
+      "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière.",
+      "Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)"
+    ],
+    "telegram_summary": "Après quatre ans et demi passés sous les couleurs de Tottenham, Richarlison s’apprête à ouvrir un nouveau chapitre de sa carrière. Officiellement transféré à Trabzonspor contre 12 millions d’euros, (…)",
+    "link": "https://www.footmercato.net/a2525854329363818949-tottenham-le-message-dadieu-de-richarlison",
+    "source_url": "https://www.footmercato.net/a2525854329363818949-tottenham-le-message-dadieu-de-richarlison",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=4c244196e393e6d6",
+    "published": "2026-12-25T08:51:56+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-sans-2023-03-18t161520-238.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/photo-sans-2023-03-18t161520-238.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Officiel",
+    "category_emoji": "✅",
+    "editorial_score": 3,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50872476",
+      "url": "https://www.espn.com/soccer/story/_/id/50872476/richarlison-tottenham-trabzonspor",
+      "published": "2026-12-24T16:24:06Z",
+      "score": 0.333,
+      "matched_terms": [
+        "richarlison",
+        "tottenham"
+      ],
+      "topics": [
+        "news",
+        "soccer transfers"
+      ],
+      "teams": [
+        "Tottenham Hotspur",
+        "Trabzonspor"
+      ],
+      "athletes": [
+        "Richarlison"
+      ],
+      "leagues": [
+        "English Premier League",
+        "Soccer",
+        "Turkish Super Lig"
+      ],
+      "is_transfer": true,
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
+    "slug": "1b602f22277557c9",
+    "title": "Retour sur les grands moments sportifs de l'année 2026",
+    "summary": "L’année 2026 a été marquée par de grands moments comme l'Espagne, championne du monde de foot en Amérique du Nord, le deuxième sacre du Paris Saint-Germain en Ligue des champions, ou les Knicks de New York qui décrochent le troisième titre NBA de leur histoire.",
+    "summary_short": "L’année 2026 a été marquée par de grands moments comme l'Espagne, championne du monde de foot en Amérique du Nord, le deuxième sacre du Paris Saint-Germain en Ligue des champions, ou les Knicks de New York qui décrochent le troisième titre NBA de leur histoire.",
+    "content": "L’année 2026 a été marquée par de grands moments comme l'Espagne, championne du monde de foot en Amérique du Nord, le deuxième sacre du Paris Saint-Germain en Ligue des champions, ou les Knicks de New York qui décrochent le troisième titre NBA de leur histoire.",
+    "paragraphs": [
+      "L’année 2026 a été marquée par de grands moments comme l'Espagne, championne du monde de foot en Amérique du Nord, le deuxième sacre du Paris Saint-Germain en Ligue des champions, ou les Knicks de New York qui décrochent le troisième titre NBA de leur histoire."
+    ],
+    "key_points": [
+      "L’année 2026 a été marquée par de grands moments comme l'Espagne, championne du monde de foot en Amérique du Nord, le deuxième sacre du Paris Saint-Germain en Ligue des champions, ou les Knicks de New York qui décrochent le troisième titre NBA de leur histoire"
+    ],
+    "telegram_summary": "L’année 2026 a été marquée par de grands moments comme l'Espagne, championne du monde de foot en Amérique du Nord, le deuxième sacre du Paris Saint-Germain en Ligue des champions, ou les Knicks de New York qui décrochent le troisième titre NBA de leur histoire.",
+    "link": "https://www.rfi.fr/fr/sports/20261225-retour-sur-les-grands-moments-sportifs-de-l-ann%C3%A9e-2026",
+    "source_url": "https://www.rfi.fr/fr/sports/20261225-retour-sur-les-grands-moments-sportifs-de-l-ann%C3%A9e-2026",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1b602f22277557c9",
+    "published": "2026-12-25T08:49:35+00:00",
+    "image": "https://s.rfi.fr/media/display/b249b2c6-84bd-11f1-b07b-005056bf30b7/w:1024/p:16x9/2026-07-20T215821Z-755382867-UP1EM7K1P1745-RTRMADP-3-SOCCER-WORLDCUP-ESP-CELEBRATIONS.jpg",
+    "source_image": "https://s.rfi.fr/media/display/b249b2c6-84bd-11f1-b07b-005056bf30b7/w:1024/p:16x9/2026-07-20T215821Z-755382867-UP1EM7K1P1745-RTRMADP-3-SOCCER-WORLDCUP-ESP-CELEBRATIONS.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "RFI",
+    "source_priority": 86,
+    "source_region": "afrique",
+    "source_feed": "https://www.rfi.fr/fr/tag/football/rss",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "RFI"
+    ],
+    "quality_score": 86
+  },
+  {
+    "slug": "33741f21b489bdc6",
+    "title": "Droits TV : l’OM, Lens, Rennes et le Paris FC isolés dans leur combat",
+    "summary": "L’attribution des droits TV de la Ligue 1 à beIN Sports ravive les tensions entre les présidents du football français. Selon L’Équipe, l’OM, Lens, Rennes et le Paris FC semblent toutefois de plus en (…)",
+    "summary_short": "L’attribution des droits TV de la Ligue 1 à beIN Sports ravive les tensions entre les présidents du football français. Selon L’Équipe, l’OM, Lens, Rennes et le Paris FC semblent toutefois de plus en (…)",
+    "content": "L’attribution des droits TV de la Ligue 1 à beIN Sports ravive les tensions entre les présidents du football français. Selon L’Équipe, l’OM, Lens, Rennes et le Paris FC semblent toutefois de plus en (…)",
+    "paragraphs": [
+      "L’attribution des droits TV de la Ligue 1 à beIN Sports ravive les tensions entre les présidents du football français. Selon L’Équipe, l’OM, Lens, Rennes et le Paris FC semblent toutefois de plus en (…)"
+    ],
+    "key_points": [
+      "L’attribution des droits TV de la Ligue 1 à beIN Sports ravive les tensions entre les présidents du football français.",
+      "Selon L’Équipe, l’OM, Lens, Rennes et le Paris FC semblent toutefois de plus en (…)"
+    ],
+    "telegram_summary": "L’attribution des droits TV de la Ligue 1 à beIN Sports ravive les tensions entre les présidents du football français. Selon L’Équipe, l’OM, Lens, Rennes et le Paris FC semblent toutefois de plus en (…)",
+    "link": "https://www.footmercato.net/a6488442170721534959-droits-tv-lom-lens-rennes-et-le-paris-fc-isoles-dans-leur-combat",
+    "source_url": "https://www.footmercato.net/a6488442170721534959-droits-tv-lom-lens-rennes-et-le-paris-fc-isoles-dans-leur-combat",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=33741f21b489bdc6",
+    "published": "2026-12-25T08:41:40+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree363430-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Polémique",
+    "category_emoji": "🔥",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
   },
   {
     "slug": "19ca932c56d82902",
@@ -716,7 +873,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1014,7 +1171,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1074,7 +1231,7 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1314,7 +1471,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1374,7 +1531,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -1674,7 +1831,7 @@
         "UEFA Nations League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "BBC Sport",
@@ -2005,7 +2162,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2068,7 +2225,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T08:40:39.348503+00:00"
+      "checked_at": "2026-12-25T08:54:27.441346+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -2209,109 +2366,6 @@
     "category": "Déclarations",
     "category_emoji": "🗣️",
     "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9a6f94aa6fe5ebc1",
-    "title": "Buzz sur les réseaux sociaux, de la L1 à la R3 : Billy Ketkeophomphone nous raconte tout",
-    "summary": "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus.",
-    "summary_short": "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus.",
-    "content": "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus. Mais (…)",
-    "paragraphs": [
-      "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus. Mais (…)"
-    ],
-    "key_points": [
-      "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus."
-    ],
-    "telegram_summary": "Ancien joueur de Strasbourg, Tours ou Angers, Billy Ketkeophomphone a vu son nom faire le tour des réseaux sociaux cette semaine après avoir été mis en lumière par un créateur de contenus.",
-    "link": "https://www.footmercato.net/a8878002927835337894-buzz-sur-les-reseaux-sociaux-de-la-l1-a-la-r3-billy-ketkeophomphone-nous-raconte-tout",
-    "source_url": "https://www.footmercato.net/a8878002927835337894-buzz-sur-les-reseaux-sociaux-de-la-l1-a-la-r3-billy-ketkeophomphone-nous-raconte-tout",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9a6f94aa6fe5ebc1",
-    "published": "2026-12-24T14:54:49+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo317444-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldtwo317444-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "9369eb9bc88302ec",
-    "title": "Toulouse : Guillaume Restes fait le point sur son avenir",
-    "summary": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
-    "summary_short": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
-    "content": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
-    "paragraphs": [
-      "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)"
-    ],
-    "key_points": [
-      "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)"
-    ],
-    "telegram_summary": "Propulsé dans une nouvelle dimension depuis ses premières convocations en équipe de France, Guillaume Restes pourrait bien attiser les convoitises sur le marché des transferts dans les prochains mois. (…)",
-    "link": "https://www.footmercato.net/a694275841995443227-toulouse-guillaume-restes-fait-le-point-sur-son-avenir",
-    "source_url": "https://www.footmercato.net/a694275841995443227-toulouse-guillaume-restes-fait-le-point-sur-son-avenir",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=9369eb9bc88302ec",
-    "published": "2026-12-24T14:14:34+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/guillaume-restes-2324.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/guillaume-restes-2324.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Mercato",
-    "category_emoji": "🚨",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "cb645d66599d6548",
-    "title": "Al-Nassr : redevenu le phénomène qu’il était, João Félix a un compte à régler avec l’Europe",
-    "summary": "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs. À 27 ans, le Portugais semble avoir retrouvé son meilleur football. Mais après plusieurs (…)",
-    "summary_short": "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs. À 27 ans, le Portugais semble avoir retrouvé son meilleur football. Mais après plusieurs (…)",
-    "content": "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs. À 27 ans, le Portugais semble avoir retrouvé son meilleur football. Mais après plusieurs (…)",
-    "paragraphs": [
-      "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs. À 27 ans, le Portugais semble avoir retrouvé son meilleur football. Mais après plusieurs (…)"
-    ],
-    "key_points": [
-      "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs.",
-      "À 27 ans, le Portugais semble avoir retrouvé son meilleur football."
-    ],
-    "telegram_summary": "Vainqueur de la Supercoupe d’Arabie saoudite avec Al-Nassr, João Félix continue d’affoler les compteurs. À 27 ans, le Portugais semble avoir retrouvé son meilleur football. Mais après plusieurs (…)",
-    "link": "https://www.footmercato.net/a7256762086341151838-al-nassr-redevenu-le-phenomene-quil-etait-joao-felix-a-un-compte-a-regler-avec-leurope",
-    "source_url": "https://www.footmercato.net/a7256762086341151838-al-nassr-redevenu-le-phenomene-quil-etait-joao-felix-a-un-compte-a-regler-avec-leurope",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=cb645d66599d6548",
-    "published": "2026-12-24T14:03:44+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joao-felix-2627-g.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/joao-felix-2627-g.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
     "espn_verification": {},
     "quality_sources": [
       "Foot Mercato"
