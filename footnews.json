@@ -1,5 +1,68 @@
 [
   {
+    "slug": "6b4918ed1cd360ca",
+    "title": "Liverpool : Andoni Iraola justifie le repositionnement de Dominik Szoboszlai",
+    "summary": "Récemment repositionné au poste de latéral droit lors de la victoire de Liverpool contre Tottenham (2-1, le 19 décembre), Dominik Szoboszlai cristallise les débats. En conférence de presse, Andoni (…)",
+    "summary_short": "Récemment repositionné au poste de latéral droit lors de la victoire de Liverpool contre Tottenham (2-1, le 19 décembre), Dominik Szoboszlai cristallise les débats. En conférence de presse, Andoni (…)",
+    "content": "Récemment repositionné au poste de latéral droit lors de la victoire de Liverpool contre Tottenham (2-1, le 19 décembre), Dominik Szoboszlai cristallise les débats. En conférence de presse, Andoni (…)",
+    "paragraphs": [
+      "Récemment repositionné au poste de latéral droit lors de la victoire de Liverpool contre Tottenham (2-1, le 19 décembre), Dominik Szoboszlai cristallise les débats. En conférence de presse, Andoni (…)"
+    ],
+    "key_points": [
+      "Récemment repositionné au poste de latéral droit lors de la victoire de Liverpool contre Tottenham (2-1, le 19 décembre), Dominik Szoboszlai cristallise les débats.",
+      "En conférence de presse, Andoni (…)"
+    ],
+    "telegram_summary": "Récemment repositionné au poste de latéral droit lors de la victoire de Liverpool contre Tottenham (2-1, le 19 décembre), Dominik Szoboszlai cristallise les débats. En conférence de presse, Andoni (…)",
+    "link": "https://www.footmercato.net/a9061013407681644484-liverpool-andoni-iraola-justifie-le-repositionnement-de-dominik-szoboszlai",
+    "source_url": "https://www.footmercato.net/a9061013407681644484-liverpool-andoni-iraola-justifie-le-repositionnement-de-dominik-szoboszlai",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=6b4918ed1cd360ca",
+    "published": "2026-12-25T17:45:00+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dominik-szoboszlai-2526-69e602d791ca6.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/dominik-szoboszlai-2526-69e602d791ca6.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Déclarations",
+    "category_emoji": "🗣️",
+    "editorial_score": 4,
+    "espn_verification": {
+      "provider": "ESPN",
+      "source": "ESPN News API",
+      "article_id": "50739618",
+      "url": "https://www.espn.com/soccer/story/_/id/50739618/virgil-van-dijk-injury-andoni-iraola-liverpool",
+      "published": "2026-12-10T09:31:32Z",
+      "score": 0.214,
+      "matched_terms": [
+        "andoni",
+        "iraola",
+        "liverpool"
+      ],
+      "topics": [
+        "news"
+      ],
+      "teams": [
+        "Liverpool"
+      ],
+      "athletes": [
+        "Virgil van Dijk"
+      ],
+      "leagues": [
+        "Soccer",
+        "UEFA Champions League"
+      ],
+      "is_transfer": false,
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
+    },
+    "quality_sources": [
+      "Foot Mercato",
+      "ESPN"
+    ],
+    "quality_score": 100
+  },
+  {
     "slug": "5adb213e747e2f58",
     "title": "Mercato Feyenoord : le nouveau coach a signé (officiel)",
     "summary": "Le Feyenoord Rotterdam a annoncé ce vendredi la nomination de Pascal Jansen au poste d'entraîneur principal. Le Néerlandais a signé jusqu'en 202......",
@@ -190,7 +253,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -559,7 +622,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "MadeInFoot",
@@ -639,6 +702,109 @@
       "RFI"
     ],
     "quality_score": 86
+  },
+  {
+    "slug": "edc6b30b9254955f",
+    "title": "ASSE : derby, jeunesse et ultras, la liste au Père Noël de Ian Cathro !",
+    "summary": "Pour retrouver la Ligue 1 et enflammer le Forez, Ian Cathro pourrait faire sa liste au Père Noël !",
+    "summary_short": "Pour retrouver la Ligue 1 et enflammer le Forez, Ian Cathro pourrait faire sa liste au Père Noël !",
+    "content": "Pour retrouver la Ligue 1 et enflammer le Forez, Ian Cathro pourrait faire sa liste au Père Noël !",
+    "paragraphs": [
+      "Pour retrouver la Ligue 1 et enflammer le Forez, Ian Cathro pourrait faire sa liste au Père Noël !"
+    ],
+    "key_points": [
+      "Pour retrouver la Ligue 1 et enflammer le Forez, Ian Cathro pourrait faire sa liste au Père Noël !"
+    ],
+    "telegram_summary": "Pour retrouver la Ligue 1 et enflammer le Forez, Ian Cathro pourrait faire sa liste au Père Noël !",
+    "link": "https://www.onzemondial.com/ligue-2/asse-derby-jeunesse-et-ultras-la-liste-au-pere-noel-de-ian-cathro-1014269",
+    "source_url": "https://www.onzemondial.com/ligue-2/asse-derby-jeunesse-et-ultras-la-liste-au-pere-noel-de-ian-cathro-1014269",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=edc6b30b9254955f",
+    "published": "2026-12-25T18:00:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1014269/412353/1200-L-asse-derby-jeunesse-et-ultras-la-liste-au-pre-nol-de-ian-cathro.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1014269/412353/1200-L-asse-derby-jeunesse-et-ultras-la-liste-au-pre-nol-de-ian-cathro.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Compétitions",
+    "category_emoji": "🏆",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
+  },
+  {
+    "slug": "1f24cc88a7c79eda",
+    "title": "Mercato : le Celtic Glasgow veut devancer l’OM pour Simon Ebonog",
+    "summary": "Contraint de vendre pour renflouer ses caisses, Le Havre pourrait perdre l’un de ses jeunes talents dès cet hiver. Selon nos informations, le Celtic Glasgow pousse actuellement pour s’attacher les (…)",
+    "summary_short": "Contraint de vendre pour renflouer ses caisses, Le Havre pourrait perdre l’un de ses jeunes talents dès cet hiver. Selon nos informations, le Celtic Glasgow pousse actuellement pour s’attacher les (…)",
+    "content": "Contraint de vendre pour renflouer ses caisses, Le Havre pourrait perdre l’un de ses jeunes talents dès cet hiver. Selon nos informations, le Celtic Glasgow pousse actuellement pour s’attacher les (…)",
+    "paragraphs": [
+      "Contraint de vendre pour renflouer ses caisses, Le Havre pourrait perdre l’un de ses jeunes talents dès cet hiver. Selon nos informations, le Celtic Glasgow pousse actuellement pour s’attacher les (…)"
+    ],
+    "key_points": [
+      "Contraint de vendre pour renflouer ses caisses, Le Havre pourrait perdre l’un de ses jeunes talents dès cet hiver.",
+      "Selon nos informations, le Celtic Glasgow pousse actuellement pour s’attacher les (…)"
+    ],
+    "telegram_summary": "Contraint de vendre pour renflouer ses caisses, Le Havre pourrait perdre l’un de ses jeunes talents dès cet hiver. Selon nos informations, le Celtic Glasgow pousse actuellement pour s’attacher les (…)",
+    "link": "https://www.footmercato.net/a8181960937879667295-mercato-le-celtic-glasgow-veut-devancer-lom-pour-simon-ebonog",
+    "source_url": "https://www.footmercato.net/a8181960937879667295-mercato-le-celtic-glasgow-veut-devancer-lom-pour-simon-ebonog",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=1f24cc88a7c79eda",
+    "published": "2026-12-25T17:46:23+00:00",
+    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree468496-1920x1080.jpg",
+    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/maxsportsworldthree468496-1920x1080.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Foot Mercato",
+    "source_priority": 92,
+    "source_region": "international",
+    "source_feed": "https://www.footmercato.net/flux-rss",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 3,
+    "espn_verification": {},
+    "quality_sources": [
+      "Foot Mercato"
+    ],
+    "quality_score": 92
+  },
+  {
+    "slug": "e8734ccdd0519a34",
+    "title": "Barça : Flick rêve d'un énorme coup à Arsenal pour le prochain mercato",
+    "summary": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
+    "summary_short": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
+    "content": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
+    "paragraphs": [
+      "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain."
+    ],
+    "key_points": [
+      "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain."
+    ],
+    "telegram_summary": "Soucieux de densifier son secteur défensif, le Barça regarde du côté de Londres avec un gros coup à jouer l'été prochain.",
+    "link": "https://www.onzemondial.com/liga/barca-flick-reve-dun-enorme-coup-a-arsenal-pour-le-prochain-mercato-1017348",
+    "source_url": "https://www.onzemondial.com/liga/barca-flick-reve-dun-enorme-coup-a-arsenal-pour-le-prochain-mercato-1017348",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=e8734ccdd0519a34",
+    "published": "2026-12-25T17:36:00+00:00",
+    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017348/413116/1200-L-bara-flick-rve-d-un-norme-coup-arsenal-pour-le-prochain-mercato.jpg",
+    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017348/413116/1200-L-bara-flick-rve-d-un-norme-coup-arsenal-pour-le-prochain-mercato.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "Onze Mondial",
+    "source_priority": 80,
+    "source_region": "international",
+    "source_feed": "https://www.onzemondial.com/rss/index.html",
+    "category": "Mercato",
+    "category_emoji": "🚨",
+    "editorial_score": 2,
+    "espn_verification": {},
+    "quality_sources": [
+      "Onze Mondial"
+    ],
+    "quality_score": 80
   },
   {
     "slug": "d610db835f1bfe6c",
@@ -969,7 +1135,7 @@
         "Spanish LALIGA"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1404,7 +1570,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "Foot Mercato",
@@ -1515,40 +1681,6 @@
     "quality_score": 88
   },
   {
-    "slug": "693647fb952bbb32",
-    "title": "Inter : le paradoxe Thuram",
-    "summary": "Critiqué en France, l'avant-centre de l'Inter Milan Marcus Thuram fait l'unanimité en Italie. Particulièrement d&eacu...",
-    "summary_short": "Critiqué en France, l'avant-centre de l'Inter Milan Marcus Thuram fait l'unanimité en Italie. Particulièrement d&eacu...",
-    "content": "Critiqué en France, l'avant-centre de l'Inter Milan Marcus Thuram fait l'unanimité en Italie. Particulièrement d&eacu...",
-    "paragraphs": [
-      "Critiqué en France, l'avant-centre de l'Inter Milan Marcus Thuram fait l'unanimité en Italie. Particulièrement d&eacu..."
-    ],
-    "key_points": [
-      "Critiqué en France, l'avant-centre de l'Inter Milan Marcus Thuram fait l'unanimité en Italie."
-    ],
-    "telegram_summary": "Critiqué en France, l'avant-centre de l'Inter Milan Marcus Thuram fait l'unanimité en Italie. Particulièrement d&eacu...",
-    "link": "https://m.maxifoot.fr/football/article-66968.htm",
-    "source_url": "https://m.maxifoot.fr/football/article-66968.htm",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=693647fb952bbb32",
-    "published": "2026-12-25T13:38:01+00:00",
-    "image": "https://photo.maxifoot.fr/thuram-inter-milan-61.jpg",
-    "source_image": "https://photo.maxifoot.fr/thuram-inter-milan-61.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Maxifoot",
-    "source_priority": 78,
-    "source_region": "international",
-    "source_feed": "http://rss.maxifoot.com/football-general.xml",
-    "category": "Déclarations",
-    "category_emoji": "🗣️",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Maxifoot"
-    ],
-    "quality_score": 78
-  },
-  {
     "slug": "cb54c48bd84575d2",
     "title": "Droits TV : Vincent Labrune répond avec ironie aux quatre clubs de Ligue 1 qui s'interrogent sur l'attribution des droits à beIN Sports",
     "summary": "L'OM, le Paris FC, le RC Lens et le Stade Rennais ont réclamé des éclaircissements concernant l'attribution des droits TV de la Ligue 1 à beIN Sports pour la période 2027-2032.",
@@ -1581,76 +1713,6 @@
       "MadeInFoot"
     ],
     "quality_score": 88
-  },
-  {
-    "slug": "290dc8fc5f12fcbf",
-    "title": "« Le record de Lionel Messi ? Pas une idée folle » : Raphinha dévoile ses objectifs XXL pour 2027",
-    "summary": "Déjà auteur de 24 buts en Liga cette saison, Raphinha voit grand pour 2027. Pour la presse catalane, le capitaine du FC Barcelone a évoqué ses ambitions et n’a pas écarté la possibilité de se (…)",
-    "summary_short": "Déjà auteur de 24 buts en Liga cette saison, Raphinha voit grand pour 2027. Pour la presse catalane, le capitaine du FC Barcelone a évoqué ses ambitions et n’a pas écarté la possibilité de se (…)",
-    "content": "Déjà auteur de 24 buts en Liga cette saison, Raphinha voit grand pour 2027. Pour la presse catalane, le capitaine du FC Barcelone a évoqué ses ambitions et n’a pas écarté la possibilité de se (…)",
-    "paragraphs": [
-      "Déjà auteur de 24 buts en Liga cette saison, Raphinha voit grand pour 2027. Pour la presse catalane, le capitaine du FC Barcelone a évoqué ses ambitions et n’a pas écarté la possibilité de se (…)"
-    ],
-    "key_points": [
-      "Déjà auteur de 24 buts en Liga cette saison, Raphinha voit grand pour 2027.",
-      "Pour la presse catalane, le capitaine du FC Barcelone a évoqué ses ambitions et n’a pas écarté la possibilité de se (…)"
-    ],
-    "telegram_summary": "Déjà auteur de 24 buts en Liga cette saison, Raphinha voit grand pour 2027. Pour la presse catalane, le capitaine du FC Barcelone a évoqué ses ambitions et n’a pas écarté la possibilité de se (…)",
-    "link": "https://www.footmercato.net/a5834723193961184200-le-record-de-lionel-messi-pas-une-idee-folle-raphinha-devoile-ses-objectifs-xxl-pour-2027",
-    "source_url": "https://www.footmercato.net/a5834723193961184200-le-record-de-lionel-messi-pas-une-idee-folle-raphinha-devoile-ses-objectifs-xxl-pour-2027",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=290dc8fc5f12fcbf",
-    "published": "2026-12-25T13:05:58+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine496370-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
-  },
-  {
-    "slug": "3c2589113dbfda73",
-    "title": "Mohamed Ali Diadié attire les regards de l’OM et des clubs européens",
-    "summary": "Mohamed Ali Diadié poursuit sa progression et commence à susciter l’intérêt de plusieurs formations européennes. Le défenseur central de Torreense, passé par l’ASSE et le Stade de Reims notamment, se (…)",
-    "summary_short": "Mohamed Ali Diadié poursuit sa progression et commence à susciter l’intérêt de plusieurs formations européennes. Le défenseur central de Torreense, passé par l’ASSE et le Stade de Reims notamment, se (…)",
-    "content": "Mohamed Ali Diadié poursuit sa progression et commence à susciter l’intérêt de plusieurs formations européennes. Le défenseur central de Torreense, passé par l’ASSE et le Stade de Reims notamment, se (…)",
-    "paragraphs": [
-      "Mohamed Ali Diadié poursuit sa progression et commence à susciter l’intérêt de plusieurs formations européennes. Le défenseur central de Torreense, passé par l’ASSE et le Stade de Reims notamment, se (…)"
-    ],
-    "key_points": [
-      "Mohamed Ali Diadié poursuit sa progression et commence à susciter l’intérêt de plusieurs formations européennes.",
-      "Le défenseur central de Torreense, passé par l’ASSE et le Stade de Reims notamment, se (…)"
-    ],
-    "telegram_summary": "Mohamed Ali Diadié poursuit sa progression et commence à susciter l’intérêt de plusieurs formations européennes. Le défenseur central de Torreense, passé par l’ASSE et le Stade de Reims notamment, se (…)",
-    "link": "https://www.footmercato.net/a310493369145597564-mohamed-ali-diadie-attire-les-regards-de-lom-et-des-clubs-europeens",
-    "source_url": "https://www.footmercato.net/a310493369145597564-mohamed-ali-diadie-attire-les-regards-de-lom-et-des-clubs-europeens",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=3c2589113dbfda73",
-    "published": "2026-12-25T13:05:41+00:00",
-    "image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine520452-1920x1080.jpg",
-    "source_image": "https://assets-fr.imgfoot.com/media/cache/1200x675/epalivenine520452-1920x1080.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Foot Mercato",
-    "source_priority": 92,
-    "source_region": "international",
-    "source_feed": "https://www.footmercato.net/flux-rss",
-    "category": "Actualité",
-    "category_emoji": "🚨",
-    "editorial_score": 2,
-    "espn_verification": {},
-    "quality_sources": [
-      "Foot Mercato"
-    ],
-    "quality_score": 92
   },
   {
     "slug": "0ca882d928107d61",
@@ -1846,7 +1908,7 @@
         "Soccer"
       ],
       "is_transfer": true,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -1937,7 +1999,7 @@
         "Soccer"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "Onze Mondial",
@@ -2014,40 +2076,6 @@
     "quality_score": 88
   },
   {
-    "slug": "788fdc19cec59d54",
-    "title": "La meilleure défense de Liga avec une équipe qui change à chaque match, le pari complètement fou de Mourinho",
-    "summary": "Si le Real Madrid peut s'appuyer sur une arrière garde particulièrement solide, c'est grâce notamment aux nombreux changements opérés par José Mourinho.",
-    "summary_short": "Si le Real Madrid peut s'appuyer sur une arrière garde particulièrement solide, c'est grâce notamment aux nombreux changements opérés par José Mourinho.",
-    "content": "Si le Real Madrid peut s'appuyer sur une arrière garde particulièrement solide, c'est grâce notamment aux nombreux changements opérés par José Mourinho.",
-    "paragraphs": [
-      "Si le Real Madrid peut s'appuyer sur une arrière garde particulièrement solide, c'est grâce notamment aux nombreux changements opérés par José Mourinho."
-    ],
-    "key_points": [
-      "Si le Real Madrid peut s'appuyer sur une arrière garde particulièrement solide, c'est grâce notamment aux nombreux changements opérés par José Mourinho."
-    ],
-    "telegram_summary": "Si le Real Madrid peut s'appuyer sur une arrière garde particulièrement solide, c'est grâce notamment aux nombreux changements opérés par José Mourinho.",
-    "link": "https://www.onzemondial.com/liga/la-meilleure-defense-de-liga-avec-une-equipe-qui-change-a-chaque-match-le-pari-completement-fou-de-mourinho-1017313",
-    "source_url": "https://www.onzemondial.com/liga/la-meilleure-defense-de-liga-avec-une-equipe-qui-change-a-chaque-match-le-pari-completement-fou-de-mourinho-1017313",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=788fdc19cec59d54",
-    "published": "2026-12-25T10:34:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1017313/413107/1200-L-la-meilleure-dfense-de-liga-avec-une-quipe-qui-change-chaque-match-le-pari-compltement-fou-de-mourinho.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1017313/413107/1200-L-la-meilleure-dfense-de-liga-avec-une-quipe-qui-change-chaque-match-le-pari-compltement-fou-de-mourinho.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Blessures",
-    "category_emoji": "🚑",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
-  },
-  {
     "slug": "01d4510277cc843a",
     "title": "Premier League : l'étrange Noël de Manchester United, entre crise et festivités",
     "summary": "Noël contrasté pour Manchester United. Fidèles à la tradition, les Red Devils ont distribué des cadeaux aux enfants hospitalisés alors que le club, dernier de Premier League, traverse une crise sportive historique.",
@@ -2102,49 +2130,13 @@
         "UEFA Champions League"
       ],
       "is_transfer": false,
-      "checked_at": "2026-12-25T17:40:26.793532+00:00"
+      "checked_at": "2026-12-25T18:10:44.861863+00:00"
     },
     "quality_sources": [
       "France 24",
       "ESPN"
     ],
     "quality_score": 91
-  },
-  {
-    "slug": "f386287815ec631f",
-    "title": "EXCLU - Mylène Chavas : « Les soirées mondaine, ce n’est pas trop mon truc »",
-    "summary": "Du banc du Real Madrid aux sommets de la D1 Arkéma avec le Paris FC, Mylène Chavas a trouvé la consécration. Élue meilleure gardienne du championnat, l’internationale française pose ses gants le temps d'un entretien.",
-    "summary_short": "Du banc du Real Madrid aux sommets de la D1 Arkéma avec le Paris FC, Mylène Chavas a trouvé la consécration. Élue meilleure gardienne du championnat, l’internationale française pose ses gants le temps d'un entretien.",
-    "content": "Du banc du Real Madrid aux sommets de la D1 Arkéma avec le Paris FC, Mylène Chavas a trouvé la consécration. Élue meilleure gardienne du championnat, l’internationale française pose ses gants le temps d'un entretien. Entre la gestion des émotions dans la cage, ses lectures préférées et son envie de bousculer la hiérarchie chez les Bleues à un an du Mondial, découvrez une joueuse aussi simple dans la vie que déterminée sur sa ligne.",
-    "paragraphs": [
-      "Du banc du Real Madrid aux sommets de la D1 Arkéma avec le Paris FC, Mylène Chavas a trouvé la consécration. Élue meilleure gardienne du championnat, l’internationale française pose ses gants le temps d'un entretien. Entre la gestion des émotions dans la cage, ses lectures préférées et son envie de bousculer la hiérarchie chez les Bleues à un an du Mondial, découvrez une joueuse aussi simple dans la vie que déterminée sur sa ligne."
-    ],
-    "key_points": [
-      "Du banc du Real Madrid aux sommets de la D1 Arkéma avec le Paris FC, Mylène Chavas a trouvé la consécration.",
-      "Élue meilleure gardienne du championnat, l’internationale française pose ses gants le temps d'un entretien.",
-      "Entre la gestion des émotions dans la cage, ses lectures préférées et son envie de bousculer la hiérarchie chez les Bleues à un an du Mondial, découvrez une joueuse aussi simple dans la vie que déterminée sur sa ligne."
-    ],
-    "telegram_summary": "Du banc du Real Madrid aux sommets de la D1 Arkéma avec le Paris FC, Mylène Chavas a trouvé la consécration. Élue meilleure gardienne du championnat, l’internationale française pose ses gants le temps d'un entretien.",
-    "link": "https://www.onzemondial.com/equipe-de-france/exclu-mylene-chavas-les-soirees-mondaine-ce-nest-pas-trop-mon-truc-1016839",
-    "source_url": "https://www.onzemondial.com/equipe-de-france/exclu-mylene-chavas-les-soirees-mondaine-ce-nest-pas-trop-mon-truc-1016839",
-    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=f386287815ec631f",
-    "published": "2026-12-25T10:01:00+00:00",
-    "image": "https://static.onzemondial.com/8/2026/12/photo_article/1016839/412994/1200-L-exclu-mylne-chavas-les-soires-mondaine-ce-nest-pas-trop-mon-truc-.jpg",
-    "source_image": "https://static.onzemondial.com/8/2026/12/photo_article/1016839/412994/1200-L-exclu-mylne-chavas-les-soires-mondaine-ce-nest-pas-trop-mon-truc-.jpg",
-    "image_origin": "source",
-    "image_layout": "smart-crop",
-    "source": "Onze Mondial",
-    "source_priority": 80,
-    "source_region": "international",
-    "source_feed": "https://www.onzemondial.com/rss/index.html",
-    "category": "Compétitions",
-    "category_emoji": "🏆",
-    "editorial_score": 3,
-    "espn_verification": {},
-    "quality_sources": [
-      "Onze Mondial"
-    ],
-    "quality_score": 80
   },
   {
     "slug": "8fa0e310c71e143c",
@@ -2247,5 +2239,37 @@
       "MadeInFoot"
     ],
     "quality_score": 88
+  },
+  {
+    "slug": "920e6dc6fa1d5408",
+    "title": "Joyeux Noël : voici les cadeaux foot qu’on mettrait sous notre sapin",
+    "summary": "Des tonnes de surprises.",
+    "summary_short": "Des tonnes de surprises.",
+    "content": "Des tonnes de surprises.",
+    "paragraphs": [
+      "Des tonnes de surprises."
+    ],
+    "key_points": [],
+    "telegram_summary": "Des tonnes de surprises.",
+    "link": "https://www.sofoot.com/articles/joyeux-noel-voici-les-cadeaux-foot-quon-mettrait-sous-notre-sapin",
+    "source_url": "https://www.sofoot.com/articles/joyeux-noel-voici-les-cadeaux-foot-quon-mettrait-sous-notre-sapin",
+    "site_url": "https://mrxpronos.github.io/MrXPRONOS_App/infos.html?news=920e6dc6fa1d5408",
+    "published": "2026-12-25T05:00:46+00:00",
+    "image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24173737/ICONSPORT_382624_0073-scaled.jpg",
+    "source_image": "https://sofoot.s3.eu-central-1.amazonaws.com/wp-content/uploads/2026/12/24173737/ICONSPORT_382624_0073-scaled.jpg",
+    "image_origin": "source",
+    "image_layout": "smart-crop",
+    "source": "So Foot",
+    "source_priority": 77,
+    "source_region": "international",
+    "source_feed": "https://www.sofoot.com/rss",
+    "category": "Actualité",
+    "category_emoji": "🚨",
+    "editorial_score": 1,
+    "espn_verification": {},
+    "quality_sources": [
+      "So Foot"
+    ],
+    "quality_score": 77
   }
 ]
